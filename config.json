@@ -21,8 +21,8 @@
     "Computer Science",
     "Game"
   ],
-  "max_pages": 10,
-  "words_per_page": 450,
+  "max_pages": 15,
+  "words_per_page": 580,
   "identifiers": {
     "urn_namespace": "m10"
   },
@@ -216,5 +216,10 @@
       "last_event_at"
     ],
     "privacy": "no cookies, no raw IP stored, daily-rotating visitor hash"
-  }
+  },
+  "min_pages": 10,
+  "min_words": 4900,
+  "max_words": 8600,
+  "quality_min_score": 85,
+  "quality_criterion_min_fraction": 0.8
 }

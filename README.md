@@ -1,5 +1,7 @@
 # Dragonfly 🪰
-Scientific publishing by **Paulo Sérgio de Andrade** (ORCID [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008)): articles of up to **10 pages** across **14 disciplines**, showcase page + LaTeX + PDF on GitHub, every article with **URN**. **Everything in English — articles, names, showcase and manual. No Portuguese in the articles.**
+Scientific publishing by **Paulo Sérgio de Andrade** (ORCID [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008)): articles of **10 to 15 pages** across **14 disciplines**, showcase page + LaTeX + PDF on GitHub, every article with **URN**. **Everything in English — articles, names, showcase and manual. No Portuguese in the articles.**
+
+**New AI taking over? Start here: [START-HERE.md](START-HERE.md) — complete handover, everything in one page (site: https://d-fly.pages.dev/start-here). Paulo only passes that URL; the page has everything.**
 
 It reuses the structure we already have (the inbox pattern of the question pages): reserve → JSON → pre-test → automatic publishing → check the whole page.
 
@@ -27,7 +29,8 @@ The central `dragonfly` site calls all 14 projects (`projects.json`), one reposi
 Grow whenever needed: in `config.json`, set `"projects_per_discipline": 2` (all disciplines) or `{"Mathematics": 3}` (one discipline) and run `python3 program/generate_projects.py` — `dragonfly-mathematics-2`, `-3`... are created (1 new GB each, own identifier code such as `mat2`, no collisions) and the central site calls them all with no code change.
 
 ## Article standard (planning first)
-One universal pattern for every article type — research, review, theoretical, case-study, educational, science-communication, game-design — in international paper format: [article-standard.md](article-standard.md) + [article-schema.json](article-schema.json). The pre-test enforces structure, abstract, citations, declarations, references, readability and internal repetition; publishing re-tests the whole page + LaTeX + PDF end to end and rejects repeated titles/abstracts, exactly like the question pages.
+One universal pattern for every article type — research, review, theoretical, case-study, educational, science-communication, game-design — in international paper format: [article-standard.md](article-standard.md) + [article-schema.json](article-schema.json). The pre-test enforces structure, abstract, citations,
+Every article JSON requires `published_at`: full day/month/year + Greenwich time (UTC/GMT), e.g. `"2026-12-20T22:05:00Z"`, printed visibly in paper and page as "20 December 2026, 22:05 UTC (GMT)" and in citation_date/DC.date/JSON-LD/feed/OAI metadata; pre-test rejects missing/invalid/non-UTC/future, publishing test verifies it end to end. declarations, references, readability and internal repetition; publishing re-tests the whole page + LaTeX + PDF end to end and rejects repeated titles/abstracts, exactly like the question pages.
 
 ## Theoretical base sources (for authors and AIs entering this project)
 **Read this first if you are an AI joining the team:** these recognized scientific sources are available as the theoretical base of every article, beyond BNCC (BNCC is curricular alignment only and never counts as theoretical base). Every article needs at least 3 references from these sources, at least 2 distinct ones, at least 2 from journal/publisher/index/database/preprint categories, with the Theoretical Background citing at least 2 distinct ones — the pre-test enforces it and rejects a BNCC-only base. Full registry: [theoretical-base-sources.json](theoretical-base-sources.json) (85 sources). The same list is on its own subpage of the site (`sources.html`, linked as "Sources" from the home page — the home page itself does not carry it) and in every discipline project's README and `sources.html` subpage.
@@ -53,7 +56,7 @@ One universal pattern for every article type — research, review, theoretical, 
 ## How to publish (team)
 1. Topic only from the catalog (`catalogo-internacional-13-disciplinas.json`, MATEMATICO10 repository), never repeated — check `identifier-registry.json` and `article-inbox/reservations.md`.
 2. Reserve the topic in `article-inbox/reservations.md` before writing.
-3. Write only the JSON (model: `examples/example-article.json`): slug, title, `"language": "en"`, discipline (one of the 14, in English), author Paulo Sérgio de Andrade, `"orcid": "0009-0007-6299-2008"`, BNCC code, abstract, keywords, the 5 standard sections for its article_type, declarations, at least 5 structured cited references with a theoretical base beyond BNCC (at least 3 from recognized scientific sources in `theoretical-base-sources.json` — Nature, Science, PNAS, PLOS, SciELO, PubMed, Crossref, DOAJ, UNESCO, OECD and peers — Theoretical Background citing at least 2 distinct ones; BNCC alone never counts), at most 10 pages (about 4,500 words). **Article text in English only.**
+3. Write only the JSON (model: `examples/example-article.json`): slug, title, `"language": "en"`, discipline (one of the 14, in English), author Paulo Sérgio de Andrade, `"orcid": "0009-0007-6299-2008"`, BNCC code, abstract, keywords, the 5 standard sections for its article_type, declarations, at least 5 structured cited references with a theoretical base beyond BNCC (at least 3 from recognized scientific sources in `theoretical-base-sources.json` — Nature, Science, PNAS, PLOS, SciELO, PubMed, Crossref, DOAJ, UNESCO, OECD and peers — Theoretical Background citing at least 2 distinct ones; BNCC alone never counts), 10 to 15 pages (4,900-8,600 words). **Article text in English only.**
 4. Mandatory pre-test: `python3 program/pre_test_article.py article.json` — only approved articles are posted. The pre-test rejects Portuguese text and non-English discipline names.
 5. Post in your time window (see `article-inbox/schedule.md`) into `article-inbox/`. GitHub Actions validates, mints the URN, generates the showcase page, creates the paper in professional LaTeX (`article.tex`, named **Dragonfly Journal of <Discipline>** in English, no author name in the paper, ORCID only) and compiles the PDF from it, then index and sitemap. Locally you need a LaTeX compiler (XeLaTeX/TinyTeX/TeX Live or Tectonic; or set `DRAGONFLY_LATEX`) — without one, generation fails instead of shipping an unformatted PDF.
 6. Check `latest-report.json` and the whole live page; the reservation becomes PUBLISHED with the URL.
@@ -80,3 +83,16 @@ How it works (free plan, no cookies): `stats.js` on every paper posts events to 
 
 ## Total automation
 One approved article JSON in `article-inbox/` is the only human/AI step: pre-test → anti-repetition (duplicate slug, similar title and similar abstract are rejected against the registry AND against the same batch — the same paper with a different name does not pass; a rejected paper leaves nothing published; maximum 5 per batch, extras deferred to the next window) → URN → professional LaTeX → PDF compiled from it → publishing test (page + LaTeX + PDF + statistics wiring) → home, articles list, sitemap, feed, OAI and statistics page regenerated automatically. No manual site update, ever.
+
+Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure, depth, grounded references/links, abstract-conclusion coherence, repetition, readability, originality); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report.
+
+## GLM bridge — GLM produces, the line does the rest
+`python3 program/glm_bridge.py --watch 30 --publish` watches `glm-inbox/`:
+GLM drops the article JSON there (fences OK, no API key, no limit), the
+bridge runs pre-test + rigorous quality checker, routes approved articles
+to the discipline project and publishes automatically; rejected ones get a
+report + fix-prompt in `glm-inbox/rejected/`; duplicates are skipped by
+hash ledger. `--prompt DISCIPLINE "topic" BNCC` prints the exact GLM
+prompt. Optional free GLM Flash API (`ZAI_API_KEY` env, glm-4.7-flash $0):
+`--produce topics.json --publish` writes, self-fixes and publishes with no
+Muse in the loop. Full manual: START-HERE.md §13.
