@@ -181,6 +181,23 @@ check("SEO max + visibility: discipline canonical, OG/Twitter/DC/citation, bread
         "text-align:justify",'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1'])
       and "d-fly.pages.dev/articles/" not in h and h.count("<h1")==1
       and len(__import__("re").search(r'<meta name="description" content="([^"]*)"',h).group(1))<=160)
+
+# GitHub API integrated, no key exposed
+wf=(R/".github/workflows/publish-articles.yml").read_text()
+check("workflow: automatic GITHUB_TOKEN, least privilege, dispatch triggers",
+      "secrets.GITHUB_TOKEN" in wf and "contents: write" in wf and "workflow_dispatch" in wf
+      and "repository_dispatch" in wf and "article-inbox/*.json" in wf)
+r=subprocess.run([sys.executable,"program/github_api.py","submit","examples/example-article.json","--dry-run"],cwd=R,capture_output=True,text=True)
+check("github_api dry-run validates+routes, no token read",r.returncode==0 and "dragonfly-mathematics" in r.stdout and "dry-run" in r.stdout)
+import os as _os
+_env={k:v for k,v in _os.environ.items() if k not in ("GITHUB_TOKEN","GH_TOKEN")}
+r=subprocess.run([sys.executable,"program/github_api.py","dispatch","Mathematics"],cwd=R,capture_output=True,text=True,env=_env)
+check("github_api without authorized token sends nothing, requests no key",r.returncode==2 and "Nothing was sent" in r.stdout)
+check("no personal token pattern in workflow/api/docs/inbox",
+      not __import__("re").search(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}",
+        wf+(R/"program/github_api.py").read_text()+(R/"START-HERE.md").read_text()+(R/"article-inbox/README.md").read_text()))
+check("github_api+inbox contract synced to all 14",
+      all((R/"projects"/x["repository"]/"program/github_api.py").exists() and (R/"projects"/x["repository"]/"article-inbox/README.md").exists() and (R/"projects"/x["repository"]/".github/workflows/publish-articles.yml").read_text()==wf for x in ps))
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
 
 

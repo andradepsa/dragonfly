@@ -41,6 +41,7 @@ for d in CFG["disciplines"]:
         if not (p/f).exists(): (p/f).write_text(txt,encoding="utf-8")
     if not (p/"article-inbox/reservations.md").exists(): shutil.copy(R/"article-inbox/reservations.md",p/"article-inbox/reservations.md")
     shutil.copy(R/"article-inbox/schedule.md",p/"article-inbox/schedule.md")  # shared: always synced (batch 500 rule)
+    shutil.copy(R/"article-inbox/README.md",p/"article-inbox/README.md")  # shared: GitHub API inbox contract
     ex=json.loads((R/"examples/example-article.json").read_text(encoding="utf-8")); ex["discipline"]=d
     (p/"examples/example-article.json").write_text(json.dumps(ex,ensure_ascii=False,indent=2),encoding="utf-8")
     _reg=json.loads((R/"theoretical-base-sources.json").read_text(encoding="utf-8"))

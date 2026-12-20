@@ -16,8 +16,8 @@
 <p>central repo, produce with public GLM (§13), run the three gates (pre-test → rigorous quality ≥85 → publishing test), publish locally or via <code>article-inbox/</code>, push only to GitHub, then verify the whole live page, PDF and LaTeX return 200 before announcing any link.</p>
 <li>If you do <strong>not</strong> have write access, you can still read everything, produce</li>
 <p>and validate articles locally, and prepare the exact package; posting then waits for an instance with authorized access. Do not claim it posted.</p>
-<li><strong>Automatic trigger is not live yet:</strong> <code>.github/workflows/publish-articles.yml</code></li>
-<p>is still missing from the 15 repositories (app lacked <code>workflows</code> permission, 403). Until it is installed and tested, dropping JSON in <code>article-inbox/</code> alone does <strong>not</strong> publish; run the local line (<code>glm_bridge.py --once --publish</code> / <code>publish_batch.py</code>) and push the result through the authorized route. Cloudflare <code>d-fly</code> then updates from the central GitHub repo by itself; discipline sites are GitHub Pages.</p>
+<li><strong>Integrated GitHub API system (no key exposed):</strong> the whole system is</li>
+<p>already integrated with the GitHub API without any personal key. Inside GitHub Actions, GitHub injects the automatic short-lived <code>secrets.GITHUB_TOKEN</code>; the workflow declares only <code>permissions: contents: write</code> and commits the published article back by itself. An AI submits with <code>python3 program/github_api.py submit article.json</code> (Contents API -&gt; <code>article-inbox/</code> of the discipline repo, which triggers Actions) using only an already-authorized route (connector/app, browser logged in as andradepsa, or a token injected by CI/secure vault into the environment — never an argument, never printed, never stored, never pasted in chat/site/repo). One honest remainder: installing <code>.github/workflows/publish-articles.yml</code> itself into the 15 repositories is a one-time authorized step (the app lacked <code>workflows</code> permission, 403, so paste it logged in as andradepsa or grant that permission); a workflow cannot install itself. Until installed+tested in a repo, dropping JSON in its <code>article-inbox/</code> alone does not publish there — run the local line (<code>glm_bridge.py --once --publish</code> / <code>publish_batch.py</code>) and push through the authorized route. Cloudflare <code>d-fly</code> updates from the central GitHub repo by itself; discipline sites are GitHub Pages.</p>
 <li><strong>Public GLM only, never paid GLM/API.</strong> <code>chat.z.ai</code> public, no login.</li>
 <p>Verified 2026-12-20: effectively <strong>1 concurrent conversation</strong>; launching 12 tabs in parallel produced only English, the rest got &quot;Too many concurrent requests&quot; and one slider captcha. Produce <strong>sequentially, effort Low</strong> (~3-4 min/article observed). On limit/captcha/ login prompt: stop that tab, do not bypass with incognito, other users, VPN/Tor or account rotation; Paulo may solve a captcha himself and hand the page back.</p>
 <li>GLM output is not trusted blindly: verify every DOI/reference actually</li>
@@ -78,7 +78,7 @@ identifier-registry.json    append-only URN registry (per discipline; never reus
 articles.json / articles/   published articles of the central repo
 article-inbox/              queue: reservations.md, schedule.md, processed/
 examples/example-article.json   model article JSON (copy structure, never topic)
-program/                    pre_test_article.py, publish_batch.py,
+program/                    pre_test_article.py, publish_batch.py, github_api.py,
                             generate_article.py, generate_showcase.py,
                             generate_projects.py, verify_publication.py,
                             tests.py, audit.py, common.py
@@ -156,6 +156,16 @@ projects/                   the 14 generated discipline projects
 <p>15 repositories.** <code>.github/workflows/publish-articles.yml</code> exists in the central folder and in each discipline project folder, but uploading it failed with 403 because the GitHub app lacks <code>workflows</code> permission (same as MATEMATICO10). Content of all 15 repos is uploaded and live (200, verified 2026-12-20); only the automatic trigger file is missing. Fix: paste the file manually in GitHub logged in as andradepsa, one repo at a time (15×), or grant the app workflows permission if Paulo approves. Until then, publishing runs by running <code>program/publish_batch.py</code> locally in the discipline project and pushing the result. Test the trigger with a real first article; do not mint test numbers in the real registry.</p>
 <li>Site metadata is international standard: Dublin Core, Highwire</li>
 <p>citation_*, Open Graph/Twitter, JSON-LD Periodical, robots.txt, sitemap.xml, feed.xml (Atom), oai.xml (OAI-PMH Dublin Core), policies page (honest editorial review — never claim double-blind), WCAG 2.2 AA basics. Atom/OAI/sitemap showing raw code in the browser is normal (files for robots, not pages).</p>
+</ul>
+<h3>Integrated GitHub API — submit, dispatch, publish (no key exposed)</h3>
+<ul>
+<li><code>program/github_api.py</code> (central + synced to all 14): <code>route &lt;Discipline&gt;</code>,</li>
+<p><code>submit article.json [--dry-run]</code> (pre-test + secret-pattern refusal + Contents API PUT to <code>article-inbox/&lt;slug&gt;.json</code> of the discipline repo), <code>dispatch &lt;Discipline&gt;</code> (workflow_dispatch), <code>status &lt;Discipline&gt;</code>. Token only from <code>GITHUB_TOKEN</code>/<code>GH_TOKEN</code> environment (CI secret / secure vault); with none present it exits 2, sends nothing and requests no key.</p>
+<li><code>.github/workflows/publish-articles.yml</code> triggers on inbox push,</li>
+<p><code>workflow_dispatch</code> and <code>repository_dispatch</code> (<code>dragonfly-article</code>), publishes the batch (max 500, one commit) and writes an approved/rejected summary, committing back with the automatic <code>secrets.GITHUB_TOKEN</code> only.</p>
+<li><code>article-inbox/README.md</code> in every repo documents the inbox contract.</li>
+<li>Installing the workflow file in the 15 repos remains the one-time</li>
+<p>authorized step above; after that, inbox JSON -&gt; published paper is fully automatic with no login and no key handled by any AI.</p>
 </ul>
 <h2>9. Paper statistics — everything, automatic, on the site</h2>
 <p>Unlike the Central de Estudos, <strong>every paper shows all its statistics on its own page</strong>, and there is a dashboard subpage: <a href="https://d-fly.pages.dev/stats">https://d-fly.pages.dev/stats</a> (totals, sortable/searchable table of all papers, 7/30/365-day/all filter, daily chart, auto-refresh 60 s). Counted automatically per paper, nothing to configure: views, unique readers, PDF downloads, LaTeX downloads, citation copies, shares, reading completions, average reading time, average scroll depth, referrers, countries/regions/cities, devices, browsers, operating systems, languages, UTM campaign sources, daily history, last event; bot events separated and excluded.</p>

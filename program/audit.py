@@ -7,7 +7,7 @@ expansion readiness. Run in the central folder:
 Exit 0 only if everything checks out. Deep end-to-end proof (pre-test ->
 LaTeX -> PDF -> publishing test, minting nothing real) is program/tests.py.
 """
-import json, pathlib, hashlib, sys
+import json, pathlib, hashlib, sys, re
 R = pathlib.Path(__file__).resolve().parent.parent
 ok = tot = 0
 def check(name, cond, detail=""):
@@ -26,7 +26,7 @@ check("no invented ISSN, URN only (no ARK/Handle)",
       cfg["issn"].startswith("PENDING") and
       set(cfg["identifiers"])=={"urn_namespace"})
 shared = ["program/pre_test_article.py","program/publish_batch.py","program/generate_article.py",
-          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py","program/glm_bridge.py","article-inbox/schedule.md",
+          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py","program/glm_bridge.py","program/github_api.py","article-inbox/schedule.md","article-inbox/README.md",
           "article-standard.md","article-schema.json","theoretical-base-sources.json",
           "organograma.html","game.js","stats.js",".github/workflows/publish-articles.yml"]
 for p in projects:
@@ -45,6 +45,13 @@ wf = (R/".github/workflows/publish-articles.yml").read_text(encoding="utf-8")
 check("automatic publishing workflow (inbox push -> LaTeX -> publish -> commit)",
       "article-inbox/*.json" in wf and "publish_batch.py" in wf and
       "TinyTeX" in wf and "poppler-utils" in wf and "contents: write" in wf)
+check("GitHub API integrated, no key exposed (automatic GITHUB_TOKEN only)",
+      "secrets.GITHUB_TOKEN" in wf and "workflow_dispatch" in wf and
+      "repository_dispatch" in wf and (R/"program/github_api.py").exists() and
+      "GITHUB_TOKEN" in (R/"program/github_api.py").read_text(encoding="utf-8") and
+      not re.search(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}",
+                    wf + (R/"program/github_api.py").read_text(encoding="utf-8") +
+                    (R/"START-HERE.md").read_text(encoding="utf-8")))
 pub = (R/"program/publish_batch.py").read_text(encoding="utf-8")
 check("anti-repetition: registry + same batch, slug/title/abstract similarity",
       "similarity_errors" in pub and "known.append(entry)" in pub and ">=0.5" in pub)
