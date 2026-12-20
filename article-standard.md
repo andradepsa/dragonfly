@@ -126,3 +126,34 @@ weak criteria named in the report.
 
 Identifier: URN only, ready
 (never invented). ISSN pending. Nothing here claims peer review we do not do.
+
+## Article page on the site (professional journal layout)
+The generated article page (`articles/<slug>/index.html`, built only by
+`program/generate_article.py` in the central folder) is a professional journal
+page, never a wall of text: masthead + breadcrumbs, journal/type/BNCC badges,
+serif title, byline with ORCID, publication date/time (UTC) and reading time,
+Download PDF / LaTeX / Copy citation / Share actions, highlighted abstract
+card with keyword chips, numbered sections with real paragraphs and
+superscript citation links to the reference list, justified body text (abstract, sections, declarations, references; hyphenated), styled tables/figures/
+equations, declarations grid, hanging-indent references, and a sticky sidebar
+(Contents, Article information with URN, How to cite, Paper statistics).
+Responsive (sidebar stacks on mobile), accessible (skip link, focus rings,
+ARIA labels), print stylesheet, reading-progress bar. Dark site colors
+(#0b0e17 / #121827 / gold #f5a623). Any layout change is made in the central
+generator, tested first on the test article, then synced to all 14 disciplines
+with `python3 program/generate_projects.py`.
+
+## SEO maximum + visibility beyond SEO (article page)
+Canonical, citation_pdf_url, OG/Twitter, DC.*, citation_* and JSON-LD
+(ScholarlyArticle + BreadcrumbList graph) always point at the discipline
+site that hosts the article (never the d-fly showcase), meta description
+50-160 chars, robots index/follow with max-snippet:-1, exactly one h1.
+Visibility: Atom feed autodiscovery + sitemap link + PDF/LaTeX alternates
+in the head, share links (X/LinkedIn/WhatsApp/e-mail, counted), sitemap
+with lastmod, Atom entries with summary/author/categories/PDF link, OAI
+records with dc:subject/dc:description. Speed: system fonts only (no
+webfont), minified inline CSS, deferred stats/game scripts, preconnect to
+the statistics origin, lazy/async figures, content-visibility sections.
+Accessibility: skip link, landmarks, labelled controls, 44px targets,
+focus-visible, reduced-motion and forced-colors support, justified text.
+The publication test fails closed on any of these.

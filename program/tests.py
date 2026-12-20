@@ -79,7 +79,7 @@ check("total automation: publish regenerates whole showcase", "generate_showcase
 check("audit program present", (R/"program/audit.py").exists())
 pub_src=(R/"program/publish_batch.py").read_text()
 check("anti-repetition registry+batch slug/title/abstract, cleanup, deferred",
-      all(x in pub_src for x in ["similarity_errors","known.append(entry)","shutil.rmtree(out_dir)","MAX_PER_BATCH=5","deferred","invalid JSON"]))
+      all(x in pub_src for x in ["similarity_errors","known.append(entry)","shutil.rmtree(out_dir)","MAX_PER_BATCH","deferred","invalid JSON"]))
 check("worker all vectors + bots separated + discipline scope",
       all(x in (R/"_worker.js").read_text() for x in ["regions","cities","utm_mediums","utm_campaigns","is_bot=0","DISCIPLINES"]))
 comb=copy.deepcopy(base)
@@ -100,6 +100,34 @@ check("date+UTC synced to all 14 projects",all("published_at" in (R/"projects"/x
 check("start-here handover: page+md, nav+sitemap, synced to 14, URN only", (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","URN is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all((R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps))
 # 10-15 page gate (Paulo correction: not up to 10, not exactly 10)
 check("example PDF is 10-15 pages",10<=_pdf_text.count("\f")<=15)
+# Hard gate: pdfinfo page tree + pdftotext cross-check, fail-closed.
+# A 5-page or 16-page PDF must be rejected even if words/quality pass.
+sys.path.insert(0,str(R/"program"))
+from verify_publication import pdf_page_count
+def _mini_pdf(npages):
+    objs=[b"<< /Type /Catalog /Pages 2 0 R >>"]
+    kids=b" ".join(b"%d 0 R"%(3+i) for i in range(npages))
+    objs.append(b"<< /Type /Pages /Kids ["+kids+b"] /Count %d >>"%npages)
+    for _ in range(npages):
+        objs.append(b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] >>")
+    out=b"%PDF-1.4\n"; offs=[]
+    for i,o in enumerate(objs,1):
+        offs.append(len(out)); out+=b"%d 0 obj\n"%i+o+b"\nendobj\n"
+    xref=len(out); out+=b"xref\n0 %d\n"%(len(objs)+1)+b"0000000000 65535 f \n"
+    for off in offs: out+=b"%010d 00000 n \n"%off
+    out+=b"trailer\n<< /Size %d /Root 1 0 R >>\nstartxref\n%d\n%%%%EOF\n"%(len(objs)+1,xref)
+    return out
+import tempfile as _tf
+with _tf.TemporaryDirectory() as _td:
+    _p=pathlib.Path(_td)/"x.pdf"
+    _res={}
+    for _n in (5,10,15,16):
+        _p.write_bytes(_mini_pdf(_n)); _res[_n]=pdf_page_count(_p)
+    check("pdf gate: pdfinfo proves example 10 pages, rejects 5 and 16, accepts 10 and 15",
+          pdf_page_count(d/"article.pdf")== (10,[]) and _res[5][0]==5 and bool(_res[5][1])
+          and _res[16][0]==16 and bool(_res[16][1]) and not _res[10][1] and not _res[15][1])
+    _p.write_bytes(b"%PDF-not-a-real-pdf")
+    check("pdf gate fail-closed on unreadable PDF",pdf_page_count(_p)[0] is None and bool(pdf_page_count(_p)[1]))
 bad=copy.deepcopy(base); bad["sections"][0]["text"]=" ".join(bad["sections"][0]["text"].split()[:150])
 check("pre-test rejects article too short for 10 pages",any("10 pages" in x for x in validate(bad)) or word_count(bad)<4900)
 print(f"pages-gate {ok}/{tot}")
@@ -137,7 +165,22 @@ check("glm bridge prompt + free-API produce documented, synced to 14",
       and all((R/"projects"/x["repository"]/"program/glm_bridge.py").exists()
               and (R/"projects"/x["repository"]/"glm-inbox").exists() for x in ps)
       and "glm_bridge" in (R/"START-HERE.md").read_text())
+check("batch 500 GitHub-safe: config+publish+bridge one push/batch, 10min/6h guard, synced 14",
+      json.loads((R/"config.json").read_text())["publishing"]["max_per_batch"]==500
+      and "max_per_batch',500" in pub_src and "deferred" in pub_src
+      and all(x in (R/"program/glm_bridge.py").read_text() for x in ["publish_roots","_push_allowed","min_minutes_between_pushes","1 commit/push"])
+      and all(json.loads((R/"projects"/x["repository"]/"config.json").read_text())["publishing"]["max_per_batch"]==500
+              and "MAX_PER_BATCH" in (R/"projects"/x["repository"]/"program/publish_batch.py").read_text()
+              and "publish_roots" in (R/"projects"/x["repository"]/"program/glm_bridge.py").read_text() for x in ps))
 check("scoreboard trophy/today/total/latest10/auto+refresh synced 14",'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
+check("SEO max + visibility: discipline canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, share links, defer, 1 h1, desc<=160",
+      all(x in h for x in ['rel="canonical" href="https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/"',
+        'name="citation_pdf_url" content="https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf"',
+        'property="og:type" content="article"','name="twitter:card"','name="DC.title"','name="citation_abstract_html_url"',
+        "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"',"Share on X",'<script defer src="../../stats.js">',
+        "text-align:justify",'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1'])
+      and "d-fly.pages.dev/articles/" not in h and h.count("<h1")==1
+      and len(__import__("re").search(r'<meta name="description" content="([^"]*)"',h).group(1))<=160)
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
 
 
