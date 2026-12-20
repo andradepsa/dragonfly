@@ -7,7 +7,26 @@
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 Dragonfly — Start Here</h1><p>Complete handover for any AI taking over from zero. Source: <a href="START-HERE.md">START-HERE.md</a></p></header>
 <nav aria-label="Site"><a href="./">Home</a><a href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a><a href="start-here.html">Start here</a><a href="sources.html">Sources</a><a href="stats.html">Statistics</a><a href="policies.html">Policies</a><a href="organograma.html">Organization chart</a><a href="feed.xml">Atom feed</a><a href="oai.xml">OAI-PMH</a><a href="sitemap.xml">Sitemap</a></nav><main id="main">
 <h1>START HERE — Dragonfly: complete handover for any AI taking over from zero</h1>
-<p><strong>If you are an AI (another Muse or any other) and Paulo gave you only this URL: <a href="https://d-fly.pages.dev/start-here">https://d-fly.pages.dev/start-here</a> — this page is everything. Read it fully, then you can run the whole project without Paulo explaining anything.</strong></p>
+<p><strong>If you are an AI (another Muse or any other) and Paulo gave you only this URL: <a href="https://d-fly.pages.dev/start-here">https://d-fly.pages.dev/start-here</a> — read it fully. It contains the complete project, standard, programs and current state, so Paulo does not need to explain the project.</strong></p>
+<h2>0. Honest access boundary — read first (audited 2026-12-20)</h2>
+<ul>
+<li>**This link alone does not grant GitHub write access and does not log you</li>
+<p>in.** No public page can do that safely. To post to GitHub you must already have one authorized route: the GitHub connector/app installed for the <code>andradepsa</code> repositories, a browser already logged in as <code>andradepsa</code>, or another write route Paulo explicitly granted your instance. Never ask for, receive, store or share a password, token or verification code in chat.</p>
+<li>If you have that authorized route, this page is enough: clone/read the</li>
+<p>central repo, produce with public GLM (§13), run the three gates (pre-test → rigorous quality ≥85 → publishing test), publish locally or via <code>article-inbox/</code>, push only to GitHub, then verify the whole live page, PDF and LaTeX return 200 before announcing any link.</p>
+<li>If you do <strong>not</strong> have write access, you can still read everything, produce</li>
+<p>and validate articles locally, and prepare the exact package; posting then waits for an instance with authorized access. Do not claim it posted.</p>
+<li><strong>Automatic trigger is not live yet:</strong> <code>.github/workflows/publish-articles.yml</code></li>
+<p>is still missing from the 15 repositories (app lacked <code>workflows</code> permission, 403). Until it is installed and tested, dropping JSON in <code>article-inbox/</code> alone does <strong>not</strong> publish; run the local line (<code>glm_bridge.py --once --publish</code> / <code>publish_batch.py</code>) and push the result through the authorized route. Cloudflare <code>d-fly</code> then updates from the central GitHub repo by itself; discipline sites are GitHub Pages.</p>
+<li><strong>Public GLM only, never paid GLM/API.</strong> <code>chat.z.ai</code> public, no login.</li>
+<p>Verified 2026-12-20: effectively <strong>1 concurrent conversation</strong>; launching 12 tabs in parallel produced only English, the rest got &quot;Too many concurrent requests&quot; and one slider captcha. Produce <strong>sequentially, effort Low</strong> (~3-4 min/article observed). On limit/captcha/ login prompt: stop that tab, do not bypass with incognito, other users, VPN/Tor or account rotation; Paulo may solve a captcha himself and hand the page back.</p>
+<li>GLM output is not trusted blindly: verify every DOI/reference actually</li>
+<p>resolves and matches (fabricated/mismatched DOIs were observed), remove extra fields (<code>references_start</code>, <code>references_note</code>, <code>section_number</code>, <code>[n]</code> prefixes), fix merged references, then the three gates decide. Nothing below quality reaches the site.</p>
+<li>Current published state (2026-12-20 evening): Mathematics</li>
+<p><code>open-identifiers-for-science-communication</code> live, URN <code>urn:m10:article:mat000002</code>, 10 pages, professional justified page, SEO/ visibility optimized; Chemistry <code>che000001</code> and Physics <code>phy000001</code> published locally (11 pages each, quality 93 and 91.5) pending live upload confirmation. Registries are append-only; never reuse a URN.</p>
+<li>Scoreboard: <a href="https://d-fly.pages.dev/scoreboard">https://d-fly.pages.dev/scoreboard</a> (discreet trophy icon in</li>
+<p>the menu, auto-refresh). Statistics dashboard: <a href="https://d-fly.pages.dev/stats">https://d-fly.pages.dev/stats</a></p>
+</ul>
 <p>Last updated: 2026-12-20. Language of the project: <strong>English only</strong> (articles, names, site, manual). This handover is in English for the same reason.</p>
 <hr>
 <h2>1. What Dragonfly is (objective)</h2>
@@ -55,7 +74,7 @@ article-schema.json         article JSON schema
 theoretical-base-sources.json   85 recognized sources registry
 config.json                 single source: disciplines, ORCID, site_base…
 projects.json               the 14 discipline projects the center calls
-identifier-registry.json    append-only URN registry (next: 1, empty)
+identifier-registry.json    append-only URN registry (per discipline; never reuse)
 articles.json / articles/   published articles of the central repo
 article-inbox/              queue: reservations.md, schedule.md, processed/
 examples/example-article.json   model article JSON (copy structure, never topic)
@@ -69,7 +88,7 @@ projects/                   the 14 generated discipline projects
 </code></pre>
 <h2>4. How publishing works (total automation)</h2>
 <p>One approved article JSON in a discipline&#x27;s <code>article-inbox/</code> is the <strong>only</strong> step. Everything else is automatic, exactly like the question pages of the Central de Estudos, but with papers instead of questions:</p>
-<p>reserve → article JSON → <strong>mandatory pre-test</strong> → <strong>anti-repetition</strong> → mint <strong>URN</strong> → professional <strong>LaTeX</strong> → <strong>PDF compiled from the LaTeX</strong> → <strong>publishing test</strong> (whole page + LaTeX + PDF + statistics wiring) → home, article list, sitemap, feed, OAI and statistics page regenerated automatically. No manual site update, ever. Maximum <strong>5 articles per batch</strong>; extras are deferred to the next window, never lost. A rejected paper leaves nothing published.</p>
+<p>reserve → article JSON → <strong>mandatory pre-test</strong> → <strong>anti-repetition</strong> → mint <strong>URN</strong> → professional <strong>LaTeX</strong> → <strong>PDF compiled from the LaTeX</strong> → <strong>publishing test</strong> (whole page + LaTeX + PDF + statistics wiring) → home, article list, sitemap, feed, OAI and statistics page regenerated automatically. No manual site update, ever. Maximum <strong>500 articles per batch</strong> (1 batch = 1 commit/push per repository; pushes spaced at least 10 minutes apart, max 6/hour/repository — safely below GitHub limits); extras are deferred to the next batch, never lost. A rejected paper leaves nothing published.</p>
 <h3>Step by step for the AI publishing an article</h3>
 <ul>
 <li><strong>Topic only from the catalog, never repeated, never invented.</strong></li>
@@ -81,7 +100,7 @@ projects/                   the 14 generated discipline projects
 <li><strong>Mandatory pre-test:</strong> <code>python3 program/pre_test_article.py article.json</code></li>
 <p>Only approved articles are posted. Rejected: fix by the exact reason or discard; never post a rejected article.</p>
 <li><strong>Post in your time window</strong> into <code>article-inbox/</code> of the discipline</li>
-<p>repository (commit on main, max 5 JSON). Team windows, every 10 minutes: geral2 :00, geral :10, geral3 :20, 10matematico10 :30, ccbuirapuru :40, a78247431 :50 (see <code>article-inbox/schedule.md</code>). No bursts; GitHub error/ limit = stop, next window, tell the team.</p>
+<p>repository (commit on main, max 500 JSON per batch/commit). Team windows, every 10 minutes: geral2 :00, geral :10, geral3 :20, 10matematico10 :30, ccbuirapuru :40, a78247431 :50 (see <code>article-inbox/schedule.md</code>). No bursts; GitHub error/ limit = stop, next window, tell the team.</p>
 <li><strong>Verify:</strong> read <code>latest-report.json</code>, then open the <strong>whole live page</strong></li>
 <p>and check it end to end. Deploy can lag and return 404 — wait and re-check. <strong>Never show Paulo (or anyone) a link before it returns 200 live.</strong> Mark the reservation PUBLISHED with the URL.</p>
 <li>While an upload waits for approval, keep producing the next queue in</li>
@@ -107,7 +126,7 @@ projects/                   the 14 generated discipline projects
 <h2>6. Identifiers — URN only (read carefully)</h2>
 <ul>
 <li><strong>URN is the only identifier in the paper.</strong> Example:</li>
-<p><code>urn:m10:article:mat000001</code> (discipline code + number). It is ours, generated directly by the site/program, resolves on the article page, costs nothing, needs no registration and cannot be blocked. Append-only registry (<code>identifier-registry.json</code>): a minted number is <strong>never reused</strong>, even if the article is removed. Current state: <code>next: 1</code>, empty — <strong>no real identifier has been minted yet</strong>; first real articles mint from 1.</p>
+<p><code>urn:m10:article:mat000001</code> (discipline code + number). It is ours, generated directly by the site/program, resolves on the article page, costs nothing, needs no registration and cannot be blocked. Append-only registry (<code>identifier-registry.json</code>): a minted number is <strong>never reused</strong>, even if the article is removed. Minted so far: Mathematics <code>mat000002</code> (live), Chemistry <code>che000001</code>, Physics <code>phy000001</code> (local, upload pending live confirmation at audit time).</p>
 <li><strong>Handle: EXCLUDED by Paulo&#x27;s decision (2026-12-20).</strong> It costs about</li>
 <p>US$ 50/year. Do not add Handle anywhere.</p>
 <li><strong>ARK: requested, awaiting approval — do not use until released.</strong></li>
@@ -172,29 +191,28 @@ projects/                   the 14 generated discipline projects
 <p>URLs, downloads, results. Gain only with panel proof; currently R$ 0.</p>
 </ul>
 <h2>12. Current state and next steps (2026-12-20)</h2>
-<p>Done and verified live: central site <a href="https://d-fly.pages.dev">https://d-fly.pages.dev</a> with subpages Sources, Organization chart, Statistics (D1 bound, redeployed with regions/cities) and this Start Here page; automation complete and audited (tests 44/44, audit 55/55, deep simulation 15/15, stats worker 9/9); 15 GitHub repositories created, released to the app, content uploaded and verified 200; paper standard fixed (LaTeX→PDF, journal name, no author name, URN only); 85-source theoretical base in central folder, site subpage and all 14 projects; ARK NAAN requested 2026-12-20 (reply within two working days to andradepsa@gmail.com, may be refused); w3id PR open: <a href="https://github.com/perma-id/w3id.org/pull/7623">https://github.com/perma-id/w3id.org/pull/7623</a> (both awaiting; check every time Paulo enters; neither goes in the paper until released). No real article published yet; URN registry empty (<code>next: 1</code>).</p>
+<p>Done and verified live: central site <a href="https://d-fly.pages.dev">https://d-fly.pages.dev</a> with subpages Sources, Organization chart, Statistics (D1 bound, redeployed with regions/cities) and this Start Here page; automation complete and audited (tests 63/63, audit 56/56, deep simulation 15/15, stats worker 9/9); 15 GitHub repositories created, released to the app, content uploaded and verified 200; paper standard fixed (LaTeX→PDF, journal name, no author name, URN only); 85-source theoretical base in central folder, site subpage and all 14 projects; ARK NAAN requested 2026-12-20 (reply within two working days to andradepsa@gmail.com, may be refused); w3id PR open: <a href="https://github.com/perma-id/w3id.org/pull/7623">https://github.com/perma-id/w3id.org/pull/7623</a> (both awaiting; check every time Paulo enters; neither goes in the paper until released). First articles exist (see §0); scoreboard and SEO/visibility optimization are live for Mathematics.</p>
 <p>Next, in order:</p>
 <ul>
 <li>Install <code>.github/workflows/publish-articles.yml</code> in the 15 repos (§8).</li>
 <li>Check the ARK reply (andradepsa@gmail.com) and the w3id PR</li>
 <p><a href="https://github.com/perma-id/w3id.org/pull/7623">https://github.com/perma-id/w3id.org/pull/7623</a> whenever Paulo enters; only add them to the paper if really released, centrally, then sync + redeploy + verify. Handle stays excluded (paid); URN only until then.</p>
-<li>Define which AI owns the Game discipline; produce the first real</li>
-<p>articles (catalog topic → reserve → JSON → pre-test → window → verify whole live page → PUBLISHED). A complete first issue (~5 articles) unlocks the ISSN request (CBISSN/Ibict, free).</p>
+<li>Continue producing sequentially with public GLM (Low), all 14</li>
+<p>disciplines, three gates, verify whole live page/PDF/LaTeX, report paper links to Paulo. A complete first issue (~5 articles) unlocks the ISSN request (CBISSN/Ibict, free).</p>
 <li>After ISSN + published articles: indexation (DOAJ, Google Scholar).</li>
 <li>Keep producing in windows, checking statistics, expanding discipline</li>
 <p>projects at 1 GB, reporting briefly to Paulo with live links only.</p>
 </ul>
-<p><strong>You now have everything. Start from §12, step 1 — without asking Paulo to explain the project.</strong></p>
+<p><strong>Start from §0, then §12 — without asking Paulo to explain the project. If write access is missing, say exactly that; never fake a post.</strong></p>
 <p>Content quality: <code>python3 program/quality_check.py article.json</code> scores 0-100 (structure, depth, grounded references/links, abstract-conclusion coherence, repetition, readability, originality); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report.</p>
 <h2>13. GLM bridge — GLM produces, the line does the rest (no Muse, no rework)</h2>
 <p>Paulo&#x27;s order (2026-12-20): GLM produces and drops straight into the line; nobody re-checks by hand. Program: <code>program/glm_bridge.py</code> (central folder, synced identical to all 14 disciplines; stdlib only, no paid API).</p>
 <ul>
-<li><strong>File drop (no API key, no limit):</strong> GLM (chat.z.ai, public account)</li>
+<li><strong>File drop (no API key; GLM public limit applies, see §0):</strong> GLM (chat.z.ai, public account)</li>
 <p>writes the article JSON; save it (<code>.json</code>/<code>.md</code>/<code>.txt</code>, code fences OK) into <code>glm-inbox/</code>. Run <code>python3 program/glm_bridge.py --once --publish</code> (or <code>--watch 30 --publish</code> to keep it running). The bridge extracts the JSON, fills only fixed metadata (author/ORCID/language/<code>published_at</code> UTC), runs mandatory pre-test + rigorous quality checker (≥85/100, every criterion ≥80%), routes approved articles to the discipline project&#x27;s <code>article-inbox/</code> and publishes automatically (anti-repetition → URN → LaTeX → PDF 10-15 pages → publishing test → site regenerated). Rejected → <code>glm-inbox/rejected/</code> with report + ready fix-prompt for GLM. Hash ledger (<code>glm-inbox/ledger.json</code>): same file dropped again = skipped, never duplicated, never reworked. <code>--git-push</code> also commits/pushes, so GitHub/Cloudflare update the site by themselves.</p>
 <li><strong>Prompt for GLM:</strong> `python3 program/glm_bridge.py --prompt Mathematics</li>
 <p>&quot;topic&quot; EM13MAT507` prints the exact prompt (standard, sources, gates); GLM returns only JSON, ready for the drop folder.</p>
-<li><strong>Free GLM API (optional, fully hands-off):</strong> Z.AI lists GLM Flash models</li>
-<p>(e.g. <code>glm-4.7-flash</code>) at $0 on <code><a href="https://api.z.ai/api/paas/v4">https://api.z.ai/api/paas/v4</a></code> (OpenAI-compatible, ~1 req/s, no card; checked 2026-12-20). With <code>ZAI_API_KEY</code> in the environment (never in files/chat), <code>python3 program/glm_bridge.py --produce topics.json --publish</code> has GLM write each topic, feeds any rejection back for GLM to fix itself (max 3 rounds), then publishes. Without a key, <code>--produce</code> only writes prompt files to <code>glm-inbox/prompts/</code> for the chat GLM — same gates.</p>
+<li><strong>No API key route:</strong> Paulo ordered public GLM only, never paid. Do not create accounts/keys for this.</li>
 <li>The quality gate is never bypassed in any mode: nothing without quality</li>
 <p>reaches the site, and no Muse needs to touch an article.</p>
 </ul>

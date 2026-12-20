@@ -1,8 +1,55 @@
 # START HERE — Dragonfly: complete handover for any AI taking over from zero
 
 **If you are an AI (another Muse or any other) and Paulo gave you only this URL:
-https://d-fly.pages.dev/start-here — this page is everything. Read it fully,
-then you can run the whole project without Paulo explaining anything.**
+https://d-fly.pages.dev/start-here — read it fully. It contains the complete
+project, standard, programs and current state, so Paulo does not need to
+explain the project.**
+
+## 0. Honest access boundary — read first (audited 2026-12-20)
+
+- **This link alone does not grant GitHub write access and does not log you
+  in.** No public page can do that safely. To post to GitHub you must already
+  have one authorized route: the GitHub connector/app installed for the
+  `andradepsa` repositories, a browser already logged in as `andradepsa`, or
+  another write route Paulo explicitly granted your instance. Never ask for,
+  receive, store or share a password, token or verification code in chat.
+- If you have that authorized route, this page is enough: clone/read the
+  central repo, produce with public GLM (§13), run the three gates
+  (pre-test → rigorous quality ≥85 → publishing test), publish locally or via
+  `article-inbox/`, push only to GitHub, then verify the whole live page,
+  PDF and LaTeX return 200 before announcing any link.
+- If you do **not** have write access, you can still read everything, produce
+  and validate articles locally, and prepare the exact package; posting then
+  waits for an instance with authorized access. Do not claim it posted.
+- **Automatic trigger is not live yet:** `.github/workflows/publish-articles.yml`
+  is still missing from the 15 repositories (app lacked `workflows`
+  permission, 403). Until it is installed and tested, dropping JSON in
+  `article-inbox/` alone does **not** publish; run the local line
+  (`glm_bridge.py --once --publish` / `publish_batch.py`) and push the result
+  through the authorized route. Cloudflare `d-fly` then updates from the
+  central GitHub repo by itself; discipline sites are GitHub Pages.
+- **Public GLM only, never paid GLM/API.** `chat.z.ai` public, no login.
+  Verified 2026-12-20: effectively **1 concurrent conversation**; launching
+  12 tabs in parallel produced only English, the rest got
+  "Too many concurrent requests" and one slider captcha. Produce
+  **sequentially, effort Low** (~3-4 min/article observed). On limit/captcha/
+  login prompt: stop that tab, do not bypass with incognito, other users,
+  VPN/Tor or account rotation; Paulo may solve a captcha himself and hand
+  the page back.
+- GLM output is not trusted blindly: verify every DOI/reference actually
+  resolves and matches (fabricated/mismatched DOIs were observed), remove
+  extra fields (`references_start`, `references_note`, `section_number`,
+  `[n]` prefixes), fix merged references, then the three gates decide.
+  Nothing below quality reaches the site.
+- Current published state (2026-12-20 evening): Mathematics
+  `open-identifiers-for-science-communication` live, URN
+  `urn:m10:article:mat000002`, 10 pages, professional justified page, SEO/
+  visibility optimized; Chemistry `che000001` and Physics `phy000001`
+  published locally (11 pages each, quality 93 and 91.5) pending live upload
+  confirmation. Registries are append-only; never reuse a URN.
+- Scoreboard: https://d-fly.pages.dev/scoreboard (discreet trophy icon in
+  the menu, auto-refresh). Statistics dashboard: https://d-fly.pages.dev/stats
+
 
 Last updated: 2026-12-20. Language of the project: **English only** (articles,
 names, site, manual). This handover is in English for the same reason.
@@ -83,7 +130,7 @@ article-schema.json         article JSON schema
 theoretical-base-sources.json   85 recognized sources registry
 config.json                 single source: disciplines, ORCID, site_base…
 projects.json               the 14 discipline projects the center calls
-identifier-registry.json    append-only URN registry (next: 1, empty)
+identifier-registry.json    append-only URN registry (per discipline; never reuse)
 articles.json / articles/   published articles of the central repo
 article-inbox/              queue: reservations.md, schedule.md, processed/
 examples/example-article.json   model article JSON (copy structure, never topic)
@@ -106,8 +153,8 @@ reserve → article JSON → **mandatory pre-test** → **anti-repetition** →
 mint **URN** → professional **LaTeX** → **PDF compiled from the LaTeX** →
 **publishing test** (whole page + LaTeX + PDF + statistics wiring) →
 home, article list, sitemap, feed, OAI and statistics page regenerated
-automatically. No manual site update, ever. Maximum **5 articles per batch**;
-extras are deferred to the next window, never lost. A rejected paper leaves
+automatically. No manual site update, ever. Maximum **500 articles per batch** (1 batch = 1 commit/push per repository; pushes spaced at least 10 minutes apart, max 6/hour/repository — safely below GitHub limits);
+extras are deferred to the next batch, never lost. A rejected paper leaves
 nothing published.
 
 ### Step by step for the AI publishing an article
@@ -136,7 +183,7 @@ Every article JSON requires `published_at`: full day/month/year + Greenwich time
    Only approved articles are posted. Rejected: fix by the exact reason or
    discard; never post a rejected article.
 5. **Post in your time window** into `article-inbox/` of the discipline
-   repository (commit on main, max 5 JSON). Team windows, every 10 minutes:
+   repository (commit on main, max 500 JSON per batch/commit). Team windows, every 10 minutes:
    geral2 :00, geral :10, geral3 :20, 10matematico10 :30, ccbuirapuru :40,
    a78247431 :50 (see `article-inbox/schedule.md`). No bursts; GitHub error/
    limit = stop, next window, tell the team.
@@ -198,8 +245,9 @@ case-study, educational, science-communication, game-design) and all
   generated directly by the site/program, resolves on the article page,
   costs nothing, needs no registration and cannot be blocked. Append-only
   registry (`identifier-registry.json`): a minted number is **never reused**,
-  even if the article is removed. Current state: `next: 1`, empty — **no
-  real identifier has been minted yet**; first real articles mint from 1.
+  even if the article is removed. Minted so far: Mathematics `mat000002`
+  (live), Chemistry `che000001`, Physics `phy000001` (local, upload pending
+  live confirmation at audit time).
 - **Handle: EXCLUDED by Paulo's decision (2026-12-20).** It costs about
   US$ 50/year. Do not add Handle anywhere.
 - **ARK: requested, awaiting approval — do not use until released.**
@@ -380,15 +428,15 @@ counting yet and nothing breaks.
 Done and verified live: central site https://d-fly.pages.dev with subpages
 Sources, Organization chart, Statistics (D1 bound, redeployed with
 regions/cities) and this Start Here page; automation complete and audited
-(tests 44/44, audit 55/55, deep simulation 15/15, stats worker 9/9);
+(tests 63/63, audit 56/56, deep simulation 15/15, stats worker 9/9);
 15 GitHub repositories created, released to the app, content uploaded and
 verified 200; paper standard fixed (LaTeX→PDF, journal name, no author name,
 URN only); 85-source theoretical base in central folder, site subpage and
 all 14 projects; ARK NAAN requested 2026-12-20 (reply within two working days to
 andradepsa@gmail.com, may be refused); w3id PR open:
 https://github.com/perma-id/w3id.org/pull/7623 (both awaiting; check
-every time Paulo enters; neither goes in the paper until released). No real article published yet; URN
-registry empty (`next: 1`).
+every time Paulo enters; neither goes in the paper until released). First articles exist (see §0); scoreboard and SEO/visibility
+optimization are live for Mathematics.
 
 Next, in order:
 1. Install `.github/workflows/publish-articles.yml` in the 15 repos (§8).
@@ -396,16 +444,16 @@ Next, in order:
    https://github.com/perma-id/w3id.org/pull/7623 whenever Paulo enters;
    only add them to the paper if really released, centrally, then sync +
    redeploy + verify. Handle stays excluded (paid); URN only until then.
-3. Define which AI owns the Game discipline; produce the first real
-   articles (catalog topic → reserve → JSON → pre-test → window → verify
-   whole live page → PUBLISHED). A complete first issue (~5 articles)
-   unlocks the ISSN request (CBISSN/Ibict, free).
+3. Continue producing sequentially with public GLM (Low), all 14
+   disciplines, three gates, verify whole live page/PDF/LaTeX, report paper
+   links to Paulo. A complete first issue (~5 articles) unlocks the ISSN
+   request (CBISSN/Ibict, free).
 4. After ISSN + published articles: indexation (DOAJ, Google Scholar).
 5. Keep producing in windows, checking statistics, expanding discipline
    projects at 1 GB, reporting briefly to Paulo with live links only.
 
-**You now have everything. Start from §12, step 1 — without asking Paulo
-to explain the project.**
+**Start from §0, then §12 — without asking Paulo to explain the project.
+If write access is missing, say exactly that; never fake a post.**
 
 Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure, depth, grounded references/links, abstract-conclusion coherence, repetition, readability, originality); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report.
 
@@ -415,7 +463,7 @@ Paulo's order (2026-12-20): GLM produces and drops straight into the line;
 nobody re-checks by hand. Program: `program/glm_bridge.py` (central folder,
 synced identical to all 14 disciplines; stdlib only, no paid API).
 
-- **File drop (no API key, no limit):** GLM (chat.z.ai, public account)
+- **File drop (no API key; GLM public limit applies, see §0):** GLM (chat.z.ai, public account)
   writes the article JSON; save it (`.json`/`.md`/`.txt`, code fences OK)
   into `glm-inbox/`. Run `python3 program/glm_bridge.py --once --publish`
   (or `--watch 30 --publish` to keep it running). The bridge extracts the
@@ -431,13 +479,6 @@ synced identical to all 14 disciplines; stdlib only, no paid API).
 - **Prompt for GLM:** `python3 program/glm_bridge.py --prompt Mathematics
   "topic" EM13MAT507` prints the exact prompt (standard, sources, gates);
   GLM returns only JSON, ready for the drop folder.
-- **Free GLM API (optional, fully hands-off):** Z.AI lists GLM Flash models
-  (e.g. `glm-4.7-flash`) at $0 on `https://api.z.ai/api/paas/v4`
-  (OpenAI-compatible, ~1 req/s, no card; checked 2026-12-20). With
-  `ZAI_API_KEY` in the environment (never in files/chat),
-  `python3 program/glm_bridge.py --produce topics.json --publish` has GLM
-  write each topic, feeds any rejection back for GLM to fix itself
-  (max 3 rounds), then publishes. Without a key, `--produce` only writes
-  prompt files to `glm-inbox/prompts/` for the chat GLM — same gates.
+- **No API key route:** Paulo ordered public GLM only, never paid. Do not create accounts/keys for this.
 - The quality gate is never bypassed in any mode: nothing without quality
   reaches the site, and no Muse needs to touch an article.
