@@ -5,13 +5,13 @@
 <meta name="theme-color" content="#0b0e17">
 <style>:root{--bg:#0b0e17;--card:#121827;--text:#eaeef5;--muted:#a8b6cc;--gold:#f5a623;--gold-d:#c47b10;--gold-hi:#ffc857;--border:rgba(255,255,255,.07);--shadow:0 8px 24px rgba(0,0,0,.45)}*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);max-width:860px;margin:auto;padding:24px;line-height:1.6}header,footer{background:var(--card);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);padding:20px 24px}h1{color:var(--gold);margin-top:0}h2{color:var(--gold-hi)}a{color:var(--gold)}a:hover{color:var(--gold-hi)}a:focus-visible{outline:3px solid var(--gold-hi);outline-offset:2px}footer{color:var(--muted);margin-top:32px}.grid{columns:2;padding-left:20px}.grid li{margin:6px 0}nav{margin:16px 0}nav a{margin-right:16px}.skip{position:absolute;left:-9999px}.skip:focus{position:static}@media(max-width:560px){.grid{columns:1}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}code{background:var(--card);padding:1px 5px;border-radius:5px}pre{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;overflow-x:auto}pre code{background:none;padding:0}hr{border-color:var(--border)}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 Dragonfly — Start Here</h1><p>Complete handover for any AI taking over from zero. Source: <a href="START-HERE.md">START-HERE.md</a></p></header>
-<nav aria-label="Site"><a href="./">Home</a><a href="start-here.html">Start here</a><a href="sources.html">Sources</a><a href="stats.html">Statistics</a><a href="policies.html">Policies</a><a href="organograma.html">Organization chart</a><a href="feed.xml">Atom feed</a><a href="oai.xml">OAI-PMH</a><a href="sitemap.xml">Sitemap</a></nav><main id="main">
+<nav aria-label="Site"><a href="./">Home</a><a href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a><a href="start-here.html">Start here</a><a href="sources.html">Sources</a><a href="stats.html">Statistics</a><a href="policies.html">Policies</a><a href="organograma.html">Organization chart</a><a href="feed.xml">Atom feed</a><a href="oai.xml">OAI-PMH</a><a href="sitemap.xml">Sitemap</a></nav><main id="main">
 <h1>START HERE — Dragonfly: complete handover for any AI taking over from zero</h1>
 <p><strong>If you are an AI (another Muse or any other) and Paulo gave you only this URL: <a href="https://d-fly.pages.dev/start-here">https://d-fly.pages.dev/start-here</a> — this page is everything. Read it fully, then you can run the whole project without Paulo explaining anything.</strong></p>
 <p>Last updated: 2026-12-20. Language of the project: <strong>English only</strong> (articles, names, site, manual). This handover is in English for the same reason.</p>
 <hr>
 <h2>1. What Dragonfly is (objective)</h2>
-<p>Dragonfly is a <strong>science communication website / scientific journal</strong> publishing scientific articles (papers) of <strong>up to 10 pages</strong>, in <strong>English only</strong>, across <strong>14 disciplines</strong>, with open <strong>PDF + LaTeX</strong> for every article and one persistent identifier per article (<strong>URN</strong>, see §6).</p>
+<p>Dragonfly is a <strong>science communication website / scientific journal</strong> publishing scientific articles (papers) of <strong>10 to 15 pages</strong>, in <strong>English only</strong>, across <strong>14 disciplines</strong>, with open <strong>PDF + LaTeX</strong> for every article and one persistent identifier per article (<strong>URN</strong>, see §6).</p>
 <ul>
 <li>Central site (public): <strong><a href="https://d-fly.pages.dev">https://d-fly.pages.dev</a></strong></li>
 <li>This handover page: <strong><a href="https://d-fly.pages.dev/start-here">https://d-fly.pages.dev/start-here</a></strong></li>
@@ -77,7 +77,7 @@ projects/                   the 14 generated discipline projects
 <li><strong>Reserve before writing:</strong> add one line at the end of</li>
 <p><code>article-inbox/reservations.md</code> in that discipline&#x27;s repository (slug, discipline, your e-mail, date/time, BNCC code). First reservation wins; reservations expire in 2 hours.</p>
 <li><strong>Write only the JSON</strong>, model <code>examples/example-article.json</code>:</li>
-<p>slug, title, <code>&quot;language&quot;: &quot;en&quot;</code>, discipline (one of the 14, in English), author Paulo Sérgio de Andrade, <code>&quot;orcid&quot;: &quot;0009-0007-6299-2008&quot;</code>, BNCC code, abstract 150–250 words, 3–6 keywords, the 5 standard sections for its article type, mandatory declarations, at least 5 structured cited references with theoretical base (see §7), 1,000–4,500 words (≤10 pages). <strong>English only</strong> — the pre-test rejects Portuguese text and non-English discipline names.</p>
+<p>slug, title, <code>&quot;language&quot;: &quot;en&quot;</code>, discipline (one of the 14, in English), author Paulo Sérgio de Andrade, <code>&quot;orcid&quot;: &quot;0009-0007-6299-2008&quot;</code>, BNCC code, abstract 150–250 words, 3–6 keywords, the 5 standard sections for its article type, mandatory declarations, at least 5 structured cited references with theoretical base (see §7), 4,900–8,600 words (10-15 pages). <strong>English only</strong> Every article JSON requires <code>published_at</code>: full day/month/year + Greenwich time (UTC/GMT), e.g. <code>&quot;2026-12-20T22:05:00Z&quot;</code>, printed visibly in paper and page as &quot;20 December 2026, 22:05 UTC (GMT)&quot; and in citation_date/DC.date/JSON-LD/feed/OAI metadata; pre-test rejects missing/invalid/non-UTC/future, publishing test verifies it end to end. — the pre-test rejects Portuguese text and non-English discipline names.</p>
 <li><strong>Mandatory pre-test:</strong> <code>python3 program/pre_test_article.py article.json</code></li>
 <p>Only approved articles are posted. Rejected: fix by the exact reason or discard; never post a rejected article.</p>
 <li><strong>Post in your time window</strong> into <code>article-inbox/</code> of the discipline</li>
@@ -91,7 +91,7 @@ projects/                   the 14 generated discipline projects
 <h2>5. The paper standard (fixed — do not change it)</h2>
 <p>Paulo&#x27;s decision: <strong>this standard does not change anymore.</strong> Full text: <code>article-standard.md</code> + <code>article-schema.json</code> in the central folder. One universal pattern for every article type (research, review, theoretical, case-study, educational, science-communication, game-design) and all 14 disciplines, checkable by the pre-test and the publishing test:</p>
 <ul>
-<li>English only, up to 10 pages, international paper format.</li>
+<li>English only, 10 to 15 pages, international paper format.</li>
 <li>Title; abstract 150–250 words (objective, method, result, conclusion);</li>
 <p>3–6 keywords; 5 fixed sections in order: Introduction → Theoretical Background → Method/Approach → Results/Development and Discussion → Conclusion (middle sections adapt to the article type).</p>
 <li>Mandatory declarations: ethics, funding, conflicts, data, contributions,</li>
@@ -130,7 +130,7 @@ projects/                   the 14 generated discipline projects
 <li><strong>Anti-repetition between articles:</strong> duplicate slug, similar title</li>
 <p>(≥0.5) and similar abstract (fingerprint ≥0.5) rejected against the registry <strong>and against the same batch</strong> — same paper with a different name does not pass. Malformed JSON rejects only itself. Rejected paper leaves nothing published.</p>
 <li><strong>Publishing test</strong> (<code>program/verify_publication.py</code>, wired into</li>
-<p><code>publish_batch.py</code>): after generating, checks end to end the whole page + LaTeX + PDF (title, journal name, absence of Paulo&#x27;s name in the paper, ORCID, abstract, sections, declarations, references, license, URN, canonical, citation_*, JSON-LD, statistics wiring, real PDF ≤10 pages). Failed = rejected with reason.</p>
+<p><code>publish_batch.py</code>): after generating, checks end to end the whole page + LaTeX + PDF (title, journal name, absence of Paulo&#x27;s name in the paper, ORCID, abstract, sections, declarations, references, license, URN, canonical, citation_*, JSON-LD, statistics wiring, real PDF 10-15 pages). Failed = rejected with reason.</p>
 <li><strong>Tests/audit:</strong> <code>python3 program/tests.py</code> (44 checks, mints nothing</li>
 <p>real) and <code>python3 program/audit.py</code> (55 checks: central + 14 in sync by hash, registry/archive consistency, statistics, expansion). Run both after any central change, before uploading. Double checking (pre-test + publishing test) is the rule, like the question pages.</p>
 <li>**PENDING: the GitHub Actions workflow is not installed yet in the</li>
@@ -185,4 +185,17 @@ projects/                   the 14 generated discipline projects
 <p>projects at 1 GB, reporting briefly to Paulo with live links only.</p>
 </ul>
 <p><strong>You now have everything. Start from §12, step 1 — without asking Paulo to explain the project.</strong></p>
+<p>Content quality: <code>python3 program/quality_check.py article.json</code> scores 0-100 (structure, depth, grounded references/links, abstract-conclusion coherence, repetition, readability, originality); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report.</p>
+<h2>13. GLM bridge — GLM produces, the line does the rest (no Muse, no rework)</h2>
+<p>Paulo&#x27;s order (2026-12-20): GLM produces and drops straight into the line; nobody re-checks by hand. Program: <code>program/glm_bridge.py</code> (central folder, synced identical to all 14 disciplines; stdlib only, no paid API).</p>
+<ul>
+<li><strong>File drop (no API key, no limit):</strong> GLM (chat.z.ai, public account)</li>
+<p>writes the article JSON; save it (<code>.json</code>/<code>.md</code>/<code>.txt</code>, code fences OK) into <code>glm-inbox/</code>. Run <code>python3 program/glm_bridge.py --once --publish</code> (or <code>--watch 30 --publish</code> to keep it running). The bridge extracts the JSON, fills only fixed metadata (author/ORCID/language/<code>published_at</code> UTC), runs mandatory pre-test + rigorous quality checker (≥85/100, every criterion ≥80%), routes approved articles to the discipline project&#x27;s <code>article-inbox/</code> and publishes automatically (anti-repetition → URN → LaTeX → PDF 10-15 pages → publishing test → site regenerated). Rejected → <code>glm-inbox/rejected/</code> with report + ready fix-prompt for GLM. Hash ledger (<code>glm-inbox/ledger.json</code>): same file dropped again = skipped, never duplicated, never reworked. <code>--git-push</code> also commits/pushes, so GitHub/Cloudflare update the site by themselves.</p>
+<li><strong>Prompt for GLM:</strong> `python3 program/glm_bridge.py --prompt Mathematics</li>
+<p>&quot;topic&quot; EM13MAT507` prints the exact prompt (standard, sources, gates); GLM returns only JSON, ready for the drop folder.</p>
+<li><strong>Free GLM API (optional, fully hands-off):</strong> Z.AI lists GLM Flash models</li>
+<p>(e.g. <code>glm-4.7-flash</code>) at $0 on <code><a href="https://api.z.ai/api/paas/v4">https://api.z.ai/api/paas/v4</a></code> (OpenAI-compatible, ~1 req/s, no card; checked 2026-12-20). With <code>ZAI_API_KEY</code> in the environment (never in files/chat), <code>python3 program/glm_bridge.py --produce topics.json --publish</code> has GLM write each topic, feeds any rejection back for GLM to fix itself (max 3 rounds), then publishes. Without a key, <code>--produce</code> only writes prompt files to <code>glm-inbox/prompts/</code> for the chat GLM — same gates.</p>
+<li>The quality gate is never bypassed in any mode: nothing without quality</li>
+<p>reaches the site, and no Muse needs to touch an article.</p>
+</ul>
 </main><footer>Dragonfly · Paulo Sérgio de Andrade · ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · <a href="https://www.matematico10.com.br/">matematico10.com.br</a></footer></body></html>

@@ -12,7 +12,7 @@ names, site, manual). This handover is in English for the same reason.
 ## 1. What Dragonfly is (objective)
 
 Dragonfly is a **science communication website / scientific journal** publishing
-scientific articles (papers) of **up to 10 pages**, in **English only**, across
+scientific articles (papers) of **10 to 15 pages**, in **English only**, across
 **14 disciplines**, with open **PDF + LaTeX** for every article and one
 persistent identifier per article (**URN**, see §6).
 
@@ -128,8 +128,9 @@ nothing published.
    author Paulo Sérgio de Andrade, `"orcid": "0009-0007-6299-2008"`, BNCC
    code, abstract 150–250 words, 3–6 keywords, the 5 standard sections for
    its article type, mandatory declarations, at least 5 structured cited
-   references with theoretical base (see §7), 1,000–4,500 words
-   (≤10 pages). **English only** — the pre-test rejects Portuguese text and
+   references with theoretical base (see §7), 4,900–8,600 words
+   (10-15 pages). **English only**
+Every article JSON requires `published_at`: full day/month/year + Greenwich time (UTC/GMT), e.g. `"2026-12-20T22:05:00Z"`, printed visibly in paper and page as "20 December 2026, 22:05 UTC (GMT)" and in citation_date/DC.date/JSON-LD/feed/OAI metadata; pre-test rejects missing/invalid/non-UTC/future, publishing test verifies it end to end. — the pre-test rejects Portuguese text and
    non-English discipline names.
 4. **Mandatory pre-test:** `python3 program/pre_test_article.py article.json`
    Only approved articles are posted. Rejected: fix by the exact reason or
@@ -159,7 +160,7 @@ One universal pattern for every article type (research, review, theoretical,
 case-study, educational, science-communication, game-design) and all
 14 disciplines, checkable by the pre-test and the publishing test:
 
-- English only, up to 10 pages, international paper format.
+- English only, 10 to 15 pages, international paper format.
 - Title; abstract 150–250 words (objective, method, result, conclusion);
   3–6 keywords; 5 fixed sections in order: Introduction → Theoretical
   Background → Method/Approach → Results/Development and Discussion →
@@ -272,7 +273,7 @@ Games and Culture.
   `publish_batch.py`): after generating, checks end to end the whole page +
   LaTeX + PDF (title, journal name, absence of Paulo's name in the paper,
   ORCID, abstract, sections, declarations, references, license, URN,
-  canonical, citation_*, JSON-LD, statistics wiring, real PDF ≤10 pages).
+  canonical, citation_*, JSON-LD, statistics wiring, real PDF 10-15 pages).
   Failed = rejected with reason.
 - **Tests/audit:** `python3 program/tests.py` (44 checks, mints nothing
   real) and `python3 program/audit.py` (55 checks: central + 14 in sync by
@@ -405,3 +406,38 @@ Next, in order:
 
 **You now have everything. Start from §12, step 1 — without asking Paulo
 to explain the project.**
+
+Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure, depth, grounded references/links, abstract-conclusion coherence, repetition, readability, originality); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report.
+
+## 13. GLM bridge — GLM produces, the line does the rest (no Muse, no rework)
+
+Paulo's order (2026-12-20): GLM produces and drops straight into the line;
+nobody re-checks by hand. Program: `program/glm_bridge.py` (central folder,
+synced identical to all 14 disciplines; stdlib only, no paid API).
+
+- **File drop (no API key, no limit):** GLM (chat.z.ai, public account)
+  writes the article JSON; save it (`.json`/`.md`/`.txt`, code fences OK)
+  into `glm-inbox/`. Run `python3 program/glm_bridge.py --once --publish`
+  (or `--watch 30 --publish` to keep it running). The bridge extracts the
+  JSON, fills only fixed metadata (author/ORCID/language/`published_at`
+  UTC), runs mandatory pre-test + rigorous quality checker (≥85/100, every
+  criterion ≥80%), routes approved articles to the discipline project's
+  `article-inbox/` and publishes automatically (anti-repetition → URN →
+  LaTeX → PDF 10-15 pages → publishing test → site regenerated).
+  Rejected → `glm-inbox/rejected/` with report + ready fix-prompt for GLM.
+  Hash ledger (`glm-inbox/ledger.json`): same file dropped again = skipped,
+  never duplicated, never reworked. `--git-push` also commits/pushes, so
+  GitHub/Cloudflare update the site by themselves.
+- **Prompt for GLM:** `python3 program/glm_bridge.py --prompt Mathematics
+  "topic" EM13MAT507` prints the exact prompt (standard, sources, gates);
+  GLM returns only JSON, ready for the drop folder.
+- **Free GLM API (optional, fully hands-off):** Z.AI lists GLM Flash models
+  (e.g. `glm-4.7-flash`) at $0 on `https://api.z.ai/api/paas/v4`
+  (OpenAI-compatible, ~1 req/s, no card; checked 2026-12-20). With
+  `ZAI_API_KEY` in the environment (never in files/chat),
+  `python3 program/glm_bridge.py --produce topics.json --publish` has GLM
+  write each topic, feeds any rejection back for GLM to fix itself
+  (max 3 rounds), then publishes. Without a key, `--produce` only writes
+  prompt files to `glm-inbox/prompts/` for the chat GLM — same gates.
+- The quality gate is never bypassed in any mode: nothing without quality
+  reaches the site, and no Muse needs to touch an article.
