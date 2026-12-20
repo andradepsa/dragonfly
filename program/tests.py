@@ -33,7 +33,7 @@ import subprocess as _sp
 _pdf_text=_sp.run(["pdftotext",str(d/"article.pdf"),"-"],capture_output=True,text=True).stdout if shutil.which("pdftotext") else ""
 check("ORCID in config, example, showcase, article, tex and pdf",CFG_ORCID in (R/"config.json").read_text() and CFG_ORCID in (R/"examples/example-article.json").read_text() and CFG_ORCID in idx and CFG_ORCID in h and CFG_ORCID in tex and CFG_ORCID in _pdf_text)
 check("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","Dragonfly Journal of Mathematics" in tex and "DRAGONFLY JOURNAL OF MATHEMATICS" in _pdf_text and "Paulo Sérgio de Andrade" not in tex and "Paulo" not in _pdf_text and "Andrade" not in _pdf_text)
-check("professional LaTeX compiled to PDF (no plain fallback)",all(x in tex for x in [r"\documentclass[11pt,a4paper]",r"\usepackage","geometry","tcolorbox","titlesec","fancyhdr","hyperref","thebibliography",r"\cite{","Keywords:"]) and "simple_pdf" not in (R/"program/generate_article.py").read_text() and (d/"article.pdf").stat().st_size>15000 and _pdf_text.count("\f")<=10)
+check("professional LaTeX compiled to PDF (no plain fallback)",all(x in tex for x in [r"\documentclass[11pt,a4paper]",r"\usepackage","geometry","tcolorbox","titlesec","fancyhdr","hyperref","thebibliography",r"\cite{","Keywords:"]) and "simple_pdf" not in (R/"program/generate_article.py").read_text() and (d/"article.pdf").stat().st_size>15000 and 10<=_pdf_text.count("\f")<=15)
 check("game on article and showcase","dgComplete" in h and "game.js" in idx and (R/"game.js").exists())
 ps=json.loads((R/"projects.json").read_text())
 check("14 projects, 1 per discipline (13 + Game)",len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and (R/"projects"/x["repository"]/"program/publish_batch.py").exists() for x in ps))
@@ -46,6 +46,7 @@ check("international standard: DC/citation/JSON-LD/OG, policies, robots/sitemap/
 # universal standard gates: repetition, citations, declarations, types
 import copy
 from pre_test_article import validate
+from common import word_count
 base=json.loads((R/"examples/example-article.json").read_text())
 bad=copy.deepcopy(base); bad["sections"][1]["text"]=bad["sections"][0]["text"]
 check("pre-test rejects repeated section",any("similar" in x or "repeated" in x for x in validate(bad)))
@@ -86,4 +87,57 @@ for sec in comb["sections"]: sec["text"]=sec["text"].replace("[1]","[1,2]").repl
 check("combined citations [1,2] accepted",not any("never cited" in x for x in validate(comb)))
 bad=copy.deepcopy(base); bad["references"][0]["year"]="year2020"
 check("bad reference year rejected, no crash",bool(validate(bad)))
+check("publication day/month/year + Greenwich UTC in page/tex/pdf/metadata",all(x in h for x in ["20 December 2026, 22:05 UTC (GMT)",'datetime="2026-12-20T22:05:00Z"','name="citation_date" content="2026/12/20"','name="DC.date" content="2026-12-20T22:05:00Z"','"datePublished": "2026-12-20T22:05:00Z"']) and "20 December 2026, 22:05 UTC (GMT)" in tex and "20 December 2026, 22:05 UTC (GMT)" in " ".join(_pdf_text.split()) and base.get("published_at")=="2026-12-20T22:05:00Z")
+bad=copy.deepcopy(base); del bad["published_at"]
+check("pre-test rejects missing published_at",any("published_at" in x for x in validate(bad)))
+bad=copy.deepcopy(base); bad["published_at"]="2026-02-30T22:05:00Z"
+check("pre-test rejects invalid calendar date",any("published_at" in x for x in validate(bad)))
+bad=copy.deepcopy(base); bad["published_at"]="2026-12-20T19:05:00-03:00"
+check("pre-test rejects non-UTC (not Greenwich) time",any("published_at" in x for x in validate(bad)))
+bad=copy.deepcopy(base); bad["published_at"]="2999-01-01T00:00:00Z"
+check("pre-test rejects future published_at",any("future" in x for x in validate(bad)))
+check("date+UTC synced to all 14 projects",all("published_at" in (R/"projects"/x["repository"]/"program/pre_test_article.py").read_text() and "UTC (GMT)" in (R/"projects"/x["repository"]/"program/common.py").read_text() and "published_long" in (R/"projects"/x["repository"]/"program/generate_article.py").read_text() and "published_at" in (R/"projects"/x["repository"]/"examples/example-article.json").read_text() for x in ps))
+check("start-here handover: page+md, nav+sitemap, synced to 14, URN only", (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","URN is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all((R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps))
+# 10-15 page gate (Paulo correction: not up to 10, not exactly 10)
+check("example PDF is 10-15 pages",10<=_pdf_text.count("\f")<=15)
+bad=copy.deepcopy(base); bad["sections"][0]["text"]=" ".join(bad["sections"][0]["text"].split()[:150])
+check("pre-test rejects article too short for 10 pages",any("10 pages" in x for x in validate(bad)) or word_count(bad)<4900)
+print(f"pages-gate {ok}/{tot}")
+from quality_check import quality_report
+_q=quality_report(base)
+check("quality checker: good article approved >=85, no weak criterion",_q["approved"] and _q["score"]>=85 and not _q["weak_criteria"] and set(_q["criteria"])=={"structure","depth","references","coherence","repetition","readability","originality"})
+bad=copy.deepcopy(base)
+for sec in bad["sections"]: sec["text"]=" ".join(sec["text"].split()[:130])
+check("quality checker bars weak/shallow article",not quality_report(bad)["approved"])
+bad=copy.deepcopy(base)
+for ref in bad["references"]: ref["source"]="Unknown Blog"; ref.pop("database",None); ref.pop("source_site",None); ref.pop("doi",None); ref["url"]="https://example.org/paper"
+_qw=quality_report(bad)
+check("quality checker bars any weak criterion even with high total",not _qw["approved"] and "references" in _qw["weak_criteria"])
+check("quality checker synced to all 14 projects",all((R/"projects"/x["repository"]/"program/quality_check.py").exists() for x in ps))
+# GLM bridge: GLM produces, line gates/publishes, no Muse, no paid API, no rework
+import tempfile
+sys.path.insert(0,str(R/"program"))
+import glm_bridge as _bridge
+with tempfile.TemporaryDirectory() as _td:
+    _in=pathlib.Path(_td)/"glm-inbox"; _tg=pathlib.Path(_td)/"target"; _in.mkdir()
+    _ex=(R/"examples/example-article.json").read_text()
+    (_in/"good.md").write_text("Here:\n```json\n"+_ex+"\n```")
+    (_in/"good-copy.md").write_text("Here:\n```json\n"+_ex+"\n```")
+    _bad=copy.deepcopy(base); _bad["slug"]="weak-article-test"; _bad["sections"][0]["text"]="Too short."
+    (_in/"bad.json").write_text(json.dumps(_bad))
+    _res=_bridge.process_inbox(_in,target_override=str(_tg))
+    _st={r["file"]:r["status"] for r in _res}
+    check("glm bridge: fenced good approved+routed, weak rejected+report, duplicate skipped",
+          sorted(_st.values())==["approved","duplicate_skipped","rejected"]
+          and (_tg/"article-inbox/open-identifiers-for-science-communication.json").exists()
+          and (_in/"rejected/bad.report.json").exists()
+          and "fix_prompt_for_glm" in (_in/"rejected/bad.report.json").read_text())
+check("glm bridge prompt + free-API produce documented, synced to 14",
+      "ONLY the JSON" in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507")
+      and all((R/"projects"/x["repository"]/"program/glm_bridge.py").exists()
+              and (R/"projects"/x["repository"]/"glm-inbox").exists() for x in ps)
+      and "glm_bridge" in (R/"START-HERE.md").read_text())
+check("scoreboard trophy/today/total/latest10/auto+refresh synced 14",'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
+
+

@@ -13,7 +13,7 @@ itself, never the whole batch.
 Usage: python3 program/publish_batch.py [--test]  (--test writes to test/, mints nothing real)"""
 import json,sys,shutil,pathlib,subprocess
 sys.path.insert(0,str(pathlib.Path(__file__).parent))
-from common import R,CFG,norm
+from common import R,CFG,norm,published_iso,published_long
 from pre_test_article import validate,fingerprint,sim
 from verify_publication import verify
 from generate_article import generate
@@ -75,6 +75,7 @@ def main():
             rejected.append({"file":f.name,"reasons":errors}); continue
         entry={"slug":a["slug"],"title":a["title"],"discipline":a["discipline"],"bncc":a.get("bncc",""),
                "article_type":a.get("article_type",""),"author":a["author"],"orcid":a["orcid"],
+               "published_at":published_iso(a),"published_long":published_long(a),
                "abstract_fingerprint":fingerprint(a),**ids}
         approved.append({k:v for k,v in entry.items() if k!="abstract_fingerprint"})
         known.append(entry)  # anti-repetition also inside this batch

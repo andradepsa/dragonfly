@@ -26,14 +26,14 @@ check("no invented ISSN, URN only (no ARK/Handle)",
       cfg["issn"].startswith("PENDING") and
       set(cfg["identifiers"])=={"urn_namespace"})
 shared = ["program/pre_test_article.py","program/publish_batch.py","program/generate_article.py",
-          "program/generate_showcase.py","program/verify_publication.py","program/common.py",
+          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py",
           "article-standard.md","article-schema.json","theoretical-base-sources.json",
           "organograma.html","game.js","stats.js",".github/workflows/publish-articles.yml"]
 for p in projects:
     d = R/"projects"/p["repository"]
     check(f"{p['repository']}: complete + in sync with central",
           d.exists() and all(h(d/f) == h(R/f) for f in shared) and
-          all((d/f).exists() for f in ["index.html","sources.html","stats.html","policies.html",
+          all((d/f).exists() for f in ["index.html","scoreboard.html","sources.html","stats.html","policies.html",
               "robots.txt","sitemap.xml","feed.xml","oai.xml","articles.json",
               "identifier-registry.json","CENTRAL-SOURCE.md","README.md",
               "article-inbox/reservations.md","article-inbox/schedule.md"]))
@@ -67,6 +67,12 @@ check("statistics worker: all vectors, bots separated, discipline-scoped paper",
           "scroll_depth","unique_readers","bot_events","regions","cities","utm_campaigns",
           "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download"])
 idx = (R/"index.html").read_text(encoding="utf-8")
+sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
+check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, synced 14",
+      'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
+      all(x in sb for x in ["Scoreboard","Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
+      "scoreboard.html" in (R/"sitemap.xml").read_text() and
+      all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects))
 check("central home: original, sources/statistics/organograma as subpage links only",
       'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
       'href="organograma.html">Organization chart' in idx and

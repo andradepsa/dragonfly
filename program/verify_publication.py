@@ -3,7 +3,8 @@
 end to end (page + LaTeX + PDF) against article-standard.md, like the
 question pages verify the whole page after posting."""
 import re,pathlib,shutil,subprocess,html
-from common import CFG
+from common import CFG,published_iso,published_long,published_citation_date
+from quality_check import quality_report,MIN_SCORE as QUALITY_MIN
 def ref_text(r):
     if isinstance(r,dict):
         s=f"{r.get('authors','')} ({r.get('year','')}). {r.get('title','')}. {r.get('source','')}."
@@ -12,7 +13,10 @@ def ref_text(r):
         return s
     return str(r)
 def verify(a,ids,base):
-    e=[]; d=pathlib.Path(base)/"articles"/a["slug"]
+    e=[]
+    _q=quality_report(a)
+    if not _q["approved"]: e.append(f"content quality {_q['score']}/100 below minimum {QUALITY_MIN}")
+    d=pathlib.Path(base)/"articles"/a["slug"]
     for f in ("index.html","article.tex","article.pdf"):
         if not (d/f).exists(): e.append(f"missing {f}")
     if e: return e
@@ -28,12 +32,13 @@ def verify(a,ids,base):
         r=subprocess.run(["pdftotext",str(d/"article.pdf"),"-"],capture_output=True,text=True)
         pdf_text=r.stdout or ""
         npages=pdf_text.count("\f")
-        if npages>10: e.append(f"PDF over 10 pages: {npages}")
+        if not (10<=npages<=15): e.append(f"PDF must be 10-15 pages: {npages}")
         flat=" ".join(pdf_text.split())
         for label,needle in [("journal name",journal.upper()),("title",a["title"]),
             ("ORCID",CFG["author_orcid"]),("abstract heading","Abstract"),
             ("keywords","Keywords:"),("declarations","Declarations"),
-            ("references","References"),("license","CC BY 4.0"),("URN",ids["urn"])]:
+            ("references","References"),("license","CC BY 4.0"),("URN",ids["urn"]),
+            ("publication day/month/year + Greenwich time",published_long(a))]:
             if needle not in flat: e.append(f"PDF missing {label}")
         for sec in a["sections"]:
             if sec["title"] not in flat: e.append(f"PDF missing section: {sec['title']}")
@@ -45,7 +50,14 @@ def verify(a,ids,base):
         ("declarations","Data Availability"),("references heading","References"),
         ("statistics box","dg-stats"),("statistics script","stats.js"),
         ("counted PDF download","/download?slug="+a["slug"]),("counted LaTeX download","file=tex"),
-        ("copy citation","dgCopyCitation"),("share","dgShare")]:
+        ("copy citation","dgCopyCitation"),("share","dgShare"),
+        ("visible publication date+UTC",published_long(a)),
+        ("time datetime UTC",f'datetime="{published_iso(a)}"'),
+        ("citation_date",f'name="citation_date" content="{published_citation_date(a)}"'),
+        ("citation_publication_date","citation_publication_date"),
+        ("DC.date",f'name="DC.date" content="{published_iso(a)}"'),
+        ("article:published_time",f'article:published_time" content="{published_iso(a)}"'),
+        ("JSON-LD datePublished",f'"datePublished": "{published_iso(a)}"')]:
         if needle not in h: e.append(f"page missing {label}")
     for s in a["sections"]:
         if html.escape(s["title"]) not in h or html.escape(s["text"][:60]) not in h: e.append(f"page missing section: {s['title']}")
@@ -58,7 +70,9 @@ def verify(a,ids,base):
         ("abstract box","Abstract"),("keywords","Keywords:"),("declarations","Declarations"),
         ("references","References"),("bibliography","thebibliography"),("citations",r"\cite{"),
         ("geometry","geometry"),("hyperref metadata","pdftitle"),("masthead/header","fancyhead"),
-        ("section styling","titleformat"),("license","CC BY 4.0")]:
+        ("section styling","titleformat"),("license","CC BY 4.0"),
+        ("publication date+UTC in LaTeX",published_long(a)),
+        ("publication ISO UTC in LaTeX",published_iso(a))]:
         if needle not in tex: e.append(f"LaTeX missing {label}")
     if a["author"] in tex: e.append("author name must not appear in the LaTeX paper (journal name + ORCID only)")
     if '<html lang="en">' not in h: e.append("page lang is not en")

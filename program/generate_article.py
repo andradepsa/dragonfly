@@ -12,7 +12,7 @@ only the ORCID identifies the author in the paper.
 """
 import html,pathlib,json,os,re,shutil,subprocess,urllib.parse
 from verify_publication import ref_text
-from common import R,CFG
+from common import R,CFG,published_iso,published_long,published_citation_date
 def esc(s): return html.escape(str(s))
 def tex_esc(s):
     s=str(s)
@@ -103,10 +103,11 @@ def build_tex(a,ids):
                 tex_esc(t["caption"]),tex_esc(t["source"]),"l"*ncol,rows)+"\n"
     for eq in a.get("equations",[]):
         floats+=r"\begin{equation}%s\end{equation}"%eq+"\n"
-    cite=f"{a['title']}. {journal}."
+    cite=f"{a['title']}. {journal}. Published {published_long(a)}."
     tex=r"""% Dragonfly article - professional LaTeX, compiled to article.pdf.
 % Journal: __JOURNAL__ (no author name in the paper; ORCID only).
 % URN: __URN__
+% Published: __PUBLISHED_LONG__ (__PUBLISHED_ISO__)
 % ORCID: __ORCID_URL__
 \documentclass[11pt,a4paper]{article}
 \usepackage[utf8]{inputenc}
@@ -168,6 +169,8 @@ def build_tex(a,ids):
 {\LARGE\bfseries\color{dgnavy}__TITLE__\par}
 \vspace{12pt}
 {\small ORCID: \href{__ORCID_URL__}{__ORCID_URL__}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: __PUBLISHED_LONG__\par}
 __META_LINE__
 \end{center}
 \vspace{8pt}
@@ -184,6 +187,7 @@ __ABSTRACT__
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
 URN: \texttt{__URN__}\\[3pt]
+\textbf{Published:} __PUBLISHED_LONG__\\[3pt]
 \textbf{How to cite:} __CITE__ \texttt{__URN__}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
 \end{tcolorbox}
@@ -212,6 +216,7 @@ __REFERENCES__
       "__KEYWORDS__":tex_esc(", ".join(a["keywords"])),
       "__ABSTRACT__":tex_body(a["abstract"]),
       "__META_LINE__":(r"\vspace{3pt}{\small\color{dggray}%s\par}"%tex_esc(" · ".join(meta))) if meta else "",
+      "__PUBLISHED_LONG__":tex_esc(published_long(a)),"__PUBLISHED_ISO__":published_iso(a),
       "__URN__":tex_esc(ids["urn"]),
       "__CITE__":tex_esc(cite),"__SECTIONS__":secs,"__FLOATS__":floats,
       "__DECLARATIONS__":decl_tex,"__REFERENCES__":"\n".join(refs)}
@@ -223,7 +228,7 @@ def generate(a,ids,base=R):
     refs="".join(f"<li>{esc(ref_text(r))}</li>" for r in a["references"])
     decl=a.get("declarations",{})
     decl_html="<h2>Declarations</h2><ul>"+"".join(f"<li><strong>{esc(k.replace(chr(95),chr(32)).title())}:</strong> {esc(v)}</li>" for k,v in decl.items())+"</ul>"
-    ld=json.dumps({"@context":"https://schema.org","@type":"ScholarlyArticle","headline":a["title"],"author":{"@type":"Person","name":a["author"],"identifier":CFG["author_orcid_url"]},"abstract":a["abstract"],"keywords":a["keywords"],"license":CFG.get("license_url","https://creativecommons.org/licenses/by/4.0/"),"isAccessibleForFree":True,"identifier":[ids["urn"]]}).replace("</","<\\/")
+    ld=json.dumps({"@context":"https://schema.org","@type":"ScholarlyArticle","headline":a["title"],"author":{"@type":"Person","name":a["author"],"identifier":CFG["author_orcid_url"]},"abstract":a["abstract"],"keywords":a["keywords"],"license":CFG.get("license_url","https://creativecommons.org/licenses/by/4.0/"),"isAccessibleForFree":True,"datePublished":published_iso(a),"identifier":[ids["urn"]]}).replace("</","<\\/")
     stats_base="https://d-fly.pages.dev"
     def dl(file):
         q=urllib.parse.urlencode({"slug":a["slug"],"discipline":a["discipline"],"file":file,
@@ -231,18 +236,21 @@ def generate(a,ids,base=R):
         return f"{stats_base}/download?{q}"
     dl_pdf=dl("pdf"); dl_tex=dl("tex")
     js=lambda v: html.escape(json.dumps(v,ensure_ascii=False),quote=True)
-    cite_text=f"{a['title']}. Dragonfly Journal of {a['discipline']}. {ids['urn']}"
+    cite_text=f"{a['title']}. Dragonfly Journal of {a['discipline']}. Published {published_long(a)}. {ids['urn']}"
     page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(a['title'])} | Dragonfly {esc(a['discipline'])}</title><meta name="description" content="{esc(a['abstract'][:170])}">
 <link rel="canonical" href="{CFG['site_base']}/articles/{a['slug']}/">
 <script type="application/ld+json">{ld}</script>
 <meta name="citation_journal_title" content="Dragonfly {esc(a['discipline'])}"><meta name="citation_language" content="en"><meta name="citation_pdf_url" content="{CFG['site_base']}/articles/{a['slug']}/article.pdf">
 <meta name="citation_title" content="{esc(a['title'])}"><meta name="citation_author" content="{esc(a['author'])}"><meta name="citation_author_orcid" content="{CFG['author_orcid_url']}">
+<meta name="citation_date" content="{published_citation_date(a)}"><meta name="citation_publication_date" content="{published_citation_date(a)}"><meta name="citation_online_date" content="{published_citation_date(a)}">
+<meta name="DC.date" content="{published_iso(a)}"><meta property="article:published_time" content="{published_iso(a)}">
 <meta name="theme-color" content="#0b0e17">
 <style>:root{{--bg:#0b0e17;--card:#121827;--text:#eaeef5;--muted:#8b99b5;--gold:#f5a623;--gold-d:#c47b10;--gold-hi:#ffc857;--border:rgba(255,255,255,.07);--shadow:0 8px 24px rgba(0,0,0,.45)}}*{{box-sizing:border-box}}body{{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);max-width:820px;margin:auto;padding:24px;line-height:1.6}}h1{{color:var(--gold)}}h2{{color:var(--gold-hi)}}a{{color:var(--gold)}}a:hover{{color:var(--gold-hi)}}section,footer{{background:var(--card);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);padding:16px 20px;margin:16px 0}}footer{{color:var(--muted)}}.ids{{background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow);padding:12px;border-radius:12px;font-family:monospace;font-size:.9em;word-break:break-all}}</style></head>
 <body><nav><a href="../../">Dragonfly</a> · Dragonfly {esc(a['discipline'])} · {esc(a.get("article_type",""))} · BNCC {esc(a.get("bncc",""))}</nav>
 <h1>{esc(a['title'])}</h1><p><strong>{esc(a['author'])}</strong> · ORCID <a href="{CFG['author_orcid_url']}">{CFG['author_orcid']}</a></p>
-<div class="ids">URN: {esc(ids['urn'])}<br>ORCID: <a href="{CFG['author_orcid_url']}">{CFG['author_orcid_url']}</a></div>
+<p>Published: <time datetime="{published_iso(a)}">{published_long(a)}</time></p>
+<div class="ids">URN: {esc(ids['urn'])}<br>Published: {published_long(a)}<br>ORCID: <a href="{CFG['author_orcid_url']}">{CFG['author_orcid_url']}</a></div>
 <h2>Abstract</h2><p>{esc(a['abstract'])}</p><p><strong>Keywords:</strong> {esc(', '.join(a['keywords']))}</p>
 {sections}{decl_html}<h2>References</h2><ol>{refs}</ol>
 <div id="dg-stats" class="ids" data-slug="{a['slug']}" data-discipline="{esc(a['discipline'])}" aria-live="polite">📊 Paper statistics loading…</div>
