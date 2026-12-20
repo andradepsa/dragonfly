@@ -135,7 +135,7 @@ async function summary(env, slug, days, discipline) {
   }
   return { slug: slug || null, discipline: discipline || null, days, totals, papers, daily, ...dims };
 }
-async function handleStats(request, env) {
+async function serveStats(request, env) {
   if (request.method === "OPTIONS") return new Response(null, { headers: cors() });
   if (!env.DB) return json({ error: "statistics database not bound yet (bind D1 as DB in Pages settings)" }, 503);
   if (request.method === "POST") {
@@ -157,7 +157,7 @@ async function handleStats(request, env) {
   }
   return json({ error: "method not allowed" }, 405);
 }
-async function handleDownload(request, env) {
+async function serveDownload(request, env) {
   const url = new URL(request.url);
   const slug = url.searchParams.get("slug") || "";
   const file = url.searchParams.get("file") === "tex" ? "tex" : "pdf";
@@ -182,8 +182,8 @@ async function handleDownload(request, env) {
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
-    if (pathname === "/api/stats") return handleStats(request, env);
-    if (pathname === "/download") return handleDownload(request, env);
+    if (pathname === "/api/stats") return serveStats(request, env);
+    if (pathname === "/download") return serveDownload(request, env);
     return env.ASSETS.fetch(request);
   },
 };

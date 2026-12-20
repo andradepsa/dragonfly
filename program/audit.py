@@ -22,10 +22,9 @@ check("14 projects, one per discipline", len(projects) == 14 and
 check("expansion ready (projects_per_discipline, own code per volume)",
       "projects_per_discipline" in cfg and len({p["code"] for p in projects}) == 14)
 check("ORCID correct everywhere in config", cfg["author_orcid"] == "0009-0007-6299-2008")
-check("no invented ISSN/NAAN/Handle (pending declared)",
+check("no invented ISSN, URN only (no ARK/Handle)",
       cfg["issn"].startswith("PENDING") and
-      cfg["identifiers"]["ark_naan"].startswith("PENDING") and
-      cfg["identifiers"]["handle_prefix"].startswith("PENDING"))
+      set(cfg["identifiers"])=={"urn_namespace"})
 shared = ["program/pre_test_article.py","program/publish_batch.py","program/generate_article.py",
           "program/generate_showcase.py","program/verify_publication.py","program/common.py",
           "article-standard.md","article-schema.json","theoretical-base-sources.json",

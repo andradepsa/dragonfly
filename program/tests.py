@@ -15,7 +15,7 @@ d=R/"test/articles/open-identifiers-for-science-communication"
 check("showcase page + tex + pdf generated",all((d/f).exists() for f in ["index.html","article.tex","article.pdf"]))
 check("pdf starts with %PDF",(d/"article.pdf").read_bytes()[:4]==b"%PDF")
 h=(d/"index.html").read_text()
-check("3 identifiers on the page",all(x in h for x in ["ARK:","Handle:","URN: urn:m10:article:000001"]))
+check("URN only on the page, no ARK/Handle","URN: urn:m10:article:000001" in h and "ARK" not in h and "Handle" not in h)
 check("article page in English",'<html lang="en">' in h and "Abstract" in h and "References" in h and "Finish reading" in h)
 reg=json.loads((R/"identifier-registry.json").read_text())
 check("test minted nothing real",reg["next"]==1 and not reg["articles"])
