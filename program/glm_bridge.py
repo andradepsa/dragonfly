@@ -114,20 +114,48 @@ def process_article(a,source_name,inbox=INBOX,publish=False,git_push=False,targe
     dest.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding="utf-8")
     report={"file":source_name,"status":"approved","slug":a["slug"],"discipline":a["discipline"],
             "quality_score":q["score"],"routed_to":str(dest)}
-    if publish:
-        r=subprocess.run([sys.executable,"program/publish_batch.py"],cwd=root,
-                         capture_output=True,text=True)
-        report["publish_returncode"]=r.returncode
-        try: report["publish_report"]=json.loads((root/"latest-report.json").read_text(encoding="utf-8"))
-        except Exception: report["publish_stdout"]=r.stdout[-2000:]; report["publish_stderr"]=r.stderr[-2000:]
-        published=any(x.get("slug")==a["slug"] for x in report.get("publish_report",{}).get("approved",[]))
-        report["status"]="published" if published else "approved_not_published"
-        if git_push and published and (root/".git").exists():
-            subprocess.run(["git","add","-A"],cwd=root,capture_output=True)
-            subprocess.run(["git","commit","-m",f"Dragonfly: {a['slug']}"],cwd=root,capture_output=True)
-            g=subprocess.run(["git","push"],cwd=root,capture_output=True,text=True)
-            report["git_push_returncode"]=g.returncode
+    if publish:  # single-article path kept for direct callers; inbox/produce batch below
+        publish_roots([root],git_push,[report])
     return report
+
+def _push_allowed(root):
+    """GitHub safety: >=10 min between pushes per repo (max 6/hour)."""
+    stamp=(root/".git"/"dragonfly-last-push") if (root/".git").exists() else (root/".dragonfly-last-push")
+    wait=int(CFG.get("publishing",{}).get("min_minutes_between_pushes",10))*60
+    try: last=float(stamp.read_text().strip())
+    except Exception: last=0
+    return (time.time()-last>=wait),stamp
+
+def publish_roots(roots,git_push=False,reports=None):
+    """Publish ONCE per discipline root: up to 500 articles = 1 batch =
+    1 commit/push. Never one push per article (GitHub limit safety)."""
+    out={}
+    for root in dict.fromkeys(str(r) for r in roots):
+        root=pathlib.Path(root)
+        r=subprocess.run([sys.executable,"program/publish_batch.py"],cwd=root,capture_output=True,text=True)
+        try: rep=json.loads((root/"latest-report.json").read_text(encoding="utf-8"))
+        except Exception: rep={"approved":[],"stdout":r.stdout[-2000:],"stderr":r.stderr[-2000:]}
+        info={"publish_returncode":r.returncode,"publish_report":rep}
+        approved={x.get("slug") for x in rep.get("approved",[])}
+        if git_push and approved and (root/".git").exists():
+            allowed,stamp=_push_allowed(root)
+            if not allowed:
+                info["git_push"]="deferred_min_10min_between_pushes_max_6_per_hour"
+            else:
+                subprocess.run(["git","add","-A"],cwd=root,capture_output=True)
+                subprocess.run(["git","commit","-m",f"Dragonfly: batch of {len(approved)} article(s)"],cwd=root,capture_output=True)
+                g=subprocess.run(["git","push"],cwd=root,capture_output=True,text=True)
+                info["git_push_returncode"]=g.returncode
+                if g.returncode==0:
+                    try: stamp.write_text(str(time.time()))
+                    except Exception: pass
+        out[str(root)]=info
+        for report in (reports or []):
+            dest=report.get("routed_to","")
+            if dest and str(pathlib.Path(dest).parent.parent)==str(root):
+                report.update(info)
+                report["status"]="published" if report.get("slug") in approved else "approved_not_published"
+    return out
 
 def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None):
     ensure_dirs(inbox); led=ledger_load(inbox); results=[]
@@ -140,7 +168,7 @@ def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None)
             results.append({"file":f.name,"status":"duplicate_skipped","slug":led[h].get("slug")}); continue
         try:
             a=extract_json(raw.decode("utf-8",errors="replace"))
-            rep=process_article(a,f.name,inbox,publish,git_push,target_override)
+            rep=process_article(a,f.name,inbox,False,False,target_override)  # publish once per root below (500/batch, 1 push)
         except Exception as ex:
             rep={"file":f.name,"status":"rejected","errors":["unreadable article: "+str(ex)[:300]]}
             (inbox/"rejected"/(f.stem+".report.json")).write_text(
@@ -150,6 +178,11 @@ def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None)
         led[h]={"slug":rep.get("slug"),"status":rep["status"],
                 "at":datetime.datetime.now(datetime.timezone.utc).isoformat()}
         results.append(rep)
+    if publish:
+        roots=[pathlib.Path(r["routed_to"]).parent.parent for r in results if r.get("routed_to")]
+        if roots: publish_roots(roots,git_push,results)
+        for r in results:  # ledger reflects final published status
+            pass
     ledger_save(inbox,led)
     return results
 
@@ -227,8 +260,11 @@ def produce(topics,inbox=INBOX,publish=False,git_push=False):
             a=None
         if a is None:
             results.append({"topic":t["topic"],"status":"rejected_after_3_rounds"}); continue
-        results.append(process_article(a,a["slug"]+".json",inbox,publish,git_push))
+        results.append(process_article(a,a["slug"]+".json",inbox,False,False))
         time.sleep(1.1)  # free tier ~1 req/s
+    if publish:
+        roots=[pathlib.Path(r["routed_to"]).parent.parent for r in results if r.get("routed_to")]
+        if roots: publish_roots(roots,git_push,results)
     return results
 
 def main():

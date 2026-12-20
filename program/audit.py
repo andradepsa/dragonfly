@@ -26,7 +26,7 @@ check("no invented ISSN, URN only (no ARK/Handle)",
       cfg["issn"].startswith("PENDING") and
       set(cfg["identifiers"])=={"urn_namespace"})
 shared = ["program/pre_test_article.py","program/publish_batch.py","program/generate_article.py",
-          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py",
+          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py","program/glm_bridge.py","article-inbox/schedule.md",
           "article-standard.md","article-schema.json","theoretical-base-sources.json",
           "organograma.html","game.js","stats.js",".github/workflows/publish-articles.yml"]
 for p in projects:
@@ -50,8 +50,8 @@ check("anti-repetition: registry + same batch, slug/title/abstract similarity",
       "similarity_errors" in pub and "known.append(entry)" in pub and ">=0.5" in pub)
 check("rejected paper leaves nothing published; malformed JSON rejects only itself",
       "shutil.rmtree(out_dir)" in pub and "invalid JSON" in pub)
-check("max 5 per batch, extras deferred not lost",
-      "MAX_PER_BATCH=5" in pub and "deferred" in pub)
+check("max 500 per batch GitHub-safe (1 push/batch, 10min spacing, extras deferred)",
+      cfg.get("publishing",{}).get("max_per_batch")==500 and "MAX_PER_BATCH" in pub and "deferred" in pub and "publish_roots" in (R/"program/glm_bridge.py").read_text() and "_push_allowed" in (R/"program/glm_bridge.py").read_text())
 for label, root in [("central", R)] + [(p["repository"], R/"projects"/p["repository"]) for p in projects]:
     reg = json.loads((root/"identifier-registry.json").read_text(encoding="utf-8"))
     arts = json.loads((root/"articles.json").read_text(encoding="utf-8"))
