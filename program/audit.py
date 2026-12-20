@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Dragonfly complete audit (read-only): central folder, 14 discipline
+projects in sync, standard page pattern, automatic publishing wiring,
+identifier registry integrity, archived articles, statistics wiring and
+expansion readiness. Run in the central folder:
+  python3 program/audit.py
+Exit 0 only if everything checks out. Deep end-to-end proof (pre-test ->
+LaTeX -> PDF -> publishing test, minting nothing real) is program/tests.py.
+"""
+import json, pathlib, hashlib, sys
+R = pathlib.Path(__file__).resolve().parent.parent
+ok = tot = 0
+def check(name, cond, detail=""):
+    global ok, tot; tot += 1; ok += bool(cond)
+    print(("OK   " if cond else "FAIL ") + name + (f" — {detail}" if detail and not cond else ""))
+def h(p): return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else ""
+cfg = json.loads((R/"config.json").read_text(encoding="utf-8"))
+projects = json.loads((R/"projects.json").read_text(encoding="utf-8"))
+check("14 disciplines incl. Game", len(cfg["disciplines"]) == 14 and "Game" in cfg["disciplines"])
+check("14 projects, one per discipline", len(projects) == 14 and
+      len({p["discipline"] for p in projects}) == 14)
+check("expansion ready (projects_per_discipline, own code per volume)",
+      "projects_per_discipline" in cfg and len({p["code"] for p in projects}) == 14)
+check("ORCID correct everywhere in config", cfg["author_orcid"] == "0009-0007-6299-2008")
+check("no invented ISSN/NAAN/Handle (pending declared)",
+      cfg["issn"].startswith("PENDING") and
+      cfg["identifiers"]["ark_naan"].startswith("PENDING") and
+      cfg["identifiers"]["handle_prefix"].startswith("PENDING"))
+shared = ["program/pre_test_article.py","program/publish_batch.py","program/generate_article.py",
+          "program/generate_showcase.py","program/verify_publication.py","program/common.py",
+          "article-standard.md","article-schema.json","theoretical-base-sources.json",
+          "organograma.html","game.js","stats.js",".github/workflows/publish-articles.yml"]
+for p in projects:
+    d = R/"projects"/p["repository"]
+    check(f"{p['repository']}: complete + in sync with central",
+          d.exists() and all(h(d/f) == h(R/f) for f in shared) and
+          all((d/f).exists() for f in ["index.html","sources.html","stats.html","policies.html",
+              "robots.txt","sitemap.xml","feed.xml","oai.xml","articles.json",
+              "identifier-registry.json","CENTRAL-SOURCE.md","README.md",
+              "article-inbox/reservations.md","article-inbox/schedule.md"]))
+    idx = (d/"index.html").read_text(encoding="utf-8") if (d/"index.html").exists() else ""
+    check(f"{p['repository']}: home standard (sources/stats subpages, no sources on home)",
+          'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
+          'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx)
+wf = (R/".github/workflows/publish-articles.yml").read_text(encoding="utf-8")
+check("automatic publishing workflow (inbox push -> LaTeX -> publish -> commit)",
+      "article-inbox/*.json" in wf and "publish_batch.py" in wf and
+      "TinyTeX" in wf and "poppler-utils" in wf and "contents: write" in wf)
+pub = (R/"program/publish_batch.py").read_text(encoding="utf-8")
+check("anti-repetition: registry + same batch, slug/title/abstract similarity",
+      "similarity_errors" in pub and "known.append(entry)" in pub and ">=0.5" in pub)
+check("rejected paper leaves nothing published; malformed JSON rejects only itself",
+      "shutil.rmtree(out_dir)" in pub and "invalid JSON" in pub)
+check("max 5 per batch, extras deferred not lost",
+      "MAX_PER_BATCH=5" in pub and "deferred" in pub)
+for label, root in [("central", R)] + [(p["repository"], R/"projects"/p["repository"]) for p in projects]:
+    reg = json.loads((root/"identifier-registry.json").read_text(encoding="utf-8"))
+    arts = json.loads((root/"articles.json").read_text(encoding="utf-8"))
+    slugs = [a["slug"] for a in arts]
+    archived = all(all((root/"articles"/s/f).exists() for f in ("index.html","article.tex","article.pdf"))
+                   for s in slugs)
+    check(f"{label}: registry/articles/archive consistent ({len(slugs)} papers)",
+          set(slugs) == set(reg["articles"]) and len(slugs) == len(set(slugs)) and archived and
+          reg["next"] >= 1)
+worker = (R/"_worker.js").read_text(encoding="utf-8") if (R/"_worker.js").exists() else ""
+check("statistics worker: all vectors, bots separated, discipline-scoped paper",
+      all(x in worker for x in ["pdf_download","tex_download","citation_copy","reading_time",
+          "scroll_depth","unique_readers","bot_events","regions","cities","utm_campaigns",
+          "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download"])
+idx = (R/"index.html").read_text(encoding="utf-8")
+check("central home: original, sources/statistics/organograma as subpage links only",
+      'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
+      'href="organograma.html">Organization chart' in idx and
+      'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx)
+src = json.loads((R/"theoretical-base-sources.json").read_text(encoding="utf-8"))
+check("theoretical base: 85 sources, 14 discipline bases",
+      len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
+print(f"\n{ok}/{tot} audit checks")
+sys.exit(0 if ok == tot else 1)

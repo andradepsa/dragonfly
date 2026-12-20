@@ -1,0 +1,189 @@
+// Dragonfly statistics worker (Cloudflare Pages, free plan).
+// Routes (see _routes.json): /api/stats and /download only; every other
+// request stays a free unlimited static asset.
+// Storage: D1 database bound as DB (one-time dashboard binding; tables are
+// created automatically here). No cookies, no raw IP stored: the visitor
+// id is a daily-rotating hash of IP + user agent, so unique readers are
+// counted without tracking anyone across days.
+const EVENTS = new Set(["view", "pdf_download", "tex_download", "citation_copy",
+  "share", "reading_complete", "reading_time", "scroll_depth"]);
+const SLUG = /^[a-z0-9][a-z0-9-]{2,120}$/;
+const DISCIPLINES = new Set(["Mathematics","Portuguese","English","Chemistry","Physics",
+  "History","Geography","Biology","Philosophy","Sociology","Literature",
+  "General Knowledge","Computer Science","Game"]);
+const BOT = /bot|crawl|spider|slurp|headless|lighthouse|pingdom|uptime|preview|facebookexternalhit|whatsapp|telegram/i;
+
+function cors() {
+  return {
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET,POST,OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+  };
+}
+function json(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...cors() },
+  });
+}
+async function hash(text) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 24);
+}
+function clean(v, max = 80) {
+  return String(v ?? "").replace(/[\u0000-\u001f<>]/g, "").slice(0, max);
+}
+function device(ua) {
+  if (/ipad|tablet/i.test(ua)) return "Tablet";
+  if (/mobi|android|iphone/i.test(ua)) return "Mobile";
+  return "Desktop";
+}
+function browser(ua) {
+  if (/edg\//i.test(ua)) return "Edge";
+  if (/opr\/|opera/i.test(ua)) return "Opera";
+  if (/firefox/i.test(ua)) return "Firefox";
+  if (/chrome|crios/i.test(ua)) return "Chrome";
+  if (/safari/i.test(ua)) return "Safari";
+  return "Other";
+}
+function os(ua) {
+  if (/windows/i.test(ua)) return "Windows";
+  if (/android/i.test(ua)) return "Android";
+  if (/iphone|ipad|ios/i.test(ua)) return "iOS";
+  if (/mac os|macintosh/i.test(ua)) return "macOS";
+  if (/linux/i.test(ua)) return "Linux";
+  return "Other";
+}
+async function ensureSchema(db) {
+  await db.prepare(`CREATE TABLE IF NOT EXISTS dg_events (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER NOT NULL, day TEXT NOT NULL,
+    slug TEXT NOT NULL, discipline TEXT NOT NULL DEFAULT '', event TEXT NOT NULL,
+    visitor TEXT NOT NULL DEFAULT '', session TEXT NOT NULL DEFAULT '',
+    is_bot INTEGER NOT NULL DEFAULT 0, referrer_host TEXT NOT NULL DEFAULT '',
+    utm_source TEXT NOT NULL DEFAULT '', utm_medium TEXT NOT NULL DEFAULT '',
+    utm_campaign TEXT NOT NULL DEFAULT '', country TEXT NOT NULL DEFAULT '',
+    region TEXT NOT NULL DEFAULT '', city TEXT NOT NULL DEFAULT '',
+    device TEXT NOT NULL DEFAULT '', browser TEXT NOT NULL DEFAULT '',
+    os TEXT NOT NULL DEFAULT '', language TEXT NOT NULL DEFAULT '',
+    value REAL NOT NULL DEFAULT 0)`).run();
+  await db.prepare("CREATE INDEX IF NOT EXISTS dg_events_slug_day ON dg_events(slug, day)").run();
+  await db.prepare("CREATE INDEX IF NOT EXISTS dg_events_day ON dg_events(day)").run();
+}
+async function record(request, env, data) {
+  if (!env.DB) return false;
+  const ua = request.headers.get("user-agent") || "";
+  const day = new Date().toISOString().slice(0, 10);
+  const ip = request.headers.get("cf-connecting-ip") || "";
+  const visitor = await hash(`${day}|${env.STATS_SALT || "dragonfly"}|${ip}|${ua}`);
+  const cf = request.cf || {};
+  await ensureSchema(env.DB);
+  await env.DB.prepare(`INSERT INTO dg_events
+    (ts,day,slug,discipline,event,visitor,session,is_bot,referrer_host,
+     utm_source,utm_medium,utm_campaign,country,region,city,device,browser,os,language,value)
+    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`)
+    .bind(Date.now(), day, data.slug, clean(data.discipline, 40), data.event, visitor,
+      clean(data.session, 40), BOT.test(ua) ? 1 : 0, clean(data.referrer_host, 120),
+      clean(data.utm_source, 60), clean(data.utm_medium, 60), clean(data.utm_campaign, 80),
+      clean(cf.country, 8), clean(cf.region, 60), clean(cf.city, 60),
+      device(ua), browser(ua), os(ua),
+      clean((request.headers.get("accept-language") || "").split(",")[0], 20),
+      Number.isFinite(+data.value)
+        ? Math.max(0, Math.min(+data.value, data.event === "scroll_depth" ? 100 : 86400)) : 0)
+    .run();
+  return true;
+}
+const AGG = `
+  COALESCE(SUM(event='view' AND is_bot=0),0) AS views,
+  COUNT(DISTINCT CASE WHEN event='view' AND is_bot=0 THEN visitor END) AS unique_readers,
+  COALESCE(SUM(event='pdf_download' AND is_bot=0),0) AS pdf_downloads,
+  COALESCE(SUM(event='tex_download' AND is_bot=0),0) AS tex_downloads,
+  COALESCE(SUM(event='citation_copy' AND is_bot=0),0) AS citation_copies,
+  COALESCE(SUM(event='share' AND is_bot=0),0) AS shares,
+  COALESCE(SUM(event='reading_complete' AND is_bot=0),0) AS reading_completions,
+  ROUND(AVG(CASE WHEN event='reading_time' AND is_bot=0 THEN value END),1) AS avg_reading_seconds,
+  ROUND(AVG(CASE WHEN event='scroll_depth' AND is_bot=0 THEN value END),1) AS avg_scroll_percent,
+  COALESCE(SUM(is_bot),0) AS bot_events,
+  COALESCE(SUM(is_bot=0),0) AS total_events, MAX(ts) AS last_event_at`;
+async function summary(env, slug, days, discipline) {
+  await ensureSchema(env.DB);
+  const since = days > 0 ? new Date(Date.now() - days * 864e5).toISOString().slice(0, 10) : "0000-00-00";
+  let where = "day>=?"; const args = [since];
+  if (slug) { where += " AND slug=?"; args.push(slug); }
+  if (discipline) { where += " AND discipline=?"; args.push(discipline); }
+  const q = (sql) => env.DB.prepare(sql).bind(...args);
+  const totals = await q(`SELECT ${AGG} FROM dg_events WHERE ${where}`).first();
+  const papers = slug ? [] : (await q(
+    `SELECT slug, discipline, ${AGG} FROM dg_events WHERE ${where}
+     GROUP BY slug, discipline ORDER BY views DESC, pdf_downloads DESC`).all()).results;
+  const daily = (await q(
+    `SELECT day, COALESCE(SUM(event='view' AND is_bot=0),0) views,
+     COALESCE(SUM(event='pdf_download' AND is_bot=0),0) pdf_downloads,
+     COALESCE(SUM(event='tex_download' AND is_bot=0),0) tex_downloads,
+     COUNT(DISTINCT CASE WHEN event='view' AND is_bot=0 THEN visitor END) unique_readers
+     FROM dg_events WHERE ${where} GROUP BY day ORDER BY day`).all()).results;
+  const dims = {};
+  for (const [key, col] of [["referrers", "referrer_host"], ["countries", "country"],
+      ["regions", "region"], ["cities", "city"],
+      ["devices", "device"], ["browsers", "browser"], ["operating_systems", "os"],
+      ["languages", "language"], ["utm_sources", "utm_source"],
+      ["utm_mediums", "utm_medium"], ["utm_campaigns", "utm_campaign"],
+      ["disciplines", "discipline"]]) {
+    dims[key] = (await q(
+      `SELECT ${col} AS name, COALESCE(SUM(event='view' AND is_bot=0),0) views,
+       COALESCE(SUM(is_bot=0),0) events FROM dg_events
+       WHERE ${where} AND ${col}<>'' GROUP BY ${col} ORDER BY views DESC LIMIT 15`).all()).results;
+  }
+  return { slug: slug || null, discipline: discipline || null, days, totals, papers, daily, ...dims };
+}
+async function handleStats(request, env) {
+  if (request.method === "OPTIONS") return new Response(null, { headers: cors() });
+  if (!env.DB) return json({ error: "statistics database not bound yet (bind D1 as DB in Pages settings)" }, 503);
+  if (request.method === "POST") {
+    let data;
+    try { data = await request.json(); } catch { return json({ error: "invalid JSON" }, 400); }
+    if (!SLUG.test(data.slug || "") || !EVENTS.has(data.event)) return json({ error: "invalid slug or event" }, 400);
+    if (data.discipline && !DISCIPLINES.has(data.discipline)) return json({ error: "invalid discipline" }, 400);
+    await record(request, env, data);
+    return json({ ok: true });
+  }
+  if (request.method === "GET") {
+    const url = new URL(request.url);
+    const slug = url.searchParams.get("slug") || "";
+    if (slug && !SLUG.test(slug)) return json({ error: "invalid slug" }, 400);
+    const days = Math.min(3650, Math.max(0, parseInt(url.searchParams.get("days") || "0", 10) || 0));
+    const discipline = url.searchParams.get("discipline") || "";
+    if (discipline && !DISCIPLINES.has(discipline)) return json({ error: "invalid discipline" }, 400);
+    return json(await summary(env, slug, days, discipline));
+  }
+  return json({ error: "method not allowed" }, 405);
+}
+async function handleDownload(request, env) {
+  const url = new URL(request.url);
+  const slug = url.searchParams.get("slug") || "";
+  const file = url.searchParams.get("file") === "tex" ? "tex" : "pdf";
+  const to = url.searchParams.get("to") || "";
+  let target;
+  try { target = new URL(to); } catch { return json({ error: "invalid download target" }, 400); }
+  const allowedHost = ["d-fly.pages.dev", "andradepsa.github.io"].includes(target.hostname);
+  const allowedPath = target.pathname.endsWith(`/articles/${slug}/article.${file}`);
+  const discipline = url.searchParams.get("discipline") || "";
+  if (!SLUG.test(slug) || !allowedHost || !allowedPath || (discipline && !DISCIPLINES.has(discipline)))
+    return json({ error: "invalid download" }, 400);
+  // Count first, but never break the download if statistics are not bound yet.
+  try {
+    await record(request, env, {
+      slug, discipline,
+      event: file === "pdf" ? "pdf_download" : "tex_download",
+      referrer_host: (() => { try { return new URL(request.headers.get("referer") || "").hostname; } catch { return ""; } })(),
+    });
+  } catch { /* download continues */ }
+  return Response.redirect(target.toString(), 302);
+}
+export default {
+  async fetch(request, env) {
+    const { pathname } = new URL(request.url);
+    if (pathname === "/api/stats") return handleStats(request, env);
+    if (pathname === "/download") return handleDownload(request, env);
+    return env.ASSETS.fetch(request);
+  },
+};

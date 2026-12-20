@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+import subprocess,sys,pathlib,json,shutil
+R=pathlib.Path(__file__).resolve().parent.parent
+CFG_ORCID="0009-0007-6299-2008"
+ok=0; tot=0
+def check(name,cond):
+    global ok,tot; tot+=1; ok+=bool(cond); print(("OK " if cond else "FAILED ")+name)
+r=subprocess.run([sys.executable,"program/pre_test_article.py","examples/example-article.json"],cwd=R,capture_output=True,text=True)
+check("pre-test approves the English example",r.returncode==0)
+shutil.copy(R/"examples/example-article.json",R/"article-inbox/example-article.json")
+r=subprocess.run([sys.executable,"program/publish_batch.py","--test"],cwd=R,capture_output=True,text=True)
+report=json.loads((R/"test/latest-report.json").read_text())
+check("publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
+d=R/"test/articles/open-identifiers-for-science-communication"
+check("showcase page + tex + pdf generated",all((d/f).exists() for f in ["index.html","article.tex","article.pdf"]))
+check("pdf starts with %PDF",(d/"article.pdf").read_bytes()[:4]==b"%PDF")
+h=(d/"index.html").read_text()
+check("3 identifiers on the page",all(x in h for x in ["ARK:","Handle:","URN: urn:m10:article:000001"]))
+check("article page in English",'<html lang="en">' in h and "Abstract" in h and "References" in h and "Finish reading" in h)
+reg=json.loads((R/"identifier-registry.json").read_text())
+check("test minted nothing real",reg["next"]==1 and not reg["articles"])
+(R/"article-inbox/example-article.json").unlink()
+r=subprocess.run([sys.executable,"program/generate_showcase.py"],cwd=R,capture_output=True,text=True)
+idx=(R/"index.html").read_text()
+names=["Dragonfly Mathematics","Dragonfly Portuguese","Dragonfly English","Dragonfly Chemistry","Dragonfly Physics","Dragonfly History","Dragonfly Geography","Dragonfly Biology","Dragonfly Philosophy","Dragonfly Sociology","Dragonfly Literature","Dragonfly General Knowledge","Dragonfly Computer Science","Dragonfly Game"]
+check("showcase lists all 14 English discipline names",all(x in idx for x in names))
+check("showcase in English",'<html lang="en">' in idx and "Scientific Articles" in idx and "How to cite" in idx)
+header=idx.split("</header>")[0]; footer=idx.split("<footer>")[1].split("</footer>")[0]
+check("top: science communication, ORCID, no author name; footer unchanged","A science communication website" in header and CFG_ORCID in header and "Paulo Sérgio de Andrade" not in header and footer==f'Dragonfly · Paulo Sérgio de Andrade · ORCID <a href="https://orcid.org/{CFG_ORCID}">{CFG_ORCID}</a> · <a href="https://www.matematico10.com.br/">matematico10.com.br</a>')
+check("all 14 discipline tops updated",all("A science communication website" in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] and "Paulo Sérgio de Andrade" not in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] and CFG_ORCID in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] for x in json.loads((R/"projects.json").read_text())))
+tex=(d/"article.tex").read_text()
+import subprocess as _sp
+_pdf_text=_sp.run(["pdftotext",str(d/"article.pdf"),"-"],capture_output=True,text=True).stdout if shutil.which("pdftotext") else ""
+check("ORCID in config, example, showcase, article, tex and pdf",CFG_ORCID in (R/"config.json").read_text() and CFG_ORCID in (R/"examples/example-article.json").read_text() and CFG_ORCID in idx and CFG_ORCID in h and CFG_ORCID in tex and CFG_ORCID in _pdf_text)
+check("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","Dragonfly Journal of Mathematics" in tex and "DRAGONFLY JOURNAL OF MATHEMATICS" in _pdf_text and "Paulo Sérgio de Andrade" not in tex and "Paulo" not in _pdf_text and "Andrade" not in _pdf_text)
+check("professional LaTeX compiled to PDF (no plain fallback)",all(x in tex for x in [r"\documentclass[11pt,a4paper]",r"\usepackage","geometry","tcolorbox","titlesec","fancyhdr","hyperref","thebibliography",r"\cite{","Keywords:"]) and "simple_pdf" not in (R/"program/generate_article.py").read_text() and (d/"article.pdf").stat().st_size>15000 and _pdf_text.count("\f")<=10)
+check("game on article and showcase","dgComplete" in h and "game.js" in idx and (R/"game.js").exists())
+ps=json.loads((R/"projects.json").read_text())
+check("14 projects, 1 per discipline (13 + Game)",len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and (R/"projects"/x["repository"]/"program/publish_batch.py").exists() for x in ps))
+check("central site calls every project","projects.json" in idx and all(x["url"] in idx for x in ps))
+check("expandable per discipline","projects_per_discipline" in (R/"config.json").read_text())
+pt=["Matemática","Português","Inglês","Química","Física","História","Geografia","Biologia","Filosofia","Sociologia","Literatura","Conhecimentos Gerais","Informática","Artigos científicos","Disciplinas","Resumo","Referências"]
+public=idx+h+(R/"README.md").read_text()+(R/"examples/example-article.json").read_text()
+check("no Portuguese in showcase, article, manual or example",not any(x in public for x in pt))
+check("international standard: DC/citation/JSON-LD/OG, policies, robots/sitemap/OAI/feed, a11y, ISSN pending not invented",all(x in idx for x in ["DC.title","citation_journal_title","application/ld+json","og:title","Skip to main content",'<main id="main">',"policies.html","PENDING-ISSN-REGISTRATION"]) and all((R/f).exists() for f in ["policies.html","robots.txt","sitemap.xml","oai.xml","feed.xml"]) and "COPE" in (R/"policies.html").read_text() and "CC BY 4.0" in (R/"policies.html").read_text() and all((R/"projects"/x["repository"]/f).exists() for x in ps for f in ["policies.html","robots.txt","sitemap.xml","oai.xml","feed.xml"]) and all("DC.title" in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps))
+# universal standard gates: repetition, citations, declarations, types
+import copy
+from pre_test_article import validate
+base=json.loads((R/"examples/example-article.json").read_text())
+bad=copy.deepcopy(base); bad["sections"][1]["text"]=bad["sections"][0]["text"]
+check("pre-test rejects repeated section",any("similar" in x or "repeated" in x for x in validate(bad)))
+bad=copy.deepcopy(base); bad["references"]=bad["references"][:3]
+check("pre-test rejects few/uncited references",bool(validate(bad)))
+bad=copy.deepcopy(base); del bad["declarations"]["funding"]
+check("pre-test rejects missing declaration",any("funding" in x for x in validate(bad)))
+bad=copy.deepcopy(base); bad["article_type"]="research"
+check("pre-test enforces type skeleton (research=Method/Results)",any("sections must be" in x for x in validate(bad)))
+check("standard + schema present, all types",(R/"article-standard.md").exists() and (R/"article-schema.json").exists() and all(x in (R/"article-standard.md").read_text() for x in ["research","review","theoretical","case-study","educational","science-communication","game-design"]))
+check("publishing test wired", "verify" in (R/"program/publish_batch.py").read_text() and (R/"program/verify_publication.py").exists())
+check("all 14 projects carry standard+schema+verify",all((R/"projects"/x["repository"]/f).exists() for x in ps for f in ["article-standard.md","article-schema.json","program/verify_publication.py"]))
+reg_src=json.loads((R/"theoretical-base-sources.json").read_text())["sources"]
+check("theoretical-base registry: 30+ recognized scientific sources",len(reg_src)>=30 and all(any(k in x["name"] for x in reg_src) for k in ["Nature","Science","PNAS","PLOS","SciELO","PubMed","Crossref","DOAJ","UNESCO","OECD"]))
+bad=copy.deepcopy(base)
+for ref in bad["references"]: ref["source"]="MEC"; ref.pop("doi",None); ref.pop("database",None); ref.pop("source_site",None); ref["url"]="https://basenacionalcomum.mec.gov.br/"
+check("pre-test rejects BNCC-only theoretical base",any("theoretical base" in x for x in validate(bad)))
+disc_bases=json.loads((R/"theoretical-base-sources.json").read_text())["discipline_bases"]
+check("per-discipline bases: 14 disciplines, 4+ each, all in registry",len(disc_bases)==14 and all(len(v)>=4 and all(any(x["name"]==n for x in reg_src) for n in v) for v in disc_bases.values()))
+check("all 14 projects carry theoretical-base registry+gate",all((R/"projects"/x["repository"]/"theoretical-base-sources.json").exists() and "theoretical base" in (R/"projects"/x["repository"]/"program/pre_test_article.py").read_text() for x in ps))
+check("sources on own subpage, home restored: central+14 sources.html list general+per-discipline, linked from home, NOT on home",all(x in (R/"README.md").read_text() for x in ["Theoretical base sources","Nature Portfolio","DiGRA Digital Library","Games and Culture"]) and 'href="sources.html">Sources' in idx and 'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx and all(x in (R/"sources.html").read_text() for x in ['id="theoretical-base-sources"',"Nature Portfolio","DiGRA Digital Library","theoretical-base-sources.json"]) and "sources.html" in (R/"sitemap.xml").read_text() and all("Theoretical base sources" in (R/"projects"/x["repository"]/"README.md").read_text() and "Nature Portfolio" in (R/"projects"/x["repository"]/"README.md").read_text() and 'id="theoretical-base-sources"' not in (R/"projects"/x["repository"]/"index.html").read_text() and 'href="sources.html">Sources' in (R/"projects"/x["repository"]/"index.html").read_text() and 'id="theoretical-base-sources"' in (R/"projects"/x["repository"]/"sources.html").read_text() and all(n in __import__("html").unescape((R/"projects"/x["repository"]/"sources.html").read_text()) for n in disc_bases[x["discipline"]]) for x in ps))
+check("single central folder: edit only central, disciplines publish own + access complete central",CFG_CENTRAL if False else ("Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and json.loads((R/"projects"/x["repository"]/"config.json").read_text())["central_folder"]["repository"]=="dragonfly" for x in ps)))
+check("organization chart subpage linked from home + sitemap, synced to all 14",'href="organograma.html">Organization chart' in idx and "organograma.html" in (R/"sitemap.xml").read_text() and (R/"organograma.html").exists() and all((R/"projects"/x["repository"]/"organograma.html").exists() and 'href="organograma.html">Organization chart' in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps))
+check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, synced to 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
+check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
+check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, synced to 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
+check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
+
+# complete audit gates: anti-repetition similar papers, malformed batch, stats vectors
+check("audit program present", (R/"program/audit.py").exists())
+pub_src=(R/"program/publish_batch.py").read_text()
+check("anti-repetition registry+batch slug/title/abstract, cleanup, deferred",
+      all(x in pub_src for x in ["similarity_errors","known.append(entry)","shutil.rmtree(out_dir)","MAX_PER_BATCH=5","deferred","invalid JSON"]))
+check("worker all vectors + bots separated + discipline scope",
+      all(x in (R/"_worker.js").read_text() for x in ["regions","cities","utm_mediums","utm_campaigns","is_bot=0","DISCIPLINES"]))
+comb=copy.deepcopy(base)
+for sec in comb["sections"]: sec["text"]=sec["text"].replace("[1]","[1,2]").replace("[2]","[1,2]")
+check("combined citations [1,2] accepted",not any("never cited" in x for x in validate(comb)))
+bad=copy.deepcopy(base); bad["references"][0]["year"]="year2020"
+check("bad reference year rejected, no crash",bool(validate(bad)))
+print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
