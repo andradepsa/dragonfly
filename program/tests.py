@@ -173,12 +173,13 @@ check("batch 500 GitHub-safe: config+publish+bridge one push/batch, 10min/6h gua
               and "MAX_PER_BATCH" in (R/"projects"/x["repository"]/"program/publish_batch.py").read_text()
               and "publish_roots" in (R/"projects"/x["repository"]/"program/glm_bridge.py").read_text() for x in ps))
 check("scoreboard trophy/today/total/latest10/auto+refresh synced 14",'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
-check("SEO max + visibility: discipline canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, share links, defer, 1 h1, desc<=160",
+check("SEO max + visibility: discipline canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, no share buttons, defer, 1 h1, desc<=160",
       all(x in h for x in ['rel="canonical" href="https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/"',
         'name="citation_pdf_url" content="https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf"',
         'property="og:type" content="article"','name="twitter:card"','name="DC.title"','name="citation_abstract_html_url"',
-        "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"',"Share on X",'<script defer src="../../stats.js">',
+        "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"','<script defer src="../../stats.js">',
         "text-align:justify",'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1'])
+      and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"])
       and "d-fly.pages.dev/articles/" not in h and h.count("<h1")==1
       and len(__import__("re").search(r'<meta name="description" content="([^"]*)"',h).group(1))<=160)
 
