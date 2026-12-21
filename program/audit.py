@@ -194,10 +194,15 @@ check(f"SEO max every page incl. papers ({len(_seo_files)} pages: canonical/robo
       and all(x in worker for x in ["citation_title","citation_pdf_url","DC.identifier","og:title","summary_large_image","hreflang=\"en\"","ScholarlyArticle","rel=\"canonical\""]))
 _reg63=json.loads((R/"code-registry.json").read_text(encoding="utf-8"))
 _rmap63=json.loads((R/"resolver-map.json").read_text(encoding="utf-8"))
-check("v63 code registered, discipline fallback, central sync workflow",
-      _reg63.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
-      and "uUU2K3lZFqxI" in _rmap63 and "disciplineCode" in worker
+# v66: fallback+sync are central (always checked); code-registered names a
+# paper Paulo ordered deleted, rightly absent from a central clone's maps
+# -> SKIP there like v65, never a false FAIL. Full tree: full rigor.
+check("v63 discipline fallback + central sync workflow (central)",
+      "disciplineCode" in worker
       and (R/".github/workflows/sync-central.yml").exists())
+pcheck("v63 code registered in central maps",
+      lambda: _reg63.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
+      and "uUU2K3lZFqxI" in _rmap63)
 check("v64 code checker in production line (register+offline+live, start-here)",
       (R/"program/verify_code.py").exists()
       and "verify_code.py --report latest-report.json --live" in (R/".github/workflows/publish-articles.yml").read_text()

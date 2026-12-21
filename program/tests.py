@@ -573,12 +573,16 @@ check("v55+v59 single page: JSON, code only, template+Worker SSR, no urn:m10",
 # v63 code registered + central sync (Paulo 2026-12-21): paper born in a
 # discipline resolves before/without central sync; missing article.json
 # never aborts registration again.
-check("v63 resolver discipline fallback + central sync + code registered",
+# v66: mechanism is central (always checked); the code-registered part names
+# a paper Paulo ordered deleted, so a central clone rightly lacks it in the
+# maps -> SKIP there like v65, never a false FAILED. Full tree: full rigor.
+check("v63 resolver discipline fallback + central sync workflow (central)",
       "disciplineCode" in _wk2 and "DISCIPLINE_REPOS" in _wk2
       and (R/".github/workflows/sync-central.yml").exists()
       and "*/10 * * * *" in (R/".github/workflows/sync-central.yml").read_text()
-      and "code registered, linking to discipline page" in (R/"program/generate_showcase.py").read_text()
-      and _reg.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
+      and "code registered, linking to discipline page" in (R/"program/generate_showcase.py").read_text())
+pcheck("v63 code registered in central maps",
+      lambda: _reg.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
       and _rmap.get("uUU2K3lZFqxI","").endswith("functions-mathematical-modeling-secondary-education-representations-review/"))
 # v57 controlled republish: same slug+code through every gate, in place.
 _pub=(R/"program/publish_batch.py").read_text()
