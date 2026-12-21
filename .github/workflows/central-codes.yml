@@ -1,7 +1,7 @@
 name: Central activity codes (register all)
 on:
   schedule:
-    - cron: '42 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
