@@ -127,6 +127,11 @@ check("v50 generate code button + /api/generate, nothing stored",
       all(x in (R/"resolver.html").read_text(encoding="utf-8") for x in
           ["Generate code","dg-gen","/api/generate","only resolves to an article once"])
       and "serveGenerateApi" in worker)
+check("v51 exact web search for unregistered code + /api/search, indexing limit stated",
+      all(x in (R/"resolver.html").read_text(encoding="utf-8") for x in
+          ["Find a code on the web","dgSearch","/api/search/","not instant",
+           "private, hidden or login-only"])
+      and "serveSearchApi" in worker)
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]

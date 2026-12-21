@@ -434,4 +434,11 @@ check("v50 generate code button + API, honest loose-code note",
           "/api/generate","only resolves to an article once"])
       and "serveGenerateApi" in _wk and 'pathname === "/api/generate"' in _wk
       and "Nothing was stored" in _wk)
+# v51 find a code anywhere it was placed: exact web search + /api/search.
+check("v51 exact web search for unregistered code + /api/search, indexing limit stated",
+      all(x in _res for x in ["Find a code on the web","dgSearch","google.com/search?q=",
+          "bing.com/search?q=","duckduckgo.com/?q=","/api/search/Dragonfly-SzPM65PEGhQE",
+          "Not registered on Dragonfly yet","not instant","private, hidden or login-only"])
+      and "serveSearchApi" in _wk and 'pathname.startsWith("/api/search/")' in _wk
+      and "searchLinks" in _wk and "encodeURIComponent" in _wk)
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

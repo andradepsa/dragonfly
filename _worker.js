@@ -266,10 +266,43 @@ function serveGenerateApi(request) {
   return json({ code, resolver: "https://d-fly.pages.dev/r/" + code,
     note: "Fresh code for you to use and cite. Nothing was stored. It resolves to an article only once registered and published on Dragonfly." });
 }
+function searchLinks(code) {
+  const q = encodeURIComponent('"' + code + '"');
+  return {
+    google: "https://www.google.com/search?q=" + q,
+    bing: "https://www.bing.com/search?q=" + q,
+    duckduckgo: "https://duckduckgo.com/?q=" + q,
+  };
+}
+async function serveSearchApi(request, env) {
+  // Public read-only API (Paulo 2026-12-21): GET /api/search/Dragonfly-<12>
+  // (or bare <12>) -> JSON with exact web searches (quoted) to find where a
+  // code was placed on an external page or comment, plus whether it is
+  // registered here. No sign-up, nothing stored, no personal data. Web
+  // search depends on indexing: not instant, never private/hidden places.
+  if (request.method === "OPTIONS") return new Response(null, { headers: cors() });
+  if (request.method !== "GET" && request.method !== "HEAD")
+    return json({ error: "method not allowed" }, 405);
+  const suffix = bareCode(decodeURIComponent(new URL(request.url).pathname.slice(12)).replace(/^\/+|\/+$/g, ""));
+  if (!/^[A-Za-z0-9]{12}$/.test(suffix)) return json({ error: "invalid code" }, 400);
+  const code = "Dragonfly-" + suffix;
+  let registered = false, article = null;
+  const mapRes = await env.ASSETS.fetch(new URL("/resolve-map.json", request.url));
+  if (mapRes.ok) {
+    const hit = (await mapRes.json())[suffix];
+    if (hit) { registered = true;
+      article = { title: hit.title, discipline: hit.discipline, url: hit.url }; }
+  }
+  return json({ code, registered, article,
+    resolver: "https://d-fly.pages.dev/r/" + code,
+    search: searchLinks(code),
+    note: "Exact web search for this code. It only finds the code after a search engine indexes that page: not instant, and it cannot find a code in a private, hidden or login-only place." });
+}
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/generate") return serveGenerateApi(request);
+    if (pathname === "/api/search" || pathname.startsWith("/api/search/")) return serveSearchApi(request, env);
     if (pathname === "/api/stats") return serveStats(request, env);
     if (pathname === "/api/resolve" || pathname.startsWith("/api/resolve/")) return serveResolveApi(request, env);
     if (pathname === "/download") return serveDownload(request, env);

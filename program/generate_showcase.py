@@ -364,6 +364,9 @@ resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><
 <p><button id="dg-gen" type="button">Generate code</button> <output id="dg-new" aria-live="polite"></output> <button id="dg-copy" type="button" hidden>Copy code</button></p>
 <p>Honest note: a code generated here is a fresh identifier for you to use and cite. It only resolves to an article once that code is registered and published on Dragonfly; a loose code by itself does not point anywhere yet.</p>
 <p>Programs can generate one too, read-only, nothing stored: <code>GET https://d-fly.pages.dev/api/generate</code> returns JSON with a new code.</p>
+<h2>Find a code on the web</h2>
+<p>Put a code on an external page or in a comment? If that code is not registered on Dragonfly yet, resolving it above also shows exact web searches for it (Google, Bing and DuckDuckGo, in quotes) so you can find where it was placed. Honest limit: web search only finds a code after a search engine has indexed that page. It is not instant, and it cannot find a code in a private, hidden or login-only place.</p>
+<p>Programs can get the same searches as JSON, read-only, no sign-up: <code>GET https://d-fly.pages.dev/api/search/Dragonfly-SzPM65PEGhQE</code></p>
 </main>
 {footer}<script>
 function dgResolve(v){{v=String(v||"").trim();if(!v)return null;
@@ -378,12 +381,29 @@ if(/^\\d{{4}}-\\d{{3}}[\\dX]$/i.test(v))return["ISSN","https://n2t.net/issn:"+v]
 if(/^\\d{{4}}\\.\\d{{4,5}}(v\\d+)?$/i.test(v))return["arXiv","https://n2t.net/arxiv:"+v];
 if(/^[a-z][a-z0-9_-]*:\\S+$/i.test(v))return[v.split(":")[0].toUpperCase(),"https://n2t.net/"+v];
 return null}}
+function dgSearch(o,code){{var q=encodeURIComponent('"'+code+'"');
+var p=document.createElement("p");
+p.textContent="Not registered on Dragonfly yet. Search the web for this exact code to find where it was placed: ";
+[["Google","https://www.google.com/search?q="+q],["Bing","https://www.bing.com/search?q="+q],
+["DuckDuckGo","https://duckduckgo.com/?q="+q]].forEach(function(s,i){{
+if(i)p.appendChild(document.createTextNode(" \u00b7 "));
+var a=document.createElement("a");a.href=s[1];a.textContent=s[0];a.target="_blank";a.rel="noopener";
+p.appendChild(a)}});o.appendChild(p);
+var n=document.createElement("p");
+n.textContent="Web search only finds the code after a search engine indexes that page: it is not instant, and it cannot find a code in a private, hidden or login-only place.";
+o.appendChild(n)}}
 function dgShow(){{var v=document.getElementById("dg-id").value,r=dgResolve(v),o=document.getElementById("dg-out");
 if(!r){{o.textContent=v.trim()?"Not recognized. Use a Dragonfly code or prefix:code, for example doi:10.15488/4316.":"";return}}
 o.innerHTML="";var p=document.createElement("p");p.textContent=r[0]+" \u2192 ";
 var a=document.createElement("a");a.href=r[1];a.textContent=r[1];p.appendChild(a);o.appendChild(p);
 var b=document.createElement("button");b.type="button";b.textContent="Open article";
-b.onclick=function(){{location.href=r[1]}};o.appendChild(b)}}
+b.onclick=function(){{location.href=r[1]}};o.appendChild(b);
+if(r[0]==="Dragonfly"){{var code=r[1].split("/r/")[1];
+fetch("https://d-fly.pages.dev/api/resolve/"+code).then(function(res){{
+if(res.status===404)dgSearch(o,code);
+else if(res.ok)return res.json().then(function(d){{var t=document.createElement("p");
+t.textContent="Registered: "+d.title+" ("+d.discipline+")";o.appendChild(t)}});
+else dgSearch(o,code)}}).catch(function(){{dgSearch(o,code)}})}}}}
 document.getElementById("dg-go").onclick=dgShow;
 document.getElementById("dg-id").addEventListener("keydown",function(e){{if(e.key==="Enter")dgShow()}});
 function dgMint(){{var A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",o="",b=new Uint8Array(24);
