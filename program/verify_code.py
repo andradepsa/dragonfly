@@ -40,7 +40,7 @@ def _write(path,obj):
 def entries_from_report(root,report_path):
     rep=_load(pathlib.Path(report_path),{})
     cfg=_load(root/"config.json",{})
-    base=str(cfg.get("site_base") or RESOLVER).rstrip("/")
+    base=RESOLVER  # o codigo registra sempre a pagina central do artigo, nunca a da disciplina (GitHub)
     out=[]
     for a in rep.get("approved",[]):
         if not isinstance(a,dict) or not a.get("slug") or not a.get("code"): continue
@@ -54,7 +54,7 @@ def cross_entries(root,fetch=None):
     listings (never the resolver map alone: that was circular, a paper
     absent centrally was absent from the map and passed unchecked, and an
     empty map passed with checked=[]). Returns (entries, exact errors)."""
-    cfg=_load(root/"config.json",{}); base=str(cfg.get("site_base") or RESOLVER).rstrip("/")
+    cfg=_load(root/"config.json",{}); base=RESOLVER  # o codigo registra sempre a pagina central do artigo, nunca a da disciplina (GitHub)
     errors=[]; central={}
     idx=_load(root/"articles-index.json",{})
     if isinstance(idx,dict) and idx.get("shards"):
