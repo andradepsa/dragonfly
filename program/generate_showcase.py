@@ -359,6 +359,11 @@ resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><
 <p>Anyone may resolve a Dragonfly code from their own program: free, no sign-up, read-only. Send a GET request and get JSON back with the code, title, discipline and article address; an unknown code returns 404 JSON.</p>
 <p><code>GET https://d-fly.pages.dev/api/resolve/Dragonfly-SzPM65PEGhQE</code></p>
 <p>The bare 12 characters work too: <code>GET https://d-fly.pages.dev/api/resolve/SzPM65PEGhQE</code></p>
+<h2>Generate a code</h2>
+<p>Need a Dragonfly code of your own to use and cite? Generate one here, free, no sign-up: fixed part <code>Dragonfly-</code> plus 12 characters (upper and lower case letters and digits). Nothing is stored and no personal data is collected; the code is created in your browser and is yours to keep.</p>
+<p><button id="dg-gen" type="button">Generate code</button> <output id="dg-new" aria-live="polite"></output> <button id="dg-copy" type="button" hidden>Copy code</button></p>
+<p>Honest note: a code generated here is a fresh identifier for you to use and cite. It only resolves to an article once that code is registered and published on Dragonfly; a loose code by itself does not point anywhere yet.</p>
+<p>Programs can generate one too, read-only, nothing stored: <code>GET https://d-fly.pages.dev/api/generate</code> returns JSON with a new code.</p>
 </main>
 {footer}<script>
 function dgResolve(v){{v=String(v||"").trim();if(!v)return null;
@@ -381,6 +386,15 @@ var b=document.createElement("button");b.type="button";b.textContent="Open artic
 b.onclick=function(){{location.href=r[1]}};o.appendChild(b)}}
 document.getElementById("dg-go").onclick=dgShow;
 document.getElementById("dg-id").addEventListener("keydown",function(e){{if(e.key==="Enter")dgShow()}});
+function dgMint(){{var A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",o="",b=new Uint8Array(24);
+while(o.length<12){{crypto.getRandomValues(b);for(var i=0;i<b.length&&o.length<12;i++)if(b[i]<248)o+=A[b[i]%62]}}
+return "Dragonfly-"+o}}
+document.getElementById("dg-gen").onclick=function(){{var c=dgMint(),o=document.getElementById("dg-new");
+o.textContent=c;var cp=document.getElementById("dg-copy");cp.hidden=false;cp.textContent="Copy code";
+cp.onclick=function(){{function done(){{cp.textContent="Copied"}}
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(c).then(done,function(){{}});
+else{{var t=document.createElement("textarea");t.value=c;document.body.appendChild(t);t.select();
+try{{document.execCommand("copy");done()}}catch(e){{}}t.remove()}}}}}};
 document.querySelectorAll("[data-ex]").forEach(function(b){{b.onclick=function(){{
 var i=document.getElementById("dg-id"),s=b.getAttribute("data-ex");i.value="";var n=0;
 var t=setInterval(function(){{i.value=s.slice(0,++n);if(n>=s.length){{clearInterval(t);dgShow()}}}},45)}}}});

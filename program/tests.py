@@ -428,4 +428,10 @@ check("v49 Dragonfly-<12> display+resolver+API, legacy 10 kept",
       and "/api/resolve/Dragonfly-SzPM65PEGhQE" in _res and "serveResolveApi" in _wk
       and "bareCode" in _wk and "display_code" in (R/"program/generate_article.py").read_text()
       and "CODE_PREFIX" in (R/"program/common.py").read_text())
+# v50 Generate code button + /api/generate: fresh Dragonfly-<12>, nothing stored.
+check("v50 generate code button + API, honest loose-code note",
+      all(x in _res for x in ["Generate code","dg-gen","dg-copy","dgMint","crypto.getRandomValues",
+          "/api/generate","only resolves to an article once"])
+      and "serveGenerateApi" in _wk and 'pathname === "/api/generate"' in _wk
+      and "Nothing was stored" in _wk)
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

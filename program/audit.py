@@ -123,6 +123,10 @@ check("v49 code form Dragonfly-<12> + free read-only resolve API",
       "Dragonfly-SzPM65PEGhQE" in idx
       and "/api/resolve/Dragonfly-SzPM65PEGhQE" in (R/"resolver.html").read_text(encoding="utf-8")
       and "serveResolveApi" in worker and (R/"resolve-map.json").exists())
+check("v50 generate code button + /api/generate, nothing stored",
+      all(x in (R/"resolver.html").read_text(encoding="utf-8") for x in
+          ["Generate code","dg-gen","/api/generate","only resolves to an article once"])
+      and "serveGenerateApi" in worker)
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]

@@ -248,9 +248,28 @@ async function serveResolveApi(request, env) {
     discipline: hit.discipline, url: hit.url,
     resolver: "https://d-fly.pages.dev/r/Dragonfly-" + canonical });
 }
+function serveGenerateApi(request) {
+  // Public read-only API (Paulo 2026-12-21): GET /api/generate -> JSON with a
+  // fresh Dragonfly-<12> code for the caller to use and cite. Nothing is
+  // stored, no sign-up, no personal data. A generated code only resolves to
+  // an article once registered and published on Dragonfly.
+  if (request.method === "OPTIONS") return new Response(null, { headers: cors() });
+  if (request.method !== "GET" && request.method !== "HEAD")
+    return json({ error: "method not allowed" }, 405);
+  const A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
+  let suffix = ""; const b = new Uint8Array(24);
+  while (suffix.length < 12) {
+    crypto.getRandomValues(b);
+    for (const x of b) if (x < 248 && suffix.length < 12) suffix += A[x % 62];
+  }
+  const code = "Dragonfly-" + suffix;
+  return json({ code, resolver: "https://d-fly.pages.dev/r/" + code,
+    note: "Fresh code for you to use and cite. Nothing was stored. It resolves to an article only once registered and published on Dragonfly." });
+}
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
+    if (pathname === "/api/generate") return serveGenerateApi(request);
     if (pathname === "/api/stats") return serveStats(request, env);
     if (pathname === "/api/resolve" || pathname.startsWith("/api/resolve/")) return serveResolveApi(request, env);
     if (pathname === "/download") return serveDownload(request, env);
