@@ -102,7 +102,7 @@ def main():
             if _republish:
                 if test: errors.append("republish=true rejected in --test mode: republish needs the real registry; submit without --test")
                 elif not _done: errors.append(f"republish=true but slug {a.get('slug')!r} is not in this discipline registry; remove republish for a new paper or fix the slug to the published one")
-                elif a.get("code")!=_done.get("code"): errors.append(f"republish code mismatch for slug {a.get('slug')!r}: JSON code={a.get('code')!r}, registry code={_done.get('code')!r}; set code exactly to the registry code")
+                elif str(a.get("code") or "").removeprefix("Dragonfly-")!=_done.get("code"): errors.append(f"republish code mismatch for slug {a.get('slug')!r}: JSON code={a.get('code')!r}, registry code={_done.get('code')!r}; set code exactly to the registry code")
                 elif a.get("discipline")!=_done.get("discipline"): errors.append(f"republish discipline mismatch for slug {a.get('slug')!r}: JSON discipline={a.get('discipline')!r}, registry discipline={_done.get('discipline')!r}; route to the {_done.get('discipline')} repository")
             if _done and not _republish and _done.get("title")==a.get("title") and not errors:
                 # Crash after registry save, before inbox cleanup (or a
