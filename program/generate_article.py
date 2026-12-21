@@ -12,7 +12,7 @@ only the ORCID identifies the author in the paper.
 """
 import html,pathlib,json,os,re,shutil,subprocess,urllib.parse
 from verify_publication import ref_text
-from common import R,CFG,published_iso,published_long,published_citation_date,slugify,minify_html
+from common import R,CFG,published_iso,published_long,published_citation_date,slugify,minify_html,site_nav,SITE_NAV_CSS
 def esc(s): return html.escape(str(s))
 def article_base(a):
     """Canonical base of the discipline site that actually hosts the article.
@@ -216,6 +216,7 @@ __ABSTRACT__
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
 URN: \texttt{__URN__}\\[3pt]
+__CODE_LINE__
 \textbf{Published:} __PUBLISHED_LONG__\\[3pt]
 \textbf{How to cite:} __CITE__ \texttt{__URN__}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -247,6 +248,7 @@ __REFERENCES__
       "__META_LINE__":(r"\vspace{3pt}{\small\color{dggray}%s\par}"%tex_esc(" · ".join(meta))) if meta else "",
       "__PUBLISHED_LONG__":tex_esc(published_long(a)),"__PUBLISHED_ISO__":published_iso(a),
       "__URN__":tex_esc(ids["urn"]),
+      "__CODE_LINE__":(r"Dragonfly code: \texttt{%s} (\url{https://d-fly.pages.dev/r/%s})\\[3pt]"%(ids["code"],ids["code"])) if ids.get("code") else "",
       "__CITE__":tex_esc(cite),"__SECTIONS__":secs,"__FLOATS__":floats,
       "__DECLARATIONS__":decl_tex,"__REFERENCES__":"\n".join(refs)}
     for k,v in repl.items(): tex=tex.replace(k,v)
@@ -342,7 +344,6 @@ aside{position:sticky;top:84px;display:grid;gap:16px}
 .finish{margin:34px 0 8px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid rgba(245,166,35,.35);
 border-radius:var(--radius);padding:26px 28px;text-align:center}
 .finish p{color:var(--muted);margin:0 0 16px}
-#dg-score{margin-top:16px;color:var(--gold-hi);font-weight:650}
 footer{border-top:1px solid var(--border);margin-top:44px}
 .foot-in{max-width:1180px;margin:auto;padding:26px 20px 40px;color:var(--muted);display:flex;gap:12px 26px;flex-wrap:wrap;font-size:.93rem}
 .foot-in nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
@@ -458,7 +459,8 @@ def generate(a, ids, base=R):
          "thumbnailUrl": "https://d-fly.pages.dev/og-image.png",
          "datePublished": published_iso(a), "dateModified": published_iso(a),
          "identifier": [{"@type": "PropertyValue", "propertyID": "URN",
-                         "value": ids["urn"]}],
+                         "value": ids["urn"]}] + ([{"@type": "PropertyValue", "propertyID": "Dragonfly code",
+                         "value": ids["code"]}] if ids.get("code") else []),
          "encoding": [
              {"@type": "MediaObject", "encodingFormat": "application/pdf",
               "contentUrl": pdf_url},
@@ -544,14 +546,14 @@ def generate(a, ids, base=R):
 {''.join(f'<meta name="citation_keywords" content="{esc(k)}">' for k in a['keywords'])}
 <script type="application/ld+json">{ld}</script>
 <meta name="theme-color" content="#0b0e17">
-<style>{_min_css(ARTICLE_CSS)}</style></head>
+<style>{_min_css(ARTICLE_CSS)+SITE_NAV_CSS}</style></head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <div id="progress" aria-hidden="true"></div>
 <header class="topbar"><div class="topbar-in">
 <a class="brand" href="../../" aria-label="Dragonfly home"><span class="fly" aria-hidden="true">🪰</span> Dragonfly</a>
 <span class="crumbs"><a href="../../">Dragonfly {esc(a['discipline'])}</a> › Article</span>
-<nav aria-label="Site"><a href="../../articles/">All articles</a><a href="../../stats.html">Statistics</a><a href="../../scoreboard.html">Scoreboard</a><a href="../../policies.html">Policies</a></nav>
+{site_nav("../../")}
 </div></header>
 <div class="wrap">
 <div class="hero">
@@ -580,8 +582,7 @@ def generate(a, ids, base=R):
 <section class="sec" id="references"><h2>References</h2><ol class="refs">{refs}</ol></section>
 <div class="finish">
 <p>Finished reading this article?</p>
-<button class="btn primary" type="button" data-dg-slug="{a['slug']}" onclick="dgComplete({js(a['slug'])},{js(a['discipline'])});dgStatsEvent({js(a['slug'])},{js(a['discipline'])},'reading_complete')">🎮 Finish reading and earn 100 points</button>
-<div id="dg-score" aria-live="polite"></div>
+<button class="btn primary" type="button" data-dg-slug="{a['slug']}" onclick="dgStatsEvent({js(a['slug'])},{js(a['discipline'])},'reading_complete')">Finish reading</button>
 </div>
 </article></main>
 <aside aria-label="Article tools and information">
@@ -589,6 +590,7 @@ def generate(a, ids, base=R):
 <section class="panel" aria-label="Article information"><h2>Article information</h2><dl>
 <div><dt>Journal</dt><dd>{esc(journal)}</dd></div>
 <div><dt>URN</dt><dd class="mono">URN: {esc(ids['urn'])}</dd></div>
+{('<div><dt>Dragonfly code</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/'+esc(ids['code'])+'">'+esc(ids['code'])+'</a></dd></div>') if ids.get('code') else ''}
 <div><dt>Published</dt><dd><time datetime="{published_iso(a)}">{published_long(a)}</time></dd></div>
 <div><dt>Author ORCID</dt><dd><a href="{CFG['author_orcid_url']}">{CFG['author_orcid_url']}</a></dd></div>
 <div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — open access</dd></div>
@@ -607,7 +609,7 @@ def generate(a, ids, base=R):
 <span>Dragonfly {esc(a['discipline'])} — scientific publishing by Paulo Sérgio de Andrade · ORCID <a href="{CFG['author_orcid_url']}">{CFG['author_orcid']}</a> · CC BY 4.0</span>
 <nav aria-label="Footer"><a href="../../articles/">All articles</a><a href="../../stats.html">Statistics</a><a href="../../policies.html">Policies</a><a href="https://www.matematico10.com.br/">matematico10.com.br</a></nav>
 </div></footer>
-<script defer src="../../game.js"></script><script defer src="../../stats.js"></script>
+<script defer src="../../stats.js"></script>
 <script>
 var _t=false;addEventListener("scroll",function(){{if(_t)return;_t=true;
 requestAnimationFrame(function(){{_t=false;var h=document.documentElement;

@@ -71,7 +71,7 @@ worker = (R/"_worker.js").read_text(encoding="utf-8") if (R/"_worker.js").exists
 check("statistics worker: all vectors, bots separated, discipline-scoped paper",
       all(x in worker for x in ["pdf_download","tex_download","citation_copy","reading_time",
           "scroll_depth","unique_readers","bot_events","regions","cities","utm_campaigns",
-          "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*"] and "serveUrn" in worker)
+          "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*","/r","/r/*"] and "serveUrn" in worker)
 idx = (R/"index.html").read_text(encoding="utf-8")
 sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
 check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, thin 14",
@@ -105,7 +105,7 @@ def _listing_ok(root,total,page_size=100):
             and "<sitemapindex" in (root/"sitemap.xml").read_text(encoding="utf-8"))
 _central_total=sum(len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))) for p in projects)
 check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards=by_discipline, orphans 0, central only home-filtered links + Filter (no All option) + search + 10/page",
-      _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('<nav aria-label="Site">')[1].split('</nav>')[0]
+      _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('aria-label="Site">')[1].split('</nav>')[0]
       and all(x in (R/"articles/index.html").read_text(encoding="utf-8") for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"10 per page","URLSearchParams","discipline_shards"])
       and "All disciplines" not in (R/"articles/index.html").read_text(encoding="utf-8")
       and all(f'<option value="{p["discipline"]}">Dragonfly {p["discipline"]} (' in (R/"articles/index.html").read_text(encoding="utf-8") for p in projects)
@@ -113,6 +113,12 @@ check("all-articles listing formula (Central layered index): central+14 total=li
       and all(_listing_ok(R/"projects"/p["repository"],len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))))
               and 'href="articles/">All articles' in (R/"projects"/p["repository"]/"index.html").read_text(encoding="utf-8") for p in projects),
       f"central total {_central_total}")
+check("menu 5+5 + identifier resolver, no game block (whole site)",
+      all(x in idx for x in ['class="sitenav"','grid-template-columns:repeat(5,1fr)','href="resolver.html">Identifier resolver'])
+      and "game.js" not in idx and "\U0001f3ae" not in idx
+      and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text(encoding="utf-8")
+      and "resolver.html" in (R/"sitemap-pages.xml").read_text(encoding="utf-8")
+      and all('resolver.html">Identifier resolver' in (R/f).read_text(encoding="utf-8") for f in ["articles/index.html","sources.html","stats.html","start-here.html","scoreboard.html","organograma.html","policies.html"]))
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]

@@ -16,7 +16,7 @@ itself, never the whole batch.
 Usage: python3 program/publish_batch.py [--test]  (--test writes to test/, mints nothing real)"""
 import json,os,sys,shutil,pathlib,subprocess
 sys.path.insert(0,str(pathlib.Path(__file__).parent))
-from common import R,CFG,PATTERN,norm,published_iso,published_long
+from common import R,CFG,PATTERN,norm,published_iso,published_long,mint_code
 from pre_test_article import validate,fingerprint,normalize_fingerprint,sim
 from verify_publication import verify
 from generate_article import generate
@@ -101,7 +101,8 @@ def main():
                     errors.append(f"figure file missing in article-inbox: {fig['file']}")
         if errors: rejected.append({"file":f.name,"reasons":errors}); continue
         n=reg["next"]+(len(approved) if test else 0); cd=CFG.get("discipline_code","a")
-        ids={             "urn":f"urn:{CFG['identifiers']['urn_namespace']}:article:{cd if cd!='a' else ''}{n:06d}"}
+        ids={             "urn":f"urn:{CFG['identifiers']['urn_namespace']}:article:{cd if cd!='a' else ''}{n:06d}",
+             "code":mint_code({x.get("code") for x in reg["articles"].values()}|{x.get("code") for x in approved})}
         out_dir=base/"articles"/a["slug"]
         pre_existing=out_dir.exists() and a["slug"] in reg["articles"]
         try:

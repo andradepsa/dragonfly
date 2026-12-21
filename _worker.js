@@ -214,12 +214,25 @@ async function serveUrn(request, env) {
   if (!target) return json({ error: "URN not found", urn: "urn:m10:article:" + code }, 404);
   return Response.redirect(target, 302);
 }
+async function serveCode(request, env) {
+  // Own resolver (Paulo 2026-12-21): /r/<10-char code> -> article page.
+  if (request.method !== "GET" && request.method !== "HEAD")
+    return json({ error: "method not allowed" }, 405);
+  const code = decodeURIComponent(new URL(request.url).pathname.slice(3)).replace(/^\/+|\/+$/g, "");
+  if (!/^[A-Za-z0-9]{10}$/.test(code)) return json({ error: "invalid code" }, 400);
+  const mapRes = await env.ASSETS.fetch(new URL("/resolver-map.json", request.url));
+  if (!mapRes.ok) return json({ error: "resolver map unavailable" }, 503);
+  const target = (await mapRes.json())[code];
+  if (!target) return json({ error: "code not found", code }, 404);
+  return Response.redirect(target, 302);
+}
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/stats") return serveStats(request, env);
     if (pathname === "/download") return serveDownload(request, env);
     if (pathname === "/urn" || pathname.startsWith("/urn/")) return serveUrn(request, env);
+    if (pathname === "/r" || pathname.startsWith("/r/")) return serveCode(request, env);
     return env.ASSETS.fetch(request);
   },
 };

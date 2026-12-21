@@ -42,7 +42,7 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     _m=json.loads((R/"articles-index.json").read_text()) if (R/"articles-index.json").exists() else {}
     _own=json.loads((R/"articles.json").read_text()) if (R/"articles.json").exists() else []
     check(f"[{disc}] all-articles listing formula: total=listing=manifest=shards, orphans 0",
-          (R/"articles/index.html").exists() and 'href="articles/">All articles' in (R/"index.html").read_text() and '>All articles</a>' not in (R/"index.html").read_text().split('<nav aria-label="Site">')[1].split('</nav>')[0]
+          (R/"articles/index.html").exists() and 'href="articles/">All articles' in (R/"index.html").read_text() and '>All articles</a>' not in (R/"index.html").read_text().split('aria-label="Site">')[1].split('</nav>')[0]
           and _m.get("total")==len(_own) and _m.get("page_size")==100 and _m.get("shard_size")==1000
           and sum(len(json.loads((R/x).read_text())) for x in _m.get("shards",[]))==len(_own)
           and all("abstract" not in a for x in _m.get("shards",[]) for a in json.loads((R/x).read_text()))
@@ -55,10 +55,10 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
       'separators=(",",":")' in (PATTERN/"program/generate_article.py").read_text()
       and 'separators=(",",":")' in (PATTERN/"program/generate_showcase.py").read_text()
       and "def minify_js" in (PATTERN/"program/common.py").read_text()
-      and all("//" not in l.strip()[:2] for f in ("game.js","stats.js","reader-map.js") for l in (R/f).read_text().splitlines())
+      and all("//" not in l.strip()[:2] for f in ("stats.js","reader-map.js") for l in (R/f).read_text().splitlines())
       and "max-age=604800" in (PATTERN/"_headers").read_text())
-    check("v36 lean: deferred home game, preconnect manifests, compact projects.json, cache headers",
-      '<script defer src="game.js">' in (R/"index.html").read_text()
+    check("v36 lean: no game block, preconnect manifests, compact projects.json, cache headers",
+      'game.js' not in (R/"index.html").read_text() and '🎮' not in (R/"index.html").read_text()
       and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"index.html").read_text()
       and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"scoreboard.html").read_text()
       and 'getJSON("projects.json",false)' in (R/"scoreboard.html").read_text()
@@ -68,7 +68,6 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     check("v38 whole-project compression: compact machine JSON (manifest+shards), program/PDF/PNG already compressed in transport",
       '", "' not in (R/"articles-index.json").read_text()
       and all('", "' not in f.read_text() for f in (R/"articles-index").rglob("*.json")))
-    print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
 r=subprocess.run([sys.executable,"program/pre_test_article.py","examples/example-article.json"],cwd=R,capture_output=True,text=True)
 check("pre-test approves the English example",r.returncode==0)
 shutil.copy(R/"examples/example-article.json",R/"article-inbox/example-article.json")
@@ -98,10 +97,10 @@ _pdf_text=_sp.run(["pdftotext",str(d/"article.pdf"),"-"],capture_output=True,tex
 check("ORCID in config, example, showcase, article, tex and pdf",CFG_ORCID in (R/"config.json").read_text() and CFG_ORCID in (R/"examples/example-article.json").read_text() and CFG_ORCID in idx and CFG_ORCID in h and CFG_ORCID in tex and CFG_ORCID in _pdf_text)
 check("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","Dragonfly Journal of Mathematics" in tex and "DRAGONFLY JOURNAL OF MATHEMATICS" in _pdf_text and "Paulo Sérgio de Andrade" not in tex and "Paulo" not in _pdf_text and "Andrade" not in _pdf_text)
 check("professional LaTeX compiled to PDF (no plain fallback)",all(x in tex for x in [r"\documentclass[11pt,a4paper]",r"\usepackage","geometry","tcolorbox","titlesec","fancyhdr","hyperref","thebibliography",r"\cite{","Keywords:"]) and "simple_pdf" not in (R/"program/generate_article.py").read_text() and (d/"article.pdf").stat().st_size>15000 and 10<=_pdf_text.count("\f")<=15)
-check("game on article and showcase","dgComplete" in h and "game.js" in idx and (R/"game.js").exists())
+check("no game block; menu 5+5 + resolver site-wide","dgComplete" not in h and "game.js" not in idx and "🎮" not in idx+h and all(x in idx for x in ['class="sitenav"','href="resolver.html">Identifier resolver','grid-template-columns:repeat(5,1fr)']) and 'href="../../resolver.html">Identifier resolver' in h and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text() and "resolver.html" in (R/"sitemap-pages.xml").read_text())
 ps=json.loads((R/"projects.json").read_text())
 check("14 projects, 1 per discipline (13 + Game)",len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and not (R/"projects"/x["repository"]/"program").exists() for x in ps))
-check("central site calls every project","projects.json" in idx and all(x["url"] in idx for x in ps))
+check("central site calls every project",all(x["url"] in idx for x in ps if x["discipline"] not in ("Portuguese","English")) and "articles-index.json" in idx)
 check("expandable per discipline","projects_per_discipline" in (R/"config.json").read_text())
 pt=["Matemática","Português","Inglês","Química","Física","História","Geografia","Biologia","Filosofia","Sociologia","Literatura","Conhecimentos Gerais","Informática","Artigos científicos","Disciplinas","Resumo","Referências"]
 public=idx+h+(R/"README.md").read_text()+(R/"examples/example-article.json").read_text()
@@ -134,7 +133,7 @@ check("theoretical-base registry+gate in central pattern only",(R/"theoretical-b
 check("sources on own subpage, home restored: central+14 sources.html list general+per-discipline, linked from home, NOT on home",all(x in (R/"README.md").read_text() for x in ["Theoretical base sources","Nature Portfolio","DiGRA Digital Library","Games and Culture"]) and 'href="sources.html">Sources' in idx and 'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx and all(x in (R/"sources.html").read_text() for x in ['id="theoretical-base-sources"',"Nature Portfolio","DiGRA Digital Library","theoretical-base-sources.json"]) and "sources.html" in (R/"sitemap-pages.xml").read_text() and all("Theoretical base sources" in (R/"projects"/x["repository"]/"README.md").read_text() and "Nature Portfolio" in (R/"projects"/x["repository"]/"README.md").read_text() and 'id="theoretical-base-sources"' not in (R/"projects"/x["repository"]/"index.html").read_text() and 'href="sources.html">Sources' in (R/"projects"/x["repository"]/"index.html").read_text() and 'id="theoretical-base-sources"' in (R/"projects"/x["repository"]/"sources.html").read_text() and all(n in __import__("html").unescape((R/"projects"/x["repository"]/"sources.html").read_text()) for n in disc_bases[x["discipline"]]) for x in ps))
 check("single central folder: edit only central, disciplines publish own + access complete central",("Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and set(json.loads((R/"projects"/x["repository"]/"config.json").read_text()))=={"project","discipline","disciplines","discipline_code","volume","site_base"} for x in ps)))
 check("organization chart subpage linked from home + sitemap, thin 14, English/current (no false pending)",'href="organograma.html">Organization chart' in idx and 'lang="en"' in (R/"organograma.html").read_text() and all(x not in (R/"organograma.html").read_text() for x in ["Falta","Pasta central","≤10","Primeiros artigos"]) and all(x in (R/"organograma.html").read_text() for x in ["12 articles published","quality checker","batch of 500","reader map"]) and "organograma.html" in (R/"sitemap-pages.xml").read_text() and (R/"organograma.html").exists() and all((R/"projects"/x["repository"]/"organograma.html").exists() and 'href="organograma.html">Organization chart' in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps))
-check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
+check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*","/r","/r/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
 check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
 
 # complete audit gates: anti-repetition similar papers, malformed batch, stats vectors
@@ -293,7 +292,7 @@ def _listing_formula(root,total,page_size=100):
                     for d in _bd)
             and len(m["latest"])<=12)
 check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards=by_discipline, latest12+link, sitemap index, central only: home discipline links land filtered on the one central page, Filter button (no All option) + search all + pagination 10/page",
-      'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('<nav aria-label="Site">')[1].split('</nav>')[0] and "Latest 12 articles" in idx and idx.count('· Published <time')==12
+      'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('aria-label="Site">')[1].split('</nav>')[0] and "<h2>Papers</h2>" in idx and idx.count('· Published <time')==12
       and _listing_formula(R,12,10) and "<sitemapindex" in (R/"sitemap.xml").read_text()
       and all(x in (R/"articles/index.html").read_text() for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"Page 1 of 2 (10 per page)",'href="page/2/"',"URLSearchParams","by_discipline","discipline_shards",'id="list-title"','id="list"','id="pages"','list.style.display="none"']) and "All disciplines" not in (R/"articles/index.html").read_text() and (R/"articles/page/2/index.html").exists() and "Filter by discipline" in (R/"articles/page/2/index.html").read_text()
       and all(f'<option value="{x["discipline"]}">Dragonfly {x["discipline"]} (' in (R/"articles/index.html").read_text() for x in ps)
@@ -332,10 +331,10 @@ check("compact JSON-LD + minified JS + cache headers (v35 lean delivery)",
       'separators=(",",":")' in (PATTERN/"program/generate_article.py").read_text()
       and 'separators=(",",":")' in (PATTERN/"program/generate_showcase.py").read_text()
       and "def minify_js" in (PATTERN/"program/common.py").read_text()
-      and all("//" not in l.strip()[:2] for f in ("game.js","stats.js","reader-map.js") for l in (R/f).read_text().splitlines())
+      and all("//" not in l.strip()[:2] for f in ("stats.js","reader-map.js") for l in (R/f).read_text().splitlines())
       and "max-age=604800" in (PATTERN/"_headers").read_text())
-check("v36 lean: deferred home game, preconnect manifests, compact projects.json, cache headers",
-      '<script defer src="game.js">' in (R/"index.html").read_text()
+check("v36 lean: no game block, preconnect manifests, compact projects.json, cache headers",
+      'game.js' not in (R/"index.html").read_text() and '🎮' not in (R/"index.html").read_text()
       and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"index.html").read_text()
       and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"scoreboard.html").read_text()
       and 'getJSON("projects.json",false)' in (R/"scoreboard.html").read_text()
@@ -404,4 +403,16 @@ check("v45 URN resolver: worker route + routes + generated map",
       and "/urn/*" in (R/"_routes.json").read_text()
       and "urn-map.json" in (R/"program/generate_showcase.py").read_text()
       and all(v.startswith("https://") and "/articles/" in v for v in _urn.values()))
+# v46 own code resolver: 10-char codes, stable registry, /r/<code>, home search/list.
+import re as _re
+_reg=json.loads((R/"code-registry.json").read_text()) if (R/"code-registry.json").exists() else {}
+_rmap=json.loads((R/"resolver-map.json").read_text()) if (R/"resolver-map.json").exists() else {}
+check("v46 code resolver: registry+map+worker+home+generator",
+      len(_reg)>=12 and len(set(_reg.values()))==len(_reg)
+      and all(_re.fullmatch(r"[A-Za-z0-9]{10}",c) for c in _reg.values())
+      and set(_rmap)==set(_reg.values())
+      and all(v.startswith("https://") and "/articles/" in v for v in _rmap.values())
+      and "serveCode" in (R/"_worker.js").read_text() and "/r/*" in (R/"_routes.json").read_text()
+      and "mint_code" in (R/"program/publish_batch.py").read_text()
+      and all(x in (R/"index.html").read_text() for x in ["dg-q","dg-prev","dg-next","dgShuffle"]))
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

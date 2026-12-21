@@ -1,4 +1,4 @@
-import json,pathlib,re,unicodedata,datetime,os
+import json,pathlib,re,unicodedata,datetime,os,secrets,string
 # SINGLE PATTERN (Paulo 2026-12-20): the pattern (program, standard, sources)
 # lives ONLY in the central repository. PATTERN = where this program lives.
 # R = data root being published (central itself, or one thin discipline repo
@@ -99,3 +99,32 @@ def recognized_source(r):
         if any(d in urls for d in s["domains"]): return s
         if any((" "+a+" ") in (" "+src+" ") for a in s["aliases"]): return s
     return None
+
+CODE_ALPHABET=string.ascii_letters+string.digits  # 62 symbols (Paulo 2026-12-21)
+def mint_code(taken=()):
+    """Own 10-char code (upper+lower+digits), unique vs taken, never reused."""
+    taken=set(taken)
+    while True:
+        c="".join(secrets.choice(CODE_ALPHABET) for _ in range(10))
+        if c not in taken: return c
+
+# Site menu (Paulo 2026-12-21): whole site, two rows of five.
+# Row 1: Home + trophy, Start here, Sources, Statistics, Policies.
+# Row 2: Organization chart, Atom feed, OAI-PMH, Sitemap, Identifier resolver.
+SITE_NAV_CSS=("nav.sitenav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px 14px;margin:16px 0}"
+ "nav.sitenav a{margin:0}nav.sitenav .home{white-space:nowrap}"
+ "@media(max-width:680px){nav.sitenav{display:flex;flex-wrap:wrap;gap:6px 14px}}")
+def site_nav(prefix=""):
+    home=prefix or "./"
+    return ('<nav class="sitenav" aria-label="Site">'
+      f'<span class="home"><a href="{home}">Home</a> '
+      f'<a href="{prefix}scoreboard.html" aria-label="Scoreboard" title="Scoreboard">\U0001f3c6</a></span>'
+      f'<a href="{prefix}start-here.html">Start here</a>'
+      f'<a href="{prefix}sources.html">Sources</a>'
+      f'<a href="{prefix}stats.html">Statistics</a>'
+      f'<a href="{prefix}policies.html">Policies</a>'
+      f'<a href="{prefix}organograma.html">Organization chart</a>'
+      f'<a href="{prefix}feed.xml">Atom feed</a>'
+      f'<a href="{prefix}oai.xml">OAI-PMH</a>'
+      f'<a href="{prefix}sitemap.xml">Sitemap</a>'
+      f'<a href="{prefix}resolver.html">Identifier resolver</a></nav>')

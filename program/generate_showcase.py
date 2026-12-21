@@ -8,11 +8,11 @@ Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
 English only.
 """
 import json, html, datetime, re, math, shutil, urllib.parse, urllib.request
-from common import R, CFG, PATTERN, slugify as _disc_slug, minify_html
+from common import R, CFG, PATTERN, slugify as _disc_slug, minify_html, mint_code, site_nav, SITE_NAV_CSS, site_nav, SITE_NAV_CSS
 
 # SINGLE PATTERN: shared assets live only in the central pattern; every
 # showcase generation refreshes the output copies in the data root.
-for _asset in ("game.js","stats.js","reader-map.js","organograma.html","article-inbox/README.md","article-inbox/schedule.md"):
+for _asset in ("stats.js","reader-map.js","organograma.html","article-inbox/README.md","article-inbox/schedule.md"):
     _src = PATTERN / _asset
     if _src.exists() and (R / _asset).resolve() != _src.resolve():
         (R / _asset).parent.mkdir(parents=True, exist_ok=True); shutil.copy(_src, R / _asset)
@@ -50,6 +50,16 @@ if _org.exists():
         _org.write_text(minify_html(_t.replace("</title>", "</title>" + _seo, 1)), encoding="utf-8")
     else:
         _org.write_text(minify_html(_t), encoding="utf-8")
+    _t = _org.read_text(encoding="utf-8")
+    _t = re.sub(r'<nav aria-label="Site".*?</nav>', site_nav(), _t, count=1, flags=re.S)
+    if "nav.sitenav" not in _t:
+        _t = _t.replace("</style>", SITE_NAV_CSS + "nav.sitenav a{color:#f5a623}</style>", 1)
+    _org.write_text(minify_html(_t), encoding="utf-8")
+    _t = _org.read_text(encoding="utf-8")
+    _t = re.sub(r'<nav aria-label="Site".*?</nav>', site_nav(), _t, count=1, flags=re.S)
+    if "nav.sitenav" not in _t:
+        _t = _t.replace("</style>", SITE_NAV_CSS + "nav.sitenav a{color:#f5a623}</style>", 1)
+    _org.write_text(minify_html(_t), encoding="utf-8")
 arts = []
 if (R / "articles.json").exists():
     arts = json.loads((R / "articles.json").read_text(encoding="utf-8"))
@@ -100,6 +110,29 @@ if _is_central:
                 raise SystemExit(f"central showcase aborted: cannot fetch {_p['articles_json']} ({_ex}); listing left untouched")
         _all_arts += [dict(a, _base=_p["url"]) for a in _rows if isinstance(a, dict)]
 _all_arts.sort(key=lambda a: str(a.get("published_at", "")), reverse=True)
+# Own resolver codes (Paulo 2026-12-21): 10 chars upper+lower+digits, minted
+# ONCE and kept in the central code-registry.json (slug -> code); regeneration
+# never changes a code. New papers may arrive with a code from publish_batch.
+_code_reg_path = R / "code-registry.json"
+_code_reg = {}
+if _code_reg_path.exists():
+    try: _code_reg = json.loads(_code_reg_path.read_text(encoding="utf-8"))
+    except (ValueError, OSError): _code_reg = {}
+_taken = set(_code_reg.values()) | {a.get("code") for a in _all_arts if a.get("code")}
+_seen_code = {}
+for _a in _all_arts:
+    _slug = _a.get("slug", "")
+    if not _slug: continue
+    _code = _a.get("code") or _code_reg.get(_slug)
+    if not _code and _is_central:
+        _code = mint_code(_taken); _taken.add(_code)
+    if _code:
+        if _code in _seen_code and _seen_code[_code] != _slug:
+            raise SystemExit(f"duplicate Dragonfly code {_code} for {_slug} and {_seen_code[_code]}")
+        _seen_code[_code] = _slug; _a["code"] = _code
+        if _is_central: _code_reg[_slug] = _code
+if _is_central:
+    _code_reg_path.write_text(json.dumps(_code_reg, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 # All-articles listing (Central de Estudos layered-index pattern): light entry
 # with counts + paginated per-discipline listing, born ready for 10k/1M papers.
 # Static pages (SEO/no-JS): central all-disciplines listing 10/page with
@@ -115,7 +148,7 @@ _disc_name = CFG.get("discipline") or ""
 _listing_title = f"All {_disc_name} articles" if _disc_name else "All articles"
 def _light(a):
     d = {k: a.get(k, "") for k in
-         ("slug","title","discipline","published_at","published_long","urn","article_type")}
+         ("slug","title","discipline","published_at","published_long","urn","article_type","code","author")}
     if _is_central:  # central search results link to the discipline site
         d["base"] = a.get("_base", "")
     return d
@@ -123,6 +156,7 @@ cards = "".join(
     f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
     f' — Dragonfly {html.escape(a.get("discipline",""))}'
     + (f' · Published <time datetime="{html.escape(str(a.get("published_at","")))}">{html.escape(_long_date(a))}</time>' if a.get("published_at") else "")
+    + (f' · {html.escape(a["code"])}' if a.get("code") else "")
     + '</li>' for a in _all_arts[:12]
 ) or ("<li>Loading articles…</li>" if _is_central else
       "<li>No articles published yet. First batch in preparation.</li>")
@@ -194,7 +228,7 @@ CSS = (":root{--bg:#0b0e17;--card:#121827;--text:#eaeef5;--muted:#a8b6cc;--gold:
        "h2{color:var(--gold-hi)}a{color:var(--gold)}a:hover{color:var(--gold-hi)}"
        "a:focus-visible{outline:3px solid var(--gold-hi);outline-offset:2px}"
        "footer{color:var(--muted);margin-top:32px}.grid{columns:2;padding-left:20px}"
-       ".grid li{margin:6px 0}nav{margin:16px 0}nav a{margin-right:16px}"
+       ".grid li{margin:6px 0}"+SITE_NAV_CSS+
        ".skip{position:absolute;left:-9999px}.skip:focus{position:static}"
        "@media(max-width:560px){.grid{columns:1}}"
        "@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}")
@@ -227,9 +261,7 @@ else:
 footer = (f"<footer>{name} · Paulo Sérgio de Andrade · ORCID "
           f'<a href="{orcid_url}">{orcid}</a> · '
           f'<a href="https://www.matematico10.com.br/">matematico10.com.br</a></footer>')
-nav = ('<nav aria-label="Site"><a href="./">Home</a><a href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a><a href="start-here.html">Start here</a><a href="sources.html">Sources</a><a href="stats.html">Statistics</a><a href="policies.html">Policies</a><a href="organograma.html">Organization chart</a>'
-       '<a href="feed.xml">Atom feed</a><a href="oai.xml">OAI-PMH</a>'
-       '<a href="sitemap.xml">Sitemap</a></nav>')
+nav = site_nav()
 
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name} — Science Communication and Scientific Articles</title>
@@ -241,11 +273,9 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <style>{CSS}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name}</h1><p><strong>A science communication website</strong> with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID <a href="{orcid_url}">{orcid}</a>). Every article carries one persistent identifier — <strong>URN</strong> — with open PDF and LaTeX files.</p></header>
 {nav}<main id="main">
-<div id="dg-score" aria-live="polite"></div><script defer src="game.js"></script>
-<h2>🎮 Game</h2><p>Every article you read is a mission: <strong>+100 points</strong>, level up and earn badges — first article, 10 articles and all 14 disciplines.</p>
 <h2>Disciplines</h2><ul class="grid">{disc}</ul>
-<h2>Latest 12 articles</h2><ul id="dg-articles">{cards}</ul><p><a href="articles/">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}fetch("projects.json").then(r=>r.json()).then(ps=>Promise.all(ps.map(p=>fetch(p.articles_index||(p.url+"articles-index.json")).then(r=>r.ok?r.json():null).catch(()=>null).then(m=>m&&m.latest?m.latest.map(a=>({{...a,base:p.url}})):fetch(p.articles_json).then(r=>r.ok?r.json():[]).catch(()=>[]).then(as=>as.slice(0,12).map(a=>({{...a,base:p.url}}))))))).then(all=>{{const l=all.flat().sort((a,b)=>String(b.published_at||"").localeCompare(String(a.published_at||""))).slice(0,12);if(l.length)document.getElementById("dg-articles").innerHTML=l.map(a=>`<li><a href="${{a.base}}articles/${{encodeURIComponent(a.slug)}}/">${{dgEsc(a.title)}}</a> — Dragonfly ${{dgEsc(a.discipline)}}${{a.published_long?` · Published ${{dgEsc(a.published_long)}}`:""}}</li>`).join("")}}).catch(()=>{{}})</script>
-<h2>How to cite</h2><p>Cite the URN printed at the top of each article. The identifier always leads to the same article, even if the address changes.</p>
+<h2>Papers</h2><p><label>Search <input id="dg-q" type="search" placeholder="code, title or author"></label> <button id="dg-go" type="button">Search</button></p><ul id="dg-articles">{cards}</ul><p><button id="dg-prev" type="button">‹ Previous</button> <span id="dg-page" aria-live="polite"></span> <button id="dg-next" type="button">Next ›</button></p><p><a href="articles/">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}var DG_ALL=[],DG_VIEW=[],DG_PAGE=0;function dgRender(){{var chunk=DG_VIEW.slice(DG_PAGE*10,DG_PAGE*10+10);document.getElementById("dg-articles").innerHTML=chunk.map(function(a){{return '<li><a href="'+(a.base||"")+"articles/"+encodeURIComponent(a.slug)+'/">'+dgEsc(a.title)+"</a> — Dragonfly "+dgEsc(a.discipline)+(a.code?" · "+dgEsc(a.code):"")+"</li>"}}).join("")||"<li>No papers found.</li>";document.getElementById("dg-page").textContent=DG_VIEW.length?("Page "+(DG_PAGE+1)+" of "+Math.max(1,Math.ceil(DG_VIEW.length/10))):"";document.getElementById("dg-prev").disabled=DG_PAGE<=0;document.getElementById("dg-next").disabled=(DG_PAGE+1)*10>=DG_VIEW.length}}function dgShuffle(x){{for(var i=x.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1));var t=x[i];x[i]=x[j];x[j]=t}}return x}}function dgSearch(){{var q=document.getElementById("dg-q").value.trim();var hit=DG_ALL.find(function(a){{return a.code===q}});if(hit){{location.href="https://d-fly.pages.dev/r/"+encodeURIComponent(q);return}}var s=q.toLowerCase();DG_VIEW=s?DG_ALL.filter(function(a){{return (a.title+" "+a.discipline+" "+(a.code||"")+" "+(a.author||"")).toLowerCase().includes(s)}}):DG_ALL;DG_PAGE=0;dgRender()}}document.getElementById("dg-go").onclick=dgSearch;document.getElementById("dg-q").addEventListener("keydown",function(e){{if(e.key==="Enter")dgSearch()}});document.getElementById("dg-prev").onclick=function(){{if(DG_PAGE>0){{DG_PAGE--;dgRender()}}}};document.getElementById("dg-next").onclick=function(){{if((DG_PAGE+1)*10<DG_VIEW.length){{DG_PAGE++;dgRender()}}}};fetch("articles-index.json").then(function(r){{return r.json()}}).then(function(m){{return Promise.all((m.shards||[]).map(function(f){{return fetch(f).then(function(r){{return r.ok?r.json():[]}}).catch(function(){{return[]}})}}))}}).then(function(parts){{DG_ALL=dgShuffle(parts.flat());DG_VIEW=DG_ALL;if(DG_ALL.length)dgRender()}}).catch(function(){{}})</script>
+<h2>How to cite</h2><p>Cite the Dragonfly code printed on each article (it resolves at d-fly.pages.dev/r/&lt;code&gt;) or its URN. The identifier always leads to the same article, even if the address changes.</p>
 <h2>Open access</h2><p>All articles are free to read, with open PDF and LaTeX, under <a href="{license_url}">{license_name}</a>. ISSN: {issn}. See <a href="policies.html">editorial policies, ethics and licensing</a>.</p>
 </main>
 {footer}</body></html>"""
@@ -268,7 +298,7 @@ policies = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 <h2>Archiving and preservation</h2><p>Each article is preserved as HTML, PDF and LaTeX in a public Git repository, listed in the sitemap, Atom feed and OAI-PMH endpoint, with an append-only identifier registry. Identifier: URN (own namespace, active).</p>
 <h2>Indexing and metadata</h2><p>Pages carry Dublin Core, Highwire citation_* and schema.org JSON-LD metadata, plus sitemap.xml, robots.txt, feed.xml and oai.xml for harvesters. No indexing service listing is claimed until confirmed.</p>
 <h2>Accessibility</h2><p>This site aims at WCAG 2.2 AA: semantic landmarks, skip link, visible focus, sufficient contrast, reduced-motion support and full keyboard access.</p>
-<h2>Privacy and paper statistics</h2><p>No tracking cookies and no reader accounts. Each paper shows aggregate statistics (views, unique readers, PDF and LaTeX downloads, citation copies, shares, reading completions, average reading time and scroll depth, referrers, countries, approximate city-level reader locations for the map above (coordinates rounded to about 11 km), devices, browsers, operating systems, languages and campaign sources) on its page and on the <a href="stats.html">statistics dashboard</a>. Unique readers use a daily-rotating hash of IP address and user agent; no raw IP address is stored and nobody is tracked across days. Game progress is stored only in the reader's own browser.</p>
+<h2>Privacy and paper statistics</h2><p>No tracking cookies and no reader accounts. Each paper shows aggregate statistics (views, unique readers, PDF and LaTeX downloads, citation copies, shares, reading completions, average reading time and scroll depth, referrers, countries, approximate city-level reader locations for the map above (coordinates rounded to about 11 km), devices, browsers, operating systems, languages and campaign sources) on its page and on the <a href="stats.html">statistics dashboard</a>. Unique readers use a daily-rotating hash of IP address and user agent; no raw IP address is stored and nobody is tracked across days.</p>
 <h2>Contact</h2><p>Editorial contact via <a href="https://www.matematico10.com.br/">matematico10.com.br</a> · ORCID <a href="{orcid_url}">{orcid}</a>.</p>
 </main>
 {footer}</body></html>"""
@@ -291,6 +321,52 @@ sources_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 {footer}</body></html>"""
 (R / "sources.html").write_text(minify_html(sources_page), encoding="utf-8")
 
+
+
+# Identifier resolver (Paulo 2026-12-21): one more page of the site, English,
+# site pattern, lean. Dragonfly code resolves here; external identifiers go
+# through n2t.net by the prefix:code method (900+ types).
+resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{name} — Identifier Resolver</title>
+<meta name="description" content="Paste a Dragonfly code, DOI, ARK, Handle, URN, ORCID or any identifier and open the article it points to.">
+<link rel="canonical" href="{base}resolver.html">
+<meta name="theme-color" content="#0b0e17">
+{head_extra_for(base + "resolver.html", name + " — Identifier Resolver", "Paste a Dragonfly code, DOI, ARK, Handle, URN, ORCID or any identifier and open the article it points to.")}
+<style>{CSS}input,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px}}#dg-id{{width:min(520px,100%);font-family:ui-monospace,monospace}}.ex button{{margin:4px 4px 0 0;padding:6px 10px;cursor:pointer}}#dg-out{{margin-top:14px;word-break:break-all}}</style></head>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Identifier Resolver</h1><p>Paste any identifier code and open the article it points to. Nothing to install.</p></header>
+{nav}<main id="main">
+<p><label>Identifier <input id="dg-id" type="text" placeholder="SzPM65PEGh, doi:10.15488/4316, ark:/13960/t21c9gb80" autocomplete="off"></label> <button id="dg-go" type="button">Resolve</button></p>
+<p class="ex">Try: <button type="button" data-ex="SzPM65PEGh">SzPM65PEGh</button><button type="button" data-ex="urn:m10:article:lit000001">urn:m10:article:lit000001</button><button type="button" data-ex="ark:/13960/t21c9gb80">ark:/13960/t21c9gb80</button><button type="button" data-ex="doi:10.15488/4316">doi:10.15488/4316</button></p>
+<div id="dg-out" aria-live="polite"></div>
+<h2>What resolves here</h2>
+<p><strong>Dragonfly</strong> code (10 characters, printed on every article) resolves on this site. External identifiers resolve through <a href="https://n2t.net/">n2t.net</a> by the <code>prefix:code</code> method, covering 900+ identifier types: DOI, ARK, Handle, URN, PURL, w3id, ORCID, ISNI, ROR, ISSN, ISBN, arXiv, PMID, PMCID and many more. A bare DOI, ORCID, ISSN or arXiv code also works. The identifier only resolves if it was registered with its resolver.</p>
+</main>
+{footer}<script>
+function dgResolve(v){{v=String(v||"").trim();if(!v)return null;
+v=v.replace(/^https?:\\/\\/n2t\\.net\\//i,"").replace(/^https?:\\/\\/doi\\.org\\//i,"doi:");
+if(/^https?:\\/\\//i.test(v))return["URL",v];
+if(/^[A-Za-z0-9]{{10}}$/.test(v))return["Dragonfly","https://d-fly.pages.dev/r/"+v];
+if(/^urn:m10:/i.test(v))return["Dragonfly URN","https://d-fly.pages.dev/urn/"+v];
+if(/^ark:\\//i.test(v))return["ARK","https://n2t.net/"+v];
+if(/^10\\.\\d{{4,9}}\\//.test(v))return["DOI","https://n2t.net/doi:"+v];
+if(/^\\d{{4}}-\\d{{4}}-\\d{{4}}-\\d{{3}}[\\dX]$/i.test(v))return["ORCID","https://n2t.net/orcid:"+v];
+if(/^\\d{{4}}-\\d{{3}}[\\dX]$/i.test(v))return["ISSN","https://n2t.net/issn:"+v];
+if(/^\\d{{4}}\\.\\d{{4,5}}(v\\d+)?$/i.test(v))return["arXiv","https://n2t.net/arxiv:"+v];
+if(/^[a-z][a-z0-9_-]*:\\S+$/i.test(v))return[v.split(":")[0].toUpperCase(),"https://n2t.net/"+v];
+return null}}
+function dgShow(){{var v=document.getElementById("dg-id").value,r=dgResolve(v),o=document.getElementById("dg-out");
+if(!r){{o.textContent=v.trim()?"Not recognized. Use a Dragonfly code or prefix:code, for example doi:10.15488/4316.":"";return}}
+o.innerHTML="";var p=document.createElement("p");p.textContent=r[0]+" \u2192 ";
+var a=document.createElement("a");a.href=r[1];a.textContent=r[1];p.appendChild(a);o.appendChild(p);
+var b=document.createElement("button");b.type="button";b.textContent="Open article";
+b.onclick=function(){{location.href=r[1]}};o.appendChild(b)}}
+document.getElementById("dg-go").onclick=dgShow;
+document.getElementById("dg-id").addEventListener("keydown",function(e){{if(e.key==="Enter")dgShow()}});
+document.querySelectorAll("[data-ex]").forEach(function(b){{b.onclick=function(){{
+var i=document.getElementById("dg-id"),s=b.getAttribute("data-ex");i.value="";var n=0;
+var t=setInterval(function(){{i.value=s.slice(0,++n);if(n>=s.length){{clearInterval(t);dgShow()}}}},45)}}}});
+</script></body></html>"""
+(R / "resolver.html").write_text(minify_html(resolver_page), encoding="utf-8")
 
 # Statistics dashboard: own subpage, linked from home (home itself only gains the link).
 stats_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -576,6 +652,10 @@ for _old in _disc_dir.glob("*.json"):
 }, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
 # URN resolver map (own resolver, internal namespace): code -> article URL.
 # Worker route /urn/<code> or /urn/urn:m10:article:<code> redirects here.
+(R / "resolver-map.json").write_text(json.dumps({
+    a["code"]: (a.get("_base") or base) + "articles/" + str(a.get("slug","")) + "/"
+    for a in _listing if a.get("code") and a.get("slug")
+}, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
 (R / "urn-map.json").write_text(json.dumps({
     str(a.get("urn","")).rsplit(":",1)[-1]:
         (a.get("_base") or base) + "articles/" + str(a.get("slug","")) + "/"
@@ -608,7 +688,7 @@ def _pagination(cur):
 _search = ""
 if _listing_total:
     _search = ('<p><label>Search all articles <input id="q" type="search" '
-               'placeholder="title, discipline or URN"></label> '
+               'placeholder="code, title, author or discipline"></label> '
                '<button id="go" type="button">Search</button> '
                '<span id="qstat" aria-live="polite"></span></p><ul id="results"></ul>'
                '<script>var SHARDS=' + json.dumps(_shards, separators=(',',':')) + ';'
@@ -622,9 +702,9 @@ if _listing_total:
                'var found=[],loaded=0;st.textContent="Searching…";'
                'for(var i=0;i<SHARDS.length&&found.length<100;i++){'
                'try{var r=await fetch(prefix+SHARDS[i]);var as=r.ok?await r.json():[];loaded++;'
-               'as.forEach(function(a){if(found.length<100&&(a.title+" "+a.discipline+" "+(a.urn||"")).toLowerCase().includes(q))found.push(a)});'
+               'as.forEach(function(a){if(found.length<100&&(a.title+" "+a.discipline+" "+(a.urn||"")+" "+(a.code||"")+" "+(a.author||"")).toLowerCase().includes(q))found.push(a)});'
                'st.textContent="Searching… "+loaded+"/"+SHARDS.length+" index parts, "+found.length+" found";}catch(e){}}'
-               'ul.innerHTML=found.map(function(a){return "<li><a href=\\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\\">"+esc2(a.title)+"</a> — Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+(a.urn?" · "+esc2(a.urn):"")+"</li>"}).join("");'
+               'ul.innerHTML=found.map(function(a){return "<li><a href=\\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\\">"+esc2(a.title)+"</a> — Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+(a.code?" · "+esc2(a.code):"")+(a.urn?" · "+esc2(a.urn):"")+"</li>"}).join("");'
                'st.textContent=found.length+(found.length>=100?" (first 100)":"")+" result(s)";}'
                'document.getElementById("go").onclick=dgSearch;'
                'document.getElementById("q").addEventListener("keydown",function(e){if(e.key==="Enter")dgSearch()});</script>')
@@ -700,7 +780,7 @@ for _n in range(1, _listing_pages + 1):
         f'<li><a href="{a.get("_base","") + "articles/" + a.get("slug","") + "/" if a.get("_base") else _prefix + "articles/" + a.get("slug","") + "/"}">'
         f'{html.escape(a.get("title",""))}</a> — Dragonfly {html.escape(a.get("discipline",""))}'
         + (f' · Published <time datetime="{html.escape(str(a.get("published_at","")))}">{html.escape(_long_date(a))}</time>' if a.get("published_at") else "")
-        + (f' · {html.escape(a["urn"])}' if a.get("urn") else "") + "</li>"
+        + (f' · {html.escape(a["code"])}' if a.get("code") else "") + (f' · {html.escape(a["urn"])}' if a.get("urn") else "") + "</li>"
         for a in _chunk) or "<li>No articles published yet. First batch in preparation.</li>"
     _ld = {"@context": "https://schema.org", "@type": "ItemList",
            "name": _listing_title, "numberOfItems": _listing_total,
@@ -757,7 +837,7 @@ if _page_root.exists():
 
 (R / "robots.txt").write_text(
     f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
-urls = [base, base + "articles/", base + "scoreboard.html", base + "start-here.html", base + "sources.html", base + "stats.html", base + "policies.html", base + "organograma.html"]
+urls = [base, base + "articles/", base + "scoreboard.html", base + "start-here.html", base + "sources.html", base + "stats.html", base + "policies.html", base + "organograma.html", base + "resolver.html"]
 urls += [_page_url(n) for n in range(2, _listing_pages + 1)]
 _art_urls = [((a.get("_base") or base) + "articles/" + a.get("slug", "") + "/", str(a.get("published_at", "")))
              for a in _listing]

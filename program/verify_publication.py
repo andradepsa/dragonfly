@@ -86,7 +86,7 @@ def verify(a,ids,base):
         ("PDF alternate",'type="application/pdf"'),("LaTeX alternate",'type="application/x-tex"'),
 ("deferred stats script",'<script defer src="../../stats.js">'),
         ("justified text","text-align:justify"),("single h1 marker",'<h1 id="article-title">'),
-        ("JSON-LD ScholarlyArticle","ScholarlyArticle"),("license","CC BY 4.0"),("game","dgComplete"),
+        ("JSON-LD ScholarlyArticle","ScholarlyArticle"),("license","CC BY 4.0"),("identifier resolver menu","Identifier resolver"),
         ("declarations","Data Availability"),("references heading","References"),
         ("statistics box","dg-stats"),("statistics script","stats.js"),
         ("counted PDF download","/download?slug="+a["slug"]),("counted LaTeX download","file=tex"),

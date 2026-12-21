@@ -61,7 +61,7 @@ explain the project.**
   Biology `bio000001`, Philosophy `phi000001`, Sociology `soc000001`,
   Literature `lit000001`, General Knowledge `gen000001`, Computer
   Science `com000001`, Game `gam000001` — professional justified pages,
-  SEO/visibility optimized, every generated HTML page minified (common.minify_html) and delivered compressed (Brotli on Cloudflare Pages, gzip on GitHub Pages), compact JSON-LD, minified external JS, Cloudflare _headers cache, deferred home game script, preconnect to discipline manifests on home/scoreboard, compact machine JSON (projects.json, articles-index.json, index shards) (no cache-bust for it on the scoreboard), PDF 10-15 pages, quality >=85. Registries
+  SEO/visibility optimized, every generated HTML page minified (common.minify_html) and delivered compressed (Brotli on Cloudflare Pages, gzip on GitHub Pages), compact JSON-LD, minified external JS, Cloudflare _headers cache, preconnect to discipline manifests on home/scoreboard, compact machine JSON (projects.json, articles-index.json, index shards) (no cache-bust for it on the scoreboard), PDF 10-15 pages, quality >=85. Registries
   are append-only; never reuse a URN.
 - Scoreboard: https://d-fly.pages.dev/scoreboard (discreet trophy icon in
   the menu, auto-refresh; live for the central site and the published
@@ -119,8 +119,9 @@ persistent identifier per article (**URN**, see §6).
 
 Mathematics, Portuguese, English, Chemistry, Physics, History, Geography,
 Biology, Philosophy, Sociology, Literature, General Knowledge,
-Computer Science, **Game** (Game is a discipline of its own, plus a reading
-game layer: +100 points per article read, levels, badges — `game.js`).
+Computer Science, **Game** (Game is a discipline of its own).
+
+Site menu (whole site, two rows of five): Home + trophy, Start here, Sources, Statistics, Policies / Organization chart, Atom feed, OAI-PMH, Sitemap, Identifier resolver. The identifier resolver page (`resolver.html`) resolves the own 10-character Dragonfly code (`/r/<code>`) and external identifiers (DOI, ARK, Handle, URN, ORCID, etc.) through n2t.net by the `prefix:code` method. No game/points block on the site (removed 2026-12-21).
 
 ## 3. Structure — single central folder, one project per discipline
 

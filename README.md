@@ -66,9 +66,6 @@ Every article JSON requires `published_at`: full day/month/year + Greenwich time
 - Append-only registry: a minted number is never reused, even if the article is removed.
 - **ORCID** of the author: [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008) — in `config.json`, required by the pre-test in every article JSON, printed on the showcase, the article page, the LaTeX and the PDF.
 
-## Game
-Same structure as the question pages, with articles instead of questions: every article is a mission, finishing the reading earns **+100 points**, levels at 0/300/700/1500/3000/6000 points, badges (first article, 10 articles, 14 disciplines). Progress is saved on the device (`game.js`, single source; score shown on the showcase page and on every article).
-
 ## Structure
 `index.html` showcase · `articles/<slug>/` page + PDF + LaTeX · `article-inbox/` queue + reservations + schedule · `program/` pre-test, generator, publisher, showcase, projects, tests · `identifier-registry.json` single source of the numbers · `projects/` the 14 discipline projects · `.github/workflows/` automatic publishing.
 
