@@ -539,4 +539,32 @@ check("v57 controlled republish same slug/code, no duplicate, restore on failure
           _pb._prepared(_known),exclude_slug="alpha-paper")
       and bool(_pb.similarity_errors({"slug":"alpha-paper","title":"Alpha beta gamma delta","abstract":"x"},
           _pb._prepared(_known))))
+# v64 code checker (Paulo 2026-12-21): register + verify code/URL in the
+# production line, offline before commit and live after push.
+import tempfile as _tf
+from verify_code import register as _vc_reg, check_offline as _vc_off, check_live as _vc_live
+with _tf.TemporaryDirectory() as _td:
+    _root=pathlib.Path(_td)
+    (_root/"articles/alpha-paper").mkdir(parents=True)
+    (_root/"articles/alpha-paper/index.html").write_text("Dragonfly-AbCdEfGh1234")
+    _e=[{"slug":"alpha-paper","code":"AbCdEfGh1234","title":"Alpha","discipline":"Mathematics",
+         "url":"https://andradepsa.github.io/dragonfly-mathematics/articles/alpha-paper/"}]
+    _missing=_vc_off(_root,_e)
+    _done,_errs=_vc_reg(_root,_e); _again,_errs2=_vc_reg(_root,_e)
+    _conflict=_vc_reg(_root,[dict(_e[0],slug="beta-paper",url="https://x.example/articles/beta-paper/")])[1]
+    def _fetch_ok(url,timeout=20):
+        if "/api/resolve/" in url: return 200,url,json.dumps({"url":_e[0]["url"]})
+        return 200,_e[0]["url"],"Dragonfly-AbCdEfGh1234"
+    def _fetch_bad(url,timeout=20):
+        if "/api/resolve/" in url: return 404,url,json.dumps({"error":"code not found"})
+        return 404,url,"code not found"
+    _live_ok=_vc_live(_e,fetch=_fetch_ok); _live_bad=_vc_live(_e,fetch=_fetch_bad)
+    check("v64 code checker: register idempotent, conflict barred, offline+live gates",
+          bool(_missing) and _done and not _errs and not _errs2 and bool(_conflict)
+          and not _vc_off(_root,_e) and not _live_ok and len(_live_bad)==2
+          and "verify_code.py --report latest-report.json --live" in (R/".github/workflows/publish-articles.yml").read_text()
+          and "verify_code.py --all" in (R/".github/workflows/sync-central.yml").read_text()
+          and "_register_codes" in _pub and "code_error" in _pub
+          and "code checker" in (R/"START-HERE.md").read_text()
+          and "verify_code" in (R/"start-here.html").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Dragonfly code checker (Paulo 2026-12-21): the little program in the
+production line that registers and verifies every paper's Dragonfly code.
+
+Why: a paper was published with code Dragonfly-uUU2K3lZFqxI printed on it,
+but the code was never registered centrally, so the resolver returned
+"code not found". Nobody had tested the code itself. Now the line does,
+automatically, in two gates:
+
+1. OFFLINE, before commit (publish_batch + central sync): register the
+   code -> URL in resolver-map.json/resolve-map.json (idempotent, never
+   overwrites a different URL for the same code) and verify format,
+   registration, exact URL, no duplicate code, code printed on the page.
+   Failure blocks the commit (fail closed, like the showcase gate).
+2. LIVE, after push (publish workflow): for every approved paper, test
+   the generated code and URL for real: GET /api/resolve/Dragonfly-<code>
+   must return this paper's URL, and GET /r/Dragonfly-<code> must open
+   the paper page (200, code visible). Retries while Pages deploys;
+   still failing = workflow red, exact error per paper. Never announce
+   a paper whose code does not resolve.
+
+Usage:
+  python3 program/verify_code.py --report latest-report.json --register
+  python3 program/verify_code.py --report latest-report.json --live
+  python3 program/verify_code.py --all            # offline, every code
+  python3 program/verify_code.py Dragonfly-<code> --live
+Root: $DRAGONFLY_ROOT or cwd (discipline repo or central)."""
+import argparse,concurrent.futures,json,os,pathlib,re,sys,time,urllib.request,urllib.error
+RESOLVER="https://d-fly.pages.dev"
+CODE_RE=re.compile(r"^[A-Za-z0-9]{12}$")
+def bare(v):
+    v=str(v or "").strip()
+    return v[len("Dragonfly-"):] if v.lower().startswith("dragonfly-") else v
+def _load(path,default):
+    try: return json.loads(path.read_text(encoding="utf-8"))
+    except Exception: return default
+def _write(path,obj):
+    tmp=path.with_suffix(path.suffix+".tmp")
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":")),encoding="utf-8"); tmp.replace(path)
+def entries_from_report(root,report_path):
+    rep=_load(pathlib.Path(report_path),{})
+    cfg=_load(root/"config.json",{})
+    base=str(cfg.get("site_base") or RESOLVER).rstrip("/")
+    out=[]
+    for a in rep.get("approved",[]):
+        if not isinstance(a,dict) or not a.get("slug") or not a.get("code"): continue
+        out.append({"slug":a["slug"],"code":bare(a["code"]),"title":a.get("title",""),
+                    "discipline":a.get("discipline",""),
+                    "url":f"{base}/articles/{a['slug']}/"})
+    return out
+def entries_all(root):
+    amap=_load(root/"resolve-map.json",{})
+    return [{"slug":str(v.get("url","")).rstrip("/").rsplit("/",1)[-1],"code":bare(k),
+             "title":v.get("title",""),"discipline":v.get("discipline",""),"url":v.get("url","")}
+            for k,v in amap.items() if isinstance(v,dict) and CODE_RE.match(bare(k))]
+def register(root,entries):
+    """Bind code -> URL in the maps. Idempotent; a code already bound to a
+    DIFFERENT url/slug is an error and nothing is written (never steal or
+    silently move a code). Returns (registered, errors)."""
+    rmap=_load(root/"resolver-map.json",{}); amap=_load(root/"resolve-map.json",{})
+    creg_path=root/"code-registry.json"; creg=_load(creg_path,{}) if creg_path.exists() else None
+    errors=[]; done=[]
+    for e in entries:
+        code,url,slug=e["code"],e["url"],e["slug"]
+        if not CODE_RE.match(code):
+            errors.append(f"{slug}: code {code!r} is not Dragonfly-<12> (12 letters/digits); mint a valid code"); continue
+        old=rmap.get(code)
+        if old and old!=url and not old.rstrip("/").endswith(f"/articles/{slug}"):
+            errors.append(f"{slug}: code Dragonfly-{code} already registered to {old!r}, not {url!r}; codes are never moved or reused"); continue
+        if creg is not None and creg.get(slug) and bare(creg[slug])!=code:
+            errors.append(f"{slug}: code-registry has {creg[slug]!r}, paper has Dragonfly-{code}; keep the registered code"); continue
+        rmap[code]=url
+        amap[code]={"code":code,"title":e.get("title",""),"discipline":e.get("discipline",""),"url":url}
+        if creg is not None: creg[slug]=code
+        done.append(e)
+    if errors: return [],errors
+    _write(root/"resolver-map.json",rmap); _write(root/"resolve-map.json",amap)
+    if creg is not None:
+        tmp=creg_path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(creg,ensure_ascii=False,indent=1,sort_keys=True),encoding="utf-8"); tmp.replace(creg_path)
+    return done,[]
+def check_offline(root,entries):
+    """Registration + URL + printed code, no network. Exact errors."""
+    rmap=_load(root/"resolver-map.json",{}); amap=_load(root/"resolve-map.json",{})
+    errors=[]; seen={}
+    for e in entries:
+        slug,code,url=e["slug"],e["code"],e["url"]
+        if not CODE_RE.match(code):
+            errors.append(f"{slug}: invalid code {code!r} (must be Dragonfly-<12>)"); continue
+        if code in seen and seen[code]!=slug:
+            errors.append(f"duplicate code Dragonfly-{code} for {seen[code]} and {slug}"); continue
+        seen[code]=slug
+        if rmap.get(code)!=url:
+            errors.append(f"{slug}: code Dragonfly-{code} not registered to {url!r} in resolver-map.json (found {rmap.get(code)!r}); register it before publishing")
+        a=amap.get(code) or {}
+        if a.get("url")!=url or bare(a.get("code"))!=code:
+            errors.append(f"{slug}: resolve-map.json entry for Dragonfly-{code} is {a!r}, expected url {url!r}; register it before publishing")
+        page=root/"articles"/slug/"index.html"
+        if page.exists() and f"Dragonfly-{code}" not in page.read_text(encoding="utf-8",errors="ignore"):
+            errors.append(f"{slug}: page articles/{slug}/index.html does not print Dragonfly-{code}")
+    return errors
+def _get(url,timeout=20):
+    req=urllib.request.Request(url,headers={"User-Agent":"Dragonfly-code-check/1.0"})
+    with urllib.request.urlopen(req,timeout=timeout) as r:
+        return r.status,r.geturl(),r.read().decode("utf-8","ignore")
+def _same_paper(url,slug):
+    return str(url or "").rstrip("/").endswith(f"/articles/{slug}")
+def check_live_one(e,fetch=_get):
+    """Test the generated code + URL resolving, for real. Central canonical
+    and discipline URL are both this paper (path must end /articles/<slug>/)."""
+    slug,code=e["slug"],e["code"]; errors=[]
+    try:
+        st,_,body=fetch(f"{RESOLVER}/api/resolve/Dragonfly-{code}")
+        got=json.loads(body)
+        if st!=200 or not _same_paper(got.get("url"),slug):
+            errors.append(f"{slug}: /api/resolve/Dragonfly-{code} returned {st} {body[:200]!r}, expected this paper's URL")
+    except Exception as ex:
+        errors.append(f"{slug}: /api/resolve/Dragonfly-{code} failed ({type(ex).__name__}: {str(ex)[:200]}); code not resolving")
+    try:
+        st,final,body=fetch(f"{RESOLVER}/r/Dragonfly-{code}")
+        if st!=200 or not _same_paper(final,slug):
+            errors.append(f"{slug}: /r/Dragonfly-{code} opened {st} {final!r}, expected the paper page")
+        elif f"Dragonfly-{code}" not in body:
+            errors.append(f"{slug}: resolved page {final} does not print Dragonfly-{code}")
+    except Exception as ex:
+        errors.append(f"{slug}: /r/Dragonfly-{code} failed ({type(ex).__name__}: {str(ex)[:200]}); code not resolving")
+    return errors
+def check_live(entries,retries=1,delay=30,fetch=_get,sleep=time.sleep):
+    pending=list(entries); errors=[]
+    for attempt in range(max(1,retries)):
+        errors=[]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+            for errs in ex.map(lambda e: check_live_one(e,fetch),pending):
+                errors+=errs
+        if not errors: return []
+        bad={e["slug"] for e in pending if any(x.startswith(e["slug"]+":") for x in errors)}
+        pending=[e for e in pending if e["slug"] in bad]
+        if attempt+1<retries: sleep(delay)
+    return errors
+def main(argv=None):
+    p=argparse.ArgumentParser(description="Register and verify Dragonfly codes (offline + live).")
+    p.add_argument("codes",nargs="*",help="Dragonfly-<code> to check")
+    p.add_argument("--root",default=os.environ.get("DRAGONFLY_ROOT") or ".")
+    p.add_argument("--report",help="latest-report.json: check its approved papers")
+    p.add_argument("--all",action="store_true",help="check every registered code")
+    p.add_argument("--register",action="store_true",help="register code->URL in the maps first")
+    p.add_argument("--live",action="store_true",help="also test code+URL resolving live")
+    p.add_argument("--retries",type=int,default=1); p.add_argument("--delay",type=int,default=30)
+    a=p.parse_args(argv); root=pathlib.Path(a.root).resolve()
+    if a.report: entries=entries_from_report(root,a.report)
+    elif a.all: entries=entries_all(root)
+    else:
+        amap=_load(root/"resolve-map.json",{})
+        entries=[]
+        for c in a.codes:
+            v=amap.get(bare(c)) or {}
+            entries.append({"slug":str(v.get("url","")).rstrip("/").rsplit("/",1)[-1] or bare(c),
+                            "code":bare(c),"title":v.get("title",""),"discipline":v.get("discipline",""),
+                            "url":v.get("url","")})
+    errors=[]
+    if a.register and entries:
+        _,errors=register(root,entries)
+    if not errors and entries and (a.report or a.all or a.register):
+        errors=check_offline(root,entries)
+    if not errors and a.live and entries:
+        errors=check_live(entries,retries=a.retries,delay=a.delay)
+    report={"checked":[f"Dragonfly-{e['code']}" for e in entries],"errors":errors,
+            "live":bool(a.live),"registered":bool(a.register)}
+    print(json.dumps(report,ensure_ascii=False,indent=2))
+    if errors:
+        print("CODE CHECK FAILED: do not announce these papers; fix registration/resolver first.",file=sys.stderr)
+        return 1
+    return 0
+if __name__=="__main__": sys.exit(main())

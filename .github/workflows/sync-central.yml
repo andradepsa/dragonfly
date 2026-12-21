@@ -26,6 +26,8 @@ jobs:
         with: {python-version: '3.12'}
       - name: Regenerate central showcase (listing, resolver maps, data)
         run: python3 program/generate_showcase.py
+      - name: Verify every Dragonfly code registered (offline gate)
+        run: python3 program/verify_code.py --all
       - name: Commit only if changed
         run: |
           git config user.name "dragonfly-bot"

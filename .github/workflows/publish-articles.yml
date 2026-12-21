@@ -67,6 +67,8 @@ jobs:
           print(f"- rejected: {len(r.get('rejected', []))}")
           print(f"- deferred to next batch: {len(r.get('deferred', []))}")
           if r.get("showcase_error"): print(f"- SHOWCASE ERROR (commit blocked): {r['showcase_error'][:300]}")
+          if r.get("code_error"): print(f"- CODE ERROR (commit blocked): {r['code_error'][:300]}")
+          for c in r.get("code_check", []): print(f"- code registered+verified offline: {c}")
           for a in r.get("approved", []):
               print(f"- published: {a.get('slug')} ({a.get('urn')})")
           for x in r.get("rejected", []):
@@ -87,3 +89,10 @@ jobs:
             sleep 20
           done
           exit 1
+      - name: Verify Dragonfly codes resolve live (code + URL, after push)
+        # Paulo 2026-12-21: paper out -> test the generated code and URL
+        # resolving for real. Retries while Pages deploys; still failing
+        # = red run with the exact paper/code, never announced as ready.
+        env:
+          DRAGONFLY_ROOT: ${{ github.workspace }}
+        run: python3 .dragonfly-pattern/program/verify_code.py --report latest-report.json --live --retries 10 --delay 30

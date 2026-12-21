@@ -205,6 +205,11 @@ Central de Estudos, but with papers instead of questions:
 reserve → article JSON → **mandatory pre-test** → **anti-repetition** →
 mint **Dragonfly code** → professional **LaTeX** → **PDF compiled from the LaTeX** →
 **publishing test** (whole page + LaTeX + PDF + statistics wiring) →
+**code checker** (`program/verify_code.py`, automatic, Paulo 2026-12-21:
+registers code → URL and verifies it offline before commit; after push it
+tests the generated code and URL resolving live — `/api/resolve/...` and
+`/r/...` must open the paper, retries while Pages deploys; a paper whose
+code does not resolve is never announced) →
 home, article list, sitemap, feed, OAI and statistics page regenerated
 automatically. No manual site update, ever. Maximum **500 articles per batch** (1 batch = 1 commit/push per repository; pushes spaced at least 10 minutes apart, max 6/hour/repository — safely below GitHub limits);
 extras are deferred to the next batch, never lost. A rejected paper leaves
@@ -240,7 +245,9 @@ Every article JSON requires `published_at`: full day/month/year + Greenwich time
    geral2 :00, geral :10, geral3 :20, 10matematico10 :30, ccbuirapuru :40,
    a78247431 :50 (see `article-inbox/schedule.md`). No bursts; GitHub error/
    limit = stop, next window, tell the team.
-6. **Verify:** read `latest-report.json`, then open the **whole live page**
+6. **Verify:** read `latest-report.json` (`code_check` lists the codes
+   registered+verified; `code_error` blocks the commit), confirm the
+   workflow's live code check is green, then open the **whole live page**
    and check it end to end. Deploy can lag and return 404 — wait and
    re-check. **Never show Paulo (or anyone) a link before it returns 200
    live.** Mark the reservation PUBLISHED with the URL.
@@ -306,6 +313,17 @@ case-study, educational, science-communication, game-design) and all
   if the article is removed. 12 articles live (one per discipline
   except Portuguese and English). The old `/urn/...` route stays only
   as hidden compatibility; it is not shown on any page.
+- **Code checker in the production line (Paulo 2026-12-21):** automatic,
+  no manual step. `program/verify_code.py` registers each new code → URL
+  in `resolver-map.json`/`resolve-map.json` and verifies format,
+  registration, exact URL, no duplicate and code printed on the page
+  before commit (failure = nothing committed, exact error in
+  `latest-report.json` `code_error`); after push, the publish workflow
+  re-tests every approved paper live (`--live`): the API must return the
+  paper URL and `/r/Dragonfly-<code>` must open the paper with the code
+  visible. Central sync runs `--all` offline before committing. Manual
+  re-check anytime: `python3 program/verify_code.py --all` or
+  `python3 program/verify_code.py Dragonfly-<code> --live`.
 - **Handle: EXCLUDED by Paulo's decision (2026-12-20).** It costs about
   US$ 50/year. Do not add Handle anywhere.
 - **ARK: requested, awaiting approval — do not use until released.**

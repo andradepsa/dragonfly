@@ -18,6 +18,7 @@ sys.path.insert(0,str(pathlib.Path(__file__).parent))
 from common import R,CFG,PATTERN,norm,published_iso,published_long,mint_code
 from pre_test_article import validate,fingerprint,normalize_fingerprint,sim,correction_report
 from verify_publication import verify
+from verify_code import register as _register_codes,check_offline as _check_codes
 from generate_article import generate
 _PUB=CFG.get('publishing',{})
 MAX_PER_BATCH=int(_PUB.get('max_per_batch',500))
@@ -171,11 +172,26 @@ def main():
         # itself (home, articles list, sitemap, feed, OAI, statistics page).
         _show=subprocess.run([sys.executable,str(PATTERN/"program/generate_showcase.py")],cwd=R,capture_output=True,text=True,check=False,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
         _show_err="" if _show.returncode==0 else (_show.stderr or _show.stdout or "showcase failed")[-500:]
-    else: _show_err=""
-    report={"approved":approved,"rejected":rejected,"deferred":deferred,"test":test,"max_per_batch":MAX_PER_BATCH,"batch_inbox_bytes":total_bytes,"github_safety":"one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository","showcase_error":_show_err}
+        # Code gate (Paulo 2026-12-21): register + verify every approved
+        # paper's Dragonfly code -> URL offline, before commit. A paper
+        # whose code is not registered/resolving never ships (the
+        # Dragonfly-uUU2K3lZFqxI failure). Live resolution is re-tested
+        # after push by the workflow (verify_code.py --live).
+        _code_err=""
+        if approved and not _show_err:
+            _base=str(CFG.get("site_base") or "https://d-fly.pages.dev").rstrip("/")
+            _entries=[{"slug":x["slug"],"code":x["code"],"title":x.get("title",""),
+                       "discipline":x.get("discipline",""),"url":f"{_base}/articles/{x['slug']}/"} for x in approved]
+            _,_errs=_register_codes(R,_entries)
+            _errs=_errs or _check_codes(R,_entries)
+            _code_err="; ".join(_errs)
+    else: _show_err=""; _code_err=""
+    report={"approved":approved,"rejected":rejected,"deferred":deferred,"test":test,"max_per_batch":MAX_PER_BATCH,"batch_inbox_bytes":total_bytes,"github_safety":"one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository","showcase_error":_show_err,"code_error":_code_err,"code_check":[f"Dragonfly-{x['code']}" for x in approved] if not test else []}
     (base/"latest-report.json").parent.mkdir(parents=True,exist_ok=True)
     _write_json(base/"latest-report.json",report,indent=2)
     print(json.dumps(report,ensure_ascii=False,indent=2))
+    if _code_err:
+        raise SystemExit(f"Dragonfly code registration/verification failed, nothing committed: {_code_err}")
     if _show_err:
         # Fail closed (triple check v42): a showcase failure used to live
         # only in latest-report.json with exit 0, so Actions stayed green
