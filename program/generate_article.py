@@ -483,7 +483,7 @@ def generate(a, ids, base=R):
     stats_base = "https://d-fly.pages.dev"
     def dl(file):
         q = urllib.parse.urlencode({"slug": a["slug"], "discipline": a["discipline"], "file": file,
-            "to": f"{canonical}article.{file}"})
+            "to": (pdf_url if file=="pdf" else tex_url)})  # o arquivo mora na disciplina; no central esse endereco nao existe
         return f"{stats_base}/download?{q}"
     dl_pdf, dl_tex = dl("pdf"), dl("tex")
     cite_text = f"{a['title']}. {journal}. Published {published_long(a)}. {display_code(ids.get('code',''))} https://d-fly.pages.dev/r/{display_code(ids.get('code',''))}"
