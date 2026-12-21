@@ -1,0 +1,36 @@
+name: Central activity codes (register all)
+on:
+  schedule:
+    - cron: '42 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: central-codes
+  cancel-in-progress: false
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Register every Central activity code from its URL
+        run: python3 program/central_codes.py
+      - name: Commit maps only if changed
+        run: |
+          if git diff --quiet -- resolver-map.json resolve-map.json; then
+            echo 'Maps unchanged: nothing to commit.'
+            exit 0
+          fi
+          git config user.name 'dragonfly-central-codes'
+          git config user.email 'central-codes@users.noreply.github.com'
+          git add resolver-map.json resolve-map.json
+          git commit -m 'central-codes: register all Central activity codes [skip ci]'
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
