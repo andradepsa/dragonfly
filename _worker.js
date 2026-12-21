@@ -200,11 +200,26 @@ async function serveDownload(request, env) {
   } catch { /* download continues */ }
   return Response.redirect(target.toString(), 302);
 }
+async function serveUrn(request, env) {
+  // Own URN resolver (internal m10 namespace, not an international registry):
+  // /urn/lit000001 or /urn/urn:m10:article:lit000001 -> article page.
+  if (request.method !== "GET" && request.method !== "HEAD")
+    return json({ error: "method not allowed" }, 405);
+  const raw = decodeURIComponent(new URL(request.url).pathname.slice(5)).replace(/^\/+|\/+$/g, "");
+  const code = raw.toLowerCase().replace(/^urn:m10:(article:)?/, "");
+  if (!/^[a-z]{3}\d{6}$/.test(code)) return json({ error: "invalid URN" }, 400);
+  const mapRes = await env.ASSETS.fetch(new URL("/urn-map.json", request.url));
+  if (!mapRes.ok) return json({ error: "resolver map unavailable" }, 503);
+  const target = (await mapRes.json())[code];
+  if (!target) return json({ error: "URN not found", urn: "urn:m10:article:" + code }, 404);
+  return Response.redirect(target, 302);
+}
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/stats") return serveStats(request, env);
     if (pathname === "/download") return serveDownload(request, env);
+    if (pathname === "/urn" || pathname.startsWith("/urn/")) return serveUrn(request, env);
     return env.ASSETS.fetch(request);
   },
 };

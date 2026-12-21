@@ -574,6 +574,13 @@ for _old in _disc_dir.glob("*.json"):
     "by_discipline": _by_discipline, "discipline_shards": _discipline_shards,
     "latest": [_light(a) for a in _listing[:12]],
 }, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
+# URN resolver map (own resolver, internal namespace): code -> article URL.
+# Worker route /urn/<code> or /urn/urn:m10:article:<code> redirects here.
+(R / "urn-map.json").write_text(json.dumps({
+    str(a.get("urn","")).rsplit(":",1)[-1]:
+        (a.get("_base") or base) + "articles/" + str(a.get("slug","")) + "/"
+    for a in _listing if a.get("urn") and a.get("slug")
+}, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
 
 def _page_url(n):  # clean address, no .html (Central pattern)
     return base + "articles/" if n == 1 else f"{base}articles/page/{n}/"

@@ -71,7 +71,7 @@ worker = (R/"_worker.js").read_text(encoding="utf-8") if (R/"_worker.js").exists
 check("statistics worker: all vectors, bots separated, discipline-scoped paper",
       all(x in worker for x in ["pdf_download","tex_download","citation_copy","reading_time",
           "scroll_depth","unique_readers","bot_events","regions","cities","utm_campaigns",
-          "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download"])
+          "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*"] and "serveUrn" in worker)
 idx = (R/"index.html").read_text(encoding="utf-8")
 sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
 check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, thin 14",
