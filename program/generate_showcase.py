@@ -759,7 +759,7 @@ for _f, _d in (("resolver-map.json", _rmap), ("resolve-map.json", _amap)):
         except (ValueError, OSError): pass
 for a in _listing:
     if not (a.get("code") and a.get("slug")): continue
-    _url = (a.get("_base") or base) + "articles/" + str(a.get("slug","")) + "/"
+    _url = "https://d-fly.pages.dev/articles/" + str(a.get("slug","")) + "/"  # o codigo registra sempre a pagina central, nunca a da disciplina/GitHub
     for _k in (a["code"], a.get("legacy_code")):
         if _k:
             _rmap[_k] = _url
