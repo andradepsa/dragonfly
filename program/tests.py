@@ -26,7 +26,7 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     d=R/"test/articles/open-identifiers-for-science-communication"
     check(f"[{disc}] page + tex + pdf generated",all((d/f).exists() for f in ["index.html","article.tex","article.pdf"]))
     h=(d/"index.html").read_text()
-    check(f"[{disc}] URN only, English, justified, no share buttons","urn:m10:article:" in h and "ARK" not in h and "Handle" not in h and '<html lang="en">' in h and "text-align:justify" in h and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"]))
+    check(f"[{disc}] Dragonfly code only, no URN, English, justified, no share buttons","urn:m10" not in h and "Dragonfly-" in h and "ARK" not in h and "Handle" not in h and '<html lang="en">' in h and "text-align:justify" in h and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"]))
     check(f"[{disc}] test minted nothing real",(R/"identifier-registry.json").read_text()==reg_before)
     wf=(R/".github/workflows/publish-articles.yml").read_text()
     check(f"[{disc}] thin caller -> central reusable workflow, least privilege, dispatch triggers","uses: andradepsa/dragonfly/.github/workflows/publish-articles.yml@main" in wf and "contents: write" in wf and "workflow_dispatch" in wf and "repository_dispatch" in wf and "article-inbox/*.json" in wf and not (R/"program").exists())
@@ -78,7 +78,7 @@ d=R/"test/articles/open-identifiers-for-science-communication"
 check("showcase page + tex + pdf generated",all((d/f).exists() for f in ["index.html","article.tex","article.pdf"]))
 check("pdf starts with %PDF",(d/"article.pdf").read_bytes()[:4]==b"%PDF")
 h=(d/"index.html").read_text()
-check("URN only on the page, no ARK/Handle","URN: urn:m10:article:000001" in h and "ARK" not in h and "Handle" not in h)
+check("Dragonfly code only on the page, visible in Article information, no URN/ARK/Handle","<dt>Identifier</dt>" in h and "Dragonfly-" in h and "urn:m10" not in h and ">URN<" not in h and "ARK" not in h and "Handle" not in h)
 check("article page in English",'<html lang="en">' in h and "Abstract" in h and "References" in h and "Finish reading" in h)
 reg=json.loads((R/"identifier-registry.json").read_text())
 check("test minted nothing real",reg["next"]==1 and not reg["articles"])
@@ -158,7 +158,7 @@ check("pre-test rejects non-UTC (not Greenwich) time",any("published_at" in x fo
 bad=copy.deepcopy(base); bad["published_at"]="2999-01-01T00:00:00Z"
 check("pre-test rejects future published_at",any("future" in x for x in validate(bad)))
 check("date+UTC in central pattern (thin 14 inherit it)","published_at" in (R/"program/pre_test_article.py").read_text() and "UTC (GMT)" in (R/"program/common.py").read_text() and "published_long" in (R/"program/generate_article.py").read_text() and "published_at" in (R/"examples/example-article.json").read_text())
-check("start-here handover: page+md, nav+sitemap, thin 14, URN only, no nested broken links", (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","URN is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all(not (R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps) and 'href="<a href' not in (R/"start-here.html").read_text() and all('href="<a href' not in (R/"projects"/x["repository"]/"start-here.html").read_text() for x in ps))
+check("start-here handover: page+md, nav+sitemap, thin 14, Dragonfly code only, no nested broken links", (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","Dragonfly code is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all(not (R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps) and 'href="<a href' not in (R/"start-here.html").read_text() and all('href="<a href' not in (R/"projects"/x["repository"]/"start-here.html").read_text() for x in ps))
 # 10-15 page gate (Paulo correction: not up to 10, not exactly 10)
 check("example PDF is 10-15 pages",10<=_pdf_text.count("\f")<=15)
 # Hard gate: pdfinfo page tree + pdftotext cross-check, fail-closed.
@@ -367,7 +367,7 @@ check("v37 logic: central remote aggregate, discipline guard, indexed anti-repet
       and "LIMIT 5000" in (R/"_worker.js").read_text())
 # v38 re-audit: central fetch failure aborts untouched (proved 12->0 wipe
 # before), inbox JSON deleted only after registry save (crash loses
-# nothing, URN never reused), already-published resubmission cleaned.
+# nothing, code never reused), already-published resubmission cleaned.
 check("v38 re-audit: fail-closed central aggregate, registry-before-unlink, duplicate cleanup",
       "central showcase aborted" in (R/"program/generate_showcase.py").read_text()
       and "approved_files" in (R/"program/publish_batch.py").read_text()
@@ -396,9 +396,9 @@ with tempfile.TemporaryDirectory() as _td:
     check("v43 triple check: bridge blocks commit/push and 'published' on publish failure",
           _info.get("git_push")=="aborted_publish_failed" and len(_calls)==1
           and _rep[0]["status"]=="approved_not_published")
-# v45 own URN resolver: /urn/<code> redirects via generated urn-map.json.
+# v45 legacy /urn/<code> compatibility only (hidden, not shown on pages).
 _urn=json.loads((R/"urn-map.json").read_text()) if (R/"urn-map.json").exists() else {}
-check("v45 URN resolver: worker route + routes + generated map",
+check("v45 legacy URN route hidden compat: worker route + routes + map, not displayed",
       "serveUrn" in (R/"_worker.js").read_text()
       and "/urn/*" in (R/"_routes.json").read_text()
       and "urn-map.json" in (R/"program/generate_showcase.py").read_text()
@@ -439,6 +439,11 @@ check("v53 register URL -> code bound to exact URL, resolve returns URL",
           "privateHost","fetchTitle","dg_code_rate","/api/register/export",
           "register a URL to receive its code"])
       and (R/"program/export_codes.py").exists() and (R/"url-registry.json").exists())
+# v54 title via public oEmbed (YouTube/Vimeo) + fill on re-register.
+check("v54 oEmbed title fallback, re-register fills title same code",
+      all(x in _wk for x in ["fetchKnownOembedTitle","youtube.com/oembed",
+          "vimeo.com/api/oembed.json","UPDATE dg_codes SET title=?",
+          "jsonLdTitle","oembedHref","pdfTitle","genericTitle"]))
 # v51 find a code anywhere it was placed: exact web search + /api/search.
 check("v51 exact web search for unregistered code + /api/search, indexing limit stated",
       all(x in _res for x in ["Find a code on the web","dgSearch","google.com/search?q=",
@@ -460,4 +465,10 @@ check("v52 NOID-adapted mint/bind/resolve, no replacement, credit+licence stated
       and "NOID" in _res and "BSD-type licence" in _res and "without replacement" in _res
       and "bound" in _wk and "serveRegisterApi(request, env)" in _wk
       and "NOID-inspired" in (R/"program/common.py").read_text())
+# v55 Dragonfly code only in articles (Paulo 2026-12-21): Identifier box, no URN shown.
+_arts=[f for x in ps for f in (R/"projects"/x["repository"]/"articles").glob("*/index.html")]
+check("v55 code only in all articles: Identifier box + /r/ link, no urn:m10",
+      len(_arts)==12 and all("urn:m10" not in f.read_text() and "<dt>Identifier</dt>" in f.read_text()
+          and "https://d-fly.pages.dev/r/Dragonfly-" in f.read_text() for f in _arts)
+      and "urn:m10" not in _res and "urn:m10" not in _idx)
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

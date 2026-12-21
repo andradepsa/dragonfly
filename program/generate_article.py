@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the article showcase page (HTML) + professional LaTeX + PDF
-compiled from that LaTeX, with URN. English only.
+compiled from that LaTeX, with the Dragonfly code. English only.
 
 The PDF is ALWAYS compiled from article.tex (Tectonic/XeLaTeX/LuaLaTeX/
 pdfLaTeX). There is no plain-text fallback: if no LaTeX compiler is found,
@@ -135,7 +135,7 @@ def build_tex(a,ids):
     cite=f"{a['title']}. {journal}. Published {published_long(a)}."
     tex=r"""% Dragonfly article - professional LaTeX, compiled to article.pdf.
 % Journal: __JOURNAL__ (no author name in the paper; ORCID only).
-% URN: __URN__
+% Dragonfly code: __CODE__
 % Published: __PUBLISHED_LONG__ (__PUBLISHED_ISO__)
 % ORCID: __ORCID_URL__
 \documentclass[11pt,a4paper]{article}
@@ -215,10 +215,9 @@ __ABSTRACT__
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-URN: \texttt{__URN__}\\[3pt]
-__CODE_LINE__
+Dragonfly code: \texttt{__CODE__} (\url{https://d-fly.pages.dev/r/__CODE__})\\[3pt]
 \textbf{Published:} __PUBLISHED_LONG__\\[3pt]
-\textbf{How to cite:} __CITE__ \texttt{__URN__}\\[3pt]
+\textbf{How to cite:} __CITE__ \texttt{__CODE__}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
 \end{tcolorbox}
 
@@ -247,8 +246,7 @@ __REFERENCES__
       "__ABSTRACT__":tex_body(a["abstract"]),
       "__META_LINE__":(r"\vspace{3pt}{\small\color{dggray}%s\par}"%tex_esc(" · ".join(meta))) if meta else "",
       "__PUBLISHED_LONG__":tex_esc(published_long(a)),"__PUBLISHED_ISO__":published_iso(a),
-      "__URN__":tex_esc(ids["urn"]),
-      "__CODE_LINE__":(r"Dragonfly code: \texttt{%s} (\url{https://d-fly.pages.dev/r/%s})\\[3pt]"%(display_code(ids["code"]),display_code(ids["code"]))) if ids.get("code") else "",
+      "__CODE__":display_code(ids.get("code","")),
       "__CITE__":tex_esc(cite),"__SECTIONS__":secs,"__FLOATS__":floats,
       "__DECLARATIONS__":decl_tex,"__REFERENCES__":"\n".join(refs)}
     for k,v in repl.items(): tex=tex.replace(k,v)
@@ -458,9 +456,9 @@ def generate(a, ids, base=R):
          "image": "https://d-fly.pages.dev/og-image.png",
          "thumbnailUrl": "https://d-fly.pages.dev/og-image.png",
          "datePublished": published_iso(a), "dateModified": published_iso(a),
-         "identifier": [{"@type": "PropertyValue", "propertyID": "URN",
-                         "value": ids["urn"]}] + ([{"@type": "PropertyValue", "propertyID": "Dragonfly code",
-                         "value": display_code(ids["code"])}] if ids.get("code") else []),
+         "identifier": {"@type": "PropertyValue", "propertyID": "Dragonfly code",
+                         "value": display_code(ids.get("code","")),
+                         "url": "https://d-fly.pages.dev/r/" + display_code(ids.get("code",""))},
          "encoding": [
              {"@type": "MediaObject", "encodingFormat": "application/pdf",
               "contentUrl": pdf_url},
@@ -480,7 +478,7 @@ def generate(a, ids, base=R):
             "to": f"{canonical}article.{file}"})
         return f"{stats_base}/download?{q}"
     dl_pdf, dl_tex = dl("pdf"), dl("tex")
-    cite_text = f"{a['title']}. {journal}. Published {published_long(a)}. {ids['urn']}" + (f". {display_code(ids['code'])}" if ids.get("code") else "")
+    cite_text = f"{a['title']}. {journal}. Published {published_long(a)}. {display_code(ids.get('code',''))} https://d-fly.pages.dev/r/{display_code(ids.get('code',''))}"
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(a['title'])} | {esc(journal)}</title>
@@ -528,7 +526,7 @@ def generate(a, ids, base=R):
 <meta name="DC.publisher" content="{esc(journal)}">
 <meta name="DC.language" content="en">
 <meta name="DC.type" content="Text">
-<meta name="DC.identifier" content="{esc(ids['urn'])}">
+<meta name="DC.identifier" content="{esc(display_code(ids.get('code','')))}">
 <meta name="DC.rights" content="CC BY 4.0">
 <meta name="DC.date" content="{published_iso(a)}">
 <meta name="DC.relation" content="{canonical}">
@@ -589,8 +587,7 @@ def generate(a, ids, base=R):
 <nav class="panel" aria-label="Contents"><h2>Contents</h2><ol>{''.join(toc_items)}</ol></nav>
 <section class="panel" aria-label="Article information"><h2>Article information</h2><dl>
 <div><dt>Journal</dt><dd>{esc(journal)}</dd></div>
-<div><dt>URN</dt><dd class="mono">URN: {esc(ids['urn'])}</dd></div>
-{('<div><dt>Dragonfly code</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/'+esc(display_code(ids['code']))+'">'+esc(display_code(ids['code']))+'</a></dd></div>') if ids.get('code') else ''}
+<div><dt>Identifier</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/{esc(display_code(ids.get('code','')))}">{esc(display_code(ids.get('code','')))}</a></dd></div>
 <div><dt>Published</dt><dd><time datetime="{published_iso(a)}">{published_long(a)}</time></dd></div>
 <div><dt>Author ORCID</dt><dd><a href="{CFG['author_orcid_url']}">{CFG['author_orcid_url']}</a></dd></div>
 <div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — open access</dd></div>

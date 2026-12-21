@@ -22,9 +22,9 @@ check("14 projects, one per discipline", len(projects) == 14 and
 check("expansion ready (projects_per_discipline, own code per volume)",
       "projects_per_discipline" in cfg and len({p["code"] for p in projects}) == 14)
 check("ORCID correct everywhere in config", cfg["author_orcid"] == "0009-0007-6299-2008")
-check("no invented ISSN, URN only (no ARK/Handle)",
+check("no invented ISSN, Dragonfly code only (no URN/ARK/Handle in articles)",
       cfg["issn"].startswith("PENDING") and
-      set(cfg["identifiers"])=={"urn_namespace"})
+      set(cfg["identifiers"])=={"dragonfly_code"})
 caller=(R/"pattern/discipline-caller.yml").read_text(encoding="utf-8")
 for p in projects:
     d = R/"projects"/p["repository"]
@@ -132,6 +132,10 @@ check("v53 register URL -> code, exact URL once, title fetched, export for GitHu
       and all(x in worker for x in ["serveRegisterApi","dg_codes","normalizeUrl",
           "privateHost","fetchTitle","/api/register/export"])
       and (R/"program/export_codes.py").exists() and (R/"url-registry.json").exists())
+check("v54 oEmbed title fallback, re-register fills title same code",
+      all(x in worker for x in ["fetchKnownOembedTitle","youtube.com/oembed",
+          "vimeo.com/api/oembed.json","UPDATE dg_codes SET title=?",
+          "jsonLdTitle","oembedHref","pdfTitle","genericTitle"]))
 check("v51 exact web search for unregistered code + /api/search, indexing limit stated",
       all(x in (R/"resolver.html").read_text(encoding="utf-8") for x in
           ["Find a code on the web","dgSearch","/api/search/","not instant",
@@ -143,6 +147,11 @@ check("v52 NOID-adapted minter/binder/resolver, credit+licence, no hidden-place 
            "without replacement","private, hidden or login-only"])
       and "NOID-inspired" in (R/"program/common.py").read_text(encoding="utf-8")
       and "bound" in worker)
+check("v55 Dragonfly code only in articles: Identifier box visible, no URN shown",
+      all("urn:m10" not in f.read_text(encoding="utf-8") and "<dt>Identifier</dt>" in f.read_text(encoding="utf-8")
+          and "https://d-fly.pages.dev/r/Dragonfly-" in f.read_text(encoding="utf-8")
+          for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/index.html"))
+      and "urn:m10" not in idx and "urn:m10" not in (R/"articles/index.html").read_text(encoding="utf-8"))
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]

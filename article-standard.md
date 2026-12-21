@@ -123,7 +123,7 @@ weak criteria named in the report.
 - Whole page checked: title, author, ORCID, publication day/month/year +
   Greenwich (UTC/GMT) time visible and in citation_date/DC.date/JSON-LD,
   abstract, keywords, all sections,
-  declarations, references, license, URN, canonical,
+  declarations, references, license, Dragonfly code, canonical,
   citation_* meta, JSON-LD ScholarlyArticle, game button, no placeholder,
   no Portuguese markers, footer intact
 - LaTeX carries journal name/title/ORCID/identifiers/abstract/keywords/
@@ -131,7 +131,7 @@ weak criteria named in the report.
 - Failure = article rejected in latest-report.json, nothing minted as final
   in test mode; in production the batch report names the exact failure
 
-Identifier: URN only, ready
+Identifier: Dragonfly code only (Dragonfly-<12>, visible in Article information, resolves at d-fly.pages.dev/r/), ready
 (never invented). ISSN pending. Nothing here claims peer review we do not do.
 
 ## Article page on the site (professional journal layout)
@@ -143,7 +143,7 @@ Download PDF / LaTeX / Copy citation / Share actions (no X/LinkedIn/WhatsApp/e-m
 card with keyword chips, numbered sections with real paragraphs and
 superscript citation links to the reference list, justified body text (abstract, sections, declarations, references; hyphenated), styled tables/figures/
 equations, declarations grid, hanging-indent references, and a sticky sidebar
-(Contents, Article information with URN, How to cite, Paper statistics).
+(Contents, Article information with the Dragonfly code, How to cite, Paper statistics).
 Responsive (sidebar stacks on mobile), accessible (skip link, focus rings,
 ARIA labels), print stylesheet, reading-progress bar. Dark site colors
 (#0b0e17 / #121827 / gold #f5a623). Any layout change is made in the central
@@ -166,4 +166,4 @@ Accessibility: skip link, landmarks, labelled controls, 44px targets,
 focus-visible, reduced-motion and forced-colors support, justified text.
 The publication test fails closed on any of these.
 
-Logic audit v37/v38 (2026-12-20): central showcase regeneration aggregates discipline articles.json remotely when projects/ is absent and aborts untouched if a fetch fails (never wipes the listing to 0); approved inbox JSONs are deleted only after the registry is saved, so a crash mid-batch loses nothing and never reuses a URN; a paper of the wrong discipline, or any paper in the central repository, is rejected; anti-repetition is indexed (same thresholds); discipline statistics are scoped to that discipline; GLM bridge never routes to central by fallback and never overwrites a different inbox JSON; registry/articles/report writes are atomic; Actions enforces >=10 minutes between bot pushes and runs the showcase once (inside publish_batch).
+Logic audit v37/v38 (2026-12-20): central showcase regeneration aggregates discipline articles.json remotely when projects/ is absent and aborts untouched if a fetch fails (never wipes the listing to 0); approved inbox JSONs are deleted only after the registry is saved, so a crash mid-batch loses nothing and never reuses a code; a paper of the wrong discipline, or any paper in the central repository, is rejected; anti-repetition is indexed (same thresholds); discipline statistics are scoped to that discipline; GLM bridge never routes to central by fallback and never overwrites a different inbox JSON; registry/articles/report writes are atomic; Actions enforces >=10 minutes between bot pushes and runs the showcase once (inside publish_batch).

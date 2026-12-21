@@ -2,8 +2,7 @@
 """Dragonfly automatic publishing (same inbox pattern as the question pages).
 Reads article-inbox/*.json -> pre-test -> anti-repetition (registry AND the
 same batch: duplicate slug, similar title, similar abstract - the same paper
-with a different name does not pass) -> mints URN (append-only
-registry, numbers are never reused) -> standard showcase page + professional
+with a different name does not pass) -> mints the Dragonfly code (append-only registry, codes are never reused) -> standard showcase page + professional
 LaTeX + PDF compiled from it -> publishing test -> index + sitemap + feed +
 OAI + statistics page + report. English only. Maximum 500 articles per batch (Paulo, 2026-12-20);
 extras stay in the inbox for the next batch (deferred, never lost).
@@ -90,10 +89,10 @@ def main():
             if _done and _done.get("title")==a.get("title") and not errors:
                 # Crash after registry save, before inbox cleanup (or a
                 # resubmission of the same paper): already published with
-                # its URN; drop the redundant inbox copy instead of
+                # its Dragonfly code; drop the redundant inbox copy instead of
                 # rejecting it in every future batch.
                 f.unlink(missing_ok=True)
-                rejected.append({"file":f.name,"reasons":[f"already published as {_done.get('urn')}; redundant inbox copy removed"]}); continue
+                rejected.append({"file":f.name,"reasons":[f"already published as Dragonfly-{_done.get('code')}; redundant inbox copy removed"]}); continue
             errors+=similarity_errors(a,known)
             for fig in a.get("figures",[]) if isinstance(a.get("figures",[]),list) else []:
                 if isinstance(fig,dict) and fig.get("file") and not (R/"article-inbox"/fig["file"]).exists() \
@@ -101,8 +100,7 @@ def main():
                     errors.append(f"figure file missing in article-inbox: {fig['file']}")
         if errors: rejected.append({"file":f.name,"reasons":errors}); continue
         n=reg["next"]+(len(approved) if test else 0); cd=CFG.get("discipline_code","a")
-        ids={             "urn":f"urn:{CFG['identifiers']['urn_namespace']}:article:{cd if cd!='a' else ''}{n:06d}",
-             "code":mint_code({x.get("code") for x in reg["articles"].values()}|{x.get("code") for x in approved})}
+        ids={"code":mint_code({x.get("code") for x in reg["articles"].values()}|{x.get("code") for x in approved})}
         out_dir=base/"articles"/a["slug"]
         pre_existing=out_dir.exists() and a["slug"] in reg["articles"]
         try:
@@ -136,7 +134,7 @@ def main():
             separators=(",",":"))
         # Slim, but only AFTER the registry is safely saved (v38 re-audit):
         # deleting the inbox JSON mid-batch meant a crash lost the paper,
-        # orphaned its folder and reused its URN. Now a crash before this
+        # orphaned its folder and reused its code. Now a crash before this
         # point leaves the JSON in the inbox and the rerun is idempotent.
         for f in approved_files: f.unlink(missing_ok=True)
         # Total automation: one approved JSON updates the whole site by
@@ -153,6 +151,6 @@ def main():
         # only in latest-report.json with exit 0, so Actions stayed green
         # and committed a stale listing. Nonzero stops the commit step;
         # the inbox JSON is still in the repo, so a rerun loses nothing
-        # and no URN is consumed in the pushed history.
+        # and no code is consumed in the pushed history.
         raise SystemExit(f"showcase generation failed, nothing committed: {_show_err}")
 if __name__=="__main__": main()

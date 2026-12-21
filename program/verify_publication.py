@@ -3,7 +3,7 @@
 end to end (page + LaTeX + PDF) against article-standard.md, like the
 question pages verify the whole page after posting."""
 import re,pathlib,shutil,subprocess,html
-from common import CFG,published_iso,published_long,published_citation_date
+from common import display_code,CFG,published_iso,published_long,published_citation_date
 from quality_check import quality_report,MIN_SCORE as QUALITY_MIN
 def ref_text(r):
     if isinstance(r,dict):
@@ -64,7 +64,7 @@ def verify(a,ids,base):
         for label,needle in [("journal name",journal.upper()),("title",a["title"]),
             ("ORCID",CFG["author_orcid"]),("abstract heading","Abstract"),
             ("keywords","Keywords:"),("declarations","Declarations"),
-            ("references","References"),("license","CC BY 4.0"),("URN",ids["urn"]),
+            ("references","References"),("license","CC BY 4.0"),("Dragonfly code",display_code(ids.get("code",""))),
             ("publication day/month/year + Greenwich time",published_long(a))]:
             if needle not in flat: e.append(f"PDF missing {label}")
         for sec in a["sections"]:
@@ -73,7 +73,7 @@ def verify(a,ids,base):
     from generate_article import article_base
     _canon=f"{article_base(a)}/articles/{a['slug']}/"
     for label,needle in [("title",html.escape(a["title"])),("author",a["author"]),("ORCID",CFG["author_orcid"]),
-        ("abstract",html.escape(a["abstract"][:80])),("URN",ids["urn"]),
+        ("abstract",html.escape(a["abstract"][:80])),("Dragonfly code visible",display_code(ids.get("code",""))),
         ("canonical (discipline site, not showcase)",f'rel="canonical" href="{_canon}"'),
         ("citation_pdf_url discipline",f'name="citation_pdf_url" content="{_canon}article.pdf"'),
         ("citation meta","citation_title"),
@@ -106,7 +106,7 @@ def verify(a,ids,base):
         ("article published_time",f'article:published_time" content="{published_iso(a)}"'),
         ("article section",f'article:section" content="{html.escape(a["discipline"])}"'),
         ("DC.creator",f'name="DC.creator" content="{html.escape(a["author"])}"'),
-        ("DC.identifier URN",f'name="DC.identifier" content="{ids["urn"]}"'),
+        ("DC.identifier Dragonfly code",f'name="DC.identifier" content="{display_code(ids.get("code",""))}"'),
         ("DC.relation canonical",f'name="DC.relation" content="{_canon}"'),
         ("citation_author_orcid",'name="citation_author_orcid"'),
         ("citation_fulltext_html_url",f'name="citation_fulltext_html_url" content="{_canon}"'),
@@ -127,7 +127,7 @@ def verify(a,ids,base):
         t=ref_text(r)
         if html.escape(t.split(" http")[0][:60]) not in h: e.append(f"page missing reference: {t[:60]}")
     for label,needle in [("title",a["title"][:60]),("journal name",journal),("ORCID",CFG["author_orcid"]),
-        ("URN",ids["urn"]),
+        ("Dragonfly code",display_code(ids.get("code",""))),
         ("abstract box","Abstract"),("keywords","Keywords:"),("declarations","Declarations"),
         ("references","References"),("bibliography","thebibliography"),("citations",r"\cite{"),
         ("geometry","geometry"),("hyperref metadata","pdftitle"),("masthead/header","fancyhead"),
@@ -141,6 +141,7 @@ def verify(a,ids,base):
     _dm=re.search(r'<meta name="description" content="([^"]*)"',h)
     if not _dm or not (50<=len(html.unescape(_dm.group(1)))<=160):
         e.append("meta description must be 50-160 chars (SEO)")
+    if "urn:m10" in h or "urn:m10" in tex or "urn:m10" in pdf_text: e.append("old URN identifier must not appear (Dragonfly code only)")
     if "d-fly.pages.dev/articles/" in h and "d-fly.pages.dev" not in _canon:
         e.append("canonical/citation URLs point at showcase, not discipline site (SEO)")
     for x in ("sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"):

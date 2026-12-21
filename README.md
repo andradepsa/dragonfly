@@ -1,5 +1,5 @@
 # Dragonfly 🪰
-Scientific publishing by **Paulo Sérgio de Andrade** (ORCID [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008)): articles of **10 to 15 pages** across **14 disciplines**, showcase page + LaTeX + PDF on GitHub, every article with **URN**. **Everything in English — articles, names, showcase and manual. No Portuguese in the articles.**
+Scientific publishing by **Paulo Sérgio de Andrade** (ORCID [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008)): articles of **10 to 15 pages** across **14 disciplines**, showcase page + LaTeX + PDF on GitHub, every article with its **Dragonfly code**. **Everything in English — articles, names, showcase and manual. No Portuguese in the articles.**
 
 **New AI taking over? Start here: [START-HERE.md](START-HERE.md) — complete handover, everything in one page (site: https://d-fly.pages.dev/start-here). Paulo only passes that URL; the page has everything.**
 
@@ -58,16 +58,16 @@ Every article JSON requires `published_at`: full day/month/year + Greenwich time
 2. Reserve the topic in `article-inbox/reservations.md` before writing.
 3. Write only the JSON (model: `examples/example-article.json`): slug, title, `"language": "en"`, discipline (one of the 14, in English), author Paulo Sérgio de Andrade, `"orcid": "0009-0007-6299-2008"`, BNCC code, abstract, keywords, the 5 standard sections for its article_type, declarations, at least 5 structured cited references with a theoretical base beyond BNCC (at least 3 from recognized scientific sources in `theoretical-base-sources.json` — Nature, Science, PNAS, PLOS, SciELO, PubMed, Crossref, DOAJ, UNESCO, OECD and peers — Theoretical Background citing at least 2 distinct ones; BNCC alone never counts), 10 to 15 pages (4,900-8,600 words). **Article text in English only.**
 4. Mandatory pre-test: `python3 program/pre_test_article.py article.json` — only approved articles are posted. The pre-test rejects Portuguese text and non-English discipline names.
-5. Post in your time window (see `article-inbox/schedule.md`) into `article-inbox/`. GitHub Actions validates, mints the URN, generates the showcase page, creates the paper in professional LaTeX (`article.tex`, named **Dragonfly Journal of <Discipline>** in English, no author name in the paper, ORCID only) and compiles the PDF from it, then index and sitemap. Locally you need a LaTeX compiler (XeLaTeX/TinyTeX/TeX Live or Tectonic; or set `DRAGONFLY_LATEX`) — without one, generation fails instead of shipping an unformatted PDF.
+5. Post in your time window (see `article-inbox/schedule.md`) into `article-inbox/`. GitHub Actions validates, mints the Dragonfly code, generates the showcase page, creates the paper in professional LaTeX (`article.tex`, named **Dragonfly Journal of <Discipline>** in English, no author name in the paper, ORCID only) and compiles the PDF from it, then index and sitemap. Locally you need a LaTeX compiler (XeLaTeX/TinyTeX/TeX Live or Tectonic; or set `DRAGONFLY_LATEX`) — without one, generation fails instead of shipping an unformatted PDF.
 6. Check `latest-report.json` and the whole live page; the reservation becomes PUBLISHED with the URL.
 
 ## Identifiers — honest status
-- **URN** `urn:m10:article:mat000001`: ours, resolves on the showcase page. Ready.
+- **Dragonfly code** `Dragonfly-<12>`: ours, visible on the article page, resolves at https://d-fly.pages.dev/r/Dragonfly-<code>. Ready.
 - Append-only registry: a minted number is never reused, even if the article is removed.
 - **ORCID** of the author: [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008) — in `config.json`, required by the pre-test in every article JSON, printed on the showcase, the article page, the LaTeX and the PDF.
 
 ## Structure
-`index.html` showcase · `articles/<slug>/` page + PDF + LaTeX · `article-inbox/` queue + reservations + schedule · `program/` pre-test, generator, publisher, showcase, projects, tests · `identifier-registry.json` single source of the numbers · `projects/` the 14 discipline projects · `.github/workflows/` automatic publishing.
+`index.html` showcase · `articles/<slug>/` page + PDF + LaTeX · `article-inbox/` queue + reservations + schedule · `program/` pre-test, generator, publisher, showcase, projects, tests · `identifier-registry.json` single source of the codes · `projects/` the 14 discipline projects · `.github/workflows/` automatic publishing.
 
 Tests: `python3 program/tests.py` (72 checks, mints nothing real) · Complete audit: `python3 program/audit.py` (58 checks: central pattern + 14 thin, registry/archive consistency, statistics wiring, expansion readiness).
 
@@ -79,7 +79,7 @@ How it works (free plan, no cookies): `stats.js` on every paper posts events to 
 **One-time setup (Cloudflare dashboard, free):** create a D1 database (e.g. `dragonfly-stats`), open the Pages project `d-fly` → Settings → Functions → D1 database bindings, add binding name `DB` → that database (Production), then redeploy the site zip. Until bound, the site works normally and the dashboard says statistics are not counting yet; downloads are never blocked.
 
 ## Total automation
-One approved article JSON in `article-inbox/` is the only human/AI step: pre-test → anti-repetition (duplicate slug, similar title and similar abstract are rejected against the registry AND against the same batch — the same paper with a different name does not pass; a rejected paper leaves nothing published; maximum **500 articles per batch** (1 batch = 1 commit/push per repository, pushes spaced at least 10 minutes apart, max 6/hour/repository — safely below GitHub limits), extras deferred to the next batch, never lost) → URN → professional LaTeX → PDF compiled from it → publishing test (page + LaTeX + PDF + statistics wiring) → home, articles list, sitemap, feed, OAI and statistics page regenerated automatically. No manual site update, ever.
+One approved article JSON in `article-inbox/` is the only human/AI step: pre-test → anti-repetition (duplicate slug, similar title and similar abstract are rejected against the registry AND against the same batch — the same paper with a different name does not pass; a rejected paper leaves nothing published; maximum **500 articles per batch** (1 batch = 1 commit/push per repository, pushes spaced at least 10 minutes apart, max 6/hour/repository — safely below GitHub limits), extras deferred to the next batch, never lost) → Dragonfly code → professional LaTeX → PDF compiled from it → publishing test (page + LaTeX + PDF + statistics wiring) → home, articles list, sitemap, feed, OAI and statistics page regenerated automatically. No manual site update, ever.
 
 Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure, depth, grounded references/links, abstract-conclusion coherence, repetition, readability, originality); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report.
 
