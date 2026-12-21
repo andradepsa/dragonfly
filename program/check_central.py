@@ -17,6 +17,12 @@ Usage: python3 program/check_central.py [--recent N] [--slugs a,b]
        python3 program/check_central.py --self-test
 """
 import argparse, hashlib, html as htmlmod, json, re, sys, time
+from pathlib import Path as _P
+sys.path.insert(0, str(_P(__file__).resolve().parent / "vendor"))
+try:
+    from json_repair import repair_json as _repair_json
+except Exception:
+    _repair_json = None
 import urllib.request, urllib.error
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -150,6 +156,20 @@ def validate_json(data, slug, title=""):
         errors.append(f"JSON ORCID malformed: {orcid!r}")
     return errors
 
+
+def repair_json_text(text):
+    """Correct broken JSON with vendored json-repair 0.64.0 (MIT).
+    Returns (data, repaired_text) or (None, None). Never raises."""
+    if _repair_json is None:
+        return None, None
+    try:
+        repaired = _repair_json(text)
+        if not isinstance(repaired, str):
+            repaired = json.dumps(repaired, ensure_ascii=False)
+        return json.loads(repaired), repaired
+    except Exception:
+        return None, None
+
 def check_json(slug, title, central=CENTRAL):
     url = f"{central}/data/{slug}.json"
     status, ctype, body = fetch(url)
@@ -162,7 +182,12 @@ def check_json(slug, title, central=CENTRAL):
     try:
         data = json.loads(body)
     except Exception as e:
-        return [f"paper JSON invalid/unparseable at {url}: {e}"]
+        repaired, _ = repair_json_text(body.decode("utf-8", "replace"))
+        if repaired is None:
+            return [f"paper JSON invalid/unparseable at {url}: {e} (json-repair could not correct it)"]
+        rest = validate_json(repaired, slug, title)
+        return [f"paper JSON broken at {url}: {e} -- corrected by json-repair; "
+                f"source JSON must be fixed/republished"] + rest
     return validate_json(data, slug, title)
 
 # ---------- HTML validation ----------
@@ -426,7 +451,12 @@ def self_test():
     print(f"SELF-TEST bad JSON errors ({len(bad_jerr)}):")
     for e in bad_jerr:
         print(f"  - {e}")
-    ok = not good_err and len(bad_err) >= 5 and not good_jerr and len(bad_jerr) >= 8
+    broken = '{"slug": "good-paper", "title": "Good Paper" "keywords": ["k1",],}'
+    repaired, repaired_text = repair_json_text(broken)
+    repair_ok = isinstance(repaired, dict) and repaired.get("slug") == "good-paper" \
+        and repaired.get("keywords") == ["k1"]
+    print(f"SELF-TEST json-repair broken JSON corrected: {repair_ok} -> {repaired_text}")
+    ok = not good_err and len(bad_err) >= 5 and not good_jerr and len(bad_jerr) >= 8 and repair_ok
     print("SELF-TEST", "PASS (bad blocked, good passed)" if ok else "FAIL")
     return 0 if ok else 1
 
