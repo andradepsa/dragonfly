@@ -359,15 +359,15 @@ resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><
 <p>Anyone may resolve a Dragonfly code from their own program: free, no sign-up, read-only. Send a GET request and get JSON back with the code, title, discipline and article address; an unknown code returns 404 JSON.</p>
 <p><code>GET https://d-fly.pages.dev/api/resolve/Dragonfly-SzPM65PEGhQE</code></p>
 <p>The bare 12 characters work too: <code>GET https://d-fly.pages.dev/api/resolve/SzPM65PEGhQE</code></p>
-<h2>Generate a code</h2>
-<p>Need a Dragonfly code of your own to use and cite? Generate one here, free, no sign-up: fixed part <code>Dragonfly-</code> plus 12 characters (upper and lower case letters and digits). Nothing is stored and no personal data is collected; the code is created in your browser and is yours to keep.</p>
-<p><button id="dg-gen" type="button">Generate code</button> <output id="dg-new" aria-live="polite"></output> <button id="dg-copy" type="button" hidden>Copy code</button></p>
-<p>Honest note: a code generated here is a fresh identifier for you to use and cite. It only resolves to an article once that code is registered and published on Dragonfly; a loose code by itself does not point anywhere yet.</p>
-<p>Programs can generate one too, read-only, nothing stored: <code>GET https://d-fly.pages.dev/api/generate</code> returns JSON with a new code.</p>
+<h2>Register a URL, get its code</h2>
+<p>Like DOI: register the public https URL of a paper or page and receive its Dragonfly code (<code>Dragonfly-</code> plus 12 characters, upper and lower case letters and digits), free, with no login, no account and no password: just the URL, no personal data. The code is bound to that exact URL: resolving the code returns the URL, and registering the same URL again returns the same code, never a second one. A different URL, even on the same site, gets its own code. We also fetch the page title from the original URL to show with the code; if the title cannot be fetched, the URL is registered without one.</p>
+<p><label>URL <input id="dg-url" type="url" placeholder="https://example.org/paper" autocomplete="off"></label> <input id="dg-website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"> <button id="dg-register" type="button">Register URL</button></p>
+<div id="dg-reg-out" aria-live="polite"></div>
+<p>Programs can register too: <code>POST https://d-fly.pages.dev/api/register</code> with JSON <code>{{"url":"https://example.org/paper"}}</code> returns the code, the URL and the fetched title as JSON. The public registry export is <code>GET https://d-fly.pages.dev/api/register/export</code>.</p>
 <h2>Find a code on the web</h2>
 <p>Put a code on an external page or in a comment? If that code is not registered on Dragonfly yet, resolving it above also shows exact web searches for it (Google, Bing and DuckDuckGo, in quotes) so you can find where it was placed. Honest limit: web search only finds a code after a search engine has indexed that page. It is not instant, and it cannot find a code in a private, hidden or login-only place.</p>
 <p>Programs can get the same searches as JSON, read-only, no sign-up: <code>GET https://d-fly.pages.dev/api/search/Dragonfly-SzPM65PEGhQE</code></p>
-<h2>How the resolver works</h2><p>Each Dragonfly code is minted once, without replacement, bound to one article in the Dragonfly registry, and resolved here code by code to that article. The model follows NOID (Nice Opaque Identifier), the open-source identifier minter, binder and resolver by John A. Kunze at the California Digital Library (BSD-type licence), adapted to this site: secure randomness, a public registry, and exact web search for a code that is not registered yet. No resolver can find a code hidden in a private, hidden or login-only place.</p>
+<h2>How the resolver works</h2><p>Register a URL and receive its code; resolve the code and get the URL back. Each Dragonfly code is minted once, without replacement, bound to one exact URL in the Dragonfly registry (one URL, one code), and resolved here code by code to that URL. The model follows NOID (Nice Opaque Identifier), the open-source identifier minter, binder and resolver by John A. Kunze at the California Digital Library (BSD-type licence), adapted to this site: secure randomness, a public registry, and exact web search for a code that is not registered yet. No resolver can find a code hidden in a private, hidden or login-only place: a resolver only returns the URL that was registered for the code.</p>
 </main>
 {footer}<script>
 function dgResolve(v){{v=String(v||"").trim();if(!v)return null;
@@ -403,23 +403,21 @@ if(r[0]==="Dragonfly"){{var code=r[1].split("/r/")[1];
 fetch("https://d-fly.pages.dev/api/resolve/"+code).then(function(res){{
 if(res.status===404)dgSearch(o,code);
 else if(res.ok)return res.json().then(function(d){{var t=document.createElement("p");
-t.textContent="Registered: "+d.title+" ("+d.discipline+")";o.appendChild(t)}});
+t.textContent="Registered: "+(d.title||d.url)+" ("+d.discipline+")";o.appendChild(t)}});
 else dgSearch(o,code)}}).catch(function(){{dgSearch(o,code)}})}}}}
 document.getElementById("dg-go").onclick=dgShow;
 document.getElementById("dg-id").addEventListener("keydown",function(e){{if(e.key==="Enter")dgShow()}});
-function dgMint(){{var A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",o="",b=new Uint8Array(24);
-while(o.length<12){{crypto.getRandomValues(b);for(var i=0;i<b.length&&o.length<12;i++)if(b[i]<248)o+=A[b[i]%62]}}
-return "Dragonfly-"+o}}
-document.getElementById("dg-gen").onclick=function(){{var o=document.getElementById("dg-new");o.textContent="Generating\u2026";
-function show(c){{o.textContent=c;var cp=document.getElementById("dg-copy");cp.hidden=false;cp.textContent="Copy code";
+document.getElementById("dg-register").onclick=function(){{var o=document.getElementById("dg-reg-out"),u=document.getElementById("dg-url").value.trim();o.textContent="Registering\u2026";
+fetch("/api/register",{{method:"POST",headers:{{"content-type":"application/json"}},body:JSON.stringify({{url:u,website:document.getElementById("dg-website").value}})}}).then(function(r){{return r.json().then(function(d){{return[ r.ok,d]}})}}).then(function(x){{var ok=x[0],d=x[1];o.innerHTML="";
+if(!ok){{o.textContent=d.error||"Registration failed.";return}}
+var p=document.createElement("p");p.textContent=(d.existing?"Already registered. Its code is ":"Registered. Its code is ")+d.code+(d.title?" \u2014 "+d.title:"");o.appendChild(p);
+var a=document.createElement("a");a.href=d.resolver;a.textContent=d.resolver;o.appendChild(a);
+var cp=document.createElement("button");cp.type="button";cp.textContent="Copy code";
 cp.onclick=function(){{function done(){{cp.textContent="Copied"}}
-if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(c).then(done,function(){{}});
-else{{var t=document.createElement("textarea");t.value=c;document.body.appendChild(t);t.select();
-try{{document.execCommand("copy");done()}}catch(e){{}}t.remove()}}}}}}
-function fresh(tries){{var c=dgMint();
-fetch("https://d-fly.pages.dev/api/search/"+c).then(function(r){{return r.json()}}).then(function(d){{
-if(d.registered&&tries<5)fresh(tries+1);else show(c)}}).catch(function(){{show(c)}})}}
-fresh(0)}};
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(d.code).then(done,function(){{}});
+else{{var t=document.createElement("textarea");t.value=d.code;document.body.appendChild(t);t.select();
+try{{document.execCommand("copy");done()}}catch(e){{}}t.remove()}}}};o.appendChild(cp)}}).catch(function(){{o.textContent="Registration failed. Try again."}})}};
+document.getElementById("dg-url").addEventListener("keydown",function(e){{if(e.key==="Enter")document.getElementById("dg-register").click()}});
 document.querySelectorAll("[data-ex]").forEach(function(b){{b.onclick=function(){{
 var i=document.getElementById("dg-id"),s=b.getAttribute("data-ex");i.value="";var n=0;
 var t=setInterval(function(){{i.value=s.slice(0,++n);if(n>=s.length){{clearInterval(t);dgShow()}}}},45)}}}});

@@ -428,12 +428,17 @@ check("v49 Dragonfly-<12> display+resolver+API, legacy 10 kept",
       and "/api/resolve/Dragonfly-SzPM65PEGhQE" in _res and "serveResolveApi" in _wk
       and "bareCode" in _wk and "display_code" in (R/"program/generate_article.py").read_text()
       and "CODE_PREFIX" in (R/"program/common.py").read_text())
-# v50 Generate code button + /api/generate: fresh Dragonfly-<12>, nothing stored.
-check("v50 generate code button + API, honest loose-code note",
-      all(x in _res for x in ["Generate code","dg-gen","dg-copy","dgMint","crypto.getRandomValues",
-          "/api/generate","only resolves to an article once"])
-      and "serveGenerateApi" in _wk and 'pathname === "/api/generate"' in _wk
-      and "Nothing was stored" in _wk)
+# v53 register a URL, get its code (DOI model): loose codes ended.
+check("v53 register URL -> code bound to exact URL, resolve returns URL",
+      all(x in _res for x in ["Register a URL, get its code","dg-register","dg-url",
+          "/api/register","same URL again returns the same code",
+          "resolving the code returns the URL","fetch the page title",
+          "no login, no account and no password"])
+      and "dg-gen" not in _res and "Generate code" not in _res
+      and all(x in _wk for x in ["serveRegisterApi","dg_codes","normalizeUrl",
+          "privateHost","fetchTitle","dg_code_rate","/api/register/export",
+          "register a URL to receive its code"])
+      and (R/"program/export_codes.py").exists() and (R/"url-registry.json").exists())
 # v51 find a code anywhere it was placed: exact web search + /api/search.
 check("v51 exact web search for unregistered code + /api/search, indexing limit stated",
       all(x in _res for x in ["Find a code on the web","dgSearch","google.com/search?q=",
@@ -453,6 +458,6 @@ check("v52 NOID-adapted mint/bind/resolve, no replacement, credit+licence stated
       and all(_valid("Dragonfly-"+c) for c in _batch[:20]) and not _valid("Dragonfly-short")
       and _resolve(_b,"SzPM65PEGhQE")["slug"]=="open-identifiers-for-science-communication" and _rebind
       and "NOID" in _res and "BSD-type licence" in _res and "without replacement" in _res
-      and "bound" in _wk and "serveGenerateApi(request, env)" in _wk
+      and "bound" in _wk and "serveRegisterApi(request, env)" in _wk
       and "NOID-inspired" in (R/"program/common.py").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

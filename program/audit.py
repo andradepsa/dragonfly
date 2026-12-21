@@ -123,10 +123,15 @@ check("v49 code form Dragonfly-<12> + free read-only resolve API",
       "Dragonfly-SzPM65PEGhQE" in idx
       and "/api/resolve/Dragonfly-SzPM65PEGhQE" in (R/"resolver.html").read_text(encoding="utf-8")
       and "serveResolveApi" in worker and (R/"resolve-map.json").exists())
-check("v50 generate code button + /api/generate, nothing stored",
+check("v53 register URL -> code, exact URL once, title fetched, export for GitHub backup",
       all(x in (R/"resolver.html").read_text(encoding="utf-8") for x in
-          ["Generate code","dg-gen","/api/generate","only resolves to an article once"])
-      and "serveGenerateApi" in worker)
+          ["Register a URL, get its code","dg-register","/api/register",
+           "same URL again returns the same code","resolving the code returns the URL",
+           "no login, no account and no password"])
+      and "dg-gen" not in (R/"resolver.html").read_text(encoding="utf-8")
+      and all(x in worker for x in ["serveRegisterApi","dg_codes","normalizeUrl",
+          "privateHost","fetchTitle","/api/register/export"])
+      and (R/"program/export_codes.py").exists() and (R/"url-registry.json").exists())
 check("v51 exact web search for unregistered code + /api/search, indexing limit stated",
       all(x in (R/"resolver.html").read_text(encoding="utf-8") for x in
           ["Find a code on the web","dgSearch","/api/search/","not instant",
