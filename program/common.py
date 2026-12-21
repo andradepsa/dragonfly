@@ -154,11 +154,12 @@ def resolve_code(bindings,code):
 SITE_NAV_CSS=("nav.sitenav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px 14px;margin:16px 0}"
  "nav.sitenav a{margin:0}nav.sitenav .home{white-space:nowrap}"
  "@media(max-width:680px){nav.sitenav{display:flex;flex-wrap:wrap;gap:6px 14px}}")
-def site_nav(prefix=""):
+def site_nav(prefix="",trophy=True):
     home=prefix or "./"
+      cup=f'<a class="trophy"  href="{prefix}scoreboard.html" aria-label="Scoreboard" title="Scoreboard">\U0001f3c6</a>' if trophy else ''
     return ('<nav class="sitenav" aria-label="Site">'
       f'<span class="home"><a href="{home}">Home</a> '
-      f'<a class="trophy"  href="{prefix}scoreboard.html" aria-label="Scoreboard" title="Scoreboard">\U0001f3c6</a></span>'
+      f'{cup}</span>'
       f'<a href="{prefix}start-here.html">Start here</a>'
       f'<a href="{prefix}sources.html">Sources</a>'
       f'<a href="{prefix}stats.html">Statistics</a>'
