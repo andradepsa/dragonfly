@@ -741,3 +741,6 @@ Cada programinha abaixo tem um identificador próprio `Dragonfly-<12>`, cadastra
 ### 14.9 Verificador de tema da Central — fora deste repositório, sem código aqui
 
 O verificador de tema citado no método (§13) como `verificador_tema.py` não está neste repositório nem neste sistema: não há esse arquivo em `program/` nem em outra pasta do `andradepsa/dragonfly`. Por isso ele não ganhou código nesta seção — código de programa tem de resolver para o arquivo real dele no GitHub, e cadastrar uma URL que não é o programa criaria rastreio errado. Se ele for incorporado a este repositório um dia, cadastra-se a URL do arquivo no resolvedor e acrescenta-se o item aqui no mesmo padrão dos §14.1–14.8.
+
+
+Auditoria matematico10 (subpágina oculta): `Dragonfly-AN1z5dSfiMRV`
