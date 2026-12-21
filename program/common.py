@@ -158,7 +158,7 @@ def site_nav(prefix=""):
     home=prefix or "./"
     return ('<nav class="sitenav" aria-label="Site">'
       f'<span class="home"><a href="{home}">Home</a> '
-      f'<a href="{prefix}scoreboard.html" aria-label="Scoreboard" title="Scoreboard">\U0001f3c6</a></span>'
+      f'<a class="trophy"  href="{prefix}scoreboard.html" aria-label="Scoreboard" title="Scoreboard">\U0001f3c6</a></span>'
       f'<a href="{prefix}start-here.html">Start here</a>'
       f'<a href="{prefix}sources.html">Sources</a>'
       f'<a href="{prefix}stats.html">Statistics</a>'
