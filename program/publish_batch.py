@@ -179,7 +179,7 @@ def main():
         # after push by the workflow (verify_code.py --live).
         _code_err=""
         if approved and not _show_err:
-            _base=str(CFG.get("site_base") or "https://d-fly.pages.dev").rstrip("/")
+            _base="https://d-fly.pages.dev"  # o codigo registra sempre a pagina central do artigo, nunca a da disciplina (GitHub)
             _entries=[{"slug":x["slug"],"code":x["code"],"title":x.get("title",""),
                        "discipline":x.get("discipline",""),"url":f"{_base}/articles/{x['slug']}/"} for x in approved]
             _,_errs=_register_codes(R,_entries)
