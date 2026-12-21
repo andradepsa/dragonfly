@@ -68,8 +68,13 @@ explain the project.**
   disciplines). All articles: https://d-fly.pages.dev/articles/ and, per
   discipline, https://andradepsa.github.io/dragonfly-<discipline>/articles/
   (Central de Estudos layered index: light entry with counts, static
-  paginated listing of 100/page, search over lightweight index shards;
-  home/scoreboard show only the latest 10 and link to the full listing).
+  paginated listing, search over lightweight index shards; home/scoreboard
+  show only the latest 10 and link to the full listing). Central only:
+  the all-disciplines listing is 10/page with pagination, a
+  Filter-by-discipline button (pick a discipline, click Filter, and it opens
+  that discipline's own listing; never filter only the 10 items on the
+  current page) and search over all papers. Discipline listings stay
+  100/page with their own search.
   Formula checked by tests/audit: total = listing links = manifest total
   = shard entries, orphans 0 — born ready for 10,000/1,000,000 articles,
   never rebuilt by hand. Statistics dashboard with clickable reader map:
@@ -159,8 +164,10 @@ config.json                 single source: disciplines, ORCID, site_base…
 projects.json               the 14 discipline projects the center calls
 identifier-registry.json    append-only URN registry (per discipline; never reuse)
 articles.json / articles/   published articles; articles/ is also the
-                            all-articles listing (static pages of 100,
-                            articles/page/<n>/, clean address, newest first)
+                            all-articles listing (static paginated pages:
+                            central 10/page + filter + search, discipline
+                            100/page + search; articles/page/<n>/, clean
+                            address, newest first)
 articles-index.json         lightweight manifest (total, by-day, latest 10)
 articles-index/<nnnn>.json  index shards of 1,000 (no abstracts; search)
 sitemap.xml                 sitemap index -> sitemap-pages.xml +

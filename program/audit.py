@@ -87,7 +87,7 @@ check("central home: original, sources/statistics/organograma as subpage links o
       'href="organograma.html">Organization chart' in idx and
       'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx)
 src = json.loads((R/"theoretical-base-sources.json").read_text(encoding="utf-8"))
-def _listing_ok(root,total):
+def _listing_ok(root,total,page_size=100):
     if not (root/"articles-index.json").exists() or not (root/"articles/index.html").exists(): return False
     m=json.loads((root/"articles-index.json").read_text(encoding="utf-8"))
     links=0
@@ -95,13 +95,15 @@ def _listing_ok(root,total):
         f=root/"articles/index.html" if n==1 else root/f"articles/page/{n}/index.html"
         if not f.exists(): return False
         links+=len(re.findall(r'<li><a href="[^"]*articles/[^"/]+/">',f.read_text(encoding="utf-8")))
-    return (m.get("total")==total and links==total and m.get("page_size")==100
+    return (m.get("total")==total and links==total and m.get("page_size")==page_size
             and m.get("shard_size")==1000 and len(m.get("latest",[]))<=10
             and sum(len(json.loads((root/x).read_text(encoding="utf-8"))) for x in m.get("shards",[]))==total
             and "<sitemapindex" in (root/"sitemap.xml").read_text(encoding="utf-8"))
 _central_total=sum(len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))) for p in projects)
-check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards, orphans 0",
-      _listing_ok(R,_central_total) and 'href="articles/">All articles' in idx
+check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards, orphans 0, central only Filter+search+10/page",
+      _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx
+      and all(x in (R/"articles/index.html").read_text(encoding="utf-8") for x in ["Filter by discipline",'id="disc"','id="filter"',"Search all articles",'id="q"',"10 per page"])
+      and all(f'<option value="{p["articles_url"]}">Dragonfly {p["discipline"]} (' in (R/"articles/index.html").read_text(encoding="utf-8") for p in projects)
       and all(_listing_ok(R/"projects"/p["repository"],len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))))
               and 'href="articles/">All articles' in (R/"projects"/p["repository"]/"index.html").read_text(encoding="utf-8") for p in projects),
       f"central total {_central_total}")

@@ -244,7 +244,7 @@ check("publish --test anti-repetition scoped to test batch (example testable whe
       "known=[] if test else" in (R/"program/publish_batch.py").read_text())
 check("tests.py synced identical to all 14 disciplines (runnable in each repo)",
       all((R/"projects"/x["repository"]/"program/tests.py").exists() and (R/"projects"/x["repository"]/"program/tests.py").read_text()==pathlib.Path(__file__).read_text() for x in ps))
-def _listing_formula(root,total):
+def _listing_formula(root,total,page_size=100):
     import re as _re2
     m=json.loads((root/"articles-index.json").read_text())
     links=0
@@ -252,12 +252,14 @@ def _listing_formula(root,total):
         f=root/"articles/index.html" if n==1 else root/f"articles/page/{n}/index.html"
         if not f.exists(): return False
         links+=len(_re2.findall(r'<li><a href="[^"]*articles/[^"/]+/">',f.read_text()))
-    return (m["total"]==total and links==total and m["page_size"]==100 and m["shard_size"]==1000
+    return (m["total"]==total and links==total and m["page_size"]==page_size and m["shard_size"]==1000
             and sum(len(json.loads((root/x).read_text())) for x in m["shards"])==total
             and len(m["latest"])<=10)
-check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards, latest10+link, sitemap index",
+check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards, latest10+link, sitemap index, central only: Filter-by-discipline button + search all + pagination 10/page",
       'href="articles/">All articles' in idx and "Latest articles" in idx
-      and _listing_formula(R,12) and "<sitemapindex" in (R/"sitemap.xml").read_text()
+      and _listing_formula(R,12,10) and "<sitemapindex" in (R/"sitemap.xml").read_text()
+      and all(x in (R/"articles/index.html").read_text() for x in ["Filter by discipline",'id="disc"','id="filter"',"All disciplines (12)","Search all articles",'id="q"',"Page 1 of 2 (10 per page)",'href="page/2/"']) and (R/"articles/page/2/index.html").exists() and "Filter by discipline" in (R/"articles/page/2/index.html").read_text()
+      and all(f'<option value="{x["articles_url"]}">Dragonfly {x["discipline"]} (' in (R/"articles/index.html").read_text() for x in ps)
       and all(_listing_formula(R/"projects"/x["repository"],len(json.loads((R/"projects"/x["repository"]/"articles.json").read_text())))
               and 'href="articles/">All articles' in (R/"projects"/x["repository"]/"index.html").read_text()
               and x.get("articles_index","").endswith("/articles-index.json") for x in ps))

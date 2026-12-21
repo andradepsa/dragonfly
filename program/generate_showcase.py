@@ -48,9 +48,11 @@ if _is_central:
 _all_arts.sort(key=lambda a: str(a.get("published_at", "")), reverse=True)
 # All-articles listing (Central de Estudos layered-index pattern): light entry
 # with counts + paginated per-discipline listing, born ready for 10k/1M papers.
-# Static pages of 100 (SEO/no-JS), lightweight index shards of 1000 (no
-# abstracts) so home/scoreboard fetch only a manifest + latest, never all.
-LIST_PAGE_SIZE = 100
+# Static pages (SEO/no-JS): central all-disciplines listing 10/page with
+# pagination, filter and search (Paulo 2026-12-20); discipline listing
+# 100/page. Lightweight index shards of 1000 (no abstracts) so
+# home/scoreboard/search fetch only a manifest/shards, never everything.
+LIST_PAGE_SIZE = 10 if _is_central else 100
 INDEX_SHARD_SIZE = 1000
 _listing = _all_arts  # central: every discipline; discipline repo: only its own
 _listing_total = len(_listing)
@@ -58,8 +60,11 @@ _listing_pages = max(1, math.ceil(_listing_total / LIST_PAGE_SIZE))
 _disc_name = CFG.get("discipline") or ""
 _listing_title = f"All {_disc_name} articles" if _disc_name else "All articles"
 def _light(a):
-    return {k: a.get(k, "") for k in
-            ("slug","title","discipline","published_at","published_long","urn","article_type")}
+    d = {k: a.get(k, "") for k in
+         ("slug","title","discipline","published_at","published_long","urn","article_type")}
+    if _is_central:  # central search results link to the discipline site
+        d["base"] = a.get("_base", "")
+    return d
 cards = "".join(
     f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
     f' — Dragonfly {html.escape(a.get("discipline",""))}'
@@ -490,15 +495,29 @@ if _listing_total:
                'try{var r=await fetch(prefix+SHARDS[i]);var as=r.ok?await r.json():[];loaded++;'
                'as.forEach(function(a){if(found.length<100&&(a.title+" "+a.discipline+" "+(a.urn||"")).toLowerCase().includes(q))found.push(a)});'
                'st.textContent="Searching… "+loaded+"/"+SHARDS.length+" index parts, "+found.length+" found";}catch(e){}}'
-               'ul.innerHTML=found.map(function(a){return "<li><a href=\""+prefix+"articles/"+encodeURIComponent(a.slug)+"/\">"+esc2(a.title)+"</a> — Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+"</li>"}).join("");'
+               'ul.innerHTML=found.map(function(a){return "<li><a href=\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\">"+esc2(a.title)+"</a> — Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+"</li>"}).join("");'
                'st.textContent=found.length+(found.length>=100?" (first 100)":"")+" result(s)";}'
                'document.getElementById("go").onclick=dgSearch;'
                'document.getElementById("q").addEventListener("keydown",function(e){if(e.key==="Enter")dgSearch()});</script>')
-# NOTE: search links assume discipline site (own articles). Central listing
-# entries live on discipline sites; central search is replaced below.
+# Central only (Paulo 2026-12-20): Filter-by-discipline button + search over
+# ALL papers + pagination 10/page. Filtering routes to that discipline's own
+# paginated listing (100/page + its search), so it stays light and correct at
+# 10k/1M articles -- filtering only the 10 items on the current central page
+# would silently miss the rest. Central search reads the lightweight shards
+# (each entry carries its discipline base URL) and caps at 100 results.
 if _is_central:
-    _search = ('<p>Browse by discipline from the <a href="../">home page</a>, '
-               'or open a discipline to search all of its articles.</p>')
+    _opts = "".join(
+        f'<option value="{html.escape(p.get("articles_url") or (p["url"] + "articles/"))}">'
+        f'Dragonfly {html.escape(p["discipline"])} '
+        f'({sum(1 for a in _listing if a.get("discipline") == p["discipline"])})</option>'
+        for p in CFG["projects"])
+    _filter = ('<p><label>Filter by discipline <select id="disc">'
+               f'<option value="{base}articles/">All disciplines ({_listing_total})</option>'
+               + _opts + '</select></label> '
+               '<button id="filter" type="button">Filter</button></p>'
+               '<script>document.getElementById("filter").onclick=function(){'
+               'var v=document.getElementById("disc").value;if(v)location.href=v};</script>')
+    _search = _filter + _search
 for _n in range(1, _listing_pages + 1):
     _chunk = _listing[(_n - 1) * LIST_PAGE_SIZE:_n * LIST_PAGE_SIZE]
     _prefix = "../" if _n == 1 else "../../../"
@@ -530,10 +549,10 @@ for _n in range(1, _listing_pages + 1):
 <meta property="og:url" content="{_page_url(_n)}">
 {_rel}
 <script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False)}</script>
-<style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}</style></head>
+<style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {_listing_title}</h1><p>{_listing_total} article(s) published, newest first. Page {_n} of {_listing_pages} ({LIST_PAGE_SIZE} per page).</p></header>
 {_nav}<main id="main">
-{_search if _n == 1 else ""}
+{_search if (_n == 1 or _is_central) else ""}
 <ol start="{(_n - 1) * LIST_PAGE_SIZE + 1}">{_items}</ol>
 {_pagination(_n)}
 <p><a href="{_prefix}">← Home</a></p>
