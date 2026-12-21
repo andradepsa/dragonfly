@@ -231,7 +231,7 @@ function bareCode(v) {
 async function staticResolveMap(request, env) {
   try {
     const m = await env.ASSETS.fetch(new URL("/resolve-map.json", request.url));
-    if (m.ok) return await m.json();
+    if (m.ok) { const base = await m.json(); try { const r = await env.ASSETS.fetch(new URL("/resolver-map.json", request.url)); if (r.ok) { const extra = await r.json(); for (const [k, v] of Object.entries(extra)) if (!base[k]) base[k] = { code: "Dragonfly-" + k, title: v, discipline: "auditoria", url: v }; } } catch {} return base; }
   } catch { /* fall through to the live registry */ }
   return null;
 }
