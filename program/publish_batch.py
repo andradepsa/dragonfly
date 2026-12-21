@@ -16,7 +16,7 @@ Usage: python3 program/publish_batch.py [--test]  (--test writes to test/, mints
 import json,os,sys,shutil,pathlib,subprocess
 sys.path.insert(0,str(pathlib.Path(__file__).parent))
 from common import R,CFG,PATTERN,norm,published_iso,published_long,mint_code
-from pre_test_article import validate,fingerprint,normalize_fingerprint,sim
+from pre_test_article import validate,fingerprint,normalize_fingerprint,sim,correction_report
 from verify_publication import verify
 from generate_article import generate
 _PUB=CFG.get('publishing',{})
@@ -47,11 +47,14 @@ def similarity_errors(a,known,exclude_slug=None):
         info,t2,fp2=known["rows"][i]
         if exclude_slug and info.get("slug")==exclude_slug: continue
         if a.get("slug")==info.get("slug"):
-            errors.append(f"duplicate slug (already published or in this batch): {info.get('slug')}")
-        if toks and t2 and (len(toks&t2)/max(1,min(len(toks),len(t2)))>=0.5 or len(toks&t2)/max(1,len(toks|t2))>=0.5):
-            errors.append(f"title too similar to {info.get('slug')} (repeated/similar paper)")
-        if fp and sim(fp,fp2)>=0.5:
-            errors.append(f"abstract too similar to {info.get('slug')} (repeated/similar paper)")
+            errors.append(f"duplicate slug {a.get('slug')!r} (already published or in this batch as '{info.get('title')}'); use a different slug/topic or controlled republish with republish=true and the same code")
+        _tov=len(toks&t2)/max(1,min(len(toks),len(t2))) if toks and t2 else 0
+        _tov2=len(toks&t2)/max(1,len(toks|t2)) if toks and t2 else 0
+        if toks and t2 and (_tov>=0.5 or _tov2>=0.5):
+            errors.append(f"title too similar to published '{info.get('slug')}' (title word overlap {_tov:.0%}/{_tov2:.0%}, must be under 50%; shared words: {sorted(toks&t2)}); choose a genuinely different topic/title, do not rename a repeated paper")
+        _as=sim(fp,fp2) if fp else 0
+        if fp and _as>=0.5:
+            errors.append(f"abstract too similar to published '{info.get('slug')}' (abstract similarity {_as:.2f}, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper")
     return errors
 def _write_json(path,obj,**kw):
     """Atomic: a crash mid-write never corrupts registry/articles/report."""
@@ -76,11 +79,14 @@ def main():
         try:
             a=json.load(open(f,encoding="utf-8"))
         except Exception as ex:
-            rejected.append({"file":f.name,"reasons":["invalid JSON: "+str(ex)[:200]]}); continue
+            _where=f" at line {ex.lineno}, column {ex.colno}" if isinstance(ex,json.JSONDecodeError) else ""
+            _reason=f"invalid JSON in {f.name}{_where}: {ex}; fix the JSON syntax exactly there (check quotes, commas, braces and HTML entities like &quot; - use plain \" inside strings), return the complete corrected JSON"
+            rejected.append({"file":f.name,"reasons":[_reason],
+              "correction_report":"=== DRAGONFLY CORRECTION REPORT - paste this whole block to the GLM ===\n1. "+_reason+"\n=== END OF CORRECTION REPORT ==="}); continue
         try:
             errors=validate(a)
         except Exception as ex:
-            errors=["pre-test error: "+str(ex)[:200]]
+            errors=[f"pre-test crashed on this JSON ({type(ex).__name__}: {str(ex)[:200]}); check field types: slug/title/abstract/discipline/author/orcid/language/article_type as text, keywords/figures/tables/equations as lists, sections/references as lists of objects, declarations as object"]
         if isinstance(a,dict):
             _exp=CFG.get("discipline")
             if _exp and a.get("discipline")!=_exp:
@@ -93,10 +99,10 @@ def main():
             # duplicate article and never a new code.
             _republish=a.get("republish") is True
             if _republish:
-                if test: errors.append("republish: real registry required (not --test)")
-                elif not _done: errors.append("republish: slug not in registry")
-                elif a.get("code")!=_done.get("code"): errors.append("republish: code does not match registry code for this slug")
-                elif a.get("discipline")!=_done.get("discipline"): errors.append("republish: discipline does not match registry")
+                if test: errors.append("republish=true rejected in --test mode: republish needs the real registry; submit without --test")
+                elif not _done: errors.append(f"republish=true but slug {a.get('slug')!r} is not in this discipline registry; remove republish for a new paper or fix the slug to the published one")
+                elif a.get("code")!=_done.get("code"): errors.append(f"republish code mismatch for slug {a.get('slug')!r}: JSON code={a.get('code')!r}, registry code={_done.get('code')!r}; set code exactly to the registry code")
+                elif a.get("discipline")!=_done.get("discipline"): errors.append(f"republish discipline mismatch for slug {a.get('slug')!r}: JSON discipline={a.get('discipline')!r}, registry discipline={_done.get('discipline')!r}; route to the {_done.get('discipline')} repository")
             if _done and not _republish and _done.get("title")==a.get("title") and not errors:
                 # Crash after registry save, before inbox cleanup (or a
                 # resubmission of the same paper): already published with
@@ -105,11 +111,11 @@ def main():
                 f.unlink(missing_ok=True)
                 rejected.append({"file":f.name,"reasons":[f"already published as Dragonfly-{_done.get('code')}; redundant inbox copy removed"]}); continue
             errors+=similarity_errors(a,known,exclude_slug=a.get("slug") if _republish and _done else None)
-            for fig in a.get("figures",[]) if isinstance(a.get("figures",[]),list) else []:
+            for _fi,fig in enumerate(a.get("figures",[]) if isinstance(a.get("figures",[]),list) else [],1):
                 if isinstance(fig,dict) and fig.get("file") and not (R/"article-inbox"/fig["file"]).exists() \
                    and not (base/"articles"/a.get("slug","")/fig["file"]).exists():
-                    errors.append(f"figure file missing in article-inbox: {fig['file']}")
-        if errors: rejected.append({"file":f.name,"reasons":errors}); continue
+                    errors.append(f"figure {_fi} file {fig['file']!r} missing: upload that exact file into article-inbox/ next to the JSON, or remove the file field")
+        if errors: rejected.append({"file":f.name,"reasons":errors,"correction_report":correction_report(a,errors)}); continue
         n=reg["next"]+(len(approved) if test else 0); cd=CFG.get("discipline_code","a")
         _republish=a.get("republish") is True and not test
         ids={"code":reg["articles"][a["slug"]]["code"] if _republish else mint_code({x.get("code") for x in reg["articles"].values()}|{x.get("code") for x in approved})}
@@ -128,14 +134,14 @@ def main():
             generate(a,ids,base=base)
             errors=verify(a,ids,base)
         except Exception as ex:
-            errors=["generation/LaTeX compilation: "+str(ex)[:500]]
+            errors=[f"generation/LaTeX compilation failed ({type(ex).__name__}): {str(ex)[:500]}; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"]
         if errors:
             if _backup and _backup.exists():
                 if out_dir.exists(): shutil.rmtree(out_dir)
                 _backup.replace(out_dir)  # previous published paper restored intact
             elif not pre_existing and out_dir.exists():
                 shutil.rmtree(out_dir)  # rejected paper leaves nothing published
-            rejected.append({"file":f.name,"reasons":errors}); continue
+            rejected.append({"file":f.name,"reasons":errors,"correction_report":correction_report(a,errors)}); continue
         if _backup and _backup.exists(): shutil.rmtree(_backup)
         entry={"slug":a["slug"],"title":a["title"],"discipline":a["discipline"],"bncc":a.get("bncc",""),
                "article_type":a.get("article_type",""),"author":a["author"],"orcid":a["orcid"],

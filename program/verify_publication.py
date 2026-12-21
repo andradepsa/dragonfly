@@ -43,10 +43,13 @@ def pdf_page_count(path):
 def verify(a,ids,base):
     e=[]
     _q=quality_report(a)
-    if not _q["approved"]: e.append(f"content quality {_q['score']}/100 below minimum {QUALITY_MIN}")
+    if not _q["approved"]:
+        _weak=", ".join(f"{k} {_q['criteria'][k]['score']}/{_q['criteria'][k]['max']}" for k in _q.get("weak_criteria",[]))
+        _notes="; ".join(f"{k}: {'; '.join(_q['criteria'][k]['notes'])}" for k in _q.get("weak_criteria",[]) if _q['criteria'][k]['notes'])
+        e.append(f"content quality {_q['score']}/100 barred (minimum {QUALITY_MIN} and every criterion >=80% of its max; weak: {_weak or 'none'}; hard: {'; '.join(_q.get('hard_failures',[])) or 'none'}; fix exactly: {_notes or 'see quality_check.py correction report'})")
     d=pathlib.Path(base)/"articles"/a["slug"]
     for f in ("index.html","article.json","article.tex","article.pdf"):
-        if not (d/f).exists(): e.append(f"missing {f}")
+        if not (d/f).exists(): e.append(f"missing generated file {d/f} (generator must produce index.html + article.json + article.tex + article.pdf in articles/{a['slug']}/)")
     if e: return e
     # One page pattern everywhere (Paulo 2026-12-21): per-paper page in
     # the discipline with collapsed menu + site_nav, ready PDF/LaTeX,
@@ -61,8 +64,8 @@ def verify(a,ids,base):
         if (_pat/_f).exists(): h+=(_pat/_f).read_text(encoding="utf-8")
     tex=(d/"article.tex").read_text(encoding="utf-8")
     pdf=(d/"article.pdf").read_bytes()
-    if not pdf.startswith(b"%PDF"): e.append("PDF is not a real PDF")
-    if len(pdf)<15000: e.append(f"PDF too small to be a typeset paper: {len(pdf)} bytes")
+    if not pdf.startswith(b"%PDF"): e.append(f"article.pdf is not a real PDF (starts with {pdf[:8]!r}, expected b'%PDF'); recompile from article.tex")
+    if len(pdf)<15000: e.append(f"article.pdf too small to be a typeset paper: {len(pdf)} bytes (expected at least 15000); recompile the full LaTeX")
     journal=f"Dragonfly Journal of {a['discipline']}"
     pdf_text=""
     _npages,_perr=pdf_page_count(d/"article.pdf")
@@ -77,7 +80,7 @@ def verify(a,ids,base):
             ("keywords","Keywords:"),("declarations","Declarations"),
             ("references","References"),("license","CC BY 4.0"),("Dragonfly code",display_code(ids.get("code",""))),
             ("publication day/month/year + Greenwich time",published_long(a))]:
-            if needle not in flat: e.append(f"PDF missing {label}")
+            if needle not in flat: e.append(f"PDF missing {label}: expected text {needle[:80]!r} not found in extracted PDF text")
         for sec in a["sections"]:
             if sec["title"] not in flat: e.append(f"PDF missing section: {sec['title']}")
         if a["author"] in flat: e.append("author name must not appear in the paper (journal name + ORCID only)")
@@ -131,13 +134,14 @@ def verify(a,ids,base):
         ("DC.date",'DC.date'),
         ("article:published_time","article:published_time"),
         ("JSON-LD datePublished",'datePublished')]:
-        if needle not in h: e.append(f"page missing {label}")
+        if needle not in h: e.append(f"page/JSON missing {label}: expected {needle[:80]!r} not found in article.json + paper.html + _worker.js")
     for s in a["sections"]:
-        if s["title"] not in h or s["text"][:60] not in h: e.append(f"page missing section: {s['title']}")
-        if s["title"] not in tex: e.append(f"LaTeX missing section: {s['title']}")
-    for r in a["references"]:
+        if s["title"] not in h: e.append(f"page/JSON missing section title {s['title']!r}")
+        elif s["text"][:60] not in h: e.append(f"page/JSON missing section '{s['title']}' body (expected text starting {s['text'][:60]!r})")
+        if s["title"] not in tex: e.append(f"LaTeX missing section {s['title']!r} (expected a section with exactly this title in article.tex)")
+    for i,r in enumerate(a["references"],1):
         t=ref_text(r)
-        if t.split(" http")[0][:60] not in h and str(r.get("title",""))[:60] not in h: e.append(f"page missing reference: {t[:60]}")
+        if t.split(" http")[0][:60] not in h and str(r.get("title",""))[:60] not in h: e.append(f"page/JSON missing reference [{i}]: expected {t[:80]!r}")
     for label,needle in [("title",a["title"][:60]),("journal name",journal),("ORCID",CFG["author_orcid"]),
         ("Dragonfly code",display_code(ids.get("code",""))),
         ("abstract box","Abstract"),("keywords","Keywords:"),("declarations","Declarations"),
@@ -146,16 +150,18 @@ def verify(a,ids,base):
         ("section styling","titleformat"),("license","CC BY 4.0"),
         ("publication date+UTC in LaTeX",published_long(a)),
         ("publication ISO UTC in LaTeX",published_iso(a))]:
-        if needle not in tex: e.append(f"LaTeX missing {label}")
+        if needle not in tex: e.append(f"LaTeX missing {label}: expected {needle[:80]!r} in article.tex")
     if a["author"] in tex: e.append("author name must not appear in the LaTeX paper (journal name + ORCID only)")
-    if '<html lang="en">' not in h: e.append("page lang is not en")
+    if '<html lang="en">' not in h: e.append('page lang is not en: expected <html lang="en"> in the generated page')
     _desc=" ".join(str(a.get("abstract","")).split())
-    if len(_desc)<50: e.append("abstract too short for meta description (SEO)")
-    if "urn:m10" in (d/"article.json").read_text(encoding="utf-8") or "urn:m10" in tex or "urn:m10" in pdf_text: e.append("old URN identifier must not appear (Dragonfly code only)")
-    if _data.get("canonical")!=_canon: e.append("article.json canonical is not the central single page")
-    if _data.get("pdf_url")!=_pdf: e.append("article.json pdf_url does not preserve discipline PDF URL")
+    if len(_desc)<50: e.append(f"abstract too short for meta description (SEO): {len(_desc)} chars, need at least 50 (abstract itself must be 150-250 words)")
+    _urn_where=[n for n,t in [("article.json",(d/"article.json").read_text(encoding="utf-8")),("article.tex",tex),("article.pdf text",pdf_text)] if "urn:m10" in t]
+    if _urn_where: e.append(f"old URN identifier 'urn:m10' must not appear (Dragonfly code only); found in: {', '.join(_urn_where)}")
+    if _data.get("canonical")!=_canon: e.append(f"article.json canonical is {_data.get('canonical')!r}, required exactly {_canon!r} (central single page)")
+    if _data.get("pdf_url")!=_pdf: e.append(f"article.json pdf_url is {_data.get('pdf_url')!r}, required exactly {_pdf!r} (discipline PDF URL preserved)")
     for x in ("sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"):
-        if x in h: e.append(f"share button must not be on article page (owner decision): {x}")
+        if x in h: e.append(f"share button {x!r} must not be on article page (owner decision: no Share on X/LinkedIn/WhatsApp/E-mail); remove it from the page pattern")
     for x in ("lorem","placeholder","TODO"):
-        if x in h or x in tex: e.append(f"placeholder in output: {x}")
+        _ph=[n for n,t in [("page/JSON",h),("article.tex",tex)] if x in t]
+        if _ph: e.append(f"placeholder {x!r} in output ({', '.join(_ph)}); replace with real content")
     return e

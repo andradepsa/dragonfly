@@ -211,6 +211,42 @@ for ref in bad["references"]: ref["year"]=1990
 check("quality checker: literature not current loses reference points",
       quality_report(bad)["criteria"]["references"]["score"]<_q["criteria"]["references"]["score"])
 check("quality checker in central pattern only",(R/"program/quality_check.py").exists() and all(not (R/"projects"/x["repository"]/"program").exists() for x in ps))
+# Precise correction report (Paulo 2026-12-21): program tells the GLM
+# exactly where, current value, required value and exact action - nobody
+# indicates the correction by hand. Self-sufficient block, paste-ready.
+from pre_test_article import correction_report as _corr
+from quality_check import correction_block as _qblock, format_report as _qfmt
+bad=copy.deepcopy(base)
+for ref in bad["references"]:
+    ref["source"]="Unknown Blog"; ref["database"]="Unknown Blog"; ref.pop("source_site",None); ref.pop("doi",None); ref["url"]="https://example.org/paper"
+bad["sections"][0]["text"]+=" Prior work [99] agrees."
+_errs=validate(bad); _rep=_corr(bad,_errs)
+check("correction report: paste-ready block, slug, exact targets, complete JSON order",
+      _rep.startswith("=== DRAGONFLY CORRECTION REPORT") and base["slug"] in _rep
+      and "5500-6200 words" in _rep and "COMPLETE corrected JSON" in _rep
+      and "END OF CORRECTION REPORT" in _rep and "\n1. " in _rep)
+check("correction report: recognized-source error names refs, current source/database, exact alias fix",
+      any("NOT recognized" in x and "[1] source='Unknown Blog'" in x and "'scielo'" in x and "'oxford academic'" in x and "database" in x for x in _errs))
+check("correction report: orphan citation named with existing range",
+      any("[99]" in x and "only" in x and "references exist" in x for x in _errs))
+bad=copy.deepcopy(base)
+bad["references"].append({"authors":"Extra, E.","year":2024,"title":"An uncited extra reference","source":"SciELO","database":"scielo","url":"https://www.scielo.br/extra"})
+check("correction report: uncited error names the exact reference number",
+      any("never cited" in x and f"[{len(bad['references'])}]" in x for x in validate(bad)))
+bad=copy.deepcopy(base); bad["sections"][2]["text"]=" ".join(["word"]*400)+"."
+_qb=quality_report(bad)
+check("correction report: readability note gives paragraph size, section and 350 limit",
+      any("350" in x and "400" in x for x in _qb["criteria"]["readability"]["notes"]))
+check("quality correction block: hard+notes numbered, paste-ready",
+      "DRAGONFLY CORRECTION REPORT" in _qblock(_qb,base["slug"]) and "5500-6200" in _qblock(_qb,base["slug"])
+      and "DRAGONFLY CORRECTION REPORT" in _qfmt(quality_report(bad),base["slug"]))
+check("publish_batch rejected carries correction_report for the GLM",
+      "correction_report" in (R/"program/publish_batch.py").read_text()
+      and "invalid JSON" in (R/"program/publish_batch.py").read_text()
+      and "line {ex.lineno}" in (R/"program/publish_batch.py").read_text())
+from publish_batch import similarity_errors as _simerr
+check("anti-repetition error gives overlap percent and threshold",
+      any("%" in x and "under 50%" in x for x in _simerr(base,[{"slug":"other-paper","title":base["title"],"abstract_fingerprint":[]}])))
 # GLM bridge: GLM produces, line gates/publishes, no Muse, no paid API, no rework
 import tempfile
 sys.path.insert(0,str(R/"program"))
@@ -484,8 +520,8 @@ check("v55+v59 single page: 12 JSON, code only, template+Worker SSR, no urn:m10"
 # v57 controlled republish: same slug+code through every gate, in place.
 _pub=(R/"program/publish_batch.py").read_text()
 check("v57 controlled republish same slug/code, no duplicate, restore on failure",
-      all(x in _pub for x in ["republish: slug not in registry",
-          "republish: code does not match registry code for this slug",
+      all(x in _pub for x in ["is not in this discipline registry",
+          "republish code mismatch for slug",
           "exclude_slug=a.get(\"slug\") if _republish and _done",
           ".republish-backup-","previous published paper restored intact",
           "republish consumes no new code/number","_appr[\"republished\"]=True"])
