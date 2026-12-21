@@ -195,7 +195,7 @@ check("pre-test rejects article too short for 10 pages",any("10 pages" in x for 
 print(f"pages-gate {ok}/{tot}")
 from quality_check import quality_report
 _q=quality_report(base)
-check("quality checker: good article approved >=85, no weak criterion",_q["approved"] and _q["score"]>=85 and not _q["weak_criteria"] and set(_q["criteria"])=={"structure","depth","references","coherence","repetition","readability","originality"})
+check("quality checker: good article approved >=85, no weak criterion",_q["approved"] and _q["score"]>=85 and not _q["weak_criteria"] and set(_q["criteria"])=={"structure","depth","references","coherence","peer_review","repetition","readability","originality"} and _q["criteria"]["peer_review"]["score"]>=8)
 bad=copy.deepcopy(base)
 for sec in bad["sections"]: sec["text"]=" ".join(sec["text"].split()[:130])
 check("quality checker bars weak/shallow article",not quality_report(bad)["approved"])
@@ -203,6 +203,13 @@ bad=copy.deepcopy(base)
 for ref in bad["references"]: ref["source"]="Unknown Blog"; ref.pop("database",None); ref.pop("source_site",None); ref.pop("doi",None); ref["url"]="https://example.org/paper"
 _qw=quality_report(bad)
 check("quality checker bars any weak criterion even with high total",not _qw["approved"] and "references" in _qw["weak_criteria"])
+bad=copy.deepcopy(base); bad["sections"][0]["text"]+=" Prior work [99] agrees."
+check("quality checker bars imprecise citation [99] (board criterion)",
+      not quality_report(bad)["approved"] and any("no reference" in x for x in quality_report(bad)["hard_failures"]))
+bad=copy.deepcopy(base)
+for ref in bad["references"]: ref["year"]=1990
+check("quality checker: literature not current loses reference points",
+      quality_report(bad)["criteria"]["references"]["score"]<_q["criteria"]["references"]["score"])
 check("quality checker in central pattern only",(R/"program/quality_check.py").exists() and all(not (R/"projects"/x["repository"]/"program").exists() for x in ps))
 # GLM bridge: GLM produces, line gates/publishes, no Muse, no paid API, no rework
 import tempfile
@@ -223,7 +230,7 @@ with tempfile.TemporaryDirectory() as _td:
           and (_in/"rejected/bad.report.json").exists()
           and "fix_prompt_for_glm" in (_in/"rejected/bad.report.json").read_text())
 check("glm bridge prompt documented, central pattern + slim thin 14 (no glm-inbox/og-image/processed copies)",
-      "ONLY the JSON" in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507")
+      "ONLY the JSON" in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") and all(x in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") for x in ["clear problem/question/gap","contribution/originality","transparent and replicable","conclusion clearly follow the results","last 10 years","citations"])
       and (R/"program/glm_bridge.py").exists()
       and all(not (R/"projects"/x["repository"]/s).exists() for x in ps for s in ("glm-inbox","og-image.png","article-inbox/processed"))
       and '"processed"' not in (R/"program/glm_bridge.py").read_text() and "glm_bridge" in (R/"START-HERE.md").read_text())

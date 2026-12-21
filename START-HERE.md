@@ -262,6 +262,7 @@ TinyTeX is at `~/workspace/tools/.TinyTeX` (outside the repo).
 
 Paulo's decision: **this standard does not change anymore.** Full text:
 `article-standard.md` + `article-schema.json` in the central folder.
+Creation specifications (read these before writing; this page plus them are self-sufficient, no outside explanation needed): [article standard](https://d-fly.pages.dev/article-standard.md), [article schema](https://d-fly.pages.dev/article-schema.json), [model article JSON](https://d-fly.pages.dev/examples/example-article.json), [theoretical base sources](https://d-fly.pages.dev/theoretical-base-sources.json). The peer-review board criteria in §12 are part of the standard and of the GLM prompt: write the whole article already knowing how it will be judged.
 One universal pattern for every article type (research, review, theoretical,
 case-study, educational, science-communication, game-design) and all
 14 disciplines, checkable by the pre-test and the publishing test:
@@ -550,7 +551,7 @@ Next, in order:
 **Start from §0, then §12 — without asking Paulo to explain the project.
 If write access is missing, say exactly that; never fake a post.**
 
-Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure, depth, grounded references/links, abstract-conclusion coherence, repetition, readability, originality); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report.
+Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure 10, depth 15, grounded/current/precisely-cited references 20, title-abstract-conclusion coherence 15, peer_review 10, repetition 10, readability 10, originality 10); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report. Peer-review board criteria (congress/rigorous journal): clear problem/question/gap in the Introduction; explicit contribution/originality statement; transparent, replicable method (steps, criteria, selection, sources, data, analysis); results proven with citations, numbers and/or figure/table/equation; conclusion clearly following the results; current and relevant literature (at least 2 references from the last 10 years, classics allowed besides); clear writing; title and abstract matching the content; precise citations (every [n] points to a real, non-duplicated reference). The writing AI (GLM or other) receives these criteria before writing (GLM prompt in `program/glm_bridge.py`, article-standard.md); honest limit: the program checks verifiable proxies, not true novelty/correctness like a human reviewer.
 
 ## 13. GLM bridge — GLM produces, the line does the rest (no Muse, no rework)
 

@@ -84,9 +84,16 @@ the question pages (pre-test -> publish -> verify the whole page).
 
 ## Content-quality checker (separate program, mandatory)
 `program/quality_check.py article.json [--json]` scores content 0-100 with a
-per-criterion report: structure 15, depth 20, references 20 (grounded,
-structured, DOI/link, recognized base), coherence abstract-conclusion 15,
-repetition 10, readability 10, originality 10. **Below 85/100, or any criterion under 80% of its maximum, the article is
+per-criterion report: structure 10, depth 15, references 20 (grounded,
+structured, DOI/link, recognized base, current literature, precise
+citations), coherence title-abstract-conclusion 15, peer_review 10,
+repetition 10, readability 10, originality 10.
+Peer-review board criteria (congress/rigorous journal): clear problem/question/gap in the Introduction; explicit contribution/originality statement; transparent, replicable method (steps, criteria, selection, sources, data, analysis); results proven with citations, numbers and/or figure/table/equation; conclusion clearly following the results; current and relevant literature (at least 2 references from the last 10 years, classics allowed besides); clear writing; title and abstract matching the content; precise citations (every [n] points to a real, non-duplicated reference).
+Write to these criteria from the start: the checker verifies them (explicit
+problem/contribution, method detail, cited/numeric evidence, conclusion
+following results, reference currency/accuracy). Honest limit: the program
+checks verifiable proxies; it cannot judge true novelty or scientific
+correctness like a human reviewer. **Below 85/100, or any criterion under 80% of its maximum, the article is
 barred** — the pre-test enforces it before posting and the publishing test
 enforces it again after generation. Run it before submitting and fix the
 weak criteria named in the report.

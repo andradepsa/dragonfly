@@ -239,7 +239,16 @@ Hard rules (automatic pre-test + quality checker reject anything else):
   section except Conclusion cites at least one reference. Real references only.
 - declarations: ethics, funding, conflict_of_interest, data_availability,
   author_contributions, license (must contain "CC BY 4.0").
-- figures/tables only with caption+source; equations as LaTeX strings. No placeholder/TODO."""
+- figures/tables only with caption+source; equations as LaTeX strings. No placeholder/TODO.
+- You are judged like a congress/rigorous-journal board (peer_review criterion,
+  quality >=85/100, every criterion >=80%): state a clear problem/question/gap
+  in the Introduction; state your contribution/originality explicitly; make the
+  method transparent and replicable (steps, criteria, selection, sources, data,
+  analysis); prove results with citations, numbers and/or figure/table/equation;
+  make the conclusion clearly follow the results; use current and relevant
+  literature (at least 2 references from the last 10 years, classics allowed
+  besides); write clearly; title and abstract must match the content; citations
+  precise (every [n] points to a real, non-duplicated reference, no future dates)."""
 
 def glm_api(prompt):
     """Free GLM Flash via api.z.ai (OpenAI-compatible). Key from env only."""
