@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integration Flow — Dragonfly</title>
+<meta name="description" content="Detailed integration flow of the Dragonfly central hub: discipline repositories, reusable publish workflow, central sync, code verification, and cloud delivery.">
+<link rel="canonical" href="https://d-fly.pages.dev/integration-flow/">
+<meta name="theme-color" content="#0b0e17">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="alternate" type="application/atom+xml" title="Dragonfly articles" href="/feed.xml">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0b0e17;color:#e8eaf2;line-height:1.65}
+main{max-width:920px;margin:0 auto;padding:32px 20px 64px}
+h1{line-height:1.2}h2{margin-top:2em;border-bottom:1px solid #2a3049;padding-bottom:.3em}
+a{color:#8ab4ff}code{background:#171c2e;padding:.1em .35em;border-radius:4px}
+pre{background:#11162a;border:1px solid #2a3049;border-radius:8px;padding:16px;overflow:auto}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #2a3049;padding:8px;text-align:left;vertical-align:top}
+.card{background:#11162a;border:1px solid #2a3049;border-radius:8px;padding:16px;margin:16px 0}
+.small{color:#aab2cc;font-size:.92em}
+</style>
+</head>
+<body><main>
+<p><a href="/">Dragonfly</a> · <a href="/start-here.html">Start Here</a> · <a href="/stats.html">Stats</a> · <a href="/sources.html">Sources</a></p>
+<h1>Integration Flow</h1>
+<p>This page documents, in detail, how a paper moves through the Dragonfly system: from a discipline repository, through the central hub, to the public cloud site. It is the operational map for anyone (human or AI) maintaining the project.</p>
+<div class="card"><strong>One-sentence model:</strong> papers are born in discipline repositories; the central repository (<code>andradepsa/dragonfly</code>) owns all program logic, registration, verification, and showcase generation; the cloud site only serves what the central repository publishes.</div>
+<h2>1. Architecture at a glance</h2>
+<pre>Discipline repository (thin)
+  articles/*.md  +  10-line caller workflow
+        |
+        |  workflow_call (reusable workflow, @main)
+        v
+Central repository: andradepsa/dragonfly
+  .github/workflows/publish-articles.yml   (publish gate)
+  .github/workflows/sync-central.yml       (showcase sync)
+  program/*.py                             (all logic lives here)
+  articles.json / articles-index.json      (registry + resolver maps)
+        |
+        |  one central commit per batch (automatic GITHUB_TOKEN)
+        v
+Cloud delivery
+  https://d-fly.pages.dev/                  (canonical site)
+  https://andradepsa.github.io/dragonfly/   (GitHub Pages mirror)</pre>
+<h2>2. Roles and responsibilities</h2>
+<table><tr><th>Part</th><th>Owns</th><th>Never does</th></tr>
+<tr><td>Discipline repository</td><td>Paper sources (<code>articles/*.md</code>) and a thin 10-line caller workflow (<code>pattern/discipline-caller.yml</code> copied in).</td><td>It does not carry program logic, does not register codes by itself, and does not edit the central showcase.</td></tr>
+<tr><td>Central repository</td><td>All logic in <code>program/</code>, the reusable publish workflow, the sync workflow, the registry (<code>articles.json</code>, <code>articles-index.json</code>), generated pages, feed, sitemap, and this documentation.</td><td>It is not where papers are authored; it receives, verifies, registers, and showcases them.</td></tr>
+<tr><td>Cloud site</td><td>Serving the published site and resolving Dragonfly codes to canonical article URLs.</td><td>It is not a source of truth; if the cloud and the repository disagree, the repository wins and the site is redeployed.</td></tr></table>
+<h2>3. Publish flow (discipline paper to central registry)</h2>
+<ol>
+<li><strong>Authoring.</strong> A paper is written in English in a discipline repository, following <code>article-standard.md</code> and <code>article-schema.json</code> from the central repository. The article code uses the <code>Dragonfly-</code> prefix.</li>
+<li><strong>Trigger.</strong> A push to the discipline repository runs its thin caller workflow, which invokes the central reusable workflow <code>.github/workflows/publish-articles.yml</code> via <code>workflow_call</code> at <code>@main</code>. Because the caller is thin, one central fix reaches every discipline at once — there is no per-discipline copy to update.</li>
+<li><strong>Fresh central checkout.</strong> The reusable workflow checks out the discipline repository (the caller) and, separately, the central repository fresh from <code>main</code> into a side folder. The central program therefore always runs its newest version, regardless of when the discipline repository last changed.</li>
+<li><strong>Verification gate.</strong> Before anything is registered, the central program verifies the batch: schema, required metadata, code format and uniqueness, and consistency with the existing registry. A paper that fails the gate is not registered and does not reach the showcase.</li>
+<li><strong>Registration.</strong> Accepted papers are written into the central registry files and the resolver maps, so each <code>Dragonfly-</code> code resolves to exactly one canonical article URL.</li>
+<li><strong>One central commit.</strong> The whole batch lands as a single commit on central <code>main</code>, pushed with the automatic <code>GITHUB_TOKEN</code> (<code>contents: write</code>, this repository only). There are no personal access tokens, no SSH keys, and no manual uploads in this path — and never one upload per discipline.</li>
+<li><strong>Delivery.</strong> The central commit triggers the site build; the canonical site (<code>d-fly.pages.dev</code>) and the GitHub Pages mirror serve the new state.</li>
+</ol>
+<h2>4. Sync flow (central showcase regeneration)</h2>
+<ol>
+<li><strong>Schedule and manual trigger.</strong> <code>.github/workflows/sync-central.yml</code> runs on a schedule (cron <code>3,13,23,33,43,53 * * * *</code> — every 10 minutes, offset from the top of the hour) and can also be started manually with <code>workflow_dispatch</code> from the Actions tab. Runs are serialized with a concurrency group, so two syncs never write at the same time.</li>
+<li><strong>Read live discipline state.</strong> The sync reads the live <code>articles.json</code> of each discipline repository. The disciplines are the source of truth for their papers; the central showcase is a derived view.</li>
+<li><strong>Regenerate.</strong> <code>program/generate_showcase.py</code> rebuilds the showcase pages (home listing, <code>start-here.html</code>, <code>stats.html</code>, <code>sources.html</code>, feed, and sitemap) from the registry.</li>
+<li><strong>Verify codes.</strong> <code>program/verify_code.py</code> checks that registered <code>Dragonfly-</code> codes still resolve and that the registry, index, and showcase agree.</li>
+<li><strong>Commit only if changed.</strong> If regeneration produced no difference, the sync ends without a commit — a green run with no new commit means everything was already in sync. If something changed, it commits as <code>Dragonfly central sync</code> and the site redeploys.</li>
+</ol>
+<h2>5. Central update flow (versioned program changes)</h2>
+<p>Changes to the central program itself are versioned (<code>v67</code>, <code>v68</code>, …) and land as ordinary commits on central <code>main</code>. The verified procedure is:</p>
+<ol>
+<li>Prepare the update package (for example <code>central.zip</code>) whose paths are relative to the repository root.</li>
+<li>Open the repository Codespace (or a local clone), pull <code>main</code> first, and confirm a clean working tree.</li>
+<li>Extract the package at the repository root, overwriting the files it contains. Never commit the <code>.zip</code> itself to <code>main</code>.</li>
+<li>Review <code>git status</code> and <code>git diff --stat</code>: only the intended files may change. Run the relevant checks (for example <code>python3 -m py_compile program/tests.py</code> and the test suite).</li>
+<li>Stage exactly those files, commit with the version name (for example <code>v68</code>), and push to <code>main</code>.</li>
+<li>Run the sync workflow manually once (Actions → <em>Sync central site with discipline papers</em> → <em>Run workflow</em>) and wait for a green run.</li>
+<li>Test on the cloud site: open the home page, then open an article that was not part of the previous test, and follow its <code>Dragonfly-</code> code link to confirm the resolver lands on the canonical article URL.</li>
+</ol>
+<h2>6. Failure modes and how to read them</h2>
+<table><tr><th>Symptom</th><th>Meaning</th><th>Action</th></tr>
+<tr><td>Publish run fails at the verification gate</td><td>The paper or its metadata does not meet the central standard.</td><td>Fix the paper in the discipline repository and push again; do not edit the registry by hand.</td></tr>
+<tr><td>Sync run is green but no new commit appears</td><td>Everything was already in sync; regeneration produced no difference.</td><td>No action. This is the expected steady state.</td></tr>
+<tr><td>Sync run stays queued</td><td>Runner queue or a previous sync still holding the concurrency group.</td><td>Wait; do not start duplicates. Check the Actions tab for the running job.</td></tr>
+<tr><td>Article is registered but missing on the cloud site</td><td>The site build has not finished, or the showcase was generated before registration.</td><td>Run the sync once manually, wait for green, then re-test the article and its code link.</td></tr>
+<tr><td>A <code>Dragonfly-</code> code does not resolve</td><td>Registry, index, and showcase disagree, or the code was never registered.</td><td>Run <code>program/verify_code.py</code> via the sync workflow; fix the source paper, never the resolver map by hand.</td></tr></table>
+<h2>7. Verification checklist (after every integration change)</h2>
+<ul>
+<li>Central <code>main</code> contains the expected commit and the working tree is clean.</li>
+<li>The sync workflow run is green (Actions → <em>Sync central site with discipline papers</em>).</li>
+<li>The home page lists the expected number of articles.</li>
+<li>An article not used in the previous test opens on the cloud site with abstract, table, and PDF/LaTeX links.</li>
+<li>That article's <code>Dragonfly-</code> code link resolves back to its canonical article URL.</li>
+<li>No temporary branch, package file, or stray file was left behind in the repository.</li>
+</ul>
+<h2>8. Invariants</h2>
+<ul>
+<li>Everything is in English: articles, names, showcase, and manual.</li>
+<li>One pattern only: discipline repositories stay thin; all logic lives in the central repository.</li>
+<li>No personal access tokens, SSH keys, or stored secrets in the publish/sync path — only the automatic <code>GITHUB_TOKEN</code> with <code>contents: write</code> on the central repository.</li>
+<li>Generated files are never edited by hand; change the generator or the source, then regenerate.</li>
+<li>Each integration change is verified on the cloud site with a different article than the previous test.</li>
+</ul>
+<p class="small">Source of truth for this page: <code>integration-flow/</code> in <a href="https://github.com/andradepsa/dragonfly">andradepsa/dragonfly</a>. Related: <a href="/start-here.html">Start Here</a>, <a href="/stats.html">Stats</a>, <a href="/sources.html">Sources</a>.</p>
+</main></body></html>

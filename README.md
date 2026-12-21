@@ -93,3 +93,5 @@ hash ledger. `--prompt DISCIPLINE "topic" BNCC` prints the exact GLM
 prompt. Optional free GLM Flash API (`ZAI_API_KEY` env, glm-4.7-flash $0):
 `--produce topics.json --publish` writes, self-fixes and publishes with no
 Muse in the loop. Full manual: START-HERE.md §13.
+
+Integration flow (detailed): [integration-flow/](integration-flow/) — subpage: https://d-fly.pages.dev/integration-flow/
