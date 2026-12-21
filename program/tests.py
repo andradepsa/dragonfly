@@ -269,6 +269,9 @@ check("github_api without authorized token sends nothing, requests no key",r.ret
 check("no personal token pattern in workflow/api/docs/inbox",
       not __import__("re").search(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}",
         wf+(PATTERN/"program/github_api.py").read_text()+(PATTERN/"START-HERE.md").read_text()+(R/"article-inbox/README.md").read_text()))
+check("no concurrency deadlock: caller group dragonfly-publish, reusable job group different, no top-level group in central",
+      "group: dragonfly-publish\n" in (R/"pattern/discipline-caller.yml").read_text()
+      and "group: dragonfly-publish-job-" in wf and "\nconcurrency:\n" not in wf)
 check("github_api central + inbox contract + identical thin caller in all 14",
       (R/"program/github_api.py").exists() and all((R/"projects"/x["repository"]/"article-inbox/README.md").exists() and (R/"projects"/x["repository"]/".github/workflows/publish-articles.yml").read_text()==(R/"pattern/discipline-caller.yml").read_text() for x in ps))
 check("publish --test anti-repetition scoped to test batch (example testable where already published)",

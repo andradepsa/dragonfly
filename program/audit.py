@@ -44,6 +44,9 @@ wf = (R/".github/workflows/publish-articles.yml").read_text(encoding="utf-8")
 check("single-pattern reusable workflow (workflow_call, pattern checked out fresh, inbox push -> LaTeX -> publish -> commit)",
       "workflow_call" in wf and ".dragonfly-pattern" in wf and "DRAGONFLY_ROOT" in wf and "article-inbox/*.json" in wf and "publish_batch.py" in wf and
       "TinyTeX" in wf and "poppler-utils" in wf and "contents: write" in wf)
+check("no concurrency deadlock caller vs reusable (different groups, no top-level group in central)",
+      "group: dragonfly-publish\n" in caller and "group: dragonfly-publish-job-" in wf
+      and "\nconcurrency:\n" not in wf)
 check("GitHub API integrated, no key exposed (automatic GITHUB_TOKEN only)",
       "secrets.GITHUB_TOKEN" in wf and "workflow_dispatch" in wf and
       "repository_dispatch" in wf and (R/"program/github_api.py").exists() and
