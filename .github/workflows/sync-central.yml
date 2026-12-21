@@ -1,12 +1,14 @@
 name: Sync central site with discipline papers
 # v63 (Paulo 2026-12-21): papers are born in discipline repos; without this
 # sync the central listing/resolver maps never learned a new paper and its
-# Dragonfly code returned 404. Every 10 minutes: regenerate the central
+# Dragonfly code returned 404. Every 10 minutes, offset from the hour peak
+# (GitHub drops/delays schedules at */10 marks; 0 schedule runs observed
+# 2026-12-21, only manual dispatch ran): regenerate the central
 # showcase from the live discipline articles.json files and commit only
 # if something changed. Central repo only; no keys, automatic token only.
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch:
 permissions:
   contents: write

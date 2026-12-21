@@ -395,8 +395,8 @@ pcheck("all-articles listing (Central layered index): central+14 formula total=l
               and 'href="articles/">All articles' in (R/"projects"/x["repository"]/"index.html").read_text()
               and x.get("articles_index","").endswith("/articles-index.json") for x in ps)))
 _st=(R/"stats.html").read_text(); _man=json.loads((R/"articles-index.json").read_text())
-check("stats published count = 12 catalogue total (not papers with events), table merges catalogue+stats, zero-view papers listed",
-      _man["total"]==12 and "<b>12</b>Published papers" in _st and "Every paper — 12 published" in _st
+check("stats published count = catalogue total (not papers with events), table merges catalogue+stats, zero-view papers listed",
+      _man["total"]>=12 and f"<b>{_man['total']}</b>Published papers" in _st and f"Every paper — {_man['total']} published" in _st
       and '["Published papers",PUBLISHED]' in _st and "loadCatalog" in _st and "articles-index.json" in _st
       and '["Papers",(DATA.papers' not in _st and "including papers with no views yet" in _st
       and "Published papers" in (R/"START-HERE.md").read_text())
@@ -410,11 +410,11 @@ def _seo_ok(t):
       'property="og:image" content="https://d-fly.pages.dev/og-image.png"',
       'name="twitter:card" content="summary_large_image"','name="twitter:image"',
       'hreflang="en"','hreflang="x-default"','application/ld+json','<html lang="en">']) and t.count("<h1")==1
-check("SEO max all pages central+14 (title/desc/canonical/robots/OG+image/Twitter/hreflang/JSON-LD/1H1) + central feed/OAI/sitemap aggregate 12",
+check("SEO max all pages central+14 (title/desc/canonical/robots/OG+image/Twitter/hreflang/JSON-LD/1H1) + central feed/OAI/sitemap aggregate = catalogue total",
       all(_seo_ok(f.read_text()) for f in _seo_pages)
-      and (R/"feed.xml").read_text().count("<entry>")==12
-      and (R/"oai.xml").read_text().count("<record>")==12
-      and (R/"sitemap-articles-0001.xml").read_text().count("<url>")==12
+      and (R/"feed.xml").read_text().count("<entry>")==min(_man["total"],100)
+      and (R/"oai.xml").read_text().count("<record>")==min(_man["total"],1000)
+      and (R/"sitemap-articles-0001.xml").read_text().count("<url>")==min(_man["total"],40000)
       and "head_extra_for" in (R/"program/generate_showcase.py").read_text())
 check("every generated HTML minified (common.minify_html in article+showcase generators, script/pre untouched)",
       "def minify_html" in (R/"program/common.py").read_text()
@@ -579,7 +579,7 @@ check("v55+v59 single page: JSON, code only, template+Worker SSR, no urn:m10",
 check("v63 resolver discipline fallback + central sync workflow (central)",
       "disciplineCode" in _wk2 and "DISCIPLINE_REPOS" in _wk2
       and (R/".github/workflows/sync-central.yml").exists()
-      and "*/10 * * * *" in (R/".github/workflows/sync-central.yml").read_text()
+      and "3,13,23,33,43,53 * * * *" in (R/".github/workflows/sync-central.yml").read_text()
       and "code registered, linking to discipline page" in (R/"program/generate_showcase.py").read_text())
 pcheck("v63 code registered in central maps",
       lambda: _reg.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
