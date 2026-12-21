@@ -535,7 +535,7 @@ function paraHtml(text){
     return `<p>${t}</p>`;}).join("");}
 function metaDesc(a){const t=String(a.abstract||"").split(/\s+/).join(" ");
   return t.length<=160?t:t.slice(0,159).replace(/\s+\S*$/,"").replace(/[,;:.]+$/,"")+"…";}
-async function servePaper(request,env){
+function eqText(eq){const B=String.fromCharCode(92),D=String.fromCharCode(36);let s=String(eq).split(D).join("");const sym={approx:" ≈ ",geq:" ≥ ",leq:" ≤ ",neq:" ≠ ",equiv:" ≡ ",times:" × ",cdot:" · ",pm:" ± ",infty:"∞",alpha:"α",beta:"β",gamma:"γ",delta:"δ",theta:"θ",lambda:"λ",mu:"μ",sigma:"σ",pi:"π",sum:"Σ",sqrt:"√",rightarrow:" → ",leftarrow:" ← "};for(const k in sym)s=s.split(B+k).join(sym[k]);s=s.split(B+"dfrac{").join("(").split(B+"tfrac{").join("(").split(B+"frac{").join("(");s=s.split(B+"text{").join("").split(B+"mathrm{").join("").split(B+"mathbf{").join("").split(B+"mathit{").join("");s=s.split(B+"left").join("").split(B+"right").join("").split(B+"displaystyle").join("");s=s.split("}{").join(") / (").split("}}").join(")").split("}").join("").split("{").join("");s=s.split(B).join("").replace(/ +/g," ");const o=s.split("(").length-s.split(")").length;return (o>0?s+")".repeat(o):s).trim();} async function servePaper(request,env){
   if(request.method!=="GET"&&request.method!=="HEAD")
     return json({error:"method not allowed"},405);
   const slug=decodeURIComponent(new URL(request.url).pathname.slice(10)).replace(/^\/+|\/+$/g,"");
@@ -633,7 +633,7 @@ ${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`)
   for(const t of a.tables||[])if(t.rows&&t.rows.length){tn++;
     floats+=`<div class="tablewrap"><table><caption class="tabcap"><strong>Table ${tn}.</strong> ${esc(t.caption)} <em>Source: ${esc(t.source)}</em></caption><thead><tr>${t.rows[0].map(c=>`<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${t.rows.slice(1).map(r=>"<tr>"+r.map(c=>`<td>${esc(c)}</td>`).join("")+"</tr>").join("")}</tbody></table></div>`;}
   for(const eq of a.equations||[])
-    floats+=`<div class="equation" role="math" aria-label="Equation">${esc(String(eq).replace(/\$/g,"").replace(/\\text\{([^}]*)\}/g,"$1").replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g,"($1) / ($2)").replace(/\\approx/g,"≈").replace(/\\cdot/g,"·").replace(/\\pm/g,"±").replace(/\\infty/g,"∞").replace(/\\alpha/g,"α").replace(/\\beta/g,"β").replace(/\\gamma/g,"γ").replace(/\\delta/g,"δ").replace(/\\pi/g,"π").replace(/\\sum/g,"Σ").replace(/\\sqrt/g,"√").replace(/\\[a-zA-Z]+/g,"").replace(/[{}]/g,"").replace(/\\geq/g,"≥").replace(/\\leq/g,"≤").replace(/\\times/g,"×"))}</div>`;
+    floats+='<div class="equation" role="math" aria-label="Equation">'+esc(eqText(eq))+'</div>';
   const decl=a.declarations||{};
   const declHtml=`<section class="sec" id="declarations"><h2>Declarations</h2><dl class="decl">`+
     Object.keys(decl).map(k=>`<div><dt>${esc(k.replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase()))}</dt><dd>${esc(decl[k])}</dd></div>`).join("")+"</dl></section>";
