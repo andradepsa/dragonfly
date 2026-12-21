@@ -79,7 +79,7 @@ jobs:
           if [ "$wait" -gt 0 ] && [ "$wait" -le 600 ]; then echo "GitHub safety: waiting ${wait}s (>=10 min between pushes, max 6/hour)"; sleep "$wait"; fi
           git config user.name "dragonfly-bot"
           git config user.email "actions@github.com"
-          git add -A -- ':!.dragonfly-pattern'
+          git add -A
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -m "Dragonfly automatic publishing"
           for i in 1 2 3; do
