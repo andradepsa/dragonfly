@@ -492,6 +492,182 @@ async function serveSearchApi(request, env) {
     search: searchLinks(code),
     note: "Exact web search for this code. It only finds the code after a search engine indexes that page: not instant, and it cannot find a code in a private, hidden or login-only place." });
 }
+// --- Single paper page (Paulo 2026-12-21): one template for every paper.
+// Publishing uploads only the JSON (data/<slug>.json); on display this
+// Worker loads that JSON and mounts the page server-side, injecting meta
+// (citation_*/DC/OG/JSON-LD) and full content into the first HTML so SEO
+// and Google Scholar see a complete page. Canonical:
+// https://d-fly.pages.dev/articles/<slug>/ ; PDF/LaTeX keep discipline URLs.
+function esc(s){return String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function refText(r){
+  if(r&&typeof r==="object"){let t=`${r.authors||""} (${r.year||""}). ${r.title||""}. ${r.source||""}.`;
+    if(r.doi)t+=` https://doi.org/${r.doi}`;else if(r.url)t+=` ${r.url}`;return t;}
+  return String(r||"");}
+function paraHtml(text){
+  return String(text||"").trim().split(/\n\s*\n/).map(p=>{
+    let t=esc(p.split(/\s+/).join(" "));
+    t=t.replace(/\[(\d+(?:\s*,\s*\d+)*)\]/g,(m,g)=>'<sup class="cite">['+
+      g.split(",").map(n=>`<a href="#ref-${n.trim()}" aria-label="Reference ${n.trim()}">${n.trim()}</a>`).join(",")+"]</sup>");
+    return `<p>${t}</p>`;}).join("");}
+function metaDesc(a){const t=String(a.abstract||"").split(/\s+/).join(" ");
+  return t.length<=160?t:t.slice(0,159).replace(/\s+\S*$/,"").replace(/[,;:.]+$/,"")+"…";}
+async function servePaper(request,env){
+  if(request.method!=="GET"&&request.method!=="HEAD")
+    return json({error:"method not allowed"},405);
+  const slug=decodeURIComponent(new URL(request.url).pathname.slice(10)).replace(/^\/+|\/+$/g,"");
+  if(!SLUG.test(slug)||slug.includes("/"))return null; // listing etc: static
+  const dataRes=await env.ASSETS.fetch(new URL(`/data/${slug}.json`,request.url));
+  if(!dataRes.ok)return json({error:"paper not found",slug},404);
+  const a=await dataRes.json();
+  const tplRes=await env.ASSETS.fetch(new URL("/paper.html",request.url));
+  if(!tplRes.ok)return json({error:"paper template unavailable"},503);
+  const tpl=await tplRes.text();
+  const journal=`Dragonfly Journal of ${a.discipline}`;
+  const canonical=a.canonical||`https://d-fly.pages.dev/articles/${slug}/`;
+  const code=a.code||"";const desc=metaDesc(a);
+  const words=String(a.abstract||"").split(/\s+/).length+(a.sections||[]).reduce((n,s)=>n+String(s.text||"").split(/\s+/).length,0);
+  const minutes=Math.max(1,Math.round(words/200));
+  const ld=JSON.stringify({"@context":"https://schema.org","@graph":[
+    {"@type":"ScholarlyArticle","@id":canonical+"#article",mainEntityOfPage:canonical,url:canonical,
+     headline:a.title,name:a.title,description:desc,abstract:a.abstract,keywords:a.keywords,
+     inLanguage:"en",articleSection:a.discipline,wordCount:words,
+     author:{"@type":"Person","@id":"https://orcid.org/0009-0007-6299-2008",name:a.author,
+       identifier:"https://orcid.org/0009-0007-6299-2008",sameAs:["https://orcid.org/0009-0007-6299-2008"]},
+     publisher:{"@type":"Organization",name:"Dragonfly",url:"https://d-fly.pages.dev/"},
+     isPartOf:{"@type":"Periodical",name:journal,url:"https://d-fly.pages.dev/"},
+     license:"https://creativecommons.org/licenses/by/4.0/",isAccessibleForFree:true,
+     genre:String(a.article_type||"").replace(/-/g," "),
+     about:(a.keywords||[]).map(k=>({"@type":"Thing",name:k})),
+     citation:(a.references||[]).map(r=>({"@type":"CreativeWork",name:refText(r)})),
+     image:"https://d-fly.pages.dev/og-image.png",thumbnailUrl:"https://d-fly.pages.dev/og-image.png",
+     datePublished:a.published_iso||a.published_at,dateModified:a.published_iso||a.published_at,
+     identifier:{"@type":"PropertyValue",propertyID:"Dragonfly code",value:code,
+       url:"https://d-fly.pages.dev/r/"+code},
+     encoding:[{"@type":"MediaObject",encodingFormat:"application/pdf",contentUrl:a.pdf_url},
+               {"@type":"MediaObject",encodingFormat:"application/x-tex",contentUrl:a.tex_url}]},
+    {"@type":"BreadcrumbList",itemListElement:[
+      {"@type":"ListItem",position:1,name:"Dragonfly",item:"https://d-fly.pages.dev/"},
+      {"@type":"ListItem",position:2,name:journal,item:"https://d-fly.pages.dev/articles/"},
+      {"@type":"ListItem",position:3,name:a.title,item:canonical}]}]}).replace(/<\//g,"<\\/");
+  const citeDate=String(a.published_iso||a.published_at||"").slice(0,10).replace(/-/g,"/");
+  const head=`<title>${esc(a.title)} | ${esc(journal)}</title>
+<meta name="description" content="${esc(desc)}"><meta name="author" content="${esc(a.author)}">
+<meta name="keywords" content="${esc((a.keywords||[]).join(", "))}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="en" href="${canonical}">
+<link rel="alternate" hreflang="x-default" href="${canonical}">
+<link rel="alternate" type="application/pdf" title="PDF" href="${esc(a.pdf_url)}">
+<link rel="alternate" type="application/x-tex" title="LaTeX source" href="${esc(a.tex_url)}">
+<link rel="alternate" type="application/atom+xml" title="Dragonfly articles" href="https://d-fly.pages.dev/feed.xml">
+<link rel="sitemap" type="application/xml" href="https://d-fly.pages.dev/sitemap.xml">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23f5a623'/%3E%3C/svg%3E">
+<meta property="og:type" content="article"><meta property="og:site_name" content="${esc(journal)}">
+<meta property="og:locale" content="en_US"><meta property="og:title" content="${esc(a.title)}">
+<meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}">
+<meta property="article:author" content="https://orcid.org/0009-0007-6299-2008">
+<meta property="article:section" content="${esc(a.discipline)}">
+<meta property="article:published_time" content="${esc(a.published_iso||a.published_at)}">
+<meta property="article:modified_time" content="${esc(a.published_iso||a.published_at)}">
+${(a.keywords||[]).map(k=>`<meta property="article:tag" content="${esc(k)}">`).join("")}
+<meta property="og:image" content="https://d-fly.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dragonfly — scientific articles">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:secure_url" content="https://d-fly.pages.dev/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://d-fly.pages.dev/og-image.png">
+<meta name="twitter:title" content="${esc(a.title)}"><meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image:alt" content="Dragonfly — scientific articles">
+<meta name="DC.title" content="${esc(a.title)}"><meta name="DC.creator" content="${esc(a.author)}">
+<meta name="DC.subject" content="${esc((a.keywords||[]).join(", "))}">
+<meta name="DC.description" content="${esc(desc)}"><meta name="DC.publisher" content="${esc(journal)}">
+<meta name="DC.language" content="en"><meta name="DC.type" content="Text">
+<meta name="DC.identifier" content="${esc(code)}"><meta name="DC.rights" content="CC BY 4.0">
+<meta name="DC.date" content="${esc(a.published_iso||a.published_at)}">
+<meta name="DC.relation" content="${canonical}">
+<meta name="citation_journal_title" content="${esc(journal)}"><meta name="citation_language" content="en">
+<meta name="citation_title" content="${esc(a.title)}"><meta name="citation_author" content="${esc(a.author)}">
+<meta name="citation_author_orcid" content="https://orcid.org/0009-0007-6299-2008">
+<meta name="citation_date" content="${citeDate}"><meta name="citation_publication_date" content="${citeDate}">
+<meta name="citation_online_date" content="${citeDate}">
+<meta name="citation_abstract_html_url" content="${canonical}">
+<meta name="citation_fulltext_html_url" content="${canonical}">
+<meta name="citation_pdf_url" content="${esc(a.pdf_url)}">
+${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`).join("")}
+<script type="application/ld+json">${ld}</script>`;
+  const dl=f=>`https://d-fly.pages.dev/download?slug=${encodeURIComponent(slug)}&discipline=${encodeURIComponent(a.discipline)}&file=${f}&to=${encodeURIComponent(f==="pdf"?a.pdf_url:a.tex_url)}`;
+  const citeText=`${a.title}. ${journal}. Published ${a.published_long||""}. ${code} https://d-fly.pages.dev/r/${code}`;
+  const jsAttr=v=>esc(JSON.stringify(v));
+  const toc=(a.sections||[]).map((s,i)=>`<li><a href="#sec-${i+1}">${esc(s.title)}</a></li>`).join("")
+    +'<li><a href="#declarations">Declarations</a></li><li><a href="#references">References</a></li>';
+  const secs=(a.sections||[]).map((s,i)=>
+    `<section class="sec" id="sec-${i+1}"><h2><span class="num">${i+1}.</span>${esc(s.title)}</h2>${paraHtml(s.text)}</section>`).join("");
+  let floats="",tn=0,fn=0;
+  for(const f of a.figures||[])if(f.file){fn++;
+    floats+=`<figure class="float"><img src="${esc(f.file)}" alt="${esc(f.caption)}" loading="lazy"><figcaption><strong>Figure ${fn}.</strong> ${esc(f.caption)} <em>Source: ${esc(f.source)}</em></figcaption></figure>`;}
+  for(const t of a.tables||[])if(t.rows&&t.rows.length){tn++;
+    floats+=`<div class="tablewrap"><table><caption class="tabcap"><strong>Table ${tn}.</strong> ${esc(t.caption)} <em>Source: ${esc(t.source)}</em></caption><thead><tr>${t.rows[0].map(c=>`<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${t.rows.slice(1).map(r=>"<tr>"+r.map(c=>`<td>${esc(c)}</td>`).join("")+"</tr>").join("")}</tbody></table></div>`;}
+  for(const eq of a.equations||[])
+    floats+=`<div class="equation" role="math" aria-label="${esc(eq)}">${esc(String(eq).replace(/\\geq/g,"≥").replace(/\\leq/g,"≤").replace(/\\times/g,"×"))}</div>`;
+  const decl=a.declarations||{};
+  const declHtml=`<section class="sec" id="declarations"><h2>Declarations</h2><dl class="decl">`+
+    Object.keys(decl).map(k=>`<div><dt>${esc(k.replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase()))}</dt><dd>${esc(decl[k])}</dd></div>`).join("")+"</dl></section>";
+  const refs=(a.references||[]).map((r,i)=>{
+    let t=esc(refText(r));
+    t=t.replace(/(https:\/\/[^\s&lt;]+)/g,'<a href="$1" rel="noopener">$1</a>');
+    return `<li id="ref-${i+1}">${t}</li>`;}).join("");
+  const badges=`<span class="badge">${esc(journal)}</span>`
+    +(a.article_type?`<span class="badge plain">${esc(String(a.article_type).replace(/-/g," ").replace(/\b\w/g,c=>c.toUpperCase()))}</span>`:"")
+    +(a.bncc?`<span class="badge plain">BNCC ${esc(a.bncc)}</span>`:"")
+    +(a.classification||[]).map(c=>`<span class="badge plain">${esc(c)}</span>`).join("");
+  const body=`<div class="wrap"><div class="hero"><div class="kicker">${badges}</div>
+<h1 id="article-title">${esc(a.title)}</h1>
+<p class="byline"><span><strong>${esc(a.author)}</strong></span>
+<span>ORCID <a rel="author noopener" href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a></span>
+<span>Published <time datetime="${esc(a.published_iso||a.published_at)}">${esc(a.published_long||"")}</time></span>
+<span>${words.toLocaleString("en-US")} words · about ${minutes} min read</span></p>
+<div class="actions">
+<a class="btn primary" href="${esc(dl("pdf"))}" aria-label="Download PDF (10 to 15 pages)">⬇ Download PDF</a>
+<a class="btn" href="${esc(dl("tex"))}" aria-label="Download LaTeX source">⬇ LaTeX source</a>
+<button class="btn" type="button" onclick="dgCopyCitation(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(citeText)})">Copy citation</button>
+<button class="btn" type="button" onclick="dgShare(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(a.title)})">Share</button>
+</div></div>
+<div class="layout"><main id="main"><article aria-labelledby="article-title">
+<section class="abstract" aria-labelledby="abstract-h"><h2 id="abstract-h">Abstract</h2>
+<p>${esc(a.abstract)}</p>
+<div class="keywords"><span class="lab">Keywords</span><ul>${(a.keywords||[]).map(k=>`<li class="chip">${esc(k)}</li>`).join("")}</ul></div>
+</section>${secs}${floats}${declHtml}
+<section class="sec" id="references"><h2>References</h2><ol class="refs">${refs}</ol></section>
+<div class="finish"><p>Finished reading this article?</p>
+<button class="btn primary" type="button" data-dg-slug="${esc(slug)}" onclick="dgStatsEvent(${jsAttr(slug)},${jsAttr(a.discipline)},'reading_complete')">Finish reading</button></div>
+</article></main>
+<aside aria-label="Article tools and information">
+<nav class="panel" aria-label="Contents"><h2>Contents</h2><ol>${toc}</ol></nav>
+<section class="panel" aria-label="Article information"><h2>Article information</h2><dl>
+<div><dt>Journal</dt><dd>${esc(journal)}</dd></div>
+<div><dt>Identifier</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/${esc(code)}">${esc(code)}</a></dd></div>
+<div><dt>Published</dt><dd><time datetime="${esc(a.published_iso||a.published_at)}">${esc(a.published_long||"")}</time></dd></div>
+<div><dt>Author ORCID</dt><dd><a href="https://orcid.org/0009-0007-6299-2008">https://orcid.org/0009-0007-6299-2008</a></dd></div>
+<div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — open access</dd></div>
+</dl></section>
+<section class="panel" aria-label="How to cite"><h2>How to cite</h2>
+<p class="citebox">${esc(citeText)}</p>
+<button class="btn" type="button" onclick="dgCopyCitation(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(citeText)})">Copy citation</button></section>
+<section class="panel" aria-label="Paper statistics"><h2>Paper statistics</h2>
+<div id="dg-stats" data-slug="${esc(slug)}" data-discipline="${esc(a.discipline)}" aria-live="polite">📊 Paper statistics loading…</div></section>
+</aside></div></div>
+<footer><div class="foot-in">
+<span>Dragonfly ${esc(a.discipline)} — scientific publishing by Paulo Sérgio de Andrade · ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · CC BY 4.0</span>
+<nav aria-label="Footer"><a href="/articles/">All articles</a><a href="/stats.html">Statistics</a><a href="/policies.html">Policies</a><a href="https://www.matematico10.com.br/">matematico10.com.br</a></nav>
+</div></footer>`;
+  const html=tpl.replace("%%DG_HEAD%%",head).replace("%%DG_BODY%%",body);
+  return new Response(request.method==="HEAD"?null:html,{status:200,headers:{
+    "Content-Type":"text/html; charset=utf-8",
+    "Cache-Control":"public, max-age=300, s-maxage=3600",
+    "X-Dragonfly-Paper":"single-template+json"}});
+}
+
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
@@ -504,6 +680,10 @@ export default {
     if (pathname === "/download") return serveDownload(request, env);
     if (pathname === "/urn" || pathname.startsWith("/urn/")) return serveUrn(request, env);
     if (pathname === "/r" || pathname.startsWith("/r/")) return serveCode(request, env);
+    if (pathname.startsWith("/articles/")) {
+      const paper = await servePaper(request, env);
+      if (paper) return paper;
+    }
     return env.ASSETS.fetch(request);
   },
 };

@@ -44,6 +44,8 @@ wf = (R/".github/workflows/publish-articles.yml").read_text(encoding="utf-8")
 check("single-pattern reusable workflow (workflow_call, pattern checked out fresh, inbox push -> LaTeX -> publish -> commit)",
       "workflow_call" in wf and ".dragonfly-pattern" in wf and "DRAGONFLY_ROOT" in wf and "article-inbox/*.json" in wf and "publish_batch.py" in wf and
       "TinyTeX" in wf and "poppler-utils" in wf and "contents: write" in wf)
+check("commit step plain git add -A, no ignored-path exclusion",
+      "\n          git add -A\n" in wf and "git add -A --" not in wf)
 check("no concurrency deadlock caller vs reusable (different groups, no top-level group in central)",
       "group: dragonfly-publish\n" in caller and "group: dragonfly-publish-job-" in wf
       and "\nconcurrency:\n" not in wf)
@@ -65,7 +67,7 @@ for label, root in [("central", R)] + [(p["repository"], R/"projects"/p["reposit
     reg = json.loads((root/"identifier-registry.json").read_text(encoding="utf-8"))
     arts = json.loads((root/"articles.json").read_text(encoding="utf-8"))
     slugs = [a["slug"] for a in arts]
-    archived = all(all((root/"articles"/s/f).exists() for f in ("index.html","article.tex","article.pdf"))
+    archived = all(all((root/"articles"/s/f).exists() for f in ("article.json","article.tex","article.pdf"))
                    for s in slugs)
     check(f"{label}: registry/articles/archive consistent ({len(slugs)} papers)",
           set(slugs) == set(reg["articles"]) and len(slugs) == len(set(slugs)) and archived and
@@ -74,16 +76,19 @@ worker = (R/"_worker.js").read_text(encoding="utf-8") if (R/"_worker.js").exists
 check("statistics worker: all vectors, bots separated, discipline-scoped paper",
       all(x in worker for x in ["pdf_download","tex_download","citation_copy","reading_time",
           "scroll_depth","unique_readers","bot_events","regions","cities","utm_campaigns",
-          "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*","/r","/r/*"] and "serveUrn" in worker)
+          "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and "serveUrn" in worker)
 idx = (R/"index.html").read_text(encoding="utf-8")
 sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
 check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, thin 14",
-      'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
+      'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
       all(x in sb for x in ["Scoreboard","Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
       "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in sb and
       "up to 10 to 15" not in idx and "Falta" not in (R/"organograma.html").read_text(encoding="utf-8") and
       "scoreboard.html" in (R/"sitemap-pages.xml").read_text() and
-      all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects))
+      all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'class="trophy" href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects))
+_ga=(R/"program/generate_article.py").read_text(encoding="utf-8")
+check("paper menu collapses in central generator only (hover/button/Esc/noscript/print)",
+      all(x in _ga for x in ['id="menu-btn"','id="menu-zone"',"body.menu-open .topbar","mouseenter","Escape","<noscript>","#menu-zone,#menu-btn"]))
 check("central home: original, sources/statistics/organograma as subpage links only",
       'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
       'href="organograma.html">Organization chart' in idx and
@@ -135,8 +140,8 @@ check("v53 register URL -> code, exact URL once, title fetched, export for GitHu
       and all(x in worker for x in ["serveRegisterApi","dg_codes","normalizeUrl",
           "privateHost","fetchTitle","/api/register/export"])
       and (R/"program/export_codes.py").exists() and (R/"url-registry.json").exists())
-check("v54 oEmbed title fallback, re-register fills title same code",
-      all(x in worker for x in ["fetchKnownOembedTitle","youtube.com/oembed",
+check("v54 cancelled: no oEmbed/title-chain fallback in worker",
+      not any(x in worker for x in ["fetchKnownOembedTitle","youtube.com/oembed",
           "vimeo.com/api/oembed.json","UPDATE dg_codes SET title=?",
           "jsonLdTitle","oembedHref","pdfTitle","genericTitle"]))
 check("v51 exact web search for unregistered code + /api/search, indexing limit stated",
@@ -150,16 +155,19 @@ check("v52 NOID-adapted minter/binder/resolver, credit+licence, no hidden-place 
            "without replacement","private, hidden or login-only"])
       and "NOID-inspired" in (R/"program/common.py").read_text(encoding="utf-8")
       and "bound" in worker)
-check("v55 Dragonfly code only in articles: Identifier box visible, no URN shown",
-      all("urn:m10" not in f.read_text(encoding="utf-8") and "<dt>Identifier</dt>" in f.read_text(encoding="utf-8")
-          and "https://d-fly.pages.dev/r/Dragonfly-" in f.read_text(encoding="utf-8")
-          for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/index.html"))
+check("v55+v59 single page: JSON per paper, code only, Worker SSR, no URN shown",
+      all("urn:m10" not in f.read_text(encoding="utf-8")
+          and json.loads(f.read_text(encoding="utf-8"))["canonical"].startswith("https://d-fly.pages.dev/articles/")
+          for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/article.json"))
+      and len(list((R/"data").glob("*.json")))==_central_total
+      and "<dt>Identifier</dt>" in worker and "servePaper" in worker
+      and "%%DG_HEAD%%" in (R/"paper.html").read_text(encoding="utf-8")
       and "urn:m10" not in idx and "urn:m10" not in (R/"articles/index.html").read_text(encoding="utf-8"))
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
 _seo_files+=[R/"projects"/x["repository"]/f for x in projects for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
-_seo_files+=[f for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/index.html")]
+# paper SEO injected server-side by Worker from JSON (checked below)
 def _seo_ok(t):
     return all(x in t for x in ["<title>",'name="description"','rel="canonical"',
       'name="robots" content="index,follow,max-image-preview:large',
@@ -169,6 +177,7 @@ check(f"SEO max every page incl. papers ({len(_seo_files)} pages: canonical/robo
       all(_seo_ok(f.read_text(encoding="utf-8")) for f in _seo_files)
       and (R/"feed.xml").read_text(encoding="utf-8").count("<entry>")==_central_total
       and (R/"oai.xml").read_text(encoding="utf-8").count("<record>")==_central_total
-      and (R/"sitemap-articles-0001.xml").read_text(encoding="utf-8").count("<url>")==_central_total)
+      and (R/"sitemap-articles-0001.xml").read_text(encoding="utf-8").count("<url>")==_central_total
+      and all(x in worker for x in ["citation_title","citation_pdf_url","DC.identifier","og:title","summary_large_image","hreflang=\"en\"","ScholarlyArticle","rel=\"canonical\""]))
 print(f"\n{ok}/{tot} audit checks")
 sys.exit(0 if ok == tot else 1)

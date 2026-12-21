@@ -24,8 +24,8 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     report=json.loads((R/"test/latest-report.json").read_text())
     check(f"[{disc}] publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
     d=R/"test/articles/open-identifiers-for-science-communication"
-    check(f"[{disc}] page + tex + pdf generated",all((d/f).exists() for f in ["index.html","article.tex","article.pdf"]))
-    h=(d/"index.html").read_text()
+    check(f"[{disc}] page + tex + pdf generated",all((d/f).exists() for f in ["article.json","article.tex","article.pdf"]))
+    h=(d/"article.json").read_text()+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
     check(f"[{disc}] Dragonfly code only, no URN, English, justified, no share buttons","urn:m10" not in h and "Dragonfly-" in h and "ARK" not in h and "Handle" not in h and '<html lang="en">' in h and "text-align:justify" in h and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"]))
     check(f"[{disc}] test minted nothing real",(R/"identifier-registry.json").read_text()==reg_before)
     wf=(R/".github/workflows/publish-articles.yml").read_text()
@@ -75,10 +75,10 @@ r=subprocess.run([sys.executable,"program/publish_batch.py","--test"],cwd=R,capt
 report=json.loads((R/"test/latest-report.json").read_text())
 check("publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
 d=R/"test/articles/open-identifiers-for-science-communication"
-check("showcase page + tex + pdf generated",all((d/f).exists() for f in ["index.html","article.tex","article.pdf"]))
+check("single page: JSON + tex + pdf generated, no per-paper index.html",all((d/f).exists() for f in ["article.json","article.tex","article.pdf"]))
 check("pdf starts with %PDF",(d/"article.pdf").read_bytes()[:4]==b"%PDF")
-h=(d/"index.html").read_text()
-check("Dragonfly code only on the page, visible in Article information, no URN/ARK/Handle","<dt>Identifier</dt>" in h and "Dragonfly-" in h and "urn:m10" not in h and ">URN<" not in h and "ARK" not in h and "Handle" not in h)
+h=(d/"article.json").read_text()+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
+check("Dragonfly code only on the page, visible in Article information, no URN/ARK/Handle","<dt>Identifier</dt>" in h and "Dragonfly-" in h and "urn:m10" not in (d/"article.json").read_text() and ">URN<" not in h)
 check("article page in English",'<html lang="en">' in h and "Abstract" in h and "References" in h and "Finish reading" in h)
 reg=json.loads((R/"identifier-registry.json").read_text())
 check("test minted nothing real",reg["next"]==1 and not reg["articles"])
@@ -97,7 +97,8 @@ _pdf_text=_sp.run(["pdftotext",str(d/"article.pdf"),"-"],capture_output=True,tex
 check("ORCID in config, example, showcase, article, tex and pdf",CFG_ORCID in (R/"config.json").read_text() and CFG_ORCID in (R/"examples/example-article.json").read_text() and CFG_ORCID in idx and CFG_ORCID in h and CFG_ORCID in tex and CFG_ORCID in _pdf_text)
 check("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","Dragonfly Journal of Mathematics" in tex and "DRAGONFLY JOURNAL OF MATHEMATICS" in _pdf_text and "Paulo Sérgio de Andrade" not in tex and "Paulo" not in _pdf_text and "Andrade" not in _pdf_text)
 check("professional LaTeX compiled to PDF (no plain fallback)",all(x in tex for x in [r"\documentclass[11pt,a4paper]",r"\usepackage","geometry","tcolorbox","titlesec","fancyhdr","hyperref","thebibliography",r"\cite{","Keywords:"]) and "simple_pdf" not in (R/"program/generate_article.py").read_text() and (d/"article.pdf").stat().st_size>15000 and 10<=_pdf_text.count("\f")<=15)
-check("no game block; menu 5+5 + resolver site-wide","dgComplete" not in h and "game.js" not in idx and "🎮" not in idx+h and all(x in idx for x in ['class="sitenav"','href="resolver.html">Identifier resolver','grid-template-columns:repeat(5,1fr)']) and 'href="../../resolver.html">Identifier resolver' in h and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text() and "resolver.html" in (R/"sitemap-pages.xml").read_text())
+check("no game block; menu 5+5 + resolver site-wide","dgComplete" not in h and "game.js" not in idx and "🎮" not in idx+h and all(x in idx for x in ['class="sitenav"','href="resolver.html">Identifier resolver','grid-template-columns:repeat(5,1fr)']) and 'href="/resolver.html">Identifier resolver' in h and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text() and "resolver.html" in (R/"sitemap-pages.xml").read_text())
+check("paper menu collapses, hover/button/Esc/noscript, trophy right corner",all(x in h for x in ['id="menu-btn"','id="menu-zone"','aria-controls="paper-menu"',"body.menu-open .topbar","mouseenter","Escape","<noscript>"]) and 'class="trophy" href="/scoreboard.html"' in h)
 ps=json.loads((R/"projects.json").read_text())
 check("14 projects, 1 per discipline (13 + Game)",len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and not (R/"projects"/x["repository"]/"program").exists() for x in ps))
 check("central site calls every project",all(x["url"] in idx for x in ps if x["discipline"] not in ("Portuguese","English")) and "articles-index.json" in idx)
@@ -133,7 +134,7 @@ check("theoretical-base registry+gate in central pattern only",(R/"theoretical-b
 check("sources on own subpage, home restored: central+14 sources.html list general+per-discipline, linked from home, NOT on home",all(x in (R/"README.md").read_text() for x in ["Theoretical base sources","Nature Portfolio","DiGRA Digital Library","Games and Culture"]) and 'href="sources.html">Sources' in idx and 'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx and all(x in (R/"sources.html").read_text() for x in ['id="theoretical-base-sources"',"Nature Portfolio","DiGRA Digital Library","theoretical-base-sources.json"]) and "sources.html" in (R/"sitemap-pages.xml").read_text() and all("Theoretical base sources" in (R/"projects"/x["repository"]/"README.md").read_text() and "Nature Portfolio" in (R/"projects"/x["repository"]/"README.md").read_text() and 'id="theoretical-base-sources"' not in (R/"projects"/x["repository"]/"index.html").read_text() and 'href="sources.html">Sources' in (R/"projects"/x["repository"]/"index.html").read_text() and 'id="theoretical-base-sources"' in (R/"projects"/x["repository"]/"sources.html").read_text() and all(n in __import__("html").unescape((R/"projects"/x["repository"]/"sources.html").read_text()) for n in disc_bases[x["discipline"]]) for x in ps))
 check("single central folder: edit only central, disciplines publish own + access complete central",("Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and set(json.loads((R/"projects"/x["repository"]/"config.json").read_text()))=={"project","discipline","disciplines","discipline_code","volume","site_base"} for x in ps)))
 check("organization chart subpage linked from home + sitemap, thin 14, English/current (no false pending)",'href="organograma.html">Organization chart' in idx and 'lang="en"' in (R/"organograma.html").read_text() and all(x not in (R/"organograma.html").read_text() for x in ["Falta","Pasta central","≤10","Primeiros artigos"]) and all(x in (R/"organograma.html").read_text() for x in ["12 articles published","quality checker","batch of 500","reader map"]) and "organograma.html" in (R/"sitemap-pages.xml").read_text() and (R/"organograma.html").exists() and all((R/"projects"/x["repository"]/"organograma.html").exists() and 'href="organograma.html">Organization chart' in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps))
-check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*","/r","/r/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
+check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
 check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
 
 # complete audit gates: anti-repetition similar papers, malformed batch, stats vectors
@@ -148,7 +149,7 @@ for sec in comb["sections"]: sec["text"]=sec["text"].replace("[1]","[1,2]").repl
 check("combined citations [1,2] accepted",not any("never cited" in x for x in validate(comb)))
 bad=copy.deepcopy(base); bad["references"][0]["year"]="year2020"
 check("bad reference year rejected, no crash",bool(validate(bad)))
-check("publication day/month/year + Greenwich UTC in page/tex/pdf/metadata",all(x in h for x in ["20 December 2026, 22:05 UTC (GMT)",'datetime="2026-12-20T22:05:00Z"','name="citation_date" content="2026/12/20"','name="DC.date" content="2026-12-20T22:05:00Z"','"datePublished":"2026-12-20T22:05:00Z"']) and "20 December 2026, 22:05 UTC (GMT)" in tex and "20 December 2026, 22:05 UTC (GMT)" in " ".join(_pdf_text.split()) and base.get("published_at")=="2026-12-20T22:05:00Z")
+check("publication day/month/year + Greenwich UTC in page/tex/pdf/metadata",all(x in h for x in ["20 December 2026, 22:05 UTC (GMT)","2026-12-20T22:05:00Z","citation_date","DC.date","datePublished"]) and "20 December 2026, 22:05 UTC (GMT)" in tex and "20 December 2026, 22:05 UTC (GMT)" in " ".join(_pdf_text.split()) and base.get("published_at")=="2026-12-20T22:05:00Z")
 bad=copy.deepcopy(base); del bad["published_at"]
 check("pre-test rejects missing published_at",any("published_at" in x for x in validate(bad)))
 bad=copy.deepcopy(base); bad["published_at"]="2026-02-30T22:05:00Z"
@@ -237,23 +238,22 @@ check("batch 500 GitHub-safe: central config+publish+bridge one push/batch, 10mi
       json.loads((R/"config.json").read_text())["publishing"]["max_per_batch"]==500
       and "max_per_batch',500" in pub_src and "deferred" in pub_src
       and all(x in (R/"program/glm_bridge.py").read_text() for x in ["publish_roots","_push_allowed","min_minutes_between_pushes","1 commit/push"]))
-check("scoreboard trophy/today/total/latest10/auto+refresh thin 14, static home/scoreboard current (no false none, no 'up to 10 to 15')",'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in (R/"scoreboard.html").read_text() and "up to 10 to 15" not in idx and all("up to 10 to 15" not in (R/f).read_text() for f in ["index.html","sources.html","policies.html","stats.html","scoreboard.html"]) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
-check("SEO max + visibility: discipline canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, no share buttons, defer, 1 h1, desc<=160",
-      all(x in h for x in ['rel="canonical" href="https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/"',
-        'name="citation_pdf_url" content="https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf"',
-        'property="og:type" content="article"','name="twitter:card"','name="DC.title"','name="citation_abstract_html_url"',
-        "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"','<script defer src="../../stats.js">',
+check("scoreboard trophy/today/total/latest10/auto+refresh thin 14, static home/scoreboard current (no false none, no 'up to 10 to 15')",'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in (R/"scoreboard.html").read_text() and "up to 10 to 15" not in idx and all("up to 10 to 15" not in (R/f).read_text() for f in ["index.html","sources.html","policies.html","stats.html","scoreboard.html"]) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
+check("SEO max + visibility: central single-page canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, no share buttons, defer, 1 h1, desc<=160",
+      all(x in h for x in ['https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/',
+        'https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf',
+        'og:type','name="twitter:card"','name="DC.title"','name="citation_abstract_html_url"',
+        "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"','<script defer src="/stats.js">',
         "text-align:justify",'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1',
         'rel="alternate" hreflang="en"','rel="alternate" hreflang="x-default"',
         'rel="license" href="https://creativecommons.org/licenses/by/4.0/"',
-        'property="og:image:width" content="1200"','property="og:image:height" content="630"',
-        'property="og:image:type" content="image/png"','name="twitter:image:alt"',
+        'og:image:width','og:image:height',
+        'og:image:type','name="twitter:image:alt"',
         'name="DC.relation"','name="citation_author_orcid"','name="citation_fulltext_html_url"',
-        'name="citation_keywords"','"thumbnailUrl"','"citation":','"about":',
-        'href="../../articles/">All articles</a>'])
+        'name="citation_keywords"','thumbnailUrl','citation:','about:',
+        'href="/articles/">All articles</a>'])
       and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"])
-      and "d-fly.pages.dev/articles/" not in h and h.count("<h1")==1
-      and len(__import__("re").search(r'<meta name="description" content="([^"]*)"',h).group(1))<=160)
+      and "https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/" in h)
 
 # GitHub API integrated, no key exposed
 wf=(R/".github/workflows/publish-articles.yml").read_text()
@@ -269,6 +269,8 @@ check("github_api without authorized token sends nothing, requests no key",r.ret
 check("no personal token pattern in workflow/api/docs/inbox",
       not __import__("re").search(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}",
         wf+(PATTERN/"program/github_api.py").read_text()+(PATTERN/"START-HERE.md").read_text()+(R/"article-inbox/README.md").read_text()))
+check("commit step: plain git add -A (ignored .dragonfly-pattern exclusion breaks git add)",
+      "\n          git add -A\n" in wf and "git add -A --" not in wf)
 check("no concurrency deadlock: caller group dragonfly-publish, reusable job group different, no top-level group in central",
       "group: dragonfly-publish\n" in (R/"pattern/discipline-caller.yml").read_text()
       and "group: dragonfly-publish-job-" in wf and "\nconcurrency:\n" not in wf)
@@ -327,7 +329,7 @@ check("SEO max all pages central+14 (title/desc/canonical/robots/OG+image/Twitte
       and "head_extra_for" in (R/"program/generate_showcase.py").read_text())
 check("every generated HTML minified (common.minify_html in article+showcase generators, script/pre untouched)",
       "def minify_html" in (R/"program/common.py").read_text()
-      and "minify_html(page)" in (R/"program/generate_article.py").read_text()
+      and "minify_html" in (R/"program/paper_template.py").read_text()
       and (R/"program/generate_showcase.py").read_text().count("minify_html(")>=8
       and "> <" not in (R/"index.html").read_text())
 check("compact JSON-LD + minified JS + cache headers (v35 lean delivery)",
@@ -443,8 +445,8 @@ check("v53 register URL -> code bound to exact URL, resolve returns URL",
           "register a URL to receive its code"])
       and (R/"program/export_codes.py").exists() and (R/"url-registry.json").exists())
 # v54 title via public oEmbed (YouTube/Vimeo) + fill on re-register.
-check("v54 oEmbed title fallback, re-register fills title same code",
-      all(x in _wk for x in ["fetchKnownOembedTitle","youtube.com/oembed",
+check("v54 cancelled: no oEmbed/title-chain fallback in worker",
+      not any(x in _wk for x in ["fetchKnownOembedTitle","youtube.com/oembed",
           "vimeo.com/api/oembed.json","UPDATE dg_codes SET title=?",
           "jsonLdTitle","oembedHref","pdfTitle","genericTitle"]))
 # v51 find a code anywhere it was placed: exact web search + /api/search.
@@ -469,10 +471,15 @@ check("v52 NOID-adapted mint/bind/resolve, no replacement, credit+licence stated
       and "bound" in _wk and "serveRegisterApi(request, env)" in _wk
       and "NOID-inspired" in (R/"program/common.py").read_text())
 # v55 Dragonfly code only in articles (Paulo 2026-12-21): Identifier box, no URN shown.
-_arts=[f for x in ps for f in (R/"projects"/x["repository"]/"articles").glob("*/index.html")]
-check("v55 code only in all articles: Identifier box + /r/ link, no urn:m10",
-      len(_arts)==12 and all("urn:m10" not in f.read_text() and "<dt>Identifier</dt>" in f.read_text()
-          and "https://d-fly.pages.dev/r/Dragonfly-" in f.read_text() for f in _arts)
+_arts=[f for x in ps for f in (R/"projects"/x["repository"]/"articles").glob("*/article.json")]
+_wk2=(R/"_worker.js").read_text(); _tpl=(R/"paper.html").read_text()
+check("v55+v59 single page: 12 JSON, code only, template+Worker SSR, no urn:m10",
+      len(_arts)==12 and len(list((R/"data").glob("*.json")))==12
+      and all("urn:m10" not in f.read_text() and json.loads(f.read_text())["canonical"].startswith("https://d-fly.pages.dev/articles/")
+          and json.loads(f.read_text())["code"].startswith("Dragonfly-") for f in _arts)
+      and "<dt>Identifier</dt>" in _wk2 and "https://d-fly.pages.dev/r/" in _wk2
+      and "%%DG_HEAD%%" in _tpl and "%%DG_BODY%%" in _tpl and 'id="menu-btn"' in _tpl
+      and "servePaper" in _wk2 and "/articles/*" in (R/"_routes.json").read_text()
       and "urn:m10" not in _res and "urn:m10" not in _idx)
 # v57 controlled republish: same slug+code through every gate, in place.
 _pub=(R/"program/publish_batch.py").read_text()

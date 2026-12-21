@@ -265,7 +265,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#14100a;padding:8px 14px;border-radius:0 0 10px 0;font-weight:700;z-index:50}
 .skip:focus{left:0}
 #progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:linear-gradient(90deg,var(--gold-d),var(--gold-hi));z-index:60}
-.topbar{border-bottom:1px solid var(--border);background:#0b0e17;position:sticky;top:0;z-index:40}
+.topbar{border-bottom:1px solid var(--border);background:#0b0e17;position:fixed;inset:0 0 auto 0;z-index:40;transform:translateY(-100%);transition:transform .25s ease;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+body.menu-open .topbar,.topbar:focus-within{transform:translateY(0)}
+#menu-zone{position:fixed;inset:0 0 auto 0;height:14px;z-index:44;background:linear-gradient(to bottom,rgba(245,166,35,.55),transparent)}
+#menu-btn{position:fixed;top:10px;right:12px;z-index:46;border:1px solid rgba(245,166,35,.65);background:#121827;color:#eaeef5;border-radius:999px;padding:7px 13px;font:700 .9rem system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+#menu-btn:hover,#menu-btn:focus-visible{color:#f5a623;outline:2px solid #f5a623;outline-offset:2px}
 .topbar-in{max-width:1180px;margin:auto;padding:12px 20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .brand{font-weight:800;letter-spacing:.04em;color:var(--text);font-size:1.02rem}
 .brand .fly{color:var(--gold)}
@@ -273,7 +277,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .crumbs a{color:var(--muted)}
 .crumbs a:hover{color:var(--gold-hi)}
 .topbar nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem;flex-wrap:wrap}
-.wrap{max-width:1180px;margin:auto;padding:34px 20px 10px}
+.wrap{max-width:1180px;margin:auto;padding:22px 20px 10px}
 .hero{max-width:880px}
 .kicker{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .badge{display:inline-block;padding:3px 11px;border:1px solid rgba(245,166,35,.45);border-radius:999px;
@@ -346,11 +350,11 @@ footer{border-top:1px solid var(--border);margin-top:44px}
 .foot-in{max-width:1180px;margin:auto;padding:26px 20px 40px;color:var(--muted);display:flex;gap:12px 26px;flex-wrap:wrap;font-size:.93rem}
 .foot-in nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
 @media(max-width:640px){.wrap{padding:24px 16px 6px}.abstract{padding:20px}.sec p{font-size:1.04rem}.btn{padding:10px 14px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#progress{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#progress{display:none}.topbar{transition:none}}
 .sec,.finish{content-visibility:auto;contain-intrinsic-size:auto 700px}
 .keywords ul{display:flex;gap:8px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
 @media(forced-colors:active){.btn,.badge,.chip,.panel,.abstract{border:1px solid CanvasText}a{color:LinkText}}
-@media print{.topbar,.actions,aside,.finish,#progress{display:none!important}body{background:#fff;color:#111}
+@media print{.topbar,#menu-zone,#menu-btn,.actions,aside,.finish,#progress{display:none!important}body{background:#fff;color:#111}
 .sec p,.abstract p,ol.refs li{color:#222}.abstract,.panel{box-shadow:none}}
 """
 
@@ -433,8 +437,11 @@ def generate(a, ids, base=R):
         badges += f'<span class="badge plain">{esc(c)}</span>'
     js = lambda v: html.escape(json.dumps(v, ensure_ascii=False), quote=True)
     abase = article_base(a)
-    canonical = f"{abase}/articles/{a['slug']}/"
-    pdf_url = canonical + "article.pdf"; tex_url = canonical + "article.tex"
+    # Single page for all papers (Paulo 2026-12-21): canonical is the
+    # central Worker page /articles/<slug>/, mounted from the JSON on
+    # display; PDF/LaTeX keep their discipline URLs (preserved).
+    canonical = f"https://d-fly.pages.dev/articles/{a['slug']}/"
+    pdf_url = f"{abase}/articles/{a['slug']}/article.pdf"; tex_url = f"{abase}/articles/{a['slug']}/article.tex"
     desc = meta_description(a)
     license_url = CFG.get("license_url", "https://creativecommons.org/licenses/by/4.0/")
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
@@ -544,11 +551,11 @@ def generate(a, ids, base=R):
 {''.join(f'<meta name="citation_keywords" content="{esc(k)}">' for k in a['keywords'])}
 <script type="application/ld+json">{ld}</script>
 <meta name="theme-color" content="#0b0e17">
-<style>{_min_css(ARTICLE_CSS)+SITE_NAV_CSS}</style></head>
+<style>{_min_css(ARTICLE_CSS)+SITE_NAV_CSS}</style><noscript><style>.topbar{{position:sticky;transform:none}}#menu-zone,#menu-btn{{display:none}}</style></noscript></head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <div id="progress" aria-hidden="true"></div>
-<header class="topbar"><div class="topbar-in">
+<div id="menu-zone" aria-hidden="true"></div><button id="menu-btn" type="button" aria-expanded="false" aria-controls="paper-menu">Menu</button><header class="topbar" id="paper-menu"><div class="topbar-in">
 <a class="brand" href="../../" aria-label="Dragonfly home"><span class="fly" aria-hidden="true">🪰</span> Dragonfly</a>
 <span class="crumbs"><a href="../../">Dragonfly {esc(a['discipline'])}</a> › Article</span>
 {site_nav("../../")}
@@ -612,9 +619,23 @@ var _t=false;addEventListener("scroll",function(){{if(_t)return;_t=true;
 requestAnimationFrame(function(){{_t=false;var h=document.documentElement;
 var p=h.scrollHeight>innerHeight?100*scrollY/(h.scrollHeight-innerHeight):0;
 document.getElementById("progress").style.width=Math.min(100,Math.max(0,p))+"%";}});}},{{passive:true}});
+var _mb=document.getElementById("menu-btn"),_mz=document.getElementById("menu-zone"),_mh=document.getElementById("paper-menu"),_pin=false;
+function _menu(o){{document.body.classList.toggle("menu-open",o);_mb.setAttribute("aria-expanded",o?"true":"false");}}
+_mz.addEventListener("mouseenter",function(){{_menu(true);}});
+_mh.addEventListener("mouseenter",function(){{_menu(true);}});
+_mh.addEventListener("mouseleave",function(){{if(!_pin)_menu(false);}});
+_mb.addEventListener("click",function(){{_pin=!_pin;_menu(_pin);}});
+addEventListener("keydown",function(e){{if(e.key==="Escape"){{_pin=false;_menu(false);_mb.focus();}}}});
 </script>
 </body></html>"""
-    (d / "index.html").write_text(minify_html(page), encoding="utf-8")
+    # No per-paper HTML page anymore: only the JSON the single central
+    # page loads on display (plus article.tex/article.pdf beside it).
+    _data = {k: v for k, v in a.items() if k not in ("republish",)}
+    _data.update({"code": display_code(ids.get("code", "")), "canonical": canonical,
+                  "pdf_url": pdf_url, "tex_url": tex_url,
+                  "published_iso": published_iso(a), "published_long": published_long(a)})
+    (d / "article.json").write_text(json.dumps(_data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (d / "index.html").unlink(missing_ok=True)  # old per-paper page retired
     (d / "article.tex").write_text(build_tex(a, ids), encoding="utf-8")
     compile_pdf(d)
     return d

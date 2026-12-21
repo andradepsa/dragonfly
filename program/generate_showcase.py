@@ -86,7 +86,7 @@ def _long_date(a):
 # the script below still refreshes it live. A discipline showcase lists only
 # its own articles, where "none yet" can be the truth (Portuguese/English).
 _is_central = bool(CFG.get("projects"))
-_all_arts = [dict(a, _base="") for a in arts]
+_all_arts = [dict(a, _base="https://d-fly.pages.dev/", _file_base=base) for a in arts]
 if _is_central:
     for _p in CFG["projects"]:
         _f = R / "projects" / _p["repository"] / "articles.json"
@@ -108,7 +108,7 @@ if _is_central:
                 # regenerate the central listing without this discipline
                 # (proved: 12 -> 0, exit 0). Keep the published site as is.
                 raise SystemExit(f"central showcase aborted: cannot fetch {_p['articles_json']} ({_ex}); listing left untouched")
-        _all_arts += [dict(a, _base=_p["url"]) for a in _rows if isinstance(a, dict)]
+        _all_arts += [dict(a, _base="https://d-fly.pages.dev/", _file_base=_p["url"], _repo=_p["repository"]) for a in _rows if isinstance(a, dict)]
 _all_arts.sort(key=lambda a: str(a.get("published_at", "")), reverse=True)
 # Own resolver codes (Paulo 2026-12-21): Dragonfly- + 12 chars upper+lower+
 # digits, minted ONCE, kept in central code-registry.json (slug -> bare 12);
@@ -145,6 +145,35 @@ for _a in _all_arts:
         _seen_code[_code] = _slug; _a["code"] = _code
         if _legacy.get(_slug): _a["legacy_code"] = _legacy[_slug]
         if _is_central: _code_reg[_slug] = _code
+if _is_central:
+    # Single paper page (Paulo 2026-12-21): central data/<slug>.json is
+    # the only per-paper upload; the Worker mounts paper.html from it.
+    # Local discipline copy wins; live article.json is the fallback.
+    # Fail closed: a missing JSON would publish a broken paper page.
+    from paper_template import write_template as _write_paper_template
+    _write_paper_template(R)
+    (R / "data").mkdir(exist_ok=True)
+    for _a in _all_arts:
+        _slug = _a.get("slug", "")
+        if not _slug: continue
+        _local = R / "projects" / _a.get("_repo", "") / "articles" / _slug / "article.json"
+        _dst = R / "data" / f"{_slug}.json"
+        if _local.exists():
+            _obj = json.loads(_local.read_text(encoding="utf-8"))
+        elif _dst.exists():
+            _obj = json.loads(_dst.read_text(encoding="utf-8"))
+        else:
+            try:
+                with urllib.request.urlopen(_a.get("_file_base", "") + f"articles/{_slug}/article.json", timeout=20) as _r:
+                    _obj = json.loads(_r.read().decode("utf-8"))
+            except Exception as _ex:
+                raise SystemExit(f"central showcase aborted: no article.json for {_slug} ({_ex}); listing left untouched")
+        _obj["code"] = display_code(_a.get("code", ""))
+        _obj["canonical"] = f"https://d-fly.pages.dev/articles/{_slug}/"
+        _fb = (_a.get("_file_base") or base).rstrip("/")
+        _obj["pdf_url"] = f"{_fb}/articles/{_slug}/article.pdf"
+        _obj["tex_url"] = f"{_fb}/articles/{_slug}/article.tex"
+        _dst.write_text(json.dumps(_obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 if _is_central:
     _code_reg_path.write_text(json.dumps(_code_reg, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     _legacy_path.write_text(json.dumps(_legacy, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
