@@ -1,0 +1,92 @@
+# Standalone central verifier/corrector. SEPARATE from production:
+# no production workflow calls this, it has no push/workflow_run trigger,
+# and disabling this workflow cannot affect publishing or other AIs.
+# It polls by itself: recent papers every 15 min, full-site audit daily.
+# On failure it triggers the existing sync-central once (only if none is
+# already queued/running, so it never stops the queue) to correct
+# missing/Error-1101 papers, and fails with the exact errors found.
+name: Check central papers (standalone verifier)
+
+on:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+    - cron: '18 3 * * *'
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'Comma-separated slugs (empty = recent/all by recent input)'
+        required: false
+        default: ''
+      recent:
+        description: 'Most recent papers to check (0 = ALL papers, full audit)'
+        required: false
+        default: '25'
+      auto_fix:
+        description: 'Trigger sync-central once if papers are missing/1101'
+        required: false
+        default: 'false'
+      self_test:
+        description: 'Run bad-page/good-page self-test first'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: check-central-standalone
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Self-test (bad page blocked, good page passed)
+        if: github.event_name == 'workflow_dispatch' && inputs.self_test == 'true'
+        run: python3 program/check_central.py --self-test
+      - name: Verify central pages (discipline catalog x central)
+        id: verify
+        continue-on-error: true
+        env:
+          SLUGS: ${{ inputs.slugs }}
+          RECENT_IN: ${{ inputs.recent }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          RECENT="${RECENT_IN:-25}"
+          if [ "$SCHEDULE" = "18 3 * * *" ]; then RECENT=0; fi
+          echo "event=${{ github.event_name }} schedule=$SCHEDULE recent=$RECENT slugs=$SLUGS"
+          if [ -n "$SLUGS" ]; then
+            python3 program/check_central.py --slugs "$SLUGS" 2>&1 | tee check-central.log
+          else
+            python3 program/check_central.py --recent "$RECENT" 2>&1 | tee check-central.log
+          fi
+          exit ${PIPESTATUS[0]}
+      - name: Correct missing/1101 papers via existing sync (once, queue-safe)
+        if: steps.verify.outcome == 'failure' && (github.event_name == 'schedule' || inputs.auto_fix == 'true')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! grep -Eq 'central page HTTP (404|5[0-9][0-9])|Error 1101' check-central.log; then
+            echo 'No missing/1101 failure: nothing for sync to correct; errors above need content fixes.'
+            exit 0
+          fi
+          ACTIVE=$(gh run list --workflow sync-central.yml --limit 20 --json status --jq '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending")] | length')
+          echo "sync-central queued/running: $ACTIVE"
+          if [ "$ACTIVE" != "0" ]; then
+            echo 'Sync already queued/running: not dispatching another (queue untouched).'
+            exit 0
+          fi
+          gh workflow run sync-central.yml --ref main
+          echo 'Dispatched sync-central once to correct missing/1101 papers.'
+      - name: Report exact result
+        if: steps.verify.outcome == 'failure'
+        run: |
+          echo '::error::Central verifier found errors (exact list in the verify step log).'
+          grep -E '^(FAIL|  -|RESULT)' check-central.log || true
+          exit 1
