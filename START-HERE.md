@@ -71,10 +71,18 @@ explain the project.**
   paginated listing, search over lightweight index shards; home/scoreboard
   show only the latest 10 and link to the full listing). Central only:
   the all-disciplines listing is 10/page with pagination, a
-  Filter-by-discipline button (pick a discipline, click Filter, and it opens
-  that discipline's own listing; never filter only the 10 items on the
-  current page) and search over all papers. Discipline listings stay
-  100/page with their own search.
+  Filter-by-discipline button and search over all papers, all on that ONE
+  central page (minimum maintenance: no per-discipline page to maintain).
+  Clicking a discipline on the home page lands on the same page already
+  filtered (`articles/?discipline=Mathematics`, 10/page with
+  Previous/Next); the dropdown lists only the 14 disciplines (no "All"
+  option) and the filtered title drops "All" too. There is no
+  "All articles" link in the site menu: the discipline links/filter are
+  the way in. The filtered view reads
+  only the one per-discipline index shard holding the requested slice, so
+  it never filters only the 10 items on the current page and stays light
+  at 10,000/1,000,000 articles. Discipline listings stay 100/page with
+  their own search.
   Formula checked by tests/audit: total = listing links = manifest total
   = shard entries, orphans 0 — born ready for 10,000/1,000,000 articles,
   never rebuilt by hand. Statistics dashboard with clickable reader map:
@@ -168,8 +176,12 @@ articles.json / articles/   published articles; articles/ is also the
                             central 10/page + filter + search, discipline
                             100/page + search; articles/page/<n>/, clean
                             address, newest first)
-articles-index.json         lightweight manifest (total, by-day, latest 10)
+articles-index.json         lightweight manifest (total, by-day,
+                            by-discipline, latest 10)
 articles-index/<nnnn>.json  index shards of 1,000 (no abstracts; search)
+articles-index/by-discipline/<discipline>-<nnnn>.json
+                            per-discipline shards of 1,000 (filtered view
+                            fetches only the shard with its 10/page slice)
 sitemap.xml                 sitemap index -> sitemap-pages.xml +
                             sitemap-articles-<nnnn>.xml (40,000 URLs each)
 article-inbox/              queue: reservations.md, schedule.md, processed/

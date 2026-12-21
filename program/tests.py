@@ -38,7 +38,7 @@ if not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     _m=json.loads((R/"articles-index.json").read_text()) if (R/"articles-index.json").exists() else {}
     _own=json.loads((R/"articles.json").read_text()) if (R/"articles.json").exists() else []
     check(f"[{disc}] all-articles listing formula: total=listing=manifest=shards, orphans 0",
-          (R/"articles/index.html").exists() and 'href="articles/">All articles' in (R/"index.html").read_text()
+          (R/"articles/index.html").exists() and 'href="articles/">All articles' in (R/"index.html").read_text() and '>All articles</a>' not in (R/"index.html").read_text().split('<nav aria-label="Site">')[1].split('</nav>')[0]
           and _m.get("total")==len(_own) and _m.get("page_size")==100 and _m.get("shard_size")==1000
           and sum(len(json.loads((R/x).read_text())) for x in _m.get("shards",[]))==len(_own)
           and all("abstract" not in a for x in _m.get("shards",[]) for a in json.loads((R/x).read_text()))
@@ -252,14 +252,20 @@ def _listing_formula(root,total,page_size=100):
         f=root/"articles/index.html" if n==1 else root/f"articles/page/{n}/index.html"
         if not f.exists(): return False
         links+=len(_re2.findall(r'<li><a href="[^"]*articles/[^"/]+/">',f.read_text()))
+    _bd=m.get("by_discipline",{}); _ds=m.get("discipline_shards",{})
     return (m["total"]==total and links==total and m["page_size"]==page_size and m["shard_size"]==1000
             and sum(len(json.loads((root/x).read_text())) for x in m["shards"])==total
+            and sum(_bd.values())==total and set(_ds)==set(_bd)
+            and all(sum(len(json.loads((root/x).read_text())) for x in _ds[d])==_bd[d]
+                    and all(a.get("discipline")==d for x in _ds[d] for a in json.loads((root/x).read_text()))
+                    for d in _bd)
             and len(m["latest"])<=10)
-check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards, latest10+link, sitemap index, central only: Filter-by-discipline button + search all + pagination 10/page",
-      'href="articles/">All articles' in idx and "Latest articles" in idx
+check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards=by_discipline, latest10+link, sitemap index, central only: home discipline links land filtered on the one central page, Filter button (no All option) + search all + pagination 10/page",
+      'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('<nav aria-label="Site">')[1].split('</nav>')[0] and "Latest articles" in idx
       and _listing_formula(R,12,10) and "<sitemapindex" in (R/"sitemap.xml").read_text()
-      and all(x in (R/"articles/index.html").read_text() for x in ["Filter by discipline",'id="disc"','id="filter"',"All disciplines (12)","Search all articles",'id="q"',"Page 1 of 2 (10 per page)",'href="page/2/"']) and (R/"articles/page/2/index.html").exists() and "Filter by discipline" in (R/"articles/page/2/index.html").read_text()
-      and all(f'<option value="{x["articles_url"]}">Dragonfly {x["discipline"]} (' in (R/"articles/index.html").read_text() for x in ps)
+      and all(x in (R/"articles/index.html").read_text() for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"Page 1 of 2 (10 per page)",'href="page/2/"',"URLSearchParams","by_discipline","discipline_shards",'id="list-title"','id="list"','id="pages"']) and "All disciplines" not in (R/"articles/index.html").read_text() and (R/"articles/page/2/index.html").exists() and "Filter by discipline" in (R/"articles/page/2/index.html").read_text()
+      and all(f'<option value="{x["discipline"]}">Dragonfly {x["discipline"]} (' in (R/"articles/index.html").read_text() for x in ps)
+      and all(f'href="articles/?discipline={__import__("urllib.parse",fromlist=["quote_plus"]).quote_plus(x["discipline"])}">Dragonfly {x["discipline"]}</a>' in idx for x in ps)
       and all(_listing_formula(R/"projects"/x["repository"],len(json.loads((R/"projects"/x["repository"]/"articles.json").read_text())))
               and 'href="articles/">All articles' in (R/"projects"/x["repository"]/"index.html").read_text()
               and x.get("articles_index","").endswith("/articles-index.json") for x in ps))

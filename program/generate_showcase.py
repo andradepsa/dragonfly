@@ -7,7 +7,7 @@ Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
 (schema.org Periodical). No invented registrations: ISSN stays marked pending until really registered.
 English only.
 """
-import json, html, datetime, re, math, shutil
+import json, html, datetime, re, math, shutil, urllib.parse
 from common import R, CFG
 
 arts = []
@@ -72,8 +72,10 @@ cards = "".join(
     + '</li>' for a in _all_arts[:10]
 ) or ("<li>Loading articles…</li>" if _is_central else
       "<li>No articles published yet. First batch in preparation.</li>")
-disc = "".join(f'<li><a href="{p["url"]}">Dragonfly {html.escape(p["discipline"])}</a></li>'
-               for p in CFG.get("projects", [])) or \
+disc = "".join(
+    f'<li><a href="articles/?discipline={urllib.parse.quote_plus(p["discipline"])}">'
+    f'Dragonfly {html.escape(p["discipline"])}</a></li>'
+    for p in CFG.get("projects", [])) or \
        "".join(f"<li>Dragonfly {html.escape(d)}</li>" for d in CFG["disciplines"])
 
 ld = {
@@ -159,7 +161,7 @@ else:
 footer = (f"<footer>{name} · Paulo Sérgio de Andrade · ORCID "
           f'<a href="{orcid_url}">{orcid}</a> · '
           f'<a href="https://www.matematico10.com.br/">matematico10.com.br</a></footer>')
-nav = ('<nav aria-label="Site"><a href="./">Home</a><a href="articles/">All articles</a><a href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a><a href="start-here.html">Start here</a><a href="sources.html">Sources</a><a href="stats.html">Statistics</a><a href="policies.html">Policies</a><a href="organograma.html">Organization chart</a>'
+nav = ('<nav aria-label="Site"><a href="./">Home</a><a href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a><a href="start-here.html">Start here</a><a href="sources.html">Sources</a><a href="stats.html">Statistics</a><a href="policies.html">Policies</a><a href="organograma.html">Organization chart</a>'
        '<a href="feed.xml">Atom feed</a><a href="oai.xml">OAI-PMH</a>'
        '<a href="sitemap.xml">Sitemap</a></nav>')
 
@@ -448,10 +450,29 @@ for _i in range(0, max(1, _listing_total), INDEX_SHARD_SIZE):
     _shards.append(f"articles-index/{_fn}")
 for _old in _idx_dir.glob("*.json"):
     if f"articles-index/{_old.name}" not in _shards: _old.unlink()
+def _disc_slug(d):
+    return re.sub(r"[^a-z0-9]+", "-", str(d).lower()).strip("-")
+_disc_names = [p["discipline"] for p in CFG["projects"]] if _is_central else list(CFG["disciplines"])
+_by_discipline = {d: sum(1 for a in _listing if a.get("discipline") == d) for d in _disc_names}
+_disc_dir = _idx_dir / "by-discipline"; _disc_dir.mkdir(exist_ok=True)
+_discipline_shards = {}
+for _d in _disc_names:
+    _mine = [_light(a) for a in _listing if a.get("discipline") == _d]
+    _files = []
+    for _i in range(0, max(1, len(_mine)), INDEX_SHARD_SIZE):
+        _fn = f"{_disc_slug(_d)}-{_i // INDEX_SHARD_SIZE + 1:04d}.json"
+        (_disc_dir / _fn).write_text(
+            json.dumps(_mine[_i:_i + INDEX_SHARD_SIZE], ensure_ascii=False), encoding="utf-8")
+        _files.append(f"articles-index/by-discipline/{_fn}")
+    _discipline_shards[_d] = _files
+for _old in _disc_dir.glob("*.json"):
+    if f"articles-index/by-discipline/{_old.name}" not in sum(_discipline_shards.values(), []):
+        _old.unlink()
 (R / "articles-index.json").write_text(json.dumps({
     "total": _listing_total, "page_size": LIST_PAGE_SIZE,
     "shard_size": INDEX_SHARD_SIZE, "pages": _listing_pages,
     "shards": _shards, "by_day": _by_day,
+    "by_discipline": _by_discipline, "discipline_shards": _discipline_shards,
     "latest": [_light(a) for a in _listing[:10]],
 }, ensure_ascii=False), encoding="utf-8")
 
@@ -476,7 +497,7 @@ def _pagination(cur):
         out.append(link(n, str(n))); prev = n
     if cur < _listing_pages:
         out.append(link(cur + 1, "Next ›")); out.append(link(_listing_pages, "Last »"))
-    return ('<nav aria-label="Article list pages" class="pages">'
+    return ('<nav id="pages" aria-label="Article list pages" class="pages">'
             + " ".join(out) + "</nav>")
 _search = ""
 if _listing_total:
@@ -495,28 +516,74 @@ if _listing_total:
                'try{var r=await fetch(prefix+SHARDS[i]);var as=r.ok?await r.json():[];loaded++;'
                'as.forEach(function(a){if(found.length<100&&(a.title+" "+a.discipline+" "+(a.urn||"")).toLowerCase().includes(q))found.push(a)});'
                'st.textContent="Searching… "+loaded+"/"+SHARDS.length+" index parts, "+found.length+" found";}catch(e){}}'
-               'ul.innerHTML=found.map(function(a){return "<li><a href=\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\">"+esc2(a.title)+"</a> — Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+"</li>"}).join("");'
+               'ul.innerHTML=found.map(function(a){return "<li><a href=\\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\\">"+esc2(a.title)+"</a> — Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+"</li>"}).join("");'
                'st.textContent=found.length+(found.length>=100?" (first 100)":"")+" result(s)";}'
                'document.getElementById("go").onclick=dgSearch;'
                'document.getElementById("q").addEventListener("keydown",function(e){if(e.key==="Enter")dgSearch()});</script>')
 # Central only (Paulo 2026-12-20): Filter-by-discipline button + search over
-# ALL papers + pagination 10/page. Filtering routes to that discipline's own
-# paginated listing (100/page + its search), so it stays light and correct at
-# 10k/1M articles -- filtering only the 10 items on the current central page
-# would silently miss the rest. Central search reads the lightweight shards
-# (each entry carries its discipline base URL) and caps at 100 results.
+# ALL papers + pagination 10/page, all on this ONE central page (minimum
+# maintenance: no per-discipline page to maintain). Home discipline links
+# land here already filtered (?discipline=Mathematics); the dropdown has no
+# "All" option (hide All) and the filtered title drops "All" too. The
+# filtered view reads only the one per-discipline shard holding the
+# requested 10/page slice, so it stays light and correct at 10k/1M articles
+# -- filtering only the 10 items on the current page would miss the rest.
+# Central search reads the lightweight global shards (each entry carries
+# its discipline base URL) and caps at 100 results.
 if _is_central:
     _opts = "".join(
-        f'<option value="{html.escape(p.get("articles_url") or (p["url"] + "articles/"))}">'
+        f'<option value="{html.escape(p["discipline"])}">'
         f'Dragonfly {html.escape(p["discipline"])} '
         f'({sum(1 for a in _listing if a.get("discipline") == p["discipline"])})</option>'
         for p in CFG["projects"])
     _filter = ('<p><label>Filter by discipline <select id="disc">'
-               f'<option value="{base}articles/">All disciplines ({_listing_total})</option>'
+               '<option value="" selected>Choose a discipline</option>'
                + _opts + '</select></label> '
                '<button id="filter" type="button">Filter</button></p>'
-               '<script>document.getElementById("filter").onclick=function(){'
-               'var v=document.getElementById("disc").value;if(v)location.href=v};</script>')
+               '<script>var DISCIPLINES=' + json.dumps(_disc_names) + ';'
+               'function dgArticlesRoot(){return location.pathname.includes("/articles/page/")?"../../":"./"}'
+               'document.getElementById("filter").onclick=function(){'
+               'var v=document.getElementById("disc").value;'
+               'if(v)location.href=dgArticlesRoot()+"?discipline="+encodeURIComponent(v)};'
+               '(async function(){var q=new URLSearchParams(location.search);'
+               'var want=(q.get("discipline")||"").trim().toLowerCase();if(!want)return;'
+               'function slug(x){return x.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}'
+               'var name=DISCIPLINES.find(function(d){return d.toLowerCase()===want||slug(d)===slug(want)});'
+               'if(!name)return;'
+               'var sel=document.getElementById("disc");if(sel)sel.value=name;'
+               'var prefix=location.pathname.includes("/articles/page/")?"../../../":"../";'
+               'var root=dgArticlesRoot();'
+               'try{var m=await (await fetch(prefix+"articles-index.json")).json();'
+               'var total=(m.by_discipline||{})[name]||0;'
+               'var pages=Math.max(1,Math.ceil(total/10));'
+               'var page=Math.min(pages,Math.max(1,parseInt(q.get("page")||"1",10)||1));'
+               'document.title=name+" articles \u2014 "+document.title.split(" \u2014 ").pop();'
+               'var h=document.getElementById("list-title");if(h)h.textContent="🪰 "+name+" articles";'
+               'var sum=document.getElementById("list-summary");'
+               'if(sum)sum.textContent=total+" article(s) published in "+name+", newest first. Page "+page+" of "+pages+" (10 per page).";'
+               'var ol=document.getElementById("list");'
+               'if(!total){if(ol)ol.innerHTML="<li>No articles published yet in "+name+". First batch in preparation.</li>";}'
+               'else{var files=(m.discipline_shards||{})[name]||[];'
+               'var start=(page-1)*10,shard=Math.floor(start/(m.shard_size||1000));'
+               'var as=await (await fetch(prefix+files[shard])).json();'
+               'var chunk=as.slice(start-shard*(m.shard_size||1000),start-shard*(m.shard_size||1000)+10);'
+               'if(ol){ol.start=start+1;ol.innerHTML=chunk.map(function(a){'
+               'return "<li><a href=\\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\\">"+esc2(a.title)+"</a> \u2014 Dragonfly "+esc2(a.discipline)'
+               '+(a.published_long?" \u00b7 Published "+esc2(a.published_long):"")+(a.urn?" \u00b7 "+esc2(a.urn):"")+"</li>"}).join("");}}'
+               'var nav=document.getElementById("pages");'
+               'if(nav){function href(n){return root+"?discipline="+encodeURIComponent(name)+(n>1?"&page="+n:"")}'
+               'function link(n,label){return n===page?"<strong aria-current=\\"page\\">"+label+"</strong>":"<a href=\\""+href(n)+"\\">"+label+"</a>"}'
+               'var win=[...new Set([1,2,page-2,page-1,page,page+1,page+2,pages-1,pages])]'
+               '.filter(function(n){return n>=1&&n<=pages}).sort(function(a,b){return a-b});'
+               'var out=[],prev=0;'
+               'if(page>1){out.push(link(1,"\u00ab First"));out.push(link(page-1,"\u2039 Previous"))}'
+               'win.forEach(function(n){if(prev&&n>prev+1)out.push("<span>\u2026</span>");out.push(link(n,String(n)));prev=n});'
+               'if(page<pages){out.push(link(page+1,"Next \u203a"));out.push(link(pages,"Last \u00bb"))}'
+               'nav.innerHTML=pages>1?out.join(" "):"";'
+               '}'
+               '}catch(e){var s2=document.getElementById("list-summary");'
+               'if(s2)s2.textContent="Filtered view could not load; showing every discipline.";}'
+               '})();</script>')
     _search = _filter + _search
 for _n in range(1, _listing_pages + 1):
     _chunk = _listing[(_n - 1) * LIST_PAGE_SIZE:_n * LIST_PAGE_SIZE]
@@ -550,11 +617,11 @@ for _n in range(1, _listing_pages + 1):
 {_rel}
 <script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False)}</script>
 <style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {_listing_title}</h1><p>{_listing_total} article(s) published, newest first. Page {_n} of {_listing_pages} ({LIST_PAGE_SIZE} per page).</p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1 id="list-title">🪰 {_listing_title}</h1><p id="list-summary">{_listing_total} article(s) published, newest first. Page {_n} of {_listing_pages} ({LIST_PAGE_SIZE} per page).</p></header>
 {_nav}<main id="main">
 {_search if (_n == 1 or _is_central) else ""}
-<ol start="{(_n - 1) * LIST_PAGE_SIZE + 1}">{_items}</ol>
-{_pagination(_n)}
+<ol id="list" start="{(_n - 1) * LIST_PAGE_SIZE + 1}">{_items}</ol>
+{_pagination(_n) or '<nav id="pages" aria-label="Article list pages" class="pages"></nav>'}
 <p><a href="{_prefix}">← Home</a></p>
 </main>
 {_foot}</body></html>"""

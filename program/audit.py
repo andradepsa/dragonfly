@@ -95,15 +95,22 @@ def _listing_ok(root,total,page_size=100):
         f=root/"articles/index.html" if n==1 else root/f"articles/page/{n}/index.html"
         if not f.exists(): return False
         links+=len(re.findall(r'<li><a href="[^"]*articles/[^"/]+/">',f.read_text(encoding="utf-8")))
+    _bd=m.get("by_discipline",{}); _ds=m.get("discipline_shards",{})
     return (m.get("total")==total and links==total and m.get("page_size")==page_size
             and m.get("shard_size")==1000 and len(m.get("latest",[]))<=10
             and sum(len(json.loads((root/x).read_text(encoding="utf-8"))) for x in m.get("shards",[]))==total
+            and sum(_bd.values())==total and set(_ds)==set(_bd)
+            and all(sum(len(json.loads((root/x).read_text(encoding="utf-8"))) for x in _ds[d])==_bd[d]
+                    and all(a.get("discipline")==d for x in _ds[d] for a in json.loads((root/x).read_text(encoding="utf-8")))
+                    for d in _bd)
             and "<sitemapindex" in (root/"sitemap.xml").read_text(encoding="utf-8"))
 _central_total=sum(len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))) for p in projects)
-check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards, orphans 0, central only Filter+search+10/page",
-      _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx
-      and all(x in (R/"articles/index.html").read_text(encoding="utf-8") for x in ["Filter by discipline",'id="disc"','id="filter"',"Search all articles",'id="q"',"10 per page"])
-      and all(f'<option value="{p["articles_url"]}">Dragonfly {p["discipline"]} (' in (R/"articles/index.html").read_text(encoding="utf-8") for p in projects)
+check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards=by_discipline, orphans 0, central only home-filtered links + Filter (no All option) + search + 10/page",
+      _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('<nav aria-label="Site">')[1].split('</nav>')[0]
+      and all(x in (R/"articles/index.html").read_text(encoding="utf-8") for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"10 per page","URLSearchParams","discipline_shards"])
+      and "All disciplines" not in (R/"articles/index.html").read_text(encoding="utf-8")
+      and all(f'<option value="{p["discipline"]}">Dragonfly {p["discipline"]} (' in (R/"articles/index.html").read_text(encoding="utf-8") for p in projects)
+      and all(f'href="articles/?discipline={__import__("urllib.parse",fromlist=["quote_plus"]).quote_plus(p["discipline"])}">Dragonfly {p["discipline"]}</a>' in idx for p in projects)
       and all(_listing_ok(R/"projects"/p["repository"],len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))))
               and 'href="articles/">All articles' in (R/"projects"/p["repository"]/"index.html").read_text(encoding="utf-8") for p in projects),
       f"central total {_central_total}")
