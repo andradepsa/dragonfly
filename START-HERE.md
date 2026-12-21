@@ -668,3 +668,76 @@ Publicar lote menor que 500 ou duplicar inbox → lote fechado, overlap 0.
 Ficar parado esperando publicação → produzir em paralelo sempre.
 
 Pedir permissão/start a Paulo → autonomia; só aprovação obrigatória do sistema, uma vez, curta.
+
+
+## 14. Programinhas do sistema — código próprio, arquivo e descrição detalhada (2026-12-21)
+
+Cada programinha abaixo tem um identificador próprio `Dragonfly-<12>`, cadastrado no resolvedor. Resolver o código abre direto o arquivo do programa no GitHub (rastreio código → pasta/arquivo), e não uma página genérica: `https://d-fly.pages.dev/r/<código>` redireciona para o arquivo, e `https://d-fly.pages.dev/api/resolve/<código>` devolve o JSON com a mesma URL. O código é determinístico a partir da URL do arquivo, então recadastrar a mesma URL devolve o mesmo código; se o programa mudar de arquivo/pasta, é preciso cadastrar a URL nova e atualizar esta seção. Não confundir estes códigos de programa com os códigos dos papers: paper resolve para a página do artigo; programa resolve para o seu código-fonte no GitHub.
+
+### 14.1 publish_batch.py — publicar papers em lote — `Dragonfly-s0y17xzxbyNg`
+
+- **Código:** [Dragonfly-s0y17xzxbyNg](https://d-fly.pages.dev/r/Dragonfly-s0y17xzxbyNg) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [program/publish_batch.py](https://github.com/andradepsa/dragonfly/blob/main/program/publish_batch.py) · pasta [program/](https://github.com/andradepsa/dragonfly/tree/main/program)
+- **O que faz:** é o publicador em lote dos papers. Ele pega um lote fechado de artigos já aprovados nos gates e o incorpora ao fluxo de publicação da disciplina correspondente (inbox do repositório da disciplina), para o workflow daquele repositório gerar página, PDF e LaTeX e o artigo entrar na central. É a etapa de "publicar", não a de escrever nem a de aprovar: quem aprova é o verificador de qualidade (§14.2) e o pré-teste; quem importa para a central depois é o import_central (§14.4).
+- **Entrada/saída:** entrada = lote de `article.json` aprovados, sem duplicidade de slug contra acervo, já publicados e inbox remoto; saída = lote incorporado ao inbox da disciplina, pronto para o workflow publicar. Lote menor que o fechado da regra vigente ou com overlap não deve ser publicado por ele.
+- **Cuidado:** não anunciar link antes de conferir ao vivo página inteira, PDF, LaTeX e código resolvendo; erro/limite do GitHub = parar e retomar na próxima janela, sem rajada.
+
+### 14.2 quality_check.py — verificador de qualidade — `Dragonfly-8FhYc9wUP1eR`
+
+- **Código:** [Dragonfly-8FhYc9wUP1eR](https://d-fly.pages.dev/r/Dragonfly-8FhYc9wUP1eR) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [program/quality_check.py](https://github.com/andradepsa/dragonfly/blob/main/program/quality_check.py) · pasta [program/](https://github.com/andradepsa/dragonfly/tree/main/program)
+- **O que faz:** é o gate oficial de qualidade do paper, rodado como `python3 program/quality_check.py article.json`. Ele pontua o artigo de 0 a 100 e o lote só avança com nota ≥85 (meta prática 94–100), junto do pré-teste `pre_test_article.py` aprovado. Ele confere o artigo como produto final: estrutura e tamanho (inglês, faixa de palavras, abstract, seções padrão), texto específico do tema e sinais de texto formulaico/placeholder, entre as regras gravadas no próprio programa.
+- **Entrada/saída:** entrada = um `article.json` (ou o lote, na reconferência do coordenador); saída = nota e relatório com o motivo exato de cada desconto/reprovação. Reprovou: corrigir pelo motivo do relatório e testar de novo, ou descartar/trocar o tema — nunca forçar a publicação.
+- **Cuidado:** é verificador, não editor: ele não reescreve o paper nem publica. Se o programa mudar, reconferir o lote inteiro no programa novo antes de incorporar.
+
+### 14.3 check_central.py — sentinela da central — `Dragonfly-xRffCcF05WCi`
+
+- **Código:** [Dragonfly-xRffCcF05WCi](https://d-fly.pages.dev/r/Dragonfly-xRffCcF05WCi) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [program/check_central.py](https://github.com/andradepsa/dragonfly/blob/main/program/check_central.py) · pasta [program/](https://github.com/andradepsa/dragonfly/tree/main/program) · workflow [check-central.yml](https://github.com/andradepsa/dragonfly/blob/main/.github/workflows/check-central.yml)
+- **O que faz:** é a sentinela que vigia a central já publicada. Ela confere, de fora para dentro, se o que está ao vivo está íntegro e coerente: páginas respondendo, artigos da central apontando para as páginas certas das disciplinas, códigos resolvendo e contagens batendo com o esperado. Quando encontra divergência que tem conserto automático seguro (por exemplo, artigo publicado na disciplina que ainda não entrou na central), o workflow dela dispara a correção pela rota de importação; o que não é seguro corrigir sozinho fica sinalizado para a equipe.
+- **Entrada/saída:** entrada = estado ao vivo da central e das disciplinas; saída = relatório de conferência (ok/divergências) e, quando aplicável, a correção automática registrada em commit próprio. Ela não escreve paper, não aprova qualidade e não substitui o sync: ela detecta e cobra o conserto.
+- **Cuidado:** sentinela vermelha não se ignora nem se "resolve" editando o relatório; corrige-se a causa (importação, código ou página) e roda-se a conferência de novo até fechar.
+
+### 14.4 import_central.py — importador da central — `Dragonfly-DKNGksgQPth7`
+
+- **Código:** [Dragonfly-DKNGksgQPth7](https://d-fly.pages.dev/r/Dragonfly-DKNGksgQPth7) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [program/import_central.py](https://github.com/andradepsa/dragonfly/blob/main/program/import_central.py) · pasta [program/](https://github.com/andradepsa/dragonfly/tree/main/program)
+- **O que faz:** traz para a central os artigos que já existem nas disciplinas e ainda faltam aqui. Ele lê a lista de projetos ao vivo, e para cada projeto lê o índice de artigos da disciplina; para cada slug que ainda não está na central, busca o `article.json` de origem (site da disciplina ou GitHub raw) e grava o registro correspondente em `data/<slug>.json`, já com as URLs canônica, do PDF e do LaTeX e com o código do artigo. Artigo sem fonte localizável não é inventado: vai para a lista de quarentena `central-quarantine.json` para tratamento posterior.
+- **Entrada/saída:** entrada = projetos e índices de artigos das disciplinas; saída = novos `data/<slug>.json` na central (compactos) e a quarentena atualizada. Depois dele, o sync (§14.6) regenera vitrine, placar e mapas a partir de `data/`.
+- **Cuidado:** ele importa o que já foi publicado na disciplina; não publica paper novo (isso é o §14.1) e não deve duplicar slug que já existe na central.
+
+### 14.5 central_codes.py — cadastro de códigos da central — `Dragonfly-thmV9LJqUdsu`
+
+- **Código:** [Dragonfly-thmV9LJqUdsu](https://d-fly.pages.dev/r/Dragonfly-thmV9LJqUdsu) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [program/central_codes.py](https://github.com/andradepsa/dragonfly/blob/main/program/central_codes.py) · pasta [program/](https://github.com/andradepsa/dragonfly/tree/main/program)
+- **O que faz:** cuida dos códigos `Dragonfly-<12>` dos artigos da central. O código é determinístico: deriva de um hash SHA-256 da URL canônica, convertido para o alfabeto do sistema e cortado em 12 caracteres — a mesma URL gera sempre o mesmo código, sem sorteio e sem depender de cadastro manual prévio. O programa garante que cada registro em `data/` tenha o seu código correto, preenche o que falta e aponta divergência entre código gravado e código que a URL deveria gerar.
+- **Entrada/saída:** entrada = registros `data/*.json` e suas URLs canônicas; saída = campo de código preenchido/conferido em cada registro, base para os mapas do resolvedor gerados no sync. É ele que mantém código de paper e URL amarrados um ao outro.
+- **Cuidado:** não trocar código na mão nem reutilizar código de um artigo em outro; mudou a URL canônica, o código muda pela regra e o cadastro no resolvedor precisa acompanhar.
+
+### 14.6 generate_showcase.py — sync da central / gerador da vitrine — `Dragonfly-hpVcfqg3ZBOk`
+
+- **Código:** [Dragonfly-hpVcfqg3ZBOk](https://d-fly.pages.dev/r/Dragonfly-hpVcfqg3ZBOk) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [program/generate_showcase.py](https://github.com/andradepsa/dragonfly/blob/main/program/generate_showcase.py) · pasta [program/](https://github.com/andradepsa/dragonfly/tree/main/program) · workflow [sync-central.yml](https://github.com/andradepsa/dragonfly/blob/main/.github/workflows/sync-central.yml)
+- **O que faz:** é o motor do sync da central, rodado pelo workflow `sync-central.yml` em ciclos curtos (a cada 10 minutos) e também sob demanda. A partir de `data/*.json` ele regenera a central inteira no padrão de publicação acadêmica: `index.html` (vitrine), `scoreboard.html` (placar, §14.8), `sources.html`, `policies.html`, `robots.txt`, `sitemap.xml`, `oai.xml` (OAI-PMH) e `feed.xml` (Atom), com metadados Dublin Core, Highwire `citation_*`, Open Graph e JSON-LD, sem inventar registro nenhum. Ele também gera esta página `start-here.html` a partir do `START-HERE.md`, com o cabeçalho e a largura padrão do site e o HTML comprimido/minificado — por isso a fonte que se edita é o `START-HERE.md`, nunca o HTML gerado na mão.
+- **Entrada/saída:** entrada = `data/*.json`, `START-HERE.md` e os ativos compartilhados do padrão central; saída = páginas e mapas regenerados e commitados pelo próprio workflow, que em seguida o Cloudflare Pages publica em `d-fly.pages.dev`. Antes de regenerar, o sync passa pelo gate de verificação de códigos; código quebrado trava o ciclo em vez de publicar central errada.
+- **Cuidado:** edição manual em arquivo gerado (`index.html`, `scoreboard.html`, `start-here.html`, mapas) é sobrescrita no próximo sync; corrigir sempre na fonte (`data/`, `START-HERE.md` ou neste programa).
+
+### 14.7 _worker.js — resolvedor e API — `Dragonfly-pvxECnfDLRJM`
+
+- **Código:** [Dragonfly-pvxECnfDLRJM](https://d-fly.pages.dev/r/Dragonfly-pvxECnfDLRJM) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [_worker.js](https://github.com/andradepsa/dragonfly/blob/main/_worker.js) · pasta [raiz do repositório](https://github.com/andradepsa/dragonfly/tree/main) · tela do resolvedor: [resolver.html](https://github.com/andradepsa/dragonfly/blob/main/resolver.html) (ao vivo: https://d-fly.pages.dev/resolver.html)
+- **O que faz:** é o trabalhador do Cloudflare Pages que fica na frente do site só nas rotas dinâmicas (`/api/*`, `/download`, `/urn/*` e `/r/*`); todo o resto continua sendo arquivo estático gratuito. Ele faz três serviços: (1) resolvedor/cadastro de identificadores — `POST /api/register` com uma URL cadastra e devolve o código `Dragonfly-<12>` dela, `GET /api/resolve/<código>` devolve a URL e os dados do cadastro, e `GET /r/<código>` redireciona direto para a URL cadastrada (é assim que os códigos desta seção abrem o arquivo do programa no GitHub); (2) estatísticas de leitura dos artigos (visualização, download de PDF/LaTeX, cópia de citação, compartilhamento, leitura completa, tempo e profundidade de rolagem), com visitante identificado por hash diário rotativo de IP + navegador, sem cookie e sem guardar IP puro; (3) as respostas JSON da API que alimentam placar e conferências. Os dados dinâmicos ficam no banco D1 ligado ao worker, com as tabelas criadas automaticamente.
+- **Entrada/saída:** entrada = requisições HTTP nas rotas acima; saída = redirecionamento, JSON da API ou registro de estatística. Cadastro de código novo se faz pela tela do resolvedor ou pelo `POST /api/register`, nunca editando mapa gerado na mão.
+- **Cuidado:** ele é a única parte dinâmica do site; mexer nele afeta resolução de todos os códigos e as estatísticas. Mudança aqui exige conferir ao vivo um código de paper e um código de programa depois do deploy.
+
+### 14.8 scoreboard.html — placar — `Dragonfly-4za9GY3uujTT`
+
+- **Código:** [Dragonfly-4za9GY3uujTT](https://d-fly.pages.dev/r/Dragonfly-4za9GY3uujTT) — resolve para o arquivo abaixo.
+- **Arquivo/pasta:** [scoreboard.html](https://github.com/andradepsa/dragonfly/blob/main/scoreboard.html) · pasta [raiz do repositório](https://github.com/andradepsa/dragonfly/tree/main) · ao vivo: https://d-fly.pages.dev/scoreboard.html
+- **O que faz:** é o placar público do sistema: mostra, por projeto/disciplina e no total, quantos artigos estão publicados e os números de leitura vindos das estatísticas do worker (§14.7), para qualquer pessoa conferir o tamanho e o movimento da central sem abrir o repositório. Ele é página gerada: quem o produz é o `generate_showcase.py` (§14.6) a cada sync, a partir de `data/*.json`; os números de leitura são buscados da API ao abrir a página.
+- **Entrada/saída:** entrada = contagens de `data/` no momento do sync + estatísticas da API; saída = a página do placar ao vivo. Placar desatualizado em relação a uma publicação nova normalmente é só esperar o próximo ciclo do sync.
+- **Cuidado:** não editar `scoreboard.html` na mão (o sync sobrescreve); número errado se corrige na fonte — registro em `data/`, importação (§14.4) ou estatística no worker (§14.7).
+
+### 14.9 Verificador de tema da Central — fora deste repositório, sem código aqui
+
+O verificador de tema citado no método (§13) como `verificador_tema.py` não está neste repositório nem neste sistema: não há esse arquivo em `program/` nem em outra pasta do `andradepsa/dragonfly`. Por isso ele não ganhou código nesta seção — código de programa tem de resolver para o arquivo real dele no GitHub, e cadastrar uma URL que não é o programa criaria rastreio errado. Se ele for incorporado a este repositório um dia, cadastra-se a URL do arquivo no resolvedor e acrescenta-se o item aqui no mesmo padrão dos §14.1–14.8.
