@@ -100,7 +100,7 @@ jobs:
             echo 'Sync already queued/running: not dispatching another (queue untouched).'
             exit 0
           fi
-          python3 program/import_central.py; git config user.name 'dragonfly-check-central'; git config user.email 'check-central@users.noreply.github.com'; git add data central-quarantine.json; git diff --cached --quiet || git commit -m 'check-central: import missing central papers [skip ci]'; for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done; gh workflow run sync-central.yml --ref main
+          python3 program/import_central.py; git config user.name 'dragonfly-check-central'; git config user.email 'check-central@users.noreply.github.com'; git add data central-quarantine.json; git diff --cached --quiet || git commit -m 'check-central: import missing central papers'; for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done; gh workflow run sync-central.yml --ref main
           echo 'Dispatched sync-central once to correct missing/1101 papers.'
       - name: Report exact result
         if: steps.verify.outcome == 'failure'
