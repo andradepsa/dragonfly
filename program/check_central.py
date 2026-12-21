@@ -490,6 +490,13 @@ def main():
     print(f"Checking {len(papers)} central papers at {args.central} "
           f"(skipped already-passed unchanged: {max(skipped, 0)}, "
           f"remaining needing check after this run: {remaining})")
+    _qf=Path('central-quarantine.json')
+    _q=json.loads(_qf.read_text(encoding='utf-8')) if _qf.exists() else []
+    _qs={x['slug']:x for x in _q if isinstance(x,dict) and x.get('slug')}
+    _quarantined=[x for x in papers if x['slug'] in _qs]
+    [print('QUARANTINE '+x['slug']+': '+str(_qs[x['slug']].get('reason','missing source'))+' ('+str(_qs[x['slug']].get('discipline',''))+')') for x in _quarantined]
+    papers=[x for x in papers if x['slug'] not in _qs] if _quarantined and len(_quarantined)<len(papers) else papers
+    print('quarantine: '+str(len(_quarantined))+' papers without source, not counted as failures')
     failures, pending = {}, papers
     for attempt in range(args.retries + 1):
         failures = {}

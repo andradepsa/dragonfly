@@ -541,7 +541,7 @@ function eqText(eq){const B=String.fromCharCode(92),D=String.fromCharCode(36);le
   const slug=decodeURIComponent(new URL(request.url).pathname.slice(10)).replace(/^\/+|\/+$/g,"");
   if(!SLUG.test(slug)||slug.includes("/"))return null; // listing etc: static
   const dataRes=await env.ASSETS.fetch(new URL(`/data/${slug}.json`,request.url));
-  if(!dataRes.ok)return json({error:"paper not found",slug},404);
+  if(!dataRes.ok||!(dataRes.headers.get("content-type")||"").includes("json"))return json({error:"paper not found",slug},404);
   const a=await dataRes.json();
   const tplRes=await env.ASSETS.fetch(new URL("/paper.html",request.url));
   if(!tplRes.ok)return json({error:"paper template unavailable"},503);
