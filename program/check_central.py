@@ -38,7 +38,7 @@ UA = {"User-Agent": "dragonfly-check-central/2.0"}
 ERROR_MARKERS = ["Error 1101", "Worker threw exception", "Error 500",
                  "Internal Server Error", "Bad Gateway"]
 PLACEHOLDERS = ["[object Object]", "{{title}}", "{{slug}}", "Lorem ipsum",
-                "TODO:", "FIXME:", "undefined</", ">undefined<", ">NaN<"]
+                "TODO:", "FIXME:", ">undefined<", "=undefined", ">NaN<"]
 STALE_DAYS = 7
 
 def fetch(url, timeout=25):
