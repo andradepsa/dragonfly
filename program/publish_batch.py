@@ -35,8 +35,9 @@ def _index(idx,info):
     idx["rows"].append((info,toks,fp)); idx["slug"].setdefault(info.get("slug"),[]).append(i)
     for t in toks: idx["tok"].setdefault(t,[]).append(i)
     for h in fp: idx["fp"].setdefault(h,[]).append(i)
-def similarity_errors(a,known):
-    """known: _prepared() index (a plain list is prepared on the fly)."""
+def similarity_errors(a,known,exclude_slug=None):
+    """known: _prepared() index (a plain list is prepared on the fly).
+    exclude_slug: controlled republish of that same paper only."""
     if isinstance(known,list): known=_prepared(known)
     errors=[]; toks=set(norm(a.get("title",""))); fp=normalize_fingerprint(fingerprint(a))
     cand=set(known["slug"].get(a.get("slug"),[]))
@@ -44,6 +45,7 @@ def similarity_errors(a,known):
     for h in fp: cand.update(known["fp"].get(h,[]))
     for i in sorted(cand):
         info,t2,fp2=known["rows"][i]
+        if exclude_slug and info.get("slug")==exclude_slug: continue
         if a.get("slug")==info.get("slug"):
             errors.append(f"duplicate slug (already published or in this batch): {info.get('slug')}")
         if toks and t2 and (len(toks&t2)/max(1,min(len(toks),len(t2)))>=0.5 or len(toks&t2)/max(1,len(toks|t2))>=0.5):
@@ -86,23 +88,38 @@ def main():
             elif not _exp and not test:
                 errors.append("central repository does not publish papers: route the JSON to its discipline repository")
             _done=reg["articles"].get(a.get("slug")) if not test else None
-            if _done and _done.get("title")==a.get("title") and not errors:
+            # Controlled republish (Paulo 2026-12-21): same slug + same code
+            # only, through every gate, overwriting in place, never a
+            # duplicate article and never a new code.
+            _republish=a.get("republish") is True
+            if _republish:
+                if test: errors.append("republish: real registry required (not --test)")
+                elif not _done: errors.append("republish: slug not in registry")
+                elif a.get("code")!=_done.get("code"): errors.append("republish: code does not match registry code for this slug")
+                elif a.get("discipline")!=_done.get("discipline"): errors.append("republish: discipline does not match registry")
+            if _done and not _republish and _done.get("title")==a.get("title") and not errors:
                 # Crash after registry save, before inbox cleanup (or a
                 # resubmission of the same paper): already published with
                 # its Dragonfly code; drop the redundant inbox copy instead of
                 # rejecting it in every future batch.
                 f.unlink(missing_ok=True)
                 rejected.append({"file":f.name,"reasons":[f"already published as Dragonfly-{_done.get('code')}; redundant inbox copy removed"]}); continue
-            errors+=similarity_errors(a,known)
+            errors+=similarity_errors(a,known,exclude_slug=a.get("slug") if _republish and _done else None)
             for fig in a.get("figures",[]) if isinstance(a.get("figures",[]),list) else []:
                 if isinstance(fig,dict) and fig.get("file") and not (R/"article-inbox"/fig["file"]).exists() \
                    and not (base/"articles"/a.get("slug","")/fig["file"]).exists():
                     errors.append(f"figure file missing in article-inbox: {fig['file']}")
         if errors: rejected.append({"file":f.name,"reasons":errors}); continue
         n=reg["next"]+(len(approved) if test else 0); cd=CFG.get("discipline_code","a")
-        ids={"code":mint_code({x.get("code") for x in reg["articles"].values()}|{x.get("code") for x in approved})}
+        _republish=a.get("republish") is True and not test
+        ids={"code":reg["articles"][a["slug"]]["code"] if _republish else mint_code({x.get("code") for x in reg["articles"].values()}|{x.get("code") for x in approved})}
         out_dir=base/"articles"/a["slug"]
         pre_existing=out_dir.exists() and a["slug"] in reg["articles"]
+        _backup=None
+        if pre_existing:  # republish safety: restore previous paper on any failure
+            _backup=base/"articles"/(".republish-backup-"+a["slug"])
+            if _backup.exists(): shutil.rmtree(_backup)
+            shutil.copytree(out_dir,_backup)
         try:
             out_dir.mkdir(parents=True,exist_ok=True)
             for fig in a.get("figures",[]) if isinstance(a.get("figures",[]),list) else []:
@@ -113,18 +130,25 @@ def main():
         except Exception as ex:
             errors=["generation/LaTeX compilation: "+str(ex)[:500]]
         if errors:
-            if not pre_existing and out_dir.exists():
+            if _backup and _backup.exists():
+                if out_dir.exists(): shutil.rmtree(out_dir)
+                _backup.replace(out_dir)  # previous published paper restored intact
+            elif not pre_existing and out_dir.exists():
                 shutil.rmtree(out_dir)  # rejected paper leaves nothing published
             rejected.append({"file":f.name,"reasons":errors}); continue
+        if _backup and _backup.exists(): shutil.rmtree(_backup)
         entry={"slug":a["slug"],"title":a["title"],"discipline":a["discipline"],"bncc":a.get("bncc",""),
                "article_type":a.get("article_type",""),"author":a["author"],"orcid":a["orcid"],
                "published_at":published_iso(a),"published_long":published_long(a),
                "abstract":a.get("abstract",""),"keywords":a.get("keywords",[]),
                "abstract_fingerprint":fingerprint(a),**ids}
-        approved.append({k:v for k,v in entry.items() if k!="abstract_fingerprint"})
-        _index(known,entry)  # anti-repetition also inside this batch
+        _appr={k:v for k,v in entry.items() if k!="abstract_fingerprint"}
+        if _republish: _appr["republished"]=True
+        approved.append(_appr)
+        if not _republish: _index(known,entry)  # anti-repetition also inside this batch
         if not test:
-            reg["articles"][a["slug"]]=entry; reg["next"]=n+1
+            reg["articles"][a["slug"]]=entry
+            if not _republish: reg["next"]=n+1  # republish consumes no new code/number
             approved_files.append(f)
     if not test:
         # Machine-only files: compact JSON (slim at 10k/1M scale).

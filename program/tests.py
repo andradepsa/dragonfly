@@ -471,4 +471,16 @@ check("v55 code only in all articles: Identifier box + /r/ link, no urn:m10",
       len(_arts)==12 and all("urn:m10" not in f.read_text() and "<dt>Identifier</dt>" in f.read_text()
           and "https://d-fly.pages.dev/r/Dragonfly-" in f.read_text() for f in _arts)
       and "urn:m10" not in _res and "urn:m10" not in _idx)
+# v57 controlled republish: same slug+code through every gate, in place.
+_pub=(R/"program/publish_batch.py").read_text()
+check("v57 controlled republish same slug/code, no duplicate, restore on failure",
+      all(x in _pub for x in ["republish: slug not in registry",
+          "republish: code does not match registry code for this slug",
+          "exclude_slug=a.get(\"slug\") if _republish and _done",
+          ".republish-backup-","previous published paper restored intact",
+          "republish consumes no new code/number","_appr[\"republished\"]=True"])
+      and not _pb.similarity_errors({"slug":"alpha-paper","title":"Alpha beta gamma delta","abstract":"x"},
+          _pb._prepared(_known),exclude_slug="alpha-paper")
+      and bool(_pb.similarity_errors({"slug":"alpha-paper","title":"Alpha beta gamma delta","abstract":"x"},
+          _pb._prepared(_known))))
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
