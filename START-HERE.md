@@ -121,7 +121,7 @@ Mathematics, Portuguese, English, Chemistry, Physics, History, Geography,
 Biology, Philosophy, Sociology, Literature, General Knowledge,
 Computer Science, **Game** (Game is a discipline of its own).
 
-Site menu (whole site, two rows of five): Home + trophy, Start here, Sources, Statistics, Policies / Organization chart, Atom feed, OAI-PMH, Sitemap, Identifier resolver. The identifier resolver page (`resolver.html`) resolves the own 10-character Dragonfly code (`/r/<code>`) and external identifiers (DOI, ARK, Handle, URN, ORCID, etc.) through n2t.net by the `prefix:code` method. No game/points block on the site (removed 2026-12-21).
+Site menu (whole site, two rows of five): Home + trophy, Start here, Sources, Statistics, Policies / Organization chart, Atom feed, OAI-PMH, Sitemap, Identifier resolver. The identifier resolver page (`resolver.html`) resolves the own Dragonfly code (fixed part `Dragonfly-` + 12 changing characters, e.g. `Dragonfly-SzPM65PEGhQE` (earlier 10-character codes still resolve); `/r/Dragonfly-<code>` and bare `/r/<code>` both work; free public read-only JSON API at `/api/resolve/Dragonfly-<code>`, no sign-up) and external identifiers (DOI, ARK, Handle, URN, ORCID, etc.) through n2t.net by the `prefix:code` method. No game/points block on the site (removed 2026-12-21).
 
 ## 3. Structure — single central folder, one project per discipline
 

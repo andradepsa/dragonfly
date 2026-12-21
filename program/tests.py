@@ -403,16 +403,29 @@ check("v45 URN resolver: worker route + routes + generated map",
       and "/urn/*" in (R/"_routes.json").read_text()
       and "urn-map.json" in (R/"program/generate_showcase.py").read_text()
       and all(v.startswith("https://") and "/articles/" in v for v in _urn.values()))
-# v46 own code resolver: 10-char codes, stable registry, /r/<code>, home search/list.
+# v46/v49 own code resolver: 12-char codes, stable registry, /r/<code>, home search/list.
 import re as _re
 _reg=json.loads((R/"code-registry.json").read_text()) if (R/"code-registry.json").exists() else {}
 _rmap=json.loads((R/"resolver-map.json").read_text()) if (R/"resolver-map.json").exists() else {}
 check("v46 code resolver: registry+map+worker+home+generator",
       len(_reg)>=12 and len(set(_reg.values()))==len(_reg)
-      and all(_re.fullmatch(r"[A-Za-z0-9]{10}",c) for c in _reg.values())
-      and set(_rmap)==set(_reg.values())
+      and all(_re.fullmatch(r"[A-Za-z0-9]{12}",c) for c in _reg.values())
+      and set(_reg.values())<=set(_rmap) and len(_rmap)==len(_reg)+12
       and all(v.startswith("https://") and "/articles/" in v for v in _rmap.values())
       and "serveCode" in (R/"_worker.js").read_text() and "/r/*" in (R/"_routes.json").read_text()
       and "mint_code" in (R/"program/publish_batch.py").read_text()
       and all(x in (R/"index.html").read_text() for x in ["dg-q","dg-prev","dg-next","dgShuffle"]))
+# v49 fixed part Dragonfly- + 12 changing chars; API read-only JSON; legacy 10 resolves.
+_idx=(R/"index.html").read_text(); _res=(R/"resolver.html").read_text(); _wk=(R/"_worker.js").read_text()
+_amap=json.loads((R/"resolve-map.json").read_text()) if (R/"resolve-map.json").exists() else {}
+check("v49 Dragonfly-<12> display+resolver+API, legacy 10 kept",
+      all(_re.fullmatch(r"[A-Za-z0-9]{12}",c) for c in _reg.values())
+      and set(_reg.values())<=set(_amap) and len(_amap)==len(_reg)+12
+      and _rmap.get("SzPM65PEGh")==_rmap.get("SzPM65PEGhQE")
+      and _amap.get("SzPM65PEGh",{}).get("code")=="SzPM65PEGhQE"
+      and all(v.get("title") and v.get("discipline") and v.get("url","").startswith("https://") for v in _amap.values())
+      and "Dragonfly-SzPM65PEGhQE" in _idx and "Dragonfly-SzPM65PEGhQE" in _res
+      and "/api/resolve/Dragonfly-SzPM65PEGhQE" in _res and "serveResolveApi" in _wk
+      and "bareCode" in _wk and "display_code" in (R/"program/generate_article.py").read_text()
+      and "CODE_PREFIX" in (R/"program/common.py").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

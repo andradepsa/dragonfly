@@ -214,22 +214,45 @@ async function serveUrn(request, env) {
   if (!target) return json({ error: "URN not found", urn: "urn:m10:article:" + code }, 404);
   return Response.redirect(target, 302);
 }
+function bareCode(v) {
+  // Fixed part "Dragonfly-" + 12 changing chars; bare 12 and legacy 10 accepted.
+  return String(v || "").replace(/^dragonfly-/i, "");
+}
 async function serveCode(request, env) {
-  // Own resolver (Paulo 2026-12-21): /r/<10-char code> -> article page.
+  // Own resolver (Paulo 2026-12-21): /r/Dragonfly-<12> or /r/<12> -> article; legacy <10> too.
   if (request.method !== "GET" && request.method !== "HEAD")
     return json({ error: "method not allowed" }, 405);
-  const code = decodeURIComponent(new URL(request.url).pathname.slice(3)).replace(/^\/+|\/+$/g, "");
-  if (!/^[A-Za-z0-9]{10}$/.test(code)) return json({ error: "invalid code" }, 400);
+  const code = bareCode(decodeURIComponent(new URL(request.url).pathname.slice(3)).replace(/^\/+|\/+$/g, ""));
+  if (!/^[A-Za-z0-9]{10}([A-Za-z0-9]{2})?$/.test(code)) return json({ error: "invalid code" }, 400);
   const mapRes = await env.ASSETS.fetch(new URL("/resolver-map.json", request.url));
   if (!mapRes.ok) return json({ error: "resolver map unavailable" }, 503);
   const target = (await mapRes.json())[code];
-  if (!target) return json({ error: "code not found", code }, 404);
+  if (!target) return json({ error: "code not found", code: "Dragonfly-" + code }, 404);
   return Response.redirect(target, 302);
+}
+async function serveResolveApi(request, env) {
+  // Public read-only API (Paulo 2026-12-21): free, no sign-up, resolution only.
+  // GET /api/resolve/Dragonfly-<12> (or bare <12>, legacy <10>) -> JSON code/title/
+  // discipline/url; unknown -> 404 JSON. No posting, no registration.
+  if (request.method === "OPTIONS") return new Response(null, { headers: cors() });
+  if (request.method !== "GET" && request.method !== "HEAD")
+    return json({ error: "method not allowed" }, 405);
+  const code = bareCode(decodeURIComponent(new URL(request.url).pathname.slice(13)).replace(/^\/+|\/+$/g, ""));
+  if (!/^[A-Za-z0-9]{10}([A-Za-z0-9]{2})?$/.test(code)) return json({ error: "invalid code" }, 400);
+  const mapRes = await env.ASSETS.fetch(new URL("/resolve-map.json", request.url));
+  if (!mapRes.ok) return json({ error: "resolver map unavailable" }, 503);
+  const hit = (await mapRes.json())[code];
+  if (!hit) return json({ error: "code not found", code: "Dragonfly-" + code }, 404);
+  const canonical = hit.code || code;
+  return json({ code: "Dragonfly-" + canonical, title: hit.title,
+    discipline: hit.discipline, url: hit.url,
+    resolver: "https://d-fly.pages.dev/r/Dragonfly-" + canonical });
 }
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/stats") return serveStats(request, env);
+    if (pathname === "/api/resolve" || pathname.startsWith("/api/resolve/")) return serveResolveApi(request, env);
     if (pathname === "/download") return serveDownload(request, env);
     if (pathname === "/urn" || pathname.startsWith("/urn/")) return serveUrn(request, env);
     if (pathname === "/r" || pathname.startsWith("/r/")) return serveCode(request, env);

@@ -12,7 +12,7 @@ only the ORCID identifies the author in the paper.
 """
 import html,pathlib,json,os,re,shutil,subprocess,urllib.parse
 from verify_publication import ref_text
-from common import R,CFG,published_iso,published_long,published_citation_date,slugify,minify_html,site_nav,SITE_NAV_CSS
+from common import R,CFG,published_iso,published_long,published_citation_date,slugify,minify_html,site_nav,SITE_NAV_CSS,display_code
 def esc(s): return html.escape(str(s))
 def article_base(a):
     """Canonical base of the discipline site that actually hosts the article.
@@ -248,7 +248,7 @@ __REFERENCES__
       "__META_LINE__":(r"\vspace{3pt}{\small\color{dggray}%s\par}"%tex_esc(" · ".join(meta))) if meta else "",
       "__PUBLISHED_LONG__":tex_esc(published_long(a)),"__PUBLISHED_ISO__":published_iso(a),
       "__URN__":tex_esc(ids["urn"]),
-      "__CODE_LINE__":(r"Dragonfly code: \texttt{%s} (\url{https://d-fly.pages.dev/r/%s})\\[3pt]"%(ids["code"],ids["code"])) if ids.get("code") else "",
+      "__CODE_LINE__":(r"Dragonfly code: \texttt{%s} (\url{https://d-fly.pages.dev/r/%s})\\[3pt]"%(display_code(ids["code"]),display_code(ids["code"]))) if ids.get("code") else "",
       "__CITE__":tex_esc(cite),"__SECTIONS__":secs,"__FLOATS__":floats,
       "__DECLARATIONS__":decl_tex,"__REFERENCES__":"\n".join(refs)}
     for k,v in repl.items(): tex=tex.replace(k,v)
@@ -460,7 +460,7 @@ def generate(a, ids, base=R):
          "datePublished": published_iso(a), "dateModified": published_iso(a),
          "identifier": [{"@type": "PropertyValue", "propertyID": "URN",
                          "value": ids["urn"]}] + ([{"@type": "PropertyValue", "propertyID": "Dragonfly code",
-                         "value": ids["code"]}] if ids.get("code") else []),
+                         "value": display_code(ids["code"])}] if ids.get("code") else []),
          "encoding": [
              {"@type": "MediaObject", "encodingFormat": "application/pdf",
               "contentUrl": pdf_url},
@@ -480,7 +480,7 @@ def generate(a, ids, base=R):
             "to": f"{canonical}article.{file}"})
         return f"{stats_base}/download?{q}"
     dl_pdf, dl_tex = dl("pdf"), dl("tex")
-    cite_text = f"{a['title']}. {journal}. Published {published_long(a)}. {ids['urn']}"
+    cite_text = f"{a['title']}. {journal}. Published {published_long(a)}. {ids['urn']}" + (f". {display_code(ids['code'])}" if ids.get("code") else "")
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(a['title'])} | {esc(journal)}</title>
@@ -590,7 +590,7 @@ def generate(a, ids, base=R):
 <section class="panel" aria-label="Article information"><h2>Article information</h2><dl>
 <div><dt>Journal</dt><dd>{esc(journal)}</dd></div>
 <div><dt>URN</dt><dd class="mono">URN: {esc(ids['urn'])}</dd></div>
-{('<div><dt>Dragonfly code</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/'+esc(ids['code'])+'">'+esc(ids['code'])+'</a></dd></div>') if ids.get('code') else ''}
+{('<div><dt>Dragonfly code</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/'+esc(display_code(ids['code']))+'">'+esc(display_code(ids['code']))+'</a></dd></div>') if ids.get('code') else ''}
 <div><dt>Published</dt><dd><time datetime="{published_iso(a)}">{published_long(a)}</time></dd></div>
 <div><dt>Author ORCID</dt><dd><a href="{CFG['author_orcid_url']}">{CFG['author_orcid_url']}</a></dd></div>
 <div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — open access</dd></div>

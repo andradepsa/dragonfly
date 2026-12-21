@@ -101,11 +101,21 @@ def recognized_source(r):
     return None
 
 CODE_ALPHABET=string.ascii_letters+string.digits  # 62 symbols (Paulo 2026-12-21)
+CODE_PREFIX="Dragonfly-"  # fixed part (Paulo 2026-12-21); changing part: 12 chars
+def bare_code(v):
+    """Internal form: only the 12 changing chars.
+    Accepts Dragonfly-<12> or bare <12> (legacy bare <10> also passes through)."""
+    s=str(v or "").strip()
+    return s[len(CODE_PREFIX):] if s.lower().startswith(CODE_PREFIX.lower()) else s
+def display_code(v):
+    """Shown form everywhere: Dragonfly-<12>, e.g. Dragonfly-SzPM65PEGhQE."""
+    b=bare_code(v)
+    return CODE_PREFIX+b if b else ""
 def mint_code(taken=()):
-    """Own 10-char code (upper+lower+digits), unique vs taken, never reused."""
+    """Own 12-char code (upper+lower+digits), unique vs taken, never reused."""
     taken=set(taken)
     while True:
-        c="".join(secrets.choice(CODE_ALPHABET) for _ in range(10))
+        c="".join(secrets.choice(CODE_ALPHABET) for _ in range(12))
         if c not in taken: return c
 
 # Site menu (Paulo 2026-12-21): whole site, two rows of five.

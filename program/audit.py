@@ -119,6 +119,10 @@ check("menu 5+5 + identifier resolver, no game block (whole site)",
       and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text(encoding="utf-8")
       and "resolver.html" in (R/"sitemap-pages.xml").read_text(encoding="utf-8")
       and all('resolver.html">Identifier resolver' in (R/f).read_text(encoding="utf-8") for f in ["articles/index.html","sources.html","stats.html","start-here.html","scoreboard.html","organograma.html","policies.html"]))
+check("v49 code form Dragonfly-<12> + free read-only resolve API",
+      "Dragonfly-SzPM65PEGhQE" in idx
+      and "/api/resolve/Dragonfly-SzPM65PEGhQE" in (R/"resolver.html").read_text(encoding="utf-8")
+      and "serveResolveApi" in worker and (R/"resolve-map.json").exists())
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
