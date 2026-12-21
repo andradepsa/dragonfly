@@ -8,8 +8,14 @@ Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
 English only.
 """
 import json, html, datetime, re, math, shutil, urllib.parse
-from common import R, CFG
+from common import R, CFG, PATTERN
 
+# SINGLE PATTERN: shared assets live only in the central pattern; every
+# showcase generation refreshes the output copies in the data root.
+for _asset in ("game.js","stats.js","reader-map.js","og-image.png","organograma.html","article-inbox/README.md","article-inbox/schedule.md"):
+    _src = PATTERN / _asset
+    if _src.exists() and (R / _asset).resolve() != _src.resolve():
+        (R / _asset).parent.mkdir(parents=True, exist_ok=True); shutil.copy(_src, R / _asset)
 arts = []
 if (R / "articles.json").exists():
     arts = json.loads((R / "articles.json").read_text(encoding="utf-8"))
@@ -135,7 +141,7 @@ CSS = (":root{--bg:#0b0e17;--card:#121827;--text:#eaeef5;--muted:#a8b6cc;--gold:
 
 # Theoretical base sources, visible to every author/AI entering the project.
 # Generated from the registry itself, so page and pre-test never disagree.
-_src_file = R / "theoretical-base-sources.json"
+_src_file = PATTERN / "theoretical-base-sources.json"
 if _src_file.exists():
     _reg = json.loads(_src_file.read_text(encoding="utf-8"))
     _general = [s["name"] for s in _reg["sources"] if "*" in s.get("disciplines", [])]
@@ -436,7 +442,7 @@ def _md_to_html(md):
     if in_list: out.append("</ul>")
     if in_code: out.append("</code></pre>")
     return "\n".join(out)
-_sh = R / "START-HERE.md"
+_sh = PATTERN / "START-HERE.md"
 if _sh.exists():
     _body = _md_to_html(_sh.read_text(encoding="utf-8"))
     (R / "start-here.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

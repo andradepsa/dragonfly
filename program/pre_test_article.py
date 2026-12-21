@@ -5,10 +5,10 @@ Many tests at once: structure, size, citations, declarations, references,
 readability, internal repetition and language. All must pass.
 Usage: python3 program/pre_test_article.py article.json"""
 import json,sys,re,unicodedata,pathlib
-from common import CFG,word_count,norm,parse_published_at
+from common import CFG,PATTERN,word_count,norm,parse_published_at
 from quality_check import quality_report,MIN_SCORE as QUALITY_MIN
 import datetime
-_ROOT=pathlib.Path(__file__).resolve().parent.parent
+_ROOT=PATTERN
 try:
     THEORETICAL_SOURCES=json.loads((_ROOT/"theoretical-base-sources.json").read_text(encoding="utf-8"))["sources"]
 except Exception:

@@ -1,6 +1,17 @@
-import json,pathlib,re,unicodedata,datetime
-R=pathlib.Path(__file__).resolve().parent.parent
-CFG=json.loads((R/"config.json").read_text(encoding="utf-8"))
+import json,pathlib,re,unicodedata,datetime,os
+# SINGLE PATTERN (Paulo 2026-12-20): the pattern (program, standard, sources)
+# lives ONLY in the central repository. PATTERN = where this program lives.
+# R = data root being published (central itself, or one thin discipline repo
+# via DRAGONFLY_ROOT). Disciplines carry no program copies anymore.
+PATTERN=pathlib.Path(__file__).resolve().parent.parent
+R=pathlib.Path(os.environ.get('DRAGONFLY_ROOT') or PATTERN).resolve()
+CFG=json.loads((PATTERN/"config.json").read_text(encoding="utf-8"))
+if R!=PATTERN and (R/"config.json").exists():
+    # thin discipline: only its identity overrides the single central pattern
+    _own=json.loads((R/"config.json").read_text(encoding="utf-8"))
+    for _k in ("project","discipline","disciplines","discipline_code","volume","site_base"):
+        if _k in _own: CFG[_k]=_own[_k]
+    CFG.pop("projects",None)
 def norm(s):
     s=unicodedata.normalize("NFKD",str(s).lower()); s="".join(c for c in s if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9 ]"," ",s).split()

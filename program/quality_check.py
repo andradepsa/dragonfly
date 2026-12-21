@@ -14,11 +14,11 @@ Usage: python3 program/quality_check.py article.json [--json]
 Exit 0 = approved (>= MIN_SCORE), 1 = barred.
 """
 import json, sys, re, pathlib
-from common import CFG, word_count, norm
+from common import CFG,PATTERN, word_count, norm
 
 MIN_SCORE = CFG.get("quality_min_score", 85)
 CRITERION_MIN = CFG.get("quality_criterion_min_fraction", 0.8)
-_ROOT = pathlib.Path(__file__).resolve().parent.parent
+_ROOT = PATTERN
 try:
     _SOURCES = json.loads((_ROOT / "theoretical-base-sources.json").read_text(encoding="utf-8"))["sources"]
 except Exception:

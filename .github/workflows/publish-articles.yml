@@ -2,7 +2,13 @@ name: Publish Dragonfly articles
 # Integrated GitHub API system, no key exposed: GitHub injects the automatic
 # short-lived secrets.GITHUB_TOKEN into this job. Nobody creates, copies or
 # sees a personal token. Least privilege: contents:write on this repo only.
+# SINGLE PATTERN (Paulo 2026-12-20): this central workflow is the ONLY
+# publishing pattern. Thin discipline repos carry only a 10-line caller
+# (pattern/discipline-caller.yml) and invoke this via workflow_call; the
+# pattern is checked out fresh from central on every run, so changing the
+# pattern = one central commit, never 14 discipline uploads.
 on:
+  workflow_call:
   push:
     branches: [main]
     paths: ['article-inbox/*.json']
@@ -25,6 +31,12 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           persist-credentials: true
+      - name: Check out the single central pattern (fresh every run)
+        uses: actions/checkout@v4
+        with:
+          repository: andradepsa/dragonfly
+          ref: ${{ github.repository == 'andradepsa/dragonfly' && github.sha || 'main' }}
+          path: .dragonfly-pattern
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - name: Install LaTeX (TinyTeX) - the PDF is compiled from article.tex
@@ -36,7 +48,9 @@ jobs:
       - name: Install pdftotext (publishing test verifies the PDF end to end)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Publish inbox (pre-test, quality, publishing test, page/LaTeX/PDF)
-        run: python3 program/publish_batch.py && python3 program/generate_showcase.py
+        env:
+          DRAGONFLY_ROOT: ${{ github.workspace }}
+        run: python3 .dragonfly-pattern/program/publish_batch.py && python3 .dragonfly-pattern/program/generate_showcase.py
       - name: Report summary
         if: always()
         run: |
@@ -57,7 +71,7 @@ jobs:
         run: |
           git config user.name "dragonfly-bot"
           git config user.email "actions@github.com"
-          git add -A
+          git add -A -- ':!.dragonfly-pattern'
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -m "Dragonfly automatic publishing"
           for i in 1 2 3; do

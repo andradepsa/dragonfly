@@ -127,14 +127,19 @@ game layer: +100 points per article read, levels, badges — `game.js`).
 - **ONE central folder/repository holds the complete project:**
   `dragonfly` (this repo). Manual, article standard, theoretical base sources,
   program, policies, config, showcase — everything shared lives ONLY here.
-- **Rule: make every shared change ONLY in the central folder**, then run
-  `python3 program/generate_projects.py` there. It syncs all 14 discipline
-  projects at once. Never edit shared files inside a discipline project:
-  they are generated copies, overwritten on every sync (each discipline
-  carries `CENTRAL-SOURCE.md` saying so).
-- **One repository per discipline** (about 1 GB each for that discipline's
-  articles), each autonomous (own program copy, inbox, reservations,
-  identifier registry, showcase):
+- **SINGLE PATTERN (Paulo, 2026-12-20): make every pattern change ONLY in
+  the central folder — one central commit reaches all 14 disciplines on
+  their next publish run. No sync, no copies, no 14 uploads.** The central
+  workflow is reusable (`workflow_call`); each discipline carries only the
+  identical 10-line caller (`pattern/discipline-caller.yml`) and the run
+  checks out the pattern fresh from central `main` into
+  `.dragonfly-pattern/` (never committed), running it with
+  `DRAGONFLY_ROOT` = the discipline repo. Full rule: `pattern/README.md`.
+- **One THIN repository per discipline** (about 1 GB each for that
+  discipline's articles): own articles, inbox, reservations, identifier
+  registry and showcase output only — **no program/standard copies**
+  (`CENTRAL-SOURCE.md` in each says so). The archived paper is **LaTeX +
+  PDF only** (`article.tex` + `article.pdf`, plus the showcase page).
   `dragonfly-mathematics`, `dragonfly-portuguese`, `dragonfly-english`,
   `dragonfly-chemistry`, `dragonfly-physics`, `dragonfly-history`,
   `dragonfly-geography`, `dragonfly-biology`, `dragonfly-philosophy`,
@@ -154,7 +159,9 @@ game layer: +100 points per article read, levels, badges — `game.js`).
   with no code change. Create the matching GitHub repository, upload that
   project folder, enable GitHub Pages (main, root).
 - Only a discipline's own articles, inbox, reservations and identifier
-  registry belong in its repository; sync never deletes those.
+  registry belong in its repository; the pattern never deletes those.
+  `python3 program/generate_projects.py` only (re)creates thin discipline
+  folders locally / for a new volume; it is not a sync step anymore.
 
 ### Central folder map
 
@@ -312,7 +319,7 @@ case-study, educational, science-communication, game-design) and all
   said it tries to respond within two working days and may refuse. **Check
   the reply in the e-mail andradepsa@gmail.com every time Paulo enters /
   on the agenda, until it is decided.** Only if a real NAAN is granted may
-  ARK be added to the paper — by editing the central folder and syncing,
+  ARK be added to the paper — by editing the central pattern only,
   never by inventing a number.
 - **w3id: pull request open, awaiting approval — do not use until released.**
   Free permanent-identifier redirect service (w3id.org, W3C community).
@@ -382,7 +389,7 @@ Games and Culture.
   Failed = rejected with reason.
 - **Tests/audit:** `python3 program/tests.py` (central 70/70, mints
   nothing real; standalone 11/11 inside each discipline repository) and
-  `python3 program/audit.py` (57/57: central + 14 in sync by hash,
+  `python3 program/audit.py` (58/58: central pattern + 14 thin, identical caller, no copies,
   registry/archive consistency, statistics, expansion). Run both after
   any central change, before uploading. Double checking (pre-test +
   publishing test) is the rule, like the question pages.
@@ -403,7 +410,7 @@ Games and Culture.
 
 ### Integrated GitHub API — submit, dispatch, publish (no key exposed)
 
-- `program/github_api.py` (central + synced to all 14): `route <Discipline>`,
+- `program/github_api.py` (central pattern only; thin disciplines inherit it): `route <Discipline>`,
   `submit article.json [--dry-run]` (pre-test + secret-pattern refusal +
   Contents API PUT to `article-inbox/<slug>.json` of the discipline repo),
   `dispatch <Discipline>` (workflow_dispatch), `status <Discipline>`.
@@ -526,7 +533,7 @@ Next, in order:
    Then the ISSN request, due now with 12 articles live (§6).
 2. Check the ARK reply (andradepsa@gmail.com) and the w3id PR
    https://github.com/perma-id/w3id.org/pull/7623 whenever Paulo enters;
-   only add them to the paper if really released, centrally, then sync +
+   only add them to the paper if really released, in the central pattern +
    redeploy + verify. Handle stays excluded (paid); URN only until then.
 3. Continue producing sequentially with public GLM (Low), all 14
    disciplines, three gates, verify whole live page/PDF/LaTeX, report paper
@@ -546,7 +553,7 @@ Content quality: `python3 program/quality_check.py article.json` scores 0-100 (s
 
 Paulo's order (2026-12-20): GLM produces and drops straight into the line;
 nobody re-checks by hand. Program: `program/glm_bridge.py` (central folder,
-synced identical to all 14 disciplines; stdlib only, no paid API).
+central pattern only, inherited by all 14 thin disciplines; stdlib only, no paid API).
 
 - **File drop (no API key; GLM public limit applies, see §0):** GLM (chat.z.ai, public account)
   writes the article JSON; save it (`.json`/`.md`/`.txt`, code fences OK)

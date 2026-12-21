@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Dragonfly complete audit (read-only): central folder, 14 discipline
-projects in sync, standard page pattern, automatic publishing wiring,
+"""Dragonfly complete audit (read-only): central folder, 14 thin discipline
+projects on the single central pattern, standard page pattern, automatic publishing wiring,
 identifier registry integrity, archived articles, statistics wiring and
 expansion readiness. Run in the central folder:
   python3 program/audit.py
@@ -25,15 +25,14 @@ check("ORCID correct everywhere in config", cfg["author_orcid"] == "0009-0007-62
 check("no invented ISSN, URN only (no ARK/Handle)",
       cfg["issn"].startswith("PENDING") and
       set(cfg["identifiers"])=={"urn_namespace"})
-shared = ["program/pre_test_article.py","program/publish_batch.py","program/generate_article.py",
-          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py","program/glm_bridge.py","program/github_api.py","program/tests.py","article-inbox/schedule.md","article-inbox/README.md",
-          "article-standard.md","article-schema.json","theoretical-base-sources.json",
-          "organograma.html","game.js","stats.js",".github/workflows/publish-articles.yml"]
+caller=(R/"pattern/discipline-caller.yml").read_text(encoding="utf-8")
 for p in projects:
     d = R/"projects"/p["repository"]
-    check(f"{p['repository']}: complete + in sync with central",
-          d.exists() and all(h(d/f) == h(R/f) for f in shared) and
-          all((d/f).exists() for f in ["index.html","scoreboard.html","sources.html","stats.html","policies.html",
+    check(f"{p['repository']}: thin, single central pattern (no copies, identical caller)",
+          d.exists() and not (d/"program").exists() and not (d/"examples").exists()
+          and not any((d/f).exists() for f in ["article-standard.md","article-schema.json","theoretical-base-sources.json","START-HERE.md"])
+          and (d/".github/workflows/publish-articles.yml").read_text(encoding="utf-8")==caller
+          and all((d/f).exists() for f in ["index.html","scoreboard.html","sources.html","stats.html","policies.html",
               "robots.txt","sitemap.xml","feed.xml","oai.xml","articles.json",
               "identifier-registry.json","CENTRAL-SOURCE.md","README.md",
               "article-inbox/reservations.md","article-inbox/schedule.md"]))
@@ -42,8 +41,8 @@ for p in projects:
           'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
           'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx)
 wf = (R/".github/workflows/publish-articles.yml").read_text(encoding="utf-8")
-check("automatic publishing workflow (inbox push -> LaTeX -> publish -> commit)",
-      "article-inbox/*.json" in wf and "publish_batch.py" in wf and
+check("single-pattern reusable workflow (workflow_call, pattern checked out fresh, inbox push -> LaTeX -> publish -> commit)",
+      "workflow_call" in wf and ".dragonfly-pattern" in wf and "DRAGONFLY_ROOT" in wf and "article-inbox/*.json" in wf and "publish_batch.py" in wf and
       "TinyTeX" in wf and "poppler-utils" in wf and "contents: write" in wf)
 check("GitHub API integrated, no key exposed (automatic GITHUB_TOKEN only)",
       "secrets.GITHUB_TOKEN" in wf and "workflow_dispatch" in wf and
@@ -75,7 +74,7 @@ check("statistics worker: all vectors, bots separated, discipline-scoped paper",
           "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download"])
 idx = (R/"index.html").read_text(encoding="utf-8")
 sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
-check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, synced 14",
+check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, thin 14",
       'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
       all(x in sb for x in ["Scoreboard","Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
       "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in sb and
