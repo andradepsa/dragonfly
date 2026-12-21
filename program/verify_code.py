@@ -101,7 +101,8 @@ def cross_entries(root,fetch=None):
         url=f"{base}/articles/{slug}/"; mapped=(amap.get(code) or {}).get("url","")
         if mapped and str(mapped).rstrip("/").endswith(f"/articles/{slug}"): url=mapped
         a=c or d or {}
-        entries.append({"slug":slug,"code":code,"title":a.get("title",""),"discipline":a.get("discipline",""),"url":url})
+        entries.append({"slug":slug,"code":code,"title":a.get("title",""),"discipline":a.get("discipline",""),"url":url,
+                        "in_central":bool(c),"in_discipline":bool(d)})
     if not entries:
         errors.append("verify --all: checked 0 papers (central listing and discipline listings empty/unreadable); refusing to pass empty")
     return entries,errors
@@ -198,6 +199,12 @@ def main(argv=None):
     p.add_argument("--report",help="latest-report.json: check its approved papers")
     p.add_argument("--all",action="store_true",help="check every registered code")
     p.add_argument("--register",action="store_true",help="register code->URL in the maps first")
+    p.add_argument("--sync-gate",action="store_true",
+                   help="with --all, in sync-central only: papers that reached a discipline "
+                        "listing after the showcase snapshot was generated are quarantined "
+                        "by name for the next sync instead of blocking the commit of every "
+                        "correct paper; a paper IN the central listing without its code "
+                        "registered to the central URL still blocks")
     p.add_argument("--live",action="store_true",help="also test code+URL resolving live")
     p.add_argument("--retries",type=int,default=1); p.add_argument("--delay",type=int,default=30)
     a=p.parse_args(argv); root=pathlib.Path(a.root).resolve()
@@ -212,16 +219,46 @@ def main(argv=None):
             entries.append({"slug":str(v.get("url","")).rstrip("/").rsplit("/",1)[-1] or bare(c),
                             "code":bare(c),"title":v.get("title",""),"discipline":v.get("discipline",""),
                             "url":v.get("url","")})
-    errors=list(cross_errors)
-    if a.register and entries and not errors:
+    errors=list(cross_errors); quarantined=[]; warnings=[]
+    if a.sync_gate and a.all:
+        # Sync race (2026-12-21, sync #5): showcase generation takes minutes
+        # fetching every discipline; a paper published meanwhile is in the
+        # discipline listing this gate re-reads but not in the snapshot just
+        # generated, so the strict cross-check blocked the commit of ALL
+        # correct papers (the ten stayed HTTP 500). Quarantine only those
+        # not-yet-central papers, named in the report: the next sync (10 min,
+        # or check-central auto_fix) generates their data/<slug>.json, listing
+        # entry and code registration. Papers already IN the central listing
+        # keep the hard rule: register + verify code -> central URL, or block.
+        pending={e["slug"] for e in entries if e.get("in_discipline") and not e.get("in_central")}
+        quarantined=sorted(pending)
+        # Same code, central URL: until the next sync lands the central map,
+        # the resolver fallback may still answer the discipline URL for these
+        # (e.g. Dragonfly-OWRBTGSP30pa, 2026-12-21). Name the exact target
+        # the next sync must register; never mint a second code for it.
+        warnings=[e for e in errors if e.split(":",1)[0] in pending
+                  or "cannot read discipline listing" in e]
+        warnings += [f"{e['slug']}: quarantined for next sync; register existing "
+                     f"Dragonfly-{e['code']} to https://d-fly.pages.dev/articles/{e['slug']}/"
+                     for e in entries if e["slug"] in pending]
+        errors=[e for e in errors if e not in warnings]
+        entries=[e for e in entries if e["slug"] not in pending]
+        if not entries:
+            errors.append("sync-gate: no paper in central listing; refusing to commit an empty central")
+        elif not errors:
+            _,errors=register(root,entries)
+    elif a.register and entries and not errors:
         _,errors=register(root,entries)
     if entries and (a.report or a.all or a.register):
         errors+=check_offline(root,entries)
     if not errors and a.live and entries:
         errors=check_live(entries,retries=a.retries,delay=a.delay)
     report={"checked":[f"Dragonfly-{e['code']}" for e in entries],"errors":errors,
-            "live":bool(a.live),"registered":bool(a.register)}
+            "quarantined":quarantined,"warnings":warnings,
+            "live":bool(a.live),"registered":bool(a.register or (a.sync_gate and a.all))}
     print(json.dumps(report,ensure_ascii=False,indent=2))
+    if quarantined:
+        print(f"SYNC-GATE QUARANTINE (next sync includes/registers them, commit of correct papers proceeds): {', '.join(quarantined)}",file=sys.stderr)
     if errors:
         print("CODE CHECK FAILED: do not announce these papers; fix registration/resolver first.",file=sys.stderr)
         return 1

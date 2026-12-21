@@ -623,6 +623,25 @@ with _tf.TemporaryDirectory() as _td:
     check("v67 verify --all: empty fails, discipline paper absent centrally exact error",
           _empty[0]==[] and any("checked 0 papers" in e for e in _empty[1])
           and any("novo-paper" in e and "ABSENT from central listing" in e for e in _absent[1]))
+    # sync #5 race: paper reaching discipline listing during showcase
+    # generation must be quarantined by name, not block every correct paper;
+    # strict --all still fails it, central-listed unregistered still blocks.
+    with _tf.TemporaryDirectory() as _td2:
+        _r2=pathlib.Path(_td2); _good={"slug":"good-paper","code":"AbCdEfGh1234","title":"Good","discipline":"English"}
+        _pend={"slug":"museum-label-english-local-craft-review","code":"OWRBTGSP30pa","title":"Museum","discipline":"English"}
+        (_r2/"articles-index").mkdir(); (_r2/"articles-index/0001.json").write_text(json.dumps([_good]))
+        (_r2/"articles-index.json").write_text(json.dumps({"total":1,"shards":["articles-index/0001.json"]}))
+        (_r2/"config.json").write_text(json.dumps({"projects":[{"discipline":"English","repository":"dragonfly-english","articles_json":"https://x.example/a.json"}]}))
+        (_r2/"projects/dragonfly-english").mkdir(parents=True)
+        (_r2/"projects/dragonfly-english/articles.json").write_text(json.dumps([_good,_pend]))
+        _strict=_vc_main(["--all","--root",str(_r2)])
+        _gate=_vc_main(["--all","--sync-gate","--root",str(_r2)])
+        _map2=json.loads((_r2/"resolver-map.json").read_text())
+        check("sync-gate: pending paper quarantined, correct commit proceeds, strict still bars",
+              _strict==1 and _gate==0
+              and _map2.get("AbCdEfGh1234")=="https://d-fly.pages.dev/articles/good-paper/"
+              and "OWRBTGSP30pa" not in _map2
+              and "--sync-gate" in (R/".github/workflows/sync-central.yml").read_text())
     check("v64 code checker: register idempotent, conflict barred, offline+live gates",
           bool(_missing) and _done and not _errs and not _errs2 and bool(_conflict)
           and not _vc_off(_root,_e) and not _live_ok and len(_live_bad)==2
