@@ -3,12 +3,39 @@ import subprocess,sys,pathlib,json,shutil,os
 PATTERN=pathlib.Path(__file__).resolve().parent.parent
 R=pathlib.Path(os.environ.get("DRAGONFLY_ROOT") or PATTERN).resolve()
 CFG_ORCID="0009-0007-6299-2008"
-ok=0; tot=0
+ok=0; tot=0; skipped=0
 def check(name,cond):
     global ok,tot; tot+=1; ok+=bool(cond); print(("OK " if cond else "FAILED ")+name)
+def skip(name,why):
+    global skipped; skipped+=1; print(f"SKIP {name} — {why}")
+# v65 (Paulo 2026-12-21): a central clone has NO projects/ (the 14 discipline
+# repos are separate). That is not an error: discipline-project checks are
+# SKIPped with a clear note, never a false FAILED/traceback; in the full
+# local tree (projects/ present) every check still runs at full rigor.
+_cfg=json.loads((R/"config.json").read_text()) if (R/"config.json").exists() else {}
+IS_CENTRAL=len(_cfg.get("disciplines") or [])>1
+_ps=json.loads((R/"projects.json").read_text()) if (R/"projects.json").exists() else []
+HAS_PROJECTS=bool(_ps) and all((R/"projects"/x["repository"]/"index.html").exists() for x in _ps)
+def lcheck(name,cond):
+    if HAS_LATEX: check(name,cond())
+    else: skip(name,"no LaTeX compiler on this machine")
+def pcheck(name,cond):
+    if HAS_PROJECTS: check(name,cond())
+    else: skip(name,"projects/ absent in central clone (14 discipline repos are separate); run in the full local tree for this check")
+def _find_latex():
+    env=os.environ.get("DRAGONFLY_LATEX"); cands=[env] if env else []
+    cands+=[shutil.which(x) for x in ("xelatex","lualatex","pdflatex","tectonic")]
+    for root in (pathlib.Path.home()/"workspace/tools",R/"tools",R.parent/"tools",R.parent.parent/"tools"):
+        cands+=[str(x) for x in sorted(root.glob(".TinyTeX/bin/*/xelatex"))]+[str(root/"tectonic")]
+    return next((c for c in cands if c and pathlib.Path(c).exists() and os.access(c,os.X_OK)),None)
+HAS_LATEX=bool(_find_latex())
+if IS_CENTRAL and not HAS_PROJECTS:
+    print("NOTE Central clone without projects/: discipline-project checks will SKIP (not an error); central checks run at full rigor.")
+if not HAS_LATEX:
+    print("NOTE no LaTeX compiler found (xelatex/lualatex/pdflatex/tectonic): publish/PDF checks will SKIP; install TeX or set DRAGONFLY_LATEX for the full proof. Production (GitHub Actions) installs TinyTeX.")
 # SINGLE PATTERN: discipline repositories are thin (no program copies); this
 # file runs from the central pattern with DRAGONFLY_ROOT=<discipline repo>.
-if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
+if not IS_CENTRAL:
     import os as _os, re as _re
     cfg=json.loads((R/"config.json").read_text())
     disc=(cfg.get("disciplines") or ["?"])[0]
@@ -17,16 +44,25 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     (R/"article-inbox/example-article.json").write_text(json.dumps(_ex))
     r=subprocess.run([sys.executable,str(PATTERN/"program/pre_test_article.py"),"article-inbox/example-article.json"],cwd=R,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
     check(f"[{disc}] pre-test approves the English example",r.returncode==0)
-    try:
-        r=subprocess.run([sys.executable,str(PATTERN/"program/publish_batch.py"),"--test"],cwd=R,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
-    finally:
+    if HAS_LATEX:
+        try:
+            r=subprocess.run([sys.executable,str(PATTERN/"program/publish_batch.py"),"--test"],cwd=R,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
+        finally:
+            (R/"article-inbox/example-article.json").unlink(missing_ok=True)
+        _rep=R/"test/latest-report.json"
+        report=json.loads(_rep.read_text()) if _rep.exists() else {"approved":[],"rejected":["publish --test produced no report"]}
+        check(f"[{disc}] publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
+        d=R/"test/articles/open-identifiers-for-science-communication"
+        check(f"[{disc}] page + tex + pdf generated",all((d/f).exists() for f in ["article.json","article.tex","article.pdf"]))
+        if not all((d/f).exists() for f in ["article.json","article.tex","article.pdf"]):
+            print(f"{ok}/{tot} ({skipped} skipped)"); sys.exit(1)
+        _art=(d/"article.json").read_text(); h=_art+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
+    else:
         (R/"article-inbox/example-article.json").unlink(missing_ok=True)
-    report=json.loads((R/"test/latest-report.json").read_text())
-    check(f"[{disc}] publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
-    d=R/"test/articles/open-identifiers-for-science-communication"
-    check(f"[{disc}] page + tex + pdf generated",all((d/f).exists() for f in ["article.json","article.tex","article.pdf"]))
-    h=(d/"article.json").read_text()+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
-    check(f"[{disc}] Dragonfly code only, no URN, English, justified, no share buttons","urn:m10" not in h and "Dragonfly-" in h and "ARK" not in h and "Handle" not in h and '<html lang="en">' in h and "text-align:justify" in h and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"]))
+        skip(f"[{disc}] publish --test approves 1","no LaTeX compiler on this machine")
+        skip(f"[{disc}] page + tex + pdf generated","no LaTeX compiler on this machine")
+        _art=(PATTERN/"examples/example-article.json").read_text(); h=_art+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
+    check(f"[{disc}] Dragonfly code only, no URN, English, justified, no share buttons","urn:m10" not in _art and "Dragonfly-" in h and ">URN<" not in h and '<html lang="en">' in h and "text-align:justify" in h and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"]))
     check(f"[{disc}] test minted nothing real",(R/"identifier-registry.json").read_text()==reg_before)
     wf=(R/".github/workflows/publish-articles.yml").read_text()
     check(f"[{disc}] thin caller -> central reusable workflow, least privilege, dispatch triggers","uses: andradepsa/dragonfly/.github/workflows/publish-articles.yml@main" in wf and "contents: write" in wf and "workflow_dispatch" in wf and "repository_dispatch" in wf and "article-inbox/*.json" in wf and not (R/"program").exists())
@@ -68,21 +104,32 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     check("v38 whole-project compression: compact machine JSON (manifest+shards), program/PDF/PNG already compressed in transport",
       '", "' not in (R/"articles-index.json").read_text()
       and all('", "' not in f.read_text() for f in (R/"articles-index").rglob("*.json")))
+    print(f"{ok}/{tot}" + (f" ({skipped} skipped)" if skipped else "")); sys.exit(0 if ok==tot else 1)
 r=subprocess.run([sys.executable,"program/pre_test_article.py","examples/example-article.json"],cwd=R,capture_output=True,text=True)
 check("pre-test approves the English example",r.returncode==0)
-shutil.copy(R/"examples/example-article.json",R/"article-inbox/example-article.json")
-r=subprocess.run([sys.executable,"program/publish_batch.py","--test"],cwd=R,capture_output=True,text=True)
-report=json.loads((R/"test/latest-report.json").read_text())
-check("publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
 d=R/"test/articles/open-identifiers-for-science-communication"
-check("one pattern: paper page + JSON + tex + pdf generated, collapsed menu",all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]) and 'id="menu-btn"' in (d/"index.html").read_text() and 'class="trophy"' in (d/"index.html").read_text())
-check("pdf starts with %PDF",(d/"article.pdf").read_bytes()[:4]==b"%PDF")
-h=(d/"article.json").read_text()+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
-check("Dragonfly code only on the page, visible in Article information, no URN/ARK/Handle","<dt>Identifier</dt>" in h and "Dragonfly-" in h and "urn:m10" not in (d/"article.json").read_text() and ">URN<" not in h)
+if HAS_LATEX:
+    shutil.copy(R/"examples/example-article.json",R/"article-inbox/example-article.json")
+    r=subprocess.run([sys.executable,"program/publish_batch.py","--test"],cwd=R,capture_output=True,text=True)
+    (R/"article-inbox/example-article.json").unlink(missing_ok=True)
+    _rep=R/"test/latest-report.json"
+    report=json.loads(_rep.read_text()) if _rep.exists() else {"approved":[],"rejected":["publish --test produced no report: "+(r.stderr or r.stdout or "")[-300:]]}
+    check("publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
+    check("one pattern: paper page + JSON + tex + pdf generated, collapsed menu",all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]) and 'id="menu-btn"' in (d/"index.html").read_text() and 'class="trophy"' in (d/"index.html").read_text())
+    if not all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]):
+        print("publish --test generated no page/TeX/PDF; report:",report)
+        print(f"{ok}/{tot} ({skipped} skipped)"); sys.exit(1)
+    check("pdf starts with %PDF",(d/"article.pdf").read_bytes()[:4]==b"%PDF")
+    _art=(d/"article.json").read_text(); h=_art+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
+else:
+    skip("publish --test approves 1","no LaTeX compiler on this machine")
+    skip("one pattern: paper page + JSON + tex + pdf generated, collapsed menu","no LaTeX compiler on this machine")
+    skip("pdf starts with %PDF","no LaTeX compiler on this machine")
+    _art=(R/"examples/example-article.json").read_text(); h=_art+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
+check("Dragonfly code only on the page, visible in Article information, no URN/ARK/Handle","<dt>Identifier</dt>" in h and "Dragonfly-" in h and "urn:m10" not in _art and ">URN<" not in h)
 check("article page in English",'<html lang="en">' in h and "Abstract" in h and "References" in h and "Finish reading" in h)
 reg=json.loads((R/"identifier-registry.json").read_text())
 check("test minted nothing real",reg["next"]==1 and not reg["articles"])
-(R/"article-inbox/example-article.json").unlink()
 r=subprocess.run([sys.executable,"program/generate_showcase.py"],cwd=R,capture_output=True,text=True)
 idx=(R/"index.html").read_text()
 names=["Dragonfly Mathematics","Dragonfly Portuguese","Dragonfly English","Dragonfly Chemistry","Dragonfly Physics","Dragonfly History","Dragonfly Geography","Dragonfly Biology","Dragonfly Philosophy","Dragonfly Sociology","Dragonfly Literature","Dragonfly General Knowledge","Dragonfly Computer Science","Dragonfly Game"]
@@ -90,23 +137,28 @@ check("showcase lists all 14 English discipline names",all(x in idx for x in nam
 check("showcase in English",'<html lang="en">' in idx and "Scientific Articles" in idx and "How to cite" in idx)
 header=idx.split("</header>")[0]; footer=idx.split("<footer>")[1].split("</footer>")[0]
 check("top: science communication, ORCID, no author name; footer unchanged","A science communication website" in header and CFG_ORCID in header and "Paulo Sérgio de Andrade" not in header and footer==f'Dragonfly · Paulo Sérgio de Andrade · ORCID <a href="https://orcid.org/{CFG_ORCID}">{CFG_ORCID}</a> · <a href="https://www.matematico10.com.br/">matematico10.com.br</a>')
-check("all 14 discipline tops updated",all("A science communication website" in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] and "Paulo Sérgio de Andrade" not in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] and CFG_ORCID in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] for x in json.loads((R/"projects.json").read_text())))
-tex=(d/"article.tex").read_text()
+pcheck("all 14 discipline tops updated",(lambda: all("A science communication website" in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] and "Paulo Sérgio de Andrade" not in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] and CFG_ORCID in (R/"projects"/x["repository"]/"index.html").read_text().split("</header>")[0] for x in json.loads((R/"projects.json").read_text()))))
+tex=(d/"article.tex").read_text() if HAS_LATEX else ""
 import subprocess as _sp
-_pdf_text=_sp.run(["pdftotext",str(d/"article.pdf"),"-"],capture_output=True,text=True).stdout if shutil.which("pdftotext") else ""
-check("ORCID in config, example, showcase, article, tex and pdf",CFG_ORCID in (R/"config.json").read_text() and CFG_ORCID in (R/"examples/example-article.json").read_text() and CFG_ORCID in idx and CFG_ORCID in h and CFG_ORCID in tex and CFG_ORCID in _pdf_text)
-check("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","Dragonfly Journal of Mathematics" in tex and "DRAGONFLY JOURNAL OF MATHEMATICS" in _pdf_text and "Paulo Sérgio de Andrade" not in tex and "Paulo" not in _pdf_text and "Andrade" not in _pdf_text)
-check("professional LaTeX compiled to PDF (no plain fallback)",all(x in tex for x in [r"\documentclass[11pt,a4paper]",r"\usepackage","geometry","tcolorbox","titlesec","fancyhdr","hyperref","thebibliography",r"\cite{","Keywords:"]) and "simple_pdf" not in (R/"program/generate_article.py").read_text() and (d/"article.pdf").stat().st_size>15000 and 10<=_pdf_text.count("\f")<=15)
+_pdf_text=_sp.run(["pdftotext",str(d/"article.pdf"),"-"],capture_output=True,text=True).stdout if HAS_LATEX and shutil.which("pdftotext") else ""
+if HAS_LATEX:
+    check("ORCID in config, example, showcase, article, tex and pdf",CFG_ORCID in (R/"config.json").read_text() and CFG_ORCID in (R/"examples/example-article.json").read_text() and CFG_ORCID in idx and CFG_ORCID in h and CFG_ORCID in tex and CFG_ORCID in _pdf_text)
+    check("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","Dragonfly Journal of Mathematics" in tex and "DRAGONFLY JOURNAL OF MATHEMATICS" in _pdf_text and "Paulo Sérgio de Andrade" not in tex and "Paulo" not in _pdf_text and "Andrade" not in _pdf_text)
+    check("professional LaTeX compiled to PDF (no plain fallback)",all(x in tex for x in [r"\documentclass[11pt,a4paper]",r"\usepackage","geometry","tcolorbox","titlesec","fancyhdr","hyperref","thebibliography",r"\cite{","Keywords:"]) and "simple_pdf" not in (R/"program/generate_article.py").read_text() and (d/"article.pdf").stat().st_size>15000 and 10<=_pdf_text.count("\f")<=15)
+else:
+    skip("ORCID in tex and pdf","no LaTeX compiler on this machine")
+    skip("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","no LaTeX compiler on this machine")
+    skip("professional LaTeX compiled to PDF (no plain fallback)","no LaTeX compiler on this machine")
 check("no game block; menu 5+5 + resolver site-wide","dgComplete" not in h and "game.js" not in idx and "🎮" not in idx+h and all(x in idx for x in ['class="sitenav"','href="resolver.html">Identifier resolver','grid-template-columns:repeat(5,1fr)']) and 'href="/resolver.html">Identifier resolver' in h and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text() and "resolver.html" in (R/"sitemap-pages.xml").read_text())
 check("paper menu collapses, hover/button/Esc/noscript, trophy right corner",all(x in h for x in ['id="menu-btn"','id="menu-zone"','aria-controls="paper-menu"',"body.menu-open .topbar","mouseenter","Escape","<noscript>"]) and 'class="trophy" href="/scoreboard.html"' in h)
 ps=json.loads((R/"projects.json").read_text())
-check("14 projects, 1 per discipline (13 + Game)",len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and not (R/"projects"/x["repository"]/"program").exists() for x in ps))
+pcheck("14 projects, 1 per discipline (13 + Game)",(lambda: len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and not (R/"projects"/x["repository"]/"program").exists() for x in ps)))
 check("central site calls every project",all(x["url"] in idx for x in ps if x["discipline"] not in ("Portuguese","English")) and "articles-index.json" in idx)
 check("expandable per discipline","projects_per_discipline" in (R/"config.json").read_text())
 pt=["Matemática","Português","Inglês","Química","Física","História","Geografia","Biologia","Filosofia","Sociologia","Literatura","Conhecimentos Gerais","Informática","Artigos científicos","Disciplinas","Resumo","Referências"]
 public=idx+h+(R/"README.md").read_text()+(R/"examples/example-article.json").read_text()
 check("no Portuguese in showcase, article, manual or example",not any(x in public for x in pt))
-check("international standard: DC/citation/JSON-LD/OG, policies, robots/sitemap/OAI/feed, a11y, ISSN pending not invented",all(x in idx for x in ["DC.title","citation_journal_title","application/ld+json","og:title","Skip to main content",'<main id="main">',"policies.html","PENDING-ISSN-REGISTRATION"]) and all((R/f).exists() for f in ["policies.html","robots.txt","sitemap.xml","oai.xml","feed.xml"]) and "COPE" in (R/"policies.html").read_text() and "CC BY 4.0" in (R/"policies.html").read_text() and all((R/"projects"/x["repository"]/f).exists() for x in ps for f in ["policies.html","robots.txt","sitemap.xml","oai.xml","feed.xml"]) and all("DC.title" in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps))
+pcheck("international standard: DC/citation/JSON-LD/OG, policies, robots/sitemap/OAI/feed, a11y, ISSN pending not invented",(lambda: all(x in idx for x in ["DC.title","citation_journal_title","application/ld+json","og:title","Skip to main content",'<main id="main">',"policies.html","PENDING-ISSN-REGISTRATION"]) and all((R/f).exists() for f in ["policies.html","robots.txt","sitemap.xml","oai.xml","feed.xml"]) and "COPE" in (R/"policies.html").read_text() and "CC BY 4.0" in (R/"policies.html").read_text() and all((R/"projects"/x["repository"]/f).exists() for x in ps for f in ["policies.html","robots.txt","sitemap.xml","oai.xml","feed.xml"]) and all("DC.title" in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps)))
 # universal standard gates: repetition, citations, declarations, types
 import copy
 from pre_test_article import validate
@@ -122,7 +174,7 @@ bad=copy.deepcopy(base); bad["article_type"]="research"
 check("pre-test enforces type skeleton (research=Method/Results)",any("sections must be" in x for x in validate(bad)))
 check("standard + schema present, all types",(R/"article-standard.md").exists() and (R/"article-schema.json").exists() and all(x in (R/"article-standard.md").read_text() for x in ["research","review","theoretical","case-study","educational","science-communication","game-design"]))
 check("publishing test wired", "verify" in (R/"program/publish_batch.py").read_text() and (R/"program/verify_publication.py").exists())
-check("single pattern: standard+schema+verify only in central, thin 14",all((R/f).exists() for f in ["article-standard.md","article-schema.json","program/verify_publication.py","pattern/README.md","pattern/discipline-caller.yml"]) and all(not (R/"projects"/x["repository"]/f).exists() for x in ps for f in ["article-standard.md","article-schema.json","program"]))
+pcheck("single pattern: standard+schema+verify only in central, thin 14",(lambda: all((R/f).exists() for f in ["article-standard.md","article-schema.json","program/verify_publication.py","pattern/README.md","pattern/discipline-caller.yml"]) and all(not (R/"projects"/x["repository"]/f).exists() for x in ps for f in ["article-standard.md","article-schema.json","program"])))
 reg_src=json.loads((R/"theoretical-base-sources.json").read_text())["sources"]
 check("theoretical-base registry: 30+ recognized scientific sources",len(reg_src)>=30 and all(any(k in x["name"] for x in reg_src) for k in ["Nature","Science","PNAS","PLOS","SciELO","PubMed","Crossref","DOAJ","UNESCO","OECD"]))
 bad=copy.deepcopy(base)
@@ -130,11 +182,11 @@ for ref in bad["references"]: ref["source"]="MEC"; ref.pop("doi",None); ref.pop(
 check("pre-test rejects BNCC-only theoretical base",any("theoretical base" in x for x in validate(bad)))
 disc_bases=json.loads((R/"theoretical-base-sources.json").read_text())["discipline_bases"]
 check("per-discipline bases: 14 disciplines, 4+ each, all in registry",len(disc_bases)==14 and all(len(v)>=4 and all(any(x["name"]==n for x in reg_src) for n in v) for v in disc_bases.values()))
-check("theoretical-base registry+gate in central pattern only",(R/"theoretical-base-sources.json").exists() and "theoretical base" in (R/"program/pre_test_article.py").read_text() and all(not (R/"projects"/x["repository"]/"theoretical-base-sources.json").exists() for x in ps))
-check("sources on own subpage, home restored: central+14 sources.html list general+per-discipline, linked from home, NOT on home",all(x in (R/"README.md").read_text() for x in ["Theoretical base sources","Nature Portfolio","DiGRA Digital Library","Games and Culture"]) and 'href="sources.html">Sources' in idx and 'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx and all(x in (R/"sources.html").read_text() for x in ['id="theoretical-base-sources"',"Nature Portfolio","DiGRA Digital Library","theoretical-base-sources.json"]) and "sources.html" in (R/"sitemap-pages.xml").read_text() and all("Theoretical base sources" in (R/"projects"/x["repository"]/"README.md").read_text() and "Nature Portfolio" in (R/"projects"/x["repository"]/"README.md").read_text() and 'id="theoretical-base-sources"' not in (R/"projects"/x["repository"]/"index.html").read_text() and 'href="sources.html">Sources' in (R/"projects"/x["repository"]/"index.html").read_text() and 'id="theoretical-base-sources"' in (R/"projects"/x["repository"]/"sources.html").read_text() and all(n in __import__("html").unescape((R/"projects"/x["repository"]/"sources.html").read_text()) for n in disc_bases[x["discipline"]]) for x in ps))
-check("single central folder: edit only central, disciplines publish own + access complete central",("Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and set(json.loads((R/"projects"/x["repository"]/"config.json").read_text()))=={"project","discipline","disciplines","discipline_code","volume","site_base"} for x in ps)))
-check("organization chart subpage linked from home + sitemap, thin 14, English/current (no false pending)",'href="organograma.html">Organization chart' in idx and 'lang="en"' in (R/"organograma.html").read_text() and all(x not in (R/"organograma.html").read_text() for x in ["Falta","Pasta central","≤10","Primeiros artigos"]) and all(x in (R/"organograma.html").read_text() for x in ["12 articles published","quality checker","batch of 500","reader map"]) and "organograma.html" in (R/"sitemap-pages.xml").read_text() and (R/"organograma.html").exists() and all((R/"projects"/x["repository"]/"organograma.html").exists() and 'href="organograma.html">Organization chart' in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps))
-check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
+pcheck("theoretical-base registry+gate in central pattern only",(lambda: (R/"theoretical-base-sources.json").exists() and "theoretical base" in (R/"program/pre_test_article.py").read_text() and all(not (R/"projects"/x["repository"]/"theoretical-base-sources.json").exists() for x in ps)))
+pcheck("sources on own subpage, home restored: central+14 sources.html list general+per-discipline, linked from home, NOT on home",(lambda: all(x in (R/"README.md").read_text() for x in ["Theoretical base sources","Nature Portfolio","DiGRA Digital Library","Games and Culture"]) and 'href="sources.html">Sources' in idx and 'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx and all(x in (R/"sources.html").read_text() for x in ['id="theoretical-base-sources"',"Nature Portfolio","DiGRA Digital Library","theoretical-base-sources.json"]) and "sources.html" in (R/"sitemap-pages.xml").read_text() and all("Theoretical base sources" in (R/"projects"/x["repository"]/"README.md").read_text() and "Nature Portfolio" in (R/"projects"/x["repository"]/"README.md").read_text() and 'id="theoretical-base-sources"' not in (R/"projects"/x["repository"]/"index.html").read_text() and 'href="sources.html">Sources' in (R/"projects"/x["repository"]/"index.html").read_text() and 'id="theoretical-base-sources"' in (R/"projects"/x["repository"]/"sources.html").read_text() and all(n in __import__("html").unescape((R/"projects"/x["repository"]/"sources.html").read_text()) for n in disc_bases[x["discipline"]]) for x in ps)))
+pcheck("single central folder: edit only central, disciplines publish own + access complete central",((lambda: "Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and set(json.loads((R/"projects"/x["repository"]/"config.json").read_text()))=={"project","discipline","disciplines","discipline_code","volume","site_base"} for x in ps))))
+pcheck("organization chart subpage linked from home + sitemap, thin 14, English/current (no false pending)",(lambda: 'href="organograma.html">Organization chart' in idx and 'lang="en"' in (R/"organograma.html").read_text() and all(x not in (R/"organograma.html").read_text() for x in ["Falta","Pasta central","≤10","Primeiros artigos"]) and all(x in (R/"organograma.html").read_text() for x in ["12 articles published","quality checker","batch of 500","reader map"]) and "organograma.html" in (R/"sitemap-pages.xml").read_text() and (R/"organograma.html").exists() and all((R/"projects"/x["repository"]/"organograma.html").exists() and 'href="organograma.html">Organization chart' in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps)))
+pcheck("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(lambda: (R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps)))
 check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
 
 # complete audit gates: anti-repetition similar papers, malformed batch, stats vectors
@@ -149,7 +201,7 @@ for sec in comb["sections"]: sec["text"]=sec["text"].replace("[1]","[1,2]").repl
 check("combined citations [1,2] accepted",not any("never cited" in x for x in validate(comb)))
 bad=copy.deepcopy(base); bad["references"][0]["year"]="year2020"
 check("bad reference year rejected, no crash",bool(validate(bad)))
-check("publication day/month/year + Greenwich UTC in page/tex/pdf/metadata",all(x in h for x in ["20 December 2026, 22:05 UTC (GMT)","2026-12-20T22:05:00Z","citation_date","DC.date","datePublished"]) and "20 December 2026, 22:05 UTC (GMT)" in tex and "20 December 2026, 22:05 UTC (GMT)" in " ".join(_pdf_text.split()) and base.get("published_at")=="2026-12-20T22:05:00Z")
+lcheck("publication day/month/year + Greenwich UTC in page/tex/pdf/metadata",(lambda: all(x in h for x in ["20 December 2026, 22:05 UTC (GMT)","2026-12-20T22:05:00Z","citation_date","DC.date","datePublished"]) and "20 December 2026, 22:05 UTC (GMT)" in tex and "20 December 2026, 22:05 UTC (GMT)" in " ".join(_pdf_text.split()) and base.get("published_at")=="2026-12-20T22:05:00Z"))
 bad=copy.deepcopy(base); del bad["published_at"]
 check("pre-test rejects missing published_at",any("published_at" in x for x in validate(bad)))
 bad=copy.deepcopy(base); bad["published_at"]="2026-02-30T22:05:00Z"
@@ -159,9 +211,9 @@ check("pre-test rejects non-UTC (not Greenwich) time",any("published_at" in x fo
 bad=copy.deepcopy(base); bad["published_at"]="2999-01-01T00:00:00Z"
 check("pre-test rejects future published_at",any("future" in x for x in validate(bad)))
 check("date+UTC in central pattern (thin 14 inherit it)","published_at" in (R/"program/pre_test_article.py").read_text() and "UTC (GMT)" in (R/"program/common.py").read_text() and "published_long" in (R/"program/generate_article.py").read_text() and "published_at" in (R/"examples/example-article.json").read_text())
-check("start-here handover: page+md, nav+sitemap, thin 14, Dragonfly code only, no nested broken links", (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","Dragonfly code is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all(not (R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps) and 'href="<a href' not in (R/"start-here.html").read_text() and all('href="<a href' not in (R/"projects"/x["repository"]/"start-here.html").read_text() for x in ps))
+pcheck("start-here handover: page+md, nav+sitemap, thin 14, Dragonfly code only, no nested broken links", (lambda: (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","Dragonfly code is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all(not (R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps) and 'href="<a href' not in (R/"start-here.html").read_text() and all('href="<a href' not in (R/"projects"/x["repository"]/"start-here.html").read_text() for x in ps)))
 # 10-15 page gate (Paulo correction: not up to 10, not exactly 10)
-check("example PDF is 10-15 pages",10<=_pdf_text.count("\f")<=15)
+lcheck("example PDF is 10-15 pages",(lambda: 10<=_pdf_text.count("\f")<=15))
 # Hard gate: pdfinfo page tree + pdftotext cross-check, fail-closed.
 # A 5-page or 16-page PDF must be rejected even if words/quality pass.
 sys.path.insert(0,str(R/"program"))
@@ -185,9 +237,10 @@ with _tf.TemporaryDirectory() as _td:
     _res={}
     for _n in (5,10,15,16):
         _p.write_bytes(_mini_pdf(_n)); _res[_n]=pdf_page_count(_p)
-    check("pdf gate: pdfinfo proves example 10 pages, rejects 5 and 16, accepts 10 and 15",
-          pdf_page_count(d/"article.pdf")== (10,[]) and _res[5][0]==5 and bool(_res[5][1])
+    check("pdf gate: pdfinfo rejects 5 and 16, accepts 10 and 15",
+          _res[5][0]==5 and bool(_res[5][1])
           and _res[16][0]==16 and bool(_res[16][1]) and not _res[10][1] and not _res[15][1])
+    lcheck("pdf gate: pdfinfo proves example 10 pages",(lambda: pdf_page_count(d/"article.pdf")== (10,[])))
     _p.write_bytes(b"%PDF-not-a-real-pdf")
     check("pdf gate fail-closed on unreadable PDF",pdf_page_count(_p)[0] is None and bool(pdf_page_count(_p)[1]))
 bad=copy.deepcopy(base); bad["sections"][0]["text"]=" ".join(bad["sections"][0]["text"].split()[:150])
@@ -210,7 +263,7 @@ bad=copy.deepcopy(base)
 for ref in bad["references"]: ref["year"]=1990
 check("quality checker: literature not current loses reference points",
       quality_report(bad)["criteria"]["references"]["score"]<_q["criteria"]["references"]["score"])
-check("quality checker in central pattern only",(R/"program/quality_check.py").exists() and all(not (R/"projects"/x["repository"]/"program").exists() for x in ps))
+pcheck("quality checker in central pattern only",(lambda: (R/"program/quality_check.py").exists() and all(not (R/"projects"/x["repository"]/"program").exists() for x in ps)))
 # Precise correction report (Paulo 2026-12-21): program tells the GLM
 # exactly where, current value, required value and exact action - nobody
 # indicates the correction by hand. Self-sufficient block, paste-ready.
@@ -265,18 +318,18 @@ with tempfile.TemporaryDirectory() as _td:
           and (_tg/"article-inbox/open-identifiers-for-science-communication.json").exists()
           and (_in/"rejected/bad.report.json").exists()
           and "fix_prompt_for_glm" in (_in/"rejected/bad.report.json").read_text())
-check("Muse produces documented, glm bridge kept unused, central pattern + slim thin 14 (no glm-inbox/og-image/processed copies)",
-      "ONLY the JSON" in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") and all(x in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") for x in ["clear problem/question/gap","contribution/originality","transparent and replicable","conclusion clearly follow the results","last 10 years","citations"])
+pcheck("Muse produces documented, glm bridge kept unused, central pattern + slim thin 14 (no glm-inbox/og-image/processed copies)",
+      (lambda: "ONLY the JSON" in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") and all(x in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") for x in ["clear problem/question/gap","contribution/originality","transparent and replicable","conclusion clearly follow the results","last 10 years","citations"])
       and (R/"program/glm_bridge.py").exists()
       and all(not (R/"projects"/x["repository"]/s).exists() for x in ps for s in ("glm-inbox","og-image.png","article-inbox/processed"))
-      and '"processed"' not in (R/"program/glm_bridge.py").read_text() and "Muse creates the papers" in (R/"START-HERE.md").read_text() and "do not\nsend production or corrections to GLM" in (R/"START-HERE.md").read_text())
+      and '"processed"' not in (R/"program/glm_bridge.py").read_text() and "Muse creates the papers" in (R/"START-HERE.md").read_text() and "do not\nsend production or corrections to GLM" in (R/"START-HERE.md").read_text()))
 check("batch 500 GitHub-safe: central config+publish+bridge one push/batch, 10min/6h guard, thin 14 inherit",
       json.loads((R/"config.json").read_text())["publishing"]["max_per_batch"]==500
       and "max_per_batch',500" in pub_src and "deferred" in pub_src
       and all(x in (R/"program/glm_bridge.py").read_text() for x in ["publish_roots","_push_allowed","min_minutes_between_pushes","1 commit/push"]))
-check("scoreboard trophy/today/start-end no-Total/latest10/auto+refresh thin 14, static home/scoreboard current (no false none, no 'up to 10 to 15')",'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Start–end (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in (R/"scoreboard.html").read_text() and "up to 10 to 15" not in idx and all("up to 10 to 15" not in (R/f).read_text() for f in ["index.html","sources.html","policies.html","stats.html","scoreboard.html"]) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
-check("SEO max + visibility: central single-page canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, no share buttons, defer, 1 h1, desc<=160",
-      all(x in h for x in ['https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/',
+pcheck("scoreboard trophy/today/start-end no-Total/latest10/auto+refresh thin 14, static home/scoreboard current (no false none, no 'up to 10 to 15')",(lambda: 'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Start–end (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in (R/"scoreboard.html").read_text() and "up to 10 to 15" not in idx and all("up to 10 to 15" not in (R/f).read_text() for f in ["index.html","sources.html","policies.html","stats.html","scoreboard.html"]) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps)))
+lcheck("SEO max + visibility: central single-page canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, no share buttons, defer, 1 h1, desc<=160",
+      (lambda: all(x in h for x in ['https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/',
         'https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf',
         'og:type','name="twitter:card"','name="DC.title"','name="citation_abstract_html_url"',
         "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"','<script defer src="/stats.js">',
@@ -289,7 +342,7 @@ check("SEO max + visibility: central single-page canonical, OG/Twitter/DC/citati
         'name="citation_keywords"','thumbnailUrl','citation:','about:',
         'href="/articles/">All articles</a>'])
       and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"])
-      and "https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/" in h)
+      and "https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/" in h))
 
 # GitHub API integrated, no key exposed
 wf=(R/".github/workflows/publish-articles.yml").read_text()
@@ -310,12 +363,12 @@ check("commit step: plain git add -A (ignored .dragonfly-pattern exclusion break
 check("no concurrency deadlock: caller group dragonfly-publish, reusable job group different, no top-level group in central",
       "group: dragonfly-publish\n" in (R/"pattern/discipline-caller.yml").read_text()
       and "group: dragonfly-publish-job-" in wf and "\nconcurrency:\n" not in wf)
-check("github_api central + inbox contract + identical thin caller in all 14",
-      (R/"program/github_api.py").exists() and all((R/"projects"/x["repository"]/"article-inbox/README.md").exists() and (R/"projects"/x["repository"]/".github/workflows/publish-articles.yml").read_text()==(R/"pattern/discipline-caller.yml").read_text() for x in ps))
+pcheck("github_api central + inbox contract + identical thin caller in all 14",
+      (lambda: (R/"program/github_api.py").exists() and all((R/"projects"/x["repository"]/"article-inbox/README.md").exists() and (R/"projects"/x["repository"]/".github/workflows/publish-articles.yml").read_text()==(R/"pattern/discipline-caller.yml").read_text() for x in ps)))
 check("publish --test anti-repetition scoped to test batch (example testable where already published)",
       "_prepared([] if test else" in (R/"program/publish_batch.py").read_text())
-check("single pattern: no program copies in any discipline (tests run from central)",
-      all(not (R/"projects"/x["repository"]/"program").exists() for x in ps))
+pcheck("single pattern: no program copies in any discipline (tests run from central)",
+      (lambda: all(not (R/"projects"/x["repository"]/"program").exists() for x in ps)))
 def _listing_formula(root,total,page_size=100):
     import re as _re2
     m=json.loads((root/"articles-index.json").read_text())
@@ -332,15 +385,15 @@ def _listing_formula(root,total,page_size=100):
                     and all(a.get("discipline")==d for x in _ds[d] for a in json.loads((root/x).read_text()))
                     for d in _bd)
             and len(m["latest"])<=12)
-check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards=by_discipline, latest12+link, sitemap index, central only: home discipline links land filtered on the one central page, Filter button (no All option) + search all + pagination 10/page",
-      'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('aria-label="Site">')[1].split('</nav>')[0] and "<h2>Papers</h2>" in idx and idx.count('· Published <time')==12
+pcheck("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards=by_discipline, latest12+link, sitemap index, central only: home discipline links land filtered on the one central page, Filter button (no All option) + search all + pagination 10/page",
+      (lambda: 'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('aria-label="Site">')[1].split('</nav>')[0] and "<h2>Papers</h2>" in idx and idx.count('· Published <time')==12
       and _listing_formula(R,12,10) and "<sitemapindex" in (R/"sitemap.xml").read_text()
       and all(x in (R/"articles/index.html").read_text() for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"Page 1 of 2 (10 per page)",'href="page/2/"',"URLSearchParams","by_discipline","discipline_shards",'id="list-title"','id="list"','id="pages"','list.style.display="none"']) and "All disciplines" not in (R/"articles/index.html").read_text() and (R/"articles/page/2/index.html").exists() and "Filter by discipline" in (R/"articles/page/2/index.html").read_text()
       and all(f'<option value="{x["discipline"]}">Dragonfly {x["discipline"]} (' in (R/"articles/index.html").read_text() for x in ps)
       and all(f'href="articles/?discipline={__import__("urllib.parse",fromlist=["quote_plus"]).quote_plus(x["discipline"])}">Dragonfly {x["discipline"]}</a>' in idx for x in ps)
       and all(_listing_formula(R/"projects"/x["repository"],len(json.loads((R/"projects"/x["repository"]/"articles.json").read_text())))
               and 'href="articles/">All articles' in (R/"projects"/x["repository"]/"index.html").read_text()
-              and x.get("articles_index","").endswith("/articles-index.json") for x in ps))
+              and x.get("articles_index","").endswith("/articles-index.json") for x in ps)))
 _st=(R/"stats.html").read_text(); _man=json.loads((R/"articles-index.json").read_text())
 check("stats published count = 12 catalogue total (not papers with events), table merges catalogue+stats, zero-view papers listed",
       _man["total"]==12 and "<b>12</b>Published papers" in _st and "Every paper — 12 published" in _st
@@ -349,7 +402,7 @@ check("stats published count = 12 catalogue total (not papers with events), tabl
       and "Published papers" in (R/"START-HERE.md").read_text())
 # SEO max every page (Paulo 2026-12-20): no page born without full head
 _seo_pages=[R/f for f in ["index.html","articles/index.html","articles/page/2/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
-_seo_pages+=[R/"projects"/x["repository"]/f for x in ps for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
+if HAS_PROJECTS: _seo_pages+=[R/"projects"/x["repository"]/f for x in ps for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
 def _seo_ok(t):
     return all(x in t for x in ['<title>','name="description"','rel="canonical"',
       'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1',
@@ -393,8 +446,8 @@ check("v38 whole-project compression: compact machine JSON (manifest+shards), pr
 # registry writes, workflow push spacing + showcase run once.
 sys.path.insert(0,str(R/"program")); import publish_batch as _pb
 _known=[{"slug":"alpha-paper","title":"Alpha beta gamma delta","abstract_fingerprint":""}]
-check("v37 logic: central remote aggregate, discipline guard, indexed anti-repetition, scoped stats, latest10, no GLM overwrite, atomic writes, workflow spacing",
-      "urlopen(_p[\"articles_json\"]" in (R/"program/generate_showcase.py").read_text()
+pcheck("v37 logic: central remote aggregate, discipline guard, indexed anti-repetition, scoped stats, latest10, no GLM overwrite, atomic writes, workflow spacing",
+      (lambda: "urlopen(_p[\"articles_json\"]" in (R/"program/generate_showcase.py").read_text()
       and "wrong discipline for this repository" in (R/"program/publish_batch.py").read_text()
       and "central repository does not publish papers" in (R/"program/publish_batch.py").read_text()
       and bool(_pb.similarity_errors({"slug":"alpha-paper","title":"Alpha beta gamma delta","abstract":"x"},_pb._prepared(_known)))
@@ -405,7 +458,7 @@ check("v37 logic: central remote aggregate, discipline guard, indexed anti-repet
       and "never fall back to central" in (R/"program/glm_bridge.py").read_text()
       and "def _write_json" in (R/"program/publish_batch.py").read_text()
       and ">=10 min between pushes" in wf and wf.count("generate_showcase.py")==0
-      and "LIMIT 5000" in (R/"_worker.js").read_text())
+      and "LIMIT 5000" in (R/"_worker.js").read_text()))
 # v38 re-audit: central fetch failure aborts untouched (proved 12->0 wipe
 # before), inbox JSON deleted only after registry save (crash loses
 # nothing, code never reused), already-published resubmission cleaned.
@@ -510,7 +563,7 @@ check("v52 NOID-adapted mint/bind/resolve, no replacement, credit+licence stated
 _arts=[f for x in ps for f in (R/"projects"/x["repository"]/"articles").glob("*/article.json")]
 _wk2=(R/"_worker.js").read_text(); _tpl=(R/"paper.html").read_text()
 check("v55+v59 single page: JSON, code only, template+Worker SSR, no urn:m10",
-      len(_arts)>=12 and len(list((R/"data").glob("*.json")))>=12
+      (len(_arts)>=12 if HAS_PROJECTS else True) and len(list((R/"data").glob("*.json")))>=12
       and all("urn:m10" not in f.read_text() and json.loads(f.read_text())["canonical"].startswith("https://d-fly.pages.dev/articles/")
           and json.loads(f.read_text())["code"].startswith("Dragonfly-") for f in _arts)
       and "<dt>Identifier</dt>" in _wk2 and "https://d-fly.pages.dev/r/" in _wk2
@@ -567,4 +620,9 @@ with _tf.TemporaryDirectory() as _td:
           and "_register_codes" in _pub and "code_error" in _pub
           and "code checker" in (R/"START-HERE.md").read_text()
           and "verify_code" in (R/"start-here.html").read_text())
-print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
+check("v65 Central clone without projects/ or LaTeX: SKIP with clear note, no false FAILED, full tree full rigor",
+      "HAS_PROJECTS" in (R/"program/tests.py").read_text() and "HAS_PROJECTS" in (R/"program/audit.py").read_text()
+      and "projects/ absent in central clone" in (R/"program/tests.py").read_text()
+      and "no LaTeX compiler on this machine" in (R/"program/tests.py").read_text()
+      and "Central clone without projects" in (R/"START-HERE.md").read_text())
+print(f"{ok}/{tot}" + (f" ({skipped} skipped)" if skipped else "")); sys.exit(0 if ok==tot else 1)

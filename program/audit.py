@@ -9,10 +9,12 @@ LaTeX -> PDF -> publishing test, minting nothing real) is program/tests.py.
 """
 import json, pathlib, hashlib, sys, re
 R = pathlib.Path(__file__).resolve().parent.parent
-ok = tot = 0
+ok = tot = skipped = 0
 def check(name, cond, detail=""):
     global ok, tot; tot += 1; ok += bool(cond)
     print(("OK   " if cond else "FAIL ") + name + (f" — {detail}" if detail and not cond else ""))
+def skip(name, why):
+    global skipped; skipped += 1; print(f"SKIP {name} — {why}")
 def h(p): return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else ""
 cfg = json.loads((R/"config.json").read_text(encoding="utf-8"))
 projects = json.loads((R/"projects.json").read_text(encoding="utf-8"))
@@ -26,7 +28,16 @@ check("no invented ISSN, Dragonfly code only (no URN/ARK/Handle in articles)",
       cfg["issn"].startswith("PENDING") and
       set(cfg["identifiers"])=={"dragonfly_code"})
 caller=(R/"pattern/discipline-caller.yml").read_text(encoding="utf-8")
-for p in projects:
+# v65 (Paulo 2026-12-21): central clone has NO projects/ (14 discipline
+# repos are separate) — not an error. Discipline-project checks SKIP with
+# a clear note; full local tree runs everything at full rigor.
+HAS_PROJECTS=bool(projects) and all((R/"projects"/x["repository"]/"index.html").exists() for x in projects)
+def pcheck(name, cond, detail=""):
+    if HAS_PROJECTS: check(name, cond(), detail)
+    else: skip(name, "projects/ absent in central clone (14 discipline repos are separate); run in the full local tree for this check")
+if not HAS_PROJECTS:
+    print("NOTE Central clone without projects/: discipline-project checks will SKIP (not an error); central checks run at full rigor.")
+for p in (projects if HAS_PROJECTS else []):
     d = R/"projects"/p["repository"]
     check(f"{p['repository']}: thin, single central pattern (no copies, identical caller)",
           d.exists() and not (d/"program").exists() and not (d/"examples").exists()
@@ -40,6 +51,8 @@ for p in projects:
     check(f"{p['repository']}: home standard (sources/stats subpages, no sources on home)",
           'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
           'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx)
+if not HAS_PROJECTS:
+    skip("14 discipline projects: thin, single central pattern + home standard","projects/ absent in central clone")
 wf = (R/".github/workflows/publish-articles.yml").read_text(encoding="utf-8")
 check("single-pattern reusable workflow (workflow_call, pattern checked out fresh, inbox push -> LaTeX -> publish -> commit)",
       "workflow_call" in wf and ".dragonfly-pattern" in wf and "DRAGONFLY_ROOT" in wf and "article-inbox/*.json" in wf and "publish_batch.py" in wf and
@@ -63,7 +76,7 @@ check("rejected paper leaves nothing published; malformed JSON rejects only itse
       "shutil.rmtree(out_dir)" in pub and "invalid JSON" in pub)
 check("max 500 per batch GitHub-safe (1 push/batch, 10min spacing, extras deferred)",
       cfg.get("publishing",{}).get("max_per_batch")==500 and "MAX_PER_BATCH" in pub and "deferred" in pub and "publish_roots" in (R/"program/glm_bridge.py").read_text() and "_push_allowed" in (R/"program/glm_bridge.py").read_text())
-for label, root in [("central", R)] + [(p["repository"], R/"projects"/p["repository"]) for p in projects]:
+for label, root in [("central", R)] + ([(p["repository"], R/"projects"/p["repository"]) for p in projects] if HAS_PROJECTS else []):
     reg = json.loads((root/"identifier-registry.json").read_text(encoding="utf-8"))
     arts = json.loads((root/"articles.json").read_text(encoding="utf-8"))
     slugs = [a["slug"] for a in arts]
@@ -79,13 +92,13 @@ check("statistics worker: all vectors, bots separated, discipline-scoped paper",
           "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and "serveUrn" in worker)
 idx = (R/"index.html").read_text(encoding="utf-8")
 sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
-check("scoreboard: trophy menu, today/start-end no-Total by discipline, latest 10, auto+button, thin 14",
-      'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
+pcheck("scoreboard: trophy menu, today/start-end no-Total by discipline, latest 10, auto+button, thin 14",
+      (lambda: 'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
       all(x in sb for x in ["Scoreboard","Today (UTC)","Start–end (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
       "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in sb and
       "up to 10 to 15" not in idx and "Falta" not in (R/"organograma.html").read_text(encoding="utf-8") and
       "scoreboard.html" in (R/"sitemap-pages.xml").read_text() and
-      all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'class="trophy" href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects))
+      all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'class="trophy" href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects)))
 _ga=(R/"program/generate_article.py").read_text(encoding="utf-8")
 check("paper menu collapses in central generator only (hover/button/Esc/noscript/print)",
       all(x in _ga for x in ['id="menu-btn"','id="menu-zone"',"body.menu-open .topbar","mouseenter","Escape","<noscript>","#menu-zone,#menu-btn"]))
@@ -112,14 +125,14 @@ def _listing_ok(root,total,page_size=100):
                     for d in _bd)
             and "<sitemapindex" in (root/"sitemap.xml").read_text(encoding="utf-8"))
 _central_total=json.loads((R/"articles-index.json").read_text(encoding="utf-8"))["total"]
-check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards=by_discipline, orphans 0, central only home-filtered links + Filter (no All option) + search + 10/page",
-      _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('aria-label="Site">')[1].split('</nav>')[0]
+pcheck("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards=by_discipline, orphans 0, central only home-filtered links + Filter (no All option) + search + 10/page",
+      (lambda: _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('aria-label="Site">')[1].split('</nav>')[0]
       and all(x in (R/"articles/index.html").read_text(encoding="utf-8") for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"10 per page","URLSearchParams","discipline_shards"])
       and "All disciplines" not in (R/"articles/index.html").read_text(encoding="utf-8")
       and all(f'<option value="{p["discipline"]}">Dragonfly {p["discipline"]} (' in (R/"articles/index.html").read_text(encoding="utf-8") for p in projects)
       and all(f'href="articles/?discipline={__import__("urllib.parse",fromlist=["quote_plus"]).quote_plus(p["discipline"])}">Dragonfly {p["discipline"]}</a>' in idx for p in projects)
       and all(_listing_ok(R/"projects"/p["repository"],len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))))
-              and 'href="articles/">All articles' in (R/"projects"/p["repository"]/"index.html").read_text(encoding="utf-8") for p in projects),
+              and 'href="articles/">All articles' in (R/"projects"/p["repository"]/"index.html").read_text(encoding="utf-8") for p in projects)),
       f"central total {_central_total}")
 check("menu 5+5 + identifier resolver, no game block (whole site)",
       all(x in idx for x in ['class="sitenav"','grid-template-columns:repeat(5,1fr)','href="resolver.html">Identifier resolver'])
@@ -155,18 +168,18 @@ check("v52 NOID-adapted minter/binder/resolver, credit+licence, no hidden-place 
            "without replacement","private, hidden or login-only"])
       and "NOID-inspired" in (R/"program/common.py").read_text(encoding="utf-8")
       and "bound" in worker)
-check("v55+v59 single page: JSON per paper, code only, Worker SSR, no URN shown",
-      all("urn:m10" not in f.read_text(encoding="utf-8")
+pcheck("v55+v59 single page: JSON per paper, code only, Worker SSR, no URN shown",
+      (lambda: all("urn:m10" not in f.read_text(encoding="utf-8")
           and json.loads(f.read_text(encoding="utf-8"))["canonical"].startswith("https://d-fly.pages.dev/articles/")
           for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/article.json"))
       and len(list((R/"data").glob("*.json")))<=_central_total
       and "<dt>Identifier</dt>" in worker and "servePaper" in worker
       and "%%DG_HEAD%%" in (R/"paper.html").read_text(encoding="utf-8")
-      and "urn:m10" not in idx and "urn:m10" not in (R/"articles/index.html").read_text(encoding="utf-8"))
+      and "urn:m10" not in idx and "urn:m10" not in (R/"articles/index.html").read_text(encoding="utf-8")))
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
-_seo_files+=[R/"projects"/x["repository"]/f for x in projects for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
+if HAS_PROJECTS: _seo_files+=[R/"projects"/x["repository"]/f for x in projects for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
 # paper SEO injected server-side by Worker from JSON (checked below)
 def _seo_ok(t):
     return all(x in t for x in ["<title>",'name="description"','rel="canonical"',
@@ -190,5 +203,9 @@ check("v64 code checker in production line (register+offline+live, start-here)",
       and "verify_code.py --report latest-report.json --live" in (R/".github/workflows/publish-articles.yml").read_text()
       and "verify_code.py --all" in (R/".github/workflows/sync-central.yml").read_text()
       and "code checker" in (R/"START-HERE.md").read_text())
-print(f"\n{ok}/{tot} audit checks")
+check("v65 Central clone without projects/: SKIP with clear note, no false FAIL, full tree full rigor",
+      "HAS_PROJECTS" in (R/"program/audit.py").read_text()
+      and "projects/ absent in central clone" in (R/"program/audit.py").read_text()
+      and "Central clone without projects" in (R/"START-HERE.md").read_text())
+print(f"\n{ok}/{tot} audit checks" + (f" ({skipped} skipped)" if skipped else ""))
 sys.exit(0 if ok == tot else 1)
