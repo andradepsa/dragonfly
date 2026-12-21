@@ -142,6 +142,7 @@ def build_tex(a,ids):
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[english]{babel}
+\usepackage{amsmath}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
