@@ -1,13 +1,33 @@
 {
  "_summary": {
-  "catalog_total": 1163,
-  "checked_total": 11,
-  "failed": 0,
-  "passed": 11,
-  "remaining_never_checked": 1152,
-  "updated_at": "2026-12-21T20:27:23Z"
+  "catalog_total": 1165,
+  "checked_total": 21,
+  "failed": 2,
+  "passed": 19,
+  "remaining_never_checked": 1144,
+  "updated_at": "2026-12-21T20:29:43Z"
  },
  "papers": {
+  "abbasid-baghdad-translation-movement-greek-syriac-arabic": {
+   "central_url": "https://d-fly.pages.dev/articles/abbasid-baghdad-translation-movement-greek-syriac-arabic/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "788c9d43d88f38ba",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "The Abbasid Translation Movement in Baghdad: Greek, Syriac and Arabic Routes to a New Scientific Language"
+  },
+  "bologna-university-student-nations-medieval-law": {
+   "central_url": "https://d-fly.pages.dev/articles/bologna-university-student-nations-medieval-law/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "638ea409ef793158",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "Student Nations and the Teaching of Law in Medieval Bologna: Protection, Bargaining and the Gloss"
+  },
   "english-annotation-marginalia-comprehension-monitoring-reading": {
    "central_url": "https://d-fly.pages.dev/articles/english-annotation-marginalia-comprehension-monitoring-reading/",
    "checked_at": "2026-12-21T20:27:23Z",
@@ -88,6 +108,26 @@
    "status": "pass",
    "title": "Skimming and Scanning under Time Pressure: Strategic Triage in Academic Reading in English"
   },
+  "great-zimbabwe-stone-enclosures-indian-ocean-trade": {
+   "central_url": "https://d-fly.pages.dev/articles/great-zimbabwe-stone-enclosures-indian-ocean-trade/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "02c2da796d2a057e",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "Great Zimbabwe Stone Enclosures and Indian Ocean Trade: Mosaic Political Economy in a Medieval African City"
+  },
+  "han-dynasty-bamboo-slip-documents-imperial-bureaucracy": {
+   "central_url": "https://d-fly.pages.dev/articles/han-dynasty-bamboo-slip-documents-imperial-bureaucracy/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "a4ed7d467f0e962e",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "Bamboo and Wooden Slip Documents and Han Imperial Bureaucracy: Governed Writing in Early China"
+  },
   "hand-heated-stirling-engine-toy-thermodynamics": {
    "central_url": "https://d-fly.pages.dev/articles/hand-heated-stirling-engine-toy-thermodynamics/",
    "checked_at": "2026-12-21T20:27:23Z",
@@ -108,6 +148,39 @@
    "status": "pass",
    "title": "Hedging Language and Authorial Stance in English Research Abstracts: Calibrating Certainty Without Losing Claims"
   },
+  "magnet-falling-slowly-through-conducting-tube-eddy-currents": {
+   "central_url": "https://d-fly.pages.dev/articles/magnet-falling-slowly-through-conducting-tube-eddy-currents/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/magnet-falling-slowly-through-conducting-tube-eddy-currents.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/magnet-falling-slowly-through-conducting-tube-eddy-currents/"
+   ],
+   "fingerprint": "6223b0a3a05ec1c1",
+   "published_at": "2026-12-21T20:24:14Z",
+   "status": "fail",
+   "title": "A magnet that falls in slow motion: eddy currents inside a conducting tube"
+  },
+  "mongol-yam-relay-stations-imperial-communications": {
+   "central_url": "https://d-fly.pages.dev/articles/mongol-yam-relay-stations-imperial-communications/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "52a658727b4088a9",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "The Mongol Yam Relay Stations: Horses, Tablets and the Cost of Imperial Communication"
+  },
+  "norse-greenland-settlements-climate-trade-abandonment": {
+   "central_url": "https://d-fly.pages.dev/articles/norse-greenland-settlements-climate-trade-abandonment/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "23726338778efa63",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "Norse Settlements in Greenland, Climate and Trade: Adaptation, Marginalisation and Abandonment, c. 985-1450"
+  },
   "prime-numbers-and-the-mathematics-of-public-key-cryptography": {
    "central_url": "https://d-fly.pages.dev/articles/prime-numbers-and-the-mathematics-of-public-key-cryptography/",
    "checked_at": "2026-12-21T19:40:07Z",
@@ -117,6 +190,39 @@
    "published_at": "2026-12-21T13:54:19Z",
    "status": "pass",
    "title": "Prime numbers and the mathematics of public-key cryptography: from divisibility to the post-quantum transition"
+  },
+  "roman-annona-grain-supply-ostia-urban-food-security": {
+   "central_url": "https://d-fly.pages.dev/articles/roman-annona-grain-supply-ostia-urban-food-security/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "d4e659bccd234d46",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "The Roman Annona and Urban Food Security: Grain, Ostia, Portus and the Feeding of Imperial Rome"
+  },
+  "sogdian-merchants-silk-road-letters-dunhuang": {
+   "central_url": "https://d-fly.pages.dev/articles/sogdian-merchants-silk-road-letters-dunhuang/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "4caf9cd72b371fd2",
+   "published_at": "2026-12-21T19:30:00Z",
+   "status": "pass",
+   "title": "Sogdian Merchants and the Ancient Letters from Dunhuang: Family, Credit and Silk Road Networks"
+  },
+  "zinc-sacrificial-anodes-protecting-steel-ship-hulls": {
+   "central_url": "https://d-fly.pages.dev/articles/zinc-sacrificial-anodes-protecting-steel-ship-hulls/",
+   "checked_at": "2026-12-21T20:29:43Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/zinc-sacrificial-anodes-protecting-steel-ship-hulls.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/zinc-sacrificial-anodes-protecting-steel-ship-hulls/"
+   ],
+   "fingerprint": "3122db7326c9a8e8",
+   "published_at": "2026-12-21T20:22:31Z",
+   "status": "fail",
+   "title": "Zinc anodes quietly sacrificing themselves to keep steel hulls from rusting at sea"
   }
  }
 }
