@@ -149,7 +149,10 @@ if _is_central:
     # Single paper page (Paulo 2026-12-21): central data/<slug>.json is
     # the only per-paper upload; the Worker mounts paper.html from it.
     # Local discipline copy wins; live article.json is the fallback.
-    # Fail closed: a missing JSON would publish a broken paper page.
+    # v63: a paper published before article.json existed must not abort
+    # the whole central sync (that left its code unregistered: resolver
+    # 404). Register code/listing anyway, link to the discipline page,
+    # and skip only its central data file until article.json appears.
     from paper_template import write_template as _write_paper_template
     _write_paper_template(R)
     (R / "data").mkdir(exist_ok=True)
@@ -163,11 +166,18 @@ if _is_central:
         elif _dst.exists():
             _obj = json.loads(_dst.read_text(encoding="utf-8"))
         else:
-            try:
-                with urllib.request.urlopen(_a.get("_file_base", "") + f"articles/{_slug}/article.json", timeout=20) as _r:
-                    _obj = json.loads(_r.read().decode("utf-8"))
-            except Exception as _ex:
-                raise SystemExit(f"central showcase aborted: no article.json for {_slug} ({_ex}); listing left untouched")
+            _obj = None
+            for _u in (_a.get("_file_base", "") + f"articles/{_slug}/article.json",
+                       f"https://raw.githubusercontent.com/andradepsa/{_a.get('_repo','')}/main/articles/{_slug}/article.json"):
+                try:
+                    with urllib.request.urlopen(_u, timeout=20) as _r:
+                        _obj = json.loads(_r.read().decode("utf-8")); break
+                except Exception:
+                    continue
+            if _obj is None:
+                _a["_base"] = _a.get("_file_base") or _a.get("_base", "")
+                print(f"warning: no article.json for {_slug}; code registered, linking to discipline page")
+                continue
         _obj["code"] = display_code(_a.get("code", ""))
         _obj["canonical"] = f"https://d-fly.pages.dev/articles/{_slug}/"
         _fb = (_a.get("_file_base") or base).rstrip("/")
@@ -547,11 +557,15 @@ _disc_all = ["Mathematics","Portuguese","English","Chemistry","Physics","History
 # discipline repo the other disciplines are not local: neutral loading text.
 _today_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 if _is_central and _all_arts:
+    def _sb_span(d):
+        ts=sorted(str(a.get('published_at',''))[11:16] for a in _all_arts if a.get('discipline')==d and str(a.get('published_at',''))[:10]==_today_utc)
+        return f"{ts[0]}–{ts[-1]}" if ts else "—"
     _sb_rows = "".join(
         f"<tr><td>{d}</td><td>{sum(1 for a in _all_arts if a.get('discipline')==d and str(a.get('published_at',''))[:10]==_today_utc)}</td>"
-        f"<td>{sum(1 for a in _all_arts if a.get('discipline')==d)}</td></tr>" for d in _disc_all)
+        f"<td>{_sb_span(d)}</td></tr>" for d in _disc_all)
     _sb_today = str(sum(1 for a in _all_arts if str(a.get("published_at", ""))[:10] == _today_utc))
-    _sb_total = str(len(_all_arts))
+    _all_ts=sorted(str(a.get('published_at',''))[11:16] for a in _all_arts if str(a.get('published_at',''))[:10]==_today_utc)
+    _sb_span_all=f"{_all_ts[0]}–{_all_ts[-1]}" if _all_ts else "—"
     _sb_latest = "".join(
         f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
         f' — {html.escape(a.get("discipline",""))}'
@@ -559,21 +573,21 @@ if _is_central and _all_arts:
         for a in _all_arts[:10])
 else:
     _sb_rows = "".join(f"<tr><td>{d}</td><td>—</td><td>—</td></tr>" for d in _disc_all)
-    _sb_today = _sb_total = "—"
+    _sb_today = "0"; _sb_span_all = "—"
     _sb_latest = "<li>Loading articles…</li>"
 scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name} — Scoreboard</title>
-<meta name="description" content="Articles published today and in total, by discipline, with the 10 latest articles.">
+<meta name="description" content="Articles published today, by discipline, with the 10 latest articles.">
 <link rel="canonical" href="{base}scoreboard.html">
 <meta name="theme-color" content="#0b0e17">
 <link rel="preconnect" href="https://andradepsa.github.io" crossorigin>
-{head_extra_for(base + "scoreboard.html", name + " — Scoreboard", "Articles published today and in total, by discipline, with the 10 latest articles.")}
+{head_extra_for(base + "scoreboard.html", name + " — Scoreboard", "Articles published today, by discipline, with the 10 latest articles.")}
 <style>{CSS}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid var(--border);padding:8px 10px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{font-weight:700;color:var(--gold)}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 14px;cursor:pointer}}button:hover{{border-color:var(--gold)}}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🏆 {name} — Scoreboard</h1><p>Articles published today (UTC) and in total, by discipline. Updates automatically.</p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🏆 {name} — Scoreboard</h1><p>Articles published today (UTC), by discipline. Updates automatically.</p></header>
 {nav}<main id="main">
 <p><button id="refresh" type="button">Refresh</button> <span id="updated" aria-live="polite"></span></p>
-<table><thead><tr><th>Discipline</th><th>Today (UTC)</th><th>Total</th></tr></thead>
-<tbody id="rows">{_sb_rows}</tbody><tfoot><tr><td>All disciplines</td><td id="today-total">{_sb_today}</td><td id="grand-total">{_sb_total}</td></tr></tfoot></table>
+<table><thead><tr><th>Discipline</th><th>Today (UTC)</th><th>Start–end (UTC)</th></tr></thead>
+<tbody id="rows">{_sb_rows}</tbody><tfoot><tr><td>All disciplines</td><td id="today-total">{_sb_today}</td><td id="span-total">{_sb_span_all}</td></tr></tfoot></table>
 <h2>Latest 10 articles</h2><ol id="latest">{_sb_latest}</ol><p><a href="articles/">All articles →</a></p>
 <p><a href="./">← Home</a></p>
 </main>
@@ -585,7 +599,7 @@ function bust(u){{return u+(u.includes("?")?"&":"?")+"t="+Date.now()}}
 async function getJSON(u,fresh){{try{{var r=fresh===false?await fetch(u):await fetch(bust(u),{{cache:"no-store"}});return r.ok?await r.json():null}}catch(e){{return null}}}}
 async function load(){{
   var projects=await getJSON("projects.json",false)||await getJSON("https://d-fly.pages.dev/projects.json",false)||[];
-  var today=new Date().toISOString().slice(0,10),tt=0,grand=0,latestAll=[];
+  var today=new Date().toISOString().slice(0,10),tt=0,latestAll=[],spans={{}};
   var perDisc={{}}; DISCIPLINES.forEach(function(d){{perDisc[d]={{today:0,total:0}}}});
   await Promise.all(projects.map(async function(p){{
     var m=await getJSON(p.articles_index||(p.url+"articles-index.json"));
@@ -604,11 +618,11 @@ async function load(){{
       if(String(a.published_at||"").slice(0,10)===today)perDisc[a.discipline].today++}}
       latestAll.push(Object.assign({{}},a,{{base:""}}));}});}}
   document.getElementById("rows").innerHTML=DISCIPLINES.map(function(d){{
-    tt+=perDisc[d].today; grand+=perDisc[d].total;
-    return "<tr><td>"+esc(d)+"</td><td>"+perDisc[d].today+"</td><td>"+perDisc[d].total+"</td></tr>";
+    tt+=perDisc[d].today; var sp=(spans[d]||[]).sort();
+    return "<tr><td>"+esc(d)+"</td><td>"+perDisc[d].today+"</td><td>"+(sp.length?sp[0]+"–"+sp[sp.length-1]:"—")+"</td></tr>";
   }}).join("");
   document.getElementById("today-total").textContent=tt;
-  document.getElementById("grand-total").textContent=grand;
+  var allSp=Object.values(spans).flat().sort();document.getElementById("span-total").textContent=allSp.length?allSp[0]+"–"+allSp[allSp.length-1]:"—";
   var latest=latestAll.sort(function(a,b){{return String(b.published_at||"").localeCompare(String(a.published_at||""))}}).slice(0,10);
   document.getElementById("latest").innerHTML=latest.length?latest.map(function(a){{
     var when=a.published_long||a.published_at||"";
@@ -736,7 +750,13 @@ for _old in _disc_dir.glob("*.json"):
 }, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
 # URN resolver map (own resolver, internal namespace): code -> article URL.
 # Worker route /urn/<code> or /urn/urn:m10:article:<code> redirects here.
+# v63: never deregister a code. A regeneration from a stale local copy
+# must not wipe codes already registered centrally.
 _rmap = {}; _amap = {}
+for _f, _d in (("resolver-map.json", _rmap), ("resolve-map.json", _amap)):
+    if (R / _f).exists():
+        try: _d.update(json.loads((R / _f).read_text(encoding="utf-8")))
+        except (ValueError, OSError): pass
 for a in _listing:
     if not (a.get("code") and a.get("slug")): continue
     _url = (a.get("_base") or base) + "articles/" + str(a.get("slug","")) + "/"

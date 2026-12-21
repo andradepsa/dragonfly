@@ -235,6 +235,23 @@ async function staticResolveMap(request, env) {
   } catch { /* fall through to the live registry */ }
   return null;
 }
+const DISCIPLINE_REPOS = ["mathematics","portuguese","english","chemistry","physics","history","geography","biology","philosophy","sociology","literature","general-knowledge","computer-science","game"];
+async function disciplineCode(code) {
+  // v63: a paper is born in its discipline repo; the central maps sync
+  // later. On a central miss, ask the 14 discipline resolve-maps so the
+  // code resolves from minute one, to the discipline page that exists.
+  const hits = await Promise.allSettled(DISCIPLINE_REPOS.map(async (r) => {
+    const base = `https://andradepsa.github.io/dragonfly-${r}/`;
+    const res = await fetch(base + "resolve-map.json");
+    if (!res.ok) return null;
+    const hit = (await res.json())[code];
+    if (!hit) return null;
+    const slug = String(hit.url || "").split("/articles/")[1]?.replace(/\/$/, "");
+    return slug ? { ...hit, url: base + "articles/" + slug + "/" } : null;
+  }));
+  for (const h of hits) if (h.status === "fulfilled" && h.value) return h.value;
+  return null;
+}
 async function liveCode(env, code) {
   // Registered URL for a 12-char code, or null. Never throws into resolving.
   if (!env.DB || !/^[A-Za-z0-9]{12}$/.test(code)) return null;
@@ -255,6 +272,8 @@ async function serveCode(request, env) {
     const target = (await mapRes.json())[code];
     if (target) return Response.redirect(target, 302);
   }
+  const disc = await disciplineCode(code);
+  if (disc) return Response.redirect(disc.url, 302);
   const live = await liveCode(env, code);
   if (live) return Response.redirect(live.url, 302);
   return json({ error: "code not found", code: "Dragonfly-" + code }, 404);
@@ -276,6 +295,11 @@ async function serveResolveApi(request, env) {
       discipline: hit.discipline, url: hit.url,
       resolver: "https://d-fly.pages.dev/r/Dragonfly-" + canonical });
   }
+  const disc = await disciplineCode(code);
+  if (disc) { const canonical = disc.code || code;
+    return json({ code: "Dragonfly-" + canonical, title: disc.title,
+      discipline: disc.discipline, url: disc.url,
+      resolver: "https://d-fly.pages.dev/r/Dragonfly-" + canonical }); }
   const live = await liveCode(env, code);
   if (live) return json({ code: "Dragonfly-" + live.code,
     title: live.title || null, discipline: "Registered URL", url: live.url,

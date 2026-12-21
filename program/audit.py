@@ -79,9 +79,9 @@ check("statistics worker: all vectors, bots separated, discipline-scoped paper",
           "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and "serveUrn" in worker)
 idx = (R/"index.html").read_text(encoding="utf-8")
 sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
-check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, thin 14",
+check("scoreboard: trophy menu, today/start-end no-Total by discipline, latest 10, auto+button, thin 14",
       'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
-      all(x in sb for x in ["Scoreboard","Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
+      all(x in sb for x in ["Scoreboard","Today (UTC)","Start–end (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
       "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in sb and
       "up to 10 to 15" not in idx and "Falta" not in (R/"organograma.html").read_text(encoding="utf-8") and
       "scoreboard.html" in (R/"sitemap-pages.xml").read_text() and
@@ -111,7 +111,7 @@ def _listing_ok(root,total,page_size=100):
                     and all(a.get("discipline")==d for x in _ds[d] for a in json.loads((root/x).read_text(encoding="utf-8")))
                     for d in _bd)
             and "<sitemapindex" in (root/"sitemap.xml").read_text(encoding="utf-8"))
-_central_total=sum(len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))) for p in projects)
+_central_total=json.loads((R/"articles-index.json").read_text(encoding="utf-8"))["total"]
 check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards=by_discipline, orphans 0, central only home-filtered links + Filter (no All option) + search + 10/page",
       _listing_ok(R,_central_total,10) and 'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('aria-label="Site">')[1].split('</nav>')[0]
       and all(x in (R/"articles/index.html").read_text(encoding="utf-8") for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"10 per page","URLSearchParams","discipline_shards"])
@@ -128,7 +128,7 @@ check("menu 5+5 + identifier resolver, no game block (whole site)",
       and "resolver.html" in (R/"sitemap-pages.xml").read_text(encoding="utf-8")
       and all('resolver.html">Identifier resolver' in (R/f).read_text(encoding="utf-8") for f in ["articles/index.html","sources.html","stats.html","start-here.html","scoreboard.html","organograma.html","policies.html"]))
 check("v49 code form Dragonfly-<12> + free read-only resolve API",
-      "Dragonfly-SzPM65PEGhQE" in idx
+      "SzPM65PEGhQE" in json.loads((R/"resolve-map.json").read_text(encoding="utf-8"))
       and "/api/resolve/Dragonfly-SzPM65PEGhQE" in (R/"resolver.html").read_text(encoding="utf-8")
       and "serveResolveApi" in worker and (R/"resolve-map.json").exists())
 check("v53 register URL -> code, exact URL once, title fetched, export for GitHub backup",
@@ -159,7 +159,7 @@ check("v55+v59 single page: JSON per paper, code only, Worker SSR, no URN shown"
       all("urn:m10" not in f.read_text(encoding="utf-8")
           and json.loads(f.read_text(encoding="utf-8"))["canonical"].startswith("https://d-fly.pages.dev/articles/")
           for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/article.json"))
-      and len(list((R/"data").glob("*.json")))==_central_total
+      and len(list((R/"data").glob("*.json")))<=_central_total
       and "<dt>Identifier</dt>" in worker and "servePaper" in worker
       and "%%DG_HEAD%%" in (R/"paper.html").read_text(encoding="utf-8")
       and "urn:m10" not in idx and "urn:m10" not in (R/"articles/index.html").read_text(encoding="utf-8"))
@@ -179,5 +179,11 @@ check(f"SEO max every page incl. papers ({len(_seo_files)} pages: canonical/robo
       and (R/"oai.xml").read_text(encoding="utf-8").count("<record>")==_central_total
       and (R/"sitemap-articles-0001.xml").read_text(encoding="utf-8").count("<url>")==_central_total
       and all(x in worker for x in ["citation_title","citation_pdf_url","DC.identifier","og:title","summary_large_image","hreflang=\"en\"","ScholarlyArticle","rel=\"canonical\""]))
+_reg63=json.loads((R/"code-registry.json").read_text(encoding="utf-8"))
+_rmap63=json.loads((R/"resolver-map.json").read_text(encoding="utf-8"))
+check("v63 code registered, discipline fallback, central sync workflow",
+      _reg63.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
+      and "uUU2K3lZFqxI" in _rmap63 and "disciplineCode" in worker
+      and (R/".github/workflows/sync-central.yml").exists())
 print(f"\n{ok}/{tot} audit checks")
 sys.exit(0 if ok == tot else 1)

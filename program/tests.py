@@ -465,7 +465,7 @@ check("v49 Dragonfly-<12> display+resolver+API, legacy 10 kept",
       and _rmap.get("SzPM65PEGh")==_rmap.get("SzPM65PEGhQE")
       and _amap.get("SzPM65PEGh",{}).get("code")=="SzPM65PEGhQE"
       and all(v.get("title") and v.get("discipline") and v.get("url","").startswith("https://") for v in _amap.values())
-      and "Dragonfly-SzPM65PEGhQE" in _idx and "Dragonfly-SzPM65PEGhQE" in _res
+      and "SzPM65PEGhQE" in _amap and "Dragonfly-SzPM65PEGhQE" in _res
       and "/api/resolve/Dragonfly-SzPM65PEGhQE" in _res and "serveResolveApi" in _wk
       and "bareCode" in _wk and "display_code" in (R/"program/generate_article.py").read_text()
       and "CODE_PREFIX" in (R/"program/common.py").read_text())
@@ -509,14 +509,24 @@ check("v52 NOID-adapted mint/bind/resolve, no replacement, credit+licence stated
 # v55 Dragonfly code only in articles (Paulo 2026-12-21): Identifier box, no URN shown.
 _arts=[f for x in ps for f in (R/"projects"/x["repository"]/"articles").glob("*/article.json")]
 _wk2=(R/"_worker.js").read_text(); _tpl=(R/"paper.html").read_text()
-check("v55+v59 single page: 12 JSON, code only, template+Worker SSR, no urn:m10",
-      len(_arts)==12 and len(list((R/"data").glob("*.json")))==12
+check("v55+v59 single page: JSON, code only, template+Worker SSR, no urn:m10",
+      len(_arts)>=12 and len(list((R/"data").glob("*.json")))>=12
       and all("urn:m10" not in f.read_text() and json.loads(f.read_text())["canonical"].startswith("https://d-fly.pages.dev/articles/")
           and json.loads(f.read_text())["code"].startswith("Dragonfly-") for f in _arts)
       and "<dt>Identifier</dt>" in _wk2 and "https://d-fly.pages.dev/r/" in _wk2
       and "%%DG_HEAD%%" in _tpl and "%%DG_BODY%%" in _tpl and 'id="menu-btn"' in _tpl
       and "servePaper" in _wk2 and "/articles/*" in (R/"_routes.json").read_text()
       and "urn:m10" not in _res and "urn:m10" not in _idx)
+# v63 code registered + central sync (Paulo 2026-12-21): paper born in a
+# discipline resolves before/without central sync; missing article.json
+# never aborts registration again.
+check("v63 resolver discipline fallback + central sync + code registered",
+      "disciplineCode" in _wk2 and "DISCIPLINE_REPOS" in _wk2
+      and (R/".github/workflows/sync-central.yml").exists()
+      and "*/10 * * * *" in (R/".github/workflows/sync-central.yml").read_text()
+      and "code registered, linking to discipline page" in (R/"program/generate_showcase.py").read_text()
+      and _reg.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
+      and _rmap.get("uUU2K3lZFqxI","").endswith("functions-mathematical-modeling-secondary-education-representations-review/"))
 # v57 controlled republish: same slug+code through every gate, in place.
 _pub=(R/"program/publish_batch.py").read_text()
 check("v57 controlled republish same slug/code, no duplicate, restore on failure",
