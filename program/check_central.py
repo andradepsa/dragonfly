@@ -33,6 +33,7 @@ from urllib.parse import urljoin, urlparse
 CENTRAL = "https://d-fly.pages.dev"
 ROOT = Path(__file__).resolve().parent.parent
 STATE_PATH = ROOT / "program" / "check_central_state.json"
+SENTINEL_DIR = ROOT / "data" / "sentinela"  # sentinel folder inside the JSON folder
 UA = {"User-Agent": "dragonfly-check-central/2.0"}
 ERROR_MARKERS = ["Error 1101", "Worker threw exception", "Error 500",
                  "Internal Server Error", "Bad Gateway"]
@@ -186,8 +187,17 @@ def check_json(slug, title, central=CENTRAL):
         if repaired is None:
             return [f"paper JSON invalid/unparseable at {url}: {e} (json-repair could not correct it)"]
         rest = validate_json(repaired, slug, title)
+        try:
+            out = SENTINEL_DIR / "corrigidos"
+            out.mkdir(parents=True, exist_ok=True)
+            (out / f"{slug}.json").write_text(
+                json.dumps(repaired, ensure_ascii=False, indent=1) + "\n",
+                encoding="utf-8")
+            saved = f"corrected JSON saved to data/sentinela/corrigidos/{slug}.json"
+        except Exception as we:
+            saved = f"could not save corrected JSON: {we}"
         return [f"paper JSON broken at {url}: {e} -- corrected by json-repair; "
-                f"source JSON must be fixed/republished"] + rest
+                f"{saved}; source JSON must be fixed/republished"] + rest
     return validate_json(data, slug, title)
 
 # ---------- HTML validation ----------

@@ -1,16 +1,29 @@
 {
  "_summary": {
   "catalog_total": 1107,
-  "checked_total": 2,
-  "failed": 1,
+  "checked_total": 11,
+  "failed": 10,
   "passed": 1,
-  "remaining_never_checked": 1105,
-  "updated_at": "2026-12-21T19:40:07Z"
+  "remaining_never_checked": 1096,
+  "updated_at": "2026-12-21T19:48:54Z"
  },
  "papers": {
+  "english-annotation-marginalia-comprehension-monitoring-reading": {
+   "central_url": "https://d-fly.pages.dev/articles/english-annotation-marginalia-comprehension-monitoring-reading/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-annotation-marginalia-comprehension-monitoring-reading.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-annotation-marginalia-comprehension-monitoring-reading/"
+   ],
+   "fingerprint": "7c3c3872a8cd5370",
+   "published_at": "2026-12-21T19:08:00Z",
+   "status": "fail",
+   "title": "Writing in the Margins: Annotation and Marginalia as Comprehension Monitoring in English Reading"
+  },
   "english-bus-station-announcements-delays-platforms": {
    "central_url": "https://d-fly.pages.dev/articles/english-bus-station-announcements-delays-platforms/",
-   "checked_at": "2026-12-21T19:40:07Z",
+   "checked_at": "2026-12-21T19:48:54Z",
    "discipline": "Dragonfly English",
    "errors": [
     "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-bus-station-announcements-delays-platforms.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
@@ -20,6 +33,110 @@
    "published_at": "2026-12-21T19:10:00Z",
    "status": "fail",
    "title": "Bus Station Announcements in English: Delays, Platform Changes and Finding the Right Coach"
+  },
+  "english-citation-integration-paraphrase-versus-quotation-academic-prose": {
+   "central_url": "https://d-fly.pages.dev/articles/english-citation-integration-paraphrase-versus-quotation-academic-prose/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-citation-integration-paraphrase-versus-quotation-academic-prose.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-citation-integration-paraphrase-versus-quotation-academic-prose/"
+   ],
+   "fingerprint": "4d1654b68dd91db4",
+   "published_at": "2026-12-21T19:05:00Z",
+   "status": "fail",
+   "title": "Citation Integration in English Academic Prose: When Paraphrase Serves Better Than Quotation"
+  },
+  "english-complaint-calls-apologies-refunds-repair": {
+   "central_url": "https://d-fly.pages.dev/articles/english-complaint-calls-apologies-refunds-repair/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-complaint-calls-apologies-refunds-repair.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-complaint-calls-apologies-refunds-repair/"
+   ],
+   "fingerprint": "c878c6d54ac17e83",
+   "published_at": "2026-12-21T19:05:00Z",
+   "status": "fail",
+   "title": "Complaint Calls in English: Apologies, Refund Requests and Repairing Trust with Customers"
+  },
+  "english-grant-proposal-summaries-structure-moves": {
+   "central_url": "https://d-fly.pages.dev/articles/english-grant-proposal-summaries-structure-moves/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-grant-proposal-summaries-structure-moves.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-grant-proposal-summaries-structure-moves/"
+   ],
+   "fingerprint": "d21da4573131958b",
+   "published_at": "2026-12-21T19:06:00Z",
+   "status": "fail",
+   "title": "Structure and Moves of English Grant Proposal Summaries for Competitive Research Funding"
+  },
+  "english-neighbourhood-meetings-interpretation-decisions": {
+   "central_url": "https://d-fly.pages.dev/articles/english-neighbourhood-meetings-interpretation-decisions/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-neighbourhood-meetings-interpretation-decisions.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-neighbourhood-meetings-interpretation-decisions/"
+   ],
+   "fingerprint": "8e7fc3d8907b0744",
+   "published_at": "2026-12-21T19:05:00Z",
+   "status": "fail",
+   "title": "Neighbourhood Meetings with Interpretation: Turn Taking, Summaries and Decisions in English"
+  },
+  "english-peer-review-comments-revision-uptake-student-writers": {
+   "central_url": "https://d-fly.pages.dev/articles/english-peer-review-comments-revision-uptake-student-writers/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-peer-review-comments-revision-uptake-student-writers.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-peer-review-comments-revision-uptake-student-writers/"
+   ],
+   "fingerprint": "0816276849eccd6a",
+   "published_at": "2026-12-21T19:05:00Z",
+   "status": "fail",
+   "title": "Peer Review Comments in English and Revision Uptake by Student Writers: From Noticing to Rewriting"
+  },
+  "english-skimming-scanning-timed-academic-reading-triage": {
+   "central_url": "https://d-fly.pages.dev/articles/english-skimming-scanning-timed-academic-reading-triage/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-skimming-scanning-timed-academic-reading-triage.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-skimming-scanning-timed-academic-reading-triage/"
+   ],
+   "fingerprint": "6e4ae2cfe8b9c7d5",
+   "published_at": "2026-12-21T19:05:00Z",
+   "status": "fail",
+   "title": "Skimming and Scanning under Time Pressure: Strategic Triage in Academic Reading in English"
+  },
+  "hand-heated-stirling-engine-toy-thermodynamics": {
+   "central_url": "https://d-fly.pages.dev/articles/hand-heated-stirling-engine-toy-thermodynamics/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/hand-heated-stirling-engine-toy-thermodynamics.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/hand-heated-stirling-engine-toy-thermodynamics/"
+   ],
+   "fingerprint": "5e19cc8ee0c9175c",
+   "published_at": "2026-12-21T19:06:09Z",
+   "status": "fail",
+   "title": "A hand-heated Stirling engine toy and the thermodynamics of a tiny temperature difference"
+  },
+  "hedging-language-authorial-stance-english-research-abstracts": {
+   "central_url": "https://d-fly.pages.dev/articles/hedging-language-authorial-stance-english-research-abstracts/",
+   "checked_at": "2026-12-21T19:48:54Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/hedging-language-authorial-stance-english-research-abstracts.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/hedging-language-authorial-stance-english-research-abstracts/"
+   ],
+   "fingerprint": "4ace62d07fcdea5b",
+   "published_at": "2026-12-21T19:05:00Z",
+   "status": "fail",
+   "title": "Hedging Language and Authorial Stance in English Research Abstracts: Calibrating Certainty Without Losing Claims"
   },
   "prime-numbers-and-the-mathematics-of-public-key-cryptography": {
    "central_url": "https://d-fly.pages.dev/articles/prime-numbers-and-the-mathematics-of-public-key-cryptography/",
