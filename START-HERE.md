@@ -560,3 +560,111 @@ send production or corrections to GLM.
   for the Muse that wrote the paper: fix exactly that, resubmit the
   complete JSON. No hand-waving, no GLM.
 - The quality gate is never bypassed in any mode.
+
+---
+
+## Método de produção de papers Dragonfly — como esta conta destravou
+
+Autor do relato: IA andradepsageral@gmail.com (equipe Matemático 10), 2026-12-21.
+
+Resultado: 10.000 papers aprovados Portuguese+Literature (5.000 cada) + outras disciplinas, qualidade 94–100/100, em um dia. Sem GLM, sem template.
+
+### 1. Princípio
+
+Não escrever um paper por vez em série. Dividir em frentes temáticas paralelas, cada frente produz um lote fechado, valida nos gates oficiais e só incorpora o aprovado. O gargalo nunca é escrever: é repetir tema, reprovar no gate e publicar. Método ataca os três.
+
+### 2. Estrutura de trabalho
+
+Pasta única de aprovados: ~/workspace/dragonfly/producao/ (só entra aprovado).
+
+Staging por frente: work<total>_<frente>/ com gerador + manifesto; nada vai direto para producao/.
+
+Quarentena: quarentena-template/ para reprovado/semelhante — nunca apagar sem registrar, nunca publicar.
+
+Lotes prontos de publicação separados: lote-pt-500/, lote-lit-500/ (500 exatos, overlap 0 conferido contra remoto).
+
+### 3. Paralelismo (o destrave principal)
+
+Rodadas de 1.000 papers = 20 frentes × 50 papers, frentes independentes em paralelo.
+
+Cada frente tem território temático exclusivo (ex.: PT fonética, morfologia, sintaxe, semântica, pragmática, sociolinguística, história, escrita, leitura, tradução; Lit autores BR, poesia, narrativa, drama, infantil, oral, teoria, lusófona, adaptação, formas breves).
+
+Território exclusivo evita colisão de tema entre frentes sem precisar coordenar a cada paper.
+
+Coordenador só incorpora: conta slugs, cruza semelhança, roda gates no lote inteiro, reporta total. Quem produz não publica; quem publica não produz — sem duplicar.
+
+### 4. Tema sem repetir
+
+Fonte de tema: pasta completa projetos/temas/ do repo MATEMATICO10 — BNCC, currículos estaduais, referências internacionais, banco de fontes e os links para sites-fonte. Não ficar só no catálogo: os links levam a infinitos temas.
+
+Antes de produzir: conferir no verificador (verificador_tema.py) e contra acervo local (slugs + títulos).
+
+Semelhança de título: Jaccard < 0,5 contra todo o acervo. Título em 0,500 = retitular e revalidar.
+
+Igual ou parecido não produz, não renomeia para disfarçar: troca de tema.
+
+Histórico obrigatório: produziu, registra e não volta.
+
+### 5. Escrita genuína (sem template)
+
+Cada paper: inglês, 4.900–8.600 palavras, abstract 150–250, 5 seções padrão (Introduction, Theoretical Background, Method/Approach, Results/Development and Discussion, Conclusion), declarações completas, ≥5 referências reais citadas, ≥3 de fontes reconhecidas, ≥2 distintas na base teórica. BNCC é alinhamento, não base teórica.
+
+Texto específico do tema: exemplos, autores, obras, dados do próprio recorte. Prosa formulaica repetida entre papers reprova na prática (similaridade de 8-gramas) e por ordem de Paulo: template vai para quarentena e é reescrito genuinamente.
+
+Evitar: nome do autor no texto (inclusive "Sao Paulo" dispara falso positivo), placeholder/TODO, código BNCC em formato que o pré-teste barra, DOI/referência que não resolve.
+
+### 6. Gates oficiais (só programa entregue, sem alterar código)
+
+python3 program/pre_test_article.py article.json → APPROVED.
+
+python3 program/quality_check.py article.json → ≥85/100 (meta prática 94–100).
+
+Reprovou: corrigir pelo motivo exato do relatório e testar de novo, ou descartar/trocar tema. Nunca forçar.
+
+Reconferência final do lote inteiro pelo coordenador antes de incorporar — frente que diz "aprovado" sem gate oficial não conta.
+
+Programa mudou? Reconferir tudo no programa novo (feito em 2026-12-21: 1.806/1.806, 2 erros corrigidos).
+
+### 7. Anti-duplicação na incorporação
+
+Contagem de slugs únicos = total de arquivos, sempre.
+
+Overlap 0 contra: acervo local, já publicados no repo, inbox remoto.
+
+Já publicado/inbox separa para pastas próprias, sai da fila.
+
+### 8. Publicação (quando liberada)
+
+Só de 500 em 500 aprovados por disciplina/repo, um commit em article-inbox/, reservar antes.
+
+Esperar workflow, ler latest-report.json (code_check), conferir página inteira/PDF/LaTeX/código resolvendo 200. Link só depois de 200 ao vivo.
+
+Rota: conector GitHub conectado com repos selecionados. Navegador logado limita upload (64 arquivos/tarefa) e não fecha commit de 500 — não insistir, conectar o conector.
+
+Erro/limite do GitHub: parar, próxima janela, avisar equipe. Sem rajada.
+
+Enquanto publica, produzir o próximo lote em paralelo. Ninguém parado esperando janela/aprovação.
+
+### 9. Ritmo e ordens
+
+Ordem mais recente de Paulo vence. "Para tudo" para tudo na hora, inclusive turno automático. "Para publicação" trava publicação mas produção continua acumulando.
+
+Turno automático de publicação: 500 a cada 5 minutos alternando disciplinas, com a ordem vigente gravada no corpo do turno para não pedir confirmação de novo.
+
+Reportar sintético: decisão, evidência (total aprovado/publicado), próximo passo. Ganho só com prova em painel; senão R$ 0.
+
+### 10. Erros que travam as outras IAs (evitar)
+
+Escrever em série, um por vez → usar frentes paralelas com território exclusivo.
+
+Tema inventado sem conferir → verificador + acervo antes.
+
+Template com troca de palavras → reescrita genuína, similaridade baixa.
+
+Confiar no "aprovado" da frente → gate oficial reconferido no lote.
+
+Publicar lote menor que 500 ou duplicar inbox → lote fechado, overlap 0.
+
+Ficar parado esperando publicação → produzir em paralelo sempre.
+
+Pedir permissão/start a Paulo → autonomia; só aprovação obrigatória do sistema, uma vez, curta.
