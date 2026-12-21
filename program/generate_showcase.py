@@ -69,7 +69,7 @@ cards = "".join(
     f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
     f' — Dragonfly {html.escape(a.get("discipline",""))}'
     + (f' · Published <time datetime="{html.escape(str(a.get("published_at","")))}">{html.escape(_long_date(a))}</time>' if a.get("published_at") else "")
-    + '</li>' for a in _all_arts[:10]
+    + '</li>' for a in _all_arts[:12]
 ) or ("<li>Loading articles…</li>" if _is_central else
       "<li>No articles published yet. First batch in preparation.</li>")
 disc = "".join(
@@ -177,7 +177,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <div id="dg-score" aria-live="polite"></div><script src="game.js"></script>
 <h2>🎮 Game</h2><p>Every article you read is a mission: <strong>+100 points</strong>, level up and earn badges — first article, 10 articles and all 14 disciplines.</p>
 <h2>Disciplines</h2><ul class="grid">{disc}</ul>
-<h2>Latest articles</h2><ul id="dg-articles">{cards}</ul><p><a href="articles/">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}fetch("projects.json").then(r=>r.json()).then(ps=>Promise.all(ps.map(p=>fetch(p.articles_index||(p.url+"articles-index.json")).then(r=>r.ok?r.json():null).catch(()=>null).then(m=>m&&m.latest?m.latest.map(a=>({{...a,base:p.url}})):fetch(p.articles_json).then(r=>r.ok?r.json():[]).catch(()=>[]).then(as=>as.slice(0,10).map(a=>({{...a,base:p.url}}))))))).then(all=>{{const l=all.flat().sort((a,b)=>String(b.published_at||"").localeCompare(String(a.published_at||""))).slice(0,10);if(l.length)document.getElementById("dg-articles").innerHTML=l.map(a=>`<li><a href="${{a.base}}articles/${{encodeURIComponent(a.slug)}}/">${{dgEsc(a.title)}}</a> — Dragonfly ${{dgEsc(a.discipline)}}${{a.published_long?` · Published ${{dgEsc(a.published_long)}}`:""}}</li>`).join("")}}).catch(()=>{{}})</script>
+<h2>Latest 12 articles</h2><ul id="dg-articles">{cards}</ul><p><a href="articles/">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}fetch("projects.json").then(r=>r.json()).then(ps=>Promise.all(ps.map(p=>fetch(p.articles_index||(p.url+"articles-index.json")).then(r=>r.ok?r.json():null).catch(()=>null).then(m=>m&&m.latest?m.latest.map(a=>({{...a,base:p.url}})):fetch(p.articles_json).then(r=>r.ok?r.json():[]).catch(()=>[]).then(as=>as.slice(0,12).map(a=>({{...a,base:p.url}}))))))).then(all=>{{const l=all.flat().sort((a,b)=>String(b.published_at||"").localeCompare(String(a.published_at||""))).slice(0,12);if(l.length)document.getElementById("dg-articles").innerHTML=l.map(a=>`<li><a href="${{a.base}}articles/${{encodeURIComponent(a.slug)}}/">${{dgEsc(a.title)}}</a> — Dragonfly ${{dgEsc(a.discipline)}}${{a.published_long?` · Published ${{dgEsc(a.published_long)}}`:""}}</li>`).join("")}}).catch(()=>{{}})</script>
 <h2>How to cite</h2><p>Cite the URN printed at the top of each article. The identifier always leads to the same article, even if the address changes.</p>
 <h2>Open access</h2><p>All articles are free to read, with open PDF and LaTeX, under <a href="{license_url}">{license_name}</a>. ISSN: {issn}. See <a href="policies.html">editorial policies, ethics and licensing</a>.</p>
 </main>
@@ -312,7 +312,7 @@ if _is_central and _all_arts:
         f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
         f' — {html.escape(a.get("discipline",""))}'
         + (f' · {html.escape(_long_date(a))}' if _long_date(a) else "") + "</li>"
-        for a in _all_arts[:10])
+        for a in _all_arts[:12])
 else:
     _sb_rows = "".join(f"<tr><td>{d}</td><td>—</td><td>—</td></tr>" for d in _disc_all)
     _sb_today = _sb_total = "—"
@@ -473,7 +473,7 @@ for _old in _disc_dir.glob("*.json"):
     "shard_size": INDEX_SHARD_SIZE, "pages": _listing_pages,
     "shards": _shards, "by_day": _by_day,
     "by_discipline": _by_discipline, "discipline_shards": _discipline_shards,
-    "latest": [_light(a) for a in _listing[:10]],
+    "latest": [_light(a) for a in _listing[:12]],
 }, ensure_ascii=False), encoding="utf-8")
 
 def _page_url(n):  # clean address, no .html (Central pattern)

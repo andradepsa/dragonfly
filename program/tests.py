@@ -259,9 +259,9 @@ def _listing_formula(root,total,page_size=100):
             and all(sum(len(json.loads((root/x).read_text())) for x in _ds[d])==_bd[d]
                     and all(a.get("discipline")==d for x in _ds[d] for a in json.loads((root/x).read_text()))
                     for d in _bd)
-            and len(m["latest"])<=10)
-check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards=by_discipline, latest10+link, sitemap index, central only: home discipline links land filtered on the one central page, Filter button (no All option) + search all + pagination 10/page",
-      'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('<nav aria-label="Site">')[1].split('</nav>')[0] and "Latest articles" in idx
+            and len(m["latest"])<=12)
+check("all-articles listing (Central layered index): central+14 formula total=listing=manifest=shards=by_discipline, latest12+link, sitemap index, central only: home discipline links land filtered on the one central page, Filter button (no All option) + search all + pagination 10/page",
+      'href="articles/">All articles' in idx and '>All articles</a>' not in idx.split('<nav aria-label="Site">')[1].split('</nav>')[0] and "Latest 12 articles" in idx and idx.count('· Published <time')==12
       and _listing_formula(R,12,10) and "<sitemapindex" in (R/"sitemap.xml").read_text()
       and all(x in (R/"articles/index.html").read_text() for x in ["Filter by discipline",'id="disc"','id="filter"',"Choose a discipline","Search all articles",'id="q"',"Page 1 of 2 (10 per page)",'href="page/2/"',"URLSearchParams","by_discipline","discipline_shards",'id="list-title"','id="list"','id="pages"']) and "All disciplines" not in (R/"articles/index.html").read_text() and (R/"articles/page/2/index.html").exists() and "Filter by discipline" in (R/"articles/page/2/index.html").read_text()
       and all(f'<option value="{x["discipline"]}">Dragonfly {x["discipline"]} (' in (R/"articles/index.html").read_text() for x in ps)

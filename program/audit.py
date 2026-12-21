@@ -97,7 +97,7 @@ def _listing_ok(root,total,page_size=100):
         links+=len(re.findall(r'<li><a href="[^"]*articles/[^"/]+/">',f.read_text(encoding="utf-8")))
     _bd=m.get("by_discipline",{}); _ds=m.get("discipline_shards",{})
     return (m.get("total")==total and links==total and m.get("page_size")==page_size
-            and m.get("shard_size")==1000 and len(m.get("latest",[]))<=10
+            and m.get("shard_size")==1000 and len(m.get("latest",[]))<=12
             and sum(len(json.loads((root/x).read_text(encoding="utf-8"))) for x in m.get("shards",[]))==total
             and sum(_bd.values())==total and set(_ds)==set(_bd)
             and all(sum(len(json.loads((root/x).read_text(encoding="utf-8"))) for x in _ds[d])==_bd[d]

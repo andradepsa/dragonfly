@@ -68,8 +68,8 @@ explain the project.**
   disciplines). All articles: https://d-fly.pages.dev/articles/ and, per
   discipline, https://andradepsa.github.io/dragonfly-<discipline>/articles/
   (Central de Estudos layered index: light entry with counts, static
-  paginated listing, search over lightweight index shards; home/scoreboard
-  show only the latest 10 and link to the full listing). Central only:
+  paginated listing, search over lightweight index shards; home
+  shows the latest 12 articles (scoreboard: latest 10) and links to the full listing). Central only:
   the all-disciplines listing is 10/page with pagination, a
   Filter-by-discipline button and search over all papers, all on that ONE
   central page (minimum maintenance: no per-discipline page to maintain).
@@ -144,7 +144,7 @@ game layer: +100 points per article read, levels, badges — `game.js`).
   sites at `https://andradepsa.github.io/<name>/`.
 - The central site calls all 14 through `projects.json` (article lists are
   fetched from each discipline's lightweight `articles-index.json` manifest:
-  total, by-day counts, latest 10 and index shards of 1,000 — never the
+  total, by-day counts, latest 12 and index shards of 1,000 — never the
   whole catalogue, so it stays light at 10,000 or 1,000,000 articles).
 - **Expansion is infinite:** when a discipline approaches 1 GB, set
   `"projects_per_discipline": 2` (all) or `{"Mathematics": 3}` (one) in
@@ -177,7 +177,7 @@ articles.json / articles/   published articles; articles/ is also the
                             100/page + search; articles/page/<n>/, clean
                             address, newest first)
 articles-index.json         lightweight manifest (total, by-day,
-                            by-discipline, latest 10)
+                            by-discipline, latest 12)
 articles-index/<nnnn>.json  index shards of 1,000 (no abstracts; search)
 articles-index/by-discipline/<discipline>-<nnnn>.json
                             per-discipline shards of 1,000 (filtered view
