@@ -28,7 +28,7 @@ jobs:
           git config user.name 'dragonfly-central-codes'
           git config user.email 'central-codes@users.noreply.github.com'
           git add resolver-map.json resolve-map.json
-          git commit -m 'central-codes: register all Central activity codes [skip ci]'
+          git commit -m 'central-codes: register all Central activity codes'
           for i in 1 2 3; do
             git pull --rebase origin main && git push && exit 0
             sleep 5
