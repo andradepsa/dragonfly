@@ -85,7 +85,7 @@ def compile_pdf(d):
         runs=[cmd,cmd]  # second pass: citations, bookmarks, page numbers
     log=""
     for cmd in runs:
-        r=subprocess.run(cmd,capture_output=True,text=True,timeout=600)
+        r=subprocess.run(cmd,capture_output=True,text=True,timeout=600,check=False)
         log=(r.stdout or "")+(r.stderr or "")
         if r.returncode!=0:
             tail="\n".join(log.splitlines()[-40:])

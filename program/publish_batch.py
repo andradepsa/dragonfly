@@ -140,7 +140,7 @@ def main():
         for f in approved_files: f.unlink(missing_ok=True)
         # Total automation: one approved JSON updates the whole site by
         # itself (home, articles list, sitemap, feed, OAI, statistics page).
-        _show=subprocess.run([sys.executable,str(PATTERN/"program/generate_showcase.py")],cwd=R,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
+        _show=subprocess.run([sys.executable,str(PATTERN/"program/generate_showcase.py")],cwd=R,capture_output=True,text=True,check=False,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
         _show_err="" if _show.returncode==0 else (_show.stderr or _show.stdout or "showcase failed")[-500:]
     else: _show_err=""
     report={"approved":approved,"rejected":rejected,"deferred":deferred,"test":test,"max_per_batch":MAX_PER_BATCH,"batch_inbox_bytes":total_bytes,"github_safety":"one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository","showcase_error":_show_err}
