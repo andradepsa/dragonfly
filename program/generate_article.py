@@ -12,7 +12,7 @@ only the ORCID identifies the author in the paper.
 """
 import html,pathlib,json,os,re,shutil,subprocess,urllib.parse
 from verify_publication import ref_text
-from common import R,CFG,published_iso,published_long,published_citation_date
+from common import R,CFG,published_iso,published_long,published_citation_date,slugify
 def esc(s): return html.escape(str(s))
 def article_base(a):
     """Canonical base of the discipline site that actually hosts the article.
@@ -356,7 +356,7 @@ footer{border-top:1px solid var(--border);margin-top:44px}
 """
 
 def _sec_id(title, i):
-    s = re.sub(r"[^a-z0-9]+", "-", str(title).lower()).strip("-")
+    s = slugify(title)
     return f"sec-{i}-{s}" if s else f"sec-{i}"
 
 def _para_html(text, link_cites_after=0):
@@ -369,7 +369,7 @@ def _para_html(text, link_cites_after=0):
         start = str(text).find(para.strip()[:40], offset) if para.strip() else offset
         if start < 0: start = offset
         t = esc(raw)
-        def repl(m):
+        def repl(m, start=start):
             if start + m.start() < link_cites_after:
                 return m.group(0)
             links = ",".join(
@@ -451,7 +451,11 @@ def generate(a, ids, base=R):
                        "url": "https://d-fly.pages.dev/"},
          "isPartOf": {"@type": "Periodical", "name": journal, "url": abase + "/"},
          "license": license_url, "isAccessibleForFree": True,
+         "genre": atype or a.get("article_type",""),
+         "about": [{"@type": "Thing", "name": k} for k in a["keywords"]],
+         "citation": [{"@type": "CreativeWork", "name": ref_text(r)} for r in a["references"]],
          "image": "https://d-fly.pages.dev/og-image.png",
+         "thumbnailUrl": "https://d-fly.pages.dev/og-image.png",
          "datePublished": published_iso(a), "dateModified": published_iso(a),
          "identifier": [{"@type": "PropertyValue", "propertyID": "URN",
                          "value": ids["urn"]}],
@@ -489,6 +493,7 @@ def generate(a, ids, base=R):
 <link rel="alternate" type="application/x-tex" title="LaTeX source" href="{tex_url}">
 <link rel="alternate" type="application/atom+xml" title="{esc(journal)} articles" href="{abase}/feed.xml">
 <link rel="sitemap" type="application/xml" href="{abase}/sitemap.xml">
+<link rel="license" href="{license_url}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23f5a623'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://d-fly.pages.dev" crossorigin>
 <link rel="dns-prefetch" href="https://d-fly.pages.dev">
@@ -507,10 +512,13 @@ def generate(a, ids, base=R):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dragonfly — scientific articles">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:secure_url" content="https://d-fly.pages.dev/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://d-fly.pages.dev/og-image.png">
 <meta name="twitter:title" content="{esc(a['title'])}">
 <meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image:alt" content="Dragonfly — scientific articles">
 <meta name="DC.title" content="{esc(a['title'])}">
 <meta name="DC.creator" content="{esc(a['author'])}">
 <meta name="DC.subject" content="{esc(', '.join(a['keywords']))}">
@@ -521,6 +529,7 @@ def generate(a, ids, base=R):
 <meta name="DC.identifier" content="{esc(ids['urn'])}">
 <meta name="DC.rights" content="CC BY 4.0">
 <meta name="DC.date" content="{published_iso(a)}">
+<meta name="DC.relation" content="{canonical}">
 <meta name="citation_journal_title" content="{esc(journal)}">
 <meta name="citation_language" content="en">
 <meta name="citation_title" content="{esc(a['title'])}">
@@ -542,7 +551,7 @@ def generate(a, ids, base=R):
 <header class="topbar"><div class="topbar-in">
 <a class="brand" href="../../" aria-label="Dragonfly home"><span class="fly" aria-hidden="true">🪰</span> Dragonfly</a>
 <span class="crumbs"><a href="../../">Dragonfly {esc(a['discipline'])}</a> › Article</span>
-<nav aria-label="Site"><a href="../../">All articles</a><a href="../../stats.html">Statistics</a><a href="../../scoreboard.html">Scoreboard</a><a href="../../policies.html">Policies</a></nav>
+<nav aria-label="Site"><a href="../../articles/">All articles</a><a href="../../stats.html">Statistics</a><a href="../../scoreboard.html">Scoreboard</a><a href="../../policies.html">Policies</a></nav>
 </div></header>
 <div class="wrap">
 <div class="hero">
@@ -596,7 +605,7 @@ def generate(a, ids, base=R):
 </div>
 <footer><div class="foot-in">
 <span>Dragonfly {esc(a['discipline'])} — scientific publishing by Paulo Sérgio de Andrade · ORCID <a href="{CFG['author_orcid_url']}">{CFG['author_orcid']}</a> · CC BY 4.0</span>
-<nav aria-label="Footer"><a href="../../">All articles</a><a href="../../stats.html">Statistics</a><a href="../../policies.html">Policies</a><a href="https://www.matematico10.com.br/">matematico10.com.br</a></nav>
+<nav aria-label="Footer"><a href="../../articles/">All articles</a><a href="../../stats.html">Statistics</a><a href="../../policies.html">Policies</a><a href="https://www.matematico10.com.br/">matematico10.com.br</a></nav>
 </div></footer>
 <script defer src="../../game.js"></script><script defer src="../../stats.js"></script>
 <script>

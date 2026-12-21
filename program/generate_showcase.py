@@ -8,14 +8,46 @@ Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
 English only.
 """
 import json, html, datetime, re, math, shutil, urllib.parse
-from common import R, CFG, PATTERN
+from common import R, CFG, PATTERN, slugify as _disc_slug
 
 # SINGLE PATTERN: shared assets live only in the central pattern; every
 # showcase generation refreshes the output copies in the data root.
-for _asset in ("game.js","stats.js","reader-map.js","og-image.png","organograma.html","article-inbox/README.md","article-inbox/schedule.md"):
+for _asset in ("game.js","stats.js","reader-map.js","organograma.html","article-inbox/README.md","article-inbox/schedule.md"):
     _src = PATTERN / _asset
     if _src.exists() and (R / _asset).resolve() != _src.resolve():
         (R / _asset).parent.mkdir(parents=True, exist_ok=True); shutil.copy(_src, R / _asset)
+# organograma.html is a shared asset with no SEO head: inject it here, per
+# site base, so every copy is born indexable (canonical/OG/Twitter/DC/JSON-LD).
+_org = R / "organograma.html"
+if _org.exists():
+    _t = _org.read_text(encoding="utf-8")
+    if 'rel="canonical"' not in _t:
+        _b = CFG["site_base"].rstrip("/") + "/"; _u = _b + "organograma.html"
+        _d = "How Dragonfly works: single central pattern, 14 discipline projects, automatic publishing line and quality gates."
+        _ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage",
+            "name": "Dragonfly — Organization Chart", "url": _u, "description": _d,
+            "inLanguage": "en", "isPartOf": {"@type": "Periodical", "name": "Dragonfly",
+            "url": "https://d-fly.pages.dev/"}}, ensure_ascii=False)
+        _seo = (f'<meta name="description" content="{_d}">'
+            f'<link rel="canonical" href="{_u}">'
+            '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
+            f'<link rel="alternate" hreflang="en" href="{_u}"><link rel="alternate" hreflang="x-default" href="{_u}">'
+            '<meta name="DC.title" content="Dragonfly — Organization Chart">'
+            f'<meta name="DC.description" content="{_d}"><meta name="DC.language" content="en">'
+            f'<meta name="DC.identifier" content="{_u}">'
+            '<meta property="og:type" content="website"><meta property="og:site_name" content="Dragonfly">'
+            '<meta property="og:title" content="Dragonfly — Organization Chart">'
+            f'<meta property="og:description" content="{_d}"><meta property="og:url" content="{_u}">'
+            '<meta property="og:locale" content="en_US">'
+            '<meta property="og:image" content="https://d-fly.pages.dev/og-image.png">'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            '<meta property="og:image:alt" content="Dragonfly — scientific articles">'
+            '<meta name="twitter:card" content="summary_large_image">'
+            '<meta name="twitter:title" content="Dragonfly — Organization Chart">'
+            f'<meta name="twitter:description" content="{_d}">'
+            '<meta name="twitter:image" content="https://d-fly.pages.dev/og-image.png">'
+            f'<script type="application/ld+json">{_ld}</script>')
+        _org.write_text(_t.replace("</title>", "</title>" + _seo, 1), encoding="utf-8")
 arts = []
 if (R / "articles.json").exists():
     arts = json.loads((R / "articles.json").read_text(encoding="utf-8"))
@@ -96,32 +128,44 @@ ld = {
 if not issn.startswith("PENDING"):
     ld["issn"] = issn
 
-head_extra = f"""<meta name="robots" content="index,follow">
+OG_IMAGE = "https://d-fly.pages.dev/og-image.png"
+def head_extra_for(url, title, page_desc):
+    return f"""<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta name="author" content="{orcid_url}">
 <link rel="license" href="{license_url}">
 <link rel="alternate" type="application/atom+xml" title="{name} articles" href="feed.xml">
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
-<meta name="DC.title" content="{name} — Science Communication and Scientific Articles">
+<meta name="DC.title" content="{title}">
 <meta name="DC.creator" content="{orcid_url}">
 <meta name="DC.subject" content="science communication; scientific articles; open access">
-<meta name="DC.description" content="{desc}">
+<meta name="DC.description" content="{page_desc}">
 <meta name="DC.publisher" content="{orcid_url}">
 <meta name="DC.type" content="Periodical">
 <meta name="DC.format" content="text/html">
-<meta name="DC.identifier" content="{base}">
+<meta name="DC.identifier" content="{url}">
 <meta name="DC.language" content="en">
 <meta name="DC.rights" content="{license_name} {license_url}">
 <meta name="citation_journal_title" content="{name}">
 <meta name="citation_language" content="en">{'' if issn.startswith('PENDING') else chr(10)+f'<meta name="citation_issn" content="{issn}">'}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{name}">
-<meta property="og:title" content="{name} — Science Communication and Scientific Articles">
-<meta property="og:description" content="{desc}">
-<meta property="og:url" content="{base}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{page_desc}">
+<meta property="og:url" content="{url}">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="{name}">
-<meta name="twitter:description" content="{desc}">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dragonfly — scientific articles">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:secure_url" content="{OG_IMAGE}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{page_desc}">
+<meta name="twitter:image" content="{OG_IMAGE}">
+<meta name="twitter:image:alt" content="Dragonfly — scientific articles">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
 
 CSS = (":root{--bg:#0b0e17;--card:#121827;--text:#eaeef5;--muted:#a8b6cc;--gold:#f5a623;"
@@ -156,7 +200,7 @@ if _src_file.exists():
         'as theoretical base). Every article needs at least 3 references from these '
         'sources, at least 2 distinct ones, with the Theoretical Background citing '
         'at least 2 distinct ones — the pre-test enforces it. Full registry: '
-        f'<a href="theoretical-base-sources.json">theoretical-base-sources.json</a> '
+        f'<a href="{"theoretical-base-sources.json" if _is_central else "https://d-fly.pages.dev/theoretical-base-sources.json"}">theoretical-base-sources.json</a> '
         f'({len(_reg["sources"])} sources).</p>'
         f'<p><strong>General sources (all disciplines):</strong> '
         f'{html.escape(", ".join(_general))}.</p>'
@@ -176,7 +220,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{base}">
 <meta name="theme-color" content="#0b0e17">
-{head_extra}
+{head_extra_for(base, name + " — Science Communication and Scientific Articles", desc)}
 <style>{CSS}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name}</h1><p><strong>A science communication website</strong> with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID <a href="{orcid_url}">{orcid}</a>). Every article carries one persistent identifier — <strong>URN</strong> — with open PDF and LaTeX files.</p></header>
 {nav}<main id="main">
@@ -195,7 +239,7 @@ policies = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 <meta name="description" content="{name} editorial policy, peer review, publication ethics, licensing, archiving, corrections and accessibility.">
 <link rel="canonical" href="{base}policies.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra}
+{head_extra_for(base + "policies.html", name + " — Editorial Policies, Ethics and Licensing", name + " editorial policy, peer review, publication ethics, licensing, archiving, corrections and accessibility.")}
 <style>{CSS}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Policies</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
 {nav}<main id="main">
@@ -220,7 +264,7 @@ sources_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 <meta name="description" content="Recognized scientific sources available as the theoretical base of every {name} article, general and by discipline.">
 <link rel="canonical" href="{base}sources.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra}
+{head_extra_for(base + "sources.html", name + " — Theoretical Base Sources", "Recognized scientific sources available as the theoretical base of every " + name + " article, general and by discipline.")}
 <style>{CSS}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Theoretical Base Sources</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
 {nav}<main id="main">
@@ -237,7 +281,7 @@ stats_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><met
 <meta name="description" content="Views, unique readers, PDF and LaTeX downloads and every other statistic for every {name} paper.">
 <link rel="canonical" href="{base}stats.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra}
+{head_extra_for(base + "stats.html", name + " — Paper Statistics", "Views, unique readers, PDF and LaTeX downloads and every other statistic for every " + name + " paper.")}
 <style>{CSS}table{{border-collapse:collapse;width:100%;font-size:.92em}}th,td{{border:1px solid var(--border);padding:6px 8px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi);cursor:pointer}}.cards{{display:flex;flex-wrap:wrap;gap:12px}}.card{{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px;min-width:140px}}.card b{{font-size:1.5em;color:var(--gold);display:block}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}.bar{{background:var(--gold);height:14px;border-radius:4px;min-width:2px}}.mapwrap{{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px}}.mapwrap svg{{width:100%;height:auto;display:block}}.land{{fill:#1d2a44;stroke:#35507c;stroke-width:1}}.grat{{stroke:rgba(255,255,255,.07);stroke-width:1}}.pin{{cursor:pointer}}.pin circle{{fill:var(--gold);fill-opacity:.75;stroke:var(--gold-hi);stroke-width:1.5}}.pin:hover circle,.pin:focus circle{{fill-opacity:1;stroke-width:3}}.maplist{{columns:2;padding-left:20px}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Paper Statistics</h1><p>Views, unique readers, downloads and everything measurable, per paper, updated automatically.</p></header>
 {nav}<main id="main">
@@ -345,7 +389,7 @@ scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"
 <meta name="description" content="Articles published today and in total, by discipline, with the 10 latest articles.">
 <link rel="canonical" href="{base}scoreboard.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra}
+{head_extra_for(base + "scoreboard.html", name + " — Scoreboard", "Articles published today and in total, by discipline, with the 10 latest articles.")}
 <style>{CSS}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid var(--border);padding:8px 10px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{font-weight:700;color:var(--gold)}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 14px;cursor:pointer}}button:hover{{border-color:var(--gold)}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🏆 {name} — Scoreboard</h1><p>Articles published today (UTC) and in total, by discipline. Updates automatically.</p></header>
 {nav}<main id="main">
@@ -404,10 +448,20 @@ load(); setInterval(load,60000);
 # over from zero. Rendered from START-HERE.md (single source, central folder).
 def _md_inline(t):
     t = html.escape(t)
-    t = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2">\1</a>', t)
-    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    # Protect markdown links and code spans first: the bare-URL autolinker
+    # below must never rewrite a URL already inside href="..." or <code>
+    # (that produced nested, broken <a href="<a href=..."> links).
+    _stash = []
+    def _keep(m, render):
+        _stash.append(render(m))
+        return f"\x00{len(_stash) - 1}\x00"
+    t = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)",
+               lambda m: _keep(m, lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>'), t)
+    t = re.sub(r"`([^`]+)`",
+               lambda m: _keep(m, lambda m: f"<code>{m.group(1)}</code>"), t)
     t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
-    t = re.sub(r"(?<![\w/=])(https://[^\s<)]+)", r'<a href="\1">\1</a>', t)
+    t = re.sub(r"(?<![\w/=\"\x00])(https://[^\s<)]+)", r'<a href="\1">\1</a>', t)
+    t = re.sub(r"\x00(\d+)\x00", lambda m: _stash[int(m.group(1))], t)
     return t
 def _md_to_html(md):
     out, in_list, in_code, para = [], False, False, []
@@ -423,7 +477,7 @@ def _md_to_html(md):
         if m:
             flush()
             if in_list: out.append("</ul>"); in_list = False
-            lvl = len(m.group(1)); out.append(f"<h{lvl}>{_md_inline(m.group(2))}</h{lvl}>"); continue
+            lvl = min(len(m.group(1))+1,4); out.append(f"<h{lvl}>{_md_inline(m.group(2))}</h{lvl}>"); continue
         if line.strip() == "---":
             flush()
             if in_list: out.append("</ul>"); in_list = False
@@ -436,6 +490,11 @@ def _md_to_html(md):
         if not line.strip():
             flush()
             if in_list: out.append("</ul>"); in_list = False
+            continue
+        if in_list and line[:1].isspace() and out and out[-1].startswith("<li>"):
+            # Continuation of the previous list item (wrapped markdown line):
+            # keep it inside the <li>, never a <p> directly inside <ul>.
+            out[-1] = out[-1][:-5] + " " + _md_inline(line.strip()) + "</li>"
             continue
         para.append(line.strip())
     flush()
@@ -450,8 +509,9 @@ if _sh.exists():
 <meta name="description" content="Complete Dragonfly handover: any AI given only this URL can take over the whole project from zero.">
 <link rel="canonical" href="{base}start-here.html">
 <meta name="theme-color" content="#0b0e17">
+{head_extra_for(base + "start-here.html", "Start Here — " + name + ": complete handover for any AI", "Complete Dragonfly handover: any AI given only this URL can take over the whole project from zero.")}
 <style>{CSS}code{{background:var(--card);padding:1px 5px;border-radius:5px}}pre{{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;overflow-x:auto}}pre code{{background:none;padding:0}}hr{{border-color:var(--border)}}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Start Here</h1><p>Complete handover for any AI taking over from zero. Source: <a href="START-HERE.md">START-HERE.md</a></p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Start Here</h1><p>Complete handover for any AI taking over from zero. Source: <a href="{"START-HERE.md" if _is_central else "https://d-fly.pages.dev/START-HERE.md"}">START-HERE.md</a></p></header>
 {nav}<main id="main">
 {_body}
 </main>{footer}</body></html>""", encoding="utf-8")
@@ -473,8 +533,6 @@ for _i in range(0, max(1, _listing_total), INDEX_SHARD_SIZE):
     _shards.append(f"articles-index/{_fn}")
 for _old in _idx_dir.glob("*.json"):
     if f"articles-index/{_old.name}" not in _shards: _old.unlink()
-def _disc_slug(d):
-    return re.sub(r"[^a-z0-9]+", "-", str(d).lower()).strip("-")
 _disc_names = [p["discipline"] for p in CFG["projects"]] if _is_central else list(CFG["disciplines"])
 _by_discipline = {d: sum(1 for a in _listing if a.get("discipline") == d) for d in _disc_names}
 _disc_dir = _idx_dir / "by-discipline"; _disc_dir.mkdir(exist_ok=True)
@@ -632,11 +690,24 @@ for _n in range(1, _listing_pages + 1):
 <meta name="description" content="Every published article in {name}: {_listing_total} article(s), newest first, page {_n} of {_listing_pages}.">
 <link rel="canonical" href="{_page_url(_n)}">
 <meta name="theme-color" content="#0b0e17">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="alternate" hreflang="en" href="{_page_url(_n)}">
+<link rel="alternate" hreflang="x-default" href="{_page_url(_n)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{name}">
 <meta property="og:title" content="{_listing_title} — {name}">
 <meta property="og:description" content="Every published article: {_listing_total} article(s), newest first.">
 <meta property="og:url" content="{_page_url(_n)}">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dragonfly — scientific articles">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{_listing_title} — {name}">
+<meta name="twitter:description" content="Every published article: {_listing_total} article(s), newest first.">
+<meta name="twitter:image" content="{OG_IMAGE}">
+<meta name="twitter:image:alt" content="Dragonfly — scientific articles">
 {_rel}
 <script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False)}</script>
 <style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}</style></head>
@@ -661,8 +732,8 @@ if _page_root.exists():
     f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
 urls = [base, base + "articles/", base + "scoreboard.html", base + "start-here.html", base + "sources.html", base + "stats.html", base + "policies.html", base + "organograma.html"]
 urls += [_page_url(n) for n in range(2, _listing_pages + 1)]
-_art_urls = [(base + "articles/" + a.get("slug", "") + "/", str(a.get("published_at", "")))
-             for a in arts]
+_art_urls = [((a.get("_base") or base) + "articles/" + a.get("slug", "") + "/", str(a.get("published_at", "")))
+             for a in _listing]
 _SITEMAP_MAX = 40000
 _sm_files = []
 def _write_sitemap(fn, pairs):
@@ -684,7 +755,11 @@ for _old in R.glob("sitemap-articles-*.xml"):
     '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"<sitemap><loc>{base}{f}</loc></sitemap>\n" for f in _sm_files)
     + "</sitemapindex>\n", encoding="utf-8")
-_arts_desc = sorted(arts, key=lambda a: str(a.get("published_at","")), reverse=True)
+_arts_desc = sorted(_listing, key=lambda a: str(a.get("published_at","")), reverse=True)
+# Deterministic timestamps (audit 2026-12-20): feed/OAI "updated" = latest
+# paper, not wall-clock now, so regenerating an unchanged site produces
+# byte-identical files (no churn commits, slim at any scale).
+_latest_stamp = str(_arts_desc[0].get("published_at","")) if _arts_desc and _arts_desc[0].get("published_at") else "2026-12-20T00:00:00Z"
 records = "".join(
     "<record><header><identifier>oai:dragonfly:" + html.escape(a.get("slug", "")) +
     "</identifier>" + (f"<datestamp>{html.escape(str(a.get('published_at',''))[:10])}</datestamp>" if a.get("published_at") else "") +
@@ -696,14 +771,14 @@ records = "".join(
     + "".join(f"<dc:subject>{html.escape(str(k))}</dc:subject>" for k in a.get("keywords",[]) or [])
     + (f"<dc:description>{html.escape(str(a.get('abstract','')))}</dc:description>" if a.get("abstract") else "")
     + f"<dc:publisher>{html.escape(name)}</dc:publisher><dc:language>en</dc:language>"
-    f"<dc:type>Text</dc:type><dc:identifier>{base}articles/{a.get('slug','')}/</dc:identifier>" +
+    f"<dc:type>Text</dc:type><dc:identifier>{a.get('_base') or base}articles/{a.get('slug','')}/</dc:identifier>" +
     (f"<dc:date>{html.escape(str(a.get('published_at','')))}</dc:date>" if a.get("published_at") else "") +
     f"<dc:rights>{license_name}</dc:rights></oai_dc:dc></metadata></record>"
     for a in _arts_desc[:1000])
 (R / "oai.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/">'
-    f"<responseDate>{datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}</responseDate>"
+    f"<responseDate>{_latest_stamp}</responseDate>"
     f'<request verb="Identify">{base}oai.xml</request>'
     f"<Identify><repositoryName>{name}</repositoryName><baseURL>{base}oai.xml</baseURL>"
     "<protocolVersion>2.0</protocolVersion>"
@@ -712,9 +787,9 @@ records = "".join(
     f"<ListRecords>{records}</ListRecords></OAI-PMH>\n", encoding="utf-8")
 entries = "".join(
     f"<entry><title>{html.escape(a.get('title',''))}</title>"
-    f'<link href="{base}articles/{a.get("slug","")}/"/>'
-    f'<link rel="alternate" type="application/pdf" href="{base}articles/{a.get("slug","")}/article.pdf"/>'
-    f"<id>{base}articles/{a.get('slug','')}/</id>"
+    f'<link href="{a.get("_base") or base}articles/{a.get("slug","")}/"/>'
+    f'<link rel="alternate" type="application/pdf" href="{a.get("_base") or base}articles/{a.get("slug","")}/article.pdf"/>'
+    f"<id>{a.get('_base') or base}articles/{a.get('slug','')}/</id>"
     + (f"<author><name>{html.escape(str(a.get('author','')))}</name></author>" if a.get("author") else "")
     + "".join(f'<category term="{html.escape(str(k))}"/>' for k in a.get("keywords",[]) or [])
     + (f"<summary>{html.escape(str(a.get('abstract','')))}</summary>" if a.get("abstract") else "")
@@ -723,6 +798,6 @@ entries = "".join(
 (R / "feed.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
     f"<title>{name}</title><link href=\"{base}\"/><id>{base}</id>"
-    f"<updated>{datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}</updated>"
+    f"<updated>{_latest_stamp}</updated>"
     f"<rights>{license_name}</rights>{entries}</feed>\n", encoding="utf-8")
 print("index.html", len(page), f"all-articles listing {_listing_total} in {_listing_pages} page(s), index shards {len(_shards)}, scoreboard/sources/policies/robots/sitemap-index/oai/feed ok")

@@ -7,11 +7,12 @@ The central Dragonfly site calls every project through projects.json.
 All names and articles in English: Dragonfly Mathematics, Dragonfly Portuguese,
 Dragonfly Geography, Dragonfly Biology, and so on.
 Usage: python3 program/generate_projects.py"""
-import json,shutil,pathlib,re,subprocess,sys
+import json,shutil,pathlib,subprocess,sys
+sys.path.insert(0,str(pathlib.Path(__file__).parent))
+from common import slugify as slug
 R=pathlib.Path(__file__).resolve().parent.parent
 CFG=json.loads((R/"config.json").read_text(encoding="utf-8"))
 CODES={"Mathematics":"mat","Portuguese":"por","English":"eng","Chemistry":"che","Physics":"phy","History":"his","Geography":"geo","Biology":"bio","Philosophy":"phi","Sociology":"soc","Literature":"lit","General Knowledge":"gen","Computer Science":"com","Game":"gam"}
-def slug(s): return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-")
 projects=[]
 # Grow whenever needed: config "projects_per_discipline": a number (all disciplines)
 # or {"Mathematics": 3} (one discipline). A new project is dragonfly-<discipline>-2, -3...
@@ -21,24 +22,25 @@ for d in CFG["disciplines"]:
   n=qty.get(d,1) if isinstance(qty,dict) else qty
   for vol in range(1,int(n)+1):
     repo=f"dragonfly-{slug(d)}"+(f"-{vol}" if vol>1 else ""); p=R/"projects"/repo
-    (p/"article-inbox/processed").mkdir(parents=True,exist_ok=True)
-    for _sub in ("processed","rejected","prompts"):
-        (p/"glm-inbox"/_sub).mkdir(parents=True,exist_ok=True)
-    if not (p/"glm-inbox/.gitkeep").exists(): (p/"glm-inbox/.gitkeep").write_text("",encoding="utf-8")
+    (p/"article-inbox").mkdir(parents=True,exist_ok=True)
     (p/"articles").mkdir(exist_ok=True)
-    for keep in (p/"articles/.gitkeep",p/"article-inbox/processed/.gitkeep"):
-        if not keep.exists(): keep.write_text("",encoding="utf-8")
+    # .gitkeep only while the discipline has no paper yet (dead otherwise)
+    _keep=p/"articles/.gitkeep"
+    if any(f.name!=".gitkeep" for f in (p/"articles").rglob("*") if f.is_file()):
+        _keep.unlink(missing_ok=True)
+    elif not _keep.exists(): _keep.write_text("",encoding="utf-8")
     if (R/".gitignore").exists(): shutil.copy(R/".gitignore",p/".gitignore")
-    for _stale in ("program","examples"):
+    for _stale in ("program","examples","test","glm-inbox","article-inbox/processed"):
         shutil.rmtree(p/_stale,ignore_errors=True)
-    for _stale in ("article-standard.md","article-schema.json","theoretical-base-sources.json","START-HERE.md"):
+    for _stale in ("article-standard.md","article-schema.json","theoretical-base-sources.json","START-HERE.md","og-image.png"):
         (p/_stale).unlink(missing_ok=True)
     (p/".github/workflows").mkdir(parents=True,exist_ok=True)
     shutil.copy(R/"pattern/discipline-caller.yml",p/".github/workflows/publish-articles.yml")
-    cfg=dict(CFG); cfg.update({"project":f"Dragonfly {d}","discipline":d,"disciplines":[d],
-        "discipline_code":CODES[d]+(str(vol) if vol>1 else ""),"volume":vol,"site_base":f"https://andradepsa.github.io/{repo}"})
-    cfg.pop("projects",None); cfg.pop("projects_per_discipline",None)
-    cfg["central_folder"]=CFG.get("central_folder",{})
+    # Slim (audit 2026-12-20): discipline config = identity ONLY, the exact
+    # keys common.py reads as overrides. Every shared setting lives once in
+    # the central config; copying it into 14 repos was dead duplication.
+    cfg={"project":f"Dragonfly {d}","discipline":d,"disciplines":[d],
+        "discipline_code":CODES[d]+(str(vol) if vol>1 else ""),"volume":vol,"site_base":f"https://andradepsa.github.io/{repo}"}
     (p/"config.json").write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding="utf-8")
     for f,txt in [("articles.json","[]"),("identifier-registry.json",json.dumps({"next":1,"articles":{}},indent=2))]:
         if not (p/f).exists(): (p/f).write_text(txt,encoding="utf-8")

@@ -30,7 +30,7 @@ Exit codes: 0 ok, 1 validation/API error, 2 no authorized token in env.
 """
 import argparse, base64, json, os, pathlib, re, sys, urllib.request, urllib.error
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from common import R, CFG
+from common import CFG, slugify
 
 OWNER = "andradepsa"
 API = "https://api.github.com"
@@ -41,7 +41,7 @@ def repo_for(discipline):
     for p in CFG.get("projects", []):
         if p.get("discipline") == discipline:
             return p["repository"]
-    slug = re.sub(r"[^a-z0-9]+", "-", discipline.lower()).strip("-")
+    slug = slugify(discipline)
     if discipline in CFG.get("disciplines", []):
         return f"dragonfly-{slug}"
     if CFG.get("discipline") == discipline:  # running inside a discipline repo

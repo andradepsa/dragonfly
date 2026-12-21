@@ -115,5 +115,18 @@ check("all-articles listing formula (Central layered index): central+14 total=li
       f"central total {_central_total}")
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
+_seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
+_seo_files+=[R/"projects"/x["repository"]/f for x in projects for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
+_seo_files+=[f for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/index.html")]
+def _seo_ok(t):
+    return all(x in t for x in ["<title>",'name="description"','rel="canonical"',
+      'name="robots" content="index,follow,max-image-preview:large',
+      'property="og:image"','name="twitter:card" content="summary_large_image"',
+      'hreflang="en"',"application/ld+json",'<html lang="en">']) and t.count("<h1")==1
+check(f"SEO max every page incl. papers ({len(_seo_files)} pages: canonical/robots/OG/Twitter/hreflang/JSON-LD/1H1) + central feed/OAI/sitemap aggregate",
+      all(_seo_ok(f.read_text(encoding="utf-8")) for f in _seo_files)
+      and (R/"feed.xml").read_text(encoding="utf-8").count("<entry>")==_central_total
+      and (R/"oai.xml").read_text(encoding="utf-8").count("<record>")==_central_total
+      and (R/"sitemap-articles-0001.xml").read_text(encoding="utf-8").count("<url>")==_central_total)
 print(f"\n{ok}/{tot} audit checks")
 sys.exit(0 if ok == tot else 1)

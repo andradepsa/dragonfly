@@ -13,51 +13,15 @@ Criteria (100): structure 15, depth 20, references 20, coherence
 Usage: python3 program/quality_check.py article.json [--json]
 Exit 0 = approved (>= MIN_SCORE), 1 = barred.
 """
-import json, sys, re, pathlib
-from common import CFG,PATTERN, word_count, norm
+import json, sys, re
+from common import (CFG, word_count, norm, sentences as _sentences,
+                    shingles as _shingles, sim as _sim,
+                    cited_numbers as _cited, expected_sections as _expected,
+                    recognized_source as _recognized)
 
 MIN_SCORE = CFG.get("quality_min_score", 85)
 CRITERION_MIN = CFG.get("quality_criterion_min_fraction", 0.8)
-_ROOT = PATTERN
-try:
-    _SOURCES = json.loads((_ROOT / "theoretical-base-sources.json").read_text(encoding="utf-8"))["sources"]
-except Exception:
-    _SOURCES = []
 STOP = set("the a an and or of to in for on with as by is are be this that from it its at".split())
-MIDDLE = {"research": ("Method", "Results and Discussion"),
-          "case-study": ("Method", "Results and Discussion"),
-          "game-design": ("Method", "Development and Discussion")}
-
-def _expected(t):
-    m, r = MIDDLE.get(t, ("Approach", "Development and Discussion"))
-    return ["Introduction", "Theoretical Background", m, r, "Conclusion"]
-
-def _sentences(t):
-    return [s.strip() for s in re.split(r"[.!?]+", t) if len(s.split()) >= 4]
-
-def _shingles(words, n=8):
-    return {" ".join(words[i:i+n]) for i in range(max(0, len(words)-n+1))}
-
-def _sim(a, b):
-    return len(a & b) / max(1, min(len(a), len(b))) if a and b else 0
-
-def _cited(body):
-    out = []
-    for grp in re.findall(r"\[([0-9]+(?:\s*,\s*[0-9]+)*)\]", body):
-        out += [int(x) for x in grp.split(",")]
-    return out
-
-def _recognized(r):
-    if not isinstance(r, dict):
-        return None
-    src = " ".join(norm(r.get("source", ""))) + " " + " ".join(norm(r.get("database", "")))
-    urls = " ".join(str(r.get(k, "")).lower() for k in ("url", "source_site"))
-    for s in _SOURCES:
-        if any(d in urls for d in s["domains"]):
-            return s
-        if any((" " + a + " ") in (" " + src + " ") for a in s["aliases"]):
-            return s
-    return None
 
 def quality_report(a):
     """Return {score, min_score, approved, criteria:{name:{score,max,notes}}}."""

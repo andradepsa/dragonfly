@@ -14,10 +14,10 @@ A rejected article leaves nothing behind: its generated folder is removed,
 so a failed paper is never half-published. A malformed JSON rejects only
 itself, never the whole batch.
 Usage: python3 program/publish_batch.py [--test]  (--test writes to test/, mints nothing real)"""
-import json,sys,shutil,pathlib,subprocess
+import json,os,sys,shutil,pathlib,subprocess
 sys.path.insert(0,str(pathlib.Path(__file__).parent))
-from common import R,CFG,norm,published_iso,published_long
-from pre_test_article import validate,fingerprint,sim
+from common import R,CFG,PATTERN,norm,published_iso,published_long
+from pre_test_article import validate,fingerprint,normalize_fingerprint,sim
 from verify_publication import verify
 from generate_article import generate
 _PUB=CFG.get('publishing',{})
@@ -25,14 +25,14 @@ MAX_PER_BATCH=int(_PUB.get('max_per_batch',500))
 MAX_BATCH_BYTES=int(_PUB.get('max_batch_inbox_mb',100))*1024*1024
 def similarity_errors(a,known):
     """known: list of dicts with slug/title/abstract_fingerprint."""
-    errors=[]; toks=set(norm(a.get("title",""))); fp=set(fingerprint(a))
+    errors=[]; toks=set(norm(a.get("title",""))); fp=normalize_fingerprint(fingerprint(a))
     for info in known:
         if a.get("slug")==info.get("slug"):
             errors.append(f"duplicate slug (already published or in this batch): {info.get('slug')}")
         t2=set(norm(info.get("title","")))
         if toks and t2 and (len(toks&t2)/max(1,min(len(toks),len(t2)))>=0.5 or len(toks&t2)/max(1,len(toks|t2))>=0.5):
             errors.append(f"title too similar to {info.get('slug')} (repeated/similar paper)")
-        if fp and sim(fp,set(info.get("abstract_fingerprint",[])))>=0.5:
+        if fp and sim(fp,normalize_fingerprint(info.get("abstract_fingerprint",[])))>=0.5:
             errors.append(f"abstract too similar to {info.get('slug')} (repeated/similar paper)")
     return errors
 def main():
@@ -49,7 +49,7 @@ def main():
         else: deferred.append(f.name)
     inbox=selected
     approved=[]; rejected=[]
-    known=list(reg["articles"].values())
+    known=[] if test else list(reg["articles"].values())  # --test writes to test/ and mints nothing: anti-repetition scopes to the test batch only, so the example stays testable even where already published for real
     for f in inbox:
         try:
             a=json.load(open(f,encoding="utf-8"))
@@ -66,7 +66,7 @@ def main():
                    and not (base/"articles"/a.get("slug","")/fig["file"]).exists():
                     errors.append(f"figure file missing in article-inbox: {fig['file']}")
         if errors: rejected.append({"file":f.name,"reasons":errors}); continue
-        n=reg["next"]+(len(approved) if test else 0); cd=CFG.get("discipline_code","a"); code=f"m10{cd}{n:06d}"
+        n=reg["next"]+(len(approved) if test else 0); cd=CFG.get("discipline_code","a")
         ids={             "urn":f"urn:{CFG['identifiers']['urn_namespace']}:article:{cd if cd!='a' else ''}{n:06d}"}
         out_dir=base/"articles"/a["slug"]
         pre_existing=out_dir.exists() and a["slug"] in reg["articles"]
@@ -92,16 +92,16 @@ def main():
         known.append(entry)  # anti-repetition also inside this batch
         if not test:
             reg["articles"][a["slug"]]=entry; reg["next"]=n+1
-            (R/"article-inbox/processed").mkdir(parents=True,exist_ok=True)
-            shutil.move(str(f),R/"article-inbox/processed"/f.name)
+            f.unlink()  # slim: approved JSON is not kept as a processed/ copy; the archive is LaTeX+PDF+page, anti-repetition lives in the registry
     if not test:
-        reg_path.write_text(json.dumps(reg,ensure_ascii=False,indent=2),encoding="utf-8")
+        # Machine-only files: compact JSON (slim at 10k/1M scale).
+        reg_path.write_text(json.dumps(reg,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
         (R/"articles.json").write_text(json.dumps(
             [{k:v for k,v in x.items() if k!="abstract_fingerprint"} for x in reg["articles"].values()],
-            ensure_ascii=False,indent=2),encoding="utf-8")
+            ensure_ascii=False,separators=(",",":")),encoding="utf-8")
         # Total automation: one approved JSON updates the whole site by
         # itself (home, articles list, sitemap, feed, OAI, statistics page).
-        subprocess.run([sys.executable,"program/generate_showcase.py"],cwd=R,check=True,capture_output=True,text=True)
+        subprocess.run([sys.executable,str(PATTERN/"program/generate_showcase.py")],cwd=R,check=True,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
     report={"approved":approved,"rejected":rejected,"deferred":deferred,"test":test,"max_per_batch":MAX_PER_BATCH,"batch_inbox_bytes":total_bytes,"github_safety":"one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository"}
     (base/"latest-report.json").parent.mkdir(parents=True,exist_ok=True)
     (base/"latest-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")

@@ -5,11 +5,12 @@
 
 - Pattern = central `program/`, `article-standard.md`, `article-schema.json`,
   `theoretical-base-sources.json`, showcase generator, assets
-  (`game.js`, `stats.js`, `reader-map.js`, `og-image.png`,
-  `organograma.html`), `START-HERE.md` and the reusable workflow
+  (`game.js`, `stats.js`, `reader-map.js`, `organograma.html`;
+  `og-image.png` stays central-only, every og:image already points to
+  https://d-fly.pages.dev/og-image.png), `START-HERE.md` and the reusable workflow
   `.github/workflows/publish-articles.yml` (`workflow_call`).
 - A discipline repository is **thin**: only its own articles (`articles/`,
-  `articles.json`, listing/index output), `article-inbox/`, `glm-inbox/`,
+  `articles.json`, listing/index output), `article-inbox/`,
   `identifier-registry.json`, `config.json`, README/CENTRAL-SOURCE and the
   10-line caller `.github/workflows/publish-articles.yml`
   (copy of `pattern/discipline-caller.yml`, identical in all 14).

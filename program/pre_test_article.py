@@ -4,40 +4,27 @@ Any article type, international paper format, English only, 10-15 pages.
 Many tests at once: structure, size, citations, declarations, references,
 readability, internal repetition and language. All must pass.
 Usage: python3 program/pre_test_article.py article.json"""
-import json,sys,re,unicodedata,pathlib
-from common import CFG,PATTERN,word_count,norm,parse_published_at
+import json,sys,re,hashlib,datetime,unicodedata
+from common import (CFG,word_count,norm,parse_published_at,sentences,
+                    shingles,sim,cited_numbers,expected_sections,
+                    recognized_source)
 from quality_check import quality_report,MIN_SCORE as QUALITY_MIN
-import datetime
-_ROOT=PATTERN
-try:
-    THEORETICAL_SOURCES=json.loads((_ROOT/"theoretical-base-sources.json").read_text(encoding="utf-8"))["sources"]
-except Exception:
-    THEORETICAL_SOURCES=[]
-def recognized_source(r):
-    """Match a reference against the recognized scientific-source registry
-    (theoretical-base-sources.json) by source name/alias or URL domain.
-    BNCC/MEC deliberately does not count: it is curricular alignment only."""
-    src=" ".join(norm(r.get("source","")))+" "+" ".join(norm(r.get("database","")))
-    urls=" ".join(str(r.get(k,"")).lower() for k in ("url","source_site"))
-    for s in THEORETICAL_SOURCES:
-        if any(d in urls for d in s["domains"]): return s
-        if any((" "+a+" ") in (" "+src+" ") for a in s["aliases"]): return s
-    return None
 PT_MARKERS={"artigo","cientifico","cientifica","resumo","introducao","conclusao","disciplina","palavras-chave","referencias","matematica","portugues","geografia","biologia","quimica","fisica","historia","filosofia","sociologia","literatura","informatica","ingles"}
 TYPES={"research","review","theoretical","case-study","educational","science-communication","game-design"}
-MIDDLE={"research":("Method","Results and Discussion"),"case-study":("Method","Results and Discussion"),"game-design":("Method","Development and Discussion")}
-def expected_sections(t):
-    m,r=MIDDLE.get(t,("Approach","Development and Discussion"))
-    return ["Introduction","Theoretical Background",m,r,"Conclusion"]
-def sentences(t): return [s.strip() for s in re.split(r"[.!?]+",t) if len(s.split())>=4]
-def shingles(words,n=8): return {" ".join(words[i:i+n]) for i in range(max(0,len(words)-n+1))}
-def sim(a,b): return len(a&b)/max(1,min(len(a),len(b))) if a and b else 0
-def fingerprint(a): return sorted(shingles(norm(a.get("abstract",""))))
-def cited_numbers(body):
-    out=[]
-    for grp in re.findall(r"\[([0-9]+(?:\s*,\s*[0-9]+)*)\]",body):
-        out += [int(x) for x in grp.split(",")]
-    return out
+def _fp_hash(s): return hashlib.sha256(s.encode("utf-8")).hexdigest()[:8]
+def fingerprint(a):
+    # Slim registry (Paulo: maximum slim): short hashes of the abstract
+    # shingles, packed as ONE string of 8-char hashes (no JSON list
+    # quotes/commas: ~2.5 KB -> ~1.2 KB per paper, same similarity maths:
+    # hash equality == shingle equality).
+    return "".join(sorted(_fp_hash(s) for s in shingles(norm(a.get("abstract","")))))
+def normalize_fingerprint(values):
+    # Backward compatible: packed string (current), hashed list, and
+    # pre-hash shingle text (contains spaces, hashed on load) all read the
+    # same, so anti-repetition never has a blind window during uploads.
+    if isinstance(values,str):
+        return {values[i:i+8] for i in range(0,len(values)-7,8)}
+    return {_fp_hash(v) if " " in str(v) else str(v) for v in (values or [])}
 def validate(a):
     e=[]
     if not isinstance(a,dict): return ["article must be a JSON object"]
@@ -133,7 +120,7 @@ def validate(a):
     # rewritten to "The author" by the generator).
     if "Paulo" in (a.get("title","")+" "+ab+" "+" ".join(kw)+" "+body) or "Andrade" in (a.get("title","")+" "+ab+" "+" ".join(kw)+" "+body):
         e.append("author name must not appear in the paper text (journal name + ORCID only)")
-    words=word_count(a); pages=words/CFG["words_per_page"]
+    words=word_count(a)
     if words<CFG.get("min_words",4900): e.append(f"article too short for 10 pages: {words} words (min {CFG.get('min_words',4900)} words, PDF must be 10-15 pages)")
     if words>CFG.get("max_words",8600): e.append(f"article too long for 15 pages: {words} words (max {CFG.get('max_words',8600)} words, PDF must be 10-15 pages)")
     sents=[" ".join(norm(s)) for s in sentences(ab+" "+body)]

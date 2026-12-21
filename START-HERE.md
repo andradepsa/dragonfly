@@ -191,7 +191,7 @@ articles-index/by-discipline/<discipline>-<nnnn>.json
                             fetches only the shard with its 10/page slice)
 sitemap.xml                 sitemap index -> sitemap-pages.xml +
                             sitemap-articles-<nnnn>.xml (40,000 URLs each)
-article-inbox/              queue: reservations.md, schedule.md, processed/
+article-inbox/              queue: reservations.md, schedule.md (approved JSON is deleted, no processed/ copy: archive is LaTeX+PDF+page)
 examples/example-article.json   model article JSON (copy structure, never topic)
 program/                    pre_test_article.py, publish_batch.py, github_api.py,
                             generate_article.py, generate_showcase.py,

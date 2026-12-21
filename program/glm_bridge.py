@@ -31,7 +31,7 @@ topics.json: [{"discipline":"Mathematics","topic":"...","bncc":"EM13MAT507",
 Stdlib only. English only. Quality gate is never bypassed."""
 import argparse,datetime,hashlib,json,os,pathlib,re,shutil,subprocess,sys,time,urllib.request,urllib.error
 sys.path.insert(0,str(pathlib.Path(__file__).parent))
-from common import R,CFG
+from common import R,CFG,PATTERN,slugify
 from pre_test_article import validate,expected_sections
 from quality_check import quality_report
 
@@ -42,7 +42,7 @@ ALIASES={"Matemática":"Mathematics","Português":"Portuguese","Inglês":"Englis
 "Conhecimentos Gerais":"General Knowledge","Informática":"Computer Science","Game":"Game"}
 
 def ensure_dirs(inbox=INBOX):
-    for sub in ("processed","rejected","prompts"):
+    for sub in ("rejected","prompts"):
         (inbox/sub).mkdir(parents=True,exist_ok=True)
 
 def extract_json(text):
@@ -132,7 +132,7 @@ def publish_roots(roots,git_push=False,reports=None):
     out={}
     for root in dict.fromkeys(str(r) for r in roots):
         root=pathlib.Path(root)
-        r=subprocess.run([sys.executable,"program/publish_batch.py"],cwd=root,capture_output=True,text=True)
+        r=subprocess.run([sys.executable,str(PATTERN/"program/publish_batch.py")],cwd=root,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(root)})
         try: rep=json.loads((root/"latest-report.json").read_text(encoding="utf-8"))
         except Exception: rep={"approved":[],"stdout":r.stdout[-2000:],"stderr":r.stderr[-2000:]}
         info={"publish_returncode":r.returncode,"publish_report":rep}
@@ -164,7 +164,7 @@ def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None)
             continue
         raw=f.read_bytes(); h=hashlib.sha256(raw).hexdigest()
         if h in led:
-            shutil.move(str(f),inbox/"processed"/("duplicate-"+f.name))
+            f.unlink()  # slim: duplicate copy deleted, ledger is the proof
             results.append({"file":f.name,"status":"duplicate_skipped","slug":led[h].get("slug")}); continue
         try:
             a=extract_json(raw.decode("utf-8",errors="replace"))
@@ -173,8 +173,11 @@ def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None)
             rep={"file":f.name,"status":"rejected","errors":["unreadable article: "+str(ex)[:300]]}
             (inbox/"rejected"/(f.stem+".report.json")).write_text(
                 json.dumps(rep,ensure_ascii=False,indent=2),encoding="utf-8")
-        dest_dir=inbox/("rejected" if rep["status"]=="rejected" else "processed")
-        shutil.move(str(f),dest_dir/f.name)
+        if rep["status"]=="rejected":
+            shutil.move(str(f),inbox/"rejected"/f.name)  # kept only to fix
+        else:
+            f.unlink()  # slim: approved JSON not kept as a processed copy;
+            # archive is LaTeX+PDF+page, anti-repetition lives in registry
         led[h]={"slug":rep.get("slug"),"status":rep["status"],
                 "at":datetime.datetime.now(datetime.timezone.utc).isoformat()}
         results.append(rep)
@@ -245,7 +248,7 @@ def produce(topics,inbox=INBOX,publish=False,git_push=False):
         prompt=build_prompt(t["discipline"],t["topic"],t.get("bncc",""),t.get("article_type","review"))
         text=glm_api(prompt)
         if text is None:  # no key: hand the prompt to the chat GLM, zero cost
-            name=re.sub(r"[^a-z0-9]+","-",t["topic"].lower()).strip("-")[:60]+".prompt.txt"
+            name=slugify(t["topic"])[:60]+".prompt.txt"
             (inbox/"prompts"/name).write_text(prompt,encoding="utf-8")
             results.append({"topic":t["topic"],"status":"prompt_written_no_api_key","prompt":name}); continue
         for round_no in range(1,4):  # GLM fixes its own rejection, no Muse

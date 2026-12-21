@@ -50,7 +50,7 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
           and "<sitemapindex" in (R/"sitemap.xml").read_text())
     _st=(R/"stats.html").read_text()
     check(f"[{disc}] stats published count = catalogue total, not papers with events",f"<b>{len(_own)}</b>Published papers" in _st and f"Every paper — {len(_own)} published" in _st and '["Published papers",PUBLISHED]' in _st and "loadCatalog" in _st and "articles-index.json" in _st and '["Papers",(DATA.papers' not in _st)
-    check(f"[{disc}] batch 500 config",cfg.get("publishing",{}).get("max_per_batch")==500)
+    check(f"[{disc}] batch 500 config (central pattern)",json.loads((PATTERN/"config.json").read_text()).get("publishing",{}).get("max_per_batch")==500)
     print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
 r=subprocess.run([sys.executable,"program/pre_test_article.py","examples/example-article.json"],cwd=R,capture_output=True,text=True)
 check("pre-test approves the English example",r.returncode==0)
@@ -115,10 +115,8 @@ disc_bases=json.loads((R/"theoretical-base-sources.json").read_text())["discipli
 check("per-discipline bases: 14 disciplines, 4+ each, all in registry",len(disc_bases)==14 and all(len(v)>=4 and all(any(x["name"]==n for x in reg_src) for n in v) for v in disc_bases.values()))
 check("theoretical-base registry+gate in central pattern only",(R/"theoretical-base-sources.json").exists() and "theoretical base" in (R/"program/pre_test_article.py").read_text() and all(not (R/"projects"/x["repository"]/"theoretical-base-sources.json").exists() for x in ps))
 check("sources on own subpage, home restored: central+14 sources.html list general+per-discipline, linked from home, NOT on home",all(x in (R/"README.md").read_text() for x in ["Theoretical base sources","Nature Portfolio","DiGRA Digital Library","Games and Culture"]) and 'href="sources.html">Sources' in idx and 'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx and all(x in (R/"sources.html").read_text() for x in ['id="theoretical-base-sources"',"Nature Portfolio","DiGRA Digital Library","theoretical-base-sources.json"]) and "sources.html" in (R/"sitemap-pages.xml").read_text() and all("Theoretical base sources" in (R/"projects"/x["repository"]/"README.md").read_text() and "Nature Portfolio" in (R/"projects"/x["repository"]/"README.md").read_text() and 'id="theoretical-base-sources"' not in (R/"projects"/x["repository"]/"index.html").read_text() and 'href="sources.html">Sources' in (R/"projects"/x["repository"]/"index.html").read_text() and 'id="theoretical-base-sources"' in (R/"projects"/x["repository"]/"sources.html").read_text() and all(n in __import__("html").unescape((R/"projects"/x["repository"]/"sources.html").read_text()) for n in disc_bases[x["discipline"]]) for x in ps))
-check("single central folder: edit only central, disciplines publish own + access complete central",CFG_CENTRAL if False else ("Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and json.loads((R/"projects"/x["repository"]/"config.json").read_text())["central_folder"]["repository"]=="dragonfly" for x in ps)))
+check("single central folder: edit only central, disciplines publish own + access complete central",("Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and set(json.loads((R/"projects"/x["repository"]/"config.json").read_text()))=={"project","discipline","disciplines","discipline_code","volume","site_base"} for x in ps)))
 check("organization chart subpage linked from home + sitemap, thin 14, English/current (no false pending)",'href="organograma.html">Organization chart' in idx and 'lang="en"' in (R/"organograma.html").read_text() and all(x not in (R/"organograma.html").read_text() for x in ["Falta","Pasta central","≤10","Primeiros artigos"]) and all(x in (R/"organograma.html").read_text() for x in ["12 articles published","quality checker","batch of 500","reader map"]) and "organograma.html" in (R/"sitemap-pages.xml").read_text() and (R/"organograma.html").exists() and all((R/"projects"/x["repository"]/"organograma.html").exists() and 'href="organograma.html">Organization chart' in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps))
-check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
-check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
 check("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","/download?slug=","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps))
 check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
 
@@ -144,7 +142,7 @@ check("pre-test rejects non-UTC (not Greenwich) time",any("published_at" in x fo
 bad=copy.deepcopy(base); bad["published_at"]="2999-01-01T00:00:00Z"
 check("pre-test rejects future published_at",any("future" in x for x in validate(bad)))
 check("date+UTC in central pattern (thin 14 inherit it)","published_at" in (R/"program/pre_test_article.py").read_text() and "UTC (GMT)" in (R/"program/common.py").read_text() and "published_long" in (R/"program/generate_article.py").read_text() and "published_at" in (R/"examples/example-article.json").read_text())
-check("start-here handover: page+md, nav+sitemap, thin 14, URN only", (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","URN is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all(not (R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps))
+check("start-here handover: page+md, nav+sitemap, thin 14, URN only, no nested broken links", (R/"START-HERE.md").exists() and (R/"start-here.html").exists() and 'href="start-here.html">Start here' in idx and "start-here.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"start-here.html").read_text() for x in ["complete handover","URN is the only identifier","Handle: EXCLUDED","85 recognized sources","publish-articles.yml"]) and all(not (R/"projects"/x["repository"]/"START-HERE.md").exists() and (R/"projects"/x["repository"]/"start-here.html").exists() for x in ps) and 'href="<a href' not in (R/"start-here.html").read_text() and all('href="<a href' not in (R/"projects"/x["repository"]/"start-here.html").read_text() for x in ps))
 # 10-15 page gate (Paulo correction: not up to 10, not exactly 10)
 check("example PDF is 10-15 pages",10<=_pdf_text.count("\f")<=15)
 # Hard gate: pdfinfo page tree + pdftotext cross-check, fail-closed.
@@ -207,11 +205,11 @@ with tempfile.TemporaryDirectory() as _td:
           and (_tg/"article-inbox/open-identifiers-for-science-communication.json").exists()
           and (_in/"rejected/bad.report.json").exists()
           and "fix_prompt_for_glm" in (_in/"rejected/bad.report.json").read_text())
-check("glm bridge prompt + free-API produce documented, central pattern + thin glm-inbox 14",
+check("glm bridge prompt documented, central pattern + slim thin 14 (no glm-inbox/og-image/processed copies)",
       "ONLY the JSON" in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507")
       and (R/"program/glm_bridge.py").exists()
-      and all((R/"projects"/x["repository"]/"glm-inbox").exists() for x in ps)
-      and "glm_bridge" in (R/"START-HERE.md").read_text())
+      and all(not (R/"projects"/x["repository"]/s).exists() for x in ps for s in ("glm-inbox","og-image.png","article-inbox/processed"))
+      and '"processed"' not in (R/"program/glm_bridge.py").read_text() and "glm_bridge" in (R/"START-HERE.md").read_text())
 check("batch 500 GitHub-safe: central config+publish+bridge one push/batch, 10min/6h guard, thin 14 inherit",
       json.loads((R/"config.json").read_text())["publishing"]["max_per_batch"]==500
       and "max_per_batch',500" in pub_src and "deferred" in pub_src
@@ -222,7 +220,14 @@ check("SEO max + visibility: discipline canonical, OG/Twitter/DC/citation, bread
         'name="citation_pdf_url" content="https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf"',
         'property="og:type" content="article"','name="twitter:card"','name="DC.title"','name="citation_abstract_html_url"',
         "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"','<script defer src="../../stats.js">',
-        "text-align:justify",'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1'])
+        "text-align:justify",'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1',
+        'rel="alternate" hreflang="en"','rel="alternate" hreflang="x-default"',
+        'rel="license" href="https://creativecommons.org/licenses/by/4.0/"',
+        'property="og:image:width" content="1200"','property="og:image:height" content="630"',
+        'property="og:image:type" content="image/png"','name="twitter:image:alt"',
+        'name="DC.relation"','name="citation_author_orcid"','name="citation_fulltext_html_url"',
+        'name="citation_keywords"','"thumbnailUrl"','"citation":','"about":',
+        'href="../../articles/">All articles</a>'])
       and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"])
       and "d-fly.pages.dev/articles/" not in h and h.count("<h1")==1
       and len(__import__("re").search(r'<meta name="description" content="([^"]*)"',h).group(1))<=160)
@@ -278,4 +283,20 @@ check("stats published count = 12 catalogue total (not papers with events), tabl
       and '["Published papers",PUBLISHED]' in _st and "loadCatalog" in _st and "articles-index.json" in _st
       and '["Papers",(DATA.papers' not in _st and "including papers with no views yet" in _st
       and "Published papers" in (R/"START-HERE.md").read_text())
+# SEO max every page (Paulo 2026-12-20): no page born without full head
+_seo_pages=[R/f for f in ["index.html","articles/index.html","articles/page/2/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
+_seo_pages+=[R/"projects"/x["repository"]/f for x in ps for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
+def _seo_ok(t):
+    return all(x in t for x in ['<title>','name="description"','rel="canonical"',
+      'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1',
+      'property="og:title"','property="og:description"','property="og:url"','property="og:type"',
+      'property="og:image" content="https://d-fly.pages.dev/og-image.png"',
+      'name="twitter:card" content="summary_large_image"','name="twitter:image"',
+      'hreflang="en"','hreflang="x-default"','application/ld+json','<html lang="en">']) and t.count("<h1")==1
+check("SEO max all pages central+14 (title/desc/canonical/robots/OG+image/Twitter/hreflang/JSON-LD/1H1) + central feed/OAI/sitemap aggregate 12",
+      all(_seo_ok(f.read_text()) for f in _seo_pages)
+      and (R/"feed.xml").read_text().count("<entry>")==12
+      and (R/"oai.xml").read_text().count("<record>")==12
+      and (R/"sitemap-articles-0001.xml").read_text().count("<url>")==12
+      and "head_extra_for" in (R/"program/generate_showcase.py").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

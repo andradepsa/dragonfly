@@ -43,3 +43,39 @@ def published_long(a):
 def published_citation_date(a):
     dt=parse_published_at(a)
     return dt.strftime("%Y/%m/%d") if dt else ""
+
+# --- Shared helpers (single source; pre-test, quality, generators reuse) ---
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+","-",str(s).lower()).strip("-")
+def sentences(t):
+    return [s.strip() for s in re.split(r"[.!?]+",str(t)) if len(s.split())>=4]
+def shingles(words,n=8):
+    return {" ".join(words[i:i+n]) for i in range(max(0,len(words)-n+1))}
+def sim(a,b):
+    return len(a&b)/max(1,min(len(a),len(b))) if a and b else 0
+def cited_numbers(body):
+    out=[]
+    for grp in re.findall(r"\[([0-9]+(?:\s*,\s*[0-9]+)*)\]",str(body)):
+        out+=[int(x) for x in grp.split(",")]
+    return out
+MIDDLE_SECTIONS={"research":("Method","Results and Discussion"),
+                 "case-study":("Method","Results and Discussion"),
+                 "game-design":("Method","Development and Discussion")}
+def expected_sections(t):
+    m,r=MIDDLE_SECTIONS.get(t,("Approach","Development and Discussion"))
+    return ["Introduction","Theoretical Background",m,r,"Conclusion"]
+try:
+    THEORETICAL_SOURCES=json.loads((PATTERN/"theoretical-base-sources.json").read_text(encoding="utf-8"))["sources"]
+except Exception:
+    THEORETICAL_SOURCES=[]
+def recognized_source(r):
+    """Match a reference against the recognized scientific-source registry
+    (theoretical-base-sources.json) by source name/alias or URL domain.
+    BNCC/MEC deliberately does not count: curricular alignment only."""
+    if not isinstance(r,dict): return None
+    src=" ".join(norm(r.get("source","")))+" "+" ".join(norm(r.get("database","")))
+    urls=" ".join(str(r.get(k,"")).lower() for k in ("url","source_site"))
+    for s in THEORETICAL_SOURCES:
+        if any(d in urls for d in s["domains"]): return s
+        if any((" "+a+" ") in (" "+src+" ") for a in s["aliases"]): return s
+    return None
