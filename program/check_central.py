@@ -1,34 +1,38 @@
-"""Separate central-site verifier/corrector for Dragonfly (standalone).
+"""Separate central-site verifier for Dragonfly (standalone, v2).
 
 NOT part of production: nothing in production calls this file, and
 deleting/disabling it or its workflow cannot affect publishing or the
 other AIs. It runs alone (schedule/manual, check-central.yml), finds
-the most recently published discipline papers by itself, and checks
-each whole central page: discipline catalog x central existence,
-HTTP status / Error 1101 / 5xx, title/H1 vs discipline, canonical,
-meta description, sections, raw formulas, duplicated captions/ids,
-identifiers (Dragonfly code, DOI, ORCID), broken internal links,
-PDF/LaTeX links, JS/CSS library assets, images, placeholders.
-Exit 1 with the exact error per paper. The separate workflow then
-triggers the existing sync-central once (if none queued/running) to
-correct missing/1101 papers and reports the rest.
+published discipline papers by itself, and checks each one where the
+error actually lives: the JSON that forms the page
+(https://d-fly.pages.dev/data/<slug>.json) plus the whole central
+page. The standard template/model is never touched.
+
+History: program/check_central_state.json records every paper checked
+(status, errors, checked_at, fingerprint). Papers already passed and
+unchanged are skipped; failed/never-checked/changed/stale (>7 days)
+are checked first. --recent 0 forces a full audit of every paper.
+Exit 1 with the exact error per paper.
 Usage: python3 program/check_central.py [--recent N] [--slugs a,b]
        python3 program/check_central.py --self-test
 """
-import argparse, html as htmlmod, json, re, sys, time
+import argparse, hashlib, html as htmlmod, json, re, sys, time
 import urllib.request, urllib.error
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 CENTRAL = "https://d-fly.pages.dev"
 ROOT = Path(__file__).resolve().parent.parent
-UA = {"User-Agent": "dragonfly-check-central/1.0"}
+STATE_PATH = ROOT / "program" / "check_central_state.json"
+UA = {"User-Agent": "dragonfly-check-central/2.0"}
 ERROR_MARKERS = ["Error 1101", "Worker threw exception", "Error 500",
                  "Internal Server Error", "Bad Gateway"]
 PLACEHOLDERS = ["[object Object]", "{{title}}", "{{slug}}", "Lorem ipsum",
                 "TODO:", "FIXME:", "undefined</", ">undefined<", ">NaN<"]
+STALE_DAYS = 7
 
 def fetch(url, timeout=25):
     req = urllib.request.Request(url, headers=UA)
@@ -48,6 +52,120 @@ def text_of(fragment):
 def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 
+def fingerprint(paper):
+    raw = "|".join(str(paper.get(k, "") or "") for k in
+                   ("slug", "title", "published_at", "date", "discipline"))
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
+
+def now_iso():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+# ---------- JSON validation (the JSON forms the page) ----------
+def validate_json(data, slug, title=""):
+    errors = []
+    if not isinstance(data, dict):
+        return [f"paper JSON is not an object: {type(data).__name__}"]
+    if data.get("slug") != slug:
+        errors.append(f"JSON slug mismatch: json={data.get('slug')!r} expected={slug!r}")
+    jtitle = data.get("title") or ""
+    if not isinstance(jtitle, str) or not jtitle.strip():
+        errors.append("JSON title missing/empty")
+    elif title and norm(title)[:60] not in norm(jtitle) and norm(jtitle)[:60] not in norm(title):
+        errors.append(f"JSON title mismatch: discipline={title!r} json={jtitle!r}")
+    abstract = data.get("abstract") or ""
+    if not isinstance(abstract, str) or len(abstract.strip()) < 100:
+        errors.append(f"JSON abstract too short/missing: {len(abstract) if isinstance(abstract, str) else type(abstract).__name__} chars (min 100)")
+    keywords = data.get("keywords")
+    if not isinstance(keywords, list) or not [k for k in keywords if str(k).strip()]:
+        errors.append("JSON keywords missing/empty list")
+    if "classification" in data and data["classification"] is not None:
+        if not isinstance(data["classification"], list):
+            errors.append("JSON classification is not a list")
+    author = data.get("author") or data.get("authors")
+    if isinstance(author, list):
+        author_ok = bool([a for a in author if str(a).strip()])
+    else:
+        author_ok = isinstance(author, str) and bool(author.strip())
+    if not author_ok:
+        errors.append("JSON author/authors missing/empty")
+    sections = data.get("sections")
+    if not isinstance(sections, list) or len(sections) < 3:
+        errors.append(f"JSON sections missing/too few: {len(sections) if isinstance(sections, list) else type(sections).__name__} (min 3)")
+        sections = sections if isinstance(sections, list) else []
+    headings = []
+    for i, sec in enumerate(sections):
+        if not isinstance(sec, dict):
+            errors.append(f"JSON section {i} is not an object")
+            continue
+        head = sec.get("title") or sec.get("heading") or ""
+        body = sec.get("text") or sec.get("body") or sec.get("content") or ""
+        if not str(head).strip():
+            errors.append(f"JSON section {i} missing title/heading")
+        else:
+            headings.append(str(head).strip())
+        if not str(body).strip():
+            errors.append(f"JSON section {i} ({head!r}) missing/empty text")
+    dup_head = [h for h, c in Counter(headings).items() if c > 1]
+    if dup_head:
+        errors.append(f"JSON duplicated section headings: {dup_head[:3]}")
+    refs = data.get("references")
+    if not isinstance(refs, list) or not refs:
+        errors.append("JSON references missing/empty list")
+    for field in ("figures", "tables"):
+        items = data.get(field)
+        if items is None:
+            continue
+        if not isinstance(items, list):
+            errors.append(f"JSON {field} is not a list")
+            continue
+        captions = []
+        for it in items:
+            if isinstance(it, dict):
+                cap = it.get("caption") or it.get("title") or ""
+            else:
+                cap = str(it)
+            if str(cap).strip():
+                captions.append(str(cap).strip())
+        dup_cap = [c[:80] for c, n in Counter(captions).items() if n > 1]
+        if dup_cap:
+            errors.append(f"JSON duplicated {field} captions: {dup_cap[:3]}")
+    blob = json.dumps(data, ensure_ascii=False)
+    if blob.count("$$") % 2:
+        errors.append("JSON unbalanced $$ formula delimiters")
+    low = blob.lower()
+    for marker in ("katex-error", "parseerror"):
+        if marker in low:
+            errors.append(f"JSON contains formula error marker: {marker}")
+    for ph in PLACEHOLDERS:
+        if ph in blob:
+            errors.append(f"JSON leaked placeholder: {ph}")
+    for key in ("code", "identifier", "dragonfly_code"):
+        val = data.get(key)
+        if val:
+            if not re.fullmatch(r"Dragonfly-[A-Za-z0-9]{6,}", str(val).strip()):
+                errors.append(f"JSON identifier malformed ({key}): {val!r}")
+            break
+    orcid = data.get("orcid")
+    if orcid and not re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{3}[0-9X]", str(orcid).strip()):
+        errors.append(f"JSON ORCID malformed: {orcid!r}")
+    return errors
+
+def check_json(slug, title, central=CENTRAL):
+    url = f"{central}/data/{slug}.json"
+    status, ctype, body = fetch(url)
+    if status != 200:
+        return [f"paper JSON missing on central HTTP {status} at {url} "
+                f"(missing data/<slug>.json is what makes the worker throw Error 1101)"]
+    if "json" not in ctype.lower():
+        return [f"paper JSON wrong content-type ({ctype}) at {url} "
+                f"(central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)"]
+    try:
+        data = json.loads(body)
+    except Exception as e:
+        return [f"paper JSON invalid/unparseable at {url}: {e}"]
+    return validate_json(data, slug, title)
+
+# ---------- HTML validation ----------
 def validate_html(page, slug, title="", central=CENTRAL):
     errors = []
     low = page.lower()
@@ -94,8 +212,13 @@ def validate_html(page, slug, title="", central=CENTRAL):
     dup_ids = [i for i, n in Counter(ids).items() if n > 1]
     if dup_ids:
         errors.append(f"duplicated element ids: {dup_ids[:5]}")
+    # $$ in the page is legitimate: KaTeX renders it client-side.
+    # The real formula errors are katex-error / ParseError markers.
+    for marker in ("katex-error", "ParseError"):
+        if marker.lower() in low:
+            errors.append(f"formula render error marker in page: {marker}")
     visible = re.sub(r"<(script|style|code|pre)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
-    patterns = [(r"\$\$", "$$"), (r"\\\\\(", "\\("), (r"\\\\\[", "\\["),
+    patterns = [(r"\\\\\(", "\\("), (r"\\\\\[", "\\["),
                 (r"\\\\(frac|sqrt|sum|int|alpha|beta|theta|lambda)\b", "raw LaTeX command")]
     for pat, label in patterns:
         if re.search(pat, visible):
@@ -154,6 +277,7 @@ def check_paper(paper, central=CENTRAL):
     errors = []
     if paper.get("missing_from_catalog"):
         errors.append("slug not found in any discipline articles.json catalog")
+    errors += check_json(slug, title, central)
     status, ctype, body = fetch(url)
     page = body.decode("utf-8", "replace")
     if status != 200:
@@ -198,27 +322,111 @@ def load_catalog():
                 papers[it["slug"]] = it
     return papers
 
+# ---------- history state ----------
+def load_state():
+    try:
+        state = json.loads(STATE_PATH.read_text(encoding="utf-8"))
+        if isinstance(state, dict) and isinstance(state.get("papers"), dict):
+            return state
+    except Exception:
+        pass
+    return {"papers": {}, "_summary": {}}
+
+def save_state(state, catalog_total):
+    papers = state["papers"]
+    passed = sum(1 for v in papers.values() if v.get("status") == "pass")
+    failed = sum(1 for v in papers.values() if v.get("status") == "fail")
+    state["_summary"] = {
+        "catalog_total": catalog_total,
+        "checked_total": len(papers),
+        "passed": passed,
+        "failed": failed,
+        "remaining_never_checked": max(catalog_total - len(papers), 0),
+        "updated_at": now_iso(),
+    }
+    STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=1,
+                                     sort_keys=True) + "\n", encoding="utf-8")
+
+def needs_check(paper, entry):
+    if not entry:
+        return True
+    if entry.get("status") != "pass":
+        return True
+    if entry.get("fingerprint") != fingerprint(paper):
+        return True
+    try:
+        checked = datetime.strptime(entry.get("checked_at", ""),
+                                    "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    except Exception:
+        return True
+    return datetime.now(timezone.utc) - checked > timedelta(days=STALE_DAYS)
+
+def select_papers(catalog, state, recent, slugs):
+    if slugs:
+        wanted = [s.strip() for s in slugs.split(",") if s.strip()]
+        return [catalog.get(s, {"slug": s, "missing_from_catalog": True})
+                for s in wanted], 0
+    ordered = sorted(catalog.values(), reverse=True,
+                     key=lambda p: p.get("published_at") or p.get("date") or "")
+    if recent == 0:
+        return ordered, 0
+    todo = [p for p in ordered if needs_check(p, state["papers"].get(p["slug"]))]
+    failed = [p for p in todo
+              if state["papers"].get(p["slug"], {}).get("status") == "fail"]
+    rest = [p for p in todo if p not in failed]
+    queue = failed + rest
+    return queue[:recent], max(len(queue) - recent, 0)
+
 def self_test():
     good = ("<html><head><title>Good Paper | Dragonfly</title>"
             '<link rel="canonical" href="https://d-fly.pages.dev/articles/good-paper/">'
             '<meta name="description" content="x"></head><body><h1>Good Paper</h1>'
-            "<h2>Abstract</h2><p>" + "word " * 800 + "</p><h2>Method</h2><p>m</p>"
+            "<h2>Abstract</h2><p>" + "word " * 800 + " $$x^2$$</p><h2>Method</h2><p>m</p>"
             "<h2>Results</h2><p>r</p><h2>References</h2><p>ref</p>"
             "<figure><figcaption>Figure 1. A</figcaption></figure>"
             "Dragonfly code: Dragonfly-AbCd1234</body></html>")
     bad = ("<html><head><title>Error 1101</title></head><body><h1></h1>"
-           "<p>Worker threw exception $$x^2$$ \\frac{1}{2} undefined</p>"
+           "<p>Worker threw exception \\frac{1}{2} undefined</p>"
+           '<span class="katex-error">ParseError</span>'
            "<figure><figcaption>Figure 1. Same</figcaption></figure>"
            "<figure><figcaption>Figure 1. Same</figcaption></figure>"
            '<div id="a"></div><div id="a"></div><img src="x.png">'
            "</body></html>")
     good_err = validate_html(good, "good-paper", "Good Paper")
     bad_err = validate_html(bad, "bad-paper", "Bad Paper")
+    good_json = {
+        "slug": "good-paper", "title": "Good Paper",
+        "abstract": "a " * 80, "keywords": ["k1"], "classification": ["X"],
+        "author": "Paulo Sérgio de Andrade", "orcid": "0009-0007-6299-2008",
+        "code": "Dragonfly-AbCd1234",
+        "sections": [{"title": "Introduction", "text": "t $$x^2$$"},
+                     {"title": "Method", "text": "t"},
+                     {"title": "References", "text": "t"}],
+        "references": [{"authors": "A", "title": "R", "year": 2020}],
+        "figures": [{"caption": "Figure 1. A"}],
+        "tables": [{"caption": "Table 1. B"}],
+    }
+    bad_json = {
+        "slug": "other-paper", "title": "Wrong Title", "abstract": "short",
+        "keywords": [], "classification": "not-a-list", "author": "",
+        "orcid": "123", "code": "Dragonfly-!!",
+        "sections": [{"title": "Intro", "text": ""},
+                     {"title": "Intro", "text": "t $$unbalanced"}],
+        "references": [],
+        "figures": [{"caption": "Figure 1. Same"}, {"caption": "Figure 1. Same"}],
+        "tables": "not-a-list",
+    }
+    good_jerr = validate_json(good_json, "good-paper", "Good Paper")
+    bad_jerr = validate_json(bad_json, "bad-paper", "Bad Paper")
     print(f"SELF-TEST good page errors: {good_err}")
     print(f"SELF-TEST bad page errors ({len(bad_err)}):")
     for e in bad_err:
         print(f"  - {e}")
-    ok = not good_err and len(bad_err) >= 5
+    print(f"SELF-TEST good JSON errors: {good_jerr}")
+    print(f"SELF-TEST bad JSON errors ({len(bad_jerr)}):")
+    for e in bad_jerr:
+        print(f"  - {e}")
+    ok = not good_err and len(bad_err) >= 5 and not good_jerr and len(bad_jerr) >= 8
     print("SELF-TEST", "PASS (bad blocked, good passed)" if ok else "FAIL")
     return 0 if ok else 1
 
@@ -234,16 +442,14 @@ def main():
     if args.self_test:
         return self_test()
     catalog = load_catalog()
-    print(f"Discipline catalog: {len(catalog)} papers")
-    if args.slugs:
-        wanted = [s.strip() for s in args.slugs.split(",") if s.strip()]
-        papers = [catalog.get(s, {"slug": s, "missing_from_catalog": True}) for s in wanted]
-    else:
-        papers = sorted(catalog.values(), reverse=True,
-                        key=lambda p: p.get("published_at") or p.get("date") or "")
-        if args.recent:
-            papers = papers[:args.recent]
-    print(f"Checking {len(papers)} central pages at {args.central}")
+    state = load_state()
+    print(f"Discipline catalog: {len(catalog)} papers; "
+          f"history: {len(state['papers'])} already checked")
+    papers, remaining = select_papers(catalog, state, args.recent, args.slugs)
+    skipped = len(catalog) - len(papers) - remaining if not args.slugs else 0
+    print(f"Checking {len(papers)} central papers at {args.central} "
+          f"(skipped already-passed unchanged: {max(skipped, 0)}, "
+          f"remaining needing check after this run: {remaining})")
     failures, pending = {}, papers
     for attempt in range(args.retries + 1):
         failures = {}
@@ -258,11 +464,27 @@ def main():
         print(f"Retry {attempt + 1}/{args.retries} for {sorted(failures)} in {args.retry_delay}s")
         time.sleep(args.retry_delay)
         pending = [p for p in papers if p["slug"] in failures]
+    checked_at = now_iso()
+    for paper in papers:
+        slug = paper["slug"]
+        errors = failures.get(slug, [])
+        state["papers"][slug] = {
+            "status": "fail" if errors else "pass",
+            "errors": errors,
+            "checked_at": checked_at,
+            "fingerprint": fingerprint(paper),
+            "title": paper.get("title", ""),
+            "discipline": paper.get("discipline", ""),
+            "published_at": paper.get("published_at") or paper.get("date") or "",
+            "central_url": f"{args.central}/articles/{slug}/",
+        }
+    save_state(state, len(catalog))
     for slug, errors in sorted(failures.items()):
         print(f"FAIL {slug} {args.central}/articles/{slug}/")
         for e in errors:
             print(f"  - {e}")
-    print(f"RESULT: {len(papers) - len(failures)}/{len(papers)} passed, {len(failures)} failed")
+    print(f"RESULT: {len(papers) - len(failures)}/{len(papers)} passed, "
+          f"{len(failures)} failed, remaining needing check: {remaining}")
     return 1 if failures else 0
 
 if __name__ == "__main__":

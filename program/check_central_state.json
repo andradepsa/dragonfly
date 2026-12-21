@@ -1,0 +1,35 @@
+{
+ "_summary": {
+  "catalog_total": 1107,
+  "checked_total": 2,
+  "failed": 1,
+  "passed": 1,
+  "remaining_never_checked": 1105,
+  "updated_at": "2026-12-21T19:40:07Z"
+ },
+ "papers": {
+  "english-bus-station-announcements-delays-platforms": {
+   "central_url": "https://d-fly.pages.dev/articles/english-bus-station-announcements-delays-platforms/",
+   "checked_at": "2026-12-21T19:40:07Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-bus-station-announcements-delays-platforms.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 500  at https://d-fly.pages.dev/articles/english-bus-station-announcements-delays-platforms/"
+   ],
+   "fingerprint": "da7f269920b18595",
+   "published_at": "2026-12-21T19:10:00Z",
+   "status": "fail",
+   "title": "Bus Station Announcements in English: Delays, Platform Changes and Finding the Right Coach"
+  },
+  "prime-numbers-and-the-mathematics-of-public-key-cryptography": {
+   "central_url": "https://d-fly.pages.dev/articles/prime-numbers-and-the-mathematics-of-public-key-cryptography/",
+   "checked_at": "2026-12-21T19:40:07Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "c8cfc0974b3cb030",
+   "published_at": "2026-12-21T13:54:19Z",
+   "status": "pass",
+   "title": "Prime numbers and the mathematics of public-key cryptography: from divisibility to the post-quantum transition"
+  }
+ }
+}

@@ -31,7 +31,7 @@ on:
         default: 'false'
 
 permissions:
-  contents: read
+  contents: write  # only to commit program/check_central_state.json (history)
   actions: write
 
 concurrency:
@@ -67,12 +67,30 @@ jobs:
             python3 program/check_central.py --recent "$RECENT" 2>&1 | tee check-central.log
           fi
           exit ${PIPESTATUS[0]}
+      - name: Save check history (state file only)
+        if: always()
+        run: |
+          if git diff --quiet -- program/check_central_state.json; then
+            echo 'History unchanged: nothing to commit.'
+            exit 0
+          fi
+          git config user.name 'dragonfly-check-central'
+          git config user.email 'check-central@users.noreply.github.com'
+          git add program/check_central_state.json
+          git commit -m 'check-central: update check history [skip ci]'
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            echo "push attempt $i failed; retrying"
+            sleep 5
+          done
+          echo '::error::Could not push check history after 3 attempts.'
+          exit 1
       - name: Correct missing/1101 papers via existing sync (once, queue-safe)
         if: steps.verify.outcome == 'failure' && (github.event_name == 'schedule' || inputs.auto_fix == 'true')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if ! grep -Eq 'central page HTTP (404|5[0-9][0-9])|Error 1101' check-central.log; then
+          if ! grep -Eq 'central page HTTP (404|5[0-9][0-9])|Error 1101|paper JSON missing|paper JSON wrong content-type' check-central.log; then
             echo 'No missing/1101 failure: nothing for sync to correct; errors above need content fixes.'
             exit 0
           fi
