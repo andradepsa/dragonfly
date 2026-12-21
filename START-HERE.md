@@ -327,11 +327,11 @@ case-study, educational, science-communication, game-design) and all
 - **Removing a paper (Paulo 2026-12-21): remove its JSON from the repository and the page disappears.** That is the whole removal; do not complicate it. Code verification is the LAST check of the line: registered and resolving = ok; error = warn Paulo, he asks the central to fix.
 - **Handle: EXCLUDED by Paulo's decision (2026-12-20).** It costs about
   US$ 50/year. Do not add Handle anywhere.
-- **ARK/w3id: CANCELLED by Paulo (2026-12-21).** Do not pursue, check or add them; Dragonfly code only.
+- **Other external identifier schemes: CANCELLED by Paulo (2026-12-21).** Do not pursue, check or add them; Dragonfly code only.
 - **DOI: not used.** Zenodo blocked Paulo's account with about ten thousand
   articles; he does not want posting-dependent identifiers. Do not promise
-  DOI. **ISSN: CANCELLED by Paulo (2026-12-21)** — do not request it;
-  Dragonfly code only. Any old `PENDING-ISSN-REGISTRATION` text is stale.
+  DOI. **Journal registration numbers: CANCELLED by Paulo (2026-12-21)** — do not request it;
+  Dragonfly code only. Any old `pending-registration` text is stale.
 - ORCID 0009-0007-6299-2008 is in `config.json`, required by the pre-test in
   every article JSON, printed on showcase, article page, LaTeX and PDF.
 
@@ -508,7 +508,7 @@ counting yet and nothing breaks.
    Central de Estudos, 10 questions per page, Rota 10/Hotmart CTA is
    **Mathematics only**, catalog topics only, no repetition, history kept.
    Dragonfly reuses that structure with papers instead of questions.
-7. Never invent: numbers (ISSN/NAAN/w3id/DOI), topics, references, prices,
+7. Never invent: numbers (external identifier schemes/DOI), topics, references, prices,
    URLs, downloads, results. Gain only with panel proof; currently R$ 0.
 
 
@@ -524,7 +524,7 @@ automation complete and audited (central tests 70/70, discipline tests
 released to the app, content and workflow uploaded and verified 200;
 paper standard fixed (LaTeX→PDF, journal name, no author name, Dragonfly code only,
 10-15 pages, quality >=85, batch of 500); 85-source theoretical base in
-central folder, site subpage and all 14 projects; ARK/w3id/ISSN
+central folder, site subpage and all 14 projects; other external identifier schemes
 cancelled by Paulo 2026-12-21 (Dragonfly code only). **12 articles live** (see §0; only Portuguese and
 English await their first); scoreboard and SEO/visibility optimization
 are live for the central site and the published disciplines.

@@ -4,7 +4,7 @@
 Emits index.html + scoreboard.html + sources.html (theoretical base subpage) + policies.html + robots.txt + sitemap.xml + oai.xml
 (OAI-PMH Identify/ListRecords, Dublin Core) + feed.xml (Atom).
 Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
-(schema.org Periodical). No invented registrations: ISSN stays marked pending until really registered.
+(schema.org Periodical). No invented registrations.
 English only.
 """
 import json, html, datetime, re, math, shutil, urllib.parse, urllib.request, hashlib, string
@@ -330,7 +330,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <h2>Disciplines</h2><ul class="grid">{disc}</ul>
 <h2>Papers</h2><p><label>Search <input id="dg-q" type="search" placeholder="code, title or author"></label> <button id="dg-go" type="button">Search</button></p><ul id="dg-articles">{cards}</ul><p><button id="dg-prev" type="button">‹ Previous</button> <span id="dg-page" aria-live="polite"></span> <button id="dg-next" type="button">Next ›</button></p><p><a href="articles/">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}var DG_ALL=[],DG_VIEW=[],DG_PAGE=0;function dgRender(){{var chunk=DG_VIEW.slice(DG_PAGE*10,DG_PAGE*10+10);document.getElementById("dg-articles").innerHTML=chunk.map(function(a){{return '<li><a href="'+(a.base||"")+"articles/"+encodeURIComponent(a.slug)+'/">'+dgEsc(a.title)+"</a> — Dragonfly "+dgEsc(a.discipline)+(a.code?" · Dragonfly-"+dgEsc(a.code):"")+"</li>"}}).join("")||"<li>No papers found.</li>";document.getElementById("dg-page").textContent=DG_VIEW.length?("Page "+(DG_PAGE+1)+" of "+Math.max(1,Math.ceil(DG_VIEW.length/10))):"";document.getElementById("dg-prev").disabled=DG_PAGE<=0;document.getElementById("dg-next").disabled=(DG_PAGE+1)*10>=DG_VIEW.length}}function dgShuffle(x){{for(var i=x.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1));var t=x[i];x[i]=x[j];x[j]=t}}return x}}function dgSearch(){{var q=document.getElementById("dg-q").value.trim();var bare=q.replace(/^dragonfly-/i,"");var hit=DG_ALL.find(function(a){{return a.code===bare||a.legacy_code===bare}});if(hit&&hit.code)bare=hit.code;if(hit){{location.href="https://d-fly.pages.dev/r/Dragonfly-"+encodeURIComponent(bare);return}}var s=q.toLowerCase();DG_VIEW=s?DG_ALL.filter(function(a){{return (a.title+" "+a.discipline+" Dragonfly-"+(a.code||"")+" "+(a.code||"")+" "+(a.author||"")).toLowerCase().includes(s)}}):DG_ALL;DG_PAGE=0;dgRender()}}document.getElementById("dg-go").onclick=dgSearch;document.getElementById("dg-q").addEventListener("keydown",function(e){{if(e.key==="Enter")dgSearch()}});document.getElementById("dg-prev").onclick=function(){{if(DG_PAGE>0){{DG_PAGE--;dgRender()}}}};document.getElementById("dg-next").onclick=function(){{if((DG_PAGE+1)*10<DG_VIEW.length){{DG_PAGE++;dgRender()}}}};fetch("articles-index.json").then(function(r){{return r.json()}}).then(function(m){{return Promise.all((m.shards||[]).map(function(f){{return fetch(f).then(function(r){{return r.ok?r.json():[]}}).catch(function(){{return[]}})}}))}}).then(function(parts){{DG_ALL=dgShuffle(parts.flat());DG_VIEW=DG_ALL;if(DG_ALL.length)dgRender()}}).catch(function(){{}})</script>
 <h2>How to cite</h2><p>Cite the Dragonfly code printed on each article, in the form Dragonfly-&lt;12 characters&gt; (it resolves at d-fly.pages.dev/r/Dragonfly-&lt;code&gt;) The identifier always leads to the same article, even if the address changes.</p>
-<h2>Open access</h2><p>All articles are free to read, with open PDF and LaTeX, under <a href="{license_url}">{license_name}</a>. ISSN: {issn}. See <a href="policies.html">editorial policies, ethics and licensing</a>.</p>
+<h2>Open access</h2><p>All articles are free to read, with open PDF and LaTeX, under <a href="{license_url}">{license_name}</a>. See <a href="policies.html">editorial policies, ethics and licensing</a>.</p><header style="margin-top:32px"><h2>🪰 Dragonfly — Identifier Resolver API</h2><p>Every article carries its own persistent identifier, <code>Dragonfly-&lt;12&gt;</code>. No login is needed:</p><ul><li><code>GET /api/resolve/Dragonfly-&lt;12&gt;</code> — returns the code, title, discipline and URL.</li><li><code>POST /api/register</code> with <code>{{"url":"https://..."}}</code> — registers that exact URL and returns its code; the same URL always returns the same code.</li><li><code>/r/Dragonfly-&lt;12&gt;</code> — redirects to the article.</li></ul><p>Real example: <a href="/api/resolve/Dragonfly-r58dOYbowBYY">GET /api/resolve/Dragonfly-r58dOYbowBYY</a> · <a href="/r/Dragonfly-r58dOYbowBYY">/r/Dragonfly-r58dOYbowBYY</a></p></header>
 </main>
 {footer}</body></html>"""
 (R / "index.html").write_text(minify_html(page), encoding="utf-8")
@@ -344,7 +344,7 @@ policies = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 <style>{CSS}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Policies</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
 {nav}<main id="main">
-<h2>About and scope</h2><p>{name} publishes scientific articles of 10 to 15 pages, in English, across 14 disciplines, each with a Dragonfly code and open PDF and LaTeX files. ISSN: {issn} (registration pending; no ISSN is claimed until issued).</p>
+<h2>About and scope</h2><p>{name} publishes scientific articles of 10 to 15 pages, in English, across 14 disciplines, each with a Dragonfly code and open PDF and LaTeX files.</p>
 <h2>Editorial policy and peer review</h2><p>Every article passes an automated pre-test (format, length, language, references with a theoretical base from recognized scientific sources beyond BNCC, identifiers, anti-duplication) and editorial review before publication. Review is editorial; no double-blind external peer review is claimed. Articles that fail the pre-test are not published.</p>
 <h2>Publication ethics</h2><p>Following COPE guidance: no plagiarism, no duplicate publication, no fabricated data or references, conflicts of interest must be declared, and authorship follows contribution. Suspected misconduct is investigated and, if confirmed, the article is corrected or retracted with a public notice.</p>
 <h2>Corrections and retractions</h2><p>Errors are corrected in place with a dated correction note; the persistent identifiers never change. Retracted articles keep their landing page, marked as retracted, so citations remain resolvable.</p>
@@ -393,7 +393,7 @@ resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><
 <p class="ex">Try: <button type="button" data-ex="Dragonfly-SzPM65PEGhQE">Dragonfly-SzPM65PEGhQE</button><button type="button" data-ex="ark:/13960/t21c9gb80">ark:/13960/t21c9gb80</button><button type="button" data-ex="doi:10.15488/4316">doi:10.15488/4316</button></p>
 <div id="dg-out" aria-live="polite"></div>
 <h2>What resolves here</h2>
-<p><strong>Dragonfly</strong> code (fixed part <code>Dragonfly-</code> plus 12 characters, upper and lower case letters and digits, printed on every article; the bare 12 characters also work, and the earlier 10-character codes still resolve) resolves on this site. External identifiers resolve through <a href="https://n2t.net/">n2t.net</a> by the <code>prefix:code</code> method, covering 900+ identifier types: DOI, ARK, Handle, URN, PURL, w3id, ORCID, ISNI, ROR, ISSN, ISBN, arXiv, PMID, PMCID and many more. A bare DOI, ORCID, ISSN or arXiv code also works. The identifier only resolves if it was registered with its resolver.</p>
+<p><strong>Dragonfly</strong> code (fixed part <code>Dragonfly-</code> plus 12 characters, upper and lower case letters and digits, printed on every article; the bare 12 characters also work, and the earlier 10-character codes still resolve) resolves on this site. External identifiers resolve through <a href="https://n2t.net/">n2t.net</a> by the <code>prefix:code</code> method, covering 900+ identifier types: DOI, ARK, Handle, URN, PURL, ORCID, ISNI, ROR, ISBN, arXiv, PMID, PMCID and many more. A bare DOI, ORCID or arXiv code also works. The identifier only resolves if it was registered with its resolver.</p>
 <h2>Free public API</h2>
 <p>Anyone may resolve a Dragonfly code from their own program: free, no sign-up, read-only. Send a GET request and get JSON back with the code, title, discipline and article address; an unknown code returns 404 JSON.</p>
 <p><code>GET https://d-fly.pages.dev/api/resolve/Dragonfly-SzPM65PEGhQE</code></p>
@@ -416,7 +416,7 @@ var dm=v.match(/^(?:dragonfly-)?([A-Za-z0-9]{{10}}(?:[A-Za-z0-9]{{2}})?)$/i);if(
 if(/^ark:\\//i.test(v))return["ARK","https://n2t.net/"+v];
 if(/^10\\.\\d{{4,9}}\\//.test(v))return["DOI","https://n2t.net/doi:"+v];
 if(/^\\d{{4}}-\\d{{4}}-\\d{{4}}-\\d{{3}}[\\dX]$/i.test(v))return["ORCID","https://n2t.net/orcid:"+v];
-if(/^\\d{{4}}-\\d{{3}}[\\dX]$/i.test(v))return["ISSN","https://n2t.net/issn:"+v];
+
 if(/^\\d{{4}}\\.\\d{{4,5}}(v\\d+)?$/i.test(v))return["arXiv","https://n2t.net/arxiv:"+v];
 if(/^[a-z][a-z0-9_-]*:\\S+$/i.test(v))return[v.split(":")[0].toUpperCase(),"https://n2t.net/"+v];
 return null}}
@@ -587,7 +587,7 @@ scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"
 {nav}<main id="main">
 <p><button id="refresh" type="button">Refresh</button> <span id="updated" aria-live="polite"></span></p>
 <table><thead><tr><th>Discipline</th><th>Today (UTC)</th><th>Start–end (UTC)</th></tr></thead>
-<tbody id="rows">{_sb_rows}</tbody><tfoot><tr><td>All disciplines</td><td id="today-total">{_sb_today}</td><td id="span-total">{_sb_span_all}</td></tr></tfoot></table>
+<tbody id="rows" data-date="{_today_utc}">{_sb_rows}</tbody><tfoot><tr><td>All disciplines</td><td id="today-total">{_sb_today}</td><td id="span-total">{_sb_span_all}</td></tr></tfoot></table>
 <h2>Latest 10 articles</h2><ol id="latest">{_sb_latest}</ol><p><a href="articles/">All articles →</a></p>
 <p><a href="./">← Home</a></p>
 </main>
@@ -599,23 +599,23 @@ function bust(u){{return u+(u.includes("?")?"&":"?")+"t="+Date.now()}}
 async function getJSON(u,fresh){{try{{var r=fresh===false?await fetch(u):await fetch(bust(u),{{cache:"no-store"}});return r.ok?await r.json():null}}catch(e){{return null}}}}
 async function load(){{
   var projects=await getJSON("projects.json",false)||await getJSON("https://d-fly.pages.dev/projects.json",false)||[];
-  var today=new Date().toISOString().slice(0,10),tt=0,latestAll=[],spans={{}};
+  var today=new Date().toISOString().slice(0,10),tt=0,latestAll=[],spans={{}};var _rows=document.getElementById("rows");if(_rows&&_rows.dataset.date===today){{_rows.querySelectorAll("tr").forEach(function(tr){{var c=tr.children;if(c.length>=3){{var m=c[2].textContent.match(/(\\d\\d:\\d\\d)[\u2013-](\\d\\d:\\d\\d)/);if(m)spans[c[0].textContent]=[m[1],m[2]];}}}});}}
   var perDisc={{}}; DISCIPLINES.forEach(function(d){{perDisc[d]={{today:0,total:0}}}});
   await Promise.all(projects.map(async function(p){{
     var m=await getJSON(p.articles_index||(p.url+"articles-index.json"));
     if(m&&typeof m.total==="number"){{
       var d=p.discipline; if(perDisc[d]){{perDisc[d].total+=m.total;perDisc[d].today+=(m.by_day||{{}})[today]||0}}
-      (m.latest||[]).forEach(function(a){{latestAll.push(Object.assign({{}},a,{{discipline:a.discipline||d,base:p.url}}))}});
+      (m.latest||[]).forEach(function(a){{if(a.published_at&&String(a.published_at).slice(0,10)===today){{(spans[d]=spans[d]||[]).push(String(a.published_at).slice(11,16));}}latestAll.push(Object.assign({{}},a,{{discipline:a.discipline||d,base:p.url}}))}});
       return;
     }}
     var as=await getJSON(p.articles_json)||[];
     as.forEach(function(a){{var d=a.discipline||p.discipline;
-      if(perDisc[d]){{perDisc[d].total++;if(String(a.published_at||"").slice(0,10)===today)perDisc[d].today++}}
+      if(perDisc[d]){{perDisc[d].total++;if(String(a.published_at||"").slice(0,10)===today){{perDisc[d].today++;(spans[d]=spans[d]||[]).push(String(a.published_at).slice(11,16));}}}}
       latestAll.push(Object.assign({{}},a,{{discipline:d,base:p.url}}));}});
   }}));
   if(!projects.length){{var local=await getJSON("articles.json")||[];
     local.forEach(function(a){{if(perDisc[a.discipline]){{perDisc[a.discipline].total++;
-      if(String(a.published_at||"").slice(0,10)===today)perDisc[a.discipline].today++}}
+      if(String(a.published_at||"").slice(0,10)===today){{perDisc[a.discipline].today++;(spans[a.discipline]=spans[a.discipline]||[]).push(String(a.published_at).slice(11,16));}}}}
       latestAll.push(Object.assign({{}},a,{{base:""}}));}});}}
   document.getElementById("rows").innerHTML=DISCIPLINES.map(function(d){{
     tt+=perDisc[d].today; var sp=(spans[d]||[]).sort();
