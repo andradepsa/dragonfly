@@ -248,7 +248,7 @@ async function serveResolveApi(request, env) {
     discipline: hit.discipline, url: hit.url,
     resolver: "https://d-fly.pages.dev/r/Dragonfly-" + canonical });
 }
-function serveGenerateApi(request) {
+async function serveGenerateApi(request, env) {
   // Public read-only API (Paulo 2026-12-21): GET /api/generate -> JSON with a
   // fresh Dragonfly-<12> code for the caller to use and cite. Nothing is
   // stored, no sign-up, no personal data. A generated code only resolves to
@@ -256,11 +256,19 @@ function serveGenerateApi(request) {
   if (request.method === "OPTIONS") return new Response(null, { headers: cors() });
   if (request.method !== "GET" && request.method !== "HEAD")
     return json({ error: "method not allowed" }, 405);
+  // NOID model: mint without replacement against the bound registry, so a
+  // generated code never collides with a code already bound to an article.
+  let bound = {};
+  try { const m = await env.ASSETS.fetch(new URL("/resolve-map.json", request.url));
+    if (m.ok) bound = await m.json(); } catch { /* registry check is best-effort */ }
   const A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
   let suffix = ""; const b = new Uint8Array(24);
-  while (suffix.length < 12) {
-    crypto.getRandomValues(b);
-    for (const x of b) if (x < 248 && suffix.length < 12) suffix += A[x % 62];
+  while (!suffix || bound[suffix]) {
+    suffix = "";
+    while (suffix.length < 12) {
+      crypto.getRandomValues(b);
+      for (const x of b) if (x < 248 && suffix.length < 12) suffix += A[x % 62];
+    }
   }
   const code = "Dragonfly-" + suffix;
   return json({ code, resolver: "https://d-fly.pages.dev/r/" + code,
@@ -301,7 +309,7 @@ async function serveSearchApi(request, env) {
 export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
-    if (pathname === "/api/generate") return serveGenerateApi(request);
+    if (pathname === "/api/generate") return serveGenerateApi(request, env);
     if (pathname === "/api/search" || pathname.startsWith("/api/search/")) return serveSearchApi(request, env);
     if (pathname === "/api/stats") return serveStats(request, env);
     if (pathname === "/api/resolve" || pathname.startsWith("/api/resolve/")) return serveResolveApi(request, env);

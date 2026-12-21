@@ -111,12 +111,42 @@ def display_code(v):
     """Shown form everywhere: Dragonfly-<12>, e.g. Dragonfly-SzPM65PEGhQE."""
     b=bare_code(v)
     return CODE_PREFIX+b if b else ""
+# NOID-inspired minter/binder/resolver (Paulo 2026-12-21): adapted own
+# implementation of the ideas in NOID (Nice Opaque Identifier, John A. Kunze /
+# California Digital Library, CPAN Noid-0.424, 132062-byte tarball, BSD-type
+# licence, Copyright 2002-2006 UC Regents): mint opaque identifiers without
+# replacement, bind each code to its article in a registry, resolve code ->
+# article. No NOID code copied: the original is Perl + BerkeleyDB and does not
+# fit Cloudflare/GitHub Pages; this is the same model in Python/JS, secure
+# randomness (secrets / crypto.getRandomValues), registry = code-registry.json
+# + resolve-map.json. A resolver cannot find a code hidden in a private,
+# hidden or login-only place; unregistered codes fall back to exact web search.
+def validate_code(v):
+    """True for Dragonfly-<12> or bare <12> (62-symbol alphabet)."""
+    return bool(re.fullmatch(r"[A-Za-z0-9]{12}", bare_code(v)))
 def mint_code(taken=()):
-    """Own 12-char code (upper+lower+digits), unique vs taken, never reused."""
-    taken=set(taken)
+    """Mint one opaque 12-char code without replacement vs taken registry."""
+    taken={bare_code(c) for c in taken if c}
     while True:
         c="".join(secrets.choice(CODE_ALPHABET) for _ in range(12))
         if c not in taken: return c
+def mint_codes(n,taken=()):
+    """Mint n codes, none repeated within the batch or vs taken."""
+    taken={bare_code(c) for c in taken if c}; out=[]
+    for _ in range(n):
+        c=mint_code(taken); taken.add(c); out.append(c)
+    return out
+def bind_code(bindings,code,article):
+    """Bind code -> article (NOID binder); refuse rebinding to another slug."""
+    b=bare_code(code)
+    if not validate_code(b): raise ValueError(f"invalid Dragonfly code {code!r}")
+    old=bindings.get(b)
+    if old and old.get("slug")!=article.get("slug"):
+        raise ValueError(f"Dragonfly code {b} already bound to {old.get('slug')}")
+    bindings[b]=article; return bindings
+def resolve_code(bindings,code):
+    """Resolve Dragonfly-<12>/bare <12> -> bound article dict or None."""
+    return bindings.get(bare_code(code))
 
 # Site menu (Paulo 2026-12-21): whole site, two rows of five.
 # Row 1: Home + trophy, Start here, Sources, Statistics, Policies.

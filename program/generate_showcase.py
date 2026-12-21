@@ -129,7 +129,7 @@ if _legacy_path.exists():
 def _extend12(_slug, _old):
     _h = hashlib.sha256(f"{_slug}:{_old}".encode()).digest()
     return _old + CODE_ALPHABET[_h[0] % 62] + CODE_ALPHABET[_h[1] % 62]
-_taken = {bare_code(c) for c in _code_reg.values()} | {bare_code(a.get("code")) for a in _all_arts if a.get("code")}
+_taken = {bare_code(c) for c in _code_reg.values()} | {bare_code(c) for c in _legacy.values()} | {bare_code(a.get("code")) for a in _all_arts if a.get("code")}
 _seen_code = {}
 for _a in _all_arts:
     _slug = _a.get("slug", "")
@@ -367,6 +367,7 @@ resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><
 <h2>Find a code on the web</h2>
 <p>Put a code on an external page or in a comment? If that code is not registered on Dragonfly yet, resolving it above also shows exact web searches for it (Google, Bing and DuckDuckGo, in quotes) so you can find where it was placed. Honest limit: web search only finds a code after a search engine has indexed that page. It is not instant, and it cannot find a code in a private, hidden or login-only place.</p>
 <p>Programs can get the same searches as JSON, read-only, no sign-up: <code>GET https://d-fly.pages.dev/api/search/Dragonfly-SzPM65PEGhQE</code></p>
+<h2>How the resolver works</h2><p>Each Dragonfly code is minted once, without replacement, bound to one article in the Dragonfly registry, and resolved here code by code to that article. The model follows NOID (Nice Opaque Identifier), the open-source identifier minter, binder and resolver by John A. Kunze at the California Digital Library (BSD-type licence), adapted to this site: secure randomness, a public registry, and exact web search for a code that is not registered yet. No resolver can find a code hidden in a private, hidden or login-only place.</p>
 </main>
 {footer}<script>
 function dgResolve(v){{v=String(v||"").trim();if(!v)return null;
@@ -409,12 +410,16 @@ document.getElementById("dg-id").addEventListener("keydown",function(e){{if(e.ke
 function dgMint(){{var A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",o="",b=new Uint8Array(24);
 while(o.length<12){{crypto.getRandomValues(b);for(var i=0;i<b.length&&o.length<12;i++)if(b[i]<248)o+=A[b[i]%62]}}
 return "Dragonfly-"+o}}
-document.getElementById("dg-gen").onclick=function(){{var c=dgMint(),o=document.getElementById("dg-new");
-o.textContent=c;var cp=document.getElementById("dg-copy");cp.hidden=false;cp.textContent="Copy code";
+document.getElementById("dg-gen").onclick=function(){{var o=document.getElementById("dg-new");o.textContent="Generating\u2026";
+function show(c){{o.textContent=c;var cp=document.getElementById("dg-copy");cp.hidden=false;cp.textContent="Copy code";
 cp.onclick=function(){{function done(){{cp.textContent="Copied"}}
 if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(c).then(done,function(){{}});
 else{{var t=document.createElement("textarea");t.value=c;document.body.appendChild(t);t.select();
-try{{document.execCommand("copy");done()}}catch(e){{}}t.remove()}}}}}};
+try{{document.execCommand("copy");done()}}catch(e){{}}t.remove()}}}}}}
+function fresh(tries){{var c=dgMint();
+fetch("https://d-fly.pages.dev/api/search/"+c).then(function(r){{return r.json()}}).then(function(d){{
+if(d.registered&&tries<5)fresh(tries+1);else show(c)}}).catch(function(){{show(c)}})}}
+fresh(0)}};
 document.querySelectorAll("[data-ex]").forEach(function(b){{b.onclick=function(){{
 var i=document.getElementById("dg-id"),s=b.getAttribute("data-ex");i.value="";var n=0;
 var t=setInterval(function(){{i.value=s.slice(0,++n);if(n>=s.length){{clearInterval(t);dgShow()}}}},45)}}}});

@@ -132,6 +132,12 @@ check("v51 exact web search for unregistered code + /api/search, indexing limit 
           ["Find a code on the web","dgSearch","/api/search/","not instant",
            "private, hidden or login-only"])
       and "serveSearchApi" in worker)
+check("v52 NOID-adapted minter/binder/resolver, credit+licence, no hidden-place promise",
+      all(x in (R/"resolver.html").read_text(encoding="utf-8") for x in
+          ["How the resolver works","NOID","Nice Opaque Identifier","BSD-type licence",
+           "without replacement","private, hidden or login-only"])
+      and "NOID-inspired" in (R/"program/common.py").read_text(encoding="utf-8")
+      and "bound" in worker)
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]

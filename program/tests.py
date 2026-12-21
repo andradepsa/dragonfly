@@ -441,4 +441,18 @@ check("v51 exact web search for unregistered code + /api/search, indexing limit 
           "Not registered on Dragonfly yet","not instant","private, hidden or login-only"])
       and "serveSearchApi" in _wk and 'pathname.startsWith("/api/search/")' in _wk
       and "searchLinks" in _wk and "encodeURIComponent" in _wk)
+# v52 NOID-adapted minter/binder/resolver: mint without replacement, bind, resolve.
+import sys as _sys; _sys.path.insert(0,str(PATTERN/"program"))
+from common import mint_code as _mint, mint_codes as _mints, validate_code as _valid, bind_code as _bind, resolve_code as _resolve
+_batch=_mints(500,_reg.values()); _b={}
+_bind(_b,"Dragonfly-SzPM65PEGhQE",{"slug":"open-identifiers-for-science-communication"})
+try: _bind(_b,"SzPM65PEGhQE",{"slug":"other"}); _rebind=False
+except ValueError: _rebind=True
+check("v52 NOID-adapted mint/bind/resolve, no replacement, credit+licence stated",
+      len(set(_batch))==500 and not (set(_batch)&set(_reg.values()))
+      and all(_valid("Dragonfly-"+c) for c in _batch[:20]) and not _valid("Dragonfly-short")
+      and _resolve(_b,"SzPM65PEGhQE")["slug"]=="open-identifiers-for-science-communication" and _rebind
+      and "NOID" in _res and "BSD-type licence" in _res and "without replacement" in _res
+      and "bound" in _wk and "serveGenerateApi(request, env)" in _wk
+      and "NOID-inspired" in (R/"program/common.py").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
