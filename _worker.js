@@ -65,7 +65,11 @@ async function ensureSchema(db) {
     region TEXT NOT NULL DEFAULT '', city TEXT NOT NULL DEFAULT '',
     device TEXT NOT NULL DEFAULT '', browser TEXT NOT NULL DEFAULT '',
     os TEXT NOT NULL DEFAULT '', language TEXT NOT NULL DEFAULT '',
-    value REAL NOT NULL DEFAULT 0)`).run();
+    latitude REAL, longitude REAL, value REAL NOT NULL DEFAULT 0)`).run();
+  // Migration for databases created before the reader map existed.
+  for (const col of ["latitude", "longitude"]) {
+    try { await db.prepare(`ALTER TABLE dg_events ADD COLUMN ${col} REAL`).run(); } catch { /* already present */ }
+  }
   await db.prepare("CREATE INDEX IF NOT EXISTS dg_events_slug_day ON dg_events(slug, day)").run();
   await db.prepare("CREATE INDEX IF NOT EXISTS dg_events_day ON dg_events(day)").run();
 }
@@ -79,14 +83,18 @@ async function record(request, env, data) {
   await ensureSchema(env.DB);
   await env.DB.prepare(`INSERT INTO dg_events
     (ts,day,slug,discipline,event,visitor,session,is_bot,referrer_host,
-     utm_source,utm_medium,utm_campaign,country,region,city,device,browser,os,language,value)
-    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`)
+     utm_source,utm_medium,utm_campaign,country,region,city,device,browser,os,language,latitude,longitude,value)
+    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`)
     .bind(Date.now(), day, data.slug, clean(data.discipline, 40), data.event, visitor,
       clean(data.session, 40), BOT.test(ua) ? 1 : 0, clean(data.referrer_host, 120),
       clean(data.utm_source, 60), clean(data.utm_medium, 60), clean(data.utm_campaign, 80),
       clean(cf.country, 8), clean(cf.region, 60), clean(cf.city, 60),
       device(ua), browser(ua), os(ua),
       clean((request.headers.get("accept-language") || "").split(",")[0], 20),
+      // Approximate reader location for the map: Cloudflare city-level
+      // coordinates rounded to 0.1 degree (~11 km); never a raw IP.
+      Number.isFinite(+cf.latitude) ? Math.round(+cf.latitude * 10) / 10 : null,
+      Number.isFinite(+cf.longitude) ? Math.round(+cf.longitude * 10) / 10 : null,
       Number.isFinite(+data.value)
         ? Math.max(0, Math.min(+data.value, data.event === "scroll_depth" ? 100 : 86400)) : 0)
     .run();
@@ -133,7 +141,14 @@ async function summary(env, slug, days, discipline) {
        COALESCE(SUM(is_bot=0),0) events FROM dg_events
        WHERE ${where} AND ${col}<>'' GROUP BY ${col} ORDER BY views DESC LIMIT 15`).all()).results;
   }
-  return { slug: slug || null, discipline: discipline || null, days, totals, papers, daily, ...dims };
+  const locations = (await q(
+    `SELECT country, region, city, latitude, longitude,
+     COALESCE(SUM(event='view' AND is_bot=0),0) views,
+     COUNT(DISTINCT CASE WHEN event='view' AND is_bot=0 THEN visitor END) unique_readers
+     FROM dg_events WHERE ${where} AND latitude IS NOT NULL AND longitude IS NOT NULL
+     GROUP BY country, region, city, latitude, longitude
+     HAVING views > 0 ORDER BY views DESC LIMIT 200`).all()).results;
+  return { slug: slug || null, discipline: discipline || null, days, totals, papers, daily, locations, ...dims };
 }
 async function serveStats(request, env) {
   if (request.method === "OPTIONS") return new Response(null, { headers: cors() });
