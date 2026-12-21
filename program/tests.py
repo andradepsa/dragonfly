@@ -378,4 +378,23 @@ check("v42 triple check: showcase/git failures fail loud, never silent green",
       "showcase generation failed, nothing committed" in (R/"program/publish_batch.py").read_text()
       and "aborted_add_or_commit_failed" in (R/"program/glm_bridge.py").read_text()
       and "SHOWCASE ERROR (commit blocked)" in (R/".github/workflows/publish-articles.yml").read_text())
+# v43 triple check: bridge must not commit/push or say "published" when
+# publish_batch exited nonzero (report is written before the v42 exit).
+with tempfile.TemporaryDirectory() as _td:
+    _root=pathlib.Path(_td); (_root/".git").mkdir()
+    (_root/"latest-report.json").write_text(json.dumps({"approved":[{"slug":"x-paper"}]}))
+    _calls=[]; _orig_run=_bridge.subprocess.run
+    def _fake_run(cmd,**kw):
+        _calls.append(cmd)
+        return type("R",(),{"returncode":1,"stdout":"","stderr":"showcase generation failed"})()
+    _bridge.subprocess.run=_fake_run
+    try:
+        _rep=[{"slug":"x-paper","routed_to":str(_root/"article-inbox/x-paper.json")}]
+        _out=_bridge.publish_roots([_root],True,_rep)
+    finally:
+        _bridge.subprocess.run=_orig_run
+    _info=list(_out.values())[0]
+    check("v43 triple check: bridge blocks commit/push and 'published' on publish failure",
+          _info.get("git_push")=="aborted_publish_failed" and len(_calls)==1
+          and _rep[0]["status"]=="approved_not_published")
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

@@ -154,7 +154,14 @@ def publish_roots(roots,git_push=False,reports=None):
         except Exception: rep={"approved":[],"stdout":r.stdout[-2000:],"stderr":r.stderr[-2000:]}
         info={"publish_returncode":r.returncode,"publish_report":rep}
         approved={x.get("slug") for x in rep.get("approved",[])}
-        if git_push and approved and (root/".git").exists():
+        if git_push and approved and r.returncode!=0:
+            # Fail loud (triple check v43): publish_batch writes the
+            # report (approved included) BEFORE exiting nonzero on a
+            # showcase failure (v42). Committing here would push the
+            # stale listing and call it published, undoing v42.
+            info["git_push"]="aborted_publish_failed"
+            info["publish_error"]=((r.stderr or "")+(r.stdout or ""))[-500:]
+        elif git_push and approved and (root/".git").exists():
             allowed,stamp=_push_allowed(root)
             if not allowed:
                 info["git_push"]="deferred_min_10min_between_pushes_max_6_per_hour"
@@ -180,7 +187,10 @@ def publish_roots(roots,git_push=False,reports=None):
             dest=report.get("routed_to","")
             if dest and str(pathlib.Path(dest).parent.parent)==str(root):
                 report.update(info)
-                report["status"]="published" if report.get("slug") in approved else "approved_not_published"
+                # "published" only when publish succeeded and, if a push
+                # was requested, the push actually succeeded (v43).
+                _live=r.returncode==0 and (not git_push or info.get("git_push_returncode")==0)
+                report["status"]="published" if report.get("slug") in approved and _live else "approved_not_published"
     return out
 
 def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None):
