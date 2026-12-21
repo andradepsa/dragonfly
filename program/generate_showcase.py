@@ -19,7 +19,7 @@ orcid = CFG["author_orcid"]; orcid_url = CFG["author_orcid_url"]
 issn = CFG.get("issn", "PENDING-ISSN-REGISTRATION")
 license_url = CFG.get("license_url", "https://creativecommons.org/licenses/by/4.0/")
 license_name = CFG.get("license", "CC BY 4.0")
-desc = (f"{name}: a science communication website with scientific articles of up to "
+desc = (f"{name}: a science communication website with scientific articles of "
         "10 to 15 pages across 14 disciplines, in English, with URN, "
         "open PDF and LaTeX.")
 def _long_date(a):
@@ -31,12 +31,28 @@ def _long_date(a):
         return f"{dt.day} {dt.strftime('%B')} {dt.year}, {dt:%H:%M} UTC (GMT)"
     except ValueError:
         return ""
+# Central showcase aggregates every discipline project present locally, so the
+# static HTML (search robots / no-JavaScript readers) lists the real articles;
+# the script below still refreshes it live. A discipline showcase lists only
+# its own articles, where "none yet" can be the truth (Portuguese/English).
+_is_central = bool(CFG.get("projects"))
+_all_arts = [dict(a, _base="") for a in arts]
+if _is_central:
+    for _p in CFG["projects"]:
+        _f = R / "projects" / _p["repository"] / "articles.json"
+        if _f.exists():
+            try:
+                _all_arts += [dict(a, _base=_p["url"]) for a in json.loads(_f.read_text(encoding="utf-8"))]
+            except (ValueError, OSError):
+                pass
+_all_arts.sort(key=lambda a: str(a.get("published_at", "")), reverse=True)
 cards = "".join(
-    f'<li><a href="articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
+    f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
     f' — Dragonfly {html.escape(a.get("discipline",""))}'
     + (f' · Published <time datetime="{html.escape(str(a.get("published_at","")))}">{html.escape(_long_date(a))}</time>' if a.get("published_at") else "")
-    + '</li>' for a in arts
-) or "<li>No articles published yet. First batch in preparation.</li>"
+    + '</li>' for a in _all_arts
+) or ("<li>Loading articles…</li>" if _is_central else
+      "<li>No articles published yet. First batch in preparation.</li>")
 disc = "".join(f'<li><a href="{p["url"]}">Dragonfly {html.escape(p["discipline"])}</a></li>'
                for p in CFG.get("projects", [])) or \
        "".join(f"<li>Dragonfly {html.escape(d)}</li>" for d in CFG["disciplines"])
@@ -260,6 +276,26 @@ load(); setInterval(load,60000);
 
 # Scoreboard: own subpage, discreet trophy icon in menu (like Central).
 _disc_all = ["Mathematics","Portuguese","English","Chemistry","Physics","History","Geography","Biology","Philosophy","Sociology","Literature","General Knowledge","Computer Science","Game"]
+# Static scoreboard mirrors the JS result at generation time (central: all
+# disciplines aggregated above); JS refreshes today/total/latest live, so the
+# static HTML never claims 0 / "no articles" when articles exist. In a
+# discipline repo the other disciplines are not local: neutral loading text.
+_today_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+if _is_central and _all_arts:
+    _sb_rows = "".join(
+        f"<tr><td>{d}</td><td>{sum(1 for a in _all_arts if a.get('discipline')==d and str(a.get('published_at',''))[:10]==_today_utc)}</td>"
+        f"<td>{sum(1 for a in _all_arts if a.get('discipline')==d)}</td></tr>" for d in _disc_all)
+    _sb_today = str(sum(1 for a in _all_arts if str(a.get("published_at", ""))[:10] == _today_utc))
+    _sb_total = str(len(_all_arts))
+    _sb_latest = "".join(
+        f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
+        f' — {html.escape(a.get("discipline",""))}'
+        + (f' · {html.escape(_long_date(a))}' if _long_date(a) else "") + "</li>"
+        for a in _all_arts[:10])
+else:
+    _sb_rows = "".join(f"<tr><td>{d}</td><td>—</td><td>—</td></tr>" for d in _disc_all)
+    _sb_today = _sb_total = "—"
+    _sb_latest = "<li>Loading articles…</li>"
 scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name} — Scoreboard</title>
 <meta name="description" content="Articles published today and in total, by discipline, with the 10 latest articles.">
@@ -271,8 +307,8 @@ scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"
 {nav}<main id="main">
 <p><button id="refresh" type="button">Refresh</button> <span id="updated" aria-live="polite"></span></p>
 <table><thead><tr><th>Discipline</th><th>Today (UTC)</th><th>Total</th></tr></thead>
-<tbody id="rows"></tbody><tfoot><tr><td>All disciplines</td><td id="today-total">0</td><td id="grand-total">0</td></tr></tfoot></table>
-<h2>Latest 10 articles</h2><ol id="latest"><li>No articles published yet.</li></ol>
+<tbody id="rows">{_sb_rows}</tbody><tfoot><tr><td>All disciplines</td><td id="today-total">{_sb_today}</td><td id="grand-total">{_sb_total}</td></tr></tfoot></table>
+<h2>Latest 10 articles</h2><ol id="latest">{_sb_latest}</ol>
 <p><a href="./">← Home</a></p>
 </main>
 {footer}

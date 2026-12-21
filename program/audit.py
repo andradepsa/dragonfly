@@ -26,7 +26,7 @@ check("no invented ISSN, URN only (no ARK/Handle)",
       cfg["issn"].startswith("PENDING") and
       set(cfg["identifiers"])=={"urn_namespace"})
 shared = ["program/pre_test_article.py","program/publish_batch.py","program/generate_article.py",
-          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py","program/glm_bridge.py","program/github_api.py","article-inbox/schedule.md","article-inbox/README.md",
+          "program/generate_showcase.py","program/verify_publication.py","program/common.py","program/quality_check.py","program/glm_bridge.py","program/github_api.py","program/tests.py","article-inbox/schedule.md","article-inbox/README.md",
           "article-standard.md","article-schema.json","theoretical-base-sources.json",
           "organograma.html","game.js","stats.js",".github/workflows/publish-articles.yml"]
 for p in projects:
@@ -78,6 +78,8 @@ sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").ex
 check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+button, synced 14",
       'href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
       all(x in sb for x in ["Scoreboard","Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
+      "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in sb and
+      "up to 10 to 15" not in idx and "Falta" not in (R/"organograma.html").read_text(encoding="utf-8") and
       "scoreboard.html" in (R/"sitemap.xml").read_text() and
       all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects))
 check("central home: original, sources/statistics/organograma as subpage links only",
