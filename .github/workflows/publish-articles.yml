@@ -17,11 +17,15 @@ on:
     types: [dragonfly-article]
 permissions:
   contents: write
-concurrency:
-  group: dragonfly-publish-central
-  cancel-in-progress: false
+# No top-level concurrency here: the discipline caller already holds group
+# dragonfly-publish, and the same group in caller + reusable workflow
+# deadlocks the run. The job-level group below is a different name, so it
+# still serializes direct central runs without colliding with the caller.
 jobs:
   publish:
+    concurrency:
+      group: dragonfly-publish-job-${{ github.repository }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
