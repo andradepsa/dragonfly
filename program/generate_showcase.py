@@ -238,8 +238,8 @@ stats_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><met
 <p><label>Period <select id="days"><option value="0">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="365">Last year</option></select></label>
 <label>Search paper <input id="q" type="search" placeholder="title, slug or discipline"></label>
 <button id="refresh">Refresh</button> <span id="updated" aria-live="polite"></span></p>
-<div id="cards" class="cards"></div>
-<h2>Every paper</h2><div style="overflow-x:auto"><table id="papers"><thead><tr>
+<div id="cards" class="cards"><div class="card"><b>{_listing_total}</b>Published papers</div></div>
+<h2 id="papers-title">Every paper — {_listing_total} published</h2><p id="papers-note" aria-live="polite"></p><div style="overflow-x:auto"><table id="papers"><thead><tr>
 <th data-k="slug">Paper</th><th data-k="discipline">Discipline</th><th data-k="views">Views</th>
 <th data-k="unique_readers">Unique readers</th><th data-k="pdf_downloads">PDF downloads</th>
 <th data-k="tex_downloads">LaTeX downloads</th><th data-k="citation_copies">Citation copies</th>
@@ -257,19 +257,25 @@ stats_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><met
 <script src="reader-map.js"></script><script>
 var ENDPOINT=location.hostname==="d-fly.pages.dev"?"/api/stats":"https://d-fly.pages.dev/api/stats";
 var DATA=null,sortK="views",sortDir=-1;
+var PUBLISHED={_listing_total},CATALOG=[],CATALOG_TOTAL=null,DISCIPLINE={json.dumps(_disc_name)};
 function fmt(n){{return Number(n||0).toLocaleString("en-US")}}
 function esc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}
 function render(){{
   if(!DATA)return; var t=DATA.totals||{{}};
   document.getElementById("cards").innerHTML=[["Views",t.views],["Unique readers",t.unique_readers],
     ["PDF downloads",t.pdf_downloads],["LaTeX downloads",t.tex_downloads],["Citation copies",t.citation_copies],
-    ["Shares",t.shares],["Reading completions",t.reading_completions],["Papers",(DATA.papers||[]).length]]
+    ["Shares",t.shares],["Reading completions",t.reading_completions],["Published papers",PUBLISHED]]
     .map(function(x){{return '<div class="card"><b>'+fmt(x[1])+'</b>'+x[0]+'</div>'}}).join("");
+  document.getElementById("papers-title").textContent="Every paper — "+fmt(PUBLISHED)+" published";
+  var bySlug={{}};(DATA.papers||[]).forEach(function(p){{if(!DISCIPLINE||p.discipline===DISCIPLINE)bySlug[p.slug]=p}});
+  CATALOG.forEach(function(a){{if(!bySlug[a.slug])bySlug[a.slug]={{slug:a.slug,title:a.title,discipline:a.discipline,views:0,unique_readers:0,pdf_downloads:0,tex_downloads:0,citation_copies:0,shares:0,reading_completions:0,avg_reading_seconds:0,avg_scroll_percent:0,bot_events:0,last_event_at:null}}}});
+  var allRows=Object.keys(bySlug).map(function(k){{return bySlug[k]}});
+  document.getElementById("papers-note").textContent=(allRows.length<PUBLISHED?"Showing "+fmt(allRows.length)+" of "+fmt(PUBLISHED)+" published papers (papers with statistics first; the published count above is the full total).":"All "+fmt(PUBLISHED)+" published papers are listed below, including papers with no views yet (shown as 0).");
   var q=document.getElementById("q").value.toLowerCase();
-  var rows=(DATA.papers||[]).filter(function(p){{return !q||(p.slug+" "+p.discipline).toLowerCase().includes(q)}})
+  var rows=allRows.filter(function(p){{return !q||(p.slug+" "+(p.title||"")+" "+p.discipline).toLowerCase().includes(q)}})
     .sort(function(a,b){{var x=a[sortK],y=b[sortK];return (typeof x==="string"?x.localeCompare(y):(x||0)-(y||0))*sortDir}});
   document.querySelector("#papers tbody").innerHTML=rows.map(function(p){{return "<tr><td>"+esc(p.slug)+"</td><td>"+esc(p.discipline)+"</td><td>"+fmt(p.views)+"</td><td>"+fmt(p.unique_readers)+"</td><td>"+fmt(p.pdf_downloads)+"</td><td>"+fmt(p.tex_downloads)+"</td><td>"+fmt(p.citation_copies)+"</td><td>"+fmt(p.shares)+"</td><td>"+fmt(p.reading_completions)+"</td><td>"+fmt(p.avg_reading_seconds)+"</td><td>"+fmt(p.avg_scroll_percent)+"</td><td>"+fmt(p.bot_events)+"</td><td>"+(p.last_event_at?new Date(p.last_event_at).toLocaleString("en-GB"):"—")+"</td></tr>"}}).join("")
-    ||'<tr><td colspan="13">No paper statistics yet. The first published paper starts counting automatically.</td></tr>';
+    ||'<tr><td colspan="13">'+(PUBLISHED?"No paper matches the search.":"No papers published yet.")+'</td></tr>';
   var daily=DATA.daily||[],max=Math.max(1,...daily.map(function(d){{return d.views||0}}));
   document.getElementById("daily").innerHTML=daily.slice(-30).map(function(d){{return '<p>'+esc(d.day)+' — '+fmt(d.views)+' views, '+fmt(d.unique_readers)+' unique readers, '+fmt(d.pdf_downloads)+' PDF, '+fmt(d.tex_downloads)+' LaTeX</p><div class="bar" style="width:'+Math.round(100*(d.views||0)/max)+'%"></div>'}}).join("")||"<p>No daily data yet.</p>";
   var labels={{referrers:"Referrers",countries:"Countries",regions:"Regions",cities:"Cities",devices:"Devices",browsers:"Browsers",operating_systems:"Operating systems",languages:"Languages",utm_sources:"Campaign sources",utm_mediums:"Campaign mediums",utm_campaigns:"Campaigns",disciplines:"Disciplines"}};
@@ -278,7 +284,18 @@ function render(){{
     var v=(DATA[k]||[]).map(function(x){{return esc(x.name)+": "+fmt(x.views)+" views"}}).join(" · ");
     return "<p><strong>"+labels[k]+":</strong> "+(v||"—")+"</p>"}}).join("");
 }}
+function loadCatalog(){{
+  return fetch("articles-index.json").then(function(r){{return r.ok?r.json():null}}).then(function(m){{
+    if(!m)return; if(typeof m.total==="number")PUBLISHED=m.total;
+    var shards=m.shards||[];
+    if(CATALOG_TOTAL===PUBLISHED&&CATALOG.length)return;
+    if(PUBLISHED>5000){{CATALOG=m.latest||[];CATALOG_TOTAL=PUBLISHED;return;}}
+    return Promise.all(shards.map(function(f){{return fetch(f).then(function(r){{return r.ok?r.json():[]}}).catch(function(){{return[]}})}}))
+      .then(function(parts){{CATALOG=[].concat.apply([],parts);CATALOG_TOTAL=PUBLISHED;}});
+  }}).catch(function(){{}});
+}}
 function load(){{
+  loadCatalog().then(function(){{if(DATA)render()}});
   var days=document.getElementById("days").value;
   fetch(ENDPOINT+"?days="+days).then(function(r){{return r.json().then(function(d){{return{{ok:r.ok,d:d}}}})}})
    .then(function(x){{ if(!x.ok) throw new Error(x.d.error||"statistics unavailable");

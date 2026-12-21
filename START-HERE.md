@@ -424,7 +424,12 @@ Games and Culture.
 Unlike the Central de Estudos, **every paper shows all its statistics on its
 own page**, and there is a dashboard subpage: https://d-fly.pages.dev/stats
 (totals, sortable/searchable table of all papers, 7/30/365-day/all filter,
-daily chart, auto-refresh 60 s). Counted automatically per paper, nothing
+daily chart, auto-refresh 60 s). The **Published papers** card and the
+"Every paper — N published" heading show the full published total from
+`articles-index.json` (12 on 2026-12-20), never only the papers that already
+have views/events; the table merges the catalogue (index shards) with the
+statistics, so a published paper with no views yet still appears, with 0.
+Counted automatically per paper, nothing
 to configure: views, unique readers, PDF downloads, LaTeX downloads,
 citation copies, shares, reading completions, average reading time, average
 scroll depth, referrers, countries/regions/cities, devices, browsers,

@@ -44,6 +44,8 @@ if not ((R/"projects.json").exists() and (R/"projects").is_dir()):
           and all("abstract" not in a for x in _m.get("shards",[]) for a in json.loads((R/x).read_text()))
           and f"{len(_own)} article(s) published" in (R/"articles/index.html").read_text()
           and "<sitemapindex" in (R/"sitemap.xml").read_text())
+    _st=(R/"stats.html").read_text()
+    check(f"[{disc}] stats published count = catalogue total, not papers with events",f"<b>{len(_own)}</b>Published papers" in _st and f"Every paper — {len(_own)} published" in _st and '["Published papers",PUBLISHED]' in _st and "loadCatalog" in _st and "articles-index.json" in _st and '["Papers",(DATA.papers' not in _st)
     check(f"[{disc}] batch 500 config",cfg.get("publishing",{}).get("max_per_batch")==500)
     print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
 r=subprocess.run([sys.executable,"program/pre_test_article.py","examples/example-article.json"],cwd=R,capture_output=True,text=True)
@@ -269,6 +271,10 @@ check("all-articles listing (Central layered index): central+14 formula total=li
       and all(_listing_formula(R/"projects"/x["repository"],len(json.loads((R/"projects"/x["repository"]/"articles.json").read_text())))
               and 'href="articles/">All articles' in (R/"projects"/x["repository"]/"index.html").read_text()
               and x.get("articles_index","").endswith("/articles-index.json") for x in ps))
+_st=(R/"stats.html").read_text(); _man=json.loads((R/"articles-index.json").read_text())
+check("stats published count = 12 catalogue total (not papers with events), table merges catalogue+stats, zero-view papers listed",
+      _man["total"]==12 and "<b>12</b>Published papers" in _st and "Every paper — 12 published" in _st
+      and '["Published papers",PUBLISHED]' in _st and "loadCatalog" in _st and "articles-index.json" in _st
+      and '["Papers",(DATA.papers' not in _st and "including papers with no views yet" in _st
+      and "Published papers" in (R/"START-HERE.md").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
-
-
