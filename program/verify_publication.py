@@ -45,13 +45,15 @@ def verify(a,ids,base):
     _q=quality_report(a)
     if not _q["approved"]: e.append(f"content quality {_q['score']}/100 below minimum {QUALITY_MIN}")
     d=pathlib.Path(base)/"articles"/a["slug"]
-    for f in ("article.json","article.tex","article.pdf"):
+    for f in ("index.html","article.json","article.tex","article.pdf"):
         if not (d/f).exists(): e.append(f"missing {f}")
     if e: return e
-    # Single page + JSON (Paulo 2026-12-21): the page is mounted by the
-    # central Worker from article.json; verify data + template + Worker
-    # rendering contract together (no per-paper index.html may exist).
-    if (d/"index.html").exists(): e.append("per-paper index.html must not exist (single page + JSON)")
+    # One page pattern everywhere (Paulo 2026-12-21): per-paper page in
+    # the discipline with collapsed menu + site_nav, ready PDF/LaTeX,
+    # canonical central. No compile-on-click.
+    _page=(d/"index.html").read_text(encoding="utf-8")
+    for x in ('id="menu-btn"','id="menu-zone"','class="sitenav"','class="trophy"'):
+        if x not in _page: e.append(f"paper page off-pattern: missing {x}")
     _data=json.loads((d/"article.json").read_text(encoding="utf-8"))
     _pat=pathlib.Path(__file__).resolve().parent.parent
     h=(d/"article.json").read_text(encoding="utf-8")

@@ -628,14 +628,15 @@ _mb.addEventListener("click",function(){{_pin=!_pin;_menu(_pin);}});
 addEventListener("keydown",function(e){{if(e.key==="Escape"){{_pin=false;_menu(false);_mb.focus();}}}});
 </script>
 </body></html>"""
-    # No per-paper HTML page anymore: only the JSON the single central
-    # page loads on display (plus article.tex/article.pdf beside it).
+    # Same pattern everywhere (Paulo 2026-12-21): per-paper page in the
+    # discipline, collapsed menu + site_nav, ready PDF/LaTeX beside it;
+    # canonical stays the central page. No compile-on-click.
     _data = {k: v for k, v in a.items() if k not in ("republish",)}
     _data.update({"code": display_code(ids.get("code", "")), "canonical": canonical,
                   "pdf_url": pdf_url, "tex_url": tex_url,
                   "published_iso": published_iso(a), "published_long": published_long(a)})
     (d / "article.json").write_text(json.dumps(_data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    (d / "index.html").unlink(missing_ok=True)  # old per-paper page retired
+    (d / "index.html").write_text(minify_html(page), encoding="utf-8")
     (d / "article.tex").write_text(build_tex(a, ids), encoding="utf-8")
     compile_pdf(d)
     return d

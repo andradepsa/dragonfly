@@ -75,7 +75,7 @@ r=subprocess.run([sys.executable,"program/publish_batch.py","--test"],cwd=R,capt
 report=json.loads((R/"test/latest-report.json").read_text())
 check("publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
 d=R/"test/articles/open-identifiers-for-science-communication"
-check("single page: JSON + tex + pdf generated, no per-paper index.html",all((d/f).exists() for f in ["article.json","article.tex","article.pdf"]))
+check("one pattern: paper page + JSON + tex + pdf generated, collapsed menu",all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]) and 'id="menu-btn"' in (d/"index.html").read_text() and 'class="trophy"' in (d/"index.html").read_text())
 check("pdf starts with %PDF",(d/"article.pdf").read_bytes()[:4]==b"%PDF")
 h=(d/"article.json").read_text()+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
 check("Dragonfly code only on the page, visible in Article information, no URN/ARK/Handle","<dt>Identifier</dt>" in h and "Dragonfly-" in h and "urn:m10" not in (d/"article.json").read_text() and ">URN<" not in h)
@@ -238,7 +238,7 @@ check("batch 500 GitHub-safe: central config+publish+bridge one push/batch, 10mi
       json.loads((R/"config.json").read_text())["publishing"]["max_per_batch"]==500
       and "max_per_batch',500" in pub_src and "deferred" in pub_src
       and all(x in (R/"program/glm_bridge.py").read_text() for x in ["publish_roots","_push_allowed","min_minutes_between_pushes","1 commit/push"]))
-check("scoreboard trophy/today/total/latest10/auto+refresh thin 14, static home/scoreboard current (no false none, no 'up to 10 to 15')",'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in (R/"scoreboard.html").read_text() and "up to 10 to 15" not in idx and all("up to 10 to 15" not in (R/f).read_text() for f in ["index.html","sources.html","policies.html","stats.html","scoreboard.html"]) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
+check("scoreboard trophy/today/start-end no-Total/latest10/auto+refresh thin 14, static home/scoreboard current (no false none, no 'up to 10 to 15')",'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Start–end (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in (R/"scoreboard.html").read_text() and "up to 10 to 15" not in idx and all("up to 10 to 15" not in (R/f).read_text() for f in ["index.html","sources.html","policies.html","stats.html","scoreboard.html"]) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps))
 check("SEO max + visibility: central single-page canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, no share buttons, defer, 1 h1, desc<=160",
       all(x in h for x in ['https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/',
         'https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf',
