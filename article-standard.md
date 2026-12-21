@@ -152,7 +152,7 @@ Visibility: Atom feed autodiscovery + sitemap link + PDF/LaTeX alternates
 in the head, sitemap
 with lastmod, Atom entries with summary/author/categories/PDF link, OAI
 records with dc:subject/dc:description. Speed: system fonts only (no
-webfont), minified inline CSS, deferred stats/game scripts, preconnect to
+webfont), minified inline CSS, every generated HTML page minified at generation (common.minify_html, script/style/pre untouched) and delivered compressed: Brotli on Cloudflare Pages, gzip on GitHub Pages; deferred stats/game scripts, preconnect to
 the statistics origin, lazy/async figures, content-visibility sections.
 Accessibility: skip link, landmarks, labelled controls, 44px targets,
 focus-visible, reduced-motion and forced-colors support, justified text.

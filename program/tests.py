@@ -299,4 +299,9 @@ check("SEO max all pages central+14 (title/desc/canonical/robots/OG+image/Twitte
       and (R/"oai.xml").read_text().count("<record>")==12
       and (R/"sitemap-articles-0001.xml").read_text().count("<url>")==12
       and "head_extra_for" in (R/"program/generate_showcase.py").read_text())
+check("every generated HTML minified (common.minify_html in article+showcase generators, script/pre untouched)",
+      "def minify_html" in (R/"program/common.py").read_text()
+      and "minify_html(page)" in (R/"program/generate_article.py").read_text()
+      and (R/"program/generate_showcase.py").read_text().count("minify_html(")>=8
+      and "> <" not in (R/"index.html").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

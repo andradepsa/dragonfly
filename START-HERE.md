@@ -61,7 +61,7 @@ explain the project.**
   Biology `bio000001`, Philosophy `phi000001`, Sociology `soc000001`,
   Literature `lit000001`, General Knowledge `gen000001`, Computer
   Science `com000001`, Game `gam000001` — professional justified pages,
-  SEO/visibility optimized, PDF 10-15 pages, quality >=85. Registries
+  SEO/visibility optimized, every generated HTML page minified (common.minify_html) and delivered compressed (Brotli on Cloudflare Pages, gzip on GitHub Pages), PDF 10-15 pages, quality >=85. Registries
   are append-only; never reuse a URN.
 - Scoreboard: https://d-fly.pages.dev/scoreboard (discreet trophy icon in
   the menu, auto-refresh; live for the central site and the published

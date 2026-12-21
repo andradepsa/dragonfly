@@ -8,7 +8,7 @@ Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
 English only.
 """
 import json, html, datetime, re, math, shutil, urllib.parse
-from common import R, CFG, PATTERN, slugify as _disc_slug
+from common import R, CFG, PATTERN, slugify as _disc_slug, minify_html
 
 # SINGLE PATTERN: shared assets live only in the central pattern; every
 # showcase generation refreshes the output copies in the data root.
@@ -47,7 +47,9 @@ if _org.exists():
             f'<meta name="twitter:description" content="{_d}">'
             '<meta name="twitter:image" content="https://d-fly.pages.dev/og-image.png">'
             f'<script type="application/ld+json">{_ld}</script>')
-        _org.write_text(_t.replace("</title>", "</title>" + _seo, 1), encoding="utf-8")
+        _org.write_text(minify_html(_t.replace("</title>", "</title>" + _seo, 1)), encoding="utf-8")
+    else:
+        _org.write_text(minify_html(_t), encoding="utf-8")
 arts = []
 if (R / "articles.json").exists():
     arts = json.loads((R / "articles.json").read_text(encoding="utf-8"))
@@ -232,7 +234,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <h2>Open access</h2><p>All articles are free to read, with open PDF and LaTeX, under <a href="{license_url}">{license_name}</a>. ISSN: {issn}. See <a href="policies.html">editorial policies, ethics and licensing</a>.</p>
 </main>
 {footer}</body></html>"""
-(R / "index.html").write_text(page, encoding="utf-8")
+(R / "index.html").write_text(minify_html(page), encoding="utf-8")
 
 policies = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name} — Editorial Policies, Ethics and Licensing</title>
@@ -255,7 +257,7 @@ policies = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 <h2>Contact</h2><p>Editorial contact via <a href="https://www.matematico10.com.br/">matematico10.com.br</a> · ORCID <a href="{orcid_url}">{orcid}</a>.</p>
 </main>
 {footer}</body></html>"""
-(R / "policies.html").write_text(policies, encoding="utf-8")
+(R / "policies.html").write_text(minify_html(policies), encoding="utf-8")
 
 # Theoretical base lives on its OWN subpage (sources.html), linked from home;
 # the home page itself stays as originally approved, without this section.
@@ -272,7 +274,7 @@ sources_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 <p><a href="./">← Home</a></p>
 </main>
 {footer}</body></html>"""
-(R / "sources.html").write_text(sources_page, encoding="utf-8")
+(R / "sources.html").write_text(minify_html(sources_page), encoding="utf-8")
 
 
 # Statistics dashboard: own subpage, linked from home (home itself only gains the link).
@@ -359,7 +361,7 @@ document.getElementById("q").oninput=render;
 document.querySelectorAll("#papers th").forEach(function(th){{th.onclick=function(){{var k=th.dataset.k;sortDir=sortK===k?-sortDir:-1;sortK=k;render()}}}});
 load(); setInterval(load,60000);
 </script></body></html>"""
-(R / "stats.html").write_text(stats_page, encoding="utf-8")
+(R / "stats.html").write_text(minify_html(stats_page), encoding="utf-8")
 
 
 # Scoreboard: own subpage, discreet trophy icon in menu (like Central).
@@ -441,7 +443,7 @@ async function load(){{
 document.getElementById("refresh").onclick=load;
 load(); setInterval(load,60000);
 </script></body></html>"""
-(R / "scoreboard.html").write_text(scoreboard_page, encoding="utf-8")
+(R / "scoreboard.html").write_text(minify_html(scoreboard_page), encoding="utf-8")
 
 
 # Start Here: complete handover so any AI given only this site URL can take
@@ -504,7 +506,7 @@ def _md_to_html(md):
 _sh = PATTERN / "START-HERE.md"
 if _sh.exists():
     _body = _md_to_html(_sh.read_text(encoding="utf-8"))
-    (R / "start-here.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    (R / "start-here.html").write_text(minify_html(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Start Here — {name}: complete handover for any AI</title>
 <meta name="description" content="Complete Dragonfly handover: any AI given only this URL can take over the whole project from zero.">
 <link rel="canonical" href="{base}start-here.html">
@@ -514,7 +516,7 @@ if _sh.exists():
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Start Here</h1><p>Complete handover for any AI taking over from zero. Source: <a href="{"START-HERE.md" if _is_central else "https://d-fly.pages.dev/START-HERE.md"}">START-HERE.md</a></p></header>
 {nav}<main id="main">
 {_body}
-</main>{footer}</body></html>""", encoding="utf-8")
+</main>{footer}</body></html>"""), encoding="utf-8")
 
 
 # --- All-articles listing pages + lightweight index (scalable by design) ---
@@ -721,7 +723,7 @@ for _n in range(1, _listing_pages + 1):
 {_foot}</body></html>"""
     _dir = R / "articles" if _n == 1 else R / "articles" / "page" / str(_n)
     _dir.mkdir(parents=True, exist_ok=True)
-    (_dir / "index.html").write_text(_pg, encoding="utf-8")
+    (_dir / "index.html").write_text(minify_html(_pg), encoding="utf-8")
 _page_root = R / "articles" / "page"
 if _page_root.exists():
     for _old in _page_root.iterdir():

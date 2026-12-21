@@ -45,6 +45,20 @@ def published_citation_date(a):
     return dt.strftime("%Y/%m/%d") if dt else ""
 
 # --- Shared helpers (single source; pre-test, quality, generators reuse) ---
+def minify_html(s):
+    """Safe HTML minification for every generated page (Paulo 2026-12-20):
+    delivery is already Brotli (Cloudflare) / gzip (GitHub Pages); this
+    shrinks the source too. script/style/pre/textarea bodies untouched."""
+    parts=re.split(r"(<(?:script|style|pre|textarea)\b.*?</(?:script|style|pre|textarea)>)",str(s),flags=re.S|re.I)
+    out=[]
+    for part in parts:
+        if re.match(r"<(?:script|style|pre|textarea)\b",part,re.I): out.append(part);continue
+        part=re.sub(r"<!--(?!\[if).*?-->","",part,flags=re.S)
+        part=re.sub(r">\s+<","><",part)
+        part=re.sub(r"[ \t]+\n","\n",part);part=re.sub(r"\n[ \t]+","\n",part)
+        part=re.sub(r"\n{2,}","\n",part)
+        out.append(part)
+    return "".join(out).strip()+"\n"
 def slugify(s):
     return re.sub(r"[^a-z0-9]+","-",str(s).lower()).strip("-")
 def sentences(t):

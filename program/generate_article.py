@@ -12,7 +12,7 @@ only the ORCID identifies the author in the paper.
 """
 import html,pathlib,json,os,re,shutil,subprocess,urllib.parse
 from verify_publication import ref_text
-from common import R,CFG,published_iso,published_long,published_citation_date,slugify
+from common import R,CFG,published_iso,published_long,published_citation_date,slugify,minify_html
 def esc(s): return html.escape(str(s))
 def article_base(a):
     """Canonical base of the discipline site that actually hosts the article.
@@ -615,7 +615,7 @@ var p=h.scrollHeight>innerHeight?100*scrollY/(h.scrollHeight-innerHeight):0;
 document.getElementById("progress").style.width=Math.min(100,Math.max(0,p))+"%";}});}},{{passive:true}});
 </script>
 </body></html>"""
-    (d / "index.html").write_text(page, encoding="utf-8")
+    (d / "index.html").write_text(minify_html(page), encoding="utf-8")
     (d / "article.tex").write_text(build_tex(a, ids), encoding="utf-8")
     compile_pdf(d)
     return d
