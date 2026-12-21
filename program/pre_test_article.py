@@ -173,13 +173,13 @@ def validate(a):
         if re.search(r"\b"+re.escape(x)+r"\b",txt): e.append(f"placeholder not allowed: {x}")
     return e
 def correction_report(a,errors=None):
-    """Self-sufficient block to paste to the GLM (Paulo 2026-12-21): every
+    """Self-sufficient block for the Muse that wrote the paper (Paulo 2026-12-21): every
     error already states where (field/section/reference number), current
-    value, required value and exact action, so the GLM corrects without
+    value, required value and exact action, so the writing Muse corrects without
     interpreting and nobody has to indicate the correction by hand."""
     if errors is None: errors=validate(a)
     slug=a.get("slug","(missing slug)") if isinstance(a,dict) else "(not a JSON object)"
-    lines=["=== DRAGONFLY CORRECTION REPORT - paste this whole block to the GLM ===",
+    lines=["=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===",
      f"Article slug: {slug} | discipline: {a.get('discipline') if isinstance(a,dict) else '?'} | article_type: {a.get('article_type') if isinstance(a,dict) else '?'}",
      "Fix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.",
      "Return the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).",

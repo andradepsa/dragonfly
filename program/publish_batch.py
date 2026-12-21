@@ -82,7 +82,7 @@ def main():
             _where=f" at line {ex.lineno}, column {ex.colno}" if isinstance(ex,json.JSONDecodeError) else ""
             _reason=f"invalid JSON in {f.name}{_where}: {ex}; fix the JSON syntax exactly there (check quotes, commas, braces and HTML entities like &quot; - use plain \" inside strings), return the complete corrected JSON"
             rejected.append({"file":f.name,"reasons":[_reason],
-              "correction_report":"=== DRAGONFLY CORRECTION REPORT - paste this whole block to the GLM ===\n1. "+_reason+"\n=== END OF CORRECTION REPORT ==="}); continue
+              "correction_report":"=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\n1. "+_reason+"\n=== END OF CORRECTION REPORT ==="}); continue
         try:
             errors=validate(a)
         except Exception as ex:

@@ -354,10 +354,10 @@ def quality_report(a):
             "criteria": crit}
 
 def correction_block(rep, slug=""):
-    """Self-sufficient block to paste to the GLM: where, current value,
+    """Self-sufficient block for the Muse that wrote the paper: where, current value,
     required value and exact action for every barred item, no
     interpretation needed (Paulo 2026-12-21)."""
-    lines = ["=== DRAGONFLY CORRECTION REPORT - paste this whole block to the GLM ===",
+    lines = ["=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===",
              f"Article slug: {slug or '(see JSON slug field)'}",
              "Fix ONLY the items below. Do not change the slug, discipline or article_type.",
              "Return the COMPLETE corrected JSON (not a diff, not an explanation).",

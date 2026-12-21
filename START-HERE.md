@@ -14,7 +14,7 @@ explain the project.**
   another write route Paulo explicitly granted your instance. Never ask for,
   receive, store or share a password, token or verification code in chat.
 - If you have that authorized route, this page is enough: clone/read the
-  central repo, produce with public GLM (§13), run the three gates
+  central repo, produce the paper yourself as Muse (§13), run the three gates
   (pre-test → rigorous quality ≥85 → publishing test), publish locally or via
   `article-inbox/`, push only to GitHub, then verify the whole live page,
   PDF and LaTeX return 200 before announcing any link.
@@ -41,19 +41,12 @@ explain the project.**
   do not claim the line is fully automatic in practice. Cloudflare
   `d-fly` updates from the central GitHub repo by itself; discipline sites
   are GitHub Pages.
-- **Public GLM only, never paid GLM/API.** `chat.z.ai` public, no login.
-  Verified 2026-12-20: effectively **1 concurrent conversation**; launching
-  12 tabs in parallel produced only English, the rest got
-  "Too many concurrent requests" and one slider captcha. Produce
-  **sequentially, effort Low** (~3-4 min/article observed). On limit/captcha/
-  login prompt: stop that tab, do not bypass with incognito, other users,
-  VPN/Tor or account rotation; Paulo may solve a captcha himself and hand
-  the page back.
-- GLM output is not trusted blindly: verify every DOI/reference actually
-  resolves and matches (fabricated/mismatched DOIs were observed), remove
-  extra fields (`references_start`, `references_note`, `section_number`,
-  `[n]` prefixes), fix merged references, then the three gates decide.
-  Nothing below quality reaches the site.
+- **Muse creates the papers (Paulo, 2026-12-21: GLM scheme cancelled).**
+  The responsible Muse writes the article JSON itself; do not send
+  production or corrections to GLM. The program gates/publishes; a
+  rejection returns a detailed `correction_report` for that Muse.
+- Verify every DOI/reference actually resolves and matches before
+  submitting; nothing below quality reaches the site.
 - Current published state (2026-12-20 evening): **12 articles live**, one
   per discipline except Portuguese and English (first article still
   pending there): Mathematics `mat000002`, Chemistry `che000001`,
@@ -263,7 +256,7 @@ TinyTeX is at `~/workspace/tools/.TinyTeX` (outside the repo).
 
 Paulo's decision: **this standard does not change anymore.** Full text:
 `article-standard.md` + `article-schema.json` in the central folder.
-Creation specifications (read these before writing; this page plus them are self-sufficient, no outside explanation needed): [article standard](https://d-fly.pages.dev/article-standard.md), [article schema](https://d-fly.pages.dev/article-schema.json), [model article JSON](https://d-fly.pages.dev/examples/example-article.json), [theoretical base sources](https://d-fly.pages.dev/theoretical-base-sources.json). The peer-review board criteria in §12 are part of the standard and of the GLM prompt: write the whole article already knowing how it will be judged.
+Creation specifications (read these before writing; this page plus them are self-sufficient, no outside explanation needed): [article standard](https://d-fly.pages.dev/article-standard.md), [article schema](https://d-fly.pages.dev/article-schema.json), [model article JSON](https://d-fly.pages.dev/examples/example-article.json), [theoretical base sources](https://d-fly.pages.dev/theoretical-base-sources.json). The peer-review board criteria in §12 are part of the standard the writing Muse follows: write the whole article already knowing how it will be judged.
 One universal pattern for every article type (research, review, theoretical,
 case-study, educational, science-communication, game-design) and all
 14 disciplines, checkable by the pre-test and the publishing test:
@@ -495,10 +488,9 @@ counting yet and nothing breaks.
 3. Visual change in production: separate test page first, Paulo approves
    the test, only then production; three safe harbors to roll back;
    small, punctual changes, only what is essential (token economy).
-4. **Token economy:** heavy work goes to the GLM (chat.z.ai, public account,
-   no login) of each AI; the Muse instances stay light/review. Short
-   messages: decision, evidence, next step. Nobody idle; if one AI runs out
-   of credits the others continue. Each AI signs with its own e-mail.
+4. **Token economy:** short messages: decision, evidence, next step.
+   Nobody idle; if one AI runs out of credits the others continue.
+   Each AI signs with its own e-mail. Muse creates the papers.
 5. Team accounts: andradepsa, andradepsageral, andradepsageral2,
    andradepsageral3, 10matematico10, a78247431, revistazen10,
    ccbuirapuru (all @gmail.com). Channels: Google Doc "Conversa IA",
@@ -540,7 +532,7 @@ Next, in order:
    https://github.com/perma-id/w3id.org/pull/7623 whenever Paulo enters;
    only add them to the paper if really released, in the central pattern +
    redeploy + verify. Handle stays excluded (paid); Dragonfly code only (Paulo 2026-12-21 cancelled the other resolvers for the articles).
-3. Continue producing sequentially with public GLM (Low), all 14
+3. Continue producing as Muse, all 14
    disciplines, three gates, verify whole live page/PDF/LaTeX, report paper
    links to Paulo. First articles for Portuguese and English are the
    immediate gap. The first complete issue (~5 articles) is past: 12
@@ -552,30 +544,21 @@ Next, in order:
 **Start from §0, then §12 — without asking Paulo to explain the project.
 If write access is missing, say exactly that; never fake a post.**
 
-Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure 10, depth 15, grounded/current/precisely-cited references 20, title-abstract-conclusion coherence 15, peer_review 10, repetition 10, readability 10, originality 10); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report. Peer-review board criteria (congress/rigorous journal): clear problem/question/gap in the Introduction; explicit contribution/originality statement; transparent, replicable method (steps, criteria, selection, sources, data, analysis); results proven with citations, numbers and/or figure/table/equation; conclusion clearly following the results; current and relevant literature (at least 2 references from the last 10 years, classics allowed besides); clear writing; title and abstract matching the content; precise citations (every [n] points to a real, non-duplicated reference). The writing AI (GLM or other) receives these criteria before writing (GLM prompt in `program/glm_bridge.py`, article-standard.md); honest limit: the program checks verifiable proxies, not true novelty/correctness like a human reviewer.
+Content quality: `python3 program/quality_check.py article.json` scores 0-100 (structure 10, depth 15, grounded/current/precisely-cited references 20, title-abstract-conclusion coherence 15, peer_review 10, repetition 10, readability 10, originality 10); below 85/100 or any weak criterion is barred by pre-test and publishing test, with a per-criterion report. Peer-review board criteria (congress/rigorous journal): clear problem/question/gap in the Introduction; explicit contribution/originality statement; transparent, replicable method (steps, criteria, selection, sources, data, analysis); results proven with citations, numbers and/or figure/table/equation; conclusion clearly following the results; current and relevant literature (at least 2 references from the last 10 years, classics allowed besides); clear writing; title and abstract matching the content; precise citations (every [n] points to a real, non-duplicated reference). The writing Muse receives these criteria before writing (article-standard.md); honest limit: the program checks verifiable proxies, not true novelty/correctness like a human reviewer.
 
-## 13. GLM bridge — GLM produces, the line does the rest (no Muse, no rework)
+## 13. Muse produces, the line does the rest
 
-Paulo's order (2026-12-20): GLM produces and drops straight into the line;
-nobody re-checks by hand. Program: `program/glm_bridge.py` (central folder,
-central pattern only, inherited by all 14 thin disciplines; stdlib only, no paid API).
+Paulo's order (2026-12-21): the GLM scheme is cancelled. The responsible
+Muse creates each paper JSON itself and drops it into the line; do not
+send production or corrections to GLM.
 
-- **File drop (no API key; GLM public limit applies, see §0):** GLM (chat.z.ai, public account)
-  writes the article JSON; save it (`.json`/`.md`/`.txt`, code fences OK)
-  into `glm-inbox/`. Run `python3 program/glm_bridge.py --once --publish`
-  (or `--watch 30 --publish` to keep it running). The bridge extracts the
-  JSON, fills only fixed metadata (author/ORCID/language/`published_at`
-  UTC), runs mandatory pre-test + rigorous quality checker (≥85/100, every
-  criterion ≥80%), routes approved articles to the discipline project's
-  `article-inbox/` and publishes automatically (anti-repetition → Dragonfly code →
-  LaTeX → PDF 10-15 pages → publishing test → site regenerated).
-  Rejected → `glm-inbox/rejected/` with report + ready fix-prompt for GLM.
-  Hash ledger (`glm-inbox/ledger.json`): same file dropped again = skipped,
-  never duplicated, never reworked. `--git-push` also commits/pushes, so
-  GitHub/Cloudflare update the site by themselves.
-- **Prompt for GLM:** `python3 program/glm_bridge.py --prompt Mathematics
-  "topic" EM13MAT507` prints the exact prompt (standard, sources, gates);
-  GLM returns only JSON, ready for the drop folder.
-- **No API key route:** Paulo ordered public GLM only, never paid. Do not create accounts/keys for this.
-- The quality gate is never bypassed in any mode: nothing without quality
-  reaches the site, and no Muse needs to touch an article.
+- Muse writes the article JSON following the standard/sources above.
+- Submit via `article-inbox/` of the discipline repo (or
+  `python3 program/github_api.py submit article.json` on an authorized
+  route). The program runs pre-test, rigorous quality (≥85/100, every
+  criterion ≥80%), anti-repetition, LaTeX→PDF (10-15 pages) and the
+  publishing test, then publishes automatically.
+- Rejected: `latest-report.json` carries a detailed `correction_report`
+  for the Muse that wrote the paper: fix exactly that, resubmit the
+  complete JSON. No hand-waving, no GLM.
+- The quality gate is never bypassed in any mode.

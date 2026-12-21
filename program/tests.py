@@ -240,7 +240,7 @@ check("correction report: readability note gives paragraph size, section and 350
 check("quality correction block: hard+notes numbered, paste-ready",
       "DRAGONFLY CORRECTION REPORT" in _qblock(_qb,base["slug"]) and "5500-6200" in _qblock(_qb,base["slug"])
       and "DRAGONFLY CORRECTION REPORT" in _qfmt(quality_report(bad),base["slug"]))
-check("publish_batch rejected carries correction_report for the GLM",
+check("publish_batch rejected carries correction_report for the writing Muse",
       "correction_report" in (R/"program/publish_batch.py").read_text()
       and "invalid JSON" in (R/"program/publish_batch.py").read_text()
       and "line {ex.lineno}" in (R/"program/publish_batch.py").read_text())
@@ -265,11 +265,11 @@ with tempfile.TemporaryDirectory() as _td:
           and (_tg/"article-inbox/open-identifiers-for-science-communication.json").exists()
           and (_in/"rejected/bad.report.json").exists()
           and "fix_prompt_for_glm" in (_in/"rejected/bad.report.json").read_text())
-check("glm bridge prompt documented, central pattern + slim thin 14 (no glm-inbox/og-image/processed copies)",
+check("Muse produces documented, glm bridge kept unused, central pattern + slim thin 14 (no glm-inbox/og-image/processed copies)",
       "ONLY the JSON" in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") and all(x in _bridge.build_prompt("Mathematics","Prime numbers","EM13MAT507") for x in ["clear problem/question/gap","contribution/originality","transparent and replicable","conclusion clearly follow the results","last 10 years","citations"])
       and (R/"program/glm_bridge.py").exists()
       and all(not (R/"projects"/x["repository"]/s).exists() for x in ps for s in ("glm-inbox","og-image.png","article-inbox/processed"))
-      and '"processed"' not in (R/"program/glm_bridge.py").read_text() and "glm_bridge" in (R/"START-HERE.md").read_text())
+      and '"processed"' not in (R/"program/glm_bridge.py").read_text() and "Muse creates the papers" in (R/"START-HERE.md").read_text() and "do not\nsend production or corrections to GLM" in (R/"START-HERE.md").read_text())
 check("batch 500 GitHub-safe: central config+publish+bridge one push/batch, 10min/6h guard, thin 14 inherit",
       json.loads((R/"config.json").read_text())["publishing"]["max_per_batch"]==500
       and "max_per_batch',500" in pub_src and "deferred" in pub_src
