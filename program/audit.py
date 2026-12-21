@@ -183,7 +183,7 @@ _reg63=json.loads((R/"code-registry.json").read_text(encoding="utf-8"))
 _rmap63=json.loads((R/"resolver-map.json").read_text(encoding="utf-8"))
 check("v63 code registered, discipline fallback, central sync workflow",
       _reg63.get("functions-mathematical-modeling-secondary-education-representations-review")=="uUU2K3lZFqxI"
-      and "uUU2K3lZFqxI" in _rmap63 and "disciplineCode" in worker
+      and "uUU2K3lZFqxI" not in _rmap63 and "disciplineCode" in worker
       and (R/".github/workflows/sync-central.yml").exists())
 print(f"\n{ok}/{tot} audit checks")
 sys.exit(0 if ok == tot else 1)
