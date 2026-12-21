@@ -80,13 +80,31 @@ check("scoreboard: trophy menu, today/total by discipline, latest 10, auto+butto
       all(x in sb for x in ["Scoreboard","Today (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
       "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in sb and
       "up to 10 to 15" not in idx and "Falta" not in (R/"organograma.html").read_text(encoding="utf-8") and
-      "scoreboard.html" in (R/"sitemap.xml").read_text() and
+      "scoreboard.html" in (R/"sitemap-pages.xml").read_text() and
       all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects))
 check("central home: original, sources/statistics/organograma as subpage links only",
       'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
       'href="organograma.html">Organization chart' in idx and
       'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx)
 src = json.loads((R/"theoretical-base-sources.json").read_text(encoding="utf-8"))
+def _listing_ok(root,total):
+    if not (root/"articles-index.json").exists() or not (root/"articles/index.html").exists(): return False
+    m=json.loads((root/"articles-index.json").read_text(encoding="utf-8"))
+    links=0
+    for n in range(1,m.get("pages",0)+1):
+        f=root/"articles/index.html" if n==1 else root/f"articles/page/{n}/index.html"
+        if not f.exists(): return False
+        links+=len(re.findall(r'<li><a href="[^"]*articles/[^"/]+/">',f.read_text(encoding="utf-8")))
+    return (m.get("total")==total and links==total and m.get("page_size")==100
+            and m.get("shard_size")==1000 and len(m.get("latest",[]))<=10
+            and sum(len(json.loads((root/x).read_text(encoding="utf-8"))) for x in m.get("shards",[]))==total
+            and "<sitemapindex" in (root/"sitemap.xml").read_text(encoding="utf-8"))
+_central_total=sum(len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))) for p in projects)
+check("all-articles listing formula (Central layered index): central+14 total=listing=manifest=shards, orphans 0",
+      _listing_ok(R,_central_total) and 'href="articles/">All articles' in idx
+      and all(_listing_ok(R/"projects"/p["repository"],len(json.loads((R/"projects"/p["repository"]/"articles.json").read_text(encoding="utf-8"))))
+              and 'href="articles/">All articles' in (R/"projects"/p["repository"]/"index.html").read_text(encoding="utf-8") for p in projects),
+      f"central total {_central_total}")
 check("theoretical base: 85 sources, 14 discipline bases",
       len(src["sources"]) == 85 and len(src["discipline_bases"]) == 14)
 print(f"\n{ok}/{tot} audit checks")
