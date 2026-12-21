@@ -639,7 +639,7 @@ ${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`)
     Object.keys(decl).map(k=>`<div><dt>${esc(k.replace(/_/g," ").replace(/\b\w/g,c=>c.toUpperCase()))}</dt><dd>${esc(decl[k])}</dd></div>`).join("")+"</dl></section>";
   const refs=(a.references||[]).map((r,i)=>{
     let t=esc(refText(r));
-    t=t.replace(/(https:\/\/[^\s&lt;]+)/g,'<a href="$1" rel="noopener">$1</a>');
+    t=t.replace(/(https:\/\/[^\s<]+)/g,'<a href="$1" rel="noopener">$1</a>');
     return `<li id="ref-${i+1}">${t}</li>`;}).join("");
   const badges=`<span class="badge">${esc(journal)}</span>`
     +(a.article_type?`<span class="badge plain">${esc(String(a.article_type).replace(/-/g," ").replace(/\b\w/g,c=>c.toUpperCase()))}</span>`:"")
