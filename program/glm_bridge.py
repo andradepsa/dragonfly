@@ -159,13 +159,22 @@ def publish_roots(roots,git_push=False,reports=None):
             if not allowed:
                 info["git_push"]="deferred_min_10min_between_pushes_max_6_per_hour"
             else:
-                subprocess.run(["git","add","-A"],cwd=root,capture_output=True)
-                subprocess.run(["git","commit","-m",f"Dragonfly: batch of {len(approved)} article(s)"],cwd=root,capture_output=True)
-                g=subprocess.run(["git","push"],cwd=root,capture_output=True,text=True)
-                info["git_push_returncode"]=g.returncode
-                if g.returncode==0:
-                    try: stamp.write_text(str(time.time()))
-                    except Exception: pass
+                _add=subprocess.run(["git","add","-A"],cwd=root,capture_output=True,text=True)
+                _com=subprocess.run(["git","commit","-m",f"Dragonfly: batch of {len(approved)} article(s)"],cwd=root,capture_output=True,text=True)
+                info["git_add_returncode"]=_add.returncode; info["git_commit_returncode"]=_com.returncode
+                if _add.returncode!=0 or _com.returncode!=0:
+                    # Fail loud (triple check v42): unchecked add/commit let
+                    # a push of nothing look like a published batch.
+                    info["git_push"]="aborted_add_or_commit_failed"
+                    info["git_error"]=((_add.stderr or "")+(_com.stderr or "")+(_com.stdout or ""))[-500:]
+                    g=None
+                else:
+                    g=subprocess.run(["git","push"],cwd=root,capture_output=True,text=True)
+                if g is not None:
+                    info["git_push_returncode"]=g.returncode
+                    if g.returncode==0:
+                        try: stamp.write_text(str(time.time()))
+                        except Exception as ex: info["git_stamp_error"]=str(ex)[:200]
         out[str(root)]=info
         for report in (reports or []):
             dest=report.get("routed_to","")

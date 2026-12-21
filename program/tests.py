@@ -373,4 +373,9 @@ check("v38 re-audit: fail-closed central aggregate, registry-before-unlink, dupl
       "central showcase aborted" in (R/"program/generate_showcase.py").read_text()
       and "approved_files" in (R/"program/publish_batch.py").read_text()
       and "redundant inbox copy removed" in (R/"program/publish_batch.py").read_text())
+# v42 triple check: no silent failures left in the publish path.
+check("v42 triple check: showcase/git failures fail loud, never silent green",
+      "showcase generation failed, nothing committed" in (R/"program/publish_batch.py").read_text()
+      and "aborted_add_or_commit_failed" in (R/"program/glm_bridge.py").read_text()
+      and "SHOWCASE ERROR (commit blocked)" in (R/".github/workflows/publish-articles.yml").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)

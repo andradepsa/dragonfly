@@ -147,4 +147,11 @@ def main():
     (base/"latest-report.json").parent.mkdir(parents=True,exist_ok=True)
     _write_json(base/"latest-report.json",report,indent=2)
     print(json.dumps(report,ensure_ascii=False,indent=2))
+    if _show_err:
+        # Fail closed (triple check v42): a showcase failure used to live
+        # only in latest-report.json with exit 0, so Actions stayed green
+        # and committed a stale listing. Nonzero stops the commit step;
+        # the inbox JSON is still in the repo, so a rerun loses nothing
+        # and no URN is consumed in the pushed history.
+        raise SystemExit(f"showcase generation failed, nothing committed: {_show_err}")
 if __name__=="__main__": main()
