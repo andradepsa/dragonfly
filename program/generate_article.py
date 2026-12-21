@@ -559,7 +559,7 @@ def generate(a, ids, base=R):
 <div id="menu-zone" aria-hidden="true"></div><button id="menu-btn" type="button" aria-expanded="false" aria-controls="paper-menu">Menu</button><header class="topbar" id="paper-menu"><div class="topbar-in">
 <a class="brand" href="../../" aria-label="Dragonfly home"><span class="fly" aria-hidden="true">🪰</span> Dragonfly</a>
 <span class="crumbs"><a href="../../">Dragonfly {esc(a['discipline'])}</a> › Article</span>
-{site_nav("../../")}
+{site_nav("../../",trophy=False)}
 </div></header>
 <div class="wrap">
 <div class="hero">

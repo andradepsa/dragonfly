@@ -55,7 +55,7 @@ def verify(a,ids,base):
     # the discipline with collapsed menu + site_nav, ready PDF/LaTeX,
     # canonical central. No compile-on-click.
     _page=(d/"index.html").read_text(encoding="utf-8")
-    for x in ('id="menu-btn"','id="menu-zone"','class="sitenav"','class="trophy"'):
+    for x in ('id="menu-btn"','id="menu-zone"','class="sitenav"'):
         if x not in _page: e.append(f"paper page off-pattern: missing {x}")
     _data=json.loads((d/"article.json").read_text(encoding="utf-8"))
     _pat=pathlib.Path(__file__).resolve().parent.parent
