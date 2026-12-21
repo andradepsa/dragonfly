@@ -54,7 +54,12 @@ function os(ua) {
   if (/linux/i.test(ua)) return "Linux";
   return "Other";
 }
+let _schemaReady = null;
 async function ensureSchema(db) {
+  if (!_schemaReady) _schemaReady = _ensureSchema(db).catch((e) => { _schemaReady = null; throw e; });
+  return _schemaReady;
+}
+async function _ensureSchema(db) {
   await db.prepare(`CREATE TABLE IF NOT EXISTS dg_events (
     id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER NOT NULL, day TEXT NOT NULL,
     slug TEXT NOT NULL, discipline TEXT NOT NULL DEFAULT '', event TEXT NOT NULL,
@@ -122,13 +127,13 @@ async function summary(env, slug, days, discipline) {
   const totals = await q(`SELECT ${AGG} FROM dg_events WHERE ${where}`).first();
   const papers = slug ? [] : (await q(
     `SELECT slug, discipline, ${AGG} FROM dg_events WHERE ${where}
-     GROUP BY slug, discipline ORDER BY views DESC, pdf_downloads DESC`).all()).results;
+     GROUP BY slug, discipline ORDER BY views DESC, pdf_downloads DESC LIMIT 5000`).all()).results;
   const daily = (await q(
     `SELECT day, COALESCE(SUM(event='view' AND is_bot=0),0) views,
      COALESCE(SUM(event='pdf_download' AND is_bot=0),0) pdf_downloads,
      COALESCE(SUM(event='tex_download' AND is_bot=0),0) tex_downloads,
      COUNT(DISTINCT CASE WHEN event='view' AND is_bot=0 THEN visitor END) unique_readers
-     FROM dg_events WHERE ${where} GROUP BY day ORDER BY day`).all()).results;
+     FROM dg_events WHERE ${where} GROUP BY day ORDER BY day DESC LIMIT 366`).all()).results.reverse();
   const dims = {};
   for (const [key, col] of [["referrers", "referrer_host"], ["countries", "country"],
       ["regions", "region"], ["cities", "city"],
@@ -179,7 +184,8 @@ async function serveDownload(request, env) {
   const to = url.searchParams.get("to") || "";
   let target;
   try { target = new URL(to); } catch { return json({ error: "invalid download target" }, 400); }
-  const allowedHost = ["d-fly.pages.dev", "andradepsa.github.io"].includes(target.hostname);
+  const allowedHost = target.protocol === "https:" &&
+    ["d-fly.pages.dev", "andradepsa.github.io"].includes(target.hostname);
   const allowedPath = target.pathname.endsWith(`/articles/${slug}/article.${file}`);
   const discipline = url.searchParams.get("discipline") || "";
   if (!SLUG.test(slug) || !allowedHost || !allowedPath || (discipline && !DISCIPLINES.has(discipline)))

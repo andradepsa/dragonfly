@@ -82,7 +82,7 @@ def target_root(discipline):
     for p in CFG.get("projects",[]):
         if p["discipline"]==discipline and (R/"projects"/p["repository"]).exists():
             return R/"projects"/p["repository"]
-    return R
+    return None  # never fall back to central: a paper belongs to its discipline
 
 def ledger_load(inbox):
     f=inbox/"ledger.json"
@@ -109,9 +109,26 @@ def process_article(a,source_name,inbox=INBOX,publish=False,git_push=False,targe
             json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
         return report
     root=pathlib.Path(target_override) if target_override else target_root(a["discipline"])
+    if root is None:
+        report={"file":source_name,"status":"rejected","slug":a.get("slug"),
+                "errors":[f"no discipline project found for {a['discipline']}; not routed to central"],
+                "quality":q,"fix_prompt_for_glm":fix_prompt(["route to the discipline project"],q)}
+        (inbox/"rejected").mkdir(parents=True,exist_ok=True)
+        (inbox/"rejected"/(pathlib.Path(source_name).stem+".report.json")).write_text(
+            json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+        return report
     dest_dir=root/"article-inbox"; dest_dir.mkdir(parents=True,exist_ok=True)
     dest=dest_dir/(a["slug"]+".json")
-    dest.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding="utf-8")
+    _new=json.dumps(a,ensure_ascii=False,indent=2)
+    if dest.exists() and dest.read_text(encoding="utf-8")!=_new:
+        report={"file":source_name,"status":"rejected","slug":a.get("slug"),
+                "errors":["a different article with this slug is already in the discipline inbox; not overwritten"],
+                "quality":q,"fix_prompt_for_glm":fix_prompt(["use a unique slug"],q)}
+        (inbox/"rejected").mkdir(parents=True,exist_ok=True)
+        (inbox/"rejected"/(pathlib.Path(source_name).stem+".report.json")).write_text(
+            json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+        return report
+    dest.write_text(_new,encoding="utf-8")
     report={"file":source_name,"status":"approved","slug":a["slug"],"discipline":a["discipline"],
             "quality_score":q["score"],"routed_to":str(dest)}
     if publish:  # single-article path kept for direct callers; inbox/produce batch below
@@ -184,8 +201,9 @@ def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None)
     if publish:
         roots=[pathlib.Path(r["routed_to"]).parent.parent for r in results if r.get("routed_to")]
         if roots: publish_roots(roots,git_push,results)
-        for r in results:  # ledger reflects final published status
-            pass
+        _final={r.get("slug"):r.get("status") for r in results if r.get("slug")}
+        for _h,_e in led.items():  # ledger reflects final published status
+            if _e.get("slug") in _final: _e["status"]=_final[_e["slug"]]
     ledger_save(inbox,led)
     return results
 

@@ -118,7 +118,7 @@ def verify(a,ids,base):
         ("citation_publication_date","citation_publication_date"),
         ("DC.date",f'name="DC.date" content="{published_iso(a)}"'),
         ("article:published_time",f'article:published_time" content="{published_iso(a)}"'),
-        ("JSON-LD datePublished",f'"datePublished": "{published_iso(a)}"')]:
+        ("JSON-LD datePublished",f'"datePublished":"{published_iso(a)}"')]:
         if needle not in h: e.append(f"page missing {label}")
     for s in a["sections"]:
         if html.escape(s["title"]) not in h or html.escape(s["text"][:60]) not in h: e.append(f"page missing section: {s['title']}")

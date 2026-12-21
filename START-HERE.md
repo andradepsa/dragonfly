@@ -61,7 +61,7 @@ explain the project.**
   Biology `bio000001`, Philosophy `phi000001`, Sociology `soc000001`,
   Literature `lit000001`, General Knowledge `gen000001`, Computer
   Science `com000001`, Game `gam000001` — professional justified pages,
-  SEO/visibility optimized, every generated HTML page minified (common.minify_html) and delivered compressed (Brotli on Cloudflare Pages, gzip on GitHub Pages), PDF 10-15 pages, quality >=85. Registries
+  SEO/visibility optimized, every generated HTML page minified (common.minify_html) and delivered compressed (Brotli on Cloudflare Pages, gzip on GitHub Pages), compact JSON-LD, minified external JS, Cloudflare _headers cache, deferred home game script, preconnect to discipline manifests on home/scoreboard, compact machine JSON (projects.json, articles-index.json, index shards) (no cache-bust for it on the scoreboard), PDF 10-15 pages, quality >=85. Registries
   are append-only; never reuse a URN.
 - Scoreboard: https://d-fly.pages.dev/scoreboard (discreet trophy icon in
   the menu, auto-refresh; live for the central site and the published
@@ -508,6 +508,9 @@ counting yet and nothing breaks.
    Dragonfly reuses that structure with papers instead of questions.
 7. Never invent: numbers (ISSN/NAAN/w3id/DOI), topics, references, prices,
    URLs, downloads, results. Gain only with panel proof; currently R$ 0.
+
+
+Logic audit v37/v38 (2026-12-20): central showcase regeneration aggregates discipline articles.json remotely when projects/ is absent and aborts untouched if a fetch fails (never wipes the listing to 0); approved inbox JSONs are deleted only after the registry is saved, so a crash mid-batch loses nothing and never reuses a URN; a paper of the wrong discipline, or any paper in the central repository, is rejected; anti-repetition is indexed (same thresholds); discipline statistics are scoped to that discipline; GLM bridge never routes to central by fallback and never overwrites a different inbox JSON; registry/articles/report writes are atomic; Actions enforces >=10 minutes between bot pushes and runs the showcase once (inside publish_batch).
 
 ## 12. Current state and next steps (2026-12-20)
 

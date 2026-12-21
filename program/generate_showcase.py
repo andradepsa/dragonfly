@@ -7,7 +7,7 @@ Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
 (schema.org Periodical). No invented registrations: ISSN stays marked pending until really registered.
 English only.
 """
-import json, html, datetime, re, math, shutil, urllib.parse
+import json, html, datetime, re, math, shutil, urllib.parse, urllib.request
 from common import R, CFG, PATTERN, slugify as _disc_slug, minify_html
 
 # SINGLE PATTERN: shared assets live only in the central pattern; every
@@ -27,7 +27,7 @@ if _org.exists():
         _ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage",
             "name": "Dragonfly — Organization Chart", "url": _u, "description": _d,
             "inLanguage": "en", "isPartOf": {"@type": "Periodical", "name": "Dragonfly",
-            "url": "https://d-fly.pages.dev/"}}, ensure_ascii=False)
+            "url": "https://d-fly.pages.dev/"}}, ensure_ascii=False,separators=(",",":"))
         _seo = (f'<meta name="description" content="{_d}">'
             f'<link rel="canonical" href="{_u}">'
             '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
@@ -80,11 +80,25 @@ _all_arts = [dict(a, _base="") for a in arts]
 if _is_central:
     for _p in CFG["projects"]:
         _f = R / "projects" / _p["repository"] / "articles.json"
+        _rows = None
         if _f.exists():
+            try: _rows = json.loads(_f.read_text(encoding="utf-8"))
+            except (ValueError, OSError): _rows = None
+        if _rows is None:
+            # The central REPOSITORY has no projects/ folder: without this
+            # fetch, regenerating the central site there listed 0 articles
+            # and wiped home/listing/feed/OAI/sitemap. Local copy wins
+            # (offline tests); live discipline articles.json is the fallback.
             try:
-                _all_arts += [dict(a, _base=_p["url"]) for a in json.loads(_f.read_text(encoding="utf-8"))]
-            except (ValueError, OSError):
-                pass
+                with urllib.request.urlopen(_p["articles_json"], timeout=20) as _r:
+                    _rows = json.loads(_r.read().decode("utf-8"))
+                if not isinstance(_rows, list): raise ValueError("articles.json is not a list")
+            except Exception as _ex:
+                # Fail closed (v38 re-audit): a network failure must never
+                # regenerate the central listing without this discipline
+                # (proved: 12 -> 0, exit 0). Keep the published site as is.
+                raise SystemExit(f"central showcase aborted: cannot fetch {_p['articles_json']} ({_ex}); listing left untouched")
+        _all_arts += [dict(a, _base=_p["url"]) for a in _rows if isinstance(a, dict)]
 _all_arts.sort(key=lambda a: str(a.get("published_at", "")), reverse=True)
 # All-articles listing (Central de Estudos layered-index pattern): light entry
 # with counts + paginated per-discipline listing, born ready for 10k/1M papers.
@@ -168,7 +182,7 @@ def head_extra_for(url, title, page_desc):
 <meta name="twitter:description" content="{page_desc}">
 <meta name="twitter:image" content="{OG_IMAGE}">
 <meta name="twitter:image:alt" content="Dragonfly — scientific articles">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",",":"))}</script>"""
 
 CSS = (":root{--bg:#0b0e17;--card:#121827;--text:#eaeef5;--muted:#a8b6cc;--gold:#f5a623;"
        "--gold-d:#c47b10;--gold-hi:#ffc857;--border:rgba(255,255,255,.07);"
@@ -222,11 +236,12 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{base}">
 <meta name="theme-color" content="#0b0e17">
+<link rel="preconnect" href="https://andradepsa.github.io" crossorigin>
 {head_extra_for(base, name + " — Science Communication and Scientific Articles", desc)}
 <style>{CSS}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name}</h1><p><strong>A science communication website</strong> with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID <a href="{orcid_url}">{orcid}</a>). Every article carries one persistent identifier — <strong>URN</strong> — with open PDF and LaTeX files.</p></header>
 {nav}<main id="main">
-<div id="dg-score" aria-live="polite"></div><script src="game.js"></script>
+<div id="dg-score" aria-live="polite"></div><script defer src="game.js"></script>
 <h2>🎮 Game</h2><p>Every article you read is a mission: <strong>+100 points</strong>, level up and earn badges — first article, 10 articles and all 14 disciplines.</p>
 <h2>Disciplines</h2><ul class="grid">{disc}</ul>
 <h2>Latest 12 articles</h2><ul id="dg-articles">{cards}</ul><p><a href="articles/">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}fetch("projects.json").then(r=>r.json()).then(ps=>Promise.all(ps.map(p=>fetch(p.articles_index||(p.url+"articles-index.json")).then(r=>r.ok?r.json():null).catch(()=>null).then(m=>m&&m.latest?m.latest.map(a=>({{...a,base:p.url}})):fetch(p.articles_json).then(r=>r.ok?r.json():[]).catch(()=>[]).then(as=>as.slice(0,12).map(a=>({{...a,base:p.url}}))))))).then(all=>{{const l=all.flat().sort((a,b)=>String(b.published_at||"").localeCompare(String(a.published_at||""))).slice(0,12);if(l.length)document.getElementById("dg-articles").innerHTML=l.map(a=>`<li><a href="${{a.base}}articles/${{encodeURIComponent(a.slug)}}/">${{dgEsc(a.title)}}</a> — Dragonfly ${{dgEsc(a.discipline)}}${{a.published_long?` · Published ${{dgEsc(a.published_long)}}`:""}}</li>`).join("")}}).catch(()=>{{}})</script>
@@ -309,7 +324,7 @@ stats_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><met
 <script src="reader-map.js"></script><script>
 var ENDPOINT=location.hostname==="d-fly.pages.dev"?"/api/stats":"https://d-fly.pages.dev/api/stats";
 var DATA=null,sortK="views",sortDir=-1;
-var PUBLISHED={_listing_total},CATALOG=[],CATALOG_TOTAL=null,DISCIPLINE={json.dumps(_disc_name)};
+var PUBLISHED={_listing_total},CATALOG=[],CATALOG_TOTAL=null,DISCIPLINE={json.dumps(_disc_name, separators=(',',':'))};
 function fmt(n){{return Number(n||0).toLocaleString("en-US")}}
 function esc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}
 function render(){{
@@ -349,7 +364,7 @@ function loadCatalog(){{
 function load(){{
   loadCatalog().then(function(){{if(DATA)render()}});
   var days=document.getElementById("days").value;
-  fetch(ENDPOINT+"?days="+days).then(function(r){{return r.json().then(function(d){{return{{ok:r.ok,d:d}}}})}})
+  fetch(ENDPOINT+"?days="+days+(DISCIPLINE?"&discipline="+encodeURIComponent(DISCIPLINE):"")).then(function(r){{return r.json().then(function(d){{return{{ok:r.ok,d:d}}}})}})
    .then(function(x){{ if(!x.ok) throw new Error(x.d.error||"statistics unavailable");
      DATA=x.d; render();
      document.getElementById("updated").textContent="Updated "+new Date().toLocaleTimeString("en-GB");
@@ -381,7 +396,7 @@ if _is_central and _all_arts:
         f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
         f' — {html.escape(a.get("discipline",""))}'
         + (f' · {html.escape(_long_date(a))}' if _long_date(a) else "") + "</li>"
-        for a in _all_arts[:12])
+        for a in _all_arts[:10])
 else:
     _sb_rows = "".join(f"<tr><td>{d}</td><td>—</td><td>—</td></tr>" for d in _disc_all)
     _sb_today = _sb_total = "—"
@@ -391,6 +406,7 @@ scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"
 <meta name="description" content="Articles published today and in total, by discipline, with the 10 latest articles.">
 <link rel="canonical" href="{base}scoreboard.html">
 <meta name="theme-color" content="#0b0e17">
+<link rel="preconnect" href="https://andradepsa.github.io" crossorigin>
 {head_extra_for(base + "scoreboard.html", name + " — Scoreboard", "Articles published today and in total, by discipline, with the 10 latest articles.")}
 <style>{CSS}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid var(--border);padding:8px 10px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{font-weight:700;color:var(--gold)}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 14px;cursor:pointer}}button:hover{{border-color:var(--gold)}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🏆 {name} — Scoreboard</h1><p>Articles published today (UTC) and in total, by discipline. Updates automatically.</p></header>
@@ -403,12 +419,12 @@ scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"
 </main>
 {footer}
 <script>
-var DISCIPLINES={json.dumps(_disc_all)};
+var DISCIPLINES={json.dumps(_disc_all, separators=(',',':'))};
 function esc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}
 function bust(u){{return u+(u.includes("?")?"&":"?")+"t="+Date.now()}}
-async function getJSON(u){{try{{var r=await fetch(bust(u),{{cache:"no-store"}});return r.ok?await r.json():null}}catch(e){{return null}}}}
+async function getJSON(u,fresh){{try{{var r=fresh===false?await fetch(u):await fetch(bust(u),{{cache:"no-store"}});return r.ok?await r.json():null}}catch(e){{return null}}}}
 async function load(){{
-  var projects=await getJSON("projects.json")||await getJSON("https://d-fly.pages.dev/projects.json")||[];
+  var projects=await getJSON("projects.json",false)||await getJSON("https://d-fly.pages.dev/projects.json",false)||[];
   var today=new Date().toISOString().slice(0,10),tt=0,grand=0,latestAll=[];
   var perDisc={{}}; DISCIPLINES.forEach(function(d){{perDisc[d]={{today:0,total:0}}}});
   await Promise.all(projects.map(async function(p){{
@@ -531,7 +547,7 @@ _idx_dir = R / "articles-index"; _idx_dir.mkdir(exist_ok=True)
 for _i in range(0, max(1, _listing_total), INDEX_SHARD_SIZE):
     _chunk = [_light(a) for a in _listing[_i:_i + INDEX_SHARD_SIZE]]
     _fn = f"{_i // INDEX_SHARD_SIZE + 1:04d}.json"
-    (_idx_dir / _fn).write_text(json.dumps(_chunk, ensure_ascii=False), encoding="utf-8")
+    (_idx_dir / _fn).write_text(json.dumps(_chunk, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
     _shards.append(f"articles-index/{_fn}")
 for _old in _idx_dir.glob("*.json"):
     if f"articles-index/{_old.name}" not in _shards: _old.unlink()
@@ -545,7 +561,7 @@ for _d in _disc_names:
     for _i in range(0, max(1, len(_mine)), INDEX_SHARD_SIZE):
         _fn = f"{_disc_slug(_d)}-{_i // INDEX_SHARD_SIZE + 1:04d}.json"
         (_disc_dir / _fn).write_text(
-            json.dumps(_mine[_i:_i + INDEX_SHARD_SIZE], ensure_ascii=False), encoding="utf-8")
+            json.dumps(_mine[_i:_i + INDEX_SHARD_SIZE], ensure_ascii=False, separators=(",",":")), encoding="utf-8")
         _files.append(f"articles-index/by-discipline/{_fn}")
     _discipline_shards[_d] = _files
 for _old in _disc_dir.glob("*.json"):
@@ -557,7 +573,7 @@ for _old in _disc_dir.glob("*.json"):
     "shards": _shards, "by_day": _by_day,
     "by_discipline": _by_discipline, "discipline_shards": _discipline_shards,
     "latest": [_light(a) for a in _listing[:12]],
-}, ensure_ascii=False), encoding="utf-8")
+}, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
 
 def _page_url(n):  # clean address, no .html (Central pattern)
     return base + "articles/" if n == 1 else f"{base}articles/page/{n}/"
@@ -588,7 +604,7 @@ if _listing_total:
                'placeholder="title, discipline or URN"></label> '
                '<button id="go" type="button">Search</button> '
                '<span id="qstat" aria-live="polite"></span></p><ul id="results"></ul>'
-               '<script>var SHARDS=' + json.dumps(_shards) + ';'
+               '<script>var SHARDS=' + json.dumps(_shards, separators=(',',':')) + ';'
                'function esc2(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}'
                'async function dgSearch(){var q=document.getElementById("q").value.trim().toLowerCase();'
                'var st=document.getElementById("qstat"),ul=document.getElementById("results");'
@@ -623,7 +639,7 @@ if _is_central:
                '<option value="" selected>Choose a discipline</option>'
                + _opts + '</select></label> '
                '<button id="filter" type="button">Filter</button></p>'
-               '<script>var DISCIPLINES=' + json.dumps(_disc_names) + ';'
+               '<script>var DISCIPLINES=' + json.dumps(_disc_names, separators=(',',':')) + ';'
                'function dgArticlesRoot(){return location.pathname.includes("/articles/page/")?"../../":"./"}'
                'document.getElementById("filter").onclick=function(){'
                'var v=document.getElementById("disc").value;'
@@ -711,7 +727,7 @@ for _n in range(1, _listing_pages + 1):
 <meta name="twitter:image" content="{OG_IMAGE}">
 <meta name="twitter:image:alt" content="Dragonfly — scientific articles">
 {_rel}
-<script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False, separators=(",",":"))}</script>
 <style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1 id="list-title">🪰 {_listing_title}</h1><p id="list-summary">{_listing_total} article(s) published, newest first. Page {_n} of {_listing_pages} ({LIST_PAGE_SIZE} per page).</p></header>
 {_nav}<main id="main">

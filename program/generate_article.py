@@ -239,9 +239,9 @@ __REFERENCES__
     repl={"__JOURNAL_UPPER__":tex_esc(journal.upper()),"__JOURNAL__":tex_esc(journal),
       "__ATYPE__":tex_esc(atype),
       "__ORCID_URL__":CFG["author_orcid_url"],"__ORCID__":CFG["author_orcid"],
-      "__TITLE_PLAIN__":a["title"].replace("{","").replace("}",""),
+      "__TITLE_PLAIN__":tex_esc(a["title"]),
       "__TITLE__":tex_esc(a["title"]),
-      "__KEYWORDS_PLAIN__":", ".join(a["keywords"]).replace("{","").replace("}",""),
+      "__KEYWORDS_PLAIN__":tex_esc(", ".join(a["keywords"])),
       "__KEYWORDS__":tex_esc(", ".join(a["keywords"])),
       "__ABSTRACT__":tex_body(a["abstract"]),
       "__META_LINE__":(r"\vspace{3pt}{\small\color{dggray}%s\par}"%tex_esc(" · ".join(meta))) if meta else "",
@@ -471,7 +471,7 @@ def generate(a, ids, base=R):
              "item": abase + "/"},
             {"@type": "ListItem", "position": 3, "name": a["title"],
              "item": canonical}]}]},
-        ensure_ascii=False).replace("</", "<\\/")
+        ensure_ascii=False,separators=(",",":")).replace("</", "<\\/")
     stats_base = "https://d-fly.pages.dev"
     def dl(file):
         q = urllib.parse.urlencode({"slug": a["slug"], "discipline": a["discipline"], "file": file,

@@ -53,7 +53,7 @@ check("GitHub API integrated, no key exposed (automatic GITHUB_TOKEN only)",
                     (R/"START-HERE.md").read_text(encoding="utf-8")))
 pub = (R/"program/publish_batch.py").read_text(encoding="utf-8")
 check("anti-repetition: registry + same batch, slug/title/abstract similarity",
-      "similarity_errors" in pub and "known.append(entry)" in pub and ">=0.5" in pub)
+      "similarity_errors" in pub and "_index(known,entry)" in pub and ">=0.5" in pub)
 check("rejected paper leaves nothing published; malformed JSON rejects only itself",
       "shutil.rmtree(out_dir)" in pub and "invalid JSON" in pub)
 check("max 500 per batch GitHub-safe (1 push/batch, 10min spacing, extras deferred)",

@@ -30,7 +30,7 @@ def validate(a):
     if not isinstance(a,dict): return ["article must be a JSON object"]
     for k in ("slug","title","abstract","discipline","author","orcid","language","article_type"):
         if not isinstance(a.get(k,""),str): e.append(f"{k} must be text"); a=dict(a); a[k]=""
-    if not re.fullmatch(r"[a-z0-9-]{8,100}",a.get("slug","")): e.append("invalid slug")
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",a.get("slug","")) or not (8<=len(a.get("slug",""))<=100): e.append("invalid slug")
     if not (30<=len(a.get("title",""))<=160): e.append("title must be 30-160 characters")
     if a.get("language")!="en": e.append('language must be "en" (English only)')
     if a.get("article_type") not in TYPES: e.append("article_type must be one of: "+", ".join(sorted(TYPES)))
@@ -108,6 +108,8 @@ def validate(a):
                 rows=f["rows"]
                 if not isinstance(rows,list) or not all(isinstance(r,list) and r for r in rows) or len({len(r) for r in rows})!=1:
                     e.append(f"table {i} rows must all have the same number of cells")
+    if "classification" in a and (not isinstance(a["classification"],list) or not all(isinstance(x,str) and x.strip() for x in a["classification"])):
+        e.append("classification must be a list of text labels")
     eqs=a.get("equations",[])
     if not isinstance(eqs,list) or not all(isinstance(x,str) and x.strip() for x in eqs):
         e.append("equations must be a list of LaTeX strings")
@@ -142,8 +144,9 @@ def validate(a):
     if found: e.append("Portuguese text found, articles are English only: "+", ".join(found))
     _q=quality_report(a)
     if not _q["approved"]:
-        _weak=", ".join(f"{k} {v['score']}/{v['max']}" for k,v in _q["criteria"].items() if v["score"]<v["max"]*0.7)
-        e.append(f"content quality {_q['score']}/100 below minimum {QUALITY_MIN} (weak: {_weak}); run program/quality_check.py for the full report")
+        _weak=", ".join(f"{k} {_q['criteria'][k]['score']}/{_q['criteria'][k]['max']}" for k in _q.get("weak_criteria",[]))
+        _hard="; ".join(_q.get("hard_failures",[]))
+        e.append(f"content quality {_q['score']}/100 barred (minimum {QUALITY_MIN} and every criterion >=80% of its max; weak: {_weak or 'none'}{'; hard: '+_hard if _hard else ''}); run program/quality_check.py for the full report")
     txt=json.dumps(a,ensure_ascii=False).lower()
     for x in ["lorem","placeholder","todo","xxx","example text"]:
         if re.search(r"\b"+re.escape(x)+r"\b",txt): e.append(f"placeholder not allowed: {x}")

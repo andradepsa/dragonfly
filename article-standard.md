@@ -152,8 +152,11 @@ Visibility: Atom feed autodiscovery + sitemap link + PDF/LaTeX alternates
 in the head, sitemap
 with lastmod, Atom entries with summary/author/categories/PDF link, OAI
 records with dc:subject/dc:description. Speed: system fonts only (no
-webfont), minified inline CSS, every generated HTML page minified at generation (common.minify_html, script/style/pre untouched) and delivered compressed: Brotli on Cloudflare Pages, gzip on GitHub Pages; deferred stats/game scripts, preconnect to
-the statistics origin, lazy/async figures, content-visibility sections.
+webfont), minified inline CSS, every generated HTML page minified at generation (common.minify_html, script/style/pre untouched) and delivered compressed: Brotli on Cloudflare Pages, gzip on GitHub Pages; compact JSON-LD, minified external JS, Cloudflare cache headers (_headers: image 7d, JS 1h+stale-while-revalidate, index JSON 60s), deferred stats/game scripts (paper and home), preconnect to
+the statistics origin and to the discipline-manifest origin on home/scoreboard,
+compact machine JSON (projects.json, articles-index.json and index shards; program/PDF/PNG already compressed in transport, source kept readable), cache headers also for OAI/projects/articles/robots, lazy/async figures, content-visibility sections.
 Accessibility: skip link, landmarks, labelled controls, 44px targets,
 focus-visible, reduced-motion and forced-colors support, justified text.
 The publication test fails closed on any of these.
+
+Logic audit v37/v38 (2026-12-20): central showcase regeneration aggregates discipline articles.json remotely when projects/ is absent and aborts untouched if a fetch fails (never wipes the listing to 0); approved inbox JSONs are deleted only after the registry is saved, so a crash mid-batch loses nothing and never reuses a URN; a paper of the wrong discipline, or any paper in the central repository, is rejected; anti-repetition is indexed (same thresholds); discipline statistics are scoped to that discipline; GLM bridge never routes to central by fallback and never overwrites a different inbox JSON; registry/articles/report writes are atomic; Actions enforces >=10 minutes between bot pushes and runs the showcase once (inside publish_batch).

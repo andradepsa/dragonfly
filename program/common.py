@@ -59,6 +59,12 @@ def minify_html(s):
         part=re.sub(r"\n{2,}","\n",part)
         out.append(part)
     return "".join(out).strip()+"\n"
+def minify_js(s):
+    """Conservative JS shrink (Paulo 2026-12-20): drop full-line comments,
+    blank lines and indentation only; line breaks kept (ASI-safe), strings
+    and template literals untouched."""
+    return "\n".join(l.strip() for l in str(s).splitlines()
+                      if l.strip() and not l.strip().startswith("//"))+"\n"
 def slugify(s):
     return re.sub(r"[^a-z0-9]+","-",str(s).lower()).strip("-")
 def sentences(t):

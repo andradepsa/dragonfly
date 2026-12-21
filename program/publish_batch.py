@@ -23,18 +23,39 @@ from generate_article import generate
 _PUB=CFG.get('publishing',{})
 MAX_PER_BATCH=int(_PUB.get('max_per_batch',500))
 MAX_BATCH_BYTES=int(_PUB.get('max_batch_inbox_mb',100))*1024*1024
+def _prepared(known):
+    """Index known papers ONCE (slug/title-token/fingerprint-hash): a
+    500-batch against a full discipline must not re-normalize every
+    fingerprint for every comparison. Same thresholds, same verdicts."""
+    idx={"slug":{},"tok":{},"fp":{},"rows":[]}
+    for info in known: _index(idx,info)
+    return idx
+def _index(idx,info):
+    i=len(idx["rows"]); toks=set(norm(info.get("title","")))
+    fp=normalize_fingerprint(info.get("abstract_fingerprint",[]))
+    idx["rows"].append((info,toks,fp)); idx["slug"].setdefault(info.get("slug"),[]).append(i)
+    for t in toks: idx["tok"].setdefault(t,[]).append(i)
+    for h in fp: idx["fp"].setdefault(h,[]).append(i)
 def similarity_errors(a,known):
-    """known: list of dicts with slug/title/abstract_fingerprint."""
+    """known: _prepared() index (a plain list is prepared on the fly)."""
+    if isinstance(known,list): known=_prepared(known)
     errors=[]; toks=set(norm(a.get("title",""))); fp=normalize_fingerprint(fingerprint(a))
-    for info in known:
+    cand=set(known["slug"].get(a.get("slug"),[]))
+    for t in toks: cand.update(known["tok"].get(t,[]))
+    for h in fp: cand.update(known["fp"].get(h,[]))
+    for i in sorted(cand):
+        info,t2,fp2=known["rows"][i]
         if a.get("slug")==info.get("slug"):
             errors.append(f"duplicate slug (already published or in this batch): {info.get('slug')}")
-        t2=set(norm(info.get("title","")))
         if toks and t2 and (len(toks&t2)/max(1,min(len(toks),len(t2)))>=0.5 or len(toks&t2)/max(1,len(toks|t2))>=0.5):
             errors.append(f"title too similar to {info.get('slug')} (repeated/similar paper)")
-        if fp and sim(fp,normalize_fingerprint(info.get("abstract_fingerprint",[])))>=0.5:
+        if fp and sim(fp,fp2)>=0.5:
             errors.append(f"abstract too similar to {info.get('slug')} (repeated/similar paper)")
     return errors
+def _write_json(path,obj,**kw):
+    """Atomic: a crash mid-write never corrupts registry/articles/report."""
+    tmp=path.with_suffix(path.suffix+".tmp")
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,**kw),encoding="utf-8"); tmp.replace(path)
 def main():
     test="--test" in sys.argv
     base=R/"test" if test else R
@@ -48,8 +69,8 @@ def main():
             selected.append(f); total_bytes+=size
         else: deferred.append(f.name)
     inbox=selected
-    approved=[]; rejected=[]
-    known=[] if test else list(reg["articles"].values())  # --test writes to test/ and mints nothing: anti-repetition scopes to the test batch only, so the example stays testable even where already published for real
+    approved=[]; rejected=[]; approved_files=[]
+    known=_prepared([] if test else list(reg["articles"].values()))  # --test writes to test/ and mints nothing: anti-repetition scopes to the test batch only, so the example stays testable even where already published for real
     for f in inbox:
         try:
             a=json.load(open(f,encoding="utf-8"))
@@ -60,6 +81,19 @@ def main():
         except Exception as ex:
             errors=["pre-test error: "+str(ex)[:200]]
         if isinstance(a,dict):
+            _exp=CFG.get("discipline")
+            if _exp and a.get("discipline")!=_exp:
+                errors.append(f"wrong discipline for this repository: {_exp} only (got {a.get('discipline')})")
+            elif not _exp and not test:
+                errors.append("central repository does not publish papers: route the JSON to its discipline repository")
+            _done=reg["articles"].get(a.get("slug")) if not test else None
+            if _done and _done.get("title")==a.get("title") and not errors:
+                # Crash after registry save, before inbox cleanup (or a
+                # resubmission of the same paper): already published with
+                # its URN; drop the redundant inbox copy instead of
+                # rejecting it in every future batch.
+                f.unlink(missing_ok=True)
+                rejected.append({"file":f.name,"reasons":[f"already published as {_done.get('urn')}; redundant inbox copy removed"]}); continue
             errors+=similarity_errors(a,known)
             for fig in a.get("figures",[]) if isinstance(a.get("figures",[]),list) else []:
                 if isinstance(fig,dict) and fig.get("file") and not (R/"article-inbox"/fig["file"]).exists() \
@@ -89,21 +123,28 @@ def main():
                "abstract":a.get("abstract",""),"keywords":a.get("keywords",[]),
                "abstract_fingerprint":fingerprint(a),**ids}
         approved.append({k:v for k,v in entry.items() if k!="abstract_fingerprint"})
-        known.append(entry)  # anti-repetition also inside this batch
+        _index(known,entry)  # anti-repetition also inside this batch
         if not test:
             reg["articles"][a["slug"]]=entry; reg["next"]=n+1
-            f.unlink()  # slim: approved JSON is not kept as a processed/ copy; the archive is LaTeX+PDF+page, anti-repetition lives in the registry
+            approved_files.append(f)
     if not test:
         # Machine-only files: compact JSON (slim at 10k/1M scale).
-        reg_path.write_text(json.dumps(reg,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-        (R/"articles.json").write_text(json.dumps(
+        _write_json(reg_path,reg,separators=(",",":"))
+        _write_json(R/"articles.json",
             [{k:v for k,v in x.items() if k!="abstract_fingerprint"} for x in reg["articles"].values()],
-            ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+            separators=(",",":"))
+        # Slim, but only AFTER the registry is safely saved (v38 re-audit):
+        # deleting the inbox JSON mid-batch meant a crash lost the paper,
+        # orphaned its folder and reused its URN. Now a crash before this
+        # point leaves the JSON in the inbox and the rerun is idempotent.
+        for f in approved_files: f.unlink(missing_ok=True)
         # Total automation: one approved JSON updates the whole site by
         # itself (home, articles list, sitemap, feed, OAI, statistics page).
-        subprocess.run([sys.executable,str(PATTERN/"program/generate_showcase.py")],cwd=R,check=True,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
-    report={"approved":approved,"rejected":rejected,"deferred":deferred,"test":test,"max_per_batch":MAX_PER_BATCH,"batch_inbox_bytes":total_bytes,"github_safety":"one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository"}
+        _show=subprocess.run([sys.executable,str(PATTERN/"program/generate_showcase.py")],cwd=R,capture_output=True,text=True,env={**os.environ,"DRAGONFLY_ROOT":str(R)})
+        _show_err="" if _show.returncode==0 else (_show.stderr or _show.stdout or "showcase failed")[-500:]
+    else: _show_err=""
+    report={"approved":approved,"rejected":rejected,"deferred":deferred,"test":test,"max_per_batch":MAX_PER_BATCH,"batch_inbox_bytes":total_bytes,"github_safety":"one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository","showcase_error":_show_err}
     (base/"latest-report.json").parent.mkdir(parents=True,exist_ok=True)
-    (base/"latest-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+    _write_json(base/"latest-report.json",report,indent=2)
     print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=="__main__": main()

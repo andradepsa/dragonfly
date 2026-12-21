@@ -57,7 +57,7 @@ for d in CFG["disciplines"]:
     subprocess.run([sys.executable,str(R/"program/generate_showcase.py")],cwd=p,capture_output=True,env={**__import__("os").environ,"DRAGONFLY_ROOT":str(p)})
     projects.append({"discipline":d,"name":f"Dragonfly {d}","volume":vol,"code":CODES[d]+(str(vol) if vol>1 else ""),"repository":repo,
         "url":f"https://andradepsa.github.io/{repo}/","articles_json":f"https://andradepsa.github.io/{repo}/articles.json","articles_index":f"https://andradepsa.github.io/{repo}/articles-index.json","articles_url":f"https://andradepsa.github.io/{repo}/articles/"})
-(R/"projects.json").write_text(json.dumps(projects,ensure_ascii=False,indent=2),encoding="utf-8")
+(R/"projects.json").write_text(json.dumps(projects,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 CFG["projects"]=projects
 (R/"config.json").write_text(json.dumps(CFG,ensure_ascii=False,indent=2),encoding="utf-8")
 print(len(projects),"projects:",", ".join(p["repository"] for p in projects))

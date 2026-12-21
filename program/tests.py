@@ -51,6 +51,23 @@ if R!=PATTERN or not ((R/"projects.json").exists() and (R/"projects").is_dir()):
     _st=(R/"stats.html").read_text()
     check(f"[{disc}] stats published count = catalogue total, not papers with events",f"<b>{len(_own)}</b>Published papers" in _st and f"Every paper — {len(_own)} published" in _st and '["Published papers",PUBLISHED]' in _st and "loadCatalog" in _st and "articles-index.json" in _st and '["Papers",(DATA.papers' not in _st)
     check(f"[{disc}] batch 500 config (central pattern)",json.loads((PATTERN/"config.json").read_text()).get("publishing",{}).get("max_per_batch")==500)
+    check("compact JSON-LD + minified JS + cache headers (v35 lean delivery)",
+      'separators=(",",":")' in (PATTERN/"program/generate_article.py").read_text()
+      and 'separators=(",",":")' in (PATTERN/"program/generate_showcase.py").read_text()
+      and "def minify_js" in (PATTERN/"program/common.py").read_text()
+      and all("//" not in l.strip()[:2] for f in ("game.js","stats.js","reader-map.js") for l in (R/f).read_text().splitlines())
+      and "max-age=604800" in (PATTERN/"_headers").read_text())
+    check("v36 lean: deferred home game, preconnect manifests, compact projects.json, cache headers",
+      '<script defer src="game.js">' in (R/"index.html").read_text()
+      and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"index.html").read_text()
+      and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"scoreboard.html").read_text()
+      and 'getJSON("projects.json",false)' in (R/"scoreboard.html").read_text()
+      and (PATTERN/"projects.json").read_text().count("\n")==0
+      and "/oai.xml" in (PATTERN/"_headers").read_text()
+      and "/projects.json" in (PATTERN/"_headers").read_text())
+    check("v38 whole-project compression: compact machine JSON (manifest+shards), program/PDF/PNG already compressed in transport",
+      '", "' not in (R/"articles-index.json").read_text()
+      and all('", "' not in f.read_text() for f in (R/"articles-index").rglob("*.json")))
     print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
 r=subprocess.run([sys.executable,"program/pre_test_article.py","examples/example-article.json"],cwd=R,capture_output=True,text=True)
 check("pre-test approves the English example",r.returncode==0)
@@ -124,7 +141,7 @@ check("total automation: publish regenerates whole showcase", "generate_showcase
 check("audit program present", (R/"program/audit.py").exists())
 pub_src=(R/"program/publish_batch.py").read_text()
 check("anti-repetition registry+batch slug/title/abstract, cleanup, deferred",
-      all(x in pub_src for x in ["similarity_errors","known.append(entry)","shutil.rmtree(out_dir)","MAX_PER_BATCH","deferred","invalid JSON"]))
+      all(x in pub_src for x in ["similarity_errors","_index(known,entry)","shutil.rmtree(out_dir)","MAX_PER_BATCH","deferred","invalid JSON"]))
 check("worker all vectors + bots separated + discipline scope",
       all(x in (R/"_worker.js").read_text() for x in ["regions","cities","utm_mediums","utm_campaigns","is_bot=0","DISCIPLINES"]))
 comb=copy.deepcopy(base)
@@ -132,7 +149,7 @@ for sec in comb["sections"]: sec["text"]=sec["text"].replace("[1]","[1,2]").repl
 check("combined citations [1,2] accepted",not any("never cited" in x for x in validate(comb)))
 bad=copy.deepcopy(base); bad["references"][0]["year"]="year2020"
 check("bad reference year rejected, no crash",bool(validate(bad)))
-check("publication day/month/year + Greenwich UTC in page/tex/pdf/metadata",all(x in h for x in ["20 December 2026, 22:05 UTC (GMT)",'datetime="2026-12-20T22:05:00Z"','name="citation_date" content="2026/12/20"','name="DC.date" content="2026-12-20T22:05:00Z"','"datePublished": "2026-12-20T22:05:00Z"']) and "20 December 2026, 22:05 UTC (GMT)" in tex and "20 December 2026, 22:05 UTC (GMT)" in " ".join(_pdf_text.split()) and base.get("published_at")=="2026-12-20T22:05:00Z")
+check("publication day/month/year + Greenwich UTC in page/tex/pdf/metadata",all(x in h for x in ["20 December 2026, 22:05 UTC (GMT)",'datetime="2026-12-20T22:05:00Z"','name="citation_date" content="2026/12/20"','name="DC.date" content="2026-12-20T22:05:00Z"','"datePublished":"2026-12-20T22:05:00Z"']) and "20 December 2026, 22:05 UTC (GMT)" in tex and "20 December 2026, 22:05 UTC (GMT)" in " ".join(_pdf_text.split()) and base.get("published_at")=="2026-12-20T22:05:00Z")
 bad=copy.deepcopy(base); del bad["published_at"]
 check("pre-test rejects missing published_at",any("published_at" in x for x in validate(bad)))
 bad=copy.deepcopy(base); bad["published_at"]="2026-02-30T22:05:00Z"
@@ -249,7 +266,7 @@ check("no personal token pattern in workflow/api/docs/inbox",
 check("github_api central + inbox contract + identical thin caller in all 14",
       (R/"program/github_api.py").exists() and all((R/"projects"/x["repository"]/"article-inbox/README.md").exists() and (R/"projects"/x["repository"]/".github/workflows/publish-articles.yml").read_text()==(R/"pattern/discipline-caller.yml").read_text() for x in ps))
 check("publish --test anti-repetition scoped to test batch (example testable where already published)",
-      "known=[] if test else" in (R/"program/publish_batch.py").read_text())
+      "_prepared([] if test else" in (R/"program/publish_batch.py").read_text())
 check("single pattern: no program copies in any discipline (tests run from central)",
       all(not (R/"projects"/x["repository"]/"program").exists() for x in ps))
 def _listing_formula(root,total,page_size=100):
@@ -304,4 +321,49 @@ check("every generated HTML minified (common.minify_html in article+showcase gen
       and "minify_html(page)" in (R/"program/generate_article.py").read_text()
       and (R/"program/generate_showcase.py").read_text().count("minify_html(")>=8
       and "> <" not in (R/"index.html").read_text())
+check("compact JSON-LD + minified JS + cache headers (v35 lean delivery)",
+      'separators=(",",":")' in (PATTERN/"program/generate_article.py").read_text()
+      and 'separators=(",",":")' in (PATTERN/"program/generate_showcase.py").read_text()
+      and "def minify_js" in (PATTERN/"program/common.py").read_text()
+      and all("//" not in l.strip()[:2] for f in ("game.js","stats.js","reader-map.js") for l in (R/f).read_text().splitlines())
+      and "max-age=604800" in (PATTERN/"_headers").read_text())
+check("v36 lean: deferred home game, preconnect manifests, compact projects.json, cache headers",
+      '<script defer src="game.js">' in (R/"index.html").read_text()
+      and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"index.html").read_text()
+      and 'rel="preconnect" href="https://andradepsa.github.io"' in (R/"scoreboard.html").read_text()
+      and 'getJSON("projects.json",false)' in (R/"scoreboard.html").read_text()
+      and (PATTERN/"projects.json").read_text().count("\n")==0
+      and "/oai.xml" in (PATTERN/"_headers").read_text()
+      and "/projects.json" in (PATTERN/"_headers").read_text())
+check("v38 whole-project compression: compact machine JSON (manifest+shards), program/PDF/PNG already compressed in transport",
+      '", "' not in (R/"articles-index.json").read_text()
+      and all('", "' not in f.read_text() for f in (R/"articles-index").rglob("*.json")))
+# v37 logic audit (Paulo: shortest + most efficient + most reliable):
+# central regen without projects/ must not wipe the listing (remote
+# fallback), wrong-discipline/central papers barred, indexed
+# anti-repetition keeps verdicts, discipline stats scoped, scoreboard
+# static latest = 10, GLM never overwrites/routes to central, atomic
+# registry writes, workflow push spacing + showcase run once.
+sys.path.insert(0,str(R/"program")); import publish_batch as _pb
+_known=[{"slug":"alpha-paper","title":"Alpha beta gamma delta","abstract_fingerprint":""}]
+check("v37 logic: central remote aggregate, discipline guard, indexed anti-repetition, scoped stats, latest10, no GLM overwrite, atomic writes, workflow spacing",
+      "urlopen(_p[\"articles_json\"]" in (R/"program/generate_showcase.py").read_text()
+      and "wrong discipline for this repository" in (R/"program/publish_batch.py").read_text()
+      and "central repository does not publish papers" in (R/"program/publish_batch.py").read_text()
+      and bool(_pb.similarity_errors({"slug":"alpha-paper","title":"Alpha beta gamma delta","abstract":"x"},_pb._prepared(_known)))
+      and not _pb.similarity_errors({"slug":"other-paper","title":"Zeta eta theta iota","abstract":"y"},_pb._prepared(_known))
+      and '&discipline="+encodeURIComponent(DISCIPLINE)' in (R/"projects/dragonfly-mathematics/stats.html").read_text()
+      and (R/"scoreboard.html").read_text().split('<ol id="latest">')[1].split("</ol>")[0].count("<li>")==10
+      and "not overwritten" in (R/"program/glm_bridge.py").read_text()
+      and "never fall back to central" in (R/"program/glm_bridge.py").read_text()
+      and "def _write_json" in (R/"program/publish_batch.py").read_text()
+      and ">=10 min between pushes" in wf and wf.count("generate_showcase.py")==0
+      and "LIMIT 5000" in (R/"_worker.js").read_text())
+# v38 re-audit: central fetch failure aborts untouched (proved 12->0 wipe
+# before), inbox JSON deleted only after registry save (crash loses
+# nothing, URN never reused), already-published resubmission cleaned.
+check("v38 re-audit: fail-closed central aggregate, registry-before-unlink, duplicate cleanup",
+      "central showcase aborted" in (R/"program/generate_showcase.py").read_text()
+      and "approved_files" in (R/"program/publish_batch.py").read_text()
+      and "redundant inbox copy removed" in (R/"program/publish_batch.py").read_text())
 print(f"{ok}/{tot}"); sys.exit(0 if ok==tot else 1)
