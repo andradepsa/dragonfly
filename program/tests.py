@@ -115,7 +115,7 @@ if HAS_LATEX:
     _rep=R/"test/latest-report.json"
     report=json.loads(_rep.read_text()) if _rep.exists() else {"approved":[],"rejected":["publish --test produced no report: "+(r.stderr or r.stdout or "")[-300:]]}
     check("publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
-    check("one pattern: paper page + JSON + tex + pdf generated, collapsed menu",all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]) and 'id="menu-btn"' in (d/"index.html").read_text() and 'class="trophy"' in (d/"index.html").read_text())
+    check("one pattern: paper page + JSON + tex + pdf generated, collapsed menu",all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]) and 'id="menu-btn"' in (d/"index.html").read_text() and 'class="trophy"' not in (d/"index.html").read_text())
     if not all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]):
         print("publish --test generated no page/TeX/PDF; report:",report)
         print(f"{ok}/{tot} ({skipped} skipped)"); sys.exit(1)
@@ -150,7 +150,7 @@ else:
     skip("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","no LaTeX compiler on this machine")
     skip("professional LaTeX compiled to PDF (no plain fallback)","no LaTeX compiler on this machine")
 check("no game block; menu 5+5 + resolver site-wide","dgComplete" not in h and "game.js" not in idx and "🎮" not in idx+h and all(x in idx for x in ['class="sitenav"','href="resolver.html">Identifier resolver','grid-template-columns:repeat(5,1fr)']) and 'href="/resolver.html">Identifier resolver' in h and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text() and "resolver.html" in (R/"sitemap-pages.xml").read_text())
-check("paper menu collapses, hover/button/Esc/noscript, trophy right corner",all(x in h for x in ['id="menu-btn"','id="menu-zone"','aria-controls="paper-menu"',"body.menu-open .topbar","mouseenter","Escape","<noscript>"]) and 'class="trophy" href="/scoreboard.html"' in h)
+check("paper menu collapses, hover/button/Esc/noscript, no trophy on paper",all(x in h for x in ['id="menu-btn"','id="menu-zone"','aria-controls="paper-menu"',"body.menu-open .topbar","mouseenter","Escape","<noscript>"]) and 'class="trophy"' not in h)
 ps=json.loads((R/"projects.json").read_text())
 pcheck("14 projects, 1 per discipline (13 + Game)",(lambda: len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and not (R/"projects"/x["repository"]/"program").exists() for x in ps)))
 check("central site calls every project",all(x["url"] in idx for x in ps if x["discipline"] not in ("Portuguese","English")) and "articles-index.json" in idx)
@@ -599,7 +599,7 @@ check("v57 controlled republish same slug/code, no duplicate, restore on failure
 # v64 code checker (Paulo 2026-12-21): register + verify code/URL in the
 # production line, offline before commit and live after push.
 import tempfile as _tf
-from verify_code import register as _vc_reg, check_offline as _vc_off, check_live as _vc_live
+from verify_code import register as _vc_reg, check_offline as _vc_off, check_live as _vc_live, cross_entries as _vc_cross, main as _vc_main
 with _tf.TemporaryDirectory() as _td:
     _root=pathlib.Path(_td)
     (_root/"articles/alpha-paper").mkdir(parents=True)
@@ -616,6 +616,13 @@ with _tf.TemporaryDirectory() as _td:
         if "/api/resolve/" in url: return 404,url,json.dumps({"error":"code not found"})
         return 404,url,"code not found"
     _live_ok=_vc_live(_e,fetch=_fetch_ok); _live_bad=_vc_live(_e,fetch=_fetch_bad)
+    _empty=_vc_cross(_root/"nowhere",fetch=lambda u: [])
+    (_root/"articles-index.json").write_text(json.dumps({"total":0,"shards":[]}))
+    (_root/"config.json").write_text(json.dumps({"site_base":"https://d-fly.pages.dev","projects":[{"discipline":"Portuguese","repository":"dragonfly-portuguese","articles_json":"https://x.example/articles.json"}]}))
+    _absent=_vc_cross(_root,fetch=lambda u:[{"slug":"novo-paper","code":"AbCdEfGh1234","discipline":"Portuguese","title":"Novo"}])
+    check("v67 verify --all: empty fails, discipline paper absent centrally exact error",
+          _empty[0]==[] and any("checked 0 papers" in e for e in _empty[1])
+          and any("novo-paper" in e and "ABSENT from central listing" in e for e in _absent[1]))
     check("v64 code checker: register idempotent, conflict barred, offline+live gates",
           bool(_missing) and _done and not _errs and not _errs2 and bool(_conflict)
           and not _vc_off(_root,_e) and not _live_ok and len(_live_bad)==2

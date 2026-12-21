@@ -48,11 +48,65 @@ def entries_from_report(root,report_path):
                     "discipline":a.get("discipline",""),
                     "url":f"{base}/articles/{a['slug']}/"})
     return out
+def _rows(v): return [x for x in v if isinstance(x,dict) and x.get("slug")] if isinstance(v,list) else []
+def cross_entries(root,fetch=None):
+    """--all source of truth: central listing CROSSED with discipline
+    listings (never the resolver map alone: that was circular, a paper
+    absent centrally was absent from the map and passed unchecked, and an
+    empty map passed with checked=[]). Returns (entries, exact errors)."""
+    cfg=_load(root/"config.json",{}); base=str(cfg.get("site_base") or RESOLVER).rstrip("/")
+    errors=[]; central={}
+    idx=_load(root/"articles-index.json",{})
+    if isinstance(idx,dict) and idx.get("shards"):
+        for shard in idx["shards"]:
+            for a in _rows(_load(root/str(shard),[])): central[a["slug"]]=a
+        if idx.get("total")!=len(central):
+            errors.append(f"central listing: articles-index.json total={idx.get('total')!r} but shards hold {len(central)} papers; regenerate central showcase (sync-central)")
+    if not central:
+        for a in _rows(_load(root/"articles.json",[])): central[a["slug"]]=a
+    disc={}
+    projects=cfg.get("projects") or _load(root/"projects.json",[])
+    if isinstance(projects,list) and projects:
+        for pr in projects:
+            if not isinstance(pr,dict): continue
+            f=root/"projects"/str(pr.get("repository",""))/"articles.json"; rows=None
+            if f.exists(): rows=_rows(_load(f,[]))
+            elif pr.get("articles_json"):
+                try:
+                    if fetch is not None: rows=_rows(fetch(pr["articles_json"]))
+                    else:
+                        req=urllib.request.Request(pr["articles_json"],headers={"User-Agent":"Dragonfly-code-check/1.0"})
+                        with urllib.request.urlopen(req,timeout=20) as r: rows=_rows(json.loads(r.read().decode("utf-8")))
+                except Exception as ex:
+                    errors.append(f"{pr.get('discipline','?')}: cannot read discipline listing {pr['articles_json']} ({type(ex).__name__}: {str(ex)[:160]}); cannot prove central is complete"); rows=[]
+            for a in rows or []: disc[a["slug"]]=a
+    else:
+        for f in sorted((root/"projects").glob("*/articles.json")):
+            for a in _rows(_load(f,[])): disc[a["slug"]]=a
+    data={f.stem for f in (root/"data").glob("*.json")} if (root/"data").exists() else set()
+    reg=_load(root/"code-registry.json",{}); amap=_load(root/"resolve-map.json",{})
+    entries=[]
+    for slug in sorted(set(central)|set(disc)|data):
+        c,d=central.get(slug),disc.get(slug)
+        if d and not c: errors.append(f"{slug}: published in discipline {d.get('discipline','?')} but ABSENT from central listing (articles-index.json); run sync-central, entered A must exit A")
+        if c and disc and not d: errors.append(f"{slug}: in central listing but ABSENT from discipline listings; stale central entry or discipline listing broken")
+        if slug in data and not c: errors.append(f"{slug}: data/{slug}.json exists but ABSENT from central listing; run sync-central")
+        codes={bare(x.get("code")) for x in (c,d) if x and x.get("code")}
+        if reg.get(slug): codes.add(bare(reg[slug]))
+        codes.discard("")
+        if len(codes)>1: errors.append(f"{slug}: code mismatch across central/discipline/registry: {sorted(codes)}; keep the registered code")
+        code=next(iter(codes),"")
+        if not code:
+            errors.append(f"{slug}: no Dragonfly code in central listing, discipline listing or code-registry.json; register it before publishing"); continue
+        url=f"{base}/articles/{slug}/"; mapped=(amap.get(code) or {}).get("url","")
+        if mapped and str(mapped).rstrip("/").endswith(f"/articles/{slug}"): url=mapped
+        a=c or d or {}
+        entries.append({"slug":slug,"code":code,"title":a.get("title",""),"discipline":a.get("discipline",""),"url":url})
+    if not entries:
+        errors.append("verify --all: checked 0 papers (central listing and discipline listings empty/unreadable); refusing to pass empty")
+    return entries,errors
 def entries_all(root):
-    amap=_load(root/"resolve-map.json",{})
-    return [{"slug":str(v.get("url","")).rstrip("/").rsplit("/",1)[-1],"code":bare(k),
-             "title":v.get("title",""),"discipline":v.get("discipline",""),"url":v.get("url","")}
-            for k,v in amap.items() if isinstance(v,dict) and CODE_RE.match(bare(k))]
+    return cross_entries(root)[0]
 def register(root,entries):
     """Bind code -> URL in the maps. Idempotent; a code already bound to a
     DIFFERENT url/slug is an error and nothing is written (never steal or
@@ -147,8 +201,9 @@ def main(argv=None):
     p.add_argument("--live",action="store_true",help="also test code+URL resolving live")
     p.add_argument("--retries",type=int,default=1); p.add_argument("--delay",type=int,default=30)
     a=p.parse_args(argv); root=pathlib.Path(a.root).resolve()
+    cross_errors=[]
     if a.report: entries=entries_from_report(root,a.report)
-    elif a.all: entries=entries_all(root)
+    elif a.all: entries,cross_errors=cross_entries(root)
     else:
         amap=_load(root/"resolve-map.json",{})
         entries=[]
@@ -157,11 +212,11 @@ def main(argv=None):
             entries.append({"slug":str(v.get("url","")).rstrip("/").rsplit("/",1)[-1] or bare(c),
                             "code":bare(c),"title":v.get("title",""),"discipline":v.get("discipline",""),
                             "url":v.get("url","")})
-    errors=[]
-    if a.register and entries:
+    errors=list(cross_errors)
+    if a.register and entries and not errors:
         _,errors=register(root,entries)
-    if not errors and entries and (a.report or a.all or a.register):
-        errors=check_offline(root,entries)
+    if entries and (a.report or a.all or a.register):
+        errors+=check_offline(root,entries)
     if not errors and a.live and entries:
         errors=check_live(entries,retries=a.retries,delay=a.delay)
     report={"checked":[f"Dragonfly-{e['code']}" for e in entries],"errors":errors,
