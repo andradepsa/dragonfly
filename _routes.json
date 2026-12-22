@@ -1,1 +1,2 @@
-{"exclude":[],"include":["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"],"version":1}
+{"version":1,"include":["/*"],"exclude":["/assets/*","/data/*","/*.css","/*.js","/*.json","/*.png","/*.jpg","/*.svg","/*.ico","/*.txt","/*.xml","/*.pdf"]}
+
