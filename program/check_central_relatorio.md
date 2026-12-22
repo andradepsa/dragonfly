@@ -8,7 +8,7 @@ Data/hora: 2026-12-22 20:45:34 -03 (America/Sao_Paulo)
 - catalogo_total: 6830
 - recent: 10
 - slugs: 
-- ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
+- ordem: indexador primeiro, verificador depois; sem disparo manual do indexador - atualizacao: 2026-12-22 20:50 -03 (Ordem Paulo): pausa do verificador novo check-central retirada; ligado ao indexador/identificador (sync-central) via workflow_run — indexador termina com sucesso, verificador roda automatico (incremento recent=25), sem cron proprio e sem ativacao manual. Workflow commit 4a30233; README e organograma.html atualizados com dia/horario.
 
 ## Saida / resumo
 - conferidas: 10
