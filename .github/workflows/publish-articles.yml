@@ -134,3 +134,22 @@ jobs:
           echo "[central-sync] CHAMOU workflow_dispatch sync-central.yml ref=main http=$code resposta=$(cat /tmp/central-sync-response.txt 2>/dev/null)"
           if [ "$code" = "204" ]; then echo "[central-sync] OK: indexador central ativado"; else echo "::error::[central-sync] ERRO ao ativar indexador http=$code (paper ja publicado, fila nao travada)"; fi
           exit 0
+      # AVISO AO RESOLVER (Paulo 2026-12-22): igual ao aviso ao indexador
+      # acima. Codigo novo cadastrado na saida chama o Sync data (programa
+      # de pastas) do Resolver na hora, sem depender do schedule de 5 em 5
+      # min. Nao cria laco: o Sync data grava na pasta de dados do Resolver
+      # e nao dispara esta publicacao. So acrescenta; resto intocado.
+      - name: Notify resolver sync (Sync data)
+        if: success()
+        continue-on-error: true
+        env:
+          CENTRAL_SYNC_TOKEN: ${{ secrets.CENTRAL_SYNC_TOKEN }}
+        run: |
+          approved=$(python3 -c "import json,pathlib; p=pathlib.Path('latest-report.json'); print(len(json.load(open(p)).get('approved',[]))) if p.exists() else print(0)")
+          echo "[resolver-sync] disciplina=$GITHUB_REPOSITORY approved=$approved"
+          if [ "$approved" = "0" ]; then echo "[resolver-sync] NAO CHAMOU: nenhum artigo aprovado/publicado nesta rodada"; exit 0; fi
+          if [ -z "$CENTRAL_SYNC_TOKEN" ]; then echo "::error::[resolver-sync] NAO CHAMOU: segredo CENTRAL_SYNC_TOKEN vazio"; exit 0; fi
+          code=$(curl -sS -o /tmp/resolver-sync-response.txt -w "%{http_code}" -X POST -H "Accept: application/vnd.github+json" -H "Authorization: Bearer $CENTRAL_SYNC_TOKEN" https://api.github.com/repos/andradepsa/dragonfly-resolver/actions/workflows/sync-data.yml/dispatches -d '{"ref":"main"}')
+          echo "[resolver-sync] CHAMOU workflow_dispatch sync-data.yml ref=main http=$code resposta=$(cat /tmp/resolver-sync-response.txt)"
+          if [ "$code" = "204" ]; then echo "[resolver-sync] OK: Sync data do Resolver ativado"; else echo "::error::[resolver-sync] FALHOU http=$code"; fi
+          exit 0
