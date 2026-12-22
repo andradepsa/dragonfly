@@ -780,3 +780,15 @@ Resumo para qualquer IA: se algo parecer "faltando" entre etapas (ex.: publicado
 - **Tela:** só dados, sem botões, para Paulo acompanhar os números e ficar informado se tem erro. Aprovados separados, com a etapa de cada um (entrou, aprovado, postado ao vivo com link, código resolvendo; aprovado sem postar é problema de caminho/fila, não de conteúdo, porque aprovado passou em toda a verificação). Reprovados separados, com o porquê em português simples, paper por paper; o erro original fica só como detalhe pequeno.
 - **Entrada/saída:** entrada = filas `article-inbox/*.json` das disciplinas, `entrada-json/` da Central, relatórios da última rodada (`latest-report.json` / `ultimo-relatorio.json`), placares e páginas ao vivo; saída = números de cada etapa, auditoria, aprovados/reprovados com motivo e o andamento do automático na tela. Fonte que não responde aparece "não conferido", nunca zero inventado.
 - **Limites honestos:** a página pública no GitHub Pages não guarda senha/token, então ela só mostra os dados; o trabalho automático de tirar/disparar roda pelo painel do Muse com o conector GitHub. Tirar muitos reprovados demora (são muitos arquivos em várias disciplinas). Não religa programa pausado por Paulo e não altera o programa atual de publicação.
+
+
+## ✅ ATUALIZAÇÃO VIGENTE — 2026-12-22 19:27 America/Sao_Paulo
+
+> **Última atualização: 2026-12-22 19:27 America/Sao_Paulo.** Regra: sempre que mexer neste documento, atualizar dia e horário. Documento sem data/hora ou com data velha não vale como estado atual. Esta seção substitui qualquer estado velho acima (ex.: "12 papers", prova pendente, GLM como produtor).
+
+- **Estado conferido ao vivo em 2026-12-22 19:24-19:25 America/Sao_Paulo:** https://d-fly.pages.dev/scoreboard e https://d-fly.pages.dev/stats mostravam **3.073 papers publicados/indexados**. Número só vale conferido ao vivo na hora; não copiar contagem velha.
+- **Filas e reprovados:** `article-inbox/` de cada repo de disciplina; reprovados em `article-inbox/reprovados/` com motivo. Em 2026-12-22 19:25 as disciplinas estavam atualizadas havia menos de ~1h na busca de repos (nenhuma parada/travada aparente); conferir de novo antes de afirmar.
+- **Produção:** Muse produz, **sem GLM** (GLM cancelado nos papers). Lotes, **conferência tripla em todas as etapas**. Verificador de identificador: última prova com código resolvendo; **só código próprio**. Compilador/cache por disciplina: conferir no repo da disciplina. Indexador enxuto: só os novos. Aviso na saída da disciplina chama o indexador; chave do aviso válida até **2027-12-22**, nunca mostrar o valor.
+- **Erro de workflow/fila parada/reprovado:** ler log/motivo exato, corrigir só o erro provado, retestar; não forçar, não duplicar.
+- **Assumir do zero:** ler este arquivo, conferir placar/stats ao vivo, fila e reprovados da disciplina, produzir lote com conferência tripla, publicar, verificar página/PDF/LaTeX ao vivo, registrar e atualizar data/hora se mexer neste documento.
+- **Próximo passo:** manter lotes por disciplina e indexação só dos novos, conferindo estado ao vivo a cada rodada.
