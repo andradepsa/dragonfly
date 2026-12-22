@@ -231,6 +231,4 @@ Caminho fácil para os demais, quando autorizado: o mesmo aviso na saída de out
 | `tests.py` | testes dos programas |
 | `vendor/json_repair.py` | conserta JSON quebrado vindo dos modelos (terceiro, vendorizado) |
 
-**Workflows do central (4):** `publish-articles.yml` (reutilizável, chamado pelas 14 disciplinas), `sync-central.yml` (diário/indexador), `check-central.yml` (sentinela), `central-codes.yml` (códigos, 5 em 5 min). Programas dos demais projetos já registrados nas seções acima (Matemático 10 `programa/` com 7 arquivos, Resolver, filas, disciplinas com caller de 10 linhas).
-
-**Workflows do central (4):** `publish-articles.yml` (reutilizável, chamado pelas 14 disciplinas), `sync-central.yml` (diário/indexador), `check-central.yml` (sentinela), `central-codes.yml` (códigos, 5 em 5 min). Programas dos demais projetos já registrados nas seções acima (Matemático 10 `programa/` com 7 arquivos, Resolver, filas, disciplinas com caller de 10 linhas).
+**Workflows do central (4):** `publish-articles.yml` (reutilizável, chamado pelas 14 disciplinas), `sync-central.yml` (diário/indexador), `check-central.yml` (sentinela), `central-codes.yml` (códigos, 5 em 5 min). Programas dos demais projetos já 
