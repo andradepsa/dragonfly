@@ -589,7 +589,7 @@ def _write_report_from_main(args, papers, failures, catalog, remaining):
     for p in papers:
         slug = p.get('slug','')
         erros = list(failures.get(slug, []))
-        paginas.append({'slug': slug, 'title': p.get('title',''), 'discipline': p.get('discipline',''), 'url': p.get('central_url') or p.get('url',''), 'status': 'FAIL' if erros else 'PASS', 'categorias': _categorias(p, erros), 'erros': erros})
+        paginas.append({'slug': slug, 'title': p.get('title',''), 'discipline': p.get('discipline',''), 'url': p.get('central_url') or p.get('url') or f"{CENTRAL}/papers/{slug}.html", 'status': 'FAIL' if erros else 'PASS', 'categorias': _categorias(p, erros), 'erros': erros})
     passed = len(papers) - len(failures)
     report = build_report(
         {'central': CENTRAL, 'lote_conferido': len(papers), 'catalogo_total': len(catalog), 'recent': getattr(args,'recent',None), 'slugs': getattr(args,'slugs',None), 'ordem': 'indexador primeiro, verificador depois; sem disparo manual do indexador'},
