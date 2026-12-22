@@ -160,7 +160,7 @@ for _, a, code in done:
     if (amap.get(code) or {}).get("url") != url: errors.append(f"{slug}: resolve-map entry wrong")
     if not (R / "data" / f"{slug}.json").exists(): errors.append(f"{slug}: data file missing")
     if not re.fullmatch(r"[A-Za-z0-9]{12}", code): errors.append(f"{slug}: invalid code {code}")
-print(f"sync: {len(done)} new paper(s) indexed, total {len(entries)}"
+log(f'etapa=verificacao erros={errors} total_antes={TOTAL_ANTES} total_depois={len(entries)} indexados={len(done)} aguardando={waiting} arquivos_alterados={len(CHANGED)} {CHANGED}'); log('commit/push: etapa seguinte do workflow (git commit/push); arquivos_alterados=0 significa nada mudou'); finish(f'INDEXOU {len(done)} / NOVOS {len(new)} / AGUARDANDO {len(waiting)} / total {TOTAL_ANTES}->{len(entries)}' + (' / ERRO etapa=verificacao ' + str(errors) if errors else '') + (' / ERRO etapa=buscar-article.json (parcial)' if waiting else '')); print(f"sync: {len(done)} new paper(s) indexed, total {len(entries)}"
       + (f", {len(waiting)} waiting article.json: {', '.join(waiting)}" if waiting else ""))
 for _, a, code in done:
     print(f"  + {a.get('discipline','')} {a['slug']} Dragonfly-{code}")
