@@ -41,33 +41,33 @@ jobs:
           repository: andradepsa/dragonfly
           ref: ${{ github.repository == 'andradepsa/dragonfly' && github.sha || 'main' }}
           path: .dragonfly-pattern
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
+      - {name: 'Chamar a pasta compilador (cache do compilador LaTeX)', id: cache-compilador, uses: actions/cache@v4, with: {path: '~/compilador', key: "compilador-${{ runner.os }}-v1-${{ hashFiles('.dragonfly-pattern/.github/workflows/publish-articles.yml') }}"}}
+      - {uses: actions/setup-python@v5, with: {python-version: '3.12'}}
       - name: Install LaTeX (three paths - apt, TinyTeX, tectonic) - the PDF is compiled from article.tex
         run: |
-          echo "LaTeX path 1/3: Ubuntu packages (apt)"
+          inicio=$(date +%s); mkdir -p "$HOME/compilador"; echo "pasta compilador chamada do cache: cache-hit=${{ steps.cache-compilador.outputs.cache-hit }}"; if [ -f "$HOME/compilador/.pronto" ] && test -x "$HOME/compilador/.TinyTeX/bin/x86_64-linux/pdflatex" && "$HOME/compilador/.TinyTeX/bin/x86_64-linux/pdflatex" --version > /dev/null; then echo "$HOME/compilador/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH"; echo "DRAGONFLY_LATEX=$HOME/compilador/.TinyTeX/bin/x86_64-linux/pdflatex" >> "$GITHUB_ENV"; command -v pdftotext > /dev/null || sudo apt-get install -y -qq poppler-utils || true; echo "LaTeX path in use: 0 cache compilador (TinyTeX guardado) - pdflatex OK"; echo "tempo instalacao LaTeX: $(( $(date +%s) - inicio ))s (cache compilador, sem baixar da internet)"; exit 0; fi; if [ -f "$HOME/compilador/.pronto-tectonic" ] && test -x "$HOME/compilador/tectonic" && "$HOME/compilador/tectonic" --version > /dev/null; then echo "$HOME/compilador" >> "$GITHUB_PATH"; echo "DRAGONFLY_LATEX=$HOME/compilador/tectonic" >> "$GITHUB_ENV"; echo "LaTeX path in use: 0 cache compilador (tectonic guardado) - tectonic OK"; echo "tempo instalacao LaTeX: $(( $(date +%s) - inicio ))s (cache compilador, sem baixar da internet)"; exit 0; fi; echo "LaTeX path 1/3: Ubuntu packages (apt)"
           if sudo apt-get update -qq && sudo apt-get install -y -qq texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-texgyre lmodern poppler-utils && pdflatex --version | head -1; then
             echo "DRAGONFLY_LATEX=$(command -v pdflatex)" >> "$GITHUB_ENV"
-            echo "LaTeX path in use: 1/3 Ubuntu packages (apt) - pdflatex OK"
+            echo "LaTeX path in use: 1/3 Ubuntu packages (apt) - pdflatex OK"; echo "guardando o compilador na pasta compilador para as proximas rodadas (TinyTeX)..."; rm -rf "$HOME/compilador/.TinyTeX" "$HOME/compilador/.pronto"; if curl -sL "https://yihui.org/tinytex/install-bin-unix.sh" | TINYTEX_DIR="$HOME/compilador/.TinyTeX" HOME="$HOME/compilador" sh && PATH="$HOME/compilador/.TinyTeX/bin/x86_64-linux:$PATH" tlmgr install tex-gyre lm collection-latexrecommended collection-fontsrecommended collection-latexextra l3packages l3kernel babel-english babel-portuges hyphen-english hyphen-portuguese geometry hyperref titlesec enumitem booktabs xcolor microtype setspace parskip caption fancyhdr lastpage needspace ragged2e footnotehyper silence && "$HOME/compilador/.TinyTeX/bin/x86_64-linux/kpsewhich" geometry.sty hyperref.sty titlesec.sty babel.sty > /dev/null; then touch "$HOME/compilador/.pronto"; du -sh "$HOME/compilador" || true; echo "compilador guardado: proximas rodadas chamam a pasta compilador sem baixar da internet"; else rm -rf "$HOME/compilador/.TinyTeX" "$HOME/compilador/.pronto"; echo "aviso: nao deu para guardar o TinyTeX na pasta compilador; o apt desta rodada segue valendo"; fi; echo "tempo instalacao LaTeX: $(( $(date +%s) - inicio ))s (apt + guardar compilador)"
             exit 0
           fi
           echo "LaTeX path 1/3 (apt) failed; trying path 2/3 (TinyTeX)"
-          export PATH="$HOME/.TinyTeX/bin/x86_64-linux:$PATH"
+          export PATH="$HOME/compilador/.TinyTeX/bin/x86_64-linux:$PATH"
           ok=0
           for i in 1 2 3; do
-            if curl -sL "https://yihui.org/tinytex/install-bin-unix.sh" | sh && tlmgr install tex-gyre lm collection-latexrecommended collection-fontsrecommended collection-latexextra l3packages l3kernel babel-english babel-portuges hyphen-english hyphen-portuguese geometry hyperref titlesec enumitem booktabs xcolor microtype setspace parskip caption fancyhdr lastpage needspace ragged2e footnotehyper silence; then ok=1; break; fi
+            if curl -sL "https://yihui.org/tinytex/install-bin-unix.sh" | TINYTEX_DIR="$HOME/compilador/.TinyTeX" HOME="$HOME/compilador" sh && tlmgr install tex-gyre lm collection-latexrecommended collection-fontsrecommended collection-latexextra l3packages l3kernel babel-english babel-portuges hyphen-english hyphen-portuguese geometry hyperref titlesec enumitem booktabs xcolor microtype setspace parskip caption fancyhdr lastpage needspace ragged2e footnotehyper silence; then ok=1; break; fi
             echo "TinyTeX attempt $i failed; retrying in 30s"
             sleep 30
           done
-          if [ "$ok" = "1" ] && test -x "$HOME/.TinyTeX/bin/x86_64-linux/pdflatex" && echo "$HOME/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH" && "$HOME/.TinyTeX/bin/x86_64-linux/pdflatex" --version | head -1; then
-            echo "DRAGONFLY_LATEX=$HOME/.TinyTeX/bin/x86_64-linux/pdflatex" >> "$GITHUB_ENV"
-            echo "LaTeX path in use: 2/3 TinyTeX - pdflatex OK"
+          if [ "$ok" = "1" ] && test -x "$HOME/compilador/.TinyTeX/bin/x86_64-linux/pdflatex" && echo "$HOME/compilador/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH" && "$HOME/compilador/.TinyTeX/bin/x86_64-linux/pdflatex" --version | head -1; then
+            echo "DRAGONFLY_LATEX=$HOME/compilador/.TinyTeX/bin/x86_64-linux/pdflatex" >> "$GITHUB_ENV"
+            touch "$HOME/compilador/.pronto"; echo "LaTeX path in use: 2/3 TinyTeX - pdflatex OK (guardado na pasta compilador)"; echo "tempo instalacao LaTeX: $(( $(date +%s) - inicio ))s (TinyTeX baixado e guardado no compilador)"
             exit 0
           fi
           echo "LaTeX path 2/3 (TinyTeX) failed; trying path 3/3 (tectonic)"
-          if curl --proto '=https' --tlsv1.2 -fsSL https://drop-sh.fullyjustified.net | sh && sudo install -m 0755 ./tectonic /usr/local/bin/tectonic && tectonic --version; then
-            echo "DRAGONFLY_LATEX=/usr/local/bin/tectonic" >> "$GITHUB_ENV"
-            echo "LaTeX path in use: 3/3 tectonic - tectonic OK"
+          if curl --proto '=https' --tlsv1.2 -fsSL https://drop-sh.fullyjustified.net | sh && install -m 0755 ./tectonic "$HOME/compilador/tectonic" && touch "$HOME/compilador/.pronto-tectonic" && "$HOME/compilador/tectonic" --version; then
+            echo "$HOME/compilador" >> "$GITHUB_PATH"; echo "DRAGONFLY_LATEX=$HOME/compilador/tectonic" >> "$GITHUB_ENV"
+            echo "LaTeX path in use: 3/3 tectonic - tectonic OK (guardado na pasta compilador)"; echo "tempo instalacao LaTeX: $(( $(date +%s) - inicio ))s (tectonic baixado e guardado no compilador)"
             exit 0
           fi
           echo "::error::All three LaTeX paths failed (apt, TinyTeX, tectonic)"
