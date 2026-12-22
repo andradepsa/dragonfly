@@ -7,30 +7,30 @@ This way: read the 14 discipline listings, compare slugs with the
 central index, and touch ONLY the new papers. Done is done: no
 history kept, nothing already indexed is rechecked or rewritten.
 """
-import concurrent.futures, datetime, hashlib, html, json, math, pathlib, re, urllib.request
+import concurrent.futures, datetime, hashlib, html, json, math, pathlib, re, time, urllib.request
 from common import R, CFG, slugify, bare_code, display_code, mint_code, CODE_ALPHABET
 
 BASE = "https://d-fly.pages.dev/"
 # Scoreboard day = indexing day (Paulo 2026-12-22), not the paper date.
-NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"); START = time.monotonic(); CHANGED = []; log = lambda msg: print(f"[sync {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}] {msg}", flush=True); finish = lambda summary: (log(f"FIM UTC={datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} duracao={time.monotonic() - START:.1f}s"), log(f"RESUMO: {summary}")); pname = lambda p: p.get("name") or p.get("discipline") or p.get("repository") or "?"; log(f"INICIO UTC={NOW} etapa=carregar-indice-central disciplinas_configuradas={len(CFG.get('projects', []))}")
 def load(p, d):
     try: return json.loads(p.read_text(encoding="utf-8"))
-    except Exception: return d
+    except Exception as e: log(f'ERRO etapa=ler-arquivo-local arquivo={p} erro={type(e).__name__}: {e}'); return d
 def write(p, text):
-    if p.exists() and p.read_text(encoding="utf-8") == text: return False
-    p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text, encoding="utf-8"); return True
+    if p.exists() and p.read_text(encoding="utf-8") == text: log(f'arquivo-sem-mudanca {p}'); return False
+    p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text, encoding="utf-8"); CHANGED.append(str(p)); log(f'arquivo-alterado {p} bytes={len(text.encode())}'); return True
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Dragonfly-sync/2.0"})
+    log(f'fetch INICIO url={url}'); req = urllib.request.Request(url, headers={"User-Agent": "Dragonfly-sync/2.0"})
     with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read().decode("utf-8"))
+        data = json.loads(r.read().decode("utf-8")); log(f'fetch OK url={url} tipo={type(data).__name__}'); return data
 def listing(p):
     raw = f"https://raw.githubusercontent.com/andradepsa/{p['repository']}/main/articles.json"
     for url in (raw, p["articles_json"]):
         try:
             rows = fetch(url)
-            if isinstance(rows, list): return p, rows
-        except Exception: continue
-    raise SystemExit(f"sync aborted: cannot fetch {p['articles_json']}; central left untouched")
+            if isinstance(rows, list): log(f'disciplina={pname(p)} etapa=ler-listagem OK url={url} artigos={len(rows)}'); return p, rows
+        except Exception as e: log(f'ERRO etapa=fetch url={url} erro={type(e).__name__}: {e}'); continue
+    log(f'::error::ERRO etapa=ler-listagem disciplina={pname(p)} url={p["articles_json"]} central-nao-tocado'); finish(f'ERRO etapa=ler-listagem disciplina={pname(p)}'); raise SystemExit(1)
 def light(a, code, legacy=""):
     return {"slug": a["slug"], "title": a.get("title", ""), "discipline": a.get("discipline", ""),
             "published_at": a.get("published_at", ""), "indexed_at": NOW, "published_long": a.get("published_long", ""),
@@ -47,7 +47,7 @@ known = {e["slug"] for e in entries
          and (R / "data" / f"{e['slug']}.json").stat().st_size > 2}
 entries = [e for e in entries if e["slug"] in known]
 registry = load(R / "code-registry.json", {})
-legacy = load(R / "code-legacy.json", {})
+legacy = load(R / "code-legacy.json", {}); TOTAL_ANTES = len(entries); log(f'etapa=indice-central total_antes={TOTAL_ANTES} manifest_total={manifest.get("total")} shards={manifest.get("shards")} slugs_conhecidos={len(known)} registry={len(registry)} legacy={len(legacy)}')
 
 # 2. What arrived in the disciplines (14 listings, in parallel).
 with concurrent.futures.ThreadPoolExecutor(max_workers=14) as ex:
@@ -56,10 +56,10 @@ new = []
 for p, rows in found:
     for a in rows:
         if isinstance(a, dict) and a.get("slug") and a["slug"] not in known:
-            new.append((p, a)); known.add(a["slug"])
-new.sort(key=lambda pa: str(pa[1].get("published_at", "")), reverse=True)
+            new.append((p, a)); known.add(a["slug"]); log(f"disciplina={pname(p)} NOVO slug={a['slug']} published_at={a.get('published_at') or 'AUSENTE/VAZIA'} discipline={a.get('discipline')}")
+new.sort(key=lambda pa: str(pa[1].get("published_at", "")), reverse=True); log(f'etapa=comparacao novos_total={len(new)} slugs_novos={[a["slug"] for p, a in new]}'); [log(f'disciplina={pname(p)} artigos_recebidos={len(rows)} novos={sum(1 for q, x in new if q is p)} pulados_ja_indexados_ou_repetidos={sum(1 for a in rows if isinstance(a, dict) and a.get("slug") and a["slug"] not in [x["slug"] for q, x in new if q is p])} pulados_sem_slug={sum(1 for a in rows if not isinstance(a, dict) or not a.get("slug"))} sem_data={sum(1 for a in rows if isinstance(a, dict) and not a.get("published_at"))} mais_recentes_na_listagem={[(a.get("slug"), a.get("published_at")) for a in rows[:3] if isinstance(a, dict)]}') for p, rows in found]
 if not new:
-    print("sync: nothing new; central already indexed"); raise SystemExit(0)
+    log(f'NOVOS 0: nenhuma listagem trouxe slug fora do indice; total_antes={TOTAL_ANTES} total_depois={TOTAL_ANTES} arquivos_alterados=0 commit/push=nada mudou'); finish(f'INDEXOU 0 / NOVOS 0 / total {TOTAL_ANTES}->{TOTAL_ANTES}'); raise SystemExit(0)
 
 # 3. Only the new papers: fetch article.json, write data/<slug>.json,
 #    register the code. A paper without article.json waits for next sync.
@@ -68,7 +68,7 @@ def article(pa):
     for url in (f"https://raw.githubusercontent.com/andradepsa/{p['repository']}/main/articles/{slug}/article.json",
                 f"{p['url']}articles/{slug}/article.json"):
         try: return pa, fetch(url)
-        except Exception: continue
+        except Exception as e: log(f'ERRO etapa=fetch url={url} erro={type(e).__name__}: {e}'); continue
     return pa, None
 with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
     fetched = list(ex.map(article, new))
@@ -78,8 +78,8 @@ done, waiting = [], []
 for (p, a), obj in fetched:
     slug = a["slug"]
     if not isinstance(obj, dict):
-        waiting.append(slug); continue
-    code = bare_code(registry.get(slug) or a.get("code") or obj.get("code"))
+        waiting.append(slug); log(f'::error::ERRO etapa=buscar-article.json disciplina={pname(p)} slug={slug} resultado={type(obj).__name__} (fetch falhou nas URLs acima ou JSON nao-objeto)'); continue
+    log(f'disciplina={pname(p)} slug={slug} article.json OK campos={sorted(obj)}'); code = bare_code(registry.get(slug) or a.get("code") or obj.get("code"))
     leg = ""
     if code and len(code) == 10:
         leg = code; legacy[slug] = code
@@ -87,22 +87,22 @@ for (p, a), obj in fetched:
         code = code + CODE_ALPHABET[h[0] % 62] + CODE_ALPHABET[h[1] % 62]
     if not code:
         code = mint_code(taken)
-    taken.add(code); registry[slug] = code
+    taken.add(code); registry[slug] = code; log(f'slug={slug} codigo-registrado={code} legacy={leg or "-"}')
     obj["code"] = display_code(code)
     obj["canonical"] = f"{BASE}articles/{slug}/"
     fb = p["url"].rstrip("/")
     obj["pdf_url"] = f"{fb}/articles/{slug}/article.pdf"
     obj["tex_url"] = f"{fb}/articles/{slug}/article.tex"
-    write(R / "data" / f"{slug}.json", json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
+    gravou = write(R / "data" / f"{slug}.json", json.dumps(obj, ensure_ascii=False, separators=(",", ":"))); log(f'slug={slug} data-gravada={gravou} arquivo=data/{slug}.json')
     url = f"{BASE}articles/{slug}/"
     for k in (code, leg):
         if k:
             rmap[k] = url
             amap[k] = {"code": code, "title": a.get("title", ""), "discipline": a.get("discipline", ""), "url": url}
-    entries.append(light(a, code, leg)); done.append((p, a, code))
+    entries.append(light(a, code, leg)); done.append((p, a, code)); log(f'INDEXADO disciplina={pname(p)} slug={slug} codigo={code} indexados_ate_agora={len(done)} total_parcial={len(entries)}')
 if not done:
-    print(f"sync: {len(waiting)} new paper(s) without article.json, waiting: {', '.join(waiting)}")
-    raise SystemExit(0)
+    log(f'::error::ERRO etapa=buscar-article.json novos={len(new)} indexados=0 aguardando={waiting} total_antes={TOTAL_ANTES} total_depois={TOTAL_ANTES} arquivos_alterados={CHANGED}'); finish(f'INDEXOU 0 / NOVOS {len(new)} / ERRO etapa=buscar-article.json aguardando={waiting} total {TOTAL_ANTES}->{TOTAL_ANTES}')
+    raise SystemExit(1)
 
 # 4. Index/manifest/maps: rewrite only files whose content changed.
 entries.sort(key=lambda e: str(e.get("indexed_at") or e.get("published_at", "")), reverse=True)
