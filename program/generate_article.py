@@ -611,6 +611,7 @@ def generate(a, ids, base=R):
 </div>
 </div>
 <footer><div class="foot-in">
+<span style="display:block;font-size:.82em;opacity:.75;margin-bottom:.35em"><strong>A science communication website</strong> with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a>). Every article carries one persistent identifier — its <strong>Dragonfly code</strong> — with open PDF and LaTeX files.</span>
 <span>Dragonfly {esc(a['discipline'])} — scientific publishing by Paulo Sérgio de Andrade · ORCID <a href="{CFG['author_orcid_url']}">{CFG['author_orcid']}</a> · CC BY 4.0</span>
 <nav aria-label="Footer"><a href="../../articles/">All articles</a><a href="../../stats.html">Statistics</a><a href="../../policies.html">Policies</a><a href="https://www.matematico10.com.br/">matematico10.com.br</a></nav>
 </div></footer>
