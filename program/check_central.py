@@ -32,7 +32,7 @@ from urllib.parse import urljoin, urlparse
 
 CENTRAL = "https://d-fly.pages.dev"
 ROOT = Path(__file__).resolve().parent.parent
-STATE_PATH = ROOT / "program" / "check_central_state.json"
+STATE_PATH = ROOT / "program" / "check_central_state.json"; REPORT_JSON = ROOT / "program" / "check_central_relatorio.json"; REPORT_MD = ROOT / "program" / "check_central_relatorio.md"  # v2 2026-12-22 20:40 America/Sao_Paulo
 SENTINEL_DIR = ROOT / "data" / "sentinela"  # sentinel folder inside the JSON folder
 UA = {"User-Agent": "dragonfly-check-central/2.0"}
 ERROR_MARKERS = ["Error 1101", "Worker threw exception", "Error 500",
@@ -532,7 +532,72 @@ def main():
             print(f"  - {e}")
     print(f"RESULT: {len(papers) - len(failures)}/{len(papers)} passed, "
           f"{len(failures)} failed, remaining needing check: {remaining}")
-    return 1 if failures else 0
+    _write_report_from_main(args, papers, failures, catalog, remaining); return 1 if failures else 0
 
 if __name__ == "__main__":
+    pass  # v2: guard movido para o fim, depois das funcoes do relatorio
+
+# --- check_central v2 2026-12-22 20:40 America/Sao_Paulo: relatorio de erros em arquivo ---
+def _now_sp():
+    try:
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo('America/Sao_Paulo')
+    except Exception:
+        tz = timezone(timedelta(hours=-3))
+    return datetime.now(tz).strftime('%Y-%m-%d %H:%M:%S %Z')
+
+def build_report(entrada, paginas, resumo, prova):
+    return {'versao': 2, 'gerado_em': _now_sp(), 'fuso': 'America/Sao_Paulo', 'entrada': entrada, 'saida_resumo': resumo, 'prova': prova, 'paginas': paginas}
+
+def render_report_md(r):
+    L = ['# Relatorio de erros - check_central v2', '', f"Data/hora: {r['gerado_em']} ({r['fuso']})", '', '## Entrada']
+    L += [f'- {k}: {v}' for k, v in r['entrada'].items()]
+    L += ['', '## Saida / resumo']
+    L += [f'- {k}: {v}' for k, v in r['saida_resumo'].items()]
+    L += ['', '## Prova']
+    L += [f'- {k}: {v}' for k, v in r['prova'].items()]
+    L += ['', '## Erro exato por pagina']
+    for p in r['paginas']:
+        L.append(f"### {p['status']} {p['slug']}")
+        L.append(f"- titulo: {p.get('title','')}")
+        L.append(f"- disciplina: {p.get('discipline','')}")
+        L.append(f"- url: {p.get('url','')}")
+        L += [f'- erro: {e}' for e in p['erros']] or ['- erro: nenhum']
+        L.append('')
+    return '\n'.join(L)
+
+def write_report(report, json_path=REPORT_JSON, md_path=REPORT_MD):
+    json_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    md_path.write_text(render_report_md(report), encoding='utf-8')
+    print(f'REPORT written: {json_path} + {md_path}')
+    return json_path, md_path
+    
+def _categorias(paper, erros):
+    txt = ' '.join(erros).lower()
+    def st(*keys):
+        return 'FAIL' if any(k in txt for k in keys) else 'PASS'
+    return {
+        'pagina': st('title','canonical','section','empty href','broken link','fetch failed','http '),
+        'json': st('json','structured data','schema.org','@type','identifier','abstract','keywords'),
+        'pdf': st('pdf'),
+        'latex': st('latex','tex link','.tex'),
+        'indexador': 'PASS' if paper.get('slug') and paper.get('title') and paper.get('discipline') else 'FAIL',
+    }
+
+def _write_report_from_main(args, papers, failures, catalog, remaining):
+    paginas = []
+    for p in papers:
+        slug = p.get('slug','')
+        erros = list(failures.get(slug, []))
+        paginas.append({'slug': slug, 'title': p.get('title',''), 'discipline': p.get('discipline',''), 'url': p.get('central_url') or p.get('url',''), 'status': 'FAIL' if erros else 'PASS', 'categorias': _categorias(p, erros), 'erros': erros})
+    passed = len(papers) - len(failures)
+    report = build_report(
+        {'central': CENTRAL, 'lote_conferido': len(papers), 'catalogo_total': len(catalog), 'recent': getattr(args,'recent',None), 'slugs': getattr(args,'slugs',None), 'ordem': 'indexador primeiro, verificador depois; sem disparo manual do indexador'},
+        paginas,
+        {'conferidas': len(papers), 'passaram': passed, 'falharam': len(failures), 'restantes': remaining},
+        {'resultado': f'RESULT: {passed}/{len(papers)} passed, {len(failures)} failed, remaining needing check: {remaining}', 'arquivos': 'program/check_central_relatorio.json + program/check_central_relatorio.md', 'estado': 'program/check_central_state.json'},
+    )
+    return write_report(report)
+
+if __name__ == '__main__':
     sys.exit(main())
