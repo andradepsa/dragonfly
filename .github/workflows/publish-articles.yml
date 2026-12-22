@@ -43,32 +43,11 @@ jobs:
           path: .dragonfly-pattern
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - name: Cache TinyTeX (install once, reuse; a download hiccup must not stop publishing)
-        id: tinytex-cache
-        uses: actions/cache@v4
-        with:
-          path: ~/.TinyTeX
-          key: tinytex-v1-latexrecommended-tcolorbox-titlesec-fancyhdr-xurl
-      - name: Install LaTeX (TinyTeX) - the PDF is compiled from article.tex
-        if: steps.tinytex-cache.outputs.cache-hit != 'true'
+      - name: Install LaTeX (Ubuntu packages) - the PDF is compiled from article.tex
         run: |
-          export PATH="$HOME/.TinyTeX/bin/x86_64-linux:$PATH"
-          ok=0
-          for i in 1 2 3; do
-            if curl -fsSL --retry 3 https://yihui.org/tinytex/install-bin-unix.sh | sh \
-               && tlmgr install collection-latexrecommended tcolorbox titlesec fancyhdr xurl tex-gyre microtype setspace parskip caption booktabs enumitem babel-english hyphen-english bookmark pgf etoolbox environ trimspaces; then
-              ok=1; break
-            fi
-            echo "TinyTeX install attempt $i failed; retrying in 30s"
-            sleep 30
-          done
-          [ "$ok" = 1 ]
-      - name: Put TinyTeX on PATH
-        run: |
-          test -x "$HOME/.TinyTeX/bin/x86_64-linux/pdflatex"
-          echo "$HOME/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH"
-      - name: Install pdftotext (publishing test verifies the PDF end to end)
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-texgyre lmodern poppler-utils
+          pdflatex --version | head -1
       - name: Publish inbox (pre-test, quality, publishing test, page/LaTeX/PDF)
         env:
           DRAGONFLY_ROOT: ${{ github.workspace }}
