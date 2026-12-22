@@ -1,0 +1,256 @@
+{
+  "versao": 2,
+  "gerado_em": "2026-12-22 20:45:34 -03",
+  "fuso": "America/Sao_Paulo",
+  "entrada": {
+    "central": "https://d-fly.pages.dev",
+    "lote_conferido": 10,
+    "catalogo_total": 6830,
+    "recent": 10,
+    "slugs": "",
+    "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
+  },
+  "saida_resumo": {
+    "conferidas": 10,
+    "passaram": 0,
+    "falharam": 10,
+    "restantes": 4218
+  },
+  "prova": {
+    "resultado": "RESULT: 0/10 passed, 10 failed, remaining needing check: 4218",
+    "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
+    "estado": "program/check_central_state.json"
+  },
+  "paginas": [
+    {
+      "slug": "peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery",
+      "title": "Peregrine falcon stoops, cliff eyries, city nests and recovery after pesticides",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='Peregrine falcon stoops, cliff eyries, city nests and recovery after pesticides' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "coyote-vocal-packs-flexible-diets-human-landscapes",
+      "title": "Coyote vocal packs, flexible diets and adaptation to human-shaped landscapes",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='Coyote vocal packs, flexible diets and adaptation to human-shaped landscapes' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "african-buffalo-herds-tuberculosis-and-riverine-grazing",
+      "title": "African buffalo herds, bovine tuberculosis and riverine grazing in floodplain systems",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='African buffalo herds, bovine tuberculosis and riverine grazing in floodplain systems' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "african-leopard-camouflage-prey-and-livestock-conflict",
+      "title": "African leopard camouflage, solitary hunting and livestock conflict in mosaic landscapes",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='African leopard camouflage, solitary hunting and livestock conflict in mosaic landscapes' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "african-lion-prides-prey-and-coexistence",
+      "title": "African lion prides, large prey and coexistence in fragmented savannas",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='African lion prides, large prey and coexistence in fragmented savannas' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "asian-small-clawed-otter-wetlands-fish-and-family-groups",
+      "title": "Asian small-clawed otter family groups, wetland fishing and rice-field refuges",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='Asian small-clawed otter family groups, wetland fishing and rice-field refuges' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "australian-sea-lion-colonies-fishing-and-entanglement",
+      "title": "Australian sea lion colonies, benthic foraging and entanglement in fishing debris",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='Australian sea lion colonies, benthic foraging and entanglement in fishing debris' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "bactrian-camel-desert-water-and-wild-populations",
+      "title": "Bactrian camel desert water economy and the last wild populations of Mongolia",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='Bactrian camel desert water economy and the last wild populations of Mongolia' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "bengal-tiger-prey-density-and-mangrove-swimming",
+      "title": "Bengal tiger prey density, territorial marking and swimming in mangrove deltas",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='Bengal tiger prey density, territorial marking and swimming in mangrove deltas' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "blackbuck-leks-grasslands-and-wolf-predation",
+      "title": "Blackbuck leks, open grasslands and wolf predation in semi-arid India",
+      "discipline": "Dragonfly Biology",
+      "url": "",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "title mismatch: discipline='Blackbuck leks, open grasslands and wolf predation in semi-arid India' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    }
+  ]
+}
