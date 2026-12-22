@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 2155,
-  "checked_total": 2155,
-  "failed": 0,
-  "passed": 2155,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-21T23:50:41Z"
+  "catalog_total": 2184,
+  "checked_total": 2180,
+  "failed": 2,
+  "passed": 2178,
+  "remaining_never_checked": 4,
+  "updated_at": "2026-12-22T01:50:59Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -1328,6 +1328,16 @@
    "status": "pass",
    "title": "Attention, Focus, Distraction, and Habit: Governing Priority in a Fragmented Mind"
   },
+  "augmentative-suffix-ao-affection-pejoration-review": {
+   "central_url": "https://d-fly.pages.dev/articles/augmentative-suffix-ao-affection-pejoration-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "d6e7f96fbeab8a1a",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Augmentative ao endings between tenderness size and mockery"
+  },
   "augustine-time-memory-confession-and-god": {
    "central_url": "https://d-fly.pages.dev/articles/augustine-time-memory-confession-and-god/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -1367,6 +1377,16 @@
    "published_at": "2026-12-21T11:00:00Z",
    "status": "pass",
    "title": "Automatic gate motor obstacle detection, stopping distance, and layered safety"
+  },
+  "automatic-gate-motor-stops-obstacle-physics-review": {
+   "central_url": "https://d-fly.pages.dev/articles/automatic-gate-motor-stops-obstacle-physics-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "bbd1e221493039a3",
+   "published_at": "2026-12-21T15:45:00Z",
+   "status": "pass",
+   "title": "Torque sensing and current limits in powered driveway barriers"
   },
   "autonomic-nervous-system-sympathetic-parasympathetic-balance": {
    "central_url": "https://d-fly.pages.dev/articles/autonomic-nervous-system-sympathetic-parasympathetic-balance/",
@@ -2708,6 +2728,16 @@
    "status": "pass",
    "title": "Cracks, Stains, Perhaps: Evidence and Hedging in a Portuguese Building Inspection Report"
   },
+  "building-inspection-report-suggests-old-bathroom-wall-infiltration-portuguese-review": {
+   "central_url": "https://d-fly.pages.dev/articles/building-inspection-report-suggests-old-bathroom-wall-infiltration-portuguese-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "7d646392d73256ce",
+   "published_at": "2026-12-21T16:25:00Z",
+   "status": "pass",
+   "title": "Cautious wording over damp bathroom walls spreads blame unevenly"
+  },
   "bumba-meu-boi-maranhao-june-festival-sotaques-heritage": {
    "central_url": "https://d-fly.pages.dev/articles/bumba-meu-boi-maranhao-june-festival-sotaques-heritage/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -3838,6 +3868,19 @@
    "status": "pass",
    "title": "One presentation, many versions: cloud collaboration, version history, and learning to work together"
   },
+  "cloudy-swimming-pool-water-after-a-crowded-weekend": {
+   "central_url": "https://d-fly.pages.dev/articles/cloudy-swimming-pool-water-after-a-crowded-weekend/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cloudy-swimming-pool-water-after-a-crowded-weekend.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cloudy-swimming-pool-water-after-a-crowded-weekend/"
+   ],
+   "fingerprint": "94ab0b76230fc469",
+   "published_at": "2026-12-21T23:57:16Z",
+   "status": "fail",
+   "title": "Monday morning water that forgot how to be clear"
+  },
   "coastal-hypoxia-deoxygenation-dead-zones-fisheries": {
    "central_url": "https://d-fly.pages.dev/articles/coastal-hypoxia-deoxygenation-dead-zones-fisheries/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -4748,6 +4791,16 @@
    "status": "pass",
    "title": "CPT1 carnitine shuttle control, fatty acid oxidation and malonyl-CoA switching between storage and combustion"
   },
+  "crase-contraction-a-a-meaning-portuguese-review": {
+   "central_url": "https://d-fly.pages.dev/articles/crase-contraction-a-a-meaning-portuguese-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "5399bb83738eebff",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Crase grave accent signals merged preposition article pairs"
+  },
   "credit-card-minimum-payment-revolving-debt-review": {
    "central_url": "https://d-fly.pages.dev/articles/credit-card-minimum-payment-revolving-debt-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -5347,6 +5400,16 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Digital identity systems: exclusion, credentials and the reach of state power"
+  },
+  "diminutive-suffixes-brazilian-football-commentary-portuguese-review": {
+   "central_url": "https://d-fly.pages.dev/articles/diminutive-suffixes-brazilian-football-commentary-portuguese-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "0da5f68a455571dc",
+   "published_at": "2026-12-21T16:47:00Z",
+   "status": "pass",
+   "title": "Diminutive endings warm Brazilian match commentary beyond smallness"
   },
   "dinoflagellate-red-tides-saxitoxin": {
    "central_url": "https://d-fly.pages.dev/articles/dinoflagellate-red-tides-saxitoxin/",
@@ -6978,6 +7041,16 @@
    "status": "pass",
    "title": "Leaving the small town for work in the capital: family migration as a household strategy"
   },
+  "family-expels-lesbian-daughter-religious-values-philosophy-review": {
+   "central_url": "https://d-fly.pages.dev/articles/family-expels-lesbian-daughter-religious-values-philosophy-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Philosophy",
+   "errors": [],
+   "fingerprint": "5f870409bb8c51b4",
+   "published_at": "2026-12-21T15:19:00Z",
+   "status": "pass",
+   "title": "A daughter cast out over sexuality needs safety beyond parental conviction"
+  },
   "family-group-rumour-debunked-after-spread-review": {
    "central_url": "https://d-fly.pages.dev/articles/family-group-rumour-debunked-after-spread-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -7778,6 +7851,16 @@
    "status": "pass",
    "title": "Foundling Wheels and Orphan Care in Brazilian Cities, 1800-1927: Charity, Anonymity and the State"
   },
+  "four-day-week-office-time-sociology-review": {
+   "central_url": "https://d-fly.pages.dev/articles/four-day-week-office-time-sociology-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Sociology",
+   "errors": [],
+   "fingerprint": "589528186057eec2",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Four day weeks grant Friday rest care plus output"
+  },
   "fractional-distillation-petroleum-refinery-fractions-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/fractional-distillation-petroleum-refinery-fractions-chemistry-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -7917,6 +8000,16 @@
    "published_at": "2026-12-21T10:57:00Z",
    "status": "pass",
    "title": "If I Were You, Gently: Empathy and Mitigation in a Portuguese Friend Advice Letter"
+  },
+  "friend-advice-maybe-you-should-rest-modalization-portuguese-review": {
+   "central_url": "https://d-fly.pages.dev/articles/friend-advice-maybe-you-should-rest-modalization-portuguese-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "3e88eade5e4591ae",
+   "published_at": "2026-12-21T15:30:00Z",
+   "status": "pass",
+   "title": "Maybe rest modal verbs soften caring counsel toward autonomy"
   },
   "friend-suggestions-graph-breadth-first-search-review": {
    "central_url": "https://d-fly.pages.dev/articles/friend-suggestions-graph-breadth-first-search-review/",
@@ -8837,6 +8930,16 @@
    "published_at": "2026-12-21T13:40:00Z",
    "status": "pass",
    "title": "Habermas, Communicative Action, the Public Sphere, and Democracy: Legitimacy as Democratic Feedback"
+  },
+  "habitable-zone-cool-star-rocky-planet-distance-review": {
+   "central_url": "https://d-fly.pages.dev/articles/habitable-zone-cool-star-rocky-planet-distance-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "693ef89bd9740cd1",
+   "published_at": "2026-12-21T14:33:00Z",
+   "status": "pass",
+   "title": "Rocky worlds near dim stars and temperate distances"
   },
   "hagfish-slime-defense-jawless-evolution-and-deep-sea": {
    "central_url": "https://d-fly.pages.dev/articles/hagfish-slime-defense-jawless-evolution-and-deep-sea/",
@@ -9787,6 +9890,16 @@
    "published_at": "2026-12-21T12:07:00Z",
    "status": "pass",
    "title": "The Indigenous Teacher Who Does Not Wait: Bilingual Teaching Material as Authorship, Archive, and Language Policy"
+  },
+  "indirect-requests-politeness-service-encounters-review": {
+   "central_url": "https://d-fly.pages.dev/articles/indirect-requests-politeness-service-encounters-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "8447e56cb98efe45",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Could you possibly and indirect requests at the service desk"
   },
   "industrial-effluent-heavy-metals-river-sediment-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/industrial-effluent-heavy-metals-river-sediment-chemistry-review/",
@@ -10828,6 +10941,36 @@
    "status": "pass",
    "title": "Leaves, Stomata and Gas Exchange: How Light, Water and Heat Set the Terms of Photosynthesis"
   },
+  "led-photon-emission-semiconductor-junction-physics-review": {
+   "central_url": "https://d-fly.pages.dev/articles/led-photon-emission-semiconductor-junction-physics-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "999b3c3628ea7c50",
+   "published_at": "2026-12-21T14:26:00Z",
+   "status": "pass",
+   "title": "Diode junction light output and heat loss pathways"
+  },
+  "left-dislocation-topicalization-spoken-syntax-review": {
+   "central_url": "https://d-fly.pages.dev/articles/left-dislocation-topicalization-spoken-syntax-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "7c5bb1328a9bac38",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Fronted topics resume pronouns during everyday spoken exchanges"
+  },
+  "leg-power-timed-stair-climb-physics-review": {
+   "central_url": "https://d-fly.pages.dev/articles/leg-power-timed-stair-climb-physics-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "05b80d086c1beb83",
+   "published_at": "2026-12-21T16:05:00Z",
+   "status": "pass",
+   "title": "Muscle power measured on a timed stair ascent"
+  },
   "legal-english-contracts-plain-language": {
    "central_url": "https://d-fly.pages.dev/articles/legal-english-contracts-plain-language/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -10977,6 +11120,16 @@
    "published_at": "2026-12-21T14:00:00Z",
    "status": "pass",
    "title": "A reading survey answered only by library users: coverage, weighting and the missing town"
+  },
+  "library-rule-silence-phone-deontic-modality-portuguese-review": {
+   "central_url": "https://d-fly.pages.dev/articles/library-rule-silence-phone-deontic-modality-portuguese-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "de44517117700c7a",
+   "published_at": "2026-12-21T15:30:00Z",
+   "status": "pass",
+   "title": "Quiet phones demanded through impersonal necessity wording"
   },
   "libras-fingerspelling-portuguese-literacy-deaf": {
    "central_url": "https://d-fly.pages.dev/articles/libras-fingerspelling-portuguese-literacy-deaf/",
@@ -13388,6 +13541,16 @@
    "status": "pass",
    "title": "Ocelot spotted coat, night hunting and forest corridors from Texas to Argentina"
   },
+  "octopus-farming-sentience-animal-ethics-philosophy-review": {
+   "central_url": "https://d-fly.pages.dev/articles/octopus-farming-sentience-animal-ethics-philosophy-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Philosophy",
+   "errors": [],
+   "fingerprint": "53473565645ddcbf",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Captive octopuses explore bare tanks under intensive rearing regimes"
+  },
   "octopus-intelligence-arms-camouflage-and-learning": {
    "central_url": "https://d-fly.pages.dev/articles/octopus-intelligence-arms-camouflage-and-learning/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -14337,6 +14500,16 @@
    "published_at": "2026-12-21T14:00:00Z",
    "status": "pass",
    "title": "Approved but Stranger: Peripheral Youth, Public University, and Codes of Dress and Speech"
+  },
+  "periphrastic-future-ir-infinitive-spoken-review": {
+   "central_url": "https://d-fly.pages.dev/articles/periphrastic-future-ir-infinitive-spoken-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "c1e6a993d4b650ae",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Spoken tomorrow plans use ir before base verbs"
   },
   "periurban-dairy-farms-housing-estates-manure-geography-review": {
    "central_url": "https://d-fly.pages.dev/articles/periurban-dairy-farms-housing-estates-manure-geography-review/",
@@ -15358,6 +15531,16 @@
    "status": "pass",
    "title": "Pressure cooker beans under confined steam and the physics of faster softening"
   },
+  "pressure-cooker-safety-valve-and-boiling-temperature-at-home": {
+   "central_url": "https://d-fly.pages.dev/articles/pressure-cooker-safety-valve-and-boiling-temperature-at-home/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "17647d2019277463",
+   "published_at": "2026-12-21T23:39:01Z",
+   "status": "pass",
+   "title": "The small hissing limit that lets kitchen water boil hotter"
+  },
   "presupposition-accommodation-common-ground-and-conversation": {
    "central_url": "https://d-fly.pages.dev/articles/presupposition-accommodation-common-ground-and-conversation/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -16307,6 +16490,16 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "The same corner twice: repeat photography as a historical source for reading urban change"
+  },
+  "repeated-friction-experiment-different-court-floors-physics-review": {
+   "central_url": "https://d-fly.pages.dev/articles/repeated-friction-experiment-different-court-floors-physics-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "c29b4ac95daf1313",
+   "published_at": "2026-12-21T16:20:00Z",
+   "status": "pass",
+   "title": "Grip on indoor court surfaces under repeated trials"
   },
   "replication-crisis-reproducibility-and-credible-science": {
    "central_url": "https://d-fly.pages.dev/articles/replication-crisis-reproducibility-and-credible-science/",
@@ -18208,6 +18401,16 @@
    "status": "pass",
    "title": "Solar geoengineering: termination risk, consent and global governance"
   },
+  "solar-traffic-light-battery-blackout-intersection-physics-review": {
+   "central_url": "https://d-fly.pages.dev/articles/solar-traffic-light-battery-blackout-intersection-physics-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "1534a5ef606cd6d5",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Solar powered road signals with battery backup at night"
+  },
   "soldier-letter-testimony-textbook-war-history-review": {
    "central_url": "https://d-fly.pages.dev/articles/soldier-letter-testimony-textbook-war-history-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -18837,6 +19040,16 @@
    "published_at": "2026-12-21T13:05:00Z",
    "status": "pass",
    "title": "Street Vendors, a Crate on the Sidewalk and Rotation Without City Hall"
+  },
+  "street-vendors-licence-eviction-market-sociology-review": {
+   "central_url": "https://d-fly.pages.dev/articles/street-vendors-licence-eviction-market-sociology-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Sociology",
+   "errors": [],
+   "fingerprint": "8e7c7a273c6d5360",
+   "published_at": "2026-12-21T16:00:00Z",
+   "status": "pass",
+   "title": "Pavement sellers seek secure pitches beyond clearance sweeps"
   },
   "student-accessibility-mapping-wheelchair-routes-philosophy-review": {
    "central_url": "https://d-fly.pages.dev/articles/student-accessibility-mapping-wheelchair-routes-philosophy-review/",
@@ -20338,6 +20551,16 @@
    "status": "pass",
    "title": "Underdetermination, Theory Choice, and Empirical Equivalence in Science"
   },
+  "undersea-optical-fibre-light-pulses-internet-review": {
+   "central_url": "https://d-fly.pages.dev/articles/undersea-optical-fibre-light-pulses-internet-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "f167ac1627c3df19",
+   "published_at": "2026-12-21T18:11:00Z",
+   "status": "pass",
+   "title": "Guided light pulses in undersea glass strands for data links"
+  },
   "undo-button-stack-text-editor-history-review": {
    "central_url": "https://d-fly.pages.dev/articles/undo-button-stack-text-editor-history-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -20427,6 +20650,16 @@
    "published_at": "2026-12-21T12:30:00Z",
    "status": "pass",
    "title": "Untouched by Civilization? The Tourist Gaze and an Indigenous Village in History"
+  },
+  "urban-bus-braking-traffic-light-velocity-time-graph-review": {
+   "central_url": "https://d-fly.pages.dev/articles/urban-bus-braking-traffic-light-velocity-time-graph-review/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "860b50db504a0e82",
+   "published_at": "2026-12-21T18:20:00Z",
+   "status": "pass",
+   "title": "City bus braking curves read from speed and time plots"
   },
   "urban-cemeteries-green-space-burial-land-geography-review": {
    "central_url": "https://d-fly.pages.dev/articles/urban-cemeteries-green-space-burial-land-geography-review/",
@@ -20738,6 +20971,16 @@
    "status": "pass",
    "title": "The Cut That Travels: Videocast Clips, Hooks and Decontextualised Talk in Portuguese Media"
   },
+  "vinegar-dissolving-limescale-inside-an-electric-kettle": {
+   "central_url": "https://d-fly.pages.dev/articles/vinegar-dissolving-limescale-inside-an-electric-kettle/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [],
+   "fingerprint": "4389918ed0623466",
+   "published_at": "2026-12-21T23:39:10Z",
+   "status": "pass",
+   "title": "The quiet fizz that frees a kettle from white stone"
+  },
   "vinegar-kettle-limescale-hard-water-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/vinegar-kettle-limescale-hard-water-chemistry-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -20957,6 +21200,19 @@
    "published_at": "2026-12-21T14:00:00Z",
    "status": "pass",
    "title": "Reading washing care symbols and English words on a school uniform label"
+  },
+  "washing-machine-unbalanced-spin-cycle-vibration-at-home": {
+   "central_url": "https://d-fly.pages.dev/articles/washing-machine-unbalanced-spin-cycle-vibration-at-home/",
+   "checked_at": "2026-12-22T01:50:59Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/washing-machine-unbalanced-spin-cycle-vibration-at-home.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/washing-machine-unbalanced-spin-cycle-vibration-at-home/"
+   ],
+   "fingerprint": "5429c345bbe8387a",
+   "published_at": "2026-12-22T00:00:30Z",
+   "status": "fail",
+   "title": "The laundry drum that tries to walk across the floor"
   },
   "waste-pickers-app-direct-sale-industry-sociology-review": {
    "central_url": "https://d-fly.pages.dev/articles/waste-pickers-app-direct-sale-industry-sociology-review/",
