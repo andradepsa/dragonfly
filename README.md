@@ -183,3 +183,11 @@ Sem chaves SSH/GPG na conta. Aplicativos autorizados (Cloudflare Workers/Pages, 
 | Publicação das disciplinas e do Matemático 10 | sem agendamento (push na pasta) | não depende de cron |
 
 Caminho fácil para os demais, quando autorizado: o mesmo aviso na saída de outro programa, sem mexer no que funciona.
+
+
+### Regra de manutenção deste README (ordem do Paulo, 2026-12-22)
+
+- Este README, no repositório central `andradepsa/dragonfly` (o projeto geral), é o registro detalhado de **cada** projeto: Matemático 10, Central de Estudos, Dragonfly, Dragonfly Resolver, chat, filas e todos os demais.
+- **Nada se faz sem atualizar este README.** Toda mudança em qualquer projeto — programa novo, programa alterado, chave criada/trocada/revogada, agendamento, pasta ou repositório novo, site novo — só está pronta depois de registrada aqui, com detalhe: o que é, onde fica (arquivo/pasta/repositório), como funciona, como acorda/chama e quais chaves usa (só o nome, nunca o valor).
+- Registrar só o que foi conferido no código real. O que não tiver certeza fica marcado **não confirmado**, sem chute.
+- Manter a data da conferência atualizada em cada seção alterada.
