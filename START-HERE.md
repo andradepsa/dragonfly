@@ -763,3 +763,9 @@ O fluxo abaixo é fechado de ponta a ponta: cada etapa tem um dono (programinha)
 10. **Falha e escalonamento** — erro de gate ou rejeição volta à etapa dona (tema/JSON), sem remendo manual a jusante. Erro/limite do GitHub: parar, aguardar a próxima janela, sem rajada. **Avisar Paulo somente quando a etapa automática não conseguir corrigir sozinha** (falha persistente reportada pelo programinha dono) ou quando uma decisão dele for necessária; estado transitório esperado não se reporta como defeito.
 
 Resumo para qualquer IA: se algo parecer "faltando" entre etapas (ex.: publicado na disciplina, ainda não no central ou na vitrine), presuma que a etapa seguinte automática está em andamento e verifique pelo relatório do programinha dono antes de agir. O processo está fechado — não corrigir o que está certo.
+
+
+### 14.11 vigia_compilador.py — vigia do compilador (2026-12-22)
+
+- **Identificador:** `Dragonfly-E8WASgUuK05D` → https://github.com/andradepsa/dragonfly/blob/main/program/vigia_compilador.py
+- **O que faz:** vigia que verifica as rodadas de publicação das 14 disciplinas e a fila; se o compilador (instalação do LaTeX/TinyTeX) parar, marca a disciplina, dispara nova rodada uma vez quando permitido e avisa; nunca mexe em paper nem na fila e não religa programa pausado por Paulo.
