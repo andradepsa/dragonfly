@@ -14,17 +14,17 @@ async function load(){
     var m=await getJSON(p.articles_index||(p.url+"articles-index.json"));
     if(m&&typeof m.total==="number"){
       var d=p.discipline; if(perDisc[d]){perDisc[d].total+=m.total;perDisc[d].today+=(m.by_day||{})[today]||0}
-      (m.latest||[]).forEach(function(a){if(a.published_at&&String(a.published_at).slice(0,10)===today){(spans[d]=spans[d]||[]).push(String(a.published_at).slice(11,16));}latestAll.push(Object.assign({},a,{discipline:a.discipline||d,base:p.url}))});
+      (m.latest||[]).forEach(function(a){if(a.published_at&&String(a.indexed_at||a.published_at).slice(0,10)===today){(spans[d]=spans[d]||[]).push(String(a.indexed_at||a.published_at).slice(11,16));}latestAll.push(Object.assign({},a,{discipline:a.discipline||d,base:p.url}))});
       return;
     }
     var as=await getJSON(p.articles_json)||[];
     as.forEach(function(a){var d=a.discipline||p.discipline;
-      if(perDisc[d]){perDisc[d].total++;if(String(a.published_at||"").slice(0,10)===today){perDisc[d].today++;(spans[d]=spans[d]||[]).push(String(a.published_at).slice(11,16));}}
+      if(perDisc[d]){perDisc[d].total++;if(String(a.indexed_at||a.published_at||"").slice(0,10)===today){perDisc[d].today++;(spans[d]=spans[d]||[]).push(String(a.indexed_at||a.published_at).slice(11,16));}}
       latestAll.push(Object.assign({},a,{discipline:d,base:p.url}));});
   }));
   if(!projects.length){var local=await getJSON("articles.json")||[];
     local.forEach(function(a){if(perDisc[a.discipline]){perDisc[a.discipline].total++;
-      if(String(a.published_at||"").slice(0,10)===today){perDisc[a.discipline].today++;(spans[a.discipline]=spans[a.discipline]||[]).push(String(a.published_at).slice(11,16));}}
+      if(String(a.indexed_at||a.published_at||"").slice(0,10)===today){perDisc[a.discipline].today++;(spans[a.discipline]=spans[a.discipline]||[]).push(String(a.indexed_at||a.published_at).slice(11,16));}}
       latestAll.push(Object.assign({},a,{base:""}));});}
   document.getElementById("rows").innerHTML=DISCIPLINES.map(function(d){
     tt+=perDisc[d].today; var sp=(spans[d]||[]).sort();
@@ -32,7 +32,7 @@ async function load(){
   }).join("");
   document.getElementById("today-total").textContent=tt;
   var allSp=Object.values(spans).flat().sort();document.getElementById("span-total").textContent=allSp.length?allSp[0]+"–"+allSp[allSp.length-1]:"—";
-  var latest=latestAll.sort(function(a,b){return String(b.published_at||"").localeCompare(String(a.published_at||""))}).slice(0,10);
+  var latest=latestAll.sort(function(a,b){return String(b.indexed_at||b.published_at||"").localeCompare(String(a.indexed_at||a.published_at||""))}).slice(0,10);
   document.getElementById("latest").innerHTML=latest.length?latest.map(function(a){
     var when=a.published_long||a.published_at||"";
     return '<li><a href="'+esc(a.base||"")+'articles/'+encodeURIComponent(a.slug||"")+'/">'+esc(a.title)+'</a> — '+esc(a.discipline)+(when?' · '+esc(when):"")+'</li>';

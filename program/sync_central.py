@@ -7,10 +7,12 @@ This way: read the 14 discipline listings, compare slugs with the
 central index, and touch ONLY the new papers. Done is done: no
 history kept, nothing already indexed is rechecked or rewritten.
 """
-import concurrent.futures, hashlib, html, json, math, pathlib, re, urllib.request
+import concurrent.futures, datetime, hashlib, html, json, math, pathlib, re, urllib.request
 from common import R, CFG, slugify, bare_code, display_code, mint_code, CODE_ALPHABET
 
 BASE = "https://d-fly.pages.dev/"
+# Scoreboard day = indexing day (Paulo 2026-12-22), not the paper date.
+NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 def load(p, d):
     try: return json.loads(p.read_text(encoding="utf-8"))
     except Exception: return d
@@ -31,7 +33,7 @@ def listing(p):
     raise SystemExit(f"sync aborted: cannot fetch {p['articles_json']}; central left untouched")
 def light(a, code, legacy=""):
     return {"slug": a["slug"], "title": a.get("title", ""), "discipline": a.get("discipline", ""),
-            "published_at": a.get("published_at", ""), "published_long": a.get("published_long", ""),
+            "published_at": a.get("published_at", ""), "indexed_at": NOW, "published_long": a.get("published_long", ""),
             "article_type": a.get("article_type", ""), "code": code, "legacy_code": legacy,
             "author": a.get("author", ""), "base": BASE}
 
@@ -103,7 +105,7 @@ if not done:
     raise SystemExit(0)
 
 # 4. Index/manifest/maps: rewrite only files whose content changed.
-entries.sort(key=lambda e: str(e.get("published_at", "")), reverse=True)
+entries.sort(key=lambda e: str(e.get("indexed_at") or e.get("published_at", "")), reverse=True)
 shards = []
 for i in range(0, len(entries), 1000):
     fn = f"articles-index/{i // 1000 + 1:04d}.json"; shards.append(fn)
@@ -117,7 +119,7 @@ for disc in {a.get("discipline", "") for _, a, _ in done}:
     disc_shards[disc] = files
 by_day, by_disc = {}, {}
 for e in entries:
-    d = str(e.get("published_at", ""))[:10]
+    d = str(e.get("indexed_at") or e.get("published_at", ""))[:10]
     if d: by_day[d] = by_day.get(d, 0) + 1
     by_disc[e.get("discipline", "")] = by_disc.get(e.get("discipline", ""), 0) + 1
 write(R / "articles-index.json", json.dumps({
