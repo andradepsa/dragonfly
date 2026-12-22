@@ -121,7 +121,7 @@ jobs:
       # ativa o indexador central, sem depender do schedule. So acrescenta;
       # nao altera publicacao, fila nem indexador. Falha aqui nao derruba paper.
       - name: Notify central indexer (article published)
-        if: success()
+        if: ${{ !cancelled() }} # 2026-12-22 20:25 America/Sao_Paulo: aviso mesmo se Verify falhar (approved!=0)
         continue-on-error: true
         env:
           CENTRAL_SYNC_TOKEN: ${{ secrets.CENTRAL_SYNC_TOKEN }}
