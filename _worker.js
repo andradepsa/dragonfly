@@ -692,7 +692,7 @@ ${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`)
     "X-Dragonfly-Paper":"single-template+json"}});
 }
 
-export default {
+const _handler = {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/generate") return serveGenerateApi(request, env);
@@ -711,3 +711,5 @@ export default {
     return env.ASSETS.fetch(request);
   },
 };
+
+export default { async fetch(request, env, ctx) { try { return await _handler.fetch(request, env); } catch (e) { return new Response('Dragonfly worker error: ' + String(e && e.stack || e), {status:500, headers:{'Content-Type':'text/plain; charset=utf-8','X-Dragonfly-Worker-Error':'1'}}); } } };
