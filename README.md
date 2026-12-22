@@ -191,3 +191,46 @@ Caminho fácil para os demais, quando autorizado: o mesmo aviso na saída de out
 - **Nada se faz sem atualizar este README.** Toda mudança em qualquer projeto — programa novo, programa alterado, chave criada/trocada/revogada, agendamento, pasta ou repositório novo, site novo — só está pronta depois de registrada aqui, com detalhe: o que é, onde fica (arquivo/pasta/repositório), como funciona, como acorda/chama e quais chaves usa (só o nome, nunca o valor).
 - Registrar só o que foi conferido no código real. O que não tiver certeza fica marcado **não confirmado**, sem chute.
 - Manter a data da conferência atualizada em cada seção alterada.
+
+
+### Conferência completa — organograma, relatórios, função de todos os programas, erros mínimos (2026-12-22, noite)
+
+**📚 PASTA LIVROS — VISÍVEL E DESTACADA, NADA FORA:** todo material de livro fica **só** dentro de `MATEMATICO10/livros/` — nada fora dela. Índice em `livros/README.md`; critérios gerais em `livros/criterios-de-correcao.md`; 6 livros (`a-formula-de-deus`, `a-magia-da-matematica`, `matematica-divertida-e-curiosa`, `o-homem-que-calculava`, `riddles-at-the-hotel-of-infinity`, `the-riddles-of-the-sphinx`) + `skill-producao-de-livro/`. Destacada também no `organograma.html`.
+
+**💬 Chat K10 — dentro do organograma, todos os arquivos revisados (2026-12-22):** `index.html` (app: mensagens, voz e vídeo; Firebase + PeerJS), `ServidorChatK10.html` (servidor da sala numa aba), `Chat Desktop.HTML` e `Chat Desktop-SEMLOGIN.HTML` (variantes desktop com/sem login), `teste/` (5 cópias de teste, incl. `previa-index.html`; aprovar antes de ir para produção), `manifest.webmanifest` + `sw.js` (PWA, cache `chat-k10-v5`) + `icon-144/180/192/512.png` (manifest só referencia 192/512), `privacy.html`, `support.html`, `AUDITORIA.md`, `PORTO-SEGURO.md` (regras de porto seguro: não apagar/quebrar o que funciona). Relatórios: CodeQL #29 sucesso (2026-12-20), pages build #121 sucesso (2026-12-19). **Erro mínimo aberto:** 8 alertas médios do CodeQL — scripts de CDN sem SRI em `ServidorChatK10.html:214-217` (firebase-app/auth/firestore 10.12.5 + peerjs 1.5.4) e na cópia em `teste/`; corrigir com `integrity=` conferido ou registrar como aceito.
+
+**Organograma (`organograma.html`):** conferido e completado em 2026-12-22 — faltavam programas, workflows, relatórios, Resolver, Chat K10, Matemático 10 e a pasta livros; caixa nova adicionada e pendência antiga atualizada (prova ponta a ponta já vista em relatório de disciplina; restam reexecutar a publicação após a correção abaixo e fechar a cobertura do check-central).
+
+**Erro mínimo corrigido (2026-12-22):** `publish-articles.yml` linha 49 sem os 10 espaços do bloco `run: |` → YAML inválido, execução #3 falhou e travava a publicação de todas as disciplinas. Corrigido no commit `923183b`; **não confirmado** ainda por nova execução de publicação.
+
+**Relatórios conferidos (2026-12-22):** central `latest-report.json` vazio (generated/approved/rejected vazios, sem carimbo de data — **falta timestamp**); `dragonfly-biology/latest-report.json` com artigos aprovados publicados em 2026-12-22T12:00:00Z; `program/check_central_state.json`: catálogo 5.762, conferidos 2.602, aprovados 2.602, reprovados 0, **restam 3.160 nunca conferidos** (atualizado 2026-12-22T21:05:54Z). Actions do central: sync-central #11 sucesso, check-central #2 sucesso (#1 falhou em 2026-12-21), central-codes #57 sucesso, publish-articles #3 falhou (YAML, corrigido acima).
+
+**Função de todos os programas do central (`program/`, 20 .py + `vendor/`):**
+
+| Programa | Função |
+|---|---|
+| `generate_article.py` | gera o artigo (HTML/PDF/LaTeX) a partir do JSON da caixa de entrada |
+| `paper_template.py` | molde único do artigo (cabeçalho, seções, referências) |
+| `quality_check.py` | portão de qualidade: fontes, nota mínima, regras de conteúdo |
+| `pre_test_article.py` | pré-teste do artigo antes da publicação |
+| `publish_batch.py` | publica o lote inteiro num commit só (até 500) |
+| `sync_central.py` | indexador: sincroniza o central com as disciplinas |
+| `import_central.py` | importa dados das disciplinas para o central |
+| `export_codes.py` | exporta os códigos Dragonfly do central |
+| `central_codes.py` | sentinela de códigos: mantém os códigos centrais em dia |
+| `check_central.py` | sentinela: confere o catálogo código a código (estado em `check_central_state.json`) |
+| `verify_code.py` | verifica um código Dragonfly isolado |
+| `verify_publication.py` | verifica se o publicado está no ar e íntegro |
+| `audit.py` | auditoria do repositório/relatórios |
+| `generate_showcase.py` | gera a vitrine/página de destaques |
+| `generate_projects.py` | cria projeto novo de disciplina (`dragonfly-<disciplina>-2`, `-3`...) |
+| `common.py` | funções comuns compartilhadas pelos programas |
+| `github_api.py` | acesso à API do GitHub |
+| `glm_bridge.py` | ponte com o modelo GLM |
+| `vigia_compilador.py` | vigia do compilador LaTeX: testa apt/TinyTeX/tectonic e grava o arquivinho efêmero de cópia |
+| `tests.py` | testes dos programas |
+| `vendor/json_repair.py` | conserta JSON quebrado vindo dos modelos (terceiro, vendorizado) |
+
+**Workflows do central (4):** `publish-articles.yml` (reutilizável, chamado pelas 14 disciplinas), `sync-central.yml` (diário/indexador), `check-central.yml` (sentinela), `central-codes.yml` (códigos, 5 em 5 min). Programas dos demais projetos já registrados nas seções acima (Matemático 10 `programa/` com 7 arquivos, Resolver, filas, disciplinas com caller de 10 linhas).
+
+**Workflows do central (4):** `publish-articles.yml` (reutilizável, chamado pelas 14 disciplinas), `sync-central.yml` (diário/indexador), `check-central.yml` (sentinela), `central-codes.yml` (códigos, 5 em 5 min). Programas dos demais projetos já registrados nas seções acima (Matemático 10 `programa/` com 7 arquivos, Resolver, filas, disciplinas com caller de 10 linhas).
