@@ -1,16 +1,16 @@
-# Standalone central verifier/corrector. SEPARATE from production:
-# no production workflow calls this, it has no push/workflow_run trigger,
-# and disabling this workflow cannot affect publishing or other AIs.
-# It polls by itself: recent papers every 15 min, full-site audit daily.
-# On failure it triggers the existing sync-central once (only if none is
-# already queued/running, so it never stops the queue) to correct
-# missing/Error-1101 papers, and fails with the exact errors found.
+# Verificador central standalone. Ordem Paulo 2026-12-22 20:50 -03:
+# pausa retirada; primeira verificacao geral manual (recent=0), depois
+# so incrementos: roda automatico quando o indexador/identificador
+# (sync-central) termina com sucesso, verificando os 25 mais recentes.
+# Sem cron proprio. auto_fix so manual, para nao criar loop
+# indexador -> verificador -> indexador.
 name: Check central papers (standalone verifier)
 
 on:
-  schedule:
-    - cron: '8,23,38,53 * * * *'
-    - cron: '18 3 * * *'
+  workflow_run:
+    workflows: ["Sync central site with discipline papers"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       slugs:
@@ -31,7 +31,7 @@ on:
         default: 'false'
 
 permissions:
-  contents: write  # only to commit program/check_central_state.json (history)
+  contents: write
   actions: write
 
 concurrency:
@@ -40,10 +40,13 @@ concurrency:
 
 jobs:
   check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -56,11 +59,11 @@ jobs:
         env:
           SLUGS: ${{ inputs.slugs }}
           RECENT_IN: ${{ inputs.recent }}
-          SCHEDULE: ${{ github.event.schedule }}
+          EVENT: ${{ github.event_name }}
         run: |
           RECENT="${RECENT_IN:-25}"
-          if [ "$SCHEDULE" = "18 3 * * *" ]; then RECENT=0; fi
-          echo "event=${{ github.event_name }} schedule=$SCHEDULE recent=$RECENT slugs=$SLUGS"
+          if [ "$EVENT" = "workflow_run" ]; then RECENT=25; fi
+          echo "event=$EVENT recent=$RECENT slugs=$SLUGS"
           if [ -n "$SLUGS" ]; then
             python3 program/check_central.py --slugs "$SLUGS" 2>&1 | tee check-central.log
           else
@@ -86,7 +89,7 @@ jobs:
           echo '::error::Could not push check history after 3 attempts.'
           exit 1
       - name: Correct missing/1101 papers via existing sync (once, queue-safe)
-        if: steps.verify.outcome == 'failure' && (github.event_name == 'schedule' || inputs.auto_fix == 'true')
+        if: steps.verify.outcome == 'failure' && inputs.auto_fix == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
