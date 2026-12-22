@@ -22,7 +22,8 @@ async function load(){
       if(perDisc[d]){perDisc[d].total++;if(String(a.indexed_at||a.published_at||"").slice(0,10)===today){perDisc[d].today++;(spans[d]=spans[d]||[]).push(String(a.indexed_at||a.published_at).slice(11,16));}}
       latestAll.push(Object.assign({},a,{discipline:d,base:p.url}));});
   }));
-  if(!projects.length){var local=await getJSON("articles.json")||[];
+  try{var cm=await getJSON("articles-index.json");if(cm&&cm.discipline_shards){await Promise.all(Object.keys(cm.discipline_shards).map(async function(d){var rows=[];for(var f of cm.discipline_shards[d]){rows=rows.concat(await getJSON(f)||[])}if(perDisc[d]){perDisc[d].today=0;spans[d]=[];rows.forEach(function(a){var when=String(a.indexed_at||a.published_at||"");if(when.slice(0,10)===today){perDisc[d].today++;spans[d].push(when.slice(11,16))}})}}))}}catch(e){}
+if(!projects.length){var local=await getJSON("articles.json")||[];
     local.forEach(function(a){if(perDisc[a.discipline]){perDisc[a.discipline].total++;
       if(String(a.indexed_at||a.published_at||"").slice(0,10)===today){perDisc[a.discipline].today++;(spans[a.discipline]=spans[a.discipline]||[]).push(String(a.indexed_at||a.published_at).slice(11,16));}}
       latestAll.push(Object.assign({},a,{base:""}));});}
