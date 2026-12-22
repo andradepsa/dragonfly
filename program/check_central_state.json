@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 2184,
-  "checked_total": 2180,
-  "failed": 2,
-  "passed": 2178,
-  "remaining_never_checked": 4,
-  "updated_at": "2026-12-22T01:50:59Z"
+  "catalog_total": 2572,
+  "checked_total": 2203,
+  "failed": 23,
+  "passed": 2180,
+  "remaining_never_checked": 369,
+  "updated_at": "2026-12-22T08:04:10Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -898,6 +898,19 @@
    "status": "pass",
    "title": "The City in Two Media: An Annotated Playlist of Songs and Urban Poems"
   },
+  "anoa-dwarf-buffalo-sulawesi-forest-wetlands": {
+   "central_url": "https://d-fly.pages.dev/articles/anoa-dwarf-buffalo-sulawesi-forest-wetlands/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/anoa-dwarf-buffalo-sulawesi-forest-wetlands.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/anoa-dwarf-buffalo-sulawesi-forest-wetlands/"
+   ],
+   "fingerprint": "fdc75aa0c35c3345",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Anoa dwarf buffalo: Sulawesi forest wetlands, horns and endangered island survival"
+  },
   "ant-colonies-pheromones-cooperation-and-emergence": {
    "central_url": "https://d-fly.pages.dev/articles/ant-colonies-pheromones-cooperation-and-emergence/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -1498,6 +1511,19 @@
    "status": "pass",
    "title": "Azorean Voices in Santa Catarina: Manezinho Speech, Sea Memory and Island Portuguese"
   },
+  "babirusa-sulawesi-tusks-fruit-forests-wallows": {
+   "central_url": "https://d-fly.pages.dev/articles/babirusa-sulawesi-tusks-fruit-forests-wallows/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/babirusa-sulawesi-tusks-fruit-forests-wallows.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/babirusa-sulawesi-tusks-fruit-forests-wallows/"
+   ],
+   "fingerprint": "a6a711c20ab7272a",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Babirusa of Sulawesi: curved tusks, fruit forests, wallows and hunting pressure"
+  },
   "back-formation-abraco-choro-brazilian-portuguese": {
    "central_url": "https://d-fly.pages.dev/articles/back-formation-abraco-choro-brazilian-portuguese/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -2028,6 +2054,19 @@
    "status": "pass",
    "title": "Bicycle parking outside the station: theft fear, racks and the last kilometre"
   },
+  "bicycle-pump-barrel-warming-adiabatic-compression-tyre": {
+   "central_url": "https://d-fly.pages.dev/articles/bicycle-pump-barrel-warming-adiabatic-compression-tyre/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/bicycle-pump-barrel-warming-adiabatic-compression-tyre.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/bicycle-pump-barrel-warming-adiabatic-compression-tyre/"
+   ],
+   "fingerprint": "2e60a625c0fbcaa3",
+   "published_at": "2026-12-22T01:45:00Z",
+   "status": "fail",
+   "title": "Why a bicycle pump barrel warms while inflating a tyre"
+  },
   "bicycle-repair-tools-english-vocabulary-manual-review": {
    "central_url": "https://d-fly.pages.dev/articles/bicycle-repair-tools-english-vocabulary-manual-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -2107,6 +2146,19 @@
    "published_at": "2026-12-21T18:13:00Z",
    "status": "pass",
    "title": "Binding energy per nucleon and the stability of intermediate atomic nuclei"
+  },
+  "binturong-fig-dispersal-canopy-climbing-and-forest-resilience": {
+   "central_url": "https://d-fly.pages.dev/articles/binturong-fig-dispersal-canopy-climbing-and-forest-resilience/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/binturong-fig-dispersal-canopy-climbing-and-forest-resilience.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/binturong-fig-dispersal-canopy-climbing-and-forest-resilience/"
+   ],
+   "fingerprint": "94a82d233b3b51aa",
+   "published_at": "2026-12-21T20:40:00Z",
+   "status": "fail",
+   "title": "Binturong fig dispersal, canopy climbing and rainforest resilience"
   },
   "biodegradable-polymer-compostable-bag-landfill-review": {
    "central_url": "https://d-fly.pages.dev/articles/biodegradable-polymer-compostable-bag-landfill-review/",
@@ -3138,6 +3190,19 @@
    "status": "pass",
    "title": "CAR T cell therapy, CD19 antigen escape and mechanisms of relapse after engineered cellular immunotherapy"
   },
+  "caracal-ear-tufts-leaping-hunts-and-adaptable-mesocarnivore-life": {
+   "central_url": "https://d-fly.pages.dev/articles/caracal-ear-tufts-leaping-hunts-and-adaptable-mesocarnivore-life/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/caracal-ear-tufts-leaping-hunts-and-adaptable-mesocarnivore-life.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/caracal-ear-tufts-leaping-hunts-and-adaptable-mesocarnivore-life/"
+   ],
+   "fingerprint": "36b94c10241f82e9",
+   "published_at": "2026-12-21T20:40:00Z",
+   "status": "fail",
+   "title": "Caracal ear tufts, leaping hunts and adaptable mesocarnivore life"
+  },
   "carbohydrates-sugars-energy-fibers-glycogen-and-health": {
    "central_url": "https://d-fly.pages.dev/articles/carbohydrates-sugars-energy-fibers-glycogen-and-health/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -3307,6 +3372,19 @@
    "published_at": "2026-12-21T13:11:00Z",
    "status": "pass",
    "title": "The CEFR and English Assessment: Level Descriptors, Alignment and Classroom Use"
+  },
+  "ceiling-fan-direction-winter-summer-room-comfort": {
+   "central_url": "https://d-fly.pages.dev/articles/ceiling-fan-direction-winter-summer-room-comfort/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/ceiling-fan-direction-winter-summer-room-comfort.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/ceiling-fan-direction-winter-summer-room-comfort/"
+   ],
+   "fingerprint": "943ab122d00e6236",
+   "published_at": "2026-12-22T00:33:57Z",
+   "status": "fail",
+   "title": "Reversing the ceiling fan without fooling yourself"
   },
   "cell-junctions-adhesion-epithelia-barriers-and-signals": {
    "central_url": "https://d-fly.pages.dev/articles/cell-junctions-adhesion-epithelia-barriers-and-signals/",
@@ -3870,15 +3948,12 @@
   },
   "cloudy-swimming-pool-water-after-a-crowded-weekend": {
    "central_url": "https://d-fly.pages.dev/articles/cloudy-swimming-pool-water-after-a-crowded-weekend/",
-   "checked_at": "2026-12-22T01:50:59Z",
+   "checked_at": "2026-12-22T08:04:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cloudy-swimming-pool-water-after-a-crowded-weekend.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cloudy-swimming-pool-water-after-a-crowded-weekend/"
-   ],
+   "errors": [],
    "fingerprint": "94ab0b76230fc469",
    "published_at": "2026-12-21T23:57:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Monday morning water that forgot how to be clear"
   },
   "coastal-hypoxia-deoxygenation-dead-zones-fisheries": {
@@ -4570,6 +4645,19 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Copepods and diel vertical migration: the largest daily commute moves ocean carbon"
+  },
+  "copper-roof-turning-green-patina-weathering": {
+   "central_url": "https://d-fly.pages.dev/articles/copper-roof-turning-green-patina-weathering/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/copper-roof-turning-green-patina-weathering.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/copper-roof-turning-green-patina-weathering/"
+   ],
+   "fingerprint": "d046c246a13191b2",
+   "published_at": "2026-12-22T02:45:00Z",
+   "status": "fail",
+   "title": "Why a copper roof slowly turns green in city air and rain"
   },
   "copper-wire-conductivity-ductility-electron-sea-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/copper-wire-conductivity-ductility-electron-sea-chemistry-review/",
@@ -5271,6 +5359,19 @@
    "status": "pass",
    "title": "Dewey on experience, education, democracy, and inquiry"
   },
+  "dhole-pack-hunting-whistles-and-asian-forest-prey": {
+   "central_url": "https://d-fly.pages.dev/articles/dhole-pack-hunting-whistles-and-asian-forest-prey/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dhole-pack-hunting-whistles-and-asian-forest-prey.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/dhole-pack-hunting-whistles-and-asian-forest-prey/"
+   ],
+   "fingerprint": "094b4a6004394d49",
+   "published_at": "2026-12-21T20:40:00Z",
+   "status": "fail",
+   "title": "Dhole pack hunting, whistling calls and Asian forest prey"
+  },
   "diabetes-glucose-insulin-exercise-and-complications": {
    "central_url": "https://d-fly.pages.dev/articles/diabetes-glucose-insulin-exercise-and-complications/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -5920,6 +6021,19 @@
    "published_at": "2026-12-21T16:00:00Z",
    "status": "pass",
    "title": "Egg cartons on a bedroom door: sound absorption, transmission loss and the limits of a popular myth"
+  },
+  "egg-white-turning-opaque-heat-protein-denaturation": {
+   "central_url": "https://d-fly.pages.dev/articles/egg-white-turning-opaque-heat-protein-denaturation/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/egg-white-turning-opaque-heat-protein-denaturation.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/egg-white-turning-opaque-heat-protein-denaturation/"
+   ],
+   "fingerprint": "129a8974af50e3af",
+   "published_at": "2026-12-22T02:30:00Z",
+   "status": "fail",
+   "title": "Why egg white turns from clear to opaque white when heated"
   },
   "egyptian-scribes-grain-tax-receipts-history-review": {
    "central_url": "https://d-fly.pages.dev/articles/egyptian-scribes-grain-tax-receipts-history-review/",
@@ -7210,6 +7324,19 @@
    "published_at": "2026-12-21T13:00:00Z",
    "status": "pass",
    "title": "Femicide records by state and the women movement demanding specialised police stations"
+  },
+  "fennec-fox-huge-ears-sahara-burrows-and-water-economy": {
+   "central_url": "https://d-fly.pages.dev/articles/fennec-fox-huge-ears-sahara-burrows-and-water-economy/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/fennec-fox-huge-ears-sahara-burrows-and-water-economy.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/fennec-fox-huge-ears-sahara-burrows-and-water-economy/"
+   ],
+   "fingerprint": "c27ffd60b1a37f70",
+   "published_at": "2026-12-21T20:40:00Z",
+   "status": "fail",
+   "title": "Fennec fox huge ears, Sahara burrows and desert water economy"
   },
   "fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review/",
@@ -10611,6 +10738,19 @@
    "status": "pass",
    "title": "Kinetochore attachment, spindle assembly checkpoint signalling and BubR1 control of chromosome segregation fidelity"
   },
+  "kinkajou-night-canopy-nectar-pollination-and-seed-dispersal": {
+   "central_url": "https://d-fly.pages.dev/articles/kinkajou-night-canopy-nectar-pollination-and-seed-dispersal/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/kinkajou-night-canopy-nectar-pollination-and-seed-dispersal.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/kinkajou-night-canopy-nectar-pollination-and-seed-dispersal/"
+   ],
+   "fingerprint": "279fa57d04892de5",
+   "published_at": "2026-12-21T20:40:00Z",
+   "status": "fail",
+   "title": "Kinkajou night canopy life, nectar pollination and seed dispersal"
+  },
   "kitchen-scales-cups-and-spoons-converting-recipe-measures-without-ruining-the-dough": {
    "central_url": "https://d-fly.pages.dev/articles/kitchen-scales-cups-and-spoons-converting-recipe-measures-without-ruining-the-dough/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -11020,6 +11160,19 @@
    "published_at": "2026-12-21T15:01:00Z",
    "status": "pass",
    "title": "Test Lamp in Lemon Juice with Copper Electrodes: A Review"
+  },
+  "lemon-juice-slowing-avocado-browning-ascorbic-acid": {
+   "central_url": "https://d-fly.pages.dev/articles/lemon-juice-slowing-avocado-browning-ascorbic-acid/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/lemon-juice-slowing-avocado-browning-ascorbic-acid.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/lemon-juice-slowing-avocado-browning-ascorbic-acid/"
+   ],
+   "fingerprint": "90e1b1222a31ce2d",
+   "published_at": "2026-12-22T01:45:00Z",
+   "status": "fail",
+   "title": "Why lemon juice slows avocado browning: polyphenol oxidase, ascorbic acid and oxygen"
   },
   "let-the-dough-rest-imperatives-waiting-care-portuguese-recipes": {
    "central_url": "https://d-fly.pages.dev/articles/let-the-dough-rest-imperatives-waiting-care-portuguese-recipes/",
@@ -11581,6 +11734,19 @@
    "status": "pass",
    "title": "Maillard reaction browning of bread crust in a hot oven"
   },
+  "mainland-serow-rugged-karst-forests-asia": {
+   "central_url": "https://d-fly.pages.dev/articles/mainland-serow-rugged-karst-forests-asia/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/mainland-serow-rugged-karst-forests-asia.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/mainland-serow-rugged-karst-forests-asia/"
+   ],
+   "fingerprint": "8733d30c597e8218",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Mainland serow: rugged karst, montane forest browsing and solitary life in Asia"
+  },
   "manatee-seagrass-warm-water-refuges-and-boat-risk": {
    "central_url": "https://d-fly.pages.dev/articles/manatee-seagrass-warm-water-refuges-and-boat-risk/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -12090,6 +12256,19 @@
    "published_at": "2026-12-21T18:10:00Z",
    "status": "pass",
    "title": "Metacognitive Listening Strategies in English: Teaching Learners to Plan, Monitor and Repair Comprehension"
+  },
+  "metal-spoon-feels-colder-than-wooden-spoon-thermal-effusivity": {
+   "central_url": "https://d-fly.pages.dev/articles/metal-spoon-feels-colder-than-wooden-spoon-thermal-effusivity/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/metal-spoon-feels-colder-than-wooden-spoon-thermal-effusivity.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/metal-spoon-feels-colder-than-wooden-spoon-thermal-effusivity/"
+   ],
+   "fingerprint": "1443a381a96f9d22",
+   "published_at": "2026-12-22T01:37:41Z",
+   "status": "fail",
+   "title": "Why a metal spoon feels colder than a wooden spoon at the same temperature"
   },
   "methane-hydrate-ocean-floor-ice-cage-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/methane-hydrate-ocean-floor-ice-cage-chemistry-review/",
@@ -12650,6 +12829,19 @@
    "published_at": "2026-12-21T12:47:00Z",
    "status": "pass",
    "title": "Financing a delivery motorcycle repair in few installments with a down payment: interest and decisions"
+  },
+  "mountain-gorilla-virunga-bwindi-vegetation-social-life": {
+   "central_url": "https://d-fly.pages.dev/articles/mountain-gorilla-virunga-bwindi-vegetation-social-life/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/mountain-gorilla-virunga-bwindi-vegetation-social-life.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/mountain-gorilla-virunga-bwindi-vegetation-social-life/"
+   ],
+   "fingerprint": "ea59a526e5243cdd",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Mountain gorillas of Virunga and Bwindi: vegetation zones, silverbacks and group cohesion"
   },
   "mountain-range-shifts-upslope-extinction-risk": {
    "central_url": "https://d-fly.pages.dev/articles/mountain-range-shifts-upslope-extinction-risk/",
@@ -15661,6 +15853,19 @@
    "status": "pass",
    "title": "Lessons after lessons: private tutoring, examination pressure, and shadow education"
   },
+  "proboscis-monkey-mangrove-life-swimming-and-riverine-feeding": {
+   "central_url": "https://d-fly.pages.dev/articles/proboscis-monkey-mangrove-life-swimming-and-riverine-feeding/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/proboscis-monkey-mangrove-life-swimming-and-riverine-feeding.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/proboscis-monkey-mangrove-life-swimming-and-riverine-feeding/"
+   ],
+   "fingerprint": "26980cfff8e9ec13",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Proboscis monkey mangrove life, swimming and riverine feeding"
+  },
   "process-writing-english-drafting-feedback": {
    "central_url": "https://d-fly.pages.dev/articles/process-writing-english-drafting-feedback/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -16080,6 +16285,19 @@
    "published_at": "2026-12-21T14:24:00Z",
    "status": "pass",
    "title": "Rain barrels under the school roof: stored water, mosquitoes and rules for dry weeks"
+  },
+  "rainbow-arc-sun-behind-observer-raindrop-refraction": {
+   "central_url": "https://d-fly.pages.dev/articles/rainbow-arc-sun-behind-observer-raindrop-refraction/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/rainbow-arc-sun-behind-observer-raindrop-refraction.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/rainbow-arc-sun-behind-observer-raindrop-refraction/"
+   ],
+   "fingerprint": "a38d820c81a5a540",
+   "published_at": "2026-12-22T02:45:00Z",
+   "status": "fail",
+   "title": "Why a rainbow forms an arc opposite the Sun after rain"
   },
   "rainwater-cistern-sizing-rural-school-mathematics-review": {
    "central_url": "https://d-fly.pages.dev/articles/rainwater-cistern-sizing-rural-school-mathematics-review/",
@@ -17181,6 +17399,19 @@
    "status": "pass",
    "title": "Between children and parents: daughters, elder care, and the squeezed middle generation"
   },
+  "saola-rarity-annamite-forest-refuges-and-search-for-evidence": {
+   "central_url": "https://d-fly.pages.dev/articles/saola-rarity-annamite-forest-refuges-and-search-for-evidence/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/saola-rarity-annamite-forest-refuges-and-search-for-evidence.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/saola-rarity-annamite-forest-refuges-and-search-for-evidence/"
+   ],
+   "fingerprint": "84c1cf01ca232aba",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Saola rarity, Annamite forest refuges and the search for evidence"
+  },
   "sarcastic-congratulations-irony-digital-messages-review": {
    "central_url": "https://d-fly.pages.dev/articles/sarcastic-congratulations-irony-digital-messages-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -17731,6 +17962,19 @@
    "status": "pass",
    "title": "Rainfall in the Sertão and the Reservoirs It Built: Açudes, Drought and Access"
   },
+  "serval-tall-grass-hearing-leaps-and-wetland-rodent-hunting": {
+   "central_url": "https://d-fly.pages.dev/articles/serval-tall-grass-hearing-leaps-and-wetland-rodent-hunting/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/serval-tall-grass-hearing-leaps-and-wetland-rodent-hunting.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/serval-tall-grass-hearing-leaps-and-wetland-rodent-hunting/"
+   ],
+   "fingerprint": "bbd7e22259cc623c",
+   "published_at": "2026-12-21T20:40:00Z",
+   "status": "fail",
+   "title": "Serval tall-grass hearing, vertical leaps and wetland rodent hunting"
+  },
   "settlement-cooperative-export-agribusiness-individualism-philosophy-review": {
    "central_url": "https://d-fly.pages.dev/articles/settlement-cooperative-export-agribusiness-individualism-philosophy-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -17971,6 +18215,19 @@
    "status": "pass",
    "title": "Short Stories in English Teaching: Narrative Compression and Discussion Design"
   },
+  "shower-curtain-billowing-inward-warm-shower-air-pressure": {
+   "central_url": "https://d-fly.pages.dev/articles/shower-curtain-billowing-inward-warm-shower-air-pressure/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/shower-curtain-billowing-inward-warm-shower-air-pressure.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/shower-curtain-billowing-inward-warm-shower-air-pressure/"
+   ],
+   "fingerprint": "ad6ac5c5b50510e7",
+   "published_at": "2026-12-22T02:30:00Z",
+   "status": "fail",
+   "title": "Why a shower curtain billows inward toward the warm water stream"
+  },
   "sickle-cell-trait-malaria-heterozygote-biology-review": {
    "central_url": "https://d-fly.pages.dev/articles/sickle-cell-trait-malaria-heterozygote-biology-review/",
    "checked_at": "2026-12-21T23:50:41Z",
@@ -17980,6 +18237,19 @@
    "published_at": "2026-12-21T16:00:00Z",
    "status": "pass",
    "title": "Sickle cell trait, malaria protection and heterozygote advantage"
+  },
+  "sifaka-lemur-vertical-clinging-leaping-madagascar-forests": {
+   "central_url": "https://d-fly.pages.dev/articles/sifaka-lemur-vertical-clinging-leaping-madagascar-forests/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/sifaka-lemur-vertical-clinging-leaping-madagascar-forests.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/sifaka-lemur-vertical-clinging-leaping-madagascar-forests/"
+   ],
+   "fingerprint": "7f08d8d917f55bed",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Sifaka lemurs: vertical clinging, leaping mechanics and Madagascar forest survival"
   },
   "silent-letters-english-spelling-pronunciation": {
    "central_url": "https://d-fly.pages.dev/articles/silent-letters-english-spelling-pronunciation/",
@@ -18420,6 +18690,19 @@
    "published_at": "2026-12-21T12:30:00Z",
    "status": "pass",
    "title": "A Soldier Letter and the Textbook Account of War"
+  },
+  "solenodon-venom-nocturnal-foraging-and-caribbean-island-survival": {
+   "central_url": "https://d-fly.pages.dev/articles/solenodon-venom-nocturnal-foraging-and-caribbean-island-survival/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/solenodon-venom-nocturnal-foraging-and-caribbean-island-survival.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/solenodon-venom-nocturnal-foraging-and-caribbean-island-survival/"
+   ],
+   "fingerprint": "1786bd1db34079f7",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Solenodon venom, nocturnal foraging and Caribbean island survival"
   },
   "song-dynasty-paper-money-merchants-history-review": {
    "central_url": "https://d-fly.pages.dev/articles/song-dynasty-paper-money-merchants-history-review/",
@@ -19660,6 +19943,19 @@
    "published_at": "2026-12-21T13:40:00Z",
    "status": "pass",
    "title": "Tendons and ligaments: collagen, load, injury and rehabilitation"
+  },
+  "tenrec-convergence-torpor-and-madagascar-seasonal-energy-saving": {
+   "central_url": "https://d-fly.pages.dev/articles/tenrec-convergence-torpor-and-madagascar-seasonal-energy-saving/",
+   "checked_at": "2026-12-22T08:04:10Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/tenrec-convergence-torpor-and-madagascar-seasonal-energy-saving.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/tenrec-convergence-torpor-and-madagascar-seasonal-energy-saving/"
+   ],
+   "fingerprint": "5232a93317694aea",
+   "published_at": "2026-12-21T19:40:00Z",
+   "status": "fail",
+   "title": "Tenrec convergence, torpor and Madagascar seasonal energy saving"
   },
   "termite-mounds-ventilation-fungus-gardens-and-architecture": {
    "central_url": "https://d-fly.pages.dev/articles/termite-mounds-ventilation-fungus-gardens-and-architecture/",
@@ -21203,15 +21499,12 @@
   },
   "washing-machine-unbalanced-spin-cycle-vibration-at-home": {
    "central_url": "https://d-fly.pages.dev/articles/washing-machine-unbalanced-spin-cycle-vibration-at-home/",
-   "checked_at": "2026-12-22T01:50:59Z",
+   "checked_at": "2026-12-22T08:04:10Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/washing-machine-unbalanced-spin-cycle-vibration-at-home.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/washing-machine-unbalanced-spin-cycle-vibration-at-home/"
-   ],
+   "errors": [],
    "fingerprint": "5429c345bbe8387a",
    "published_at": "2026-12-22T00:00:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The laundry drum that tries to walk across the floor"
   },
   "waste-pickers-app-direct-sale-industry-sociology-review": {
