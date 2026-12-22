@@ -205,7 +205,7 @@ Central de Estudos, but with papers instead of questions:
 reserve → article JSON → **mandatory pre-test** → **anti-repetition** →
 mint **Dragonfly code** → professional **LaTeX** → **PDF compiled from the LaTeX** →
 **publishing test** (whole page + LaTeX + PDF + statistics wiring) →
-**code checker** (`program/verify_code.py`, automatic, Paulo 2026-12-21:
+**identifier verifier** (`program/verify_code.py`, automatic, Paulo 2026-12-21:
 registers code → URL and verifies it offline before commit; after push it
 tests the generated code and URL resolving live — `/api/resolve/...` and
 `/r/...` must open the paper, retries while Pages deploys; a paper whose
@@ -313,7 +313,7 @@ case-study, educational, science-communication, game-design) and all
   if the article is removed. 12 articles live (one per discipline
   except Portuguese and English). The old `/urn/...` route stays only
   as hidden compatibility; it is not shown on any page.
-- **Code checker in the production line (Paulo 2026-12-21):** automatic,
+- **Identifier verifier in the production line (Paulo 2026-12-21):** automatic,
   no manual step. `program/verify_code.py` registers each new code → URL
   in `resolver-map.json`/`resolve-map.json` and verifies format,
   registration, exact URL, no duplicate and code printed on the page
