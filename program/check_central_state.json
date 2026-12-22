@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 3159,
-  "checked_total": 2574,
-  "failed": 0,
-  "passed": 2574,
-  "remaining_never_checked": 585,
-  "updated_at": "2026-12-22T14:26:31Z"
+  "catalog_total": 4064,
+  "checked_total": 2599,
+  "failed": 22,
+  "passed": 2577,
+  "remaining_never_checked": 1465,
+  "updated_at": "2026-12-22T15:48:30Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -188,6 +188,19 @@
    "status": "pass",
    "title": "The Academic Word List and English Study: High-Value Vocabulary across Disciplines"
   },
+  "acaraje-sellers-tabuleiros-salvador-street-food-heritage-1880-2005": {
+   "central_url": "https://d-fly.pages.dev/articles/acaraje-sellers-tabuleiros-salvador-street-food-heritage-1880-2005/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/acaraje-sellers-tabuleiros-salvador-street-food-heritage-1880-2005.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/acaraje-sellers-tabuleiros-salvador-street-food-heritage-1880-2005/"
+   ],
+   "fingerprint": "15bfce31ca06a521",
+   "published_at": "2026-12-21T22:44:00Z",
+   "status": "fail",
+   "title": "Acaraje Sellers and Their Tabuleiros in Salvador: Sacred Food, Street Work and Heritage, 1880-2005"
+  },
   "accent-bias-native-speakerism-hiring-english-teachers": {
    "central_url": "https://d-fly.pages.dev/articles/accent-bias-native-speakerism-hiring-english-teachers/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -257,6 +270,19 @@
    "published_at": "2026-12-20T13:16:00Z",
    "status": "pass",
    "title": "Action Potential Propagation and Ion Channel Dynamics"
+  },
+  "activated-charcoal-adsorbing-odours-refrigerator-air": {
+   "central_url": "https://d-fly.pages.dev/articles/activated-charcoal-adsorbing-odours-refrigerator-air/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/activated-charcoal-adsorbing-odours-refrigerator-air.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/activated-charcoal-adsorbing-odours-refrigerator-air/"
+   ],
+   "fingerprint": "7e5b60b1c60c63b9",
+   "published_at": "2026-12-22T15:20:00Z",
+   "status": "fail",
+   "title": "How activated charcoal adsorbs food odours from refrigerator air"
   },
   "active-learning-physics-classrooms": {
    "central_url": "https://d-fly.pages.dev/articles/active-learning-physics-classrooms/",
@@ -2478,6 +2504,19 @@
    "status": "pass",
    "title": "Children letters from the Berlin Airlift and candy dropped by parachute"
   },
+  "berlin-conference-1884-1885-africa-partition-colonial-borders": {
+   "central_url": "https://d-fly.pages.dev/articles/berlin-conference-1884-1885-africa-partition-colonial-borders/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/berlin-conference-1884-1885-africa-partition-colonial-borders.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/berlin-conference-1884-1885-africa-partition-colonial-borders/"
+   ],
+   "fingerprint": "ebdfa0cadff3f744",
+   "published_at": "2026-12-21T22:44:00Z",
+   "status": "fail",
+   "title": "Berlin Conference 1884-1885: Partition of Africa and Colonial Borders"
+  },
   "beta-cell-katp-glucose-stimulated-insulin-secretion": {
    "central_url": "https://d-fly.pages.dev/articles/beta-cell-katp-glucose-stimulated-insulin-secretion/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -3227,6 +3266,19 @@
    "published_at": "2026-12-20T02:14:00Z",
    "status": "pass",
    "title": "Bowling Balls Sliding Down Lanes to Scatter Far Pins"
+  },
+  "bracero-program-mexican-migrant-labor-united-states-1942-1964": {
+   "central_url": "https://d-fly.pages.dev/articles/bracero-program-mexican-migrant-labor-united-states-1942-1964/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/bracero-program-mexican-migrant-labor-united-states-1942-1964.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/bracero-program-mexican-migrant-labor-united-states-1942-1964/"
+   ],
+   "fingerprint": "e7d4fcea41e7cdd4",
+   "published_at": "2026-12-21T22:46:00Z",
+   "status": "fail",
+   "title": "Bracero Program: Mexican Migrant Labor in the United States, 1942-1964"
   },
   "brain-sleep-circadian-rhythms-memory-and-health": {
    "central_url": "https://d-fly.pages.dev/articles/brain-sleep-circadian-rhythms-memory-and-health/",
@@ -10618,6 +10670,19 @@
    "status": "pass",
    "title": "Genetic testing and screening: consent, privacy and responsibilities to families"
   },
+  "geneva-conventions-1949-red-cross-humanitarian-law-civilians": {
+   "central_url": "https://d-fly.pages.dev/articles/geneva-conventions-1949-red-cross-humanitarian-law-civilians/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/geneva-conventions-1949-red-cross-humanitarian-law-civilians.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/geneva-conventions-1949-red-cross-humanitarian-law-civilians/"
+   ],
+   "fingerprint": "123b701ce1c43f83",
+   "published_at": "2026-12-21T22:45:00Z",
+   "status": "fail",
+   "title": "Geneva Conventions 1949: Red Cross, Humanitarian Law and Civilian Protection"
+  },
   "geodesic-motion-curved-spacetime": {
    "central_url": "https://d-fly.pages.dev/articles/geodesic-motion-curved-spacetime/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -11278,6 +11343,19 @@
    "status": "pass",
    "title": "Greenhouse Effect and Earth Radiative Energy Balance"
   },
+  "greenwich-meridian-conference-1884-longitude-time-global-standard": {
+   "central_url": "https://d-fly.pages.dev/articles/greenwich-meridian-conference-1884-longitude-time-global-standard/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/greenwich-meridian-conference-1884-longitude-time-global-standard.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/greenwich-meridian-conference-1884-longitude-time-global-standard/"
+   ],
+   "fingerprint": "6ad12386f8f4a8f0",
+   "published_at": "2026-12-21T22:43:00Z",
+   "status": "fail",
+   "title": "Greenwich Meridian Conference 1884: Longitude, Time and Global Standardisation"
+  },
   "grid-scale-storage-renewable-integration": {
    "central_url": "https://d-fly.pages.dev/articles/grid-scale-storage-renewable-integration/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -11447,6 +11525,19 @@
    "published_at": "2026-12-21T15:26:00Z",
    "status": "pass",
    "title": "Paper makers behind the Gutenberg Bible in fifteenth century Mainz"
+  },
+  "gutenberg-printing-press-mainz-1450-book-culture-europe": {
+   "central_url": "https://d-fly.pages.dev/articles/gutenberg-printing-press-mainz-1450-book-culture-europe/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gutenberg-printing-press-mainz-1450-book-culture-europe.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/gutenberg-printing-press-mainz-1450-book-culture-europe/"
+   ],
+   "fingerprint": "4550beb23b627e2c",
+   "published_at": "2026-12-21T22:48:00Z",
+   "status": "fail",
+   "title": "Gutenberg Printing Press in Mainz: Book Culture and Authority in Europe"
   },
   "gym-satisfaction-survey-morning-members-bias-review": {
    "central_url": "https://d-fly.pages.dev/articles/gym-satisfaction-survey-morning-members-bias-review/",
@@ -12727,6 +12818,19 @@
    "published_at": "2026-12-21T12:30:00Z",
    "status": "pass",
    "title": "Reading an imported cereal package in English: claims, warning labels, seals and the nutrition table"
+  },
+  "imported-ice-ice-factories-tropical-cities-brazil-1834-1930": {
+   "central_url": "https://d-fly.pages.dev/articles/imported-ice-ice-factories-tropical-cities-brazil-1834-1930/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/imported-ice-ice-factories-tropical-cities-brazil-1834-1930.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/imported-ice-ice-factories-tropical-cities-brazil-1834-1930/"
+   ],
+   "fingerprint": "ff89dc0b6eac4648",
+   "published_at": "2026-12-21T22:53:00Z",
+   "status": "fail",
+   "title": "Imported Ice and Ice Factories in Tropical Brazilian Cities, 1834-1930: Cold as a Commodity"
   },
   "imported-phosphate-fertilizer-food-price-dependence-review": {
    "central_url": "https://d-fly.pages.dev/articles/imported-phosphate-fertilizer-food-price-dependence-review/",
@@ -15788,6 +15892,19 @@
    "status": "pass",
    "title": "Microwave oven lunchbox heating and the dielectric physics of uneven warmth"
   },
+  "microwave-oven-turntable-and-uneven-food-heating-at-home": {
+   "central_url": "https://d-fly.pages.dev/articles/microwave-oven-turntable-and-uneven-food-heating-at-home/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/microwave-oven-turntable-and-uneven-food-heating-at-home.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/microwave-oven-turntable-and-uneven-food-heating-at-home/"
+   ],
+   "fingerprint": "30dd96ddc00fad75",
+   "published_at": "2026-12-22T15:20:00Z",
+   "status": "fail",
+   "title": "Why the centre stays cold: standing waves, turntables and uneven microwave heating at home"
+  },
   "midday-shadow-estimating-pole-height-physics-review": {
    "central_url": "https://d-fly.pages.dev/articles/midday-shadow-estimating-pole-height-physics-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -16728,6 +16845,19 @@
    "status": "pass",
    "title": "The News Chart Without an Axis: How a Missing Scale Exaggerates a Small Rise"
   },
+  "newspaper-boys-street-selling-childhood-brazil-1880-1940": {
+   "central_url": "https://d-fly.pages.dev/articles/newspaper-boys-street-selling-childhood-brazil-1880-1940/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/newspaper-boys-street-selling-childhood-brazil-1880-1940.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/newspaper-boys-street-selling-childhood-brazil-1880-1940/"
+   ],
+   "fingerprint": "5a270247982712d0",
+   "published_at": "2026-12-21T23:02:00Z",
+   "status": "fail",
+   "title": "Newspaper Boys and Street Selling in Brazil, 1880-1940: Childhood, Coins and the Morning Press"
+  },
   "nietzsche-genealogy-morality-resentment-and-values": {
    "central_url": "https://d-fly.pages.dev/articles/nietzsche-genealogy-morality-resentment-and-values/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -16787,6 +16917,19 @@
    "published_at": "2026-12-21T16:00:00Z",
    "status": "pass",
    "title": "Who works while the city sleeps: night-shift nurses and temporal inequality"
+  },
+  "night-soil-carriers-tigres-sanitation-rio-brazil-1800-1880": {
+   "central_url": "https://d-fly.pages.dev/articles/night-soil-carriers-tigres-sanitation-rio-brazil-1800-1880/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/night-soil-carriers-tigres-sanitation-rio-brazil-1800-1880.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/night-soil-carriers-tigres-sanitation-rio-brazil-1800-1880/"
+   ],
+   "fingerprint": "73e6cf8d84cfe9c9",
+   "published_at": "2026-12-21T22:50:00Z",
+   "status": "fail",
+   "title": "Night-Soil Carriers Called Tigres: Enslaved Sanitation Work in Rio de Janeiro, 1800-1880"
   },
   "nitrate-well-water-cattle-pen-infant-risk-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/nitrate-well-water-cattle-pen-infant-risk-chemistry-review/",
@@ -17077,6 +17220,19 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Numbat termite specialisation, striped coats and daylight foraging in jarrah forest"
+  },
+  "nuremberg-trials-1945-1946-individual-responsibility-international-law": {
+   "central_url": "https://d-fly.pages.dev/articles/nuremberg-trials-1945-1946-individual-responsibility-international-law/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/nuremberg-trials-1945-1946-individual-responsibility-international-law.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/nuremberg-trials-1945-1946-individual-responsibility-international-law/"
+   ],
+   "fingerprint": "af17dcc0b14adf3d",
+   "published_at": "2026-12-21T22:41:00Z",
+   "status": "fail",
+   "title": "Nuremberg Trials 1945-1946: Individual Responsibility in International Law"
   },
   "nurse-handover-abbreviations-english-notes-review": {
    "central_url": "https://d-fly.pages.dev/articles/nurse-handover-abbreviations-english-notes-review/",
@@ -19028,6 +19184,19 @@
    "status": "pass",
    "title": "Port, Railway and Warehouses: How a Village Became a City in Twenty Years"
   },
+  "portrait-studios-photographers-brazilian-cities-1840-1910": {
+   "central_url": "https://d-fly.pages.dev/articles/portrait-studios-photographers-brazilian-cities-1840-1910/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/portrait-studios-photographers-brazilian-cities-1840-1910.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/portrait-studios-photographers-brazilian-cities-1840-1910/"
+   ],
+   "fingerprint": "e926e1fb8bb7e937",
+   "published_at": "2026-12-21T22:56:00Z",
+   "status": "fail",
+   "title": "Portrait Studios and Itinerant Photographers in Brazilian Cities, 1840-1910: Likeness, Labour and Memory"
+  },
   "portuguese-emigrant-poem-letter-distant-family-literature-review": {
    "central_url": "https://d-fly.pages.dev/articles/portuguese-emigrant-poem-letter-distant-family-literature-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -20778,6 +20947,19 @@
    "status": "pass",
    "title": "Rosary Brotherhoods and Congado in Minas Gerais: Black Catholic Kingship under Slavery and Freedom"
   },
+  "rosetta-stone-decipherment-champollion-1822-egyptology-empire": {
+   "central_url": "https://d-fly.pages.dev/articles/rosetta-stone-decipherment-champollion-1822-egyptology-empire/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/rosetta-stone-decipherment-champollion-1822-egyptology-empire.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/rosetta-stone-decipherment-champollion-1822-egyptology-empire/"
+   ],
+   "fingerprint": "db43b790eafad266",
+   "published_at": "2026-12-21T22:42:00Z",
+   "status": "fail",
+   "title": "Rosetta Stone Decipherment: Champollion, Hieroglyphs and Egyptology under Empire"
+  },
   "rubbed-balloon-hair-static-electricity-wall-physics-review": {
    "central_url": "https://d-fly.pages.dev/articles/rubbed-balloon-hair-static-electricity-wall-physics-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -21077,6 +21259,19 @@
    "published_at": "2026-12-21T14:12:00Z",
    "status": "pass",
    "title": "Saving for a bicycle with irregular weekend income: deposits, withdrawals and a target date"
+  },
+  "savings-banks-pawn-loans-caixa-economica-brazil-1861-1934": {
+   "central_url": "https://d-fly.pages.dev/articles/savings-banks-pawn-loans-caixa-economica-brazil-1861-1934/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/savings-banks-pawn-loans-caixa-economica-brazil-1861-1934.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/savings-banks-pawn-loans-caixa-economica-brazil-1861-1934/"
+   ],
+   "fingerprint": "d7abdbbfea12a243",
+   "published_at": "2026-12-21T22:47:00Z",
+   "status": "fail",
+   "title": "Savings Books and Pawn Tickets: The Caixa Economica and Popular Credit in Brazil, 1861-1934"
   },
   "scaffolding-cognition-through-notebooks-and-digital-tools": {
    "central_url": "https://d-fly.pages.dev/articles/scaffolding-cognition-through-notebooks-and-digital-tools/",
@@ -21898,6 +22093,16 @@
    "status": "pass",
    "title": "Silkworm domestication, sericulture history and the silk gland as a protein factory"
   },
+  "silver-spoon-black-tarnish-silver-sulfide-egg": {
+   "central_url": "https://d-fly.pages.dev/articles/silver-spoon-black-tarnish-silver-sulfide-egg/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [],
+   "fingerprint": "6f7a11999ed99233",
+   "published_at": "2026-12-22T02:00:00Z",
+   "status": "pass",
+   "title": "Why a silver spoon turns black near egg dishes and how gentle cleaning reverses the tarnish"
+  },
   "simone-de-beauvoir-freedom-gender-and-ethics": {
    "central_url": "https://d-fly.pages.dev/articles/simone-de-beauvoir-freedom-gender-and-ethics/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -22137,6 +22342,16 @@
    "published_at": "2026-12-21T18:58:00Z",
    "status": "pass",
    "title": "Soap micelles and grease removal in washing water at the molecular scale"
+  },
+  "soap-scum-calcium-stearate-shower-glass": {
+   "central_url": "https://d-fly.pages.dev/articles/soap-scum-calcium-stearate-shower-glass/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [],
+   "fingerprint": "417c4d197ee5ffce",
+   "published_at": "2026-12-22T00:28:44Z",
+   "status": "pass",
+   "title": "The white veil that soap leaves on glass"
   },
   "soap-water-and-the-school-gate-why-handwashing-stations-fail-when-maintenance-has-no-owner": {
    "central_url": "https://d-fly.pages.dev/articles/soap-water-and-the-school-gate-why-handwashing-stations-fail-when-maintenance-has-no-owner/",
@@ -22618,6 +22833,19 @@
    "status": "pass",
    "title": "A sprinter accelerating through the first steps of a hundred metres race"
   },
+  "sputnik-1957-space-race-science-education-cold-war": {
+   "central_url": "https://d-fly.pages.dev/articles/sputnik-1957-space-race-science-education-cold-war/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/sputnik-1957-space-race-science-education-cold-war.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/sputnik-1957-space-race-science-education-cold-war/"
+   ],
+   "fingerprint": "e631b10217afd391",
+   "published_at": "2026-12-21T22:47:00Z",
+   "status": "fail",
+   "title": "Sputnik 1957: Space Race, Science Education and the Cold War"
+  },
   "square-monument-one-sided-history-memory-review": {
    "central_url": "https://d-fly.pages.dev/articles/square-monument-one-sided-history-memory-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -22667,6 +22895,19 @@
    "published_at": "2026-12-21T16:30:00Z",
    "status": "pass",
    "title": "Estimating the age of a star cluster from the colour of its brightest stars: main-sequence turnoff and isochrone fitting"
+  },
+  "stars-twinkling-atmospheric-turbulence-night-sky": {
+   "central_url": "https://d-fly.pages.dev/articles/stars-twinkling-atmospheric-turbulence-night-sky/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/stars-twinkling-atmospheric-turbulence-night-sky.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/stars-twinkling-atmospheric-turbulence-night-sky/"
+   ],
+   "fingerprint": "0d5b04eeadf690c2",
+   "published_at": "2026-12-22T15:20:00Z",
+   "status": "fail",
+   "title": "Why stars twinkle in turbulent air while planets shine steadily"
   },
   "stateless-child-refugee-camp-nationality-rights-philosophy-review": {
    "central_url": "https://d-fly.pages.dev/articles/stateless-child-refugee-camp-nationality-rights-philosophy-review/",
@@ -23577,6 +23818,16 @@
    "published_at": "2026-12-21T13:40:00Z",
    "status": "pass",
    "title": "Tendons and ligaments: collagen, load, injury and rehabilitation"
+  },
+  "tenentismo-junior-officers-political-reform-brazil-1922-1930": {
+   "central_url": "https://d-fly.pages.dev/articles/tenentismo-junior-officers-political-reform-brazil-1922-1930/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [],
+   "fingerprint": "cd9ea2003c119e61",
+   "published_at": "2026-12-21T19:11:00Z",
+   "status": "pass",
+   "title": "Tenentismo and Junior Officers in Brazil, 1922-1930: Barracks Revolts and the Demand for Political Reform"
   },
   "tenrec-convergence-torpor-and-madagascar-seasonal-energy-saving": {
    "central_url": "https://d-fly.pages.dev/articles/tenrec-convergence-torpor-and-madagascar-seasonal-energy-saving/",
@@ -24528,6 +24779,19 @@
    "status": "pass",
    "title": "Universal Rights, Colonial Empires: The 1948 Declaration and the Hypocrisy That Helped End Empire"
   },
+  "universal-declaration-human-rights-1948-drafting-united-nations": {
+   "central_url": "https://d-fly.pages.dev/articles/universal-declaration-human-rights-1948-drafting-united-nations/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/universal-declaration-human-rights-1948-drafting-united-nations.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/universal-declaration-human-rights-1948-drafting-united-nations/"
+   ],
+   "fingerprint": "74a6f5e2fc01d374",
+   "published_at": "2026-12-21T22:49:00Z",
+   "status": "fail",
+   "title": "Universal Declaration of Human Rights 1948: Drafting, Dignity and Universality"
+  },
   "university-federal-district-anisio-teixeira-1935-1939": {
    "central_url": "https://d-fly.pages.dev/articles/university-federal-district-anisio-teixeira-1935-1939/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -25128,6 +25392,19 @@
    "status": "pass",
    "title": "Washback from English Entrance Examinations: How Summative Tests Reshape Classroom Teaching"
   },
+  "washerwomen-rivers-laundry-work-brazilian-cities-1850-1930": {
+   "central_url": "https://d-fly.pages.dev/articles/washerwomen-rivers-laundry-work-brazilian-cities-1850-1930/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/washerwomen-rivers-laundry-work-brazilian-cities-1850-1930.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/washerwomen-rivers-laundry-work-brazilian-cities-1850-1930/"
+   ],
+   "fingerprint": "a8e5f87343b7c32f",
+   "published_at": "2026-12-21T22:41:00Z",
+   "status": "fail",
+   "title": "Washerwomen at the Riverbank: Laundry Work, Water and Respectability in Brazilian Cities, 1850-1930"
+  },
   "washing-care-label-symbols-school-uniform-english-reading-review": {
    "central_url": "https://d-fly.pages.dev/articles/washing-care-label-symbols-school-uniform-english-reading-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -25508,6 +25785,19 @@
    "status": "pass",
    "title": "Wind pollination in grasses: pollen release, flight and capture"
   },
+  "windrush-generation-caribbean-migration-britain-1948-1971-citizenship": {
+   "central_url": "https://d-fly.pages.dev/articles/windrush-generation-caribbean-migration-britain-1948-1971-citizenship/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/windrush-generation-caribbean-migration-britain-1948-1971-citizenship.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/windrush-generation-caribbean-migration-britain-1948-1971-citizenship/"
+   ],
+   "fingerprint": "479ba3a0da2a0de2",
+   "published_at": "2026-12-21T22:40:00Z",
+   "status": "fail",
+   "title": "Windrush Generation: Caribbean Migration, Citizenship and Belonging in Britain"
+  },
   "wireless-earbuds-manual-english-online-buyer-review": {
    "central_url": "https://d-fly.pages.dev/articles/wireless-earbuds-manual-english-online-buyer-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -25547,6 +25837,19 @@
    "published_at": "2026-12-21T12:10:00Z",
    "status": "pass",
    "title": "Women paid less in the same job inside a company displaying a diversity seal"
+  },
+  "women-typists-offices-union-brazil-1890-1945": {
+   "central_url": "https://d-fly.pages.dev/articles/women-typists-offices-union-brazil-1890-1945/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly History",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/women-typists-offices-union-brazil-1890-1945.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/women-typists-offices-union-brazil-1890-1945/"
+   ],
+   "fingerprint": "cc70313f266d2af0",
+   "published_at": "2026-12-21T22:59:00Z",
+   "status": "fail",
+   "title": "Women Typists in Brazilian Offices: Typewriters, Wages and Union Organisation, 1890-1945"
   },
   "women-voices-lullaby-romanceiro-ballads-review": {
    "central_url": "https://d-fly.pages.dev/articles/women-voices-lullaby-romanceiro-ballads-review/",
@@ -25737,6 +26040,19 @@
    "published_at": "2026-12-21T13:40:00Z",
    "status": "pass",
    "title": "Zhuangzi and the Butterfly Dream: Freedom, Transformation, and Perspective"
+  },
+  "zinc-oxide-sunscreen-ultraviolet-absorption-and-skin-protection": {
+   "central_url": "https://d-fly.pages.dev/articles/zinc-oxide-sunscreen-ultraviolet-absorption-and-skin-protection/",
+   "checked_at": "2026-12-22T15:48:30Z",
+   "discipline": "Dragonfly Chemistry",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/zinc-oxide-sunscreen-ultraviolet-absorption-and-skin-protection.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/zinc-oxide-sunscreen-ultraviolet-absorption-and-skin-protection/"
+   ],
+   "fingerprint": "85e946cbda4b2ce5",
+   "published_at": "2026-12-22T15:20:00Z",
+   "status": "fail",
+   "title": "A white mineral shield: how zinc oxide sunscreen blocks ultraviolet light on skin"
   },
   "zinc-sacrificial-anodes-protecting-steel-ship-hulls": {
    "central_url": "https://d-fly.pages.dev/articles/zinc-sacrificial-anodes-protecting-steel-ship-hulls/",
