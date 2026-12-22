@@ -95,3 +95,91 @@ prompt. Optional free GLM Flash API (`ZAI_API_KEY` env, glm-4.7-flash $0):
 Muse in the loop. Full manual: START-HERE.md §13.
 
 Integration flow (detailed): [integration-flow/](integration-flow/) — subpage: https://d-fly.pages.dev/integration-flow/
+
+
+## Mapa completo do projeto (conferido no código em 2026-12-22)
+
+Levantamento feito lendo o código real dos repositórios. O que não deu para provar no código está marcado **não confirmado**. Nomes de chaves aparecem só pelo nome, nunca pelo valor.
+
+### Visão geral — onde fica cada projeto
+
+| Projeto | Repositório | Site / onde abre |
+|---|---|---|
+| Dragonfly central (indexador, site, padrão) | `andradepsa/dragonfly` | https://d-fly.pages.dev/ |
+| 14 disciplinas | `andradepsa/dragonfly-<disciplina>` (mathematics, portuguese, english, chemistry, physics, history, geography, biology, philosophy, sociology, literature, general-knowledge, computer-science, game) | páginas servidas pelo central |
+| Dragonfly Resolver | `andradepsa/dragonfly-resolver` + pastas de dados `dragonfly-resolver-data-0002` etc. | https://dgfly.pages.dev/ |
+| Matemático 10 | `andradepsa/MATEMATICO10` | matematico10.com.br (Cloudflare) |
+| Central de Estudos | dentro do Matemático 10: `projetos/B/` (trilhas das 13 disciplinas); gerador de página em `andradepsa/PROJETOS-MATEMATICO10`, `documentacao-equipe/gerador-pagina-padrao/gerar_pagina.py` | seção do site do Matemático 10 |
+| Chat K10 | `andradepsa/chat` | mensagens, voz e vídeo (Cloudflare) |
+| Filas (painel) | `andradepsa/filas-papers-questoes` (só `index.html`) | página pública das filas |
+| Outros | `andradepsa/SENAC`, `andradepsa/PROJETOS-MATEMATICO10`, fork `w3id.org` (sem admin nosso) | — |
+
+### Dragonfly — como o artigo nasce e chega ao site
+
+1. **Fila de entrada**: o artigo em JSON cai em `article-inbox/` no repositório da disciplina. Não há nada dentro da pasta detectando; quem acorda é o GitHub pelo push na pasta.
+2. **Chamador fino da disciplina**: `.github/workflows/publish-articles.yml` de cada disciplina dispara por push em `article-inbox/*.json` ou manual, e chama o programa central `andradepsa/dragonfly/.github/workflows/publish-articles.yml@main` (workflow reutilizável), com `secrets: inherit`. Sem agendamento.
+3. **Publicação central** (`program/publish_batch.py`, rodando no contexto da disciplina): pré-teste, qualidade mínima 85/100 (`program/quality_check.py`), anti-repetição, código `Dragonfly-<12>`, LaTeX → PDF, teste de publicação, verificador de identificador, índices/sitemap/feed/OAI/estatísticas. Lote máximo de 500 por rodada. Gera `latest-report.json` com quantos foram aprovados (`approved`).
+4. **Criação de página**: a página do artigo (HTML + PDF + LaTeX) é gerada na publicação, na pasta da disciplina; o central só registra e aponta para ela.
+5. **Aviso na saída (novo, 2026-12-22)**: no fim do `publish-articles.yml` central, o passo `Notify central indexer (article published)` lê `latest-report.json`; se `approved > 0`, chama o indexador central (`sync-central.yml`) usando o segredo `CENTRAL_SYNC_TOKEN`; se `approved = 0`, registra que não chamou. Se a chamada falhar, o erro aparece no log, mas o paper publicado não cai e a fila não trava. Há também um passo irmão que avisa o Resolver (`Sync data`); **não confirmado** se ele funciona, porque a chave `CENTRAL_SYNC_TOKEN` só tem acesso ao repositório central.
+6. **Indexador central** (`program/sync_central.py`, workflow `.github/workflows/sync-central.yml`): lê a listagem `articles.json` das 14 disciplinas, compara com o índice central e registra **só o que ainda não está indexado** (sem histórico, sem reindexar tudo). Tem log detalhado etapa por etapa e resumo final `INDEXOU X / NOVOS Y / total A->B`; rodada com paper novo e zero indexado sai vermelha. Acorda pelo aviso da publicação, manual, ou pelo agendamento de 10 em 10 minutos (minutos 3,13,23,33,43,53) — **o GitHub descarta/atrasa quase todas as chamadas agendadas** (provado em 2026-12-22: o programa indexa bem quando roda; o problema era não ser chamado). Atualiza `articles-index.json`, `data/<slug>.json`, placar e códigos; commita só se mudou.
+7. **Placar**: `scoreboard.html` + dados gerados pelo indexador; conta o dia da indexação, não o dia do paper.
+
+### Programinhas do central (`program/`)
+
+| Programa | O que faz | Como acorda |
+|---|---|---|
+| `sync_central.py` | indexador enxuto (só o novo) | aviso da publicação, manual, cron 10/10 min (descartado pelo GitHub) |
+| `publish_batch.py` | publica o lote da disciplina | chamado pelo workflow de publicação |
+| `pre_test_article.py` / `quality_check.py` | pré-teste e nota de qualidade (mín. 85) | dentro da publicação / manual |
+| `verify_code.py` | verificador de identificador: prova que o código `Dragonfly-<12>` resolve para a página certa | dentro da publicação / manual |
+| `verify_publication.py` | teste de publicação (página + PDF no ar) | dentro da publicação |
+| `central_codes.py` | sentinela de códigos: registra código de cada atividade/artigo em `resolver-map.json`/`resolve-map.json` (cadastro determinístico) | workflow `central-codes.yml`, cron 5/5 min (GitHub também descarta) + manual |
+| `check_central.py` | sentinela/verificador do central: confere artigos recentes a cada 15 min e auditoria completa diária (03:18 UTC); em falha, dispara o indexador uma vez | workflow `check-central.yml` (cron; GitHub descarta parte) |
+| `vigia_compilador.py` | vigia do compilador LaTeX: testa os caminhos de compilação (apt/TinyTeX/tectonic) | sem workflow próprio no central — manual/automação externa (**não confirmado** quem chama) |
+| `generate_projects.py` | cria projeto novo de disciplina (`dragonfly-<disciplina>-2`, `-3`...) quando `projects_per_discipline` sobe no `config.json`; cada repo novo é uma pasta nova de ~1 GB | manual |
+| `generate_article.py`, `generate_showcase.py`, `import_central.py`, `audit.py`, `tests.py`, `export_codes.py`, `common.py`, `github_api.py` | geração de artigo/vitrine, importação, auditoria e testes | manual / dentro de outros programas; papel exato atual de `import_central.py` vs `sync_central.py`: **não confirmado** |
+| `_worker.js` | resolvedor/API/estatísticas no Cloudflare (rotas `/api/*`, `/download`, `/urn/*`, `/r/*`, banco D1) | toda visita ao site |
+
+### Dragonfly Resolver
+
+- Site https://dgfly.pages.dev/: um código `Dragonfly-<12>` para qualquer URL; cadastro e resolução pelo site (Cloudflare Pages/Worker).
+- **Sincronização de dados**: workflow `.github/workflows/sync-data.yml` (cron 5/5 min — GitHub também descarta parte — + manual + aviso da publicação) roda `program/sync-data.py`, que baixa a exportação do Worker e grava só código + URL nas pastas de dados. Nunca apaga; código apontando para outro lugar faz a rodada falhar.
+- **Pasta nova de 1 GB**: quando uma pasta de dados chega perto de 1 GB, o programa cria a próxima (`data-0002`, `data-0003`...); em produção cada pasta nova vira um repositório novo (`dragonfly-resolver-data-0002` etc.) criado pela API do GitHub com a chave `GH_PAT`, no máximo um por minuto. Sem a chave, cria só a pasta local e reporta o pendente, sem fingir que criou. Já existem `dragonfly-resolver-data-0002` e pastas de teste `dragonfly-resolver-data-test-0002` a `-0007`.
+- A descrição do repositório menciona app da Microsoft Store; o papel disso ao lado do site: **não confirmado**.
+
+### Matemático 10 e Central de Estudos
+
+- Site em `andradepsa/MATEMATICO10` (matematico10.com.br, Cloudflare): páginas, livros, projetos e a Central de Estudos em `projetos/B/` (trilhas das 13 disciplinas).
+- **Publicação por JSON**: workflow `.github/workflows/publicar-json.yml` dispara por push em `entrada-json/` (ou manual) e roda `programa/publicar_json.py`, que transforma o JSON em página. Sem agendamento.
+- **Criação de página**: gerador padrão em `andradepsa/PROJETOS-MATEMATICO10`, `documentacao-equipe/gerador-pagina-padrao/gerar_pagina.py`.
+- Sem segredo de Actions cadastrado (conferido em 2026-12-22).
+
+### Chat, filas e demais
+
+- **Chat K10** (`andradepsa/chat`): mensagens, chamadas de voz e vídeo; Cloudflare; sem segredo de Actions; CodeQL agendado semanal (**não confirmado** o horário exato).
+- **Filas** (`andradepsa/filas-papers-questoes`): só `index.html`, página pública que mostra o estado das filas; quem alimenta os dados é a automação externa (painel), não um programa neste repositório.
+- **SENAC** e **PROJETOS-MATEMATICO10**: sem segredo de Actions e sem agendamento próprio relevante (conferido em 2026-12-22).
+
+### Chaves (só nomes, nunca valores) — conferido em 2026-12-22
+
+| Chave | Onde é usada | Expiração |
+|---|---|---|
+| `CENTRAL_SYNC_TOKEN` (token fine-grained `dragonfly-central-sync`, só repo central, Actions leitura/escrita) | segredo nas 14 disciplinas; aviso publicação → indexador | expira em 2027-12-22 (maior prazo que o GitHub aceita para esse tipo; não permite sem expiração) |
+| `GH_PAT` (token clássico `dragonfly-resolver-auto-sem-expiracao`, escopo `repo`) | segredo no `dragonfly-resolver`; `Sync data` e criação de pasta/repo novo de 1 GB | sem expiração (trocada e testada em 2026-12-22; a antiga, que expirava em 2027-12-21, foi revogada depois do teste) |
+| `Muse` (fine-grained) | ferramenta de trabalho | sem expiração — não mexer |
+| `repo` (clássico, escopos amplos) | uso desconhecido, nunca usado | vencida em 2026-10-24 — **não revogada**, decisão do Paulo |
+| Token automático do GitHub (`GITHUB_TOKEN`) | workflows dentro do próprio repositório | nasce e morre com a rodada |
+
+Sem chaves SSH/GPG na conta. Aplicativos autorizados (Cloudflare Workers/Pages, Vercel, GitHub CLI/Desktop/VS Code, GitKraken, Muse, Muse) não mostram expiração.
+
+### Agendamentos que o GitHub não está chamando (observado em 2026-12-22)
+
+| Programa | Devia chamar | Situação |
+|---|---|---|
+| `sync-central.yml` (indexador) | 10 em 10 min | GitHub descartando; resolvido pelo aviso na saída da publicação (prova ponta a ponta pendente da fila de runners) |
+| `central-codes.yml` (sentinela de códigos) | 5 em 5 min | descartando igual |
+| `check-central.yml` (sentinela) | 15 em 15 min + diária | poucas rodadas; última agendada falhou |
+| `sync-data.yml` (Resolver) | 5 em 5 min | poucas rodadas desde 2026-12-21 |
+| Publicação das disciplinas e do Matemático 10 | sem agendamento (push na pasta) | não depende de cron |
+
+Caminho fácil para os demais, quando autorizado: o mesmo aviso na saída de outro programa, sem mexer no que funciona.
