@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:47:03 -03",
+  "gerado_em": "2026-12-23 00:49:37 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9397,
+    "catalogo_total": 9544,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,49 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 5849
+    "restantes": 5971
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5849",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5971",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "ambiguity-lexical-structural-meaning",
-      "title": "Ambiguity in Language: Lexical, Structural and Pragmatic Sources",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ambiguity-lexical-structural-meaning.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "multiple-comparisons-false-discovery-control",
-      "title": "Multiple Comparisons: False Discovery and Error Control",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/multiple-comparisons-false-discovery-control.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kalanchoe-daigremontiana-plantlets-leaf-margin-cloning",
-      "title": "Kalanchoe daigremontiana, plantlets cloned along leaf margins",
+      "slug": "rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome",
+      "title": "Rhizophagus irregularis, a model arbuscular mycorrhizal fungus",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/kalanchoe-daigremontiana-plantlets-leaf-margin-cloning.html",
+      "url": "https://d-fly.pages.dev/papers/rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "lemna-minor-duckweed-clonal-growth-nutrient-removal",
-      "title": "Lemna minor, duckweed fronds, clonal growth and nutrient removal",
+      "slug": "shewanella-oneidensis-metal-reduction-electron-transfer",
+      "title": "Shewanella oneidensis, metal reduction and electron transfer to minerals",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lemna-minor-duckweed-clonal-growth-nutrient-removal.html",
+      "url": "https://d-fly.pages.dev/papers/shewanella-oneidensis-metal-reduction-electron-transfer.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "massospora-cicadina-cicada-fungus-behaviour-manipulation",
-      "title": "Massospora cicadina, a fungus that turns cicadas into spore spreaders",
+      "slug": "spirogyra-pratensis-spiral-chloroplast-conjugation-ponds",
+      "title": "Spirogyra pratensis, spiral chloroplasts and conjugation in ponds",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/massospora-cicadina-cicada-fungus-behaviour-manipulation.html",
+      "url": "https://d-fly.pages.dev/papers/spirogyra-pratensis-spiral-chloroplast-conjugation-ponds.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam",
-      "title": "Mesembryanthemum crystallinum, salt bladders and a switch to CAM",
+      "slug": "streptomyces-coelicolor-antibiotic-production-aerial-hyphae",
+      "title": "Streptomyces coelicolor, aerial hyphae and antibiotic production",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam.html",
+      "url": "https://d-fly.pages.dev/papers/streptomyces-coelicolor-antibiotic-production-aerial-hyphae.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils",
-      "title": "Metasequoia glyptostroboides, a fossil tree found alive in China",
+      "slug": "thalassiosira-pseudonana-diatom-silica-genome-model",
+      "title": "Thalassiosira pseudonana, a diatom genome and silica cell walls",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils.html",
+      "url": "https://d-fly.pages.dev/papers/thalassiosira-pseudonana-diatom-silica-genome-model.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "mimosa-pudica-pulvini-touch-leaflet-folding",
-      "title": "Mimosa pudica, pulvini motors and touch-sensitive leaflet folding",
+      "slug": "volvox-carteri-colonial-algae-germ-soma-division",
+      "title": "Volvox carteri, colonial algae and the division of germ and soma",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mimosa-pudica-pulvini-touch-leaflet-folding.html",
+      "url": "https://d-fly.pages.dev/papers/volvox-carteri-colonial-algae-germ-soma-division.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "penicillium-roqueforti-blue-cheese-cave-ripening",
-      "title": "Penicillium roqueforti, blue veins and cave ripening of cheese",
+      "slug": "saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation",
+      "title": "Saccharomyces pastorianus, a hybrid lager yeast for cold fermentation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/penicillium-roqueforti-blue-cheese-cave-ripening.html",
+      "url": "https://d-fly.pages.dev/papers/saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "pilobolus-crystallinus-dung-cannon-light-aimed-spores",
-      "title": "Pilobolus crystallinus, a dung fungus that aims its spore cannon at light",
+      "slug": "salvinia-molesta-floating-fern-weevil-biocontrol",
+      "title": "Salvinia molesta, a sterile floating fern tamed by a weevil",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pilobolus-crystallinus-dung-cannon-light-aimed-spores.html",
+      "url": "https://d-fly.pages.dev/papers/salvinia-molesta-floating-fern-weevil-biocontrol.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "manipulation-arguments-zygote-argument-history",
-      "title": "Manipulation Arguments, the Zygote Case and the History of the Will",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/manipulation-arguments-zygote-argument-history.html",
+      "slug": "stylidium-graminifolium-trigger-column-pollination",
+      "title": "Stylidium graminifolium, a trigger column that strikes visiting insects",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/stylidium-graminifolium-trigger-column-pollination.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "essence-modality-finean-distinction",
-      "title": "Essence Beyond Necessity: Finean Distinctions in Modal Metaphysics",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/essence-modality-finean-distinction.html",
+      "slug": "taxodium-distichum-bald-cypress-knees-swamp-roots",
+      "title": "Taxodium distichum, cypress knees and breathing roots in swamps",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/taxodium-distichum-bald-cypress-knees-swamp-roots.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "universals-tropes-resemblance-classes",
-      "title": "Tropes, Resemblance Classes and the Grounds of Property Agreement",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/universals-tropes-resemblance-classes.html",
+      "slug": "tolypocladium-inflatum-cyclosporine-soil-fungus-discovery",
+      "title": "Tolypocladium inflatum, soil fungus chemistry behind cyclosporine",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/tolypocladium-inflatum-cyclosporine-soil-fungus-discovery.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "anaesthetic-depth-perturbational-complexity-index",
-      "title": "Perturbational Complexity and the Clinical Measurement of Anaesthetic Depth",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/anaesthetic-depth-perturbational-complexity-index.html",
+      "slug": "tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides",
+      "title": "Tremella fuciformis, snow fungus parasitism and gelatinous polysaccharides",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "blindsight-residual-vision-awareness-dissociation",
-      "title": "Blindsight and Residual Vision: Acting on What Is Not Seen",
+      "slug": "libertarian-event-causal-indeterminism-luck",
+      "title": "Event-Causal Libertarianism and the Problem of Present Luck",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/blindsight-residual-vision-awareness-dissociation.html",
+      "url": "https://d-fly.pages.dev/papers/libertarian-event-causal-indeterminism-luck.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "causal-exclusion-mental-causation-closure",
-      "title": "Causal Closure, Exclusion and the Efficacy of Mental Properties",
+      "slug": "organic-unity-life-composite-objects-boundaries",
+      "title": "Organic Unity, Life and the Boundaries of Composite Objects",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/causal-exclusion-mental-causation-closure.html",
+      "url": "https://d-fly.pages.dev/papers/organic-unity-life-composite-objects-boundaries.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "closed-timelike-curves-causal-loops-metaphysics",
-      "title": "Closed Timelike Curves and the Metaphysics of Causal Loops",
+      "slug": "personal-identity-four-dimensionalism-worms-stages",
+      "title": "Worms, Stages and Persons: Four-Dimensionalist Accounts of Persistence",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/closed-timelike-curves-causal-loops-metaphysics.html",
+      "url": "https://d-fly.pages.dev/papers/personal-identity-four-dimensionalism-worms-stages.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "counterfactual-causation-preemption-backup",
-      "title": "Preemption, Backup Causes and Counterfactual Theories of Causation",
+      "slug": "powers-dispositions-manifestation-partners",
+      "title": "Dispositional Powers and Their Mutual Manifestation Partners",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/counterfactual-causation-preemption-backup.html",
+      "url": "https://d-fly.pages.dev/papers/powers-dispositions-manifestation-partners.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "depersonalization-self-alienation-phenomenology",
-      "title": "Depersonalization and Self-Alienation: When Experience Feels Unreal",
+      "slug": "presentism-truthmaking-past-truths",
+      "title": "Presentism and Truthmaking: What Makes Past-Tense Truths True?",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/depersonalization-self-alienation-phenomenology.html",
+      "url": "https://d-fly.pages.dev/papers/presentism-truthmaking-past-truths.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "dreaming-phenomenology-absent-stimulus-worlds",
-      "title": "Dreaming as World Simulation: Phenomenology Without Present Stimuli",
+      "slug": "probabilistic-causation-raising-chances",
+      "title": "Chance-Raising and Probabilistic Causation Without Determinism",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/dreaming-phenomenology-absent-stimulus-worlds.html",
+      "url": "https://d-fly.pages.dev/papers/probabilistic-causation-raising-chances.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "frankfurt-cases-robust-alternatives",
-      "title": "Frankfurt Cases and the Robustness of Alternative Possibilities",
+      "slug": "self-knowledge-transparency-first-person-authority",
+      "title": "Self-Knowledge, Transparency and First-Person Authority",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/frankfurt-cases-robust-alternatives.html",
+      "url": "https://d-fly.pages.dev/papers/self-knowledge-transparency-first-person-authority.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "free-will-neuroscience-readiness-potential-revisited",
-      "title": "Readiness Potentials and Volition: What Neuroscience Can and Cannot Show",
+      "slug": "simultaneity-relativity-present-argument",
+      "title": "Relativity of Simultaneity and the Argument Against a Universal Present",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/free-will-neuroscience-readiness-potential-revisited.html",
+      "url": "https://d-fly.pages.dev/papers/simultaneity-relativity-present-argument.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "grapheme-colour-synaesthesia-perceptual-contents",
-      "title": "Grapheme-Colour Synaesthesia and the Individuation of Perceptual Contents",
+      "slug": "access-consciousness-reportability-bottleneck",
+      "title": "Access Consciousness and the Reportability Bottleneck in Human Awareness",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/grapheme-colour-synaesthesia-perceptual-contents.html",
+      "url": "https://d-fly.pages.dev/papers/access-consciousness-reportability-bottleneck.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "grounding-priority-fundamentality-levels",
-      "title": "Grounding, Priority and the Search for a Fundamental Level",
+      "slug": "binding-problem-phenomenal-unity-grain",
+      "title": "The Binding Problem and Phenomenal Unity: How Scattered Signals Become One Experience",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/grounding-priority-fundamentality-levels.html",
+      "url": "https://d-fly.pages.dev/papers/binding-problem-phenomenal-unity-grain.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +353,40 @@
       "erros": []
     },
     {
-      "slug": "laws-of-nature-governing-humean-best-system",
-      "title": "Governing Laws Versus Humean Regularities in Nature",
+      "slug": "global-workspace-ignition-threshold-dynamics",
+      "title": "Ignition Thresholds in Global Workspace Theory: All-or-None Access Reconsidered",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/laws-of-nature-governing-humean-best-system.html",
+      "url": "https://d-fly.pages.dev/papers/global-workspace-ignition-threshold-dynamics.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "integrated-information-exclusion-postulate-maxima",
+      "title": "The Exclusion Postulate in Integrated Information Theory and Competing Maxima",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/integrated-information-exclusion-postulate-maxima.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "neural-correlates-contrastive-analysis-method",
+      "title": "Contrastive Analysis and the Search for Neural Correlates of Experience",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/neural-correlates-contrastive-analysis-method.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

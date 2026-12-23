@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:47:03 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:49:37 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9397
+- catalogo_total: 9544
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:47:03 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 5849
+- restantes: 5971
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5849
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5971
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS ambiguity-lexical-structural-meaning
-- titulo: Ambiguity in Language: Lexical, Structural and Pragmatic Sources
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/ambiguity-lexical-structural-meaning.html
-- erro: nenhum
-
-### PASS multiple-comparisons-false-discovery-control
-- titulo: Multiple Comparisons: False Discovery and Error Control
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/multiple-comparisons-false-discovery-control.html
-- erro: nenhum
-
-### PASS kalanchoe-daigremontiana-plantlets-leaf-margin-cloning
-- titulo: Kalanchoe daigremontiana, plantlets cloned along leaf margins
+### PASS rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome
+- titulo: Rhizophagus irregularis, a model arbuscular mycorrhizal fungus
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/kalanchoe-daigremontiana-plantlets-leaf-margin-cloning.html
+- url: https://d-fly.pages.dev/papers/rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome.html
 - erro: nenhum
 
-### PASS lemna-minor-duckweed-clonal-growth-nutrient-removal
-- titulo: Lemna minor, duckweed fronds, clonal growth and nutrient removal
+### PASS shewanella-oneidensis-metal-reduction-electron-transfer
+- titulo: Shewanella oneidensis, metal reduction and electron transfer to minerals
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lemna-minor-duckweed-clonal-growth-nutrient-removal.html
+- url: https://d-fly.pages.dev/papers/shewanella-oneidensis-metal-reduction-electron-transfer.html
 - erro: nenhum
 
-### PASS massospora-cicadina-cicada-fungus-behaviour-manipulation
-- titulo: Massospora cicadina, a fungus that turns cicadas into spore spreaders
+### PASS spirogyra-pratensis-spiral-chloroplast-conjugation-ponds
+- titulo: Spirogyra pratensis, spiral chloroplasts and conjugation in ponds
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/massospora-cicadina-cicada-fungus-behaviour-manipulation.html
+- url: https://d-fly.pages.dev/papers/spirogyra-pratensis-spiral-chloroplast-conjugation-ponds.html
 - erro: nenhum
 
-### PASS mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam
-- titulo: Mesembryanthemum crystallinum, salt bladders and a switch to CAM
+### PASS streptomyces-coelicolor-antibiotic-production-aerial-hyphae
+- titulo: Streptomyces coelicolor, aerial hyphae and antibiotic production
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam.html
+- url: https://d-fly.pages.dev/papers/streptomyces-coelicolor-antibiotic-production-aerial-hyphae.html
 - erro: nenhum
 
-### PASS metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils
-- titulo: Metasequoia glyptostroboides, a fossil tree found alive in China
+### PASS thalassiosira-pseudonana-diatom-silica-genome-model
+- titulo: Thalassiosira pseudonana, a diatom genome and silica cell walls
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils.html
+- url: https://d-fly.pages.dev/papers/thalassiosira-pseudonana-diatom-silica-genome-model.html
 - erro: nenhum
 
-### PASS mimosa-pudica-pulvini-touch-leaflet-folding
-- titulo: Mimosa pudica, pulvini motors and touch-sensitive leaflet folding
+### PASS volvox-carteri-colonial-algae-germ-soma-division
+- titulo: Volvox carteri, colonial algae and the division of germ and soma
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mimosa-pudica-pulvini-touch-leaflet-folding.html
+- url: https://d-fly.pages.dev/papers/volvox-carteri-colonial-algae-germ-soma-division.html
 - erro: nenhum
 
-### PASS penicillium-roqueforti-blue-cheese-cave-ripening
-- titulo: Penicillium roqueforti, blue veins and cave ripening of cheese
+### PASS saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation
+- titulo: Saccharomyces pastorianus, a hybrid lager yeast for cold fermentation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/penicillium-roqueforti-blue-cheese-cave-ripening.html
+- url: https://d-fly.pages.dev/papers/saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation.html
 - erro: nenhum
 
-### PASS pilobolus-crystallinus-dung-cannon-light-aimed-spores
-- titulo: Pilobolus crystallinus, a dung fungus that aims its spore cannon at light
+### PASS salvinia-molesta-floating-fern-weevil-biocontrol
+- titulo: Salvinia molesta, a sterile floating fern tamed by a weevil
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pilobolus-crystallinus-dung-cannon-light-aimed-spores.html
+- url: https://d-fly.pages.dev/papers/salvinia-molesta-floating-fern-weevil-biocontrol.html
 - erro: nenhum
 
-### PASS manipulation-arguments-zygote-argument-history
-- titulo: Manipulation Arguments, the Zygote Case and the History of the Will
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/manipulation-arguments-zygote-argument-history.html
+### PASS stylidium-graminifolium-trigger-column-pollination
+- titulo: Stylidium graminifolium, a trigger column that strikes visiting insects
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/stylidium-graminifolium-trigger-column-pollination.html
 - erro: nenhum
 
-### PASS essence-modality-finean-distinction
-- titulo: Essence Beyond Necessity: Finean Distinctions in Modal Metaphysics
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/essence-modality-finean-distinction.html
+### PASS taxodium-distichum-bald-cypress-knees-swamp-roots
+- titulo: Taxodium distichum, cypress knees and breathing roots in swamps
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/taxodium-distichum-bald-cypress-knees-swamp-roots.html
 - erro: nenhum
 
-### PASS universals-tropes-resemblance-classes
-- titulo: Tropes, Resemblance Classes and the Grounds of Property Agreement
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/universals-tropes-resemblance-classes.html
+### PASS tolypocladium-inflatum-cyclosporine-soil-fungus-discovery
+- titulo: Tolypocladium inflatum, soil fungus chemistry behind cyclosporine
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/tolypocladium-inflatum-cyclosporine-soil-fungus-discovery.html
 - erro: nenhum
 
-### PASS anaesthetic-depth-perturbational-complexity-index
-- titulo: Perturbational Complexity and the Clinical Measurement of Anaesthetic Depth
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/anaesthetic-depth-perturbational-complexity-index.html
+### PASS tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides
+- titulo: Tremella fuciformis, snow fungus parasitism and gelatinous polysaccharides
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides.html
 - erro: nenhum
 
-### PASS blindsight-residual-vision-awareness-dissociation
-- titulo: Blindsight and Residual Vision: Acting on What Is Not Seen
+### PASS libertarian-event-causal-indeterminism-luck
+- titulo: Event-Causal Libertarianism and the Problem of Present Luck
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/blindsight-residual-vision-awareness-dissociation.html
+- url: https://d-fly.pages.dev/papers/libertarian-event-causal-indeterminism-luck.html
 - erro: nenhum
 
-### PASS causal-exclusion-mental-causation-closure
-- titulo: Causal Closure, Exclusion and the Efficacy of Mental Properties
+### PASS organic-unity-life-composite-objects-boundaries
+- titulo: Organic Unity, Life and the Boundaries of Composite Objects
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/causal-exclusion-mental-causation-closure.html
+- url: https://d-fly.pages.dev/papers/organic-unity-life-composite-objects-boundaries.html
 - erro: nenhum
 
-### PASS closed-timelike-curves-causal-loops-metaphysics
-- titulo: Closed Timelike Curves and the Metaphysics of Causal Loops
+### PASS personal-identity-four-dimensionalism-worms-stages
+- titulo: Worms, Stages and Persons: Four-Dimensionalist Accounts of Persistence
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/closed-timelike-curves-causal-loops-metaphysics.html
+- url: https://d-fly.pages.dev/papers/personal-identity-four-dimensionalism-worms-stages.html
 - erro: nenhum
 
-### PASS counterfactual-causation-preemption-backup
-- titulo: Preemption, Backup Causes and Counterfactual Theories of Causation
+### PASS powers-dispositions-manifestation-partners
+- titulo: Dispositional Powers and Their Mutual Manifestation Partners
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/counterfactual-causation-preemption-backup.html
+- url: https://d-fly.pages.dev/papers/powers-dispositions-manifestation-partners.html
 - erro: nenhum
 
-### PASS depersonalization-self-alienation-phenomenology
-- titulo: Depersonalization and Self-Alienation: When Experience Feels Unreal
+### PASS presentism-truthmaking-past-truths
+- titulo: Presentism and Truthmaking: What Makes Past-Tense Truths True?
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/depersonalization-self-alienation-phenomenology.html
+- url: https://d-fly.pages.dev/papers/presentism-truthmaking-past-truths.html
 - erro: nenhum
 
-### PASS dreaming-phenomenology-absent-stimulus-worlds
-- titulo: Dreaming as World Simulation: Phenomenology Without Present Stimuli
+### PASS probabilistic-causation-raising-chances
+- titulo: Chance-Raising and Probabilistic Causation Without Determinism
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/dreaming-phenomenology-absent-stimulus-worlds.html
+- url: https://d-fly.pages.dev/papers/probabilistic-causation-raising-chances.html
 - erro: nenhum
 
-### PASS frankfurt-cases-robust-alternatives
-- titulo: Frankfurt Cases and the Robustness of Alternative Possibilities
+### PASS self-knowledge-transparency-first-person-authority
+- titulo: Self-Knowledge, Transparency and First-Person Authority
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/frankfurt-cases-robust-alternatives.html
+- url: https://d-fly.pages.dev/papers/self-knowledge-transparency-first-person-authority.html
 - erro: nenhum
 
-### PASS free-will-neuroscience-readiness-potential-revisited
-- titulo: Readiness Potentials and Volition: What Neuroscience Can and Cannot Show
+### PASS simultaneity-relativity-present-argument
+- titulo: Relativity of Simultaneity and the Argument Against a Universal Present
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/free-will-neuroscience-readiness-potential-revisited.html
+- url: https://d-fly.pages.dev/papers/simultaneity-relativity-present-argument.html
 - erro: nenhum
 
-### PASS grapheme-colour-synaesthesia-perceptual-contents
-- titulo: Grapheme-Colour Synaesthesia and the Individuation of Perceptual Contents
+### PASS access-consciousness-reportability-bottleneck
+- titulo: Access Consciousness and the Reportability Bottleneck in Human Awareness
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/grapheme-colour-synaesthesia-perceptual-contents.html
+- url: https://d-fly.pages.dev/papers/access-consciousness-reportability-bottleneck.html
 - erro: nenhum
 
-### PASS grounding-priority-fundamentality-levels
-- titulo: Grounding, Priority and the Search for a Fundamental Level
+### PASS binding-problem-phenomenal-unity-grain
+- titulo: The Binding Problem and Phenomenal Unity: How Scattered Signals Become One Experience
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/grounding-priority-fundamentality-levels.html
+- url: https://d-fly.pages.dev/papers/binding-problem-phenomenal-unity-grain.html
 - erro: nenhum
 
-### PASS laws-of-nature-governing-humean-best-system
-- titulo: Governing Laws Versus Humean Regularities in Nature
+### PASS global-workspace-ignition-threshold-dynamics
+- titulo: Ignition Thresholds in Global Workspace Theory: All-or-None Access Reconsidered
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/laws-of-nature-governing-humean-best-system.html
+- url: https://d-fly.pages.dev/papers/global-workspace-ignition-threshold-dynamics.html
+- erro: nenhum
+
+### PASS integrated-information-exclusion-postulate-maxima
+- titulo: The Exclusion Postulate in Integrated Information Theory and Competing Maxima
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/integrated-information-exclusion-postulate-maxima.html
+- erro: nenhum
+
+### PASS neural-correlates-contrastive-analysis-method
+- titulo: Contrastive Analysis and the Search for Neural Correlates of Experience
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/neural-correlates-contrastive-analysis-method.html
 - erro: nenhum
