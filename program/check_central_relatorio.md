@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 03:16:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 03:37:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10086
+- catalogo_total: 10112
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 03:16:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6163
+- restantes: 6164
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6163
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6164
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS bohai-spartina-invasion-mudflat
-- titulo: Smooth cordgrass invasion of Bohai Bay mudflats: sediment trapping and native salt marsh loss
+### PASS new-zealand-braided-rivers-weed-invasion
+- titulo: Braided rivers of Canterbury: gravel bars, wrybills and invasive lupin thickets
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bohai-spartina-invasion-mudflat.html
+- url: https://d-fly.pages.dev/papers/new-zealand-braided-rivers-weed-invasion.html
 - erro: nenhum
 
-### PASS california-vernal-pools-fairy-shrimp
-- titulo: California vernal pools: hardpan basins, fairy shrimp and urban fragmentation
+### PASS norfolk-broads-fen-peat-swallowtail
+- titulo: Norfolk Broads fen peat: reed cutting, swallowtail butterflies and rising salinity
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/california-vernal-pools-fairy-shrimp.html
+- url: https://d-fly.pages.dev/papers/norfolk-broads-fen-peat-swallowtail.html
 - erro: nenhum
 
-### PASS carpathian-beech-lynx-corridors
-- titulo: Carpathian beech forests and lynx corridors: deadwood, deer and cross-border movement
+### PASS okavango-termite-island-tree-groves
+- titulo: Termite islands in the Okavango: elevated tree groves above seasonal floodplains
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/carpathian-beech-lynx-corridors.html
+- url: https://d-fly.pages.dev/papers/okavango-termite-island-tree-groves.html
 - erro: nenhum
 
-### PASS chesapeake-eelgrass-heat-dieback-recovery
-- titulo: Eelgrass meadows in Chesapeake Bay: summer heat, turbidity and seed-based recovery
+### PASS paramo-frailejon-water-regulation-andes
+- titulo: Paramo frailejones and water regulation: cushion rosettes above Andean cities
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chesapeake-eelgrass-heat-dieback-recovery.html
+- url: https://d-fly.pages.dev/papers/paramo-frailejon-water-regulation-andes.html
 - erro: nenhum
 
-### PASS colorado-delta-pulse-flow-cottonwood
-- titulo: Colorado River delta pulse flow: cottonwood germination after a managed flood
+### PASS poyang-lake-crane-wintering-water-levels
+- titulo: Poyang Lake wintering cranes: falling water levels, tubers and dam operations
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/colorado-delta-pulse-flow-cottonwood.html
+- url: https://d-fly.pages.dev/papers/poyang-lake-crane-wintering-water-levels.html
 - erro: nenhum
 
-### PASS coorong-ruppia-hypersaline-lagoon
-- titulo: Ruppia beds in the Coorong lagoon: hypersalinity, shorebirds and barrage flows
+### PASS renosterveld-fragmentation-wheatlands-cape
+- titulo: Renosterveld fragments in Cape wheatlands: shale soils, bulbs and pollinator networks
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/coorong-ruppia-hypersaline-lagoon.html
+- url: https://d-fly.pages.dev/papers/renosterveld-fragmentation-wheatlands-cape.html
 - erro: nenhum
 
-### PASS danube-delta-floating-reed-islands-plaur
-- titulo: Floating reed islands of the Danube Delta: plaur mats, fish shelter and shifting channels
+### PASS shark-bay-seagrass-heatwave-dieback
+- titulo: Shark Bay seagrass dieback after marine heatwave: dugongs, turtles and slow recovery
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/danube-delta-floating-reed-islands-plaur.html
+- url: https://d-fly.pages.dev/papers/shark-bay-seagrass-heatwave-dieback.html
 - erro: nenhum
 
-### PASS finnish-aapa-mires-string-flark
-- titulo: Aapa mires of Finland: string and flark patterns, snowmelt and breeding waders
+### PASS sonoran-buffelgrass-saguaro-fire
+- titulo: Buffelgrass invasion of Sonoran Desert: saguaro stands facing a new fire regime
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/finnish-aapa-mires-string-flark.html
+- url: https://d-fly.pages.dev/papers/sonoran-buffelgrass-saguaro-fire.html
 - erro: nenhum
 
-### PASS fynbos-invasive-pine-clearing-water-yield
-- titulo: Clearing invasive pines from fynbos catchments: streamflow recovery and protea fire ecology
+### PASS sudd-papyrus-floodplain-kob-migration
+- titulo: Sudd papyrus floodplains: white-eared kob migrations and seasonal inundation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/fynbos-invasive-pine-clearing-water-yield.html
+- url: https://d-fly.pages.dev/papers/sudd-papyrus-floodplain-kob-migration.html
 - erro: nenhum
 
-### PASS greenland-proglacial-willow-scrub-expansion
-- titulo: Willow scrub expansion at Greenland ice margins: proglacial lakes and warming summers
+### PASS suriname-mangrove-mudbanks-chenier
+- titulo: Suriname mangrove mudbanks: migrating chenier ridges and coastal erosion cycles
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/greenland-proglacial-willow-scrub-expansion.html
+- url: https://d-fly.pages.dev/papers/suriname-mangrove-mudbanks-chenier.html
 - erro: nenhum
 
-### PASS hawaii-ohia-rapid-death-fungal-invasion
-- titulo: Rapid ohia death in Hawaii: fungal invasion, canopy loss and watershed forests
+### PASS swedish-palsa-mires-thaw-collapse
+- titulo: Palsa mires of subarctic Sweden: ice-cored peat mounds collapsing under warming
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hawaii-ohia-rapid-death-fungal-invasion.html
+- url: https://d-fly.pages.dev/papers/swedish-palsa-mires-thaw-collapse.html
 - erro: nenhum
 
-### PASS hudson-bay-snow-goose-grubbing-marsh
-- titulo: Snow goose grubbing in Hudson Bay marshes: grazing lawns turning to bare mud
+### PASS tasmanian-giant-kelp-urchin-range-shift
+- titulo: Tasmanian giant kelp forests: warming currents and range-shifting sea urchins
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hudson-bay-snow-goose-grubbing-marsh.html
+- url: https://d-fly.pages.dev/papers/tasmanian-giant-kelp-urchin-range-shift.html
 - erro: nenhum
 
-### PASS hula-valley-peat-crane-feeding
-- titulo: Hula Valley peat soils: drained wetlands, crane feeding stations and soil subsidence
+### PASS tepui-summit-endemic-plants-fire
+- titulo: Tepui summit wetlands: endemic plants, blackwater streams and savanna fire edges
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hula-valley-peat-crane-feeding.html
+- url: https://d-fly.pages.dev/papers/tepui-summit-endemic-plants-fire.html
 - erro: nenhum
 
-### PASS ibera-wetlands-marsh-deer-reintroduction
-- titulo: Ibera wetlands marsh deer return: reintroduction, floating meadows and cattle landscapes
+### PASS vjosa-gravel-bar-free-flowing-river
+- titulo: Gravel bars of the Vjosa River: a free-flowing Balkan river under hydropower pressure
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ibera-wetlands-marsh-deer-reintroduction.html
+- url: https://d-fly.pages.dev/papers/vjosa-gravel-bar-free-flowing-river.html
 - erro: nenhum
 
-### PASS irish-raised-bogs-sphagnum-turf
-- titulo: Irish raised bogs after turf cutting: Sphagnum recovery, pools and carbon balance
+### PASS western-ghats-shola-grassland-wattle
+- titulo: Shola-grassland mosaics of the Western Ghats: frost hollows, wattle invasion and streams
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/irish-raised-bogs-sphagnum-turf.html
+- url: https://d-fly.pages.dev/papers/western-ghats-shola-grassland-wattle.html
 - erro: nenhum
 
-### PASS japan-satoyama-rice-terrace-ponds
-- titulo: Satoyama rice terrace ponds in Japan: medaka fish, dragonflies and farming mosaics
+### PASS wet-tropics-possum-climate-refugia
+- titulo: Upland rainforest possums of the Wet Tropics: cool refugia on shrinking mountaintops
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/japan-satoyama-rice-terrace-ponds.html
+- url: https://d-fly.pages.dev/papers/wet-tropics-possum-climate-refugia.html
 - erro: nenhum
 
-### PASS juan-fernandez-endemic-plants-goat-removal
-- titulo: Juan Fernandez endemic plants after goat removal: island forest recovery and erosion
+### PASS yellow-sea-tidal-flats-shorebird-staging
+- titulo: Yellow Sea tidal flats as shorebird staging grounds: mudflat loss and long migrations
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/juan-fernandez-endemic-plants-goat-removal.html
+- url: https://d-fly.pages.dev/papers/yellow-sea-tidal-flats-shorebird-staging.html
 - erro: nenhum
 
-### PASS kafue-flats-lechwe-floodplain-dams
-- titulo: Kafue Flats lechwe floodplains: dam releases, grazing lawns and termite mounds
+### PASS yucatan-cenotes-groundwater-blind-fish
+- titulo: Yucatan cenotes as groundwater windows: blind fish, bats and aquifer contamination
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/kafue-flats-lechwe-floodplain-dams.html
+- url: https://d-fly.pages.dev/papers/yucatan-cenotes-groundwater-blind-fish.html
 - erro: nenhum
 
-### PASS kaziranga-tall-grassland-flood-rhino
-- titulo: Kaziranga tall grasslands: Brahmaputra floods, rhino grazing and invasive climbers
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/kaziranga-tall-grassland-flood-rhino.html
+### PASS calibration-overconfidence-forecasting
+- titulo: Calibration and Overconfidence: What Good Forecasters Know about Their Ignorance
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/calibration-overconfidence-forecasting.html
 - erro: nenhum
 
-### PASS lena-delta-polygonal-tundra-thaw
-- titulo: Lena Delta polygonal tundra: ice wedges, thaw ponds and nesting geese
+### PASS cyathea-tree-fern-trunk-canopy-spores
+- titulo: Cyathea tree ferns, trunk growth and spore dispersal in montane forest
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lena-delta-polygonal-tundra-thaw.html
+- url: https://d-fly.pages.dev/papers/cyathea-tree-fern-trunk-canopy-spores.html
 - erro: nenhum
 
-### PASS makgadikgadi-flamingo-pan-zebra-migration
-- titulo: Makgadikgadi salt pans: flamingo breeding, ephemeral algae and zebra migrations
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/makgadikgadi-flamingo-pan-zebra-migration.html
+### PASS testimonial-reductionism-anti-reductionism
+- titulo: Testimony between Hume and Reid: Reductionism, Anti-Reductionism, and Trust
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/testimonial-reductionism-anti-reductionism.html
 - erro: nenhum
 
-### PASS mana-pools-winterthorn-elephant-pods
-- titulo: Mana Pools winterthorn woodlands: elephant pod feeding and Zambezi floodplain soils
+### PASS greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism
+- titulo: Greater honeyguide: guiding mutualism, beeswax diet and brood parasitism
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mana-pools-winterthorn-elephant-pods.html
+- url: https://d-fly.pages.dev/papers/greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism.html
 - erro: nenhum
 
-### PASS mauritius-ebony-forest-weed-restoration
-- titulo: Mauritian ebony forest restoration: invasive weeds, endemic birds and canopy gaps
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mauritius-ebony-forest-weed-restoration.html
+### PASS foundationalism-coherentism-regress
+- titulo: The Regress of Reasons: Foundationalism, Coherentism, and Infinitism Reconsidered
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/foundationalism-coherentism-regress.html
 - erro: nenhum
 
-### PASS mississippi-birdfoot-crevasse-land-building
-- titulo: Birdfoot Delta crevasses: sediment splays building marsh in a sinking delta
+### PASS golden-snub-nosed-monkey-cold-forests-lichen-family-bands
+- titulo: Golden snub-nosed monkey cold tolerance, lichen feeding and family bands
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mississippi-birdfoot-crevasse-land-building.html
+- url: https://d-fly.pages.dev/papers/golden-snub-nosed-monkey-cold-forests-lichen-family-bands.html
 - erro: nenhum
 
-### PASS mongolia-steppe-gazelle-dzud-mortality
-- titulo: Mongolian gazelle steppe migrations: dzud winters, fences and grassland connectivity
+### PASS lilac-breasted-roller-colour-flash-rolling-display-savanna-perches
+- titulo: Lilac-breasted roller colour flashes, rolling display and savanna perch hunting
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mongolia-steppe-gazelle-dzud-mortality.html
+- url: https://d-fly.pages.dev/papers/lilac-breasted-roller-colour-flash-rolling-display-savanna-perches.html
 - erro: nenhum

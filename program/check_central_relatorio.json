@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 03:16:19 -03",
+  "gerado_em": "2026-12-23 03:37:57 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10086,
+    "catalogo_total": 10112,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6163
+    "restantes": 6164
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6163",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6164",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "bohai-spartina-invasion-mudflat",
-      "title": "Smooth cordgrass invasion of Bohai Bay mudflats: sediment trapping and native salt marsh loss",
+      "slug": "new-zealand-braided-rivers-weed-invasion",
+      "title": "Braided rivers of Canterbury: gravel bars, wrybills and invasive lupin thickets",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bohai-spartina-invasion-mudflat.html",
+      "url": "https://d-fly.pages.dev/papers/new-zealand-braided-rivers-weed-invasion.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "california-vernal-pools-fairy-shrimp",
-      "title": "California vernal pools: hardpan basins, fairy shrimp and urban fragmentation",
+      "slug": "norfolk-broads-fen-peat-swallowtail",
+      "title": "Norfolk Broads fen peat: reed cutting, swallowtail butterflies and rising salinity",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/california-vernal-pools-fairy-shrimp.html",
+      "url": "https://d-fly.pages.dev/papers/norfolk-broads-fen-peat-swallowtail.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "carpathian-beech-lynx-corridors",
-      "title": "Carpathian beech forests and lynx corridors: deadwood, deer and cross-border movement",
+      "slug": "okavango-termite-island-tree-groves",
+      "title": "Termite islands in the Okavango: elevated tree groves above seasonal floodplains",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/carpathian-beech-lynx-corridors.html",
+      "url": "https://d-fly.pages.dev/papers/okavango-termite-island-tree-groves.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "chesapeake-eelgrass-heat-dieback-recovery",
-      "title": "Eelgrass meadows in Chesapeake Bay: summer heat, turbidity and seed-based recovery",
+      "slug": "paramo-frailejon-water-regulation-andes",
+      "title": "Paramo frailejones and water regulation: cushion rosettes above Andean cities",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/chesapeake-eelgrass-heat-dieback-recovery.html",
+      "url": "https://d-fly.pages.dev/papers/paramo-frailejon-water-regulation-andes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "colorado-delta-pulse-flow-cottonwood",
-      "title": "Colorado River delta pulse flow: cottonwood germination after a managed flood",
+      "slug": "poyang-lake-crane-wintering-water-levels",
+      "title": "Poyang Lake wintering cranes: falling water levels, tubers and dam operations",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/colorado-delta-pulse-flow-cottonwood.html",
+      "url": "https://d-fly.pages.dev/papers/poyang-lake-crane-wintering-water-levels.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "coorong-ruppia-hypersaline-lagoon",
-      "title": "Ruppia beds in the Coorong lagoon: hypersalinity, shorebirds and barrage flows",
+      "slug": "renosterveld-fragmentation-wheatlands-cape",
+      "title": "Renosterveld fragments in Cape wheatlands: shale soils, bulbs and pollinator networks",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/coorong-ruppia-hypersaline-lagoon.html",
+      "url": "https://d-fly.pages.dev/papers/renosterveld-fragmentation-wheatlands-cape.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "danube-delta-floating-reed-islands-plaur",
-      "title": "Floating reed islands of the Danube Delta: plaur mats, fish shelter and shifting channels",
+      "slug": "shark-bay-seagrass-heatwave-dieback",
+      "title": "Shark Bay seagrass dieback after marine heatwave: dugongs, turtles and slow recovery",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/danube-delta-floating-reed-islands-plaur.html",
+      "url": "https://d-fly.pages.dev/papers/shark-bay-seagrass-heatwave-dieback.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "finnish-aapa-mires-string-flark",
-      "title": "Aapa mires of Finland: string and flark patterns, snowmelt and breeding waders",
+      "slug": "sonoran-buffelgrass-saguaro-fire",
+      "title": "Buffelgrass invasion of Sonoran Desert: saguaro stands facing a new fire regime",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/finnish-aapa-mires-string-flark.html",
+      "url": "https://d-fly.pages.dev/papers/sonoran-buffelgrass-saguaro-fire.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "fynbos-invasive-pine-clearing-water-yield",
-      "title": "Clearing invasive pines from fynbos catchments: streamflow recovery and protea fire ecology",
+      "slug": "sudd-papyrus-floodplain-kob-migration",
+      "title": "Sudd papyrus floodplains: white-eared kob migrations and seasonal inundation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/fynbos-invasive-pine-clearing-water-yield.html",
+      "url": "https://d-fly.pages.dev/papers/sudd-papyrus-floodplain-kob-migration.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "greenland-proglacial-willow-scrub-expansion",
-      "title": "Willow scrub expansion at Greenland ice margins: proglacial lakes and warming summers",
+      "slug": "suriname-mangrove-mudbanks-chenier",
+      "title": "Suriname mangrove mudbanks: migrating chenier ridges and coastal erosion cycles",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/greenland-proglacial-willow-scrub-expansion.html",
+      "url": "https://d-fly.pages.dev/papers/suriname-mangrove-mudbanks-chenier.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "hawaii-ohia-rapid-death-fungal-invasion",
-      "title": "Rapid ohia death in Hawaii: fungal invasion, canopy loss and watershed forests",
+      "slug": "swedish-palsa-mires-thaw-collapse",
+      "title": "Palsa mires of subarctic Sweden: ice-cored peat mounds collapsing under warming",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hawaii-ohia-rapid-death-fungal-invasion.html",
+      "url": "https://d-fly.pages.dev/papers/swedish-palsa-mires-thaw-collapse.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "hudson-bay-snow-goose-grubbing-marsh",
-      "title": "Snow goose grubbing in Hudson Bay marshes: grazing lawns turning to bare mud",
+      "slug": "tasmanian-giant-kelp-urchin-range-shift",
+      "title": "Tasmanian giant kelp forests: warming currents and range-shifting sea urchins",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hudson-bay-snow-goose-grubbing-marsh.html",
+      "url": "https://d-fly.pages.dev/papers/tasmanian-giant-kelp-urchin-range-shift.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "hula-valley-peat-crane-feeding",
-      "title": "Hula Valley peat soils: drained wetlands, crane feeding stations and soil subsidence",
+      "slug": "tepui-summit-endemic-plants-fire",
+      "title": "Tepui summit wetlands: endemic plants, blackwater streams and savanna fire edges",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hula-valley-peat-crane-feeding.html",
+      "url": "https://d-fly.pages.dev/papers/tepui-summit-endemic-plants-fire.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "ibera-wetlands-marsh-deer-reintroduction",
-      "title": "Ibera wetlands marsh deer return: reintroduction, floating meadows and cattle landscapes",
+      "slug": "vjosa-gravel-bar-free-flowing-river",
+      "title": "Gravel bars of the Vjosa River: a free-flowing Balkan river under hydropower pressure",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ibera-wetlands-marsh-deer-reintroduction.html",
+      "url": "https://d-fly.pages.dev/papers/vjosa-gravel-bar-free-flowing-river.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "irish-raised-bogs-sphagnum-turf",
-      "title": "Irish raised bogs after turf cutting: Sphagnum recovery, pools and carbon balance",
+      "slug": "western-ghats-shola-grassland-wattle",
+      "title": "Shola-grassland mosaics of the Western Ghats: frost hollows, wattle invasion and streams",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/irish-raised-bogs-sphagnum-turf.html",
+      "url": "https://d-fly.pages.dev/papers/western-ghats-shola-grassland-wattle.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "japan-satoyama-rice-terrace-ponds",
-      "title": "Satoyama rice terrace ponds in Japan: medaka fish, dragonflies and farming mosaics",
+      "slug": "wet-tropics-possum-climate-refugia",
+      "title": "Upland rainforest possums of the Wet Tropics: cool refugia on shrinking mountaintops",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/japan-satoyama-rice-terrace-ponds.html",
+      "url": "https://d-fly.pages.dev/papers/wet-tropics-possum-climate-refugia.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "juan-fernandez-endemic-plants-goat-removal",
-      "title": "Juan Fernandez endemic plants after goat removal: island forest recovery and erosion",
+      "slug": "yellow-sea-tidal-flats-shorebird-staging",
+      "title": "Yellow Sea tidal flats as shorebird staging grounds: mudflat loss and long migrations",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/juan-fernandez-endemic-plants-goat-removal.html",
+      "url": "https://d-fly.pages.dev/papers/yellow-sea-tidal-flats-shorebird-staging.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "kafue-flats-lechwe-floodplain-dams",
-      "title": "Kafue Flats lechwe floodplains: dam releases, grazing lawns and termite mounds",
+      "slug": "yucatan-cenotes-groundwater-blind-fish",
+      "title": "Yucatan cenotes as groundwater windows: blind fish, bats and aquifer contamination",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/kafue-flats-lechwe-floodplain-dams.html",
+      "url": "https://d-fly.pages.dev/papers/yucatan-cenotes-groundwater-blind-fish.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "kaziranga-tall-grassland-flood-rhino",
-      "title": "Kaziranga tall grasslands: Brahmaputra floods, rhino grazing and invasive climbers",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/kaziranga-tall-grassland-flood-rhino.html",
+      "slug": "calibration-overconfidence-forecasting",
+      "title": "Calibration and Overconfidence: What Good Forecasters Know about Their Ignorance",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/calibration-overconfidence-forecasting.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "lena-delta-polygonal-tundra-thaw",
-      "title": "Lena Delta polygonal tundra: ice wedges, thaw ponds and nesting geese",
+      "slug": "cyathea-tree-fern-trunk-canopy-spores",
+      "title": "Cyathea tree ferns, trunk growth and spore dispersal in montane forest",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lena-delta-polygonal-tundra-thaw.html",
+      "url": "https://d-fly.pages.dev/papers/cyathea-tree-fern-trunk-canopy-spores.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "makgadikgadi-flamingo-pan-zebra-migration",
-      "title": "Makgadikgadi salt pans: flamingo breeding, ephemeral algae and zebra migrations",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/makgadikgadi-flamingo-pan-zebra-migration.html",
+      "slug": "testimonial-reductionism-anti-reductionism",
+      "title": "Testimony between Hume and Reid: Reductionism, Anti-Reductionism, and Trust",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/testimonial-reductionism-anti-reductionism.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "mana-pools-winterthorn-elephant-pods",
-      "title": "Mana Pools winterthorn woodlands: elephant pod feeding and Zambezi floodplain soils",
+      "slug": "greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism",
+      "title": "Greater honeyguide: guiding mutualism, beeswax diet and brood parasitism",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mana-pools-winterthorn-elephant-pods.html",
+      "url": "https://d-fly.pages.dev/papers/greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "mauritius-ebony-forest-weed-restoration",
-      "title": "Mauritian ebony forest restoration: invasive weeds, endemic birds and canopy gaps",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mauritius-ebony-forest-weed-restoration.html",
+      "slug": "foundationalism-coherentism-regress",
+      "title": "The Regress of Reasons: Foundationalism, Coherentism, and Infinitism Reconsidered",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/foundationalism-coherentism-regress.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "mississippi-birdfoot-crevasse-land-building",
-      "title": "Birdfoot Delta crevasses: sediment splays building marsh in a sinking delta",
+      "slug": "golden-snub-nosed-monkey-cold-forests-lichen-family-bands",
+      "title": "Golden snub-nosed monkey cold tolerance, lichen feeding and family bands",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mississippi-birdfoot-crevasse-land-building.html",
+      "url": "https://d-fly.pages.dev/papers/golden-snub-nosed-monkey-cold-forests-lichen-family-bands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "mongolia-steppe-gazelle-dzud-mortality",
-      "title": "Mongolian gazelle steppe migrations: dzud winters, fences and grassland connectivity",
+      "slug": "lilac-breasted-roller-colour-flash-rolling-display-savanna-perches",
+      "title": "Lilac-breasted roller colour flashes, rolling display and savanna perch hunting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mongolia-steppe-gazelle-dzud-mortality.html",
+      "url": "https://d-fly.pages.dev/papers/lilac-breasted-roller-colour-flash-rolling-display-savanna-perches.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
