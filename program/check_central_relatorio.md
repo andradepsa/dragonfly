@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:19:51 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:21:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 8201
+- catalogo_total: 8266
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:19:51 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4853
+- restantes: 4893
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4853
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4893
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation
-- titulo: Why hand sanitiser gel feels cool and works: ethanol, water, carbomer and protein denaturation
+### PASS coffee-brewing-hot-water-caffeine-chlorogenic-acids-extraction-yield
+- titulo: Hot water, ground coffee and time: caffeine, chlorogenic acids and extraction yield in the cup
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation.html
+- url: https://d-fly.pages.dev/papers/coffee-brewing-hot-water-caffeine-chlorogenic-acids-extraction-yield.html
 - erro: nenhum
 
-### PASS garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day
-- titulo: Why garlic breath lasts until tomorrow: allyl methyl sulfide from gut to blood to lungs
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day.html
+### PASS slingshot-band-stretch-hysteresis-and-pouch-release-speed
+- titulo: Slingshot band stretch hysteresis and pouch release speed
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/slingshot-band-stretch-hysteresis-and-pouch-release-speed.html
 - erro: nenhum
 
-### PASS low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days
-- titulo: Why low-dose aspirin outlasts its plasma life: irreversible COX-1 acetylation in anucleate platelets
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days.html
+### PASS snow-cannon-droplet-nucleation-and-wet-bulb-temperature-limit
+- titulo: Snow cannon droplet nucleation and wet bulb temperature limit
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/snow-cannon-droplet-nucleation-and-wet-bulb-temperature-limit.html
 - erro: nenhum
 
-### PASS chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief
-- titulo: Why chilli peppers burn: capsaicin, the TRPV1 heat channel, Scoville units and why milk beats water
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief.html
+### PASS soccer-knuckleball-seam-wake-wobble-on-a-swerving-shot
+- titulo: Soccer knuckleball seam wake wobble on a swerving shot
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/soccer-knuckleball-seam-wake-wobble-on-a-swerving-shot.html
 - erro: nenhum
 
-### PASS antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour
-- titulo: How antiperspirant aluminium salts form a gel plug in the sweat duct
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour.html
+### PASS solar-still-basin-evaporation-and-cover-slope-condensate-drainage
+- titulo: Solar still basin evaporation and cover slope condensate drainage
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/solar-still-basin-evaporation-and-cover-slope-condensate-drainage.html
 - erro: nenhum
 
-### PASS mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification
-- titulo: Why hot mozzarella stretches into strands: casein fibres, calcium and the pasta filata network
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification.html
+### PASS squash-ball-warm-up-bounce-and-rubber-temperature-on-court
+- titulo: Squash ball warm up bounce and rubber temperature on court
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/squash-ball-warm-up-bounce-and-rubber-temperature-on-court.html
 - erro: nenhum
 
-### PASS old-books-vanilla-smell-lignin-degradation-vanillin-volatiles
-- titulo: Why Old Books Smell Sweet Like Vanilla: Lignin Degradation to Vanillin, Cellulose Hydrolysis and Volatile Organic Compounds
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/old-books-vanilla-smell-lignin-degradation-vanillin-volatiles.html
+### PASS surfboard-keel-cant-and-toe-angle-grip-on-a-wave-face
+- titulo: Surfboard keel cant and toe angle grip on a wave face
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/surfboard-keel-cant-and-toe-angle-grip-on-a-wave-face.html
 - erro: nenhum
 
-### PASS iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen
-- titulo: Why Iron Rusts Faster in Salt Water: Electrochemical Corrosion, Oxygen and Chloride
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen.html
+### PASS tennis-topspin-bounce-kick-and-magnus-force-at-the-baseline
+- titulo: Tennis topspin bounce kick and Magnus force at the baseline
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/tennis-topspin-bounce-kick-and-magnus-force-at-the-baseline.html
 - erro: nenhum
 
-### PASS fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph
-- titulo: Why fluoride toothpaste protects enamel: remineralisation, fluorapatite and the critical pH
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph.html
+### PASS theremin-hand-capacitance-and-pitch-antenna-tuning-on-stage
+- titulo: Theremin hand capacitance and pitch antenna tuning on stage
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/theremin-hand-capacitance-and-pitch-antenna-tuning-on-stage.html
 - erro: nenhum
 
-### PASS milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat
-- titulo: Why Milk Curdles in Hot Coffee or Lemon Tea: Casein Micelles, the Isoelectric Point, Acid and Heat
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat.html
+### PASS volleyball-jump-serve-seam-orientation-and-late-drift
+- titulo: Volleyball jump serve seam orientation and late drift
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/volleyball-jump-serve-seam-orientation-and-late-drift.html
 - erro: nenhum
 
-### PASS gelatin-dessert-setting-melting-collagen-triple-helix-gel
-- titulo: Why a Gelatin Dessert Sets in the Fridge and Melts Again: Collagen Triple Helices in a Thermoreversible Gel
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/gelatin-dessert-setting-melting-collagen-triple-helix-gel.html
+### PASS water-rocket-nozzle-thrust-and-air-water-charge-ratio
+- titulo: Water rocket nozzle thrust and air water charge ratio
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/water-rocket-nozzle-thrust-and-air-water-charge-ratio.html
 - erro: nenhum
 
-### PASS cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation
-- titulo: Why cooked shrimp turn pink: astaxanthin unmasked when carotenoproteins denature
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation.html
+### PASS wing-foil-hydrofoil-stall-and-ventilation-near-the-surface
+- titulo: Wing foil hydrofoil stall and ventilation near the surface
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/wing-foil-hydrofoil-stall-and-ventilation-near-the-surface.html
 - erro: nenhum
 
-### PASS glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps
-- titulo: Glow-in-the-dark stars on a bedroom ceiling storing daylight and releasing it slowly at night
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps.html
+### PASS yagi-antenna-element-spacing-and-forward-gain-on-a-rooftop
+- titulo: Yagi antenna element spacing and forward gain on a rooftop
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/yagi-antenna-element-spacing-and-forward-gain-on-a-rooftop.html
 - erro: nenhum
 
-### PASS honey-crystallising-in-the-jar-glucose-supersaturation-nucleation
-- titulo: Why Honey Crystallises in the Jar: Glucose Supersaturation, Nucleation, Sugar Ratios, Temperature and Controlled Setting
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/honey-crystallising-in-the-jar-glucose-supersaturation-nucleation.html
+### PASS andean-cotton-nets-for-sea-catch-and-shell-bead-workshop-debris
+- titulo: Andean cotton nets for sea catch and shell bead workshop debris
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/andean-cotton-nets-for-sea-catch-and-shell-bead-workshop-debris.html
 - erro: nenhum
 
-### PASS double-acting-baking-powder-second-rise-heat-activated-acid
-- titulo: Double-Acting Baking Powder and the Second Rise in the Oven: Fast Acid, Heat-Activated Acid, Carbon Dioxide and pH Balance
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/double-acting-baking-powder-second-rise-heat-activated-acid.html
+### PASS aztec-feather-mosaic-shields-and-quetzal-plume-tribute-bundles
+- titulo: Aztec feather mosaic shields and quetzal plume tribute bundles
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/aztec-feather-mosaic-shields-and-quetzal-plume-tribute-bundles.html
 - erro: nenhum
 
-### PASS cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance
-- titulo: Cast-Iron Skillet Seasoning as Oxidative Polymerisation: Unsaturated Fatty Acids, Thin Films, Temperature and Maintenance
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance.html
+### PASS byzantine-grain-convoys-and-constantinople-bread-ration-lists
+- titulo: Byzantine grain convoys and Constantinople bread ration lists
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/byzantine-grain-convoys-and-constantinople-bread-ration-lists.html
 - erro: nenhum
 
-### PASS menthol-feels-cold-skin-trpm8-receptor-activation
-- titulo: Why Menthol Feels Cold Without Cooling the Skin: TRPM8 Receptor Activation, Ion Flux, and Concentration
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/menthol-feels-cold-skin-trpm8-receptor-activation.html
+### PASS cairo-geniza-merchant-letters-and-dowry-inventory-lists
+- titulo: Cairo Geniza merchant letters and dowry inventory lists
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/cairo-geniza-merchant-letters-and-dowry-inventory-lists.html
 - erro: nenhum
 
-### PASS dry-ice-fog-hugging-floor-sublimation-carbon-dioxide-density
-- titulo: Why dry-ice fog hugs the floor: sublimation, carbon dioxide density, and ventilation safety
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/dry-ice-fog-hugging-floor-sublimation-carbon-dioxide-density.html
+### PASS chan-chan-adobe-citadel-wells-and-coastal-fog-gardens
+- titulo: Chan Chan adobe citadel wells and coastal fog gardens
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/chan-chan-adobe-citadel-wells-and-coastal-fog-gardens.html
 - erro: nenhum
 
-### PASS pickled-garlic-turning-blue-green-pyrrole-pigments-acid
-- titulo: Why pickled garlic turns blue-green: pyrrole pigments, acid, and alliinase chemistry
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/pickled-garlic-turning-blue-green-pyrrole-pigments-acid.html
+### PASS dunhuang-cave-mural-donors-and-silk-banner-gifts
+- titulo: Dunhuang cave mural donors and silk banner gifts
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/dunhuang-cave-mural-donors-and-silk-banner-gifts.html
 - erro: nenhum
 
-### PASS cutting-onions-eyes-water-lachrymatory-factor-synthase
-- titulo: Why cutting onions makes eyes water: alliinase, lachrymatory factor synthase, syn-propanethial S-oxide and TRPA1
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/cutting-onions-eyes-water-lachrymatory-factor-synthase.html
+### PASS dutch-spice-auctions-and-nutmeg-warehouse-guard-rosters
+- titulo: Dutch spice auctions and nutmeg warehouse guard rosters
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/dutch-spice-auctions-and-nutmeg-warehouse-guard-rosters.html
 - erro: nenhum
 
-### PASS glow-stick-brightness-hot-water-chemiluminescence-kinetics
-- titulo: Why a glow stick shines brighter and dies sooner in hot water: peroxyoxalate chemiluminescence, fluorescent dyes and Arrhenius kinetics
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/glow-stick-brightness-hot-water-chemiluminescence-kinetics.html
+### PASS edo-sankin-kotai-processions-and-post-station-horse-relays
+- titulo: Edo sankin kotai processions and post station horse relays
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/edo-sankin-kotai-processions-and-post-station-horse-relays.html
 - erro: nenhum
 
-### PASS bananas-ripening-faster-paper-bag-ethylene-climacteric
-- titulo: Why bananas ripen faster in a paper bag: ethylene accumulation, climacteric respiration and enzyme-driven softening
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/bananas-ripening-faster-paper-bag-ethylene-climacteric.html
+### PASS hanseatic-herring-barrels-stacked-in-bergen-wharf-warehouses
+- titulo: Hanseatic herring barrels stacked in Bergen wharf warehouses
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/hanseatic-herring-barrels-stacked-in-bergen-wharf-warehouses.html
 - erro: nenhum
 
-### PASS cloudy-centre-home-ice-cubes-dissolved-gas-solute-rejection
-- titulo: Why home ice cubes turn cloudy in the centre: dissolved gases, mineral solutes and directional freezing
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/cloudy-centre-home-ice-cubes-dissolved-gas-solute-rejection.html
+### PASS heian-court-poetry-contests-and-incense-guessing-games
+- titulo: Heian court poetry contests and incense guessing games
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/heian-court-poetry-contests-and-incense-guessing-games.html
 - erro: nenhum
 
-### PASS iodine-drops-turning-starchy-foods-blue-black-amylose-complex
-- titulo: Why iodine drops turn starchy foods blue-black: the amylose helix complex
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/iodine-drops-turning-starchy-foods-blue-black-amylose-complex.html
+### PASS icelandic-saga-manuscripts-and-vellum-calfskin-preparation
+- titulo: Icelandic saga manuscripts and vellum calfskin preparation
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/icelandic-saga-manuscripts-and-vellum-calfskin-preparation.html
 - erro: nenhum
 
-### PASS green-beans-olive-chlorophyll-pheophytin-magnesium-acid
-- titulo: Why cooked green beans turn olive: chlorophyll, pheophytin and acid
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/green-beans-olive-chlorophyll-pheophytin-magnesium-acid.html
+### PASS inca-quipu-knot-cords-and-storehouse-potato-counts
+- titulo: Inca quipu knot cords and storehouse potato counts
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/inca-quipu-knot-cords-and-storehouse-potato-counts.html
 - erro: nenhum
