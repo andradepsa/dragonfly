@@ -7,8 +7,6 @@ name: Sync central site with discipline papers
 # showcase from the live discipline articles.json files and commit only
 # if something changed. Central repo only; no keys, automatic token only.
 on:
-  schedule:
-    - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch:
 permissions:
   contents: write

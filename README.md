@@ -121,14 +121,14 @@ Levantamento feito lendo o código real dos repositórios. O que não deu para p
 3. **Publicação central** (`program/publish_batch.py`, rodando no contexto da disciplina): pré-teste, qualidade mínima 85/100 (`program/quality_check.py`), anti-repetição, código `Dragonfly-<12>`, LaTeX → PDF, teste de publicação, verificador de identificador, índices/sitemap/feed/OAI/estatísticas. Lote máximo de 500 por rodada. Gera `latest-report.json` com quantos foram aprovados (`approved`).
 4. **Criação de página**: a página do artigo (HTML + PDF + LaTeX) é gerada na publicação, na pasta da disciplina; o central só registra e aponta para ela.
 5. **Aviso na saída (novo, 2026-12-22)**: no fim do `publish-articles.yml` central, o passo `Notify central indexer (article published)` lê `latest-report.json`; se `approved > 0`, chama o indexador central (`sync-central.yml`) usando o segredo `CENTRAL_SYNC_TOKEN`; se `approved = 0`, registra que não chamou. Se a chamada falhar, o erro aparece no log, mas o paper publicado não cai e a fila não trava. Há também um passo irmão que avisa o Resolver (`Sync data`); **não confirmado** se ele funciona, porque a chave `CENTRAL_SYNC_TOKEN` só tem acesso ao repositório central.
-6. **Indexador central** (`program/sync_central.py`, workflow `.github/workflows/sync-central.yml`): lê a listagem `articles.json` das 14 disciplinas, compara com o índice central e registra **só o que ainda não está indexado** (sem histórico, sem reindexar tudo). Tem log detalhado etapa por etapa e resumo final `INDEXOU X / NOVOS Y / total A->B`; rodada com paper novo e zero indexado sai vermelha. Acorda pelo aviso da publicação, manual, ou pelo agendamento de 10 em 10 minutos (minutos 3,13,23,33,43,53) — **o GitHub descarta/atrasa quase todas as chamadas agendadas** (provado em 2026-12-22: o programa indexa bem quando roda; o problema era não ser chamado). Atualiza `articles-index.json`, `data/<slug>.json`, placar e códigos; commita só se mudou.
+6. **Indexador central** (`program/sync_central.py`, workflow `.github/workflows/sync-central.yml`): lê a listagem `articles.json` das 14 disciplinas, compara com o índice central e registra **só o que ainda não está indexado** (sem histórico, sem reindexar tudo). Tem log detalhado etapa por etapa e resumo final `INDEXOU X / NOVOS Y / total A->B`; rodada com paper novo e zero indexado sai vermelha. Acorda só pelo aviso da publicação (Notify central), sem agendamento GitHub. Atualiza `articles-index.json`, `data/<slug>.json`, placar e códigos; commita só se mudou.
 7. **Placar**: `scoreboard.html` + dados gerados pelo indexador; conta o dia da indexação, não o dia do paper.
 
 ### Programinhas do central (`program/`)
 
 | Programa | O que faz | Como acorda |
 |---|---|---|
-| `sync_central.py` | indexador enxuto (só o novo) | aviso da publicação, manual, cron 10/10 min (descartado pelo GitHub) |
+| `sync_central.py` | indexador enxuto (só o novo) | aviso da publicação (Notify central); sem agendamento GitHub |
 | `publish_batch.py` | publica o lote da disciplina | chamado pelo workflow de publicação |
 | `pre_test_article.py` / `quality_check.py` | pré-teste e nota de qualidade (mín. 85) | dentro da publicação / manual |
 | `verify_code.py` | verificador de identificador: prova que o código `Dragonfly-<12>` resolve para a página certa | dentro da publicação / manual |
@@ -176,7 +176,7 @@ Sem chaves SSH/GPG na conta. Aplicativos autorizados (Cloudflare Workers/Pages, 
 
 | Programa | Devia chamar | Situação |
 |---|---|---|
-| `sync-central.yml` (indexador) | 10 em 10 min | GitHub descartando; resolvido pelo aviso na saída da publicação (prova ponta a ponta pendente da fila de runners) |
+| `sync-central.yml` (indexador) | sem agendamento | chamado pelo Notify central quando arquivo cai e publica; sem disparo manual nesta mudança |
 | `central-codes.yml` (sentinela de códigos) | 5 em 5 min | descartando igual |
 | `check-central.yml` (sentinela) | 15 em 15 min + diária | poucas rodadas; última agendada falhou |
 | `sync-data.yml` (Resolver) | 5 em 5 min | poucas rodadas desde 2026-12-21 |
@@ -248,7 +248,7 @@ Caminho fácil para os demais, quando autorizado: o mesmo aviso na saída de out
 
 ```mermaid
 flowchart TD
-    A["sync-central.yml<br/>cron 17,47 * * * * ou workflow_dispatch"] --> B["Checkout + setup Python"]
+    A["sync-central.yml<br/>Notify central (workflow_dispatch, sem cron)"] --> B["Checkout + setup Python"]
     B --> C["Sync central papers<br/>program/sync_central.py"]
     C --> D["Commit central sync se houver mudança"]
     D --> E{"Tudo success?"}
@@ -320,3 +320,24 @@ Foram conferidas as páginas Actions → Caches do central e das 14 disciplinas.
 - Após apagar, a tela de caches de `dragonfly-philosophy` mostrou 0 caches e a de `dragonfly-literature` mostrou só a cópia de 250 MB; a mensagem de confirmação do GitHub registrou as duas exclusões.
 - O workflow central foi relido na íntegra após o commit `1fb951f`: restaurar → instalar só sem marcador → criar `.pronto`/`.pronto-tectonic` só com o compilador pronto → guardar só com marcador e sem `cache-hit` exato.
 - Teste local: nesta sessão pelo navegador não há terminal local; a validação foi estática (leitura completa do YAML e das condições) somada à conferência visual dos caches. Na próxima publicação de uma disciplina sem cópia (ex.: philosophy), o esperado é nascer uma cópia de ~250 MB — ou nenhuma, se a instalação falhar antes do marcador; nunca uma de ~195 bytes.
+
+
+## Gatilho simples: pasta chama o indexador (2026-12-22 21:31 -03)
+
+Ordem do Paulo: gatilhinho simples — arquivo cai na pasta, chama o indexador. **Sem união** (publicação e indexador seguem workflows separados, sem fundir) e **sem agendamento GitHub** no indexador (cron removido de `sync-central.yml`).
+
+```mermaid
+flowchart LR
+  A["Arquivo cai: article-inbox/*.json<br/>na disciplina (push)"] --> B["publish-articles.yml da disciplina<br/>chamador fino, paths: article-inbox/*.json"]
+  B --> C["publish-articles.yml central<br/>(reutilizável, secrets: inherit)"]
+  C --> D{"Notify central indexer<br/>approved > 0?"}
+  D -- sim --> E["dispatch sync-central.yml<br/>(indexador central, sem cron)"]
+  D -- não --> F["Registra NAO CHAMOU<br/>e não chama"]
+  E --> G["Indexa só o novo e<br/>commita se mudou"]
+```
+
+- Aviso existente conferido: o passo `Notify central indexer (article published)` já existia no fim do `publish-articles.yml` central e já chamava `sync-central.yml` quando `approved > 0`, usando `CENTRAL_SYNC_TOKEN`. As 14 disciplinas já chamavam com `secrets: inherit` (conferido no chamador).
+- Correção mínima: `pattern/discipline-caller.yml` não tinha `secrets: inherit` — disciplina nova criada pelo padrão não receberia o token e o aviso não chamaria. Acrescentado só isso ao padrão.
+- `sync-central.yml`: removido o `schedule/cron`; resta `workflow_dispatch`, que é a porta usada pela chamada do Notify central (não é agendamento).
+- Teste local antes de subir: validação em Codespace (YAML dos workflows/padrão, ausência de `schedule` no indexador, presença do Notify e de `secrets: inherit`, `git diff --check`). **Nenhum disparo manual** foi feito para testar.
+- Organograma: esta seção é o organograma no README central+geral; a mesma caixa foi acrescentada ao `organograma.html`.
