@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 02:54:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 02:55:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9996
+- catalogo_total: 9997
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 02:54:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6173
+- restantes: 6149
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6173
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6149
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS generalized-quantifiers-natural-language
-- titulo: Generalized Quantifiers: Determiners as Relations between Sets
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/generalized-quantifiers-natural-language.html
+### PASS aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission
+- titulo: Why aurora curtains glow green and red near the poles: solar wind, magnetosphere and oxygen emission
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission.html
 - erro: nenhum
 
-### PASS discourse-coherence-rhetorical-structure
-- titulo: Discourse Coherence: Rhetorical Relations, Connectives, and the Glue of Text
+### PASS license-plate-readers-innocent-driver-retention
+- titulo: License Plate Readers: Retaining the Movements of Innocent Drivers
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/discourse-coherence-rhetorical-structure.html
+- url: https://d-fly.pages.dev/papers/license-plate-readers-innocent-driver-retention.html
 - erro: nenhum
 
-### PASS inquisitive-semantics-questions
-- titulo: Inquisitive Semantics: Questions, Alternatives, and the Dynamics of Inquiry
+### PASS loot-boxes-minors-randomized-rewards-design
+- titulo: Loot Boxes and Minors: Randomized Rewards Designed to Encourage Spending
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/inquisitive-semantics-questions.html
+- url: https://d-fly.pages.dev/papers/loot-boxes-minors-randomized-rewards-design.html
 - erro: nenhum
 
-### PASS hoatzin-leaf-fermentation-wing-clawed-chicks-and-flooded-forest
-- titulo: Hoatzin: leaf fermentation, wing-clawed chicks and flooded forest
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hoatzin-leaf-fermentation-wing-clawed-chicks-and-flooded-forest.html
+### PASS medical-debt-credit-reporting-illness-punishment
+- titulo: Medical Debt and Credit Reporting: Illness Converted into Financial Punishment
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/medical-debt-credit-reporting-illness-punishment.html
 - erro: nenhum
 
-### PASS agricultural-equipment-repair-software-locks
-- titulo: Tractor Software Locks: Farmers, Repair Rights and Manufacturer Control
+### PASS noncompete-clauses-low-wage-worker-mobility
+- titulo: Noncompete Clauses for Low-Wage Workers: Mobility Held Hostage by Contract
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/agricultural-equipment-repair-software-locks.html
+- url: https://d-fly.pages.dev/papers/noncompete-clauses-low-wage-worker-mobility.html
 - erro: nenhum
 
-### PASS biodiversity-credits-habitat-offsetting-limits
-- titulo: Biodiversity Credits: Offsetting Habitat Destruction That Cannot Be Replaced
+### PASS online-puppy-sales-breeder-traceability-welfare
+- titulo: Online Puppy Sales: Traceability Against Puppy Farming and Impulse Buying
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/biodiversity-credits-habitat-offsetting-limits.html
+- url: https://d-fly.pages.dev/papers/online-puppy-sales-breeder-traceability-welfare.html
 - erro: nenhum
 
-### PASS carbon-offset-credits-forest-additionality-integrity
-- titulo: Forest Carbon Offsets: Additionality, Permanence and the Integrity of Credits
+### PASS organ-procurement-opt-out-family-veto
+- titulo: Opt-Out Organ Procurement: Presumed Consent and the Family Veto
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/carbon-offset-credits-forest-additionality-integrity.html
+- url: https://d-fly.pages.dev/papers/organ-procurement-opt-out-family-veto.html
 - erro: nenhum
 
-### PASS cobalt-mining-electric-vehicle-supply-chains
-- titulo: Cobalt for Electric Vehicles: Clean Cars and Dirty Supply Chains
+### PASS paid-plasma-donation-poverty-bodily-commodification
+- titulo: Paid Plasma Donation: Poverty, Frequency Limits and Bodily Commodification
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/cobalt-mining-electric-vehicle-supply-chains.html
+- url: https://d-fly.pages.dev/papers/paid-plasma-donation-poverty-bodily-commodification.html
 - erro: nenhum
 
-### PASS consumer-dna-ancestry-relatives-privacy-consent
-- titulo: Consumer DNA Ancestry Tests: Relatives Who Never Consented to Be Found
+### PASS payday-lending-rate-caps-credit-access
+- titulo: Payday Lending Rate Caps: Protection from Debt Traps or Exclusion from Credit
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/consumer-dna-ancestry-relatives-privacy-consent.html
+- url: https://d-fly.pages.dev/papers/payday-lending-rate-caps-credit-access.html
 - erro: nenhum
 
-### PASS contraceptive-implant-promotion-welfare-coercion
-- titulo: Contraceptive Implant Promotion: Public Health Goals and Welfare Coercion
+### PASS polling-place-closures-waiting-time-equality
+- titulo: Polling Place Closures: Waiting Time as a Poll Tax in Hours
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/contraceptive-implant-promotion-welfare-coercion.html
+- url: https://d-fly.pages.dev/papers/polling-place-closures-waiting-time-equality.html
 - erro: nenhum
 
-### PASS cultivated-meat-labeling-farmer-livelihoods
-- titulo: Cultivated Meat Labels: Consumer Information or Protection for Livestock Farmers
+### PASS pregnancy-drug-testing-hospital-reporting-consent
+- titulo: Pregnancy Drug Testing in Hospitals: Consent, Reporting and Deterrence from Care
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/cultivated-meat-labeling-farmer-livelihoods.html
+- url: https://d-fly.pages.dev/papers/pregnancy-drug-testing-hospital-reporting-consent.html
 - erro: nenhum
 
-### PASS data-center-water-use-drought-communities
-- titulo: Data Centers in Dry Places: Cooling Water Against Community Needs
+### PASS pretrial-ankle-monitoring-fees-liberty
+- titulo: Pretrial Ankle Monitoring: Fees, Liberty and Surveillance Before Conviction
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/data-center-water-use-drought-communities.html
+- url: https://d-fly.pages.dev/papers/pretrial-ankle-monitoring-fees-liberty.html
 - erro: nenhum
 
-### PASS delivery-rider-deactivation-algorithmic-appeal
-- titulo: Delivery Rider Deactivation: Algorithmic Dismissal Without a Hearing
+### PASS price-gouging-disaster-necessities-fair-pricing
+- titulo: Price Gouging After Disasters: Fair Pricing for Water, Fuel and Shelter
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/delivery-rider-deactivation-algorithmic-appeal.html
+- url: https://d-fly.pages.dev/papers/price-gouging-disaster-necessities-fair-pricing.html
 - erro: nenhum
 
-### PASS egg-donor-compensation-ovarian-risk-disclosure
-- titulo: Egg Donor Compensation: Ovarian Risk, Recruitment and Informed Refusal
+### PASS psychedelic-therapy-touch-consent-suggestibility
+- titulo: Touch in Psychedelic Therapy: Consent Under Heightened Suggestibility
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/egg-donor-compensation-ovarian-risk-disclosure.html
+- url: https://d-fly.pages.dev/papers/psychedelic-therapy-touch-consent-suggestibility.html
 - erro: nenhum
 
-### PASS electroconvulsive-therapy-memory-consent-capacity
-- titulo: Electroconvulsive Therapy: Memory Loss, Capacity and Consent in Crisis
+### PASS public-toilets-municipal-provision-human-dignity
+- titulo: Public Toilets as Civic Infrastructure: Dignity, Homelessness and Municipal Duty
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/electroconvulsive-therapy-memory-consent-capacity.html
+- url: https://d-fly.pages.dev/papers/public-toilets-municipal-provision-human-dignity.html
 - erro: nenhum
 
-### PASS fast-fashion-living-wages-garment-workers
-- titulo: Fast Fashion Prices: Living Wages for the Garment Workers Who Sew Them
+### PASS right-to-disconnect-after-hours-messages
+- titulo: The Right to Disconnect: After-Hours Messages and the Colonised Evening
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/fast-fashion-living-wages-garment-workers.html
+- url: https://d-fly.pages.dev/papers/right-to-disconnect-after-hours-messages.html
 - erro: nenhum
 
-### PASS floodplain-home-buyouts-managed-retreat-fairness
-- titulo: Floodplain Buyouts: Managed Retreat Without Abandoning Poor Homeowners
+### PASS smart-doorbell-cameras-neighbor-surveillance-consent
+- titulo: Smart Doorbell Cameras: Neighbors Recorded Without Ever Consenting
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/floodplain-home-buyouts-managed-retreat-fairness.html
+- url: https://d-fly.pages.dev/papers/smart-doorbell-cameras-neighbor-surveillance-consent.html
 - erro: nenhum
 
-### PASS greyhound-racing-injury-retirement-welfare
-- titulo: Greyhound Racing: Injury Rates, Retirement and the End of a Sport
+### PASS smart-locks-landlord-entry-tenant-privacy
+- titulo: Smart Locks in Rental Housing: Landlord Access Logs and Tenant Privacy
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/greyhound-racing-injury-retirement-welfare.html
+- url: https://d-fly.pages.dev/papers/smart-locks-landlord-entry-tenant-privacy.html
 - erro: nenhum
 
-### PASS heat-protection-standards-outdoor-workers
-- titulo: Heat Protection for Outdoor Workers: Rest, Shade and the Right to Stop
+### PASS sperm-donor-anonymity-offspring-identity-claims
+- titulo: Sperm Donor Anonymity: Offspring Identity Claims Against Promised Secrecy
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/heat-protection-standards-outdoor-workers.html
+- url: https://d-fly.pages.dev/papers/sperm-donor-anonymity-offspring-identity-claims.html
 - erro: nenhum
 
-### PASS household-water-shutoffs-unpaid-bills-health
-- titulo: Household Water Shutoffs: Unpaid Bills Against Public Health and Dignity
+### PASS sterilization-supported-decision-intellectual-disability
+- titulo: Sterilization and Intellectual Disability: Supported Decisions or Substitute Control
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/household-water-shutoffs-unpaid-bills-health.html
+- url: https://d-fly.pages.dev/papers/sterilization-supported-decision-intellectual-disability.html
 - erro: nenhum
 
-### PASS influencer-advertising-children-sponsorship-disclosure
-- titulo: Influencer Advertising to Children: Sponsorship Hidden Inside Entertainment
+### PASS student-debt-cancellation-generational-fairness
+- titulo: Student Debt Cancellation: Generational Fairness and Broken Promises
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/influencer-advertising-children-sponsorship-disclosure.html
+- url: https://d-fly.pages.dev/papers/student-debt-cancellation-generational-fairness.html
 - erro: nenhum
 
-### PASS intersex-infant-surgery-deferral-bodily-integrity
-- titulo: Intersex Infant Surgery: Deferral, Bodily Integrity and Parental Authority
+### PASS subscription-cancellation-dark-patterns-consumer-autonomy
+- titulo: Subscription Cancellation Maze: Dark Patterns Against Consumer Autonomy
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/intersex-infant-surgery-deferral-bodily-integrity.html
+- url: https://d-fly.pages.dev/papers/subscription-cancellation-dark-patterns-consumer-autonomy.html
 - erro: nenhum
 
-### PASS ketamine-clinics-depression-commercial-oversight
-- titulo: Commercial Ketamine Clinics: Selling Relief for Depression Without Oversight
+### PASS tenant-screening-records-algorithmic-housing-access
+- titulo: Tenant Screening Scores: Old Records and Algorithmic Exclusion from Housing
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/ketamine-clinics-depression-commercial-oversight.html
+- url: https://d-fly.pages.dev/papers/tenant-screening-records-algorithmic-housing-access.html
 - erro: nenhum
 
-### PASS legacy-admissions-inherited-privilege-universities
-- titulo: Legacy Admissions: Inherited Privilege at Selective Universities
+### PASS trophy-hunting-conservation-revenue-communities
+- titulo: Trophy Hunting Revenue: Conservation Funding or Commodified Killing
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/legacy-admissions-inherited-privilege-universities.html
+- url: https://d-fly.pages.dev/papers/trophy-hunting-conservation-revenue-communities.html
 - erro: nenhum
 
-### PASS library-overdue-fines-equitable-access
-- titulo: Library Overdue Fines: Small Penalties That Exclude the Poorest Readers
+### PASS universal-free-school-meals-stigma-targeting
+- titulo: Universal Free School Meals: Stigma, Targeting and the Case for Everyone
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/library-overdue-fines-equitable-access.html
+- url: https://d-fly.pages.dev/papers/universal-free-school-meals-stigma-targeting.html
 - erro: nenhum
