@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 06:03:23 -03",
+  "gerado_em": "2026-12-23 06:26:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10847,
+    "catalogo_total": 10868,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,64 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6399
+    "restantes": 6395
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6399",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6395",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "argentine-horned-frog-horned-eyelids-ambush-lunge-and-pampas-pools",
-      "title": "Argentine horned frog: horned eyelids, ambush lunge and Pampas pools",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/argentine-horned-frog-horned-eyelids-ambush-lunge-and-pampas-pools.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fishing-cat-webbed-toes-surface-tapping-and-marsh-fish-hunting",
-      "title": "Fishing cat: Webbed toes, surface tapping and marsh fish hunting",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/fishing-cat-webbed-toes-surface-tapping-and-marsh-fish-hunting.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adaptive-quadrature-error-control-integrand-spikes",
-      "title": "Adaptive quadrature and error control where an integrand spikes",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/adaptive-quadrature-error-control-integrand-spikes.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reactor-antineutrino-spectral-distortion-and-sterile-oscillation-searches",
-      "title": "Reactor antineutrino spectral distortion and sterile oscillation searches",
+      "slug": "muon-anomalous-magnetic-moment-storage-ring-field-mapping-precision",
+      "title": "Muon anomalous magnetic moment storage ring field mapping precision",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/reactor-antineutrino-spectral-distortion-and-sterile-oscillation-searches.html",
+      "url": "https://d-fly.pages.dev/papers/muon-anomalous-magnetic-moment-storage-ring-field-mapping-precision.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "nlrp3-inflammasome-asc-speck-caspase-activation",
-      "title": "NLRP3 inflammasome assembly, ASC specks and caspase-1 activation",
+      "slug": "insulin-granule-docking-priming-munc18-syntaxin",
+      "title": "Insulin granule docking and priming by Munc18 and syntaxin in beta cells",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/nlrp3-inflammasome-asc-speck-caspase-activation.html",
+      "url": "https://d-fly.pages.dev/papers/insulin-granule-docking-priming-munc18-syntaxin.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "xanthoria-orange-lichen-nitrogen-bark",
-      "title": "Xanthoria orange lichens, nitrogen enrichment and bark colonisation",
+      "slug": "black-ghost-knifefish-electric-sensing-ribbon-swimming-and-nocturnal-foraging",
+      "title": "Black ghost knifefish: electric sensing, ribbon swimming and nocturnal foraging",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/xanthoria-orange-lichen-nitrogen-bark.html",
+      "url": "https://d-fly.pages.dev/papers/black-ghost-knifefish-electric-sensing-ribbon-swimming-and-nocturnal-foraging.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,40 +68,10 @@
       "erros": []
     },
     {
-      "slug": "panamanian-golden-frog-semaphore-waving-stream-toxins-and-chytrid-refuge",
-      "title": "Panamanian golden frog: semaphore waving, stream toxins and chytrid refuge",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/panamanian-golden-frog-semaphore-waving-stream-toxins-and-chytrid-refuge.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baikal-seal-freshwater-seal-life-ice-breathing-holes-and-deep-lake-fish",
-      "title": "Baikal seal: Freshwater seal life, ice breathing holes and deep-lake fish",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/baikal-seal-freshwater-seal-life-ice-breathing-holes-and-deep-lake-fish.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chebyshev-nodes-runge-oscillation-interval-endpoints",
-      "title": "Chebyshev nodes and Runge oscillation near interval endpoints",
+      "slug": "bond-duration-convexity-yield-shift-sensitivity",
+      "title": "Bond duration convexity and price sensitivity to yield shifts",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/chebyshev-nodes-runge-oscillation-interval-endpoints.html",
+      "url": "https://d-fly.pages.dev/papers/bond-duration-convexity-yield-shift-sensitivity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "timeless-tipin-claspin-fork-protection-replication-stress",
-      "title": "TIMELESS TIPIN CLASPIN fork protection complex and replication stress responses at stalled forks",
+      "slug": "gaba-a-receptor-chloride-inhibition-modulation",
+      "title": "GABA-A receptors, chloride inhibition and allosteric drug modulation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/timeless-tipin-claspin-fork-protection-replication-stress.html",
+      "url": "https://d-fly.pages.dev/papers/gaba-a-receptor-chloride-inhibition-modulation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "tlr4-lipopolysaccharide-sensing-macrophage-activation",
-      "title": "TLR4 sensing of lipopolysaccharide and macrophage activation programmes",
+      "slug": "xpc-nucleotide-excision-repair-ultraviolet-xeroderma-pigmentosum",
+      "title": "XPC nucleotide excision repair, ultraviolet lesion recognition and xeroderma pigmentosum photosensitivity",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tlr4-lipopolysaccharide-sensing-macrophage-activation.html",
+      "url": "https://d-fly.pages.dev/papers/xpc-nucleotide-excision-repair-ultraviolet-xeroderma-pigmentosum.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,85 +113,10 @@
       "erros": []
     },
     {
-      "slug": "macrocystis-giant-kelp-forests-upwelling",
-      "title": "Macrocystis giant kelp forests, upwelling nutrients and canopy growth",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/macrocystis-giant-kelp-forests-upwelling.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pebble-toad-ball-rolling-escape-tepui-summits-and-direct-development",
-      "title": "Pebble toad: ball-rolling escape, tepui summits and direct development",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pebble-toad-ball-rolling-escape-tepui-summits-and-direct-development.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "conjugate-gradient-sparse-grid-laplacian-systems",
-      "title": "Conjugate gradient iterations and sparse systems from a grid Laplacian",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/conjugate-gradient-sparse-grid-laplacian-systems.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lysozyme-peptidoglycan-hydrolysis-bacterial-defence",
-      "title": "Lysozyme, peptidoglycan hydrolysis and antibacterial defence at body surfaces",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lysozyme-peptidoglycan-hydrolysis-bacterial-defence.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polymerase-eta-translesion-synthesis-ultraviolet-dimer-bypass",
-      "title": "Polymerase eta translesion synthesis, ultraviolet dimer bypass and error free lesion tolerance",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/polymerase-eta-translesion-synthesis-ultraviolet-dimer-bypass.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gillespie-custodians-internet-moderation-platforms-discourse",
-      "title": "Gillespie on Custodians of the Internet: Moderation, Platforms and Public Discourse",
+      "slug": "morozov-solutionism-internet-centrism-technological-fixes",
+      "title": "Morozov against Solutionism: Internet-Centrism and the Folly of Technological Fixes",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/gillespie-custodians-internet-moderation-platforms-discourse.html",
+      "url": "https://d-fly.pages.dev/papers/morozov-solutionism-internet-centrism-technological-fixes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "sargassum-floating-seaweed-atlantic-rafts",
-      "title": "Sargassum floating seaweed rafts, Atlantic currents and pelagic habitat",
+      "slug": "synechococcus-picocyanobacteria-ocean-carbon",
+      "title": "Synechococcus picocyanobacteria, ocean abundance and carbon fixation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sargassum-floating-seaweed-atlantic-rafts.html",
+      "url": "https://d-fly.pages.dev/papers/synechococcus-picocyanobacteria-ocean-carbon.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "bowfin-air-gulping-rippling-dorsal-fin-and-nest-guarding",
-      "title": "Bowfin: air gulping, rippling dorsal fin and nest guarding",
+      "slug": "channel-catfish-taste-bud-skin-cavity-nests-and-river-food-webs",
+      "title": "Channel catfish: taste-bud skin, cavity nests and river food webs",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bowfin-air-gulping-rippling-dorsal-fin-and-nest-guarding.html",
+      "url": "https://d-fly.pages.dev/papers/channel-catfish-taste-bud-skin-cavity-nests-and-river-food-webs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "cancellation-binary-arithmetic-quadratic-root-digits",
-      "title": "Cancellation in binary arithmetic and lost digits in a quadratic root",
+      "slug": "black-scholes-hedging-delta-expiry-approaches",
+      "title": "Black Scholes hedging and delta exposure as expiry approaches",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/cancellation-binary-arithmetic-quadratic-root-digits.html",
+      "url": "https://d-fly.pages.dev/papers/black-scholes-hedging-delta-expiry-approaches.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +173,25 @@
       "erros": []
     },
     {
-      "slug": "dynein-arms-mucociliary-clearance-airway-defence",
-      "title": "Dynein arms, ciliary beating and mucociliary clearance in airways",
+      "slug": "phononic-crystal-defect-waveguides-and-bending-loss-at-bandgap-edges",
+      "title": "Phononic crystal defect waveguides and bending loss at bandgap edges",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/phononic-crystal-defect-waveguides-and-bending-loss-at-bandgap-edges.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nmda-receptor-magnesium-block-coincidence-detection",
+      "title": "NMDA receptors, magnesium block and coincidence detection at synapses",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dynein-arms-mucociliary-clearance-airway-defence.html",
+      "url": "https://d-fly.pages.dev/papers/nmda-receptor-magnesium-block-coincidence-detection.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "ku-heterodimer-dna-pkcs-ligase-iv-nonhomologous-end-joining",
-      "title": "Ku heterodimer DNA-PKcs ligase IV and nonhomologous end joining of broken chromosome ends",
+      "slug": "ogg1-base-excision-repair-8-oxoguanine-oxidative-damage",
+      "title": "OGG1 base excision repair of 8-oxoguanine and protection of genomes from oxidative damage",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ku-heterodimer-dna-pkcs-ligase-iv-nonhomologous-end-joining.html",
+      "url": "https://d-fly.pages.dev/papers/ogg1-base-excision-repair-8-oxoguanine-oxidative-damage.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +218,25 @@
       "erros": []
     },
     {
-      "slug": "porphyra-nori-seaweed-cultivation-intertidal",
-      "title": "Porphyra nori seaweed, intertidal life cycle and aquaculture nets",
+      "slug": "hayles-cognitive-nonconscious-technical-cognition-unthought",
+      "title": "Hayles on the Cognitive Nonconscious: Technical Cognition and the Unthought",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/hayles-cognitive-nonconscious-technical-cognition-unthought.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "alexandrium-saxitoxin-harmful-algal-blooms",
+      "title": "Alexandrium dinoflagellates, saxitoxin and harmful algal bloom risks",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/porphyra-nori-seaweed-cultivation-intertidal.html",
+      "url": "https://d-fly.pages.dev/papers/alexandrium-saxitoxin-harmful-algal-blooms.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "silver-arowana-surface-leaping-mouthbrooding-and-flooded-forest",
-      "title": "Silver arowana: surface leaping, mouthbrooding and flooded forest",
+      "slug": "convict-cichlid-barred-pattern-pair-defence-and-parental-care",
+      "title": "Convict cichlid: barred pattern, pair defence and parental care",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/silver-arowana-surface-leaping-mouthbrooding-and-flooded-forest.html",
+      "url": "https://d-fly.pages.dev/papers/convict-cichlid-barred-pattern-pair-defence-and-parental-care.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +263,130 @@
       "erros": []
     },
     {
-      "slug": "kalman-gain-state-estimation-noisy-position",
-      "title": "Kalman gain and state estimation from noisy position readings",
+      "slug": "economic-order-quantities-cycle-stock-steady-demand",
+      "title": "Economic order quantities and cycle stock under steady demand",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/kalman-gain-state-estimation-noisy-position.html",
+      "url": "https://d-fly.pages.dev/papers/economic-order-quantities-cycle-stock-steady-demand.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mlh1-msh2-mismatch-repair-microsatellite-stability-lynch",
+      "title": "MLH1 MSH2 mismatch repair, microsatellite stability and Lynch syndrome cancer predisposition mechanisms",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mlh1-msh2-mismatch-repair-microsatellite-stability-lynch.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "optogenetic-channelrhodopsin-neural-control-light",
+      "title": "Optogenetic channelrhodopsins and light control of neural activity",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/optogenetic-channelrhodopsin-neural-control-light.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phaeodactylum-diatom-silica-model-organism",
+      "title": "Phaeodactylum tricornutum diatom silica walls and model organism research",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/phaeodactylum-diatom-silica-model-organism.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "neon-tetra-iridescent-schooling-blackwater-streams-and-ornamental-harvest",
+      "title": "Neon tetra: iridescent schooling, blackwater streams and ornamental harvest",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/neon-tetra-iridescent-schooling-blackwater-streams-and-ornamental-harvest.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simplex-pivots-shadow-prices-blending-scarce-inputs",
+      "title": "Simplex pivots and shadow prices in a blending problem with scarce inputs",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/simplex-pivots-shadow-prices-blending-scarce-inputs.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "metasurface-beam-steering-efficiency-with-dielectric-phase-gradient-arrays",
+      "title": "Metasurface beam steering efficiency with dielectric phase gradient arrays",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/metasurface-beam-steering-efficiency-with-dielectric-phase-gradient-arrays.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mitochondrial-calcium-uniporter-matrix-uptake",
+      "title": "The mitochondrial calcium uniporter and matrix calcium uptake",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mitochondrial-calcium-uniporter-matrix-uptake.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tric-cct-chaperonin-chamber-folding-actin-tubulin-substrates",
+      "title": "TRiC CCT chaperonin chamber folding of actin tubulin and other obligate cytosolic substrates",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/tric-cct-chaperonin-chamber-folding-actin-tubulin-substrates.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
