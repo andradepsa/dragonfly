@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 02:01:37 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 02:22:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 02:01:37 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6197
+- restantes: 6172
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6197
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6172
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS india-vulture-decline-carcass-disease-regulation
-- titulo: Vulture decline, carcass persistence and disease regulation in India
+### PASS yasuni-oil-road-wildlife-hunting-ecuador
+- titulo: Oil roads and wildlife hunting in Yasuni: access, markets and forest game decline
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/india-vulture-decline-carcass-disease-regulation.html
+- url: https://d-fly.pages.dev/papers/yasuni-oil-road-wildlife-hunting-ecuador.html
 - erro: nenhum
 
-### PASS kilimanjaro-giant-groundsel-rosette-radiation
-- titulo: Giant groundsels of Kilimanjaro: afroalpine rosettes, frost nights and radiation
+### PASS patagonian-mara-bounding-escape-pair-bonds-and-communal-creches
+- titulo: Patagonian mara: bounding escape, pair bonds and communal crèches
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/kilimanjaro-giant-groundsel-rosette-radiation.html
+- url: https://d-fly.pages.dev/papers/patagonian-mara-bounding-escape-pair-bonds-and-communal-creches.html
 - erro: nenhum
 
-### PASS kwongan-sandplain-heath-fire-diversity
-- titulo: Kwongan sandplain heath of Western Australia: fire, phosphorus poverty and plant diversity
+### PASS red-rumped-agouti-scatter-hoarding-brazil-nut-dispersal-and-forest-trails
+- titulo: Red-rumped agouti: scatter-hoarding, Brazil nut dispersal and forest trails
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/kwongan-sandplain-heath-fire-diversity.html
+- url: https://d-fly.pages.dev/papers/red-rumped-agouti-scatter-hoarding-brazil-nut-dispersal-and-forest-trails.html
 - erro: nenhum
 
-### PASS lake-tanganyika-cichlid-sensory-drive-speciation
-- titulo: Sensory drive and cichlid speciation in Lake Tanganyika: light, colour and mate choice
+### PASS bushy-tailed-olingo-nocturnal-canopy-travel-fruit-diet-and-forest-fragmentation
+- titulo: Bushy-tailed olingo: nocturnal canopy travel, fruit diet and forest fragmentation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lake-tanganyika-cichlid-sensory-drive-speciation.html
+- url: https://d-fly.pages.dev/papers/bushy-tailed-olingo-nocturnal-canopy-travel-fruit-diet-and-forest-fragmentation.html
 - erro: nenhum
 
-### PASS lake-victoria-cichlid-eutrophication-colour-loss
-- titulo: Eutrophication and colour-based isolation in Lake Victoria haplochromine cichlids
+### PASS greater-grison-bounding-hunts-wetland-prey-and-rodent-regulation
+- titulo: Greater grison: bounding hunts, wetland prey and rodent regulation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lake-victoria-cichlid-eutrophication-colour-loss.html
+- url: https://d-fly.pages.dev/papers/greater-grison-bounding-hunts-wetland-prey-and-rodent-regulation.html
 - erro: nenhum
 
-### PASS loess-plateau-terrace-revegetation-china
-- titulo: Loess Plateau revegetation in China: terraces, check dams and sediment decline
+### PASS european-mink-riverbank-dens-american-mink-competition-and-clean-water-indication
+- titulo: European mink: riverbank dens, American mink competition and clean-water indication
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/loess-plateau-terrace-revegetation-china.html
+- url: https://d-fly.pages.dev/papers/european-mink-riverbank-dens-american-mink-competition-and-clean-water-indication.html
 - erro: nenhum
 
-### PASS maasai-mara-conservancy-lease-payments
-- titulo: Conservancy lease payments around the Maasai Mara: lions, livestock and land subdivision
+### PASS pygmy-shrew-extreme-metabolism-invertebrate-hunting-and-hedgerow-refuges
+- titulo: Pygmy shrew: extreme metabolism, invertebrate hunting and hedgerow refuges
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/maasai-mara-conservancy-lease-payments.html
+- url: https://d-fly.pages.dev/papers/pygmy-shrew-extreme-metabolism-invertebrate-hunting-and-hedgerow-refuges.html
 - erro: nenhum
 
-### PASS monarch-butterfly-oyamel-forest-mexico
-- titulo: Monarch butterfly overwintering colonies and oyamel fir forest microclimate
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/monarch-butterfly-oyamel-forest-mexico.html
+### PASS auge-non-places-supermodernity-anonymity
+- titulo: Augé on Non-Places, Supermodernity and Anonymity
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/auge-non-places-supermodernity-anonymity.html
 - erro: nenhum
 
-### PASS montado-cork-oak-decline-portugal
-- titulo: Montado cork oak decline in Portugal: drought, root disease and grazing balance
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/montado-cork-oak-decline-portugal.html
+### PASS azuma-database-animals-otaku-postmodernity
+- titulo: Azuma on Database Animals, Otaku Culture and Postmodernity
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/azuma-database-animals-otaku-postmodernity.html
 - erro: nenhum
 
-### PASS namib-fairy-circles-grass-pattern-formation
-- titulo: Fairy circles of the Namib: patterned grass rings, termites and water competition
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/namib-fairy-circles-grass-pattern-formation.html
+### PASS berleant-aesthetic-engagement-environment-continuity
+- titulo: Berleant on Aesthetic Engagement, Environment and Continuity
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/berleant-aesthetic-engagement-environment-continuity.html
 - erro: nenhum
 
-### PASS namibia-communal-conservancy-wildlife-economy
-- titulo: Communal conservancies in Namibia: wildlife quotas, tourism and desert elephants
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/namibia-communal-conservancy-wildlife-economy.html
+### PASS borgmann-focal-practices-device-paradigm
+- titulo: Borgmann on Focal Practices and the Device Paradigm
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/borgmann-focal-practices-device-paradigm.html
 - erro: nenhum
 
-### PASS new-caledonia-maquis-ultramafic-shrubland
-- titulo: Maquis shrubland on New Caledonian ultramafic soils: nickel, fire and endemism
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/new-caledonia-maquis-ultramafic-shrubland.html
+### PASS bratton-stack-planetary-computation-governance
+- titulo: Bratton on the Stack: Planetary Computation and Governance
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/bratton-stack-planetary-computation-governance.html
 - erro: nenhum
 
-### PASS niger-farmer-managed-natural-regeneration
-- titulo: Farmer-managed natural regeneration in Niger: parkland trees and millet yields
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/niger-farmer-managed-natural-regeneration.html
+### PASS casey-place-memory-getting-back-into-place
+- titulo: Casey on Place, Memory and Getting Back into Place
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/casey-place-memory-getting-back-into-place.html
 - erro: nenhum
 
-### PASS prespa-lake-pelican-reedbed-management
-- titulo: Prespa Lake pelican colonies: reedbed cutting, water levels and fish stocks
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/prespa-lake-pelican-reedbed-management.html
+### PASS cavell-film-ordinary-acknowledgment-skepticism
+- titulo: Cavell on Film, the Ordinary and Acknowledgment against Skepticism
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/cavell-film-ordinary-acknowledgment-skepticism.html
 - erro: nenhum
 
-### PASS raja-ampat-shark-sanctuary-reef-fisheries
-- titulo: Shark sanctuary and reef fisheries governance in Raja Ampat, Indonesia
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/raja-ampat-shark-sanctuary-reef-fisheries.html
+### PASS feenberg-technosystem-democratic-rationalization
+- titulo: Feenberg on the Technosystem and Democratic Rationalization
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/feenberg-technosystem-democratic-rationalization.html
 - erro: nenhum
 
-### PASS rhagoletis-apple-maggot-host-shift
-- titulo: Host shifting in Rhagoletis fruit flies: hawthorn, apple and sympatric divergence
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rhagoletis-apple-maggot-host-shift.html
+### PASS fink-play-symbol-world-oasis-happiness
+- titulo: Eugen Fink on Play as Symbol of the World and Oasis of Happiness
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/fink-play-symbol-world-oasis-happiness.html
 - erro: nenhum
 
-### PASS rocky-mountain-pollination-network-phenology
-- titulo: Pollination networks and flowering phenology in Rocky Mountain alpine meadows
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rocky-mountain-pollination-network-phenology.html
+### PASS forsey-aesthetics-design-function-beauty-use
+- titulo: Forsey on the Aesthetics of Design, Function and Beauty in Use
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/forsey-aesthetics-design-function-beauty-use.html
 - erro: nenhum
 
-### PASS ruwenzori-bog-giant-groundsel-valleys
-- titulo: Ruwenzori bog valleys: giant groundsels, peat and equatorial glacier retreat
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ruwenzori-bog-giant-groundsel-valleys.html
+### PASS fuchs-intercorporeality-embodied-brain-social-understanding
+- titulo: Fuchs on Intercorporeality, the Embodied Brain and Social Understanding
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/fuchs-intercorporeality-embodied-brain-social-understanding.html
 - erro: nenhum
 
-### PASS sahara-gueltat-rock-pool-fish-refugia
-- titulo: Gueltat rock pools in the Sahara: fish refugia in Tassili sandstone gorges
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sahara-gueltat-rock-pool-fish-refugia.html
+### PASS geiger-aesthetic-enjoyment-empathy-phenomenology
+- titulo: Geiger on Aesthetic Enjoyment, Empathy and Phenomenological Aesthetics
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/geiger-aesthetic-enjoyment-empathy-phenomenology.html
 - erro: nenhum
 
-### PASS serengeti-wildebeest-grass-fire-nutrient-cycle
-- titulo: Wildebeest grazing, grass growth and fire in the Serengeti nutrient cycle
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/serengeti-wildebeest-grass-fire-nutrient-cycle.html
+### PASS gurwitsch-field-consciousness-thematic-field-margin
+- titulo: Gurwitsch on the Field of Consciousness, Theme and Margin
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/gurwitsch-field-consciousness-thematic-field-margin.html
 - erro: nenhum
 
-### PASS solomon-islands-community-marine-closures
-- titulo: Community marine closures in the Solomon Islands: periodic harvests and reef recovery
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/solomon-islands-community-marine-closures.html
+### PASS heidegger-enframing-standing-reserve-question-technology
+- titulo: Heidegger on Enframing, Standing-Reserve and the Question of Technology
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/heidegger-enframing-standing-reserve-question-technology.html
 - erro: nenhum
 
-### PASS southern-ocean-krill-whale-iron-recycling
-- titulo: Krill, whales and iron recycling in the Southern Ocean food web
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/southern-ocean-krill-whale-iron-recycling.html
+### PASS ingarden-literary-work-strata-concretization
+- titulo: Ingarden on the Literary Work, Its Strata and Concretization
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/ingarden-literary-work-strata-concretization.html
 - erro: nenhum
 
-### PASS stream-insect-subsidy-riparian-spiders
-- titulo: Emerging stream insects subsidising riparian spiders and birds in forest headwaters
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/stream-insect-subsidy-riparian-spiders.html
+### PASS kittler-media-materiality-discourse-networks
+- titulo: Kittler on Media Materiality and Discourse Networks
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/kittler-media-materiality-discourse-networks.html
 - erro: nenhum
 
-### PASS tibetan-plateau-pika-alpine-meadow-engineering
-- titulo: Plateau pikas as ecosystem engineers in Tibetan alpine meadows
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tibetan-plateau-pika-alpine-meadow-engineering.html
+### PASS korsmeyer-disgust-taste-food-aesthetic-value
+- titulo: Korsmeyer on Disgust, Taste and the Aesthetic Value of Food
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/korsmeyer-disgust-taste-food-aesthetic-value.html
 - erro: nenhum
 
-### PASS timema-stick-insect-host-ecotypes
-- titulo: Timema stick insects on different host plants: camouflage, gene flow and ecotype formation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/timema-stick-insect-host-ecotypes.html
+### PASS kuki-iki-aesthetic-contingency-japanese-culture
+- titulo: Kuki on Iki: Aesthetic Contingency and Japanese Culture
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/kuki-iki-aesthetic-contingency-japanese-culture.html
 - erro: nenhum
