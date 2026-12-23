@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 04:57:35 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 05:00:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10679
+- catalogo_total: 10680
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 04:57:35 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6431
+- restantes: 6407
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6431
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6407
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS decoherence-einselection-pointer-basis-emergence
-- titulo: Decoherence, Einselection, and Pointer Basis Emergence
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/decoherence-einselection-pointer-basis-emergence.html
+### PASS indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth
+- titulo: Indigo vat dyeing: leucoindigo reduction, fibre uptake and air oxidation back to blue cloth
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth.html
 - erro: nenhum
 
-### PASS dimensional-analysis-buckingham-pi-similarity
-- titulo: Dimensional Analysis, Buckingham Pi, and Similarity
+### PASS gene-drive-mosquitoes-ecological-intervention-consent
+- titulo: Gene Drives: Mosquitoes, Ecological Intervention, and Consent
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/dimensional-analysis-buckingham-pi-similarity.html
+- url: https://d-fly.pages.dev/papers/gene-drive-mosquitoes-ecological-intervention-consent.html
 - erro: nenhum
 
-### PASS doomsday-argument-reference-classes-typicality
-- titulo: The Doomsday Argument, Reference Classes, and Typicality
+### PASS ocean-commons-deep-sea-governance-justice
+- titulo: Ocean Commons: Deep-Sea Governance and Global Justice
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/doomsday-argument-reference-classes-typicality.html
+- url: https://d-fly.pages.dev/papers/ocean-commons-deep-sea-governance-justice.html
 - erro: nenhum
 
-### PASS fine-tuning-multiverse-testability-cosmology
-- titulo: Fine-Tuning, the Multiverse, and Testability in Cosmology
+### PASS olfactory-aesthetics-perfume-memory-smell-art
+- titulo: Olfactory Aesthetics: Perfume, Memory, and Smell as Art
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/fine-tuning-multiverse-testability-cosmology.html
+- url: https://d-fly.pages.dev/papers/olfactory-aesthetics-perfume-memory-smell-art.html
 - erro: nenhum
 
-### PASS pbr-theorem-psi-ontic-quantum-states
-- titulo: The PBR Theorem and Psi-Ontic Quantum States
+### PASS plant-ethics-vegetal-agency-moral-considerability
+- titulo: Plant Ethics: Vegetal Agency and Moral Considerability
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/pbr-theorem-psi-ontic-quantum-states.html
+- url: https://d-fly.pages.dev/papers/plant-ethics-vegetal-agency-moral-considerability.html
 - erro: nenhum
 
-### PASS qbism-quantum-bayesian-agent-centered-probability
-- titulo: QBism and Agent-Centered Quantum Probability
+### PASS recommendation-systems-taste-formation-cultural-discovery
+- titulo: Recommendation Systems: Taste Formation and Cultural Discovery
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/qbism-quantum-bayesian-agent-centered-probability.html
+- url: https://d-fly.pages.dev/papers/recommendation-systems-taste-formation-cultural-discovery.html
 - erro: nenhum
 
-### PASS conversational-repair-turn-taking-shared-understanding
-- titulo: Conversational Repair, Turn-Taking, and Shared Understanding
+### PASS said-orientalism-representation-power-knowledge-empire
+- titulo: Said on Orientalism: Representation, Power, and Imperial Knowledge
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/conversational-repair-turn-taking-shared-understanding.html
+- url: https://d-fly.pages.dev/papers/said-orientalism-representation-power-knowledge-empire.html
 - erro: nenhum
 
-### PASS dependent-type-theory-identity-types-paths
-- titulo: Dependent Type Theory: Identity Types as Paths
+### PASS prison-labour-wages-compulsion-rehabilitation
+- titulo: Prison Labour and Wages: Rehabilitation or Exploitation Behind Bars
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/dependent-type-theory-identity-types-paths.html
+- url: https://d-fly.pages.dev/papers/prison-labour-wages-compulsion-rehabilitation.html
 - erro: nenhum
 
-### PASS dynamic-semantics-discourse-representation-anaphora
-- titulo: Dynamic Semantics and Discourse Representation
+### PASS polygraph-screening-employment-truth
+- titulo: Polygraph Screening at Work: Truth Machines and False Accusations
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/dynamic-semantics-discourse-representation-anaphora.html
+- url: https://d-fly.pages.dev/papers/polygraph-screening-employment-truth.html
 - erro: nenhum
 
-### PASS presupposition-failure-truth-value-gaps
-- titulo: Presupposition Failure and Truth-Value Gaps
+### PASS drug-testing-benefit-recipients-suspicion
+- titulo: Drug Testing Benefit Recipients: Suspicion, Stigma and Public Money
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/presupposition-failure-truth-value-gaps.html
+- url: https://d-fly.pages.dev/papers/drug-testing-benefit-recipients-suspicion.html
 - erro: nenhum
 
-### PASS realizability-interpretation-constructive-meaning
-- titulo: Realizability Interpretations of Constructive Meaning
+### PASS executive-pay-ratios-ownership-governance
+- titulo: Executive Pay Ratios: Desert, Ownership and Corporate Governance
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/realizability-interpretation-constructive-meaning.html
+- url: https://d-fly.pages.dev/papers/executive-pay-ratios-ownership-governance.html
 - erro: nenhum
 
-### PASS epistemic-utility-accuracy-first-veritism
-- titulo: Epistemic Utility and Accuracy-First Veritism
+### PASS congestion-pricing-drivers-equity-cities
+- titulo: Congestion Pricing: Efficiency, Equity and the Right to Drive
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/epistemic-utility-accuracy-first-veritism.html
+- url: https://d-fly.pages.dev/papers/congestion-pricing-drivers-equity-cities.html
 - erro: nenhum
 
-### PASS opinion-pooling-linear-logarithmic-aggregation
-- titulo: Opinion Pooling: Linear and Logarithmic Aggregation Rules
+### PASS electricity-disconnection-nonpayment-vulnerability
+- titulo: Disconnecting Electricity for Nonpayment: Debt Collection Against Basic Needs
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/opinion-pooling-linear-logarithmic-aggregation.html
+- url: https://d-fly.pages.dev/papers/electricity-disconnection-nonpayment-vulnerability.html
 - erro: nenhum
 
-### PASS principal-principle-chance-credence-coordination
-- titulo: The Principal Principle: Chance and Credence Coordination
+### PASS dark-patterns-consent-online-manipulation
+- titulo: Dark Patterns: Manipulative Design and the Quality of Consent
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/principal-principle-chance-credence-coordination.html
+- url: https://d-fly.pages.dev/papers/dark-patterns-consent-online-manipulation.html
 - erro: nenhum
 
-### PASS registered-reports-results-blind-review
-- titulo: Registered Reports and Results-Blind Review
+### PASS deplatforming-speech-private-governance
+- titulo: Deplatforming: Private Governance of Public Speech
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/registered-reports-results-blind-review.html
+- url: https://d-fly.pages.dev/papers/deplatforming-speech-private-governance.html
 - erro: nenhum
 
-### PASS regression-to-mean-selection-effects-inference
-- titulo: Regression to the Mean and Selection Effects
+### PASS private-jets-taxation-climate-luxury
+- titulo: Private Jets: Luxury Emissions and Fair Climate Burdens
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/regression-to-mean-selection-effects-inference.html
+- url: https://d-fly.pages.dev/papers/private-jets-taxation-climate-luxury.html
 - erro: nenhum
 
-### PASS executive-pardons-allies-self-dealing-mercy
-- titulo: Executive Pardons for Allies: Mercy, Loyalty and Self-Dealing
+### PASS right-to-repair-ownership-manufacturers
+- titulo: The Right to Repair: Ownership Against Manufacturer Control
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/executive-pardons-allies-self-dealing-mercy.html
+- url: https://d-fly.pages.dev/papers/right-to-repair-ownership-manufacturers.html
 - erro: nenhum
 
-### PASS plea-bargaining-innocence-trial-penalty
-- titulo: Plea Bargaining and the Trial Penalty: Consent Under Pressure
+### PASS ocean-iron-fertilisation-climate-experimentation
+- titulo: Ocean Iron Fertilisation: Climate Experimentation in a Shared Ocean
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/plea-bargaining-innocence-trial-penalty.html
+- url: https://d-fly.pages.dev/papers/ocean-iron-fertilisation-climate-experimentation.html
 - erro: nenhum
 
-### PASS culinary-aesthetics-flavor-chefs-artistic-authorship
-- titulo: Culinary Aesthetics: Flavor, Chefs, and Artistic Authorship
+### PASS de-extinction-species-revival-obligations
+- titulo: De-extinction: Reviving Species and the Duties We Create
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/culinary-aesthetics-flavor-chefs-artistic-authorship.html
+- url: https://d-fly.pages.dev/papers/de-extinction-species-revival-obligations.html
 - erro: nenhum
 
-### PASS degrowth-postgrowth-ecological-limits-wellbeing
-- titulo: Degrowth and Postgrowth: Ecological Limits and Human Wellbeing
+### PASS saviour-siblings-hla-typing-children
+- titulo: Saviour Siblings: Conceiving a Child to Save Another
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/degrowth-postgrowth-ecological-limits-wellbeing.html
+- url: https://d-fly.pages.dev/papers/saviour-siblings-hla-typing-children.html
 - erro: nenhum
 
-### PASS digital-twins-simulation-ontology-model-reality
-- titulo: Digital Twins: Simulation, Models, and the Ontology of Copies
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/digital-twins-simulation-ontology-model-reality.html
+### PASS torrent-duck-white-water-swimming-stiff-tail-and-andean-rapids
+- titulo: Torrent duck: White-water swimming, stiff tail and Andean rapids
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/torrent-duck-white-water-swimming-stiff-tail-and-andean-rapids.html
 - erro: nenhum
 
-### PASS dotson-epistemic-violence-silencing-testimonial-oppression
-- titulo: Dotson on Epistemic Violence, Silencing, and Testimonial Oppression
+### PASS conscientious-tax-resistance-war-funding
+- titulo: Conscientious Tax Resistance: Refusing to Fund War
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/dotson-epistemic-violence-silencing-testimonial-oppression.html
+- url: https://d-fly.pages.dev/papers/conscientious-tax-resistance-war-funding.html
 - erro: nenhum
 
-### PASS drone-warfare-remote-killing-moral-distance
-- titulo: Drone Warfare: Remote Killing, Moral Distance, and Responsibility
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/drone-warfare-remote-killing-moral-distance.html
+### PASS nanopore-sequencing-pore-current-base-calling
+- titulo: Nanopore sequencing: pore currents, motor proteins and base calling
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/nanopore-sequencing-pore-current-base-calling.html
 - erro: nenhum
 
-### PASS eco-anxiety-climate-emotions-hope-action
-- titulo: Eco-Anxiety: Climate Emotions, Hope, and Moral Action
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/eco-anxiety-climate-emotions-hope-action.html
+### PASS prestin-electromotility-outer-hair-cell-cochlear-amplification
+- titulo: Prestin electromotility, outer hair cell amplification and cochlear frequency selectivity in hearing
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/prestin-electromotility-outer-hair-cell-cochlear-amplification.html
 - erro: nenhum
 
-### PASS extinction-value-species-loss-moral-grief
-- titulo: Extinction: Species Loss, Value, and Moral Grief
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/extinction-value-species-loss-moral-grief.html
+### PASS line1-retrotransposons-genome-instability-mosaicism
+- titulo: LINE-1 Retrotransposons, Somatic Mosaicism and Genome Instability in Human Cells
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/line1-retrotransposons-genome-instability-mosaicism.html
 - erro: nenhum

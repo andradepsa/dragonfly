@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 04:57:35 -03",
+  "gerado_em": "2026-12-23 05:00:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10679,
+    "catalogo_total": 10680,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6431
+    "restantes": 6407
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6431",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6407",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "decoherence-einselection-pointer-basis-emergence",
-      "title": "Decoherence, Einselection, and Pointer Basis Emergence",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/decoherence-einselection-pointer-basis-emergence.html",
+      "slug": "indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth",
+      "title": "Indigo vat dyeing: leucoindigo reduction, fibre uptake and air oxidation back to blue cloth",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "dimensional-analysis-buckingham-pi-similarity",
-      "title": "Dimensional Analysis, Buckingham Pi, and Similarity",
+      "slug": "gene-drive-mosquitoes-ecological-intervention-consent",
+      "title": "Gene Drives: Mosquitoes, Ecological Intervention, and Consent",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/dimensional-analysis-buckingham-pi-similarity.html",
+      "url": "https://d-fly.pages.dev/papers/gene-drive-mosquitoes-ecological-intervention-consent.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "doomsday-argument-reference-classes-typicality",
-      "title": "The Doomsday Argument, Reference Classes, and Typicality",
+      "slug": "ocean-commons-deep-sea-governance-justice",
+      "title": "Ocean Commons: Deep-Sea Governance and Global Justice",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/doomsday-argument-reference-classes-typicality.html",
+      "url": "https://d-fly.pages.dev/papers/ocean-commons-deep-sea-governance-justice.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "fine-tuning-multiverse-testability-cosmology",
-      "title": "Fine-Tuning, the Multiverse, and Testability in Cosmology",
+      "slug": "olfactory-aesthetics-perfume-memory-smell-art",
+      "title": "Olfactory Aesthetics: Perfume, Memory, and Smell as Art",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/fine-tuning-multiverse-testability-cosmology.html",
+      "url": "https://d-fly.pages.dev/papers/olfactory-aesthetics-perfume-memory-smell-art.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "pbr-theorem-psi-ontic-quantum-states",
-      "title": "The PBR Theorem and Psi-Ontic Quantum States",
+      "slug": "plant-ethics-vegetal-agency-moral-considerability",
+      "title": "Plant Ethics: Vegetal Agency and Moral Considerability",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/pbr-theorem-psi-ontic-quantum-states.html",
+      "url": "https://d-fly.pages.dev/papers/plant-ethics-vegetal-agency-moral-considerability.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "qbism-quantum-bayesian-agent-centered-probability",
-      "title": "QBism and Agent-Centered Quantum Probability",
+      "slug": "recommendation-systems-taste-formation-cultural-discovery",
+      "title": "Recommendation Systems: Taste Formation and Cultural Discovery",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/qbism-quantum-bayesian-agent-centered-probability.html",
+      "url": "https://d-fly.pages.dev/papers/recommendation-systems-taste-formation-cultural-discovery.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "conversational-repair-turn-taking-shared-understanding",
-      "title": "Conversational Repair, Turn-Taking, and Shared Understanding",
+      "slug": "said-orientalism-representation-power-knowledge-empire",
+      "title": "Said on Orientalism: Representation, Power, and Imperial Knowledge",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/conversational-repair-turn-taking-shared-understanding.html",
+      "url": "https://d-fly.pages.dev/papers/said-orientalism-representation-power-knowledge-empire.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "dependent-type-theory-identity-types-paths",
-      "title": "Dependent Type Theory: Identity Types as Paths",
+      "slug": "prison-labour-wages-compulsion-rehabilitation",
+      "title": "Prison Labour and Wages: Rehabilitation or Exploitation Behind Bars",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/dependent-type-theory-identity-types-paths.html",
+      "url": "https://d-fly.pages.dev/papers/prison-labour-wages-compulsion-rehabilitation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "dynamic-semantics-discourse-representation-anaphora",
-      "title": "Dynamic Semantics and Discourse Representation",
+      "slug": "polygraph-screening-employment-truth",
+      "title": "Polygraph Screening at Work: Truth Machines and False Accusations",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/dynamic-semantics-discourse-representation-anaphora.html",
+      "url": "https://d-fly.pages.dev/papers/polygraph-screening-employment-truth.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "presupposition-failure-truth-value-gaps",
-      "title": "Presupposition Failure and Truth-Value Gaps",
+      "slug": "drug-testing-benefit-recipients-suspicion",
+      "title": "Drug Testing Benefit Recipients: Suspicion, Stigma and Public Money",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/presupposition-failure-truth-value-gaps.html",
+      "url": "https://d-fly.pages.dev/papers/drug-testing-benefit-recipients-suspicion.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "realizability-interpretation-constructive-meaning",
-      "title": "Realizability Interpretations of Constructive Meaning",
+      "slug": "executive-pay-ratios-ownership-governance",
+      "title": "Executive Pay Ratios: Desert, Ownership and Corporate Governance",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/realizability-interpretation-constructive-meaning.html",
+      "url": "https://d-fly.pages.dev/papers/executive-pay-ratios-ownership-governance.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "epistemic-utility-accuracy-first-veritism",
-      "title": "Epistemic Utility and Accuracy-First Veritism",
+      "slug": "congestion-pricing-drivers-equity-cities",
+      "title": "Congestion Pricing: Efficiency, Equity and the Right to Drive",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/epistemic-utility-accuracy-first-veritism.html",
+      "url": "https://d-fly.pages.dev/papers/congestion-pricing-drivers-equity-cities.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "opinion-pooling-linear-logarithmic-aggregation",
-      "title": "Opinion Pooling: Linear and Logarithmic Aggregation Rules",
+      "slug": "electricity-disconnection-nonpayment-vulnerability",
+      "title": "Disconnecting Electricity for Nonpayment: Debt Collection Against Basic Needs",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/opinion-pooling-linear-logarithmic-aggregation.html",
+      "url": "https://d-fly.pages.dev/papers/electricity-disconnection-nonpayment-vulnerability.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "principal-principle-chance-credence-coordination",
-      "title": "The Principal Principle: Chance and Credence Coordination",
+      "slug": "dark-patterns-consent-online-manipulation",
+      "title": "Dark Patterns: Manipulative Design and the Quality of Consent",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/principal-principle-chance-credence-coordination.html",
+      "url": "https://d-fly.pages.dev/papers/dark-patterns-consent-online-manipulation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "registered-reports-results-blind-review",
-      "title": "Registered Reports and Results-Blind Review",
+      "slug": "deplatforming-speech-private-governance",
+      "title": "Deplatforming: Private Governance of Public Speech",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/registered-reports-results-blind-review.html",
+      "url": "https://d-fly.pages.dev/papers/deplatforming-speech-private-governance.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "regression-to-mean-selection-effects-inference",
-      "title": "Regression to the Mean and Selection Effects",
+      "slug": "private-jets-taxation-climate-luxury",
+      "title": "Private Jets: Luxury Emissions and Fair Climate Burdens",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/regression-to-mean-selection-effects-inference.html",
+      "url": "https://d-fly.pages.dev/papers/private-jets-taxation-climate-luxury.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "executive-pardons-allies-self-dealing-mercy",
-      "title": "Executive Pardons for Allies: Mercy, Loyalty and Self-Dealing",
+      "slug": "right-to-repair-ownership-manufacturers",
+      "title": "The Right to Repair: Ownership Against Manufacturer Control",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/executive-pardons-allies-self-dealing-mercy.html",
+      "url": "https://d-fly.pages.dev/papers/right-to-repair-ownership-manufacturers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "plea-bargaining-innocence-trial-penalty",
-      "title": "Plea Bargaining and the Trial Penalty: Consent Under Pressure",
+      "slug": "ocean-iron-fertilisation-climate-experimentation",
+      "title": "Ocean Iron Fertilisation: Climate Experimentation in a Shared Ocean",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/plea-bargaining-innocence-trial-penalty.html",
+      "url": "https://d-fly.pages.dev/papers/ocean-iron-fertilisation-climate-experimentation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "culinary-aesthetics-flavor-chefs-artistic-authorship",
-      "title": "Culinary Aesthetics: Flavor, Chefs, and Artistic Authorship",
+      "slug": "de-extinction-species-revival-obligations",
+      "title": "De-extinction: Reviving Species and the Duties We Create",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/culinary-aesthetics-flavor-chefs-artistic-authorship.html",
+      "url": "https://d-fly.pages.dev/papers/de-extinction-species-revival-obligations.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "degrowth-postgrowth-ecological-limits-wellbeing",
-      "title": "Degrowth and Postgrowth: Ecological Limits and Human Wellbeing",
+      "slug": "saviour-siblings-hla-typing-children",
+      "title": "Saviour Siblings: Conceiving a Child to Save Another",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/degrowth-postgrowth-ecological-limits-wellbeing.html",
+      "url": "https://d-fly.pages.dev/papers/saviour-siblings-hla-typing-children.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "digital-twins-simulation-ontology-model-reality",
-      "title": "Digital Twins: Simulation, Models, and the Ontology of Copies",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/digital-twins-simulation-ontology-model-reality.html",
+      "slug": "torrent-duck-white-water-swimming-stiff-tail-and-andean-rapids",
+      "title": "Torrent duck: White-water swimming, stiff tail and Andean rapids",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/torrent-duck-white-water-swimming-stiff-tail-and-andean-rapids.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "dotson-epistemic-violence-silencing-testimonial-oppression",
-      "title": "Dotson on Epistemic Violence, Silencing, and Testimonial Oppression",
+      "slug": "conscientious-tax-resistance-war-funding",
+      "title": "Conscientious Tax Resistance: Refusing to Fund War",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/dotson-epistemic-violence-silencing-testimonial-oppression.html",
+      "url": "https://d-fly.pages.dev/papers/conscientious-tax-resistance-war-funding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "drone-warfare-remote-killing-moral-distance",
-      "title": "Drone Warfare: Remote Killing, Moral Distance, and Responsibility",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/drone-warfare-remote-killing-moral-distance.html",
+      "slug": "nanopore-sequencing-pore-current-base-calling",
+      "title": "Nanopore sequencing: pore currents, motor proteins and base calling",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/nanopore-sequencing-pore-current-base-calling.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "eco-anxiety-climate-emotions-hope-action",
-      "title": "Eco-Anxiety: Climate Emotions, Hope, and Moral Action",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/eco-anxiety-climate-emotions-hope-action.html",
+      "slug": "prestin-electromotility-outer-hair-cell-cochlear-amplification",
+      "title": "Prestin electromotility, outer hair cell amplification and cochlear frequency selectivity in hearing",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/prestin-electromotility-outer-hair-cell-cochlear-amplification.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "extinction-value-species-loss-moral-grief",
-      "title": "Extinction: Species Loss, Value, and Moral Grief",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/extinction-value-species-loss-moral-grief.html",
+      "slug": "line1-retrotransposons-genome-instability-mosaicism",
+      "title": "LINE-1 Retrotransposons, Somatic Mosaicism and Genome Instability in Human Cells",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/line1-retrotransposons-genome-instability-mosaicism.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
