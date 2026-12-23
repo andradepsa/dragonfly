@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:49:37 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 01:01:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9544
+- catalogo_total: 9631
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:49:37 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 5971
+- restantes: 6033
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5971
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6033
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome
-- titulo: Rhizophagus irregularis, a model arbuscular mycorrhizal fungus
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome.html
+### PASS turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation
+- titulo: Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation.html
 - erro: nenhum
 
-### PASS shewanella-oneidensis-metal-reduction-electron-transfer
-- titulo: Shewanella oneidensis, metal reduction and electron transfer to minerals
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/shewanella-oneidensis-metal-reduction-electron-transfer.html
+### PASS superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation
+- titulo: Why superglue bonds skin instantly: cyanoacrylate, surface moisture and anionic polymerisation
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation.html
 - erro: nenhum
 
-### PASS spirogyra-pratensis-spiral-chloroplast-conjugation-ponds
-- titulo: Spirogyra pratensis, spiral chloroplasts and conjugation in ponds
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/spirogyra-pratensis-spiral-chloroplast-conjugation-ponds.html
+### PASS sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance
+- titulo: Why a sourdough starter rises, falls and turns tangy: yeast gas, bacterial acids and the gluten that holds them
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance.html
 - erro: nenhum
 
-### PASS streptomyces-coelicolor-antibiotic-production-aerial-hyphae
-- titulo: Streptomyces coelicolor, aerial hyphae and antibiotic production
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/streptomyces-coelicolor-antibiotic-production-aerial-hyphae.html
+### PASS swimming-pool-green-hair-copper-keratin-complex-not-chlorine
+- titulo: Why swimming pool hair turns green: copper-keratin complexes, not chlorine
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/swimming-pool-green-hair-copper-keratin-complex-not-chlorine.html
 - erro: nenhum
 
-### PASS thalassiosira-pseudonana-diatom-silica-genome-model
-- titulo: Thalassiosira pseudonana, a diatom genome and silica cell walls
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/thalassiosira-pseudonana-diatom-silica-genome-model.html
+### PASS tea-stains-mug-polyphenol-oxidation-iron-complex-film
+- titulo: Why tea stains a mug: polyphenol oxidation, iron complexes and the ceramic film
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/tea-stains-mug-polyphenol-oxidation-iron-complex-film.html
 - erro: nenhum
 
-### PASS volvox-carteri-colonial-algae-germ-soma-division
-- titulo: Volvox carteri, colonial algae and the division of germ and soma
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/volvox-carteri-colonial-algae-germ-soma-division.html
+### PASS strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint
+- titulo: Why a Strong Chlorine Smell Means Chloramines: Combined Chlorine and Breakpoint in Indoor Pools
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint.html
 - erro: nenhum
 
-### PASS saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation
-- titulo: Saccharomyces pastorianus, a hybrid lager yeast for cold fermentation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation.html
+### PASS why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase
+- titulo: Why Cut Grass Smells Green: Green Leaf Volatiles, cis-3-Hexenal and the Lipoxygenase Pathway
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase.html
 - erro: nenhum
 
-### PASS salvinia-molesta-floating-fern-weevil-biocontrol
-- titulo: Salvinia molesta, a sterile floating fern tamed by a weevil
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/salvinia-molesta-floating-fern-weevil-biocontrol.html
+### PASS popcorn-kernels-popping-pericarp-steam-pressure-starch-foam
+- titulo: Why Popcorn Kernels Pop: Pericarp Strength, Superheated Water, Steam Flashing and the Setting of a Starch Foam
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/popcorn-kernels-popping-pericarp-steam-pressure-starch-foam.html
 - erro: nenhum
 
-### PASS stylidium-graminifolium-trigger-column-pollination
-- titulo: Stylidium graminifolium, a trigger column that strikes visiting insects
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/stylidium-graminifolium-trigger-column-pollination.html
+### PASS silver-tarnishing-black-silver-sulfide-hydrogen-sulfide-air
+- titulo: Why Silver Tarnishes Black: Silver Sulfide, Trace Sulfur Gases, and Safer Cleaning
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/silver-tarnishing-black-silver-sulfide-hydrogen-sulfide-air.html
 - erro: nenhum
 
-### PASS taxodium-distichum-bald-cypress-knees-swamp-roots
-- titulo: Taxodium distichum, cypress knees and breathing roots in swamps
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/taxodium-distichum-bald-cypress-knees-swamp-roots.html
+### PASS red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins
+- titulo: Why red cabbage juice turns pink with vinegar and blue-green with soap
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins.html
 - erro: nenhum
 
-### PASS tolypocladium-inflatum-cyclosporine-soil-fungus-discovery
-- titulo: Tolypocladium inflatum, soil fungus chemistry behind cyclosporine
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tolypocladium-inflatum-cyclosporine-soil-fungus-discovery.html
-- erro: nenhum
-
-### PASS tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides
-- titulo: Tremella fuciformis, snow fungus parasitism and gelatinous polysaccharides
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides.html
-- erro: nenhum
-
-### PASS libertarian-event-causal-indeterminism-luck
-- titulo: Event-Causal Libertarianism and the Problem of Present Luck
+### PASS predictive-processing-precision-weighting-salience
+- titulo: Precision Weighting, Salience and the Predictive Shaping of Experience
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/libertarian-event-causal-indeterminism-luck.html
+- url: https://d-fly.pages.dev/papers/predictive-processing-precision-weighting-salience.html
 - erro: nenhum
 
-### PASS organic-unity-life-composite-objects-boundaries
-- titulo: Organic Unity, Life and the Boundaries of Composite Objects
+### PASS ai-sentencing-judges-algorithmic-discretion
+- titulo: Algorithmic Sentencing Advice: Judges, Scores and Human Judgement
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/organic-unity-life-composite-objects-boundaries.html
+- url: https://d-fly.pages.dev/papers/ai-sentencing-judges-algorithmic-discretion.html
 - erro: nenhum
 
-### PASS personal-identity-four-dimensionalism-worms-stages
-- titulo: Worms, Stages and Persons: Four-Dimensionalist Accounts of Persistence
+### PASS alcohol-minimum-unit-pricing-poverty
+- titulo: Minimum Alcohol Pricing: Cheap Drink, Poverty and Harm
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/personal-identity-four-dimensionalism-worms-stages.html
+- url: https://d-fly.pages.dev/papers/alcohol-minimum-unit-pricing-poverty.html
 - erro: nenhum
 
-### PASS powers-dispositions-manifestation-partners
-- titulo: Dispositional Powers and Their Mutual Manifestation Partners
+### PASS brachycephalic-dog-breeding-animal-suffering
+- titulo: Breeding Flat-Faced Dogs: Cute Faces and Predictable Suffering
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/powers-dispositions-manifestation-partners.html
+- url: https://d-fly.pages.dev/papers/brachycephalic-dog-breeding-animal-suffering.html
 - erro: nenhum
 
-### PASS presentism-truthmaking-past-truths
-- titulo: Presentism and Truthmaking: What Makes Past-Tense Truths True?
+### PASS cannabis-legalization-expungement-past-convictions
+- titulo: Legalizing Cannabis, Clearing Records: Repair After Prohibition
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/presentism-truthmaking-past-truths.html
+- url: https://d-fly.pages.dev/papers/cannabis-legalization-expungement-past-convictions.html
 - erro: nenhum
 
-### PASS probabilistic-causation-raising-chances
-- titulo: Chance-Raising and Probabilistic Causation Without Determinism
+### PASS cocoa-child-labor-supply-chain-duties
+- titulo: Child Labour in Cocoa: Chocolate, Poverty and Supply-Chain Duties
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/probabilistic-causation-raising-chances.html
+- url: https://d-fly.pages.dev/papers/cocoa-child-labor-supply-chain-duties.html
 - erro: nenhum
 
-### PASS self-knowledge-transparency-first-person-authority
-- titulo: Self-Knowledge, Transparency and First-Person Authority
+### PASS corporal-punishment-schools-discipline-dignity
+- titulo: Hitting Children at School: Corporal Punishment and Dignity
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/self-knowledge-transparency-first-person-authority.html
+- url: https://d-fly.pages.dev/papers/corporal-punishment-schools-discipline-dignity.html
 - erro: nenhum
 
-### PASS simultaneity-relativity-present-argument
-- titulo: Relativity of Simultaneity and the Argument Against a Universal Present
+### PASS data-labeling-workers-ai-supply-chains
+- titulo: The Hidden Labellers: Data Work Behind Artificial Intelligence
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/simultaneity-relativity-present-argument.html
+- url: https://d-fly.pages.dev/papers/data-labeling-workers-ai-supply-chains.html
 - erro: nenhum
 
-### PASS access-consciousness-reportability-bottleneck
-- titulo: Access Consciousness and the Reportability Bottleneck in Human Awareness
+### PASS death-penalty-intellectual-disability-execution
+- titulo: Executing People with Intellectual Disability: Culpability and Competence
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/access-consciousness-reportability-bottleneck.html
+- url: https://d-fly.pages.dev/papers/death-penalty-intellectual-disability-execution.html
 - erro: nenhum
 
-### PASS binding-problem-phenomenal-unity-grain
-- titulo: The Binding Problem and Phenomenal Unity: How Scattered Signals Become One Experience
+### PASS dynamic-pricing-groceries-essential-goods
+- titulo: Dynamic Grocery Pricing: Surge Prices for Food and Fairness
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/binding-problem-phenomenal-unity-grain.html
+- url: https://d-fly.pages.dev/papers/dynamic-pricing-groceries-essential-goods.html
 - erro: nenhum
 
-### PASS global-workspace-ignition-threshold-dynamics
-- titulo: Ignition Thresholds in Global Workspace Theory: All-or-None Access Reconsidered
+### PASS elephant-captivity-zoos-sanctuary-retirement
+- titulo: Elephants in Zoos: Captivity, Conservation Claims and Sanctuary
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/global-workspace-ignition-threshold-dynamics.html
+- url: https://d-fly.pages.dev/papers/elephant-captivity-zoos-sanctuary-retirement.html
 - erro: nenhum
 
-### PASS integrated-information-exclusion-postulate-maxima
-- titulo: The Exclusion Postulate in Integrated Information Theory and Competing Maxima
+### PASS ewaste-exports-informal-recyclers-health
+- titulo: Exporting Electronic Waste: Informal Recyclers and Toxic Recovery
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/integrated-information-exclusion-postulate-maxima.html
+- url: https://d-fly.pages.dev/papers/ewaste-exports-informal-recyclers-health.html
 - erro: nenhum
 
-### PASS neural-correlates-contrastive-analysis-method
-- titulo: Contrastive Analysis and the Search for Neural Correlates of Experience
+### PASS foster-kinship-care-payments-relatives
+- titulo: Paying Kinship Carers: Grandparents, Foster Care and Fair Support
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/neural-correlates-contrastive-analysis-method.html
+- url: https://d-fly.pages.dev/papers/foster-kinship-care-payments-relatives.html
+- erro: nenhum
+
+### PASS four-day-working-week-productivity-time
+- titulo: The Four-Day Week: Productivity, Time Poverty and Shared Gains
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/four-day-working-week-productivity-time.html
+- erro: nenhum
+
+### PASS frequent-flyer-levy-aviation-emissions
+- titulo: Taxing Frequent Flyers: Aviation Emissions and Luxury Mobility
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/frequent-flyer-levy-aviation-emissions.html
 - erro: nenhum

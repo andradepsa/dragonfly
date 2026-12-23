@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:49:37 -03",
+  "gerado_em": "2026-12-23 01:01:29 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9544,
+    "catalogo_total": 9631,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 5971
+    "restantes": 6033
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5971",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6033",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome",
-      "title": "Rhizophagus irregularis, a model arbuscular mycorrhizal fungus",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/rhizophagus-irregularis-arbuscular-mycorrhizal-model-genome.html",
+      "slug": "turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation",
+      "title": "Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "shewanella-oneidensis-metal-reduction-electron-transfer",
-      "title": "Shewanella oneidensis, metal reduction and electron transfer to minerals",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/shewanella-oneidensis-metal-reduction-electron-transfer.html",
+      "slug": "superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation",
+      "title": "Why superglue bonds skin instantly: cyanoacrylate, surface moisture and anionic polymerisation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "spirogyra-pratensis-spiral-chloroplast-conjugation-ponds",
-      "title": "Spirogyra pratensis, spiral chloroplasts and conjugation in ponds",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/spirogyra-pratensis-spiral-chloroplast-conjugation-ponds.html",
+      "slug": "sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance",
+      "title": "Why a sourdough starter rises, falls and turns tangy: yeast gas, bacterial acids and the gluten that holds them",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "streptomyces-coelicolor-antibiotic-production-aerial-hyphae",
-      "title": "Streptomyces coelicolor, aerial hyphae and antibiotic production",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/streptomyces-coelicolor-antibiotic-production-aerial-hyphae.html",
+      "slug": "swimming-pool-green-hair-copper-keratin-complex-not-chlorine",
+      "title": "Why swimming pool hair turns green: copper-keratin complexes, not chlorine",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/swimming-pool-green-hair-copper-keratin-complex-not-chlorine.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "thalassiosira-pseudonana-diatom-silica-genome-model",
-      "title": "Thalassiosira pseudonana, a diatom genome and silica cell walls",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/thalassiosira-pseudonana-diatom-silica-genome-model.html",
+      "slug": "tea-stains-mug-polyphenol-oxidation-iron-complex-film",
+      "title": "Why tea stains a mug: polyphenol oxidation, iron complexes and the ceramic film",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/tea-stains-mug-polyphenol-oxidation-iron-complex-film.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "volvox-carteri-colonial-algae-germ-soma-division",
-      "title": "Volvox carteri, colonial algae and the division of germ and soma",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/volvox-carteri-colonial-algae-germ-soma-division.html",
+      "slug": "strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint",
+      "title": "Why a Strong Chlorine Smell Means Chloramines: Combined Chlorine and Breakpoint in Indoor Pools",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation",
-      "title": "Saccharomyces pastorianus, a hybrid lager yeast for cold fermentation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/saccharomyces-pastorianus-lager-yeast-hybrid-cold-fermentation.html",
+      "slug": "why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase",
+      "title": "Why Cut Grass Smells Green: Green Leaf Volatiles, cis-3-Hexenal and the Lipoxygenase Pathway",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "salvinia-molesta-floating-fern-weevil-biocontrol",
-      "title": "Salvinia molesta, a sterile floating fern tamed by a weevil",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/salvinia-molesta-floating-fern-weevil-biocontrol.html",
+      "slug": "popcorn-kernels-popping-pericarp-steam-pressure-starch-foam",
+      "title": "Why Popcorn Kernels Pop: Pericarp Strength, Superheated Water, Steam Flashing and the Setting of a Starch Foam",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/popcorn-kernels-popping-pericarp-steam-pressure-starch-foam.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "stylidium-graminifolium-trigger-column-pollination",
-      "title": "Stylidium graminifolium, a trigger column that strikes visiting insects",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/stylidium-graminifolium-trigger-column-pollination.html",
+      "slug": "silver-tarnishing-black-silver-sulfide-hydrogen-sulfide-air",
+      "title": "Why Silver Tarnishes Black: Silver Sulfide, Trace Sulfur Gases, and Safer Cleaning",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/silver-tarnishing-black-silver-sulfide-hydrogen-sulfide-air.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "taxodium-distichum-bald-cypress-knees-swamp-roots",
-      "title": "Taxodium distichum, cypress knees and breathing roots in swamps",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/taxodium-distichum-bald-cypress-knees-swamp-roots.html",
+      "slug": "red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins",
+      "title": "Why red cabbage juice turns pink with vinegar and blue-green with soap",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,40 +173,10 @@
       "erros": []
     },
     {
-      "slug": "tolypocladium-inflatum-cyclosporine-soil-fungus-discovery",
-      "title": "Tolypocladium inflatum, soil fungus chemistry behind cyclosporine",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tolypocladium-inflatum-cyclosporine-soil-fungus-discovery.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides",
-      "title": "Tremella fuciformis, snow fungus parasitism and gelatinous polysaccharides",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "libertarian-event-causal-indeterminism-luck",
-      "title": "Event-Causal Libertarianism and the Problem of Present Luck",
+      "slug": "predictive-processing-precision-weighting-salience",
+      "title": "Precision Weighting, Salience and the Predictive Shaping of Experience",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/libertarian-event-causal-indeterminism-luck.html",
+      "url": "https://d-fly.pages.dev/papers/predictive-processing-precision-weighting-salience.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "organic-unity-life-composite-objects-boundaries",
-      "title": "Organic Unity, Life and the Boundaries of Composite Objects",
+      "slug": "ai-sentencing-judges-algorithmic-discretion",
+      "title": "Algorithmic Sentencing Advice: Judges, Scores and Human Judgement",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/organic-unity-life-composite-objects-boundaries.html",
+      "url": "https://d-fly.pages.dev/papers/ai-sentencing-judges-algorithmic-discretion.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "personal-identity-four-dimensionalism-worms-stages",
-      "title": "Worms, Stages and Persons: Four-Dimensionalist Accounts of Persistence",
+      "slug": "alcohol-minimum-unit-pricing-poverty",
+      "title": "Minimum Alcohol Pricing: Cheap Drink, Poverty and Harm",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/personal-identity-four-dimensionalism-worms-stages.html",
+      "url": "https://d-fly.pages.dev/papers/alcohol-minimum-unit-pricing-poverty.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "powers-dispositions-manifestation-partners",
-      "title": "Dispositional Powers and Their Mutual Manifestation Partners",
+      "slug": "brachycephalic-dog-breeding-animal-suffering",
+      "title": "Breeding Flat-Faced Dogs: Cute Faces and Predictable Suffering",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/powers-dispositions-manifestation-partners.html",
+      "url": "https://d-fly.pages.dev/papers/brachycephalic-dog-breeding-animal-suffering.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "presentism-truthmaking-past-truths",
-      "title": "Presentism and Truthmaking: What Makes Past-Tense Truths True?",
+      "slug": "cannabis-legalization-expungement-past-convictions",
+      "title": "Legalizing Cannabis, Clearing Records: Repair After Prohibition",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/presentism-truthmaking-past-truths.html",
+      "url": "https://d-fly.pages.dev/papers/cannabis-legalization-expungement-past-convictions.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "probabilistic-causation-raising-chances",
-      "title": "Chance-Raising and Probabilistic Causation Without Determinism",
+      "slug": "cocoa-child-labor-supply-chain-duties",
+      "title": "Child Labour in Cocoa: Chocolate, Poverty and Supply-Chain Duties",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/probabilistic-causation-raising-chances.html",
+      "url": "https://d-fly.pages.dev/papers/cocoa-child-labor-supply-chain-duties.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "self-knowledge-transparency-first-person-authority",
-      "title": "Self-Knowledge, Transparency and First-Person Authority",
+      "slug": "corporal-punishment-schools-discipline-dignity",
+      "title": "Hitting Children at School: Corporal Punishment and Dignity",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/self-knowledge-transparency-first-person-authority.html",
+      "url": "https://d-fly.pages.dev/papers/corporal-punishment-schools-discipline-dignity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "simultaneity-relativity-present-argument",
-      "title": "Relativity of Simultaneity and the Argument Against a Universal Present",
+      "slug": "data-labeling-workers-ai-supply-chains",
+      "title": "The Hidden Labellers: Data Work Behind Artificial Intelligence",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/simultaneity-relativity-present-argument.html",
+      "url": "https://d-fly.pages.dev/papers/data-labeling-workers-ai-supply-chains.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "access-consciousness-reportability-bottleneck",
-      "title": "Access Consciousness and the Reportability Bottleneck in Human Awareness",
+      "slug": "death-penalty-intellectual-disability-execution",
+      "title": "Executing People with Intellectual Disability: Culpability and Competence",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/access-consciousness-reportability-bottleneck.html",
+      "url": "https://d-fly.pages.dev/papers/death-penalty-intellectual-disability-execution.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "binding-problem-phenomenal-unity-grain",
-      "title": "The Binding Problem and Phenomenal Unity: How Scattered Signals Become One Experience",
+      "slug": "dynamic-pricing-groceries-essential-goods",
+      "title": "Dynamic Grocery Pricing: Surge Prices for Food and Fairness",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/binding-problem-phenomenal-unity-grain.html",
+      "url": "https://d-fly.pages.dev/papers/dynamic-pricing-groceries-essential-goods.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "global-workspace-ignition-threshold-dynamics",
-      "title": "Ignition Thresholds in Global Workspace Theory: All-or-None Access Reconsidered",
+      "slug": "elephant-captivity-zoos-sanctuary-retirement",
+      "title": "Elephants in Zoos: Captivity, Conservation Claims and Sanctuary",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/global-workspace-ignition-threshold-dynamics.html",
+      "url": "https://d-fly.pages.dev/papers/elephant-captivity-zoos-sanctuary-retirement.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "integrated-information-exclusion-postulate-maxima",
-      "title": "The Exclusion Postulate in Integrated Information Theory and Competing Maxima",
+      "slug": "ewaste-exports-informal-recyclers-health",
+      "title": "Exporting Electronic Waste: Informal Recyclers and Toxic Recovery",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/integrated-information-exclusion-postulate-maxima.html",
+      "url": "https://d-fly.pages.dev/papers/ewaste-exports-informal-recyclers-health.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +353,40 @@
       "erros": []
     },
     {
-      "slug": "neural-correlates-contrastive-analysis-method",
-      "title": "Contrastive Analysis and the Search for Neural Correlates of Experience",
+      "slug": "foster-kinship-care-payments-relatives",
+      "title": "Paying Kinship Carers: Grandparents, Foster Care and Fair Support",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/neural-correlates-contrastive-analysis-method.html",
+      "url": "https://d-fly.pages.dev/papers/foster-kinship-care-payments-relatives.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "four-day-working-week-productivity-time",
+      "title": "The Four-Day Week: Productivity, Time Poverty and Shared Gains",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/four-day-working-week-productivity-time.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "frequent-flyer-levy-aviation-emissions",
+      "title": "Taxing Frequent Flyers: Aviation Emissions and Luxury Mobility",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/frequent-flyer-levy-aviation-emissions.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
