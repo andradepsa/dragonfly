@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 21:00:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 21:02:50 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 6911
+- catalogo_total: 6977
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 21:00:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4284
+- restantes: 4325
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4284
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4325
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery
-- titulo: Peregrine falcon stoops, cliff eyries, city nests and recovery after pesticides
+### PASS greater-kudu-browsing-spiral-horns-and-rainfall
+- titulo: Greater kudu browsing, spiral horns and rainfall-driven survival in thornveld
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery.html
+- url: https://d-fly.pages.dev/papers/greater-kudu-browsing-spiral-horns-and-rainfall.html
 - erro: nenhum
 
-### PASS coyote-vocal-packs-flexible-diets-human-landscapes
-- titulo: Coyote vocal packs, flexible diets and adaptation to human-shaped landscapes
+### PASS grey-headed-flying-fox-camps-pollination-and-heat
+- titulo: Grey-headed flying fox camps, long-distance pollination and heatwave mortality
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/coyote-vocal-packs-flexible-diets-human-landscapes.html
+- url: https://d-fly.pages.dev/papers/grey-headed-flying-fox-camps-pollination-and-heat.html
 - erro: nenhum
 
-### PASS african-buffalo-herds-tuberculosis-and-riverine-grazing
-- titulo: African buffalo herds, bovine tuberculosis and riverine grazing in floodplain systems
+### PASS grey-seal-colonies-pupping-and-fisheries-interactions
+- titulo: Grey seal breeding colonies, white-coated pups and fisheries interactions in the North Atlantic
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/african-buffalo-herds-tuberculosis-and-riverine-grazing.html
+- url: https://d-fly.pages.dev/papers/grey-seal-colonies-pupping-and-fisheries-interactions.html
 - erro: nenhum
 
-### PASS african-leopard-camouflage-prey-and-livestock-conflict
-- titulo: African leopard camouflage, solitary hunting and livestock conflict in mosaic landscapes
+### PASS hazel-dormouse-hedgerows-torpor-and-nut-feeding
+- titulo: Hazel dormouse hedgerow travel, summer torpor and hazelnut feeding
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/african-leopard-camouflage-prey-and-livestock-conflict.html
+- url: https://d-fly.pages.dev/papers/hazel-dormouse-hedgerows-torpor-and-nut-feeding.html
 - erro: nenhum
 
-### PASS african-lion-prides-prey-and-coexistence
-- titulo: African lion prides, large prey and coexistence in fragmented savannas
+### PASS honey-badger-digging-venom-and-opportunistic-diet
+- titulo: Honey badger digging, venom tolerance and opportunistic diet in dry woodlands
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/african-lion-prides-prey-and-coexistence.html
+- url: https://d-fly.pages.dev/papers/honey-badger-digging-venom-and-opportunistic-diet.html
 - erro: nenhum
 
-### PASS asian-small-clawed-otter-wetlands-fish-and-family-groups
-- titulo: Asian small-clawed otter family groups, wetland fishing and rice-field refuges
+### PASS honey-possum-nectar-pollination-and-fire-recovery
+- titulo: Honey possum nectar feeding, Banksia pollination and fire recovery in heathlands
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/asian-small-clawed-otter-wetlands-fish-and-family-groups.html
+- url: https://d-fly.pages.dev/papers/honey-possum-nectar-pollination-and-fire-recovery.html
 - erro: nenhum
 
-### PASS australian-sea-lion-colonies-fishing-and-entanglement
-- titulo: Australian sea lion colonies, benthic foraging and entanglement in fishing debris
+### PASS impala-allogrooming-herds-and-edge-habitats
+- titulo: Impala allogrooming, mixed herds and edge habitats between grassland and woodland
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/australian-sea-lion-colonies-fishing-and-entanglement.html
+- url: https://d-fly.pages.dev/papers/impala-allogrooming-herds-and-edge-habitats.html
 - erro: nenhum
 
-### PASS bactrian-camel-desert-water-and-wild-populations
-- titulo: Bactrian camel desert water economy and the last wild populations of Mongolia
+### PASS indian-rhinoceros-floodplain-grasslands-and-poaching
+- titulo: Indian rhinoceros floodplain grasslands, wallowing and anti-poaching recovery in Assam
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bactrian-camel-desert-water-and-wild-populations.html
+- url: https://d-fly.pages.dev/papers/indian-rhinoceros-floodplain-grasslands-and-poaching.html
 - erro: nenhum
 
-### PASS bengal-tiger-prey-density-and-mangrove-swimming
-- titulo: Bengal tiger prey density, territorial marking and swimming in mangrove deltas
+### PASS japanese-macaque-snow-bathing-and-cultural-learning
+- titulo: Japanese macaque snow bathing, potato washing and cultural learning on Koshima
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bengal-tiger-prey-density-and-mangrove-swimming.html
+- url: https://d-fly.pages.dev/papers/japanese-macaque-snow-bathing-and-cultural-learning.html
 - erro: nenhum
 
-### PASS blackbuck-leks-grasslands-and-wolf-predation
-- titulo: Blackbuck leks, open grasslands and wolf predation in semi-arid India
+### PASS lar-gibbon-duets-pair-bonds-and-canopy-fruit
+- titulo: Lar gibbon duets, pair bonds and canopy fruit tracking in Thai rainforests
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/blackbuck-leks-grasslands-and-wolf-predation.html
+- url: https://d-fly.pages.dev/papers/lar-gibbon-duets-pair-bonds-and-canopy-fruit.html
 - erro: nenhum
 
-### PASS blue-wildebeest-migration-calving-and-rinderpest-legacy
-- titulo: Blue wildebeest migration, synchronised calving and the rinderpest legacy
+### PASS leadbeater-possum-hollow-trees-and-mountain-ash
+- titulo: Leadbeater possum colonies, hollow trees and mountain ash forest decline
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/blue-wildebeest-migration-calving-and-rinderpest-legacy.html
+- url: https://d-fly.pages.dev/papers/leadbeater-possum-hollow-trees-and-mountain-ash.html
 - erro: nenhum
 
-### PASS bonobo-female-bonds-fruit-and-peaceful-society
-- titulo: Bonobo female bonds, fruit tracking and peaceful society in Congo Basin forests
+### PASS matschie-tree-kangaroo-canopy-leaves-and-hunting-pressure
+- titulo: Matschie tree kangaroo canopy leaf eating and hunting pressure in New Guinea
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bonobo-female-bonds-fruit-and-peaceful-society.html
+- url: https://d-fly.pages.dev/papers/matschie-tree-kangaroo-canopy-leaves-and-hunting-pressure.html
 - erro: nenhum
 
-### PASS chital-herds-forest-edges-and-tiger-prey
-- titulo: Chital herds, forest edge feeding and tiger prey dynamics in Indian reserves
+### PASS pine-marten-woodland-climbing-and-squirrel-prey
+- titulo: Pine marten woodland climbing, den trees and red squirrel interactions
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chital-herds-forest-edges-and-tiger-prey.html
+- url: https://d-fly.pages.dev/papers/pine-marten-woodland-climbing-and-squirrel-prey.html
 - erro: nenhum
 
-### PASS clouded-leopard-canopy-hunting-and-forest-fragmentation
-- titulo: Clouded leopard canopy hunting, marbled camouflage and Asian forest fragmentation
+### PASS plains-zebra-stripes-grazing-and-migration-routes
+- titulo: Plains zebra stripes, grazing lawns and migration routes across East African grasslands
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/clouded-leopard-canopy-hunting-and-forest-fragmentation.html
+- url: https://d-fly.pages.dev/papers/plains-zebra-stripes-grazing-and-migration-routes.html
 - erro: nenhum
 
-### PASS common-brushtail-possum-nocturnal-browsing-and-invasive-spread
-- titulo: Common brushtail possum nocturnal browsing and invasive spread in New Zealand forests
+### PASS przewalski-horse-reintroduction-steppe-and-genetics
+- titulo: Przewalski horse reintroduction, steppe grazing and genetic rescue in Mongolia
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/common-brushtail-possum-nocturnal-browsing-and-invasive-spread.html
+- url: https://d-fly.pages.dev/papers/przewalski-horse-reintroduction-steppe-and-genetics.html
 - erro: nenhum
 
-### PASS common-warthog-burrows-grazing-and-drought
-- titulo: Common warthog burrows, kneeling grazing and drought survival in African savannas
+### PASS pyrenean-desman-stream-invertebrates-and-river-quality
+- titulo: Pyrenean desman stream invertebrates, sensitive snouts and river quality
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/common-warthog-burrows-grazing-and-drought.html
+- url: https://d-fly.pages.dev/papers/pyrenean-desman-stream-invertebrates-and-river-quality.html
 - erro: nenhum
 
-### PASS eastern-barred-bandicoot-digging-grasslands-and-reintroduction
-- titulo: Eastern barred bandicoot digging, grassland invertebrates and fenced reintroduction
+### PASS red-necked-wallaby-forest-edges-and-grazing
+- titulo: Red-necked wallaby forest edge grazing, solitary ranging and fire mosaics
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eastern-barred-bandicoot-digging-grasslands-and-reintroduction.html
+- url: https://d-fly.pages.dev/papers/red-necked-wallaby-forest-edges-and-grazing.html
 - erro: nenhum
 
-### PASS eurasian-badger-setts-earthworms-and-tuberculosis
-- titulo: Eurasian badger setts, earthworm foraging and bovine tuberculosis debates
+### PASS red-squirrel-conifer-seeds-and-grey-squirrel-competition
+- titulo: Red squirrel conifer seed caching and competition with introduced grey squirrels
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eurasian-badger-setts-earthworms-and-tuberculosis.html
+- url: https://d-fly.pages.dev/papers/red-squirrel-conifer-seeds-and-grey-squirrel-competition.html
 - erro: nenhum
 
-### PASS european-bison-forest-grazing-and-rewilding
-- titulo: European bison forest grazing, genetic bottlenecks and rewilding across Europe
+### PASS sloth-bear-termite-digging-and-human-encounters
+- titulo: Sloth bear termite digging, nocturnal foraging and human encounters in dry forests
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-bison-forest-grazing-and-rewilding.html
+- url: https://d-fly.pages.dev/papers/sloth-bear-termite-digging-and-human-encounters.html
 - erro: nenhum
 
-### PASS european-hamster-burrows-cereal-fields-and-decline
-- titulo: European hamster burrows, cereal field feeding and steep population decline
+### PASS spotted-hyena-clans-rank-and-scavenging
+- titulo: Spotted hyena clans, inherited rank and scavenging in Serengeti food webs
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-hamster-burrows-cereal-fields-and-decline.html
+- url: https://d-fly.pages.dev/papers/spotted-hyena-clans-rank-and-scavenging.html
 - erro: nenhum
 
-### PASS european-rabbit-warrens-grazing-and-keystone-prey
-- titulo: European rabbit warrens, close grazing and keystone prey in Iberian scrub
+### PASS springbok-pronking-arid-grasslands-and-mobility
+- titulo: Springbok pronking, arid grassland mobility and drought tracking in the Karoo
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-rabbit-warrens-grazing-and-keystone-prey.html
+- url: https://d-fly.pages.dev/papers/springbok-pronking-arid-grasslands-and-mobility.html
 - erro: nenhum
 
-### PASS european-wildcat-forest-hunting-and-hybridisation
-- titulo: European wildcat forest hunting, rodent prey and hybridisation with domestic cats
+### PASS sugar-glider-gliding-membranes-and-tree-hollows
+- titulo: Sugar glider gliding membranes, sap feeding and tree hollow networks
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-wildcat-forest-hunting-and-hybridisation.html
+- url: https://d-fly.pages.dev/papers/sugar-glider-gliding-membranes-and-tree-hollows.html
 - erro: nenhum
 
-### PASS gaur-forest-grazing-herds-and-disease-interface
-- titulo: Gaur forest grazing, herd vigilance and disease interfaces with village cattle
+### PASS tasmanian-devil-facial-tumour-and-scavenging
+- titulo: Tasmanian devil facial tumour disease, scavenging and evolutionary rescue
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gaur-forest-grazing-herds-and-disease-interface.html
+- url: https://d-fly.pages.dev/papers/tasmanian-devil-facial-tumour-and-scavenging.html
 - erro: nenhum
 
-### PASS gemsbok-desert-water-economy-and-horns
-- titulo: Gemsbok desert water economy, straight horns and Kalahari dune foraging
+### PASS wild-yak-tibetan-plateau-grazing-and-hybridisation
+- titulo: Wild yak grazing, cold adaptation and hybridisation on the Tibetan Plateau
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gemsbok-desert-water-economy-and-horns.html
+- url: https://d-fly.pages.dev/papers/wild-yak-tibetan-plateau-grazing-and-hybridisation.html
 - erro: nenhum
 
-### PASS greater-horseshoe-bat-echolocation-roosts-and-pasture
-- titulo: Greater horseshoe bat echolocation, maternity roosts and grazed pasture insects
+### PASS barn-owl-heart-face-hunting-rough-grassland-and-rodent-cycles
+- titulo: Barn owl facial discs, silent hunting over rough grassland and rodent cycles
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/greater-horseshoe-bat-echolocation-roosts-and-pasture.html
+- url: https://d-fly.pages.dev/papers/barn-owl-heart-face-hunting-rough-grassland-and-rodent-cycles.html
 - erro: nenhum

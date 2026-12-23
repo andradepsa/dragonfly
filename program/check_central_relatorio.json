@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 21:00:20 -03",
+  "gerado_em": "2026-12-22 21:02:50 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 6911,
+    "catalogo_total": 6977,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4284
+    "restantes": 4325
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4284",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4325",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery",
-      "title": "Peregrine falcon stoops, cliff eyries, city nests and recovery after pesticides",
+      "slug": "greater-kudu-browsing-spiral-horns-and-rainfall",
+      "title": "Greater kudu browsing, spiral horns and rainfall-driven survival in thornveld",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery.html",
+      "url": "https://d-fly.pages.dev/papers/greater-kudu-browsing-spiral-horns-and-rainfall.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "coyote-vocal-packs-flexible-diets-human-landscapes",
-      "title": "Coyote vocal packs, flexible diets and adaptation to human-shaped landscapes",
+      "slug": "grey-headed-flying-fox-camps-pollination-and-heat",
+      "title": "Grey-headed flying fox camps, long-distance pollination and heatwave mortality",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/coyote-vocal-packs-flexible-diets-human-landscapes.html",
+      "url": "https://d-fly.pages.dev/papers/grey-headed-flying-fox-camps-pollination-and-heat.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "african-buffalo-herds-tuberculosis-and-riverine-grazing",
-      "title": "African buffalo herds, bovine tuberculosis and riverine grazing in floodplain systems",
+      "slug": "grey-seal-colonies-pupping-and-fisheries-interactions",
+      "title": "Grey seal breeding colonies, white-coated pups and fisheries interactions in the North Atlantic",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/african-buffalo-herds-tuberculosis-and-riverine-grazing.html",
+      "url": "https://d-fly.pages.dev/papers/grey-seal-colonies-pupping-and-fisheries-interactions.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "african-leopard-camouflage-prey-and-livestock-conflict",
-      "title": "African leopard camouflage, solitary hunting and livestock conflict in mosaic landscapes",
+      "slug": "hazel-dormouse-hedgerows-torpor-and-nut-feeding",
+      "title": "Hazel dormouse hedgerow travel, summer torpor and hazelnut feeding",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/african-leopard-camouflage-prey-and-livestock-conflict.html",
+      "url": "https://d-fly.pages.dev/papers/hazel-dormouse-hedgerows-torpor-and-nut-feeding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "african-lion-prides-prey-and-coexistence",
-      "title": "African lion prides, large prey and coexistence in fragmented savannas",
+      "slug": "honey-badger-digging-venom-and-opportunistic-diet",
+      "title": "Honey badger digging, venom tolerance and opportunistic diet in dry woodlands",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/african-lion-prides-prey-and-coexistence.html",
+      "url": "https://d-fly.pages.dev/papers/honey-badger-digging-venom-and-opportunistic-diet.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "asian-small-clawed-otter-wetlands-fish-and-family-groups",
-      "title": "Asian small-clawed otter family groups, wetland fishing and rice-field refuges",
+      "slug": "honey-possum-nectar-pollination-and-fire-recovery",
+      "title": "Honey possum nectar feeding, Banksia pollination and fire recovery in heathlands",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/asian-small-clawed-otter-wetlands-fish-and-family-groups.html",
+      "url": "https://d-fly.pages.dev/papers/honey-possum-nectar-pollination-and-fire-recovery.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "australian-sea-lion-colonies-fishing-and-entanglement",
-      "title": "Australian sea lion colonies, benthic foraging and entanglement in fishing debris",
+      "slug": "impala-allogrooming-herds-and-edge-habitats",
+      "title": "Impala allogrooming, mixed herds and edge habitats between grassland and woodland",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/australian-sea-lion-colonies-fishing-and-entanglement.html",
+      "url": "https://d-fly.pages.dev/papers/impala-allogrooming-herds-and-edge-habitats.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "bactrian-camel-desert-water-and-wild-populations",
-      "title": "Bactrian camel desert water economy and the last wild populations of Mongolia",
+      "slug": "indian-rhinoceros-floodplain-grasslands-and-poaching",
+      "title": "Indian rhinoceros floodplain grasslands, wallowing and anti-poaching recovery in Assam",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bactrian-camel-desert-water-and-wild-populations.html",
+      "url": "https://d-fly.pages.dev/papers/indian-rhinoceros-floodplain-grasslands-and-poaching.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "bengal-tiger-prey-density-and-mangrove-swimming",
-      "title": "Bengal tiger prey density, territorial marking and swimming in mangrove deltas",
+      "slug": "japanese-macaque-snow-bathing-and-cultural-learning",
+      "title": "Japanese macaque snow bathing, potato washing and cultural learning on Koshima",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bengal-tiger-prey-density-and-mangrove-swimming.html",
+      "url": "https://d-fly.pages.dev/papers/japanese-macaque-snow-bathing-and-cultural-learning.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "blackbuck-leks-grasslands-and-wolf-predation",
-      "title": "Blackbuck leks, open grasslands and wolf predation in semi-arid India",
+      "slug": "lar-gibbon-duets-pair-bonds-and-canopy-fruit",
+      "title": "Lar gibbon duets, pair bonds and canopy fruit tracking in Thai rainforests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/blackbuck-leks-grasslands-and-wolf-predation.html",
+      "url": "https://d-fly.pages.dev/papers/lar-gibbon-duets-pair-bonds-and-canopy-fruit.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "blue-wildebeest-migration-calving-and-rinderpest-legacy",
-      "title": "Blue wildebeest migration, synchronised calving and the rinderpest legacy",
+      "slug": "leadbeater-possum-hollow-trees-and-mountain-ash",
+      "title": "Leadbeater possum colonies, hollow trees and mountain ash forest decline",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/blue-wildebeest-migration-calving-and-rinderpest-legacy.html",
+      "url": "https://d-fly.pages.dev/papers/leadbeater-possum-hollow-trees-and-mountain-ash.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "bonobo-female-bonds-fruit-and-peaceful-society",
-      "title": "Bonobo female bonds, fruit tracking and peaceful society in Congo Basin forests",
+      "slug": "matschie-tree-kangaroo-canopy-leaves-and-hunting-pressure",
+      "title": "Matschie tree kangaroo canopy leaf eating and hunting pressure in New Guinea",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bonobo-female-bonds-fruit-and-peaceful-society.html",
+      "url": "https://d-fly.pages.dev/papers/matschie-tree-kangaroo-canopy-leaves-and-hunting-pressure.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "chital-herds-forest-edges-and-tiger-prey",
-      "title": "Chital herds, forest edge feeding and tiger prey dynamics in Indian reserves",
+      "slug": "pine-marten-woodland-climbing-and-squirrel-prey",
+      "title": "Pine marten woodland climbing, den trees and red squirrel interactions",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/chital-herds-forest-edges-and-tiger-prey.html",
+      "url": "https://d-fly.pages.dev/papers/pine-marten-woodland-climbing-and-squirrel-prey.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "clouded-leopard-canopy-hunting-and-forest-fragmentation",
-      "title": "Clouded leopard canopy hunting, marbled camouflage and Asian forest fragmentation",
+      "slug": "plains-zebra-stripes-grazing-and-migration-routes",
+      "title": "Plains zebra stripes, grazing lawns and migration routes across East African grasslands",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/clouded-leopard-canopy-hunting-and-forest-fragmentation.html",
+      "url": "https://d-fly.pages.dev/papers/plains-zebra-stripes-grazing-and-migration-routes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "common-brushtail-possum-nocturnal-browsing-and-invasive-spread",
-      "title": "Common brushtail possum nocturnal browsing and invasive spread in New Zealand forests",
+      "slug": "przewalski-horse-reintroduction-steppe-and-genetics",
+      "title": "Przewalski horse reintroduction, steppe grazing and genetic rescue in Mongolia",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/common-brushtail-possum-nocturnal-browsing-and-invasive-spread.html",
+      "url": "https://d-fly.pages.dev/papers/przewalski-horse-reintroduction-steppe-and-genetics.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "common-warthog-burrows-grazing-and-drought",
-      "title": "Common warthog burrows, kneeling grazing and drought survival in African savannas",
+      "slug": "pyrenean-desman-stream-invertebrates-and-river-quality",
+      "title": "Pyrenean desman stream invertebrates, sensitive snouts and river quality",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/common-warthog-burrows-grazing-and-drought.html",
+      "url": "https://d-fly.pages.dev/papers/pyrenean-desman-stream-invertebrates-and-river-quality.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "eastern-barred-bandicoot-digging-grasslands-and-reintroduction",
-      "title": "Eastern barred bandicoot digging, grassland invertebrates and fenced reintroduction",
+      "slug": "red-necked-wallaby-forest-edges-and-grazing",
+      "title": "Red-necked wallaby forest edge grazing, solitary ranging and fire mosaics",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eastern-barred-bandicoot-digging-grasslands-and-reintroduction.html",
+      "url": "https://d-fly.pages.dev/papers/red-necked-wallaby-forest-edges-and-grazing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "eurasian-badger-setts-earthworms-and-tuberculosis",
-      "title": "Eurasian badger setts, earthworm foraging and bovine tuberculosis debates",
+      "slug": "red-squirrel-conifer-seeds-and-grey-squirrel-competition",
+      "title": "Red squirrel conifer seed caching and competition with introduced grey squirrels",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eurasian-badger-setts-earthworms-and-tuberculosis.html",
+      "url": "https://d-fly.pages.dev/papers/red-squirrel-conifer-seeds-and-grey-squirrel-competition.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "european-bison-forest-grazing-and-rewilding",
-      "title": "European bison forest grazing, genetic bottlenecks and rewilding across Europe",
+      "slug": "sloth-bear-termite-digging-and-human-encounters",
+      "title": "Sloth bear termite digging, nocturnal foraging and human encounters in dry forests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/european-bison-forest-grazing-and-rewilding.html",
+      "url": "https://d-fly.pages.dev/papers/sloth-bear-termite-digging-and-human-encounters.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "european-hamster-burrows-cereal-fields-and-decline",
-      "title": "European hamster burrows, cereal field feeding and steep population decline",
+      "slug": "spotted-hyena-clans-rank-and-scavenging",
+      "title": "Spotted hyena clans, inherited rank and scavenging in Serengeti food webs",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/european-hamster-burrows-cereal-fields-and-decline.html",
+      "url": "https://d-fly.pages.dev/papers/spotted-hyena-clans-rank-and-scavenging.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "european-rabbit-warrens-grazing-and-keystone-prey",
-      "title": "European rabbit warrens, close grazing and keystone prey in Iberian scrub",
+      "slug": "springbok-pronking-arid-grasslands-and-mobility",
+      "title": "Springbok pronking, arid grassland mobility and drought tracking in the Karoo",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/european-rabbit-warrens-grazing-and-keystone-prey.html",
+      "url": "https://d-fly.pages.dev/papers/springbok-pronking-arid-grasslands-and-mobility.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "european-wildcat-forest-hunting-and-hybridisation",
-      "title": "European wildcat forest hunting, rodent prey and hybridisation with domestic cats",
+      "slug": "sugar-glider-gliding-membranes-and-tree-hollows",
+      "title": "Sugar glider gliding membranes, sap feeding and tree hollow networks",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/european-wildcat-forest-hunting-and-hybridisation.html",
+      "url": "https://d-fly.pages.dev/papers/sugar-glider-gliding-membranes-and-tree-hollows.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "gaur-forest-grazing-herds-and-disease-interface",
-      "title": "Gaur forest grazing, herd vigilance and disease interfaces with village cattle",
+      "slug": "tasmanian-devil-facial-tumour-and-scavenging",
+      "title": "Tasmanian devil facial tumour disease, scavenging and evolutionary rescue",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gaur-forest-grazing-herds-and-disease-interface.html",
+      "url": "https://d-fly.pages.dev/papers/tasmanian-devil-facial-tumour-and-scavenging.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "gemsbok-desert-water-economy-and-horns",
-      "title": "Gemsbok desert water economy, straight horns and Kalahari dune foraging",
+      "slug": "wild-yak-tibetan-plateau-grazing-and-hybridisation",
+      "title": "Wild yak grazing, cold adaptation and hybridisation on the Tibetan Plateau",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gemsbok-desert-water-economy-and-horns.html",
+      "url": "https://d-fly.pages.dev/papers/wild-yak-tibetan-plateau-grazing-and-hybridisation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "greater-horseshoe-bat-echolocation-roosts-and-pasture",
-      "title": "Greater horseshoe bat echolocation, maternity roosts and grazed pasture insects",
+      "slug": "barn-owl-heart-face-hunting-rough-grassland-and-rodent-cycles",
+      "title": "Barn owl facial discs, silent hunting over rough grassland and rodent cycles",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/greater-horseshoe-bat-echolocation-roosts-and-pasture.html",
+      "url": "https://d-fly.pages.dev/papers/barn-owl-heart-face-hunting-rough-grassland-and-rodent-cycles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
