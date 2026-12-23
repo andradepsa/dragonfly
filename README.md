@@ -400,3 +400,6 @@ Atualização registrada em 2026-12-23, horário de São Paulo. Este projeto do 
 - Esperar o limite voltar; temos tempo.
 - Futuramente podemos voltar a olhar, corrigindo só a integração, sem alterar o formato do paper nem o formato do programa.
 - Manter as duas páginas, Cloudflare e Netlify: trocar quando uma bater o limite e voltar quando renovar.
+
+## Correção PDF/LaTeX/identificador — 23/12/2026 19:41 (-03)
+Programinha `fix_links()` (19 linhas) no fim de `program/sync_central.py`, sem alterar o indexador: mantém regras genéricas em `_redirects` (`/r/`, `/urn/`, `/api/resolve/`, `/download` -> `resolver.html`), 1ª vez p/ todo o site, artigo novo já nasce coberto. Resolver sabe PDF/LaTeX pelo link (`file`/`to`/`slug`/`discipline`) e o identificador pelo `resolve-map.json`. Organograma: sync_central (indexador, intacto) -> fix_links -> _redirects -> resolver.html -> artigo/PDF/LaTeX.
