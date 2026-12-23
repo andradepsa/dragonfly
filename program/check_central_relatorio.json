@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 05:00:15 -03",
+  "gerado_em": "2026-12-23 05:02:21 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10680,
+    "catalogo_total": 10696,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6407
+    "restantes": 6398
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6407",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6398",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth",
-      "title": "Indigo vat dyeing: leucoindigo reduction, fibre uptake and air oxidation back to blue cloth",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth.html",
+      "slug": "brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation",
+      "title": "Why large grains rise in a shaken mixture: void filling, convection, percolation and the reverse Brazil nut effect",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,235 @@
       "erros": []
     },
     {
-      "slug": "gene-drive-mosquitoes-ecological-intervention-consent",
-      "title": "Gene Drives: Mosquitoes, Ecological Intervention, and Consent",
+      "slug": "brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960",
+      "title": "Cold Cellars, Heavy Barrels: Brewery Cellarmen, Beer Draymen and Urban Thirst in Brazil, 1880-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "who-global-malaria-eradication-programme-1955-1969-ddt",
+      "title": "Spraying the World: The WHO Global Malaria Eradication Programme, DDT and the Limits of Vertical Public Health, 1955-1969",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/who-global-malaria-eradication-programme-1955-1969-ddt.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "eniac-1945-women-programmers-ballistics-computing-pennsylvania",
+      "title": "Programming by Cable and Switch: ENIAC, Its Women Programmers and the Birth of Electronic Computing, 1945-1955",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/eniac-1945-women-programmers-ballistics-computing-pennsylvania.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bell-laboratories-transistor-1947-1956-solid-state-industry",
+      "title": "The Crystal That Replaced the Tube: Bell Laboratories, the Transistor of 1947 and the Making of Solid-State Industry",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/bell-laboratories-transistor-1947-1956-solid-state-industry.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cern-founding-1954-european-particle-physics-collaboration-geneva",
+      "title": "A Laboratory Without a Country: The Founding of CERN in 1954 and the Invention of European Big Science",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/cern-founding-1954-european-particle-physics-collaboration-geneva.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "salk-polio-vaccine-field-trial-1954-march-of-dimes-children",
+      "title": "One Million Children: The 1954 Salk Polio Vaccine Field Trial, the March of Dimes and the Making of Mass Prevention",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/salk-polio-vaccine-field-trial-1954-march-of-dimes-children.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "insulin-discovery-toronto-1921-1923-patent-connaught-laboratories",
+      "title": "From Dog Pancreas to Drug Factory: Insulin in Toronto, 1921-1923, and the Birth of a Manufactured Hormone",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/insulin-discovery-toronto-1921-1923-patent-connaught-laboratories.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "flexner-report-1910-medical-education-reform-united-states-canada",
+      "title": "Closing the Diploma Mills: The Flexner Report of 1910 and the Remaking of Medical Education in North America",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/flexner-report-1910-medical-education-reform-united-states-canada.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pasteur-institute-paris-rabies-serum-therapy-network-1885-1914",
+      "title": "Rabies, Serum and Subscription: The Pasteur Institute in Paris and Its Global Laboratory Network, 1885-1914",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/pasteur-institute-paris-rabies-serum-therapy-network-1885-1914.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "supermarket-cashiers-checkouts-self-service-brazil-1953-2000",
+      "title": "At the Checkout: Supermarket Cashiers, Self-Service and Consumer Labour in Brazil, 1953-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/supermarket-cashiers-checkouts-self-service-brazil-1953-2000.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970",
+      "title": "On the Scaffold: Construction Labourers, Building Booms and Accidents in Brazilian Cities, 1890-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980",
+      "title": "The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "waiters-cafes-restaurants-tips-unions-brazil-1880-1960",
+      "title": "Between Kitchen and Table: Waiters, Tips and Union Sociability in Brazilian Cafes, 1880-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/waiters-cafes-restaurants-tips-unions-brazil-1880-1960.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "apartment-doormen-porters-keys-residents-brazil-1920-1990",
+      "title": "Keys at the Lobby Desk: Apartment Doormen, Residents and Threshold Labour in Brazil, 1920-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/apartment-doormen-porters-keys-residents-brazil-1920-1990.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "postal-carriers-letter-routes-postboxes-brazil-1844-1970",
+      "title": "Walking the Letter Route: Postal Carriers, Postboxes and Address Knowledge in Brazil, 1844-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/postal-carriers-letter-routes-postboxes-brazil-1844-1970.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "krauss-expanded-field-sculpture-medium-specificity",
+      "title": "Krauss and the Expanded Field: Sculpture after Modernist Medium Specificity",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/gene-drive-mosquitoes-ecological-intervention-consent.html",
+      "url": "https://d-fly.pages.dev/papers/krauss-expanded-field-sculpture-medium-specificity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,280 +278,10 @@
       "erros": []
     },
     {
-      "slug": "ocean-commons-deep-sea-governance-justice",
-      "title": "Ocean Commons: Deep-Sea Governance and Global Justice",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ocean-commons-deep-sea-governance-justice.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "olfactory-aesthetics-perfume-memory-smell-art",
-      "title": "Olfactory Aesthetics: Perfume, Memory, and Smell as Art",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/olfactory-aesthetics-perfume-memory-smell-art.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "plant-ethics-vegetal-agency-moral-considerability",
-      "title": "Plant Ethics: Vegetal Agency and Moral Considerability",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/plant-ethics-vegetal-agency-moral-considerability.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "recommendation-systems-taste-formation-cultural-discovery",
-      "title": "Recommendation Systems: Taste Formation and Cultural Discovery",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/recommendation-systems-taste-formation-cultural-discovery.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "said-orientalism-representation-power-knowledge-empire",
-      "title": "Said on Orientalism: Representation, Power, and Imperial Knowledge",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/said-orientalism-representation-power-knowledge-empire.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "prison-labour-wages-compulsion-rehabilitation",
-      "title": "Prison Labour and Wages: Rehabilitation or Exploitation Behind Bars",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/prison-labour-wages-compulsion-rehabilitation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polygraph-screening-employment-truth",
-      "title": "Polygraph Screening at Work: Truth Machines and False Accusations",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/polygraph-screening-employment-truth.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "drug-testing-benefit-recipients-suspicion",
-      "title": "Drug Testing Benefit Recipients: Suspicion, Stigma and Public Money",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/drug-testing-benefit-recipients-suspicion.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "executive-pay-ratios-ownership-governance",
-      "title": "Executive Pay Ratios: Desert, Ownership and Corporate Governance",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/executive-pay-ratios-ownership-governance.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "congestion-pricing-drivers-equity-cities",
-      "title": "Congestion Pricing: Efficiency, Equity and the Right to Drive",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/congestion-pricing-drivers-equity-cities.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "electricity-disconnection-nonpayment-vulnerability",
-      "title": "Disconnecting Electricity for Nonpayment: Debt Collection Against Basic Needs",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/electricity-disconnection-nonpayment-vulnerability.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dark-patterns-consent-online-manipulation",
-      "title": "Dark Patterns: Manipulative Design and the Quality of Consent",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/dark-patterns-consent-online-manipulation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "deplatforming-speech-private-governance",
-      "title": "Deplatforming: Private Governance of Public Speech",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/deplatforming-speech-private-governance.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "private-jets-taxation-climate-luxury",
-      "title": "Private Jets: Luxury Emissions and Fair Climate Burdens",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/private-jets-taxation-climate-luxury.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "right-to-repair-ownership-manufacturers",
-      "title": "The Right to Repair: Ownership Against Manufacturer Control",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/right-to-repair-ownership-manufacturers.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ocean-iron-fertilisation-climate-experimentation",
-      "title": "Ocean Iron Fertilisation: Climate Experimentation in a Shared Ocean",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ocean-iron-fertilisation-climate-experimentation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "de-extinction-species-revival-obligations",
-      "title": "De-extinction: Reviving Species and the Duties We Create",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/de-extinction-species-revival-obligations.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "saviour-siblings-hla-typing-children",
-      "title": "Saviour Siblings: Conceiving a Child to Save Another",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/saviour-siblings-hla-typing-children.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "torrent-duck-white-water-swimming-stiff-tail-and-andean-rapids",
-      "title": "Torrent duck: White-water swimming, stiff tail and Andean rapids",
+      "slug": "taxus-yew-taxol-bark-conservation",
+      "title": "Taxus yew trees, taxol chemistry and bark harvest conservation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/torrent-duck-white-water-swimming-stiff-tail-and-andean-rapids.html",
+      "url": "https://d-fly.pages.dev/papers/taxus-yew-taxol-bark-conservation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,25 +293,10 @@
       "erros": []
     },
     {
-      "slug": "conscientious-tax-resistance-war-funding",
-      "title": "Conscientious Tax Resistance: Refusing to Fund War",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/conscientious-tax-resistance-war-funding.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nanopore-sequencing-pore-current-base-calling",
-      "title": "Nanopore sequencing: pore currents, motor proteins and base calling",
+      "slug": "black-rat-snake-climbing-constriction-rodent-control-and-barn-refuges",
+      "title": "Black rat snake: climbing constriction, rodent control and barn refuges",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/nanopore-sequencing-pore-current-base-calling.html",
+      "url": "https://d-fly.pages.dev/papers/black-rat-snake-climbing-constriction-rodent-control-and-barn-refuges.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "prestin-electromotility-outer-hair-cell-cochlear-amplification",
-      "title": "Prestin electromotility, outer hair cell amplification and cochlear frequency selectivity in hearing",
+      "slug": "brazilian-merganser-sawbill-fishing-tree-hole-nests-and-pristine-river-rarity",
+      "title": "Brazilian merganser: Sawbill fishing, tree-hole nests and pristine river rarity",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/prestin-electromotility-outer-hair-cell-cochlear-amplification.html",
+      "url": "https://d-fly.pages.dev/papers/brazilian-merganser-sawbill-fishing-tree-hole-nests-and-pristine-river-rarity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +323,70 @@
       "erros": []
     },
     {
-      "slug": "line1-retrotransposons-genome-instability-mosaicism",
-      "title": "LINE-1 Retrotransposons, Somatic Mosaicism and Genome Instability in Human Cells",
+      "slug": "rpe65-retinoid-isomerase-visual-cycle-photoreceptor-chromophore",
+      "title": "RPE65 retinoid isomerase, visual cycle regeneration and photoreceptor chromophore supply in retina",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/line1-retrotransposons-genome-instability-mosaicism.html",
+      "url": "https://d-fly.pages.dev/papers/rpe65-retinoid-isomerase-visual-cycle-photoreceptor-chromophore.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "synthetic-genetic-circuit-toggle-switch-repressilator",
+      "title": "Synthetic genetic circuits: toggle switches and the repressilator oscillator",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/synthetic-genetic-circuit-toggle-switch-repressilator.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "prc2-h3k27-trimethylation-polycomb-repression",
+      "title": "Polycomb PRC2 and H3K27 Trimethylation in Heritable Gene Repression",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/prc2-h3k27-trimethylation-polycomb-repression.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "juniper-berry-cones-bird-dispersal-mountains",
+      "title": "Juniper berry-like cones, bird dispersal and mountain shrub ecology",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/juniper-berry-cones-bird-dispersal-mountains.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "common-garter-snake-communal-dens-live-birth-and-wetland-prey",
+      "title": "Common garter snake: communal dens, live birth and wetland prey",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/common-garter-snake-communal-dens-live-birth-and-wetland-prey.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
