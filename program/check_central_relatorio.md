@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 04:00:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 04:04:19 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10327
+- catalogo_total: 10393
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 04:00:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6279
+- restantes: 6320
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6279
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6320
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS polypropylene-donor-stereoregularity-ziegler-natta-catalyst-control
-- titulo: Polypropylene donor stereoregularity Ziegler Natta catalyst control
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/polypropylene-donor-stereoregularity-ziegler-natta-catalyst-control.html
+### PASS harvestman-opiliones-long-legs-chemical-defence
+- titulo: Harvestmen: long legs, scent glands and life without venom or silk
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/harvestman-opiliones-long-legs-chemical-defence.html
 - erro: nenhum
 
-### PASS acetylene-selective-hydrogenation-palladium-silver-catalyst-ageing
-- titulo: Acetylene selective hydrogenation palladium silver catalyst ageing
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/acetylene-selective-hydrogenation-palladium-silver-catalyst-ageing.html
+### PASS heteropod-atlanta-transparent-swimming-snails
+- titulo: Heteropods: Atlanta and transparent swimming snails of open oceans
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/heteropod-atlanta-transparent-swimming-snails.html
 - erro: nenhum
 
-### PASS crude-desalter-emulsion-rag-layer-interface-control
-- titulo: Crude desalter emulsion rag layer interface control
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/crude-desalter-emulsion-rag-layer-interface-control.html
+### PASS janthina-violet-snail-bubble-raft
+- titulo: Janthina: violet snails floating on bubble rafts at the sea surface
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/janthina-violet-snail-bubble-raft.html
 - erro: nenhum
 
-### PASS asphaltene-precipitation-solvent-deasphalting-propane-selectivity
-- titulo: Asphaltene precipitation solvent deasphalting propane selectivity
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/asphaltene-precipitation-solvent-deasphalting-propane-selectivity.html
+### PASS loriciferan-anoxic-sediment-lorica
+- titulo: Loriciferans in anoxic sediment: the lorica and life without oxygen
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/loriciferan-anoxic-sediment-lorica.html
 - erro: nenhum
 
-### PASS wax-deposition-pour-point-depressant-crude-oil-pipelines
-- titulo: Wax deposition pour point depressant crude oil pipelines
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/wax-deposition-pour-point-depressant-crude-oil-pipelines.html
+### PASS magnapinna-bigfin-squid-elbowed-arms
+- titulo: Magnapinna: bigfin squids with elbowed arms in the deep ocean
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/magnapinna-bigfin-squid-elbowed-arms.html
 - erro: nenhum
 
-### PASS imidazoline-corrosion-inhibitor-adsorption-carbon-dioxide-pipelines
-- titulo: Imidazoline corrosion inhibitor adsorption carbon dioxide pipelines
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/imidazoline-corrosion-inhibitor-adsorption-carbon-dioxide-pipelines.html
+### PASS mantophasmatodean-heelwalker-namib-desert
+- titulo: Mantophasmatodeans: heelwalkers, a new insect order from the Namib
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mantophasmatodean-heelwalker-namib-desert.html
 - erro: nenhum
 
-### PASS produced-water-reinjection-barium-sulphate-scale-inhibitor-adsorption
-- titulo: Produced water reinjection barium sulphate scale inhibitor adsorption
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/produced-water-reinjection-barium-sulphate-scale-inhibitor-adsorption.html
+### PASS metridium-plumose-anemone-filter-feeding
+- titulo: Metridium: plumose anemones filtering currents on cold-water reefs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/metridium-plumose-anemone-filter-feeding.html
 - erro: nenhum
 
-### PASS phosphate-rock-separation-fatty-acid-collector-silica-rejection
-- titulo: Phosphate rock separation fatty acid collector silica rejection
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/phosphate-rock-separation-fatty-acid-collector-silica-rejection.html
+### PASS micrognathozoan-limnognathia-moss-springs
+- titulo: Micrognathozoans: Limnognathia, complex jaws and cold moss springs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/micrognathozoan-limnognathia-moss-springs.html
 - erro: nenhum
 
-### PASS urease-inhibitor-nbpt-urea-hydrolysis-delay-in-warm-soils
-- titulo: Urease inhibitor NBPT urea hydrolysis delay in warm soils
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/urease-inhibitor-nbpt-urea-hydrolysis-delay-in-warm-soils.html
+### PASS mysid-opossum-shrimp-brood-pouch
+- titulo: Mysids: opossum shrimps brooding young in a marsupium
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mysid-opossum-shrimp-brood-pouch.html
 - erro: nenhum
 
-### PASS aroma-encapsulation-spray-drying-maltodextrin-wall-oxidation
-- titulo: Aroma encapsulation spray drying maltodextrin wall oxidation
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/aroma-encapsulation-spray-drying-maltodextrin-wall-oxidation.html
+### PASS mystacocarid-interstitial-crustacean-beaches
+- titulo: Mystacocarids: moustache shrimps living between beach sand grains
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mystacocarid-interstitial-crustacean-beaches.html
 - erro: nenhum
 
-### PASS whey-protein-hydrolysis-bitterness-peptide-release-control
-- titulo: Whey protein hydrolysis bitterness peptide release control
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/whey-protein-hydrolysis-bitterness-peptide-release-control.html
+### PASS palpigrade-microwhip-scorpion-soil
+- titulo: Palpigrades: microwhip scorpions in soil pores and cave darkness
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/palpigrade-microwhip-scorpion-soil.html
 - erro: nenhum
 
-### PASS octenyl-succinic-anhydride-starch-degree-of-substitution-control
-- titulo: Octenyl succinic anhydride starch degree of substitution control
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/octenyl-succinic-anhydride-starch-degree-of-substitution-control.html
+### PASS pentastomid-tongue-worm-reptile-parasites
+- titulo: Pentastomids: tongue worms parasitising reptile lungs and airways
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/pentastomid-tongue-worm-reptile-parasites.html
 - erro: nenhum
 
-### PASS cellulose-nanocrystal-sulphuric-acid-hydrolysis-surface-charge
-- titulo: Cellulose nanocrystal sulphuric acid hydrolysis surface charge
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/cellulose-nanocrystal-sulphuric-acid-hydrolysis-surface-charge.html
+### PASS phoronid-horseshoe-worm-lophophore-tubes
+- titulo: Phoronids: horseshoe worms, lophophores and chitinous tubes in sediment
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/phoronid-horseshoe-worm-lophophore-tubes.html
 - erro: nenhum
 
-### PASS reductive-lignin-depolymerisation-monomer-yield-and-catalyst-recovery
-- titulo: Reductive lignin depolymerisation monomer yield and catalyst recovery
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/reductive-lignin-depolymerisation-monomer-yield-and-catalyst-recovery.html
+### PASS proturan-conehead-soil-hexapods
+- titulo: Proturans: conehead hexapods walking on four legs through soil
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/proturan-conehead-soil-hexapods.html
 - erro: nenhum
 
-### PASS black-liquor-recovery-boiler-sulphidity-and-smelt-chemistry
-- titulo: Black liquor recovery boiler sulphidity and smelt chemistry
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/black-liquor-recovery-boiler-sulphidity-and-smelt-chemistry.html
+### PASS pseudoscorpion-phoresy-book-scorpions
+- titulo: Pseudoscorpions: book scorpions, silk nests and phoretic journeys
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/pseudoscorpion-phoresy-book-scorpions.html
 - erro: nenhum
 
-### PASS chlorine-dioxide-pulp-bleaching-lignin-oxidation-selectivity
-- titulo: Chlorine dioxide pulp bleaching lignin oxidation selectivity
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/chlorine-dioxide-pulp-bleaching-lignin-oxidation-selectivity.html
+### PASS renilla-sea-pansy-bioluminescent-colonies
+- titulo: Renilla: sea pansies glowing blue in sandy shallows
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/renilla-sea-pansy-bioluminescent-colonies.html
 - erro: nenhum
 
-### PASS fenton-treatment-dye-wastewater-iron-sludge-minimisation
-- titulo: Fenton treatment dye wastewater iron sludge minimisation
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/fenton-treatment-dye-wastewater-iron-sludge-minimisation.html
+### PASS ricinuleid-hooded-tickspider-rainforest-litter
+- titulo: Ricinuleids: hooded tickspiders with a movable cucullus shield
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ricinuleid-hooded-tickspider-rainforest-litter.html
 - erro: nenhum
 
-### PASS persulphate-advanced-oxidation-activation-by-chelated-iron
-- titulo: Persulphate advanced oxidation activation by chelated iron
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/persulphate-advanced-oxidation-activation-by-chelated-iron.html
+### PASS halimeda-tuna-calcified-green-alga-reef-sand-production
+- titulo: Halimeda tuna calcified segments crumble into reef sand across tropical lagoons
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/halimeda-tuna-calcified-green-alga-reef-sand-production.html
 - erro: nenhum
 
-### PASS foam-fractionation-capture-of-persistent-surfactants-from-leachate
-- titulo: Foam fractionation capture of persistent surfactants from leachate
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/foam-fractionation-capture-of-persistent-surfactants-from-leachate.html
+### PASS heliamphora-nutans-sun-pitcher-tepui-summit-rain
+- titulo: Heliamphora nutans sun pitcher drains excess rain on tepui summits
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/heliamphora-nutans-sun-pitcher-tepui-summit-rain.html
 - erro: nenhum
 
-### PASS amine-sorbent-oxidative-degradation-in-direct-air-capture
-- titulo: Amine sorbent oxidative degradation in direct air capture
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/amine-sorbent-oxidative-degradation-in-direct-air-capture.html
+### PASS hydnora-africana-underground-parasite-beetle-pollination-karoo
+- titulo: Hydnora africana hides underground and traps beetles for pollination in the Karoo
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/hydnora-africana-underground-parasite-beetle-pollination-karoo.html
 - erro: nenhum
 
-### PASS basalt-carbon-dioxide-mineralisation-injection-well-carbonate-scaling
-- titulo: Basalt carbon dioxide mineralisation injection well carbonate scaling
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/basalt-carbon-dioxide-mineralisation-injection-well-carbonate-scaling.html
+### PASS hydnum-repandum-hedgehog-mushroom-tooth-spores-woods
+- titulo: Hydnum repandum hedgehog mushroom drops spores from teeth under woodland caps
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/hydnum-repandum-hedgehog-mushroom-tooth-spores-woods.html
 - erro: nenhum
 
-### PASS ammonia-cracking-ruthenium-catalyst-sulphur-guard-bed-design
-- titulo: Ammonia cracking ruthenium catalyst sulphur guard bed design
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/ammonia-cracking-ruthenium-catalyst-sulphur-guard-bed-design.html
+### PASS inonotus-obliquus-chaga-birch-canker-northern-forests
+- titulo: Inonotus obliquus chaga forms sterile cankers on birch in northern forests
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/inonotus-obliquus-chaga-birch-canker-northern-forests.html
 - erro: nenhum
 
-### PASS alkaline-electrolysis-diaphragm-gas-crossover-at-low-load
-- titulo: Alkaline electrolysis diaphragm gas crossover at low load
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/alkaline-electrolysis-diaphragm-gas-crossover-at-low-load.html
+### PASS isoetes-lacustris-quillwort-lake-bottoms-carbon-uptake
+- titulo: Isoetes lacustris quillwort absorbs carbon through roots on lake bottoms
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/isoetes-lacustris-quillwort-lake-bottoms-carbon-uptake.html
 - erro: nenhum
 
-### PASS proton-exchange-membrane-anode-iridium-loading-reduction
-- titulo: Proton exchange membrane anode iridium loading reduction
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/proton-exchange-membrane-anode-iridium-loading-reduction.html
+### PASS karenia-brevis-red-tide-brevetoxin-florida-coasts
+- titulo: Karenia brevis red tides release brevetoxins along Florida Gulf coasts
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/karenia-brevis-red-tide-brevetoxin-florida-coasts.html
 - erro: nenhum
 
-### PASS zinc-bromine-storage-electrolyte-bromine-complexing-agents
-- titulo: Zinc bromine storage electrolyte bromine complexing agents
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/zinc-bromine-storage-electrolyte-bromine-complexing-agents.html
+### PASS lactarius-deliciosus-saffron-milkcap-pine-forests-mediterranean
+- titulo: Lactarius deliciosus saffron milkcap bleeds orange latex in Mediterranean pine forests
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/lactarius-deliciosus-saffron-milkcap-pine-forests-mediterranean.html
 - erro: nenhum

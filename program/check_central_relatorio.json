@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 04:00:19 -03",
+  "gerado_em": "2026-12-23 04:04:19 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10327,
+    "catalogo_total": 10393,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6279
+    "restantes": 6320
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6279",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6320",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "polypropylene-donor-stereoregularity-ziegler-natta-catalyst-control",
-      "title": "Polypropylene donor stereoregularity Ziegler Natta catalyst control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/polypropylene-donor-stereoregularity-ziegler-natta-catalyst-control.html",
+      "slug": "harvestman-opiliones-long-legs-chemical-defence",
+      "title": "Harvestmen: long legs, scent glands and life without venom or silk",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/harvestman-opiliones-long-legs-chemical-defence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "acetylene-selective-hydrogenation-palladium-silver-catalyst-ageing",
-      "title": "Acetylene selective hydrogenation palladium silver catalyst ageing",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/acetylene-selective-hydrogenation-palladium-silver-catalyst-ageing.html",
+      "slug": "heteropod-atlanta-transparent-swimming-snails",
+      "title": "Heteropods: Atlanta and transparent swimming snails of open oceans",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/heteropod-atlanta-transparent-swimming-snails.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "crude-desalter-emulsion-rag-layer-interface-control",
-      "title": "Crude desalter emulsion rag layer interface control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/crude-desalter-emulsion-rag-layer-interface-control.html",
+      "slug": "janthina-violet-snail-bubble-raft",
+      "title": "Janthina: violet snails floating on bubble rafts at the sea surface",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/janthina-violet-snail-bubble-raft.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "asphaltene-precipitation-solvent-deasphalting-propane-selectivity",
-      "title": "Asphaltene precipitation solvent deasphalting propane selectivity",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/asphaltene-precipitation-solvent-deasphalting-propane-selectivity.html",
+      "slug": "loriciferan-anoxic-sediment-lorica",
+      "title": "Loriciferans in anoxic sediment: the lorica and life without oxygen",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/loriciferan-anoxic-sediment-lorica.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "wax-deposition-pour-point-depressant-crude-oil-pipelines",
-      "title": "Wax deposition pour point depressant crude oil pipelines",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/wax-deposition-pour-point-depressant-crude-oil-pipelines.html",
+      "slug": "magnapinna-bigfin-squid-elbowed-arms",
+      "title": "Magnapinna: bigfin squids with elbowed arms in the deep ocean",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/magnapinna-bigfin-squid-elbowed-arms.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "imidazoline-corrosion-inhibitor-adsorption-carbon-dioxide-pipelines",
-      "title": "Imidazoline corrosion inhibitor adsorption carbon dioxide pipelines",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/imidazoline-corrosion-inhibitor-adsorption-carbon-dioxide-pipelines.html",
+      "slug": "mantophasmatodean-heelwalker-namib-desert",
+      "title": "Mantophasmatodeans: heelwalkers, a new insect order from the Namib",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mantophasmatodean-heelwalker-namib-desert.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "produced-water-reinjection-barium-sulphate-scale-inhibitor-adsorption",
-      "title": "Produced water reinjection barium sulphate scale inhibitor adsorption",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/produced-water-reinjection-barium-sulphate-scale-inhibitor-adsorption.html",
+      "slug": "metridium-plumose-anemone-filter-feeding",
+      "title": "Metridium: plumose anemones filtering currents on cold-water reefs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/metridium-plumose-anemone-filter-feeding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "phosphate-rock-separation-fatty-acid-collector-silica-rejection",
-      "title": "Phosphate rock separation fatty acid collector silica rejection",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/phosphate-rock-separation-fatty-acid-collector-silica-rejection.html",
+      "slug": "micrognathozoan-limnognathia-moss-springs",
+      "title": "Micrognathozoans: Limnognathia, complex jaws and cold moss springs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/micrognathozoan-limnognathia-moss-springs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "urease-inhibitor-nbpt-urea-hydrolysis-delay-in-warm-soils",
-      "title": "Urease inhibitor NBPT urea hydrolysis delay in warm soils",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/urease-inhibitor-nbpt-urea-hydrolysis-delay-in-warm-soils.html",
+      "slug": "mysid-opossum-shrimp-brood-pouch",
+      "title": "Mysids: opossum shrimps brooding young in a marsupium",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mysid-opossum-shrimp-brood-pouch.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "aroma-encapsulation-spray-drying-maltodextrin-wall-oxidation",
-      "title": "Aroma encapsulation spray drying maltodextrin wall oxidation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/aroma-encapsulation-spray-drying-maltodextrin-wall-oxidation.html",
+      "slug": "mystacocarid-interstitial-crustacean-beaches",
+      "title": "Mystacocarids: moustache shrimps living between beach sand grains",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mystacocarid-interstitial-crustacean-beaches.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "whey-protein-hydrolysis-bitterness-peptide-release-control",
-      "title": "Whey protein hydrolysis bitterness peptide release control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/whey-protein-hydrolysis-bitterness-peptide-release-control.html",
+      "slug": "palpigrade-microwhip-scorpion-soil",
+      "title": "Palpigrades: microwhip scorpions in soil pores and cave darkness",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/palpigrade-microwhip-scorpion-soil.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "octenyl-succinic-anhydride-starch-degree-of-substitution-control",
-      "title": "Octenyl succinic anhydride starch degree of substitution control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/octenyl-succinic-anhydride-starch-degree-of-substitution-control.html",
+      "slug": "pentastomid-tongue-worm-reptile-parasites",
+      "title": "Pentastomids: tongue worms parasitising reptile lungs and airways",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/pentastomid-tongue-worm-reptile-parasites.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "cellulose-nanocrystal-sulphuric-acid-hydrolysis-surface-charge",
-      "title": "Cellulose nanocrystal sulphuric acid hydrolysis surface charge",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/cellulose-nanocrystal-sulphuric-acid-hydrolysis-surface-charge.html",
+      "slug": "phoronid-horseshoe-worm-lophophore-tubes",
+      "title": "Phoronids: horseshoe worms, lophophores and chitinous tubes in sediment",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/phoronid-horseshoe-worm-lophophore-tubes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "reductive-lignin-depolymerisation-monomer-yield-and-catalyst-recovery",
-      "title": "Reductive lignin depolymerisation monomer yield and catalyst recovery",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/reductive-lignin-depolymerisation-monomer-yield-and-catalyst-recovery.html",
+      "slug": "proturan-conehead-soil-hexapods",
+      "title": "Proturans: conehead hexapods walking on four legs through soil",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/proturan-conehead-soil-hexapods.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "black-liquor-recovery-boiler-sulphidity-and-smelt-chemistry",
-      "title": "Black liquor recovery boiler sulphidity and smelt chemistry",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/black-liquor-recovery-boiler-sulphidity-and-smelt-chemistry.html",
+      "slug": "pseudoscorpion-phoresy-book-scorpions",
+      "title": "Pseudoscorpions: book scorpions, silk nests and phoretic journeys",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/pseudoscorpion-phoresy-book-scorpions.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "chlorine-dioxide-pulp-bleaching-lignin-oxidation-selectivity",
-      "title": "Chlorine dioxide pulp bleaching lignin oxidation selectivity",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/chlorine-dioxide-pulp-bleaching-lignin-oxidation-selectivity.html",
+      "slug": "renilla-sea-pansy-bioluminescent-colonies",
+      "title": "Renilla: sea pansies glowing blue in sandy shallows",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/renilla-sea-pansy-bioluminescent-colonies.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "fenton-treatment-dye-wastewater-iron-sludge-minimisation",
-      "title": "Fenton treatment dye wastewater iron sludge minimisation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/fenton-treatment-dye-wastewater-iron-sludge-minimisation.html",
+      "slug": "ricinuleid-hooded-tickspider-rainforest-litter",
+      "title": "Ricinuleids: hooded tickspiders with a movable cucullus shield",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/ricinuleid-hooded-tickspider-rainforest-litter.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "persulphate-advanced-oxidation-activation-by-chelated-iron",
-      "title": "Persulphate advanced oxidation activation by chelated iron",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/persulphate-advanced-oxidation-activation-by-chelated-iron.html",
+      "slug": "halimeda-tuna-calcified-green-alga-reef-sand-production",
+      "title": "Halimeda tuna calcified segments crumble into reef sand across tropical lagoons",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/halimeda-tuna-calcified-green-alga-reef-sand-production.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "foam-fractionation-capture-of-persistent-surfactants-from-leachate",
-      "title": "Foam fractionation capture of persistent surfactants from leachate",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/foam-fractionation-capture-of-persistent-surfactants-from-leachate.html",
+      "slug": "heliamphora-nutans-sun-pitcher-tepui-summit-rain",
+      "title": "Heliamphora nutans sun pitcher drains excess rain on tepui summits",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/heliamphora-nutans-sun-pitcher-tepui-summit-rain.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "amine-sorbent-oxidative-degradation-in-direct-air-capture",
-      "title": "Amine sorbent oxidative degradation in direct air capture",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/amine-sorbent-oxidative-degradation-in-direct-air-capture.html",
+      "slug": "hydnora-africana-underground-parasite-beetle-pollination-karoo",
+      "title": "Hydnora africana hides underground and traps beetles for pollination in the Karoo",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/hydnora-africana-underground-parasite-beetle-pollination-karoo.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "basalt-carbon-dioxide-mineralisation-injection-well-carbonate-scaling",
-      "title": "Basalt carbon dioxide mineralisation injection well carbonate scaling",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/basalt-carbon-dioxide-mineralisation-injection-well-carbonate-scaling.html",
+      "slug": "hydnum-repandum-hedgehog-mushroom-tooth-spores-woods",
+      "title": "Hydnum repandum hedgehog mushroom drops spores from teeth under woodland caps",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/hydnum-repandum-hedgehog-mushroom-tooth-spores-woods.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "ammonia-cracking-ruthenium-catalyst-sulphur-guard-bed-design",
-      "title": "Ammonia cracking ruthenium catalyst sulphur guard bed design",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/ammonia-cracking-ruthenium-catalyst-sulphur-guard-bed-design.html",
+      "slug": "inonotus-obliquus-chaga-birch-canker-northern-forests",
+      "title": "Inonotus obliquus chaga forms sterile cankers on birch in northern forests",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/inonotus-obliquus-chaga-birch-canker-northern-forests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "alkaline-electrolysis-diaphragm-gas-crossover-at-low-load",
-      "title": "Alkaline electrolysis diaphragm gas crossover at low load",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/alkaline-electrolysis-diaphragm-gas-crossover-at-low-load.html",
+      "slug": "isoetes-lacustris-quillwort-lake-bottoms-carbon-uptake",
+      "title": "Isoetes lacustris quillwort absorbs carbon through roots on lake bottoms",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/isoetes-lacustris-quillwort-lake-bottoms-carbon-uptake.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "proton-exchange-membrane-anode-iridium-loading-reduction",
-      "title": "Proton exchange membrane anode iridium loading reduction",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/proton-exchange-membrane-anode-iridium-loading-reduction.html",
+      "slug": "karenia-brevis-red-tide-brevetoxin-florida-coasts",
+      "title": "Karenia brevis red tides release brevetoxins along Florida Gulf coasts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/karenia-brevis-red-tide-brevetoxin-florida-coasts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "zinc-bromine-storage-electrolyte-bromine-complexing-agents",
-      "title": "Zinc bromine storage electrolyte bromine complexing agents",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/zinc-bromine-storage-electrolyte-bromine-complexing-agents.html",
+      "slug": "lactarius-deliciosus-saffron-milkcap-pine-forests-mediterranean",
+      "title": "Lactarius deliciosus saffron milkcap bleeds orange latex in Mediterranean pine forests",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/lactarius-deliciosus-saffron-milkcap-pine-forests-mediterranean.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
