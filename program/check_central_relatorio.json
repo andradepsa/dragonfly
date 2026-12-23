@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 01:01:29 -03",
+  "gerado_em": "2026-12-23 01:13:04 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9631,
+    "catalogo_total": 9680,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,169 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6033
+    "restantes": 6057
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6033",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6057",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation",
-      "title": "Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation",
-      "title": "Why superglue bonds skin instantly: cyanoacrylate, surface moisture and anionic polymerisation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance",
-      "title": "Why a sourdough starter rises, falls and turns tangy: yeast gas, bacterial acids and the gluten that holds them",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "swimming-pool-green-hair-copper-keratin-complex-not-chlorine",
-      "title": "Why swimming pool hair turns green: copper-keratin complexes, not chlorine",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/swimming-pool-green-hair-copper-keratin-complex-not-chlorine.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tea-stains-mug-polyphenol-oxidation-iron-complex-film",
-      "title": "Why tea stains a mug: polyphenol oxidation, iron complexes and the ceramic film",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/tea-stains-mug-polyphenol-oxidation-iron-complex-film.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint",
-      "title": "Why a Strong Chlorine Smell Means Chloramines: Combined Chlorine and Breakpoint in Indoor Pools",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase",
-      "title": "Why Cut Grass Smells Green: Green Leaf Volatiles, cis-3-Hexenal and the Lipoxygenase Pathway",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "popcorn-kernels-popping-pericarp-steam-pressure-starch-foam",
-      "title": "Why Popcorn Kernels Pop: Pericarp Strength, Superheated Water, Steam Flashing and the Setting of a Starch Foam",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/popcorn-kernels-popping-pericarp-steam-pressure-starch-foam.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "silver-tarnishing-black-silver-sulfide-hydrogen-sulfide-air",
-      "title": "Why Silver Tarnishes Black: Silver Sulfide, Trace Sulfur Gases, and Safer Cleaning",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/silver-tarnishing-black-silver-sulfide-hydrogen-sulfide-air.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins",
-      "title": "Why red cabbage juice turns pink with vinegar and blue-green with soap",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "predictive-processing-precision-weighting-salience",
-      "title": "Precision Weighting, Salience and the Predictive Shaping of Experience",
+      "slug": "fur-farming-bans-animal-cruelty",
+      "title": "Banning Fur Farming: Luxury Pelts and Caged Wild Animals",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/predictive-processing-precision-weighting-salience.html",
+      "url": "https://d-fly.pages.dev/papers/fur-farming-bans-animal-cruelty.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "ai-sentencing-judges-algorithmic-discretion",
-      "title": "Algorithmic Sentencing Advice: Judges, Scores and Human Judgement",
+      "slug": "insulin-price-rationing-access-justice",
+      "title": "Rationing Insulin by Price: Survival Medicine and Market Failure",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ai-sentencing-judges-algorithmic-discretion.html",
+      "url": "https://d-fly.pages.dev/papers/insulin-price-rationing-access-justice.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "alcohol-minimum-unit-pricing-poverty",
-      "title": "Minimum Alcohol Pricing: Cheap Drink, Poverty and Harm",
+      "slug": "lead-pipe-replacement-neighborhood-priority",
+      "title": "Replacing Lead Pipes: Which Neighbourhoods Drink Safe Water First",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/alcohol-minimum-unit-pricing-poverty.html",
+      "url": "https://d-fly.pages.dev/papers/lead-pipe-replacement-neighborhood-priority.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "brachycephalic-dog-breeding-animal-suffering",
-      "title": "Breeding Flat-Faced Dogs: Cute Faces and Predictable Suffering",
+      "slug": "live-animal-export-ships-welfare",
+      "title": "Live Animal Exports by Sea: Long Voyages and Moral Distance",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/brachycephalic-dog-breeding-animal-suffering.html",
+      "url": "https://d-fly.pages.dev/papers/live-animal-export-ships-welfare.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "cannabis-legalization-expungement-past-convictions",
-      "title": "Legalizing Cannabis, Clearing Records: Repair After Prohibition",
+      "slug": "mandatory-minimum-sentences-judicial-discretion",
+      "title": "Mandatory Minimums: Sentencing Floors and the Vanishing Judge",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/cannabis-legalization-expungement-past-convictions.html",
+      "url": "https://d-fly.pages.dev/papers/mandatory-minimum-sentences-judicial-discretion.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "cocoa-child-labor-supply-chain-duties",
-      "title": "Child Labour in Cocoa: Chocolate, Poverty and Supply-Chain Duties",
+      "slug": "octopus-farming-sentience-aquaculture",
+      "title": "Farming Octopuses: Sentience, Solitude and Industrial Aquaculture",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/cocoa-child-labor-supply-chain-duties.html",
+      "url": "https://d-fly.pages.dev/papers/octopus-farming-sentience-aquaculture.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "corporal-punishment-schools-discipline-dignity",
-      "title": "Hitting Children at School: Corporal Punishment and Dignity",
+      "slug": "open-adoption-records-birth-certificates",
+      "title": "Open Adoption Records: Identity, Secrecy and Original Birth Certificates",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/corporal-punishment-schools-discipline-dignity.html",
+      "url": "https://d-fly.pages.dev/papers/open-adoption-records-birth-certificates.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "data-labeling-workers-ai-supply-chains",
-      "title": "The Hidden Labellers: Data Work Behind Artificial Intelligence",
+      "slug": "paid-parental-leave-fathers-care",
+      "title": "Paid Leave for Fathers: Care Work and the Gender Pay Gap",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/data-labeling-workers-ai-supply-chains.html",
+      "url": "https://d-fly.pages.dev/papers/paid-parental-leave-fathers-care.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "death-penalty-intellectual-disability-execution",
-      "title": "Executing People with Intellectual Disability: Culpability and Competence",
+      "slug": "pfas-pollution-polluter-pays-cleanup",
+      "title": "Forever Chemicals: PFAS Cleanup and the Polluter-Pays Principle",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/death-penalty-intellectual-disability-execution.html",
+      "url": "https://d-fly.pages.dev/papers/pfas-pollution-polluter-pays-cleanup.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "dynamic-pricing-groceries-essential-goods",
-      "title": "Dynamic Grocery Pricing: Surge Prices for Food and Fairness",
+      "slug": "school-admissions-lotteries-oversubscribed-places",
+      "title": "Lotteries for School Places: Fair Chances at Oversubscribed Schools",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/dynamic-pricing-groceries-essential-goods.html",
+      "url": "https://d-fly.pages.dev/papers/school-admissions-lotteries-oversubscribed-places.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "elephant-captivity-zoos-sanctuary-retirement",
-      "title": "Elephants in Zoos: Captivity, Conservation Claims and Sanctuary",
+      "slug": "sports-betting-advertising-gambling-harm",
+      "title": "Betting Ads Everywhere: Sports Gambling and Manufactured Addiction",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/elephant-captivity-zoos-sanctuary-retirement.html",
+      "url": "https://d-fly.pages.dev/papers/sports-betting-advertising-gambling-harm.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "ewaste-exports-informal-recyclers-health",
-      "title": "Exporting Electronic Waste: Informal Recyclers and Toxic Recovery",
+      "slug": "sugar-tax-regressivity-health-inequality",
+      "title": "Taxing Sugar: Regressive Prices and Unequal Health",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ewaste-exports-informal-recyclers-health.html",
+      "url": "https://d-fly.pages.dev/papers/sugar-tax-regressivity-health-inequality.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "foster-kinship-care-payments-relatives",
-      "title": "Paying Kinship Carers: Grandparents, Foster Care and Fair Support",
+      "slug": "union-recognition-card-check-employer-campaigns",
+      "title": "Recognizing Unions by Card Check: Worker Voice Without Intimidation",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/foster-kinship-care-payments-relatives.html",
+      "url": "https://d-fly.pages.dev/papers/union-recognition-card-check-employer-campaigns.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "four-day-working-week-productivity-time",
-      "title": "The Four-Day Week: Productivity, Time Poverty and Shared Gains",
+      "slug": "urban-tree-canopy-heat-equity-neighbourhoods",
+      "title": "Shade as Justice: Tree Canopy and Heat in Poor Neighbourhoods",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/four-day-working-week-productivity-time.html",
+      "url": "https://d-fly.pages.dev/papers/urban-tree-canopy-heat-equity-neighbourhoods.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +233,160 @@
       "erros": []
     },
     {
-      "slug": "frequent-flyer-levy-aviation-emissions",
-      "title": "Taxing Frequent Flyers: Aviation Emissions and Luxury Mobility",
+      "slug": "asylum-detention-alternatives-liberty",
+      "title": "Detaining Asylum Seekers: Liberty, Flight Risk and Alternatives",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/frequent-flyer-levy-aviation-emissions.html",
+      "url": "https://d-fly.pages.dev/papers/asylum-detention-alternatives-liberty.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ballot-signature-matching-voter-cure",
+      "title": "Signature Matching on Mail Ballots: Fraud Prevention or Quiet Disenfranchisement",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/ballot-signature-matching-voter-cure.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "birthright-citizenship-stateless-children",
+      "title": "Born Here, Belonging Nowhere: Birthright Citizenship and Stateless Children",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/birthright-citizenship-stateless-children.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "campaign-finance-disclosure-dark-money",
+      "title": "Dark Money in Elections: Disclosure, Speech and Political Equality",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/campaign-finance-disclosure-dark-money.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "civil-asset-forfeiture-property-due-process",
+      "title": "Civil Asset Forfeiture: Taking Property Without Convicting Its Owner",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/civil-asset-forfeiture-property-due-process.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "compulsory-national-service-civic-formation",
+      "title": "Compulsory National Service: Civic Formation or Forced Labour",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/compulsory-national-service-civic-formation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "emotion-recognition-schools-workplaces-ban",
+      "title": "Reading Faces by Machine: Emotion Recognition in Schools and Workplaces",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/emotion-recognition-schools-workplaces-ban.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "inheritance-tax-dynastic-wealth-opportunity",
+      "title": "Taxing Inheritance: Dynastic Wealth and Equal Starting Points",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/inheritance-tax-dynastic-wealth-opportunity.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "liver-transplant-alcohol-abstinence-rules",
+      "title": "Six Months Sober: Alcohol Abstinence Rules in Liver Allocation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/liver-transplant-alcohol-abstinence-rules.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nonconsensual-intimate-images-deepfake-remedy",
+      "title": "Synthetic Intimate Images: Deepfake Abuse and the Right to Removal",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/nonconsensual-intimate-images-deepfake-remedy.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "polygenic-embryo-screening-trait-selection",
+      "title": "Polygenic Embryo Screening: Choosing Children by Predicted Traits",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/polygenic-embryo-screening-trait-selection.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
