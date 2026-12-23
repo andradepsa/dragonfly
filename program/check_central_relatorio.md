@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 21:16:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 21:21:31 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7051
+- catalogo_total: 7074
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 21:16:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4349
+- restantes: 4347
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4349
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4347
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS gymnastics-score-slips-and-the-deduction-shorthand-judges-pass-to-runners
-- titulo: Gymnastics score slips and the deduction shorthand judges pass to runners
+### PASS seed-packet-sowing-instructions-and-the-calendar-hidden-in-short-imperatives
+- titulo: Seed packet sowing instructions and the calendar hidden in short imperatives
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/gymnastics-score-slips-and-the-deduction-shorthand-judges-pass-to-runners.html
+- url: https://d-fly.pages.dev/papers/seed-packet-sowing-instructions-and-the-calendar-hidden-in-short-imperatives.html
 - erro: nenhum
 
-### PASS herbarium-sheet-annotations-and-the-determination-slips-layered-over-old-names
-- titulo: Herbarium sheet annotations and the determination slips layered over old names
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/herbarium-sheet-annotations-and-the-determination-slips-layered-over-old-names.html
+### PASS beekeeping-suits-with-a-torn-veil-zip-repaired-before-the-season
+- titulo: Beekeeping suits with a torn veil zip repaired before the season
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/beekeeping-suits-with-a-torn-veil-zip-repaired-before-the-season.html
 - erro: nenhum
 
-### PASS heritage-tram-conductor-tickets-and-the-stage-fares-called-along-a-route
-- titulo: Heritage tram conductor tickets and the stage fares called along a route
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/heritage-tram-conductor-tickets-and-the-stage-fares-called-along-a-route.html
+### PASS broom-bristles-wearing-shorter-on-cobblestones-in-the-old-town-lanes
+- titulo: Broom bristles wearing shorter on cobblestones in the old town lanes
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/broom-bristles-wearing-shorter-on-cobblestones-in-the-old-town-lanes.html
 - erro: nenhum
 
-### PASS horse-show-dressage-tests-and-the-letters-around-an-arena-that-organise-movement
-- titulo: Horse show dressage tests and the letters around an arena that organise movement
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/horse-show-dressage-tests-and-the-letters-around-an-arena-that-organise-movement.html
+### PASS bus-stop-timetable-cases-fogging-on-cold-mornings-in-the-valley
+- titulo: Bus stop timetable cases fogging on cold mornings in the valley
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/bus-stop-timetable-cases-fogging-on-cold-mornings-in-the-valley.html
 - erro: nenhum
 
-### PASS ice-rink-skate-hire-tickets-and-the-size-words-exchanged-over-a-wet-counter
-- titulo: Ice rink skate hire tickets and the size words exchanged over a wet counter
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/ice-rink-skate-hire-tickets-and-the-size-words-exchanged-over-a-wet-counter.html
+### PASS canal-towpath-puddles-and-the-cyclists-who-splash-walkers-after-rain
+- titulo: Canal towpath puddles and the cyclists who splash walkers after rain
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/canal-towpath-puddles-and-the-cyclists-who-splash-walkers-after-rain.html
 - erro: nenhum
 
-### PASS kite-festival-ground-crew-calls-and-the-wind-window-words-that-launch-large-kites
-- titulo: Kite festival ground crew calls and the wind window words that launch large kites
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/kite-festival-ground-crew-calls-and-the-wind-window-words-that-launch-large-kites.html
+### PASS counting-migrating-swallows-over-the-reservoir-at-dusk-in-september
+- titulo: Counting migrating swallows over the reservoir at dusk in September
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/counting-migrating-swallows-over-the-reservoir-at-dusk-in-september.html
 - erro: nenhum
 
-### PASS lifeboat-station-exercise-briefs-and-the-sea-state-words-crews-check-before-launch
-- titulo: Lifeboat station exercise briefs and the sea state words crews check before launch
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/lifeboat-station-exercise-briefs-and-the-sea-state-words-crews-check-before-launch.html
+### PASS draining-a-flooded-allotment-path-with-a-shallow-gravel-trench
+- titulo: Draining a flooded allotment path with a shallow gravel trench
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/draining-a-flooded-allotment-path-with-a-shallow-gravel-trench.html
 - erro: nenhum
 
-### PASS lighthouse-visitor-talk-scripts-and-the-lamp-vocabulary-guides-repeat-on-stairs
-- titulo: Lighthouse visitor talk scripts and the lamp vocabulary guides repeat on stairs
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/lighthouse-visitor-talk-scripts-and-the-lamp-vocabulary-guides-repeat-on-stairs.html
+### PASS drying-herbs-in-paper-bags-hung-above-the-kitchen-door
+- titulo: Drying herbs in paper bags hung above the kitchen door
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/drying-herbs-in-paper-bags-hung-above-the-kitchen-door.html
 - erro: nenhum
 
-### PASS marathon-aid-station-signs-and-the-shouted-words-runners-hear-before-they-see-water
-- titulo: Marathon aid station signs and the shouted words runners hear before they see water
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/marathon-aid-station-signs-and-the-shouted-words-runners-hear-before-they-see-water.html
+### PASS fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear
+- titulo: Fitting a child bicycle helmet so the straps form a V under each ear
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear.html
 - erro: nenhum
 
-### PASS mountain-rescue-callout-logs-and-the-grid-references-repeated-over-radio
-- titulo: Mountain rescue callout logs and the grid references repeated over radio
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/mountain-rescue-callout-logs-and-the-grid-references-repeated-over-radio.html
+### PASS flattening-curled-maps-under-weights-in-the-archive-reading-room
+- titulo: Flattening curled maps under weights in the archive reading room
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/flattening-curled-maps-under-weights-in-the-archive-reading-room.html
 - erro: nenhum
 
-### PASS mushroom-foray-labels-and-the-cautionary-words-that-separate-dinner-from-danger
-- titulo: Mushroom foray labels and the cautionary words that separate dinner from danger
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/mushroom-foray-labels-and-the-cautionary-words-that-separate-dinner-from-danger.html
+### PASS folding-a-fitted-sheet-alone-and-the-elastic-corners-that-fight-back
+- titulo: Folding a fitted sheet alone and the elastic corners that fight back
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/folding-a-fitted-sheet-alone-and-the-elastic-corners-that-fight-back.html
 - erro: nenhum
 
-### PASS observatory-open-night-rotas-and-the-dome-safety-words-repeated-to-queues
-- titulo: Observatory open night rotas and the dome safety words repeated to queues
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/observatory-open-night-rotas-and-the-dome-safety-words-repeated-to-queues.html
+### PASS ice-blocks-shaved-before-dawn-for-the-fish-stalls-at-the-night-market
+- titulo: Ice blocks shaved before dawn for the fish stalls at the night market
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/ice-blocks-shaved-before-dawn-for-the-fish-stalls-at-the-night-market.html
 - erro: nenhum
 
-### PASS oral-history-consent-forms-and-the-choices-narrators-make-about-future-listeners
-- titulo: Oral history consent forms and the choices narrators make about future listeners
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/oral-history-consent-forms-and-the-choices-narrators-make-about-future-listeners.html
+### PASS insulating-a-loft-hatch-that-leaks-warm-air-into-the-roof-space
+- titulo: Insulating a loft hatch that leaks warm air into the roof space
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/insulating-a-loft-hatch-that-leaks-warm-air-into-the-roof-space.html
 - erro: nenhum
 
-### PASS orchestra-seating-plans-and-the-desk-numbers-that-settle-string-players
-- titulo: Orchestra seating plans and the desk numbers that settle string players
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/orchestra-seating-plans-and-the-desk-numbers-that-settle-string-players.html
+### PASS laying-a-dry-stone-wall-without-mortar-on-a-hillside-field-edge
+- titulo: Laying a dry stone wall without mortar on a hillside field edge
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/laying-a-dry-stone-wall-without-mortar-on-a-hillside-field-edge.html
 - erro: nenhum
 
-### PASS planetarium-show-scripts-and-the-pause-points-where-audiences-look-up
-- titulo: Planetarium show scripts and the pause points where audiences look up
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/planetarium-show-scripts-and-the-pause-points-where-audiences-look-up.html
+### PASS learning-to-juggle-three-balls-in-a-hallway-with-a-low-ceiling
+- titulo: Learning to juggle three balls in a hallway with a low ceiling
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/learning-to-juggle-three-balls-in-a-hallway-with-a-low-ceiling.html
 - erro: nenhum
 
-### PASS pottery-studio-kiln-logs-and-the-firing-vocabulary-written-beside-cooling-shelves
-- titulo: Pottery studio kiln logs and the firing vocabulary written beside cooling shelves
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/pottery-studio-kiln-logs-and-the-firing-vocabulary-written-beside-cooling-shelves.html
+### PASS migrating-a-family-photo-archive-from-shoeboxes-to-labelled-albums
+- titulo: Migrating a family photo archive from shoeboxes to labelled albums
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/migrating-a-family-photo-archive-from-shoeboxes-to-labelled-albums.html
 - erro: nenhum
 
-### PASS puppet-theatre-cue-sheets-and-the-whispered-warnings-before-a-curtain-rises
-- titulo: Puppet theatre cue sheets and the whispered warnings before a curtain rises
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/puppet-theatre-cue-sheets-and-the-whispered-warnings-before-a-curtain-rises.html
+### PASS patching-a-bicycle-inner-tube-beside-a-rural-bus-stop-with-a-borrowed-pump
+- titulo: Patching a bicycle inner tube beside a rural bus stop with a borrowed pump
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/patching-a-bicycle-inner-tube-beside-a-rural-bus-stop-with-a-borrowed-pump.html
 - erro: nenhum
 
-### PASS quiz-night-answer-sheets-and-the-disputed-spellings-teams-defend-at-the-bar
-- titulo: Quiz night answer sheets and the disputed spellings teams defend at the bar
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/quiz-night-answer-sheets-and-the-disputed-spellings-teams-defend-at-the-bar.html
+### PASS preserving-lemons-in-salt-inside-a-jar-on-the-pantry-shelf
+- titulo: Preserving lemons in salt inside a jar on the pantry shelf
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/preserving-lemons-in-salt-inside-a-jar-on-the-pantry-shelf.html
 - erro: nenhum
 
-### PASS railway-signal-box-train-registers-and-the-bell-codes-exchanged-between-boxes
-- titulo: Railway signal box train registers and the bell codes exchanged between boxes
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/railway-signal-box-train-registers-and-the-bell-codes-exchanged-between-boxes.html
+### PASS pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise
+- titulo: Pruning grape vines in late winter before the sap begins to rise
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise.html
 - erro: nenhum
 
-### PASS repair-cafe-intake-forms-and-the-fault-descriptions-owners-write-before-diagnosis
-- titulo: Repair cafe intake forms and the fault descriptions owners write before diagnosis
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/repair-cafe-intake-forms-and-the-fault-descriptions-owners-write-before-diagnosis.html
+### PASS rain-chains-guiding-roof-water-into-a-gravel-garden-bed
+- titulo: Rain chains guiding roof water into a gravel garden bed
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/rain-chains-guiding-roof-water-into-a-gravel-garden-bed.html
 - erro: nenhum
 
-### PASS rowing-regatta-commentary-notes-and-the-stroke-rates-called-from-the-bank
-- titulo: Rowing regatta commentary notes and the stroke rates called from the bank
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/rowing-regatta-commentary-notes-and-the-stroke-rates-called-from-the-bank.html
+### PASS seed-potatoes-chitting-on-a-windowsill-before-the-spring-planting
+- titulo: Seed potatoes chitting on a windowsill before the spring planting
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/seed-potatoes-chitting-on-a-windowsill-before-the-spring-planting.html
 - erro: nenhum
 
-### PASS sailing-club-tide-boards-and-the-arrows-that-tell-crews-when-channels-open
-- titulo: Sailing club tide boards and the arrows that tell crews when channels open
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/sailing-club-tide-boards-and-the-arrows-that-tell-crews-when-channels-open.html
+### PASS sharpening-kitchen-knives-on-a-whetstone-soaked-before-use
+- titulo: Sharpening kitchen knives on a whetstone soaked before use
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/sharpening-kitchen-knives-on-a-whetstone-soaked-before-use.html
 - erro: nenhum
 
-### PASS scout-camp-duty-rosters-and-the-washing-up-words-that-rotate-among-patrols
-- titulo: Scout camp duty rosters and the washing up words that rotate among patrols
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/scout-camp-duty-rosters-and-the-washing-up-words-that-rotate-among-patrols.html
+### PASS sorting-donated-spectacles-by-lens-strength-at-a-charity-depot
+- titulo: Sorting donated spectacles by lens strength at a charity depot
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/sorting-donated-spectacles-by-lens-strength-at-a-charity-depot.html
 - erro: nenhum
 
-### PASS scrabble-club-tile-tracking-sheets-and-the-unseen-letters-players-count-silently
-- titulo: Scrabble club tile tracking sheets and the unseen letters players count silently
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/scrabble-club-tile-tracking-sheets-and-the-unseen-letters-players-count-silently.html
+### PASS sorting-screws-and-bolts-from-a-grandfather-workshop-into-labelled-jars
+- titulo: Sorting screws and bolts from a grandfather workshop into labelled jars
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/sorting-screws-and-bolts-from-a-grandfather-workshop-into-labelled-jars.html
 - erro: nenhum
 
-### PASS seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust
-- titulo: Seed library exchange envelopes and the provenance notes gardeners trust
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust.html
+### PASS storing-onions-in-net-bags-hung-from-the-shed-rafters
+- titulo: Storing onions in net bags hung from the shed rafters
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/storing-onions-in-net-bags-hung-from-the-shed-rafters.html
 - erro: nenhum
