@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 03:37:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 03:40:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10112
+- catalogo_total: 10113
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 03:37:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6164
+- restantes: 6140
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6164
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6140
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS new-zealand-braided-rivers-weed-invasion
-- titulo: Braided rivers of Canterbury: gravel bars, wrybills and invasive lupin thickets
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/new-zealand-braided-rivers-weed-invasion.html
+### PASS white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores
+- titulo: Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores.html
 - erro: nenhum
 
-### PASS norfolk-broads-fen-peat-swallowtail
-- titulo: Norfolk Broads fen peat: reed cutting, swallowtail butterflies and rising salinity
+### PASS plumed-basilisk-water-running-crest-displays-stream-forests
+- titulo: Plumed basilisk water running, crest displays and stream forest escape
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/norfolk-broads-fen-peat-swallowtail.html
+- url: https://d-fly.pages.dev/papers/plumed-basilisk-water-running-crest-displays-stream-forests.html
 - erro: nenhum
 
-### PASS okavango-termite-island-tree-groves
-- titulo: Termite islands in the Okavango: elevated tree groves above seasonal floodplains
+### PASS strawberry-poison-dart-frog-colour-morphs-tadpole-transport-bromeliads
+- titulo: Strawberry poison dart frog colour morphs, tadpole transport and bromeliad nurseries
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/okavango-termite-island-tree-groves.html
+- url: https://d-fly.pages.dev/papers/strawberry-poison-dart-frog-colour-morphs-tadpole-transport-bromeliads.html
 - erro: nenhum
 
-### PASS paramo-frailejon-water-regulation-andes
-- titulo: Paramo frailejones and water regulation: cushion rosettes above Andean cities
+### PASS sumatran-rhinoceros-hairy-hide-wallowing-rainforest-browsing
+- titulo: Sumatran rhinoceros hairy hide, wallowing and rainforest browsing
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/paramo-frailejon-water-regulation-andes.html
+- url: https://d-fly.pages.dev/papers/sumatran-rhinoceros-hairy-hide-wallowing-rainforest-browsing.html
 - erro: nenhum
 
-### PASS poyang-lake-crane-wintering-water-levels
-- titulo: Poyang Lake wintering cranes: falling water levels, tubers and dam operations
+### PASS tawny-frogmouth-bark-camouflage-night-perch-insect-hunting
+- titulo: Tawny frogmouth bark camouflage, night perching and insect hunting
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/poyang-lake-crane-wintering-water-levels.html
+- url: https://d-fly.pages.dev/papers/tawny-frogmouth-bark-camouflage-night-perch-insect-hunting.html
 - erro: nenhum
 
-### PASS renosterveld-fragmentation-wheatlands-cape
-- titulo: Renosterveld fragments in Cape wheatlands: shale soils, bulbs and pollinator networks
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/renosterveld-fragmentation-wheatlands-cape.html
-- erro: nenhum
-
-### PASS shark-bay-seagrass-heatwave-dieback
-- titulo: Shark Bay seagrass dieback after marine heatwave: dugongs, turtles and slow recovery
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/shark-bay-seagrass-heatwave-dieback.html
-- erro: nenhum
-
-### PASS sonoran-buffelgrass-saguaro-fire
-- titulo: Buffelgrass invasion of Sonoran Desert: saguaro stands facing a new fire regime
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sonoran-buffelgrass-saguaro-fire.html
-- erro: nenhum
-
-### PASS sudd-papyrus-floodplain-kob-migration
-- titulo: Sudd papyrus floodplains: white-eared kob migrations and seasonal inundation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sudd-papyrus-floodplain-kob-migration.html
-- erro: nenhum
-
-### PASS suriname-mangrove-mudbanks-chenier
-- titulo: Suriname mangrove mudbanks: migrating chenier ridges and coastal erosion cycles
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/suriname-mangrove-mudbanks-chenier.html
-- erro: nenhum
-
-### PASS swedish-palsa-mires-thaw-collapse
-- titulo: Palsa mires of subarctic Sweden: ice-cored peat mounds collapsing under warming
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/swedish-palsa-mires-thaw-collapse.html
-- erro: nenhum
-
-### PASS tasmanian-giant-kelp-urchin-range-shift
-- titulo: Tasmanian giant kelp forests: warming currents and range-shifting sea urchins
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tasmanian-giant-kelp-urchin-range-shift.html
-- erro: nenhum
-
-### PASS tepui-summit-endemic-plants-fire
-- titulo: Tepui summit wetlands: endemic plants, blackwater streams and savanna fire edges
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tepui-summit-endemic-plants-fire.html
-- erro: nenhum
-
-### PASS vjosa-gravel-bar-free-flowing-river
-- titulo: Gravel bars of the Vjosa River: a free-flowing Balkan river under hydropower pressure
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/vjosa-gravel-bar-free-flowing-river.html
-- erro: nenhum
-
-### PASS western-ghats-shola-grassland-wattle
-- titulo: Shola-grassland mosaics of the Western Ghats: frost hollows, wattle invasion and streams
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/western-ghats-shola-grassland-wattle.html
-- erro: nenhum
-
-### PASS wet-tropics-possum-climate-refugia
-- titulo: Upland rainforest possums of the Wet Tropics: cool refugia on shrinking mountaintops
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/wet-tropics-possum-climate-refugia.html
-- erro: nenhum
-
-### PASS yellow-sea-tidal-flats-shorebird-staging
-- titulo: Yellow Sea tidal flats as shorebird staging grounds: mudflat loss and long migrations
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/yellow-sea-tidal-flats-shorebird-staging.html
-- erro: nenhum
-
-### PASS yucatan-cenotes-groundwater-blind-fish
-- titulo: Yucatan cenotes as groundwater windows: blind fish, bats and aquifer contamination
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/yucatan-cenotes-groundwater-blind-fish.html
-- erro: nenhum
-
-### PASS calibration-overconfidence-forecasting
-- titulo: Calibration and Overconfidence: What Good Forecasters Know about Their Ignorance
+### PASS epistemic-entitlement-wright-burge
+- titulo: Epistemic Entitlement without Evidence: Wright, Burge, and Warrant for Nothing
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/calibration-overconfidence-forecasting.html
+- url: https://d-fly.pages.dev/papers/epistemic-entitlement-wright-burge.html
 - erro: nenhum
 
-### PASS cyathea-tree-fern-trunk-canopy-spores
-- titulo: Cyathea tree ferns, trunk growth and spore dispersal in montane forest
+### PASS nox2-nadph-oxidase-oxidative-burst-phagosomal-killing-granulomatous
+- titulo: NOX2 NADPH oxidase oxidative burst, phagosomal killing and chronic granulomatous disease susceptibility
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cyathea-tree-fern-trunk-canopy-spores.html
+- url: https://d-fly.pages.dev/papers/nox2-nadph-oxidase-oxidative-burst-phagosomal-killing-granulomatous.html
 - erro: nenhum
 
-### PASS testimonial-reductionism-anti-reductionism
-- titulo: Testimony between Hume and Reid: Reductionism, Anti-Reductionism, and Trust
+### PASS knowledge-first-factivity-williamson
+- titulo: Knowledge First: Factivity, Evidence, and the Reversal of Epistemological Explanation
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/testimonial-reductionism-anti-reductionism.html
+- url: https://d-fly.pages.dev/papers/knowledge-first-factivity-williamson.html
 - erro: nenhum
 
-### PASS greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism
-- titulo: Greater honeyguide: guiding mutualism, beeswax diet and brood parasitism
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism.html
-- erro: nenhum
-
-### PASS foundationalism-coherentism-regress
-- titulo: The Regress of Reasons: Foundationalism, Coherentism, and Infinitism Reconsidered
+### PASS suspension-of-judgment-inquiry-norms
+- titulo: Suspension of Judgment as an Achievement of Inquiry, Not a Failure to Decide
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/foundationalism-coherentism-regress.html
+- url: https://d-fly.pages.dev/papers/suspension-of-judgment-inquiry-norms.html
 - erro: nenhum
 
-### PASS golden-snub-nosed-monkey-cold-forests-lichen-family-bands
-- titulo: Golden snub-nosed monkey cold tolerance, lichen feeding and family bands
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/golden-snub-nosed-monkey-cold-forests-lichen-family-bands.html
+### PASS enaction-embodied-mind-varela-thompson-rosch-cognition
+- titulo: Enaction and the Embodied Mind: Varela, Thompson and Rosch on Cognition
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/enaction-embodied-mind-varela-thompson-rosch-cognition.html
 - erro: nenhum
 
-### PASS lilac-breasted-roller-colour-flash-rolling-display-savanna-perches
-- titulo: Lilac-breasted roller colour flashes, rolling display and savanna perch hunting
+### PASS dicksonia-soft-tree-fern-fibrous-trunk
+- titulo: Dicksonia soft tree ferns, fibrous trunks and regeneration after disturbance
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lilac-breasted-roller-colour-flash-rolling-display-savanna-perches.html
+- url: https://d-fly.pages.dev/papers/dicksonia-soft-tree-fern-fibrous-trunk.html
+- erro: nenhum
+
+### PASS red-billed-oxpecker-tick-gleaning-host-alarms-and-acaricide-effects
+- titulo: Red-billed oxpecker: tick gleaning, host alarms and acaricide effects
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/red-billed-oxpecker-tick-gleaning-host-alarms-and-acaricide-effects.html
+- erro: nenhum
+
+### PASS golden-mantella-bright-warning-colours-madagascar-wetlands
+- titulo: Golden mantella warning colours, skin alkaloids and Madagascar wetland refuges
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/golden-mantella-bright-warning-colours-madagascar-wetlands.html
+- erro: nenhum
+
+### PASS green-anole-dewlap-signals-colour-change-territorial-perches
+- titulo: Green anole dewlap signals, colour change and territorial perch life
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/green-anole-dewlap-signals-colour-change-territorial-perches.html
+- erro: nenhum
+
+### PASS red-legged-seriema-crested-calls-snake-hunting-cerrado
+- titulo: Red-legged seriema crested calls, snake hunting and cerrado grasslands
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/red-legged-seriema-crested-calls-snake-hunting-cerrado.html
+- erro: nenhum
+
+### PASS southern-carmine-bee-eater-colony-banks-aerial-insects-rivers
+- titulo: Carmine bee-eater colony banks, aerial hunting and river sand cliffs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/southern-carmine-bee-eater-colony-banks-aerial-insects-rivers.html
+- erro: nenhum
+
+### PASS c1q-apoptotic-cell-clearance-classical-complement-lupus
+- titulo: C1q recognition of apoptotic cells, classical complement clearance and lupus autoimmunity links
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/c1q-apoptotic-cell-clearance-classical-complement-lupus.html
+- erro: nenhum
+
+### PASS osmunda-royal-fern-fertile-fronds-wetlands
+- titulo: Osmunda royal fern fertile fronds and spore release in wetlands
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/osmunda-royal-fern-fertile-fronds-wetlands.html
+- erro: nenhum
+
+### PASS fork-tailed-drongo-false-alarms-food-theft-and-mixed-flock-deception
+- titulo: Fork-tailed drongo: false alarms, food theft and mixed-flock deception
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/fork-tailed-drongo-false-alarms-food-theft-and-mixed-flock-deception.html
+- erro: nenhum
+
+### PASS arabian-oryx-white-coat-desert-water-economy-reintroduction
+- titulo: Arabian oryx white coats, desert water economy and reintroduction lessons
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/arabian-oryx-white-coat-desert-water-economy-reintroduction.html
+- erro: nenhum
+
+### PASS bald-uakari-red-face-flooded-forest-fruit-specialisation
+- titulo: Bald uakari red faces, flooded forests and hard-fruit specialisation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bald-uakari-red-face-flooded-forest-fruit-specialisation.html
+- erro: nenhum
+
+### PASS common-coqui-night-calls-direct-development-puerto-rico-forests
+- titulo: Common coqui night calls, direct development and Puerto Rican forest nights
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/common-coqui-night-calls-direct-development-puerto-rico-forests.html
+- erro: nenhum
+
+### PASS sunbittern-wing-eyespots-stream-foraging-neotropical-forests
+- titulo: Sunbittern wing eyespots, stream foraging and Neotropical forest floors
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/sunbittern-wing-eyespots-stream-foraging-neotropical-forests.html
+- erro: nenhum
+
+### PASS texas-horned-lizard-ant-diet-blood-defence-arid-grasslands
+- titulo: Texas horned lizard ant diet, blood defence and arid grassland decline
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/texas-horned-lizard-ant-diet-blood-defence-arid-grasslands.html
+- erro: nenhum
+
+### PASS wire-tailed-manakin-lek-dance-tail-filaments-forest-understory
+- titulo: Wire-tailed manakin lek dances, tail filaments and forest understory display
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/wire-tailed-manakin-lek-dance-tail-filaments-forest-understory.html
 - erro: nenhum

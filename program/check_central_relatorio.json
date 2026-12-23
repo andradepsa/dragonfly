@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 03:37:57 -03",
+  "gerado_em": "2026-12-23 03:40:01 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10112,
+    "catalogo_total": 10113,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6164
+    "restantes": 6140
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6164",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6140",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "new-zealand-braided-rivers-weed-invasion",
-      "title": "Braided rivers of Canterbury: gravel bars, wrybills and invasive lupin thickets",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/new-zealand-braided-rivers-weed-invasion.html",
+      "slug": "white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores",
+      "title": "Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "norfolk-broads-fen-peat-swallowtail",
-      "title": "Norfolk Broads fen peat: reed cutting, swallowtail butterflies and rising salinity",
+      "slug": "plumed-basilisk-water-running-crest-displays-stream-forests",
+      "title": "Plumed basilisk water running, crest displays and stream forest escape",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/norfolk-broads-fen-peat-swallowtail.html",
+      "url": "https://d-fly.pages.dev/papers/plumed-basilisk-water-running-crest-displays-stream-forests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "okavango-termite-island-tree-groves",
-      "title": "Termite islands in the Okavango: elevated tree groves above seasonal floodplains",
+      "slug": "strawberry-poison-dart-frog-colour-morphs-tadpole-transport-bromeliads",
+      "title": "Strawberry poison dart frog colour morphs, tadpole transport and bromeliad nurseries",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/okavango-termite-island-tree-groves.html",
+      "url": "https://d-fly.pages.dev/papers/strawberry-poison-dart-frog-colour-morphs-tadpole-transport-bromeliads.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "paramo-frailejon-water-regulation-andes",
-      "title": "Paramo frailejones and water regulation: cushion rosettes above Andean cities",
+      "slug": "sumatran-rhinoceros-hairy-hide-wallowing-rainforest-browsing",
+      "title": "Sumatran rhinoceros hairy hide, wallowing and rainforest browsing",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/paramo-frailejon-water-regulation-andes.html",
+      "url": "https://d-fly.pages.dev/papers/sumatran-rhinoceros-hairy-hide-wallowing-rainforest-browsing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "poyang-lake-crane-wintering-water-levels",
-      "title": "Poyang Lake wintering cranes: falling water levels, tubers and dam operations",
+      "slug": "tawny-frogmouth-bark-camouflage-night-perch-insect-hunting",
+      "title": "Tawny frogmouth bark camouflage, night perching and insect hunting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/poyang-lake-crane-wintering-water-levels.html",
+      "url": "https://d-fly.pages.dev/papers/tawny-frogmouth-bark-camouflage-night-perch-insect-hunting.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,205 +98,10 @@
       "erros": []
     },
     {
-      "slug": "renosterveld-fragmentation-wheatlands-cape",
-      "title": "Renosterveld fragments in Cape wheatlands: shale soils, bulbs and pollinator networks",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/renosterveld-fragmentation-wheatlands-cape.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shark-bay-seagrass-heatwave-dieback",
-      "title": "Shark Bay seagrass dieback after marine heatwave: dugongs, turtles and slow recovery",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/shark-bay-seagrass-heatwave-dieback.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sonoran-buffelgrass-saguaro-fire",
-      "title": "Buffelgrass invasion of Sonoran Desert: saguaro stands facing a new fire regime",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sonoran-buffelgrass-saguaro-fire.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sudd-papyrus-floodplain-kob-migration",
-      "title": "Sudd papyrus floodplains: white-eared kob migrations and seasonal inundation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sudd-papyrus-floodplain-kob-migration.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "suriname-mangrove-mudbanks-chenier",
-      "title": "Suriname mangrove mudbanks: migrating chenier ridges and coastal erosion cycles",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/suriname-mangrove-mudbanks-chenier.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "swedish-palsa-mires-thaw-collapse",
-      "title": "Palsa mires of subarctic Sweden: ice-cored peat mounds collapsing under warming",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/swedish-palsa-mires-thaw-collapse.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tasmanian-giant-kelp-urchin-range-shift",
-      "title": "Tasmanian giant kelp forests: warming currents and range-shifting sea urchins",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tasmanian-giant-kelp-urchin-range-shift.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tepui-summit-endemic-plants-fire",
-      "title": "Tepui summit wetlands: endemic plants, blackwater streams and savanna fire edges",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tepui-summit-endemic-plants-fire.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vjosa-gravel-bar-free-flowing-river",
-      "title": "Gravel bars of the Vjosa River: a free-flowing Balkan river under hydropower pressure",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/vjosa-gravel-bar-free-flowing-river.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "western-ghats-shola-grassland-wattle",
-      "title": "Shola-grassland mosaics of the Western Ghats: frost hollows, wattle invasion and streams",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/western-ghats-shola-grassland-wattle.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wet-tropics-possum-climate-refugia",
-      "title": "Upland rainforest possums of the Wet Tropics: cool refugia on shrinking mountaintops",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/wet-tropics-possum-climate-refugia.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yellow-sea-tidal-flats-shorebird-staging",
-      "title": "Yellow Sea tidal flats as shorebird staging grounds: mudflat loss and long migrations",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/yellow-sea-tidal-flats-shorebird-staging.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yucatan-cenotes-groundwater-blind-fish",
-      "title": "Yucatan cenotes as groundwater windows: blind fish, bats and aquifer contamination",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/yucatan-cenotes-groundwater-blind-fish.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "calibration-overconfidence-forecasting",
-      "title": "Calibration and Overconfidence: What Good Forecasters Know about Their Ignorance",
+      "slug": "epistemic-entitlement-wright-burge",
+      "title": "Epistemic Entitlement without Evidence: Wright, Burge, and Warrant for Nothing",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/calibration-overconfidence-forecasting.html",
+      "url": "https://d-fly.pages.dev/papers/epistemic-entitlement-wright-burge.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "cyathea-tree-fern-trunk-canopy-spores",
-      "title": "Cyathea tree ferns, trunk growth and spore dispersal in montane forest",
+      "slug": "nox2-nadph-oxidase-oxidative-burst-phagosomal-killing-granulomatous",
+      "title": "NOX2 NADPH oxidase oxidative burst, phagosomal killing and chronic granulomatous disease susceptibility",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cyathea-tree-fern-trunk-canopy-spores.html",
+      "url": "https://d-fly.pages.dev/papers/nox2-nadph-oxidase-oxidative-burst-phagosomal-killing-granulomatous.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "testimonial-reductionism-anti-reductionism",
-      "title": "Testimony between Hume and Reid: Reductionism, Anti-Reductionism, and Trust",
+      "slug": "knowledge-first-factivity-williamson",
+      "title": "Knowledge First: Factivity, Evidence, and the Reversal of Epistemological Explanation",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/testimonial-reductionism-anti-reductionism.html",
+      "url": "https://d-fly.pages.dev/papers/knowledge-first-factivity-williamson.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,25 +143,10 @@
       "erros": []
     },
     {
-      "slug": "greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism",
-      "title": "Greater honeyguide: guiding mutualism, beeswax diet and brood parasitism",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/greater-honeyguide-guiding-mutualism-beeswax-diet-and-brood-parasitism.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "foundationalism-coherentism-regress",
-      "title": "The Regress of Reasons: Foundationalism, Coherentism, and Infinitism Reconsidered",
+      "slug": "suspension-of-judgment-inquiry-norms",
+      "title": "Suspension of Judgment as an Achievement of Inquiry, Not a Failure to Decide",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/foundationalism-coherentism-regress.html",
+      "url": "https://d-fly.pages.dev/papers/suspension-of-judgment-inquiry-norms.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "golden-snub-nosed-monkey-cold-forests-lichen-family-bands",
-      "title": "Golden snub-nosed monkey cold tolerance, lichen feeding and family bands",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/golden-snub-nosed-monkey-cold-forests-lichen-family-bands.html",
+      "slug": "enaction-embodied-mind-varela-thompson-rosch-cognition",
+      "title": "Enaction and the Embodied Mind: Varela, Thompson and Rosch on Cognition",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/enaction-embodied-mind-varela-thompson-rosch-cognition.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +173,220 @@
       "erros": []
     },
     {
-      "slug": "lilac-breasted-roller-colour-flash-rolling-display-savanna-perches",
-      "title": "Lilac-breasted roller colour flashes, rolling display and savanna perch hunting",
+      "slug": "dicksonia-soft-tree-fern-fibrous-trunk",
+      "title": "Dicksonia soft tree ferns, fibrous trunks and regeneration after disturbance",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lilac-breasted-roller-colour-flash-rolling-display-savanna-perches.html",
+      "url": "https://d-fly.pages.dev/papers/dicksonia-soft-tree-fern-fibrous-trunk.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "red-billed-oxpecker-tick-gleaning-host-alarms-and-acaricide-effects",
+      "title": "Red-billed oxpecker: tick gleaning, host alarms and acaricide effects",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/red-billed-oxpecker-tick-gleaning-host-alarms-and-acaricide-effects.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "golden-mantella-bright-warning-colours-madagascar-wetlands",
+      "title": "Golden mantella warning colours, skin alkaloids and Madagascar wetland refuges",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/golden-mantella-bright-warning-colours-madagascar-wetlands.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "green-anole-dewlap-signals-colour-change-territorial-perches",
+      "title": "Green anole dewlap signals, colour change and territorial perch life",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/green-anole-dewlap-signals-colour-change-territorial-perches.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "red-legged-seriema-crested-calls-snake-hunting-cerrado",
+      "title": "Red-legged seriema crested calls, snake hunting and cerrado grasslands",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/red-legged-seriema-crested-calls-snake-hunting-cerrado.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "southern-carmine-bee-eater-colony-banks-aerial-insects-rivers",
+      "title": "Carmine bee-eater colony banks, aerial hunting and river sand cliffs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/southern-carmine-bee-eater-colony-banks-aerial-insects-rivers.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "c1q-apoptotic-cell-clearance-classical-complement-lupus",
+      "title": "C1q recognition of apoptotic cells, classical complement clearance and lupus autoimmunity links",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/c1q-apoptotic-cell-clearance-classical-complement-lupus.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "osmunda-royal-fern-fertile-fronds-wetlands",
+      "title": "Osmunda royal fern fertile fronds and spore release in wetlands",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/osmunda-royal-fern-fertile-fronds-wetlands.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fork-tailed-drongo-false-alarms-food-theft-and-mixed-flock-deception",
+      "title": "Fork-tailed drongo: false alarms, food theft and mixed-flock deception",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/fork-tailed-drongo-false-alarms-food-theft-and-mixed-flock-deception.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "arabian-oryx-white-coat-desert-water-economy-reintroduction",
+      "title": "Arabian oryx white coats, desert water economy and reintroduction lessons",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/arabian-oryx-white-coat-desert-water-economy-reintroduction.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bald-uakari-red-face-flooded-forest-fruit-specialisation",
+      "title": "Bald uakari red faces, flooded forests and hard-fruit specialisation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bald-uakari-red-face-flooded-forest-fruit-specialisation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "common-coqui-night-calls-direct-development-puerto-rico-forests",
+      "title": "Common coqui night calls, direct development and Puerto Rican forest nights",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/common-coqui-night-calls-direct-development-puerto-rico-forests.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sunbittern-wing-eyespots-stream-foraging-neotropical-forests",
+      "title": "Sunbittern wing eyespots, stream foraging and Neotropical forest floors",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/sunbittern-wing-eyespots-stream-foraging-neotropical-forests.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "texas-horned-lizard-ant-diet-blood-defence-arid-grasslands",
+      "title": "Texas horned lizard ant diet, blood defence and arid grassland decline",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/texas-horned-lizard-ant-diet-blood-defence-arid-grasslands.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wire-tailed-manakin-lek-dance-tail-filaments-forest-understory",
+      "title": "Wire-tailed manakin lek dances, tail filaments and forest understory display",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/wire-tailed-manakin-lek-dance-tail-filaments-forest-understory.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
