@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 23:26:03 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 23:26:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 23:26:03 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4648
+- restantes: 4623
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4648
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4623
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS heterocyclic-amines-building-in-grilled-meat-crusts
-- titulo: Heterocyclic amines building in grilled meat crusts
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/heterocyclic-amines-building-in-grilled-meat-crusts.html
+### PASS ceramic-mug-glaze-pinhole-sampling-on-a-pottery-production-shelf
+- titulo: Ceramic mug glaze pinhole sampling on a pottery production shelf
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/ceramic-mug-glaze-pinhole-sampling-on-a-pottery-production-shelf.html
 - erro: nenhum
 
-### PASS indigo-vats-dyeing-denim-yarn-under-alkaline-reduction
-- titulo: Indigo vats dyeing denim yarn under alkaline reduction
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/indigo-vats-dyeing-denim-yarn-under-alkaline-reduction.html
+### PASS clay-brick-drying-shrinkage-between-moulding-bench-and-kiln-stacking
+- titulo: Clay brick drying shrinkage between moulding bench and kiln stacking
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/clay-brick-drying-shrinkage-between-moulding-bench-and-kiln-stacking.html
 - erro: nenhum
 
-### PASS insulin-aggregating-inside-vials-kept-warm-during-travel
-- titulo: Insulin aggregating inside vials kept warm during travel
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/insulin-aggregating-inside-vials-kept-warm-during-travel.html
+### PASS community-kiln-gas-meter-readings-against-stacked-ware-mass
+- titulo: Community kiln gas meter readings against stacked ware mass
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/community-kiln-gas-meter-readings-against-stacked-ware-mass.html
 - erro: nenhum
 
-### PASS iodine-losses-from-iodised-salt-kept-in-humid-kitchens
-- titulo: Iodine losses from iodised salt kept in humid kitchens
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/iodine-losses-from-iodised-salt-kept-in-humid-kitchens.html
+### PASS community-orchard-share-subscriptions-and-harvest-box-credits
+- titulo: Community orchard share subscriptions and harvest box credits
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/community-orchard-share-subscriptions-and-harvest-box-credits.html
 - erro: nenhum
 
-### PASS lead-shot-oxidising-in-wetland-mud-where-ducks-dabble
-- titulo: Lead shot oxidising in wetland mud where ducks dabble
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/lead-shot-oxidising-in-wetland-mud-where-ducks-dabble.html
+### PASS cork-bark-boiling-expansion-and-plank-grading-after-the-harvest
+- titulo: Cork bark boiling expansion and plank grading after the harvest
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/cork-bark-boiling-expansion-and-plank-grading-after-the-harvest.html
 - erro: nenhum
 
-### PASS lecithin-thinning-molten-chocolate-before-moulding-bars
-- titulo: Lecithin thinning molten chocolate before moulding bars
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/lecithin-thinning-molten-chocolate-before-moulding-bars.html
+### PASS dance-studio-term-passes-and-unused-class-rollover-value
+- titulo: Dance studio term passes and unused class rollover value
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/dance-studio-term-passes-and-unused-class-rollover-value.html
 - erro: nenhum
 
-### PASS lime-mortar-carbonation-hardening-old-masonry-joints
-- titulo: Lime mortar carbonation hardening old masonry joints
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/lime-mortar-carbonation-hardening-old-masonry-joints.html
+### PASS daphnia-population-growth-in-a-classroom-jar-over-two-weeks
+- titulo: Daphnia population growth in a classroom jar over two weeks
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/daphnia-population-growth-in-a-classroom-jar-over-two-weeks.html
 - erro: nenhum
 
-### PASS lithium-brine-concentrating-in-salt-pan-evaporation-ponds
-- titulo: Lithium brine concentrating in salt pan evaporation ponds
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/lithium-brine-concentrating-in-salt-pan-evaporation-ponds.html
+### PASS garden-hose-jet-arc-over-a-raised-bed-at-varied-nozzle-angles
+- titulo: Garden hose jet arc over a raised bed at varied nozzle angles
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/garden-hose-jet-arc-over-a-raised-bed-at-varied-nozzle-angles.html
 - erro: nenhum
 
-### PASS magnesium-phosphate-cement-patching-runway-slabs-overnight
-- titulo: Magnesium phosphate cement patching runway slabs overnight
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/magnesium-phosphate-cement-patching-runway-slabs-overnight.html
+### PASS geodesic-dome-strut-lengths-for-a-school-garden-shelter
+- titulo: Geodesic dome strut lengths for a school garden shelter
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/geodesic-dome-strut-lengths-for-a-school-garden-shelter.html
 - erro: nenhum
 
-### PASS mercury-vapour-released-when-amalgam-burns-in-gold-pans
-- titulo: Mercury vapour released when amalgam burns in gold pans
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/mercury-vapour-released-when-amalgam-burns-in-gold-pans.html
+### PASS herb-garden-plot-labels-and-treatment-balance-in-a-school-trial
+- titulo: Herb garden plot labels and treatment balance in a school trial
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/herb-garden-plot-labels-and-treatment-balance-in-a-school-trial.html
 - erro: nenhum
 
-### PASS neem-compounds-washing-from-cabbage-leaves-during-heavy-rain
-- titulo: Neem compounds washing from cabbage leaves during heavy rain
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/neem-compounds-washing-from-cabbage-leaves-during-heavy-rain.html
+### PASS heritage-railway-sleeper-replacement-levy-spread-over-member-years
+- titulo: Heritage railway sleeper replacement levy spread over member years
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/heritage-railway-sleeper-replacement-levy-spread-over-member-years.html
 - erro: nenhum
 
-### PASS peroxide-treatment-destroying-cyanide-in-gold-mine-tailings
-- titulo: Peroxide treatment destroying cyanide in gold mine tailings
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/peroxide-treatment-destroying-cyanide-in-gold-mine-tailings.html
+### PASS heritage-steam-launch-coal-use-against-passenger-load-on-a-river-run
+- titulo: Heritage steam launch coal use against passenger load on a river run
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/heritage-steam-launch-coal-use-against-passenger-load-on-a-river-run.html
 - erro: nenhum
 
-### PASS phosphogypsum-stacks-leaching-traces-into-coastal-groundwater
-- titulo: Phosphogypsum stacks leaching traces into coastal groundwater
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/phosphogypsum-stacks-leaching-traces-into-coastal-groundwater.html
+### PASS hot-air-balloon-burner-bursts-against-climb-rate-in-calm-dawn-air
+- titulo: Hot air balloon burner bursts against climb rate in calm dawn air
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/hot-air-balloon-burner-bursts-against-climb-rate-in-calm-dawn-air.html
 - erro: nenhum
 
-### PASS phosphonate-treatments-guarding-aircraft-seat-cloth-from-ignition
-- titulo: Phosphonate treatments guarding aircraft seat cloth from ignition
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/phosphonate-treatments-guarding-aircraft-seat-cloth-from-ignition.html
+### PASS kite-sail-panel-area-from-diagonal-spars-and-bridle-points
+- titulo: Kite sail panel area from diagonal spars and bridle points
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/kite-sail-panel-area-from-diagonal-spars-and-bridle-points.html
 - erro: nenhum
 
-### PASS plasticisers-migrating-from-vinyl-shower-curtains-into-air
-- titulo: Plasticisers migrating from vinyl shower curtains into air
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/plasticisers-migrating-from-vinyl-shower-curtains-into-air.html
+### PASS light-attenuation-through-stacked-smoked-glass-panes-in-a-studio
+- titulo: Light attenuation through stacked smoked glass panes in a studio
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/light-attenuation-through-stacked-smoked-glass-panes-in-a-studio.html
 - erro: nenhum
 
-### PASS polysulphide-shuttling-draining-lithium-sulphur-cells
-- titulo: Polysulphide shuttling draining lithium sulphur cells
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/polysulphide-shuttling-draining-lithium-sulphur-cells.html
+### PASS memory-matching-card-draws-at-a-senior-centre-games-afternoon
+- titulo: Memory matching card draws at a senior centre games afternoon
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/memory-matching-card-draws-at-a-senior-centre-games-afternoon.html
 - erro: nenhum
 
-### PASS reactive-dyes-hydrolysing-inside-cotton-dye-baths
-- titulo: Reactive dyes hydrolysing inside cotton dye baths
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/reactive-dyes-hydrolysing-inside-cotton-dye-baths.html
+### PASS mobile-sawmill-blade-wear-against-board-metres-cut-in-pine-logs
+- titulo: Mobile sawmill blade wear against board metres cut in pine logs
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/mobile-sawmill-blade-wear-against-board-metres-cut-in-pine-logs.html
 - erro: nenhum
 
-### PASS red-mud-neutralisation-with-seawater-at-alumina-plants
-- titulo: Red mud neutralisation with seawater at alumina plants
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/red-mud-neutralisation-with-seawater-at-alumina-plants.html
+### PASS mosaic-medallion-grout-area-in-a-circular-courtyard-fountain
+- titulo: Mosaic medallion grout area in a circular courtyard fountain
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/mosaic-medallion-grout-area-in-a-circular-courtyard-fountain.html
 - erro: nenhum
 
-### PASS salt-crystallisation-spalling-sandstone-walls-near-coasts
-- titulo: Salt crystallisation spalling sandstone walls near coasts
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/salt-crystallisation-spalling-sandstone-walls-near-coasts.html
+### PASS museum-friends-membership-renewal-cohorts-and-lapse-rates-over-years
+- titulo: Museum friends membership renewal cohorts and lapse rates over years
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/museum-friends-membership-renewal-cohorts-and-lapse-rates-over-years.html
 - erro: nenhum
 
-### PASS struvite-crystals-clogging-pipes-at-sewage-digesters
-- titulo: Struvite crystals clogging pipes at sewage digesters
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/struvite-crystals-clogging-pipes-at-sewage-digesters.html
+### PASS museum-visitor-dwell-time-before-a-single-tapestry-case
+- titulo: Museum visitor dwell time before a single tapestry case
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/museum-visitor-dwell-time-before-a-single-tapestry-case.html
 - erro: nenhum
 
-### PASS sucralose-passing-unchanged-through-sewage-treatment-plants
-- titulo: Sucralose passing unchanged through sewage treatment plants
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/sucralose-passing-unchanged-through-sewage-treatment-plants.html
+### PASS mushroom-compost-moisture-balance-before-spawning-in-tunnel-beds
+- titulo: Mushroom compost moisture balance before spawning in tunnel beds
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/mushroom-compost-moisture-balance-before-spawning-in-tunnel-beds.html
 - erro: nenhum
 
-### PASS sulphur-dust-guarding-grape-vines-against-powdery-mildew
-- titulo: Sulphur dust guarding grape vines against powdery mildew
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/sulphur-dust-guarding-grape-vines-against-powdery-mildew.html
+### PASS night-market-stall-takings-by-hour-and-the-shape-of-a-skewed-evening
+- titulo: Night market stall takings by hour and the shape of a skewed evening
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/night-market-stall-takings-by-hour-and-the-shape-of-a-skewed-evening.html
 - erro: nenhum
 
-### PASS tannins-darkening-red-wine-aged-in-oak-barrels
-- titulo: Tannins darkening red wine aged in oak barrels
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/tannins-darkening-red-wine-aged-in-oak-barrels.html
+### PASS parabolic-solar-cooker-pan-placement-and-focal-depth-at-noon
+- titulo: Parabolic solar cooker pan placement and focal depth at noon
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/parabolic-solar-cooker-pan-placement-and-focal-depth-at-noon.html
 - erro: nenhum
 
-### PASS vanillin-recovered-from-lignin-waste-at-paper-mills
-- titulo: Vanillin recovered from lignin waste at paper mills
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/vanillin-recovered-from-lignin-waste-at-paper-mills.html
+### PASS penalty-kick-placement-zones-and-goalkeeper-dive-choices
+- titulo: Penalty kick placement zones and goalkeeper dive choices
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/penalty-kick-placement-zones-and-goalkeeper-dive-choices.html
 - erro: nenhum
 
-### PASS zinc-oxide-aiding-rubber-curing-in-bicycle-inner-tubes
-- titulo: Zinc oxide aiding rubber curing in bicycle inner tubes
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/zinc-oxide-aiding-rubber-curing-in-bicycle-inner-tubes.html
+### PASS radioactive-tracer-decay-in-a-geology-teaching-sample-cabinet
+- titulo: Radioactive tracer decay in a geology teaching sample cabinet
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/radioactive-tracer-decay-in-a-geology-teaching-sample-cabinet.html
 - erro: nenhum
