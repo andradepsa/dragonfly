@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 21:27:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 21:38:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7098
+- catalogo_total: 7147
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 21:27:38 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4346
+- restantes: 4370
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4346
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4370
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS testing-a-rain-gauge-against-the-official-station-across-the-valley
-- titulo: Testing a rain gauge against the official station across the valley
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/testing-a-rain-gauge-against-the-official-station-across-the-valley.html
+### PASS emperor-penguin-winter-breeding-sea-ice-and-chick-crilches
+- titulo: Emperor penguin winter breeding on sea ice and the chick creche system
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/emperor-penguin-winter-breeding-sea-ice-and-chick-crilches.html
 - erro: nenhum
 
-### PASS the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face
-- titulo: The allotment show judge measuring marrows with a tape and a straight face
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face.html
+### PASS bush-dog-pack-hunting-webbed-feet-wetlands
+- titulo: Bush dog pack hunting, webbed feet and Amazonian wetland survival
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bush-dog-pack-hunting-webbed-feet-wetlands.html
 - erro: nenhum
 
-### PASS the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden
-- titulo: The amateur astronomer collimating a telescope mirror in a cold garden
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden.html
+### PASS ruby-throated-hummingbird-nectar-hovering-and-gulf-crossing
+- titulo: Ruby-throated hummingbird hovering, nectar routes and the Gulf crossing
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ruby-throated-hummingbird-nectar-hovering-and-gulf-crossing.html
 - erro: nenhum
 
-### PASS the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low
-- titulo: The bus driver kneeling the suspension at a kerb built too low
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low.html
+### PASS crab-eating-fox-wetland-foraging-fruit-seed-dispersal
+- titulo: Crab-eating fox wetland foraging, fruit eating and savanna seed dispersal
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/crab-eating-fox-wetland-foraging-fruit-seed-dispersal.html
 - erro: nenhum
 
-### PASS the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink
-- titulo: The calligrapher ruling faint guidelines that vanish under ink
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink.html
+### PASS scarlet-macaw-canopy-fruit-clay-licks-and-nest-cavities
+- titulo: Scarlet macaw canopy fruit, clay licks and the scarcity of nest cavities
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/scarlet-macaw-canopy-fruit-clay-licks-and-nest-cavities.html
 - erro: nenhum
 
-### PASS the-cobbler-resoling-walking-boots-before-the-leather-upper-splits
-- titulo: The cobbler resoling walking boots before the leather upper splits
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-cobbler-resoling-walking-boots-before-the-leather-upper-splits.html
+### PASS keel-billed-toucan-oversized-bill-fruit-and-canopy-nesting
+- titulo: Keel-billed toucan oversized bill, fruit handling and canopy nesting
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/keel-billed-toucan-oversized-bill-fruit-and-canopy-nesting.html
 - erro: nenhum
 
-### PASS the-community-fridge-volunteer-checking-dates-on-donated-yoghurt
-- titulo: The community fridge volunteer checking dates on donated yoghurt
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-community-fridge-volunteer-checking-dates-on-donated-yoghurt.html
+### PASS spectacled-bear-andean-climbing-bromeliad-feeding
+- titulo: Spectacled bear Andean climbing, bromeliad feeding and cloud forest survival
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/spectacled-bear-andean-climbing-bromeliad-feeding.html
 - erro: nenhum
 
-### PASS the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope
-- titulo: The ferry gangway at low tide and the passengers who cannot climb its slope
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope.html
+### PASS common-kingfisher-river-diving-bank-nests-and-water-quality
+- titulo: Common kingfisher river diving, bank tunnels and water quality signals
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/common-kingfisher-river-diving-bank-nests-and-water-quality.html
 - erro: nenhum
 
-### PASS the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling
-- titulo: The ferry timetable printed for a route the winter storms keep cancelling
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling.html
+### PASS great-spotted-woodpecker-drumming-deadwood-and-pine-cones
+- titulo: Great spotted woodpecker drumming, deadwood excavation and pine cones
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/great-spotted-woodpecker-drumming-deadwood-and-pine-cones.html
 - erro: nenhum
 
-### PASS the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week
-- titulo: The greenhouse shading paint that washes off before the hottest week
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week.html
+### PASS american-black-bear-forest-omnivory-denning-fat-cycles
+- titulo: American black bear forest omnivory, denning and seasonal fat cycles
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/american-black-bear-forest-omnivory-denning-fat-cycles.html
 - erro: nenhum
 
-### PASS the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger
-- titulo: The harbour master logging small boat arrivals in a paper ledger
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger.html
+### PASS european-robin-red-breast-territory-song-and-winter-gardens
+- titulo: European robin red breast, year-round territory and winter garden life
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/european-robin-red-breast-territory-song-and-winter-gardens.html
 - erro: nenhum
 
-### PASS the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue
-- titulo: The language cafe table where beginners order coffee in a new tongue
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue.html
+### PASS fisher-forest-hunting-porcupine-predation-snow-country
+- titulo: Fisher forest hunting, porcupine predation and snow-country movement ecology
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/fisher-forest-hunting-porcupine-predation-snow-country.html
 - erro: nenhum
 
-### PASS the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots
-- titulo: The lighthouse visitor climbing spiral stairs worn hollow by boots
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots.html
+### PASS common-raven-problem-solving-caching-and-mountain-scavenging
+- titulo: Common raven problem solving, food caching and mountain scavenging
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/common-raven-problem-solving-caching-and-mountain-scavenging.html
 - erro: nenhum
 
-### PASS the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning
-- titulo: The museum guard noticing a painting hung slightly crooked after cleaning
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning.html
+### PASS eurasian-magpie-iridescence-hoarding-and-social-intelligence
+- titulo: Eurasian magpie iridescence, hoarding behaviour and social intelligence
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/eurasian-magpie-iridescence-hoarding-and-social-intelligence.html
 - erro: nenhum
 
-### PASS the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight
-- titulo: The night porter at a small hotel answering the bell after midnight
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight.html
+### PASS wolverine-scavenging-snow-dens-northern-ranges
+- titulo: Wolverine scavenging, snow dens and vast northern home ranges
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/wolverine-scavenging-snow-dens-northern-ranges.html
 - erro: nenhum
 
-### PASS the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers
-- titulo: The night train conductor checking tickets without waking sleeping passengers
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers.html
+### PASS white-stork-roof-nests-wetland-feeding-and-african-migration
+- titulo: White stork roof nests, wetland feeding and migration to Africa
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/white-stork-roof-nests-wetland-feeding-and-african-migration.html
 - erro: nenhum
 
-### PASS the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest
-- titulo: The orchard ladder footing on wet grass during the apple harvest
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest.html
+### PASS giant-otter-family-groups-river-hunting-fish-nurseries
+- titulo: Giant otter family groups, river hunting and Amazonian fish nurseries
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/giant-otter-family-groups-river-hunting-fish-nurseries.html
 - erro: nenhum
 
-### PASS the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall
-- titulo: The piano tuner listening for beats between strings in a school hall
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall.html
+### PASS whooping-crane-wetland-recovery-migration-and-captive-release
+- titulo: Whooping crane wetland recovery, guided migration and captive release
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/whooping-crane-wetland-recovery-migration-and-captive-release.html
 - erro: nenhum
 
-### PASS the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf
-- titulo: The pottery kiln pyrometer and the glaze that runs onto the shelf
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf.html
+### PASS mallard-dabbling-ponds-hybridisation-and-urban-adaptation
+- titulo: Mallard dabbling, pond ecology, hybridisation and urban adaptation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mallard-dabbling-ponds-hybridisation-and-urban-adaptation.html
 - erro: nenhum
 
-### PASS the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf
-- titulo: The repair volunteer testing donated toasters before they reach the shelf
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf.html
+### PASS mute-swan-neck-display-aquatic-grazing-and-territorial-defence
+- titulo: Mute swan neck displays, aquatic grazing and fierce territorial defence
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mute-swan-neck-display-aquatic-grazing-and-territorial-defence.html
 - erro: nenhum
 
-### PASS the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months
-- titulo: The reshelving cart and the novel that hides on the wrong shelf for months
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months.html
+### PASS canada-goose-grazing-v-formations-and-urban-conflict
+- titulo: Canada goose grazing lawns, V formations and urban conflict management
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/canada-goose-grazing-v-formations-and-urban-conflict.html
 - erro: nenhum
 
-### PASS the-school-caretaker-gritting-icy-steps-before-the-first-bell
-- titulo: The school caretaker gritting icy steps before the first bell
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-school-caretaker-gritting-icy-steps-before-the-first-bell.html
+### PASS tayra-canopy-raids-fruit-caching-forest-hunting
+- titulo: Tayra canopy raids, fruit caching and Neotropical forest hunting
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/tayra-canopy-raids-fruit-caching-forest-hunting.html
 - erro: nenhum
 
-### PASS the-school-cook-tasting-soup-before-service-and-adjusting-salt
-- titulo: The school cook tasting soup before service and adjusting salt
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-school-cook-tasting-soup-before-service-and-adjusting-salt.html
+### PASS osprey-fish-diving-reversible-toes-and-nest-platforms
+- titulo: Osprey fish diving, reversible toes and recovery on nest platforms
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/osprey-fish-diving-reversible-toes-and-nest-platforms.html
 - erro: nenhum
 
-### PASS the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover
-- titulo: The second hand bookshop pricing pencilled inside the front cover
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover.html
+### PASS white-nosed-coati-band-foraging-nose-probing-seeds
+- titulo: White-nosed coati band foraging, nose probing and tropical forest seed dispersal
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/white-nosed-coati-band-foraging-nose-probing-seeds.html
 - erro: nenhum
 
-### PASS the-sign-writer-painting-shop-lettering-freehand-on-glass
-- titulo: The sign writer painting shop lettering freehand on glass
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/the-sign-writer-painting-shop-lettering-freehand-on-glass.html
+### PASS eurasian-kestrel-hovering-vole-hunting-and-roadside-verges
+- titulo: Eurasian kestrel hovering, vole hunting and roadside verge ecology
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/eurasian-kestrel-hovering-vole-hunting-and-roadside-verges.html
 - erro: nenhum

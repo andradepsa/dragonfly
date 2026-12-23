@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 21:27:38 -03",
+  "gerado_em": "2026-12-22 21:38:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7098,
+    "catalogo_total": 7147,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4346
+    "restantes": 4370
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4346",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4370",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "testing-a-rain-gauge-against-the-official-station-across-the-valley",
-      "title": "Testing a rain gauge against the official station across the valley",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/testing-a-rain-gauge-against-the-official-station-across-the-valley.html",
+      "slug": "emperor-penguin-winter-breeding-sea-ice-and-chick-crilches",
+      "title": "Emperor penguin winter breeding on sea ice and the chick creche system",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/emperor-penguin-winter-breeding-sea-ice-and-chick-crilches.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face",
-      "title": "The allotment show judge measuring marrows with a tape and a straight face",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face.html",
+      "slug": "bush-dog-pack-hunting-webbed-feet-wetlands",
+      "title": "Bush dog pack hunting, webbed feet and Amazonian wetland survival",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bush-dog-pack-hunting-webbed-feet-wetlands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden",
-      "title": "The amateur astronomer collimating a telescope mirror in a cold garden",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden.html",
+      "slug": "ruby-throated-hummingbird-nectar-hovering-and-gulf-crossing",
+      "title": "Ruby-throated hummingbird hovering, nectar routes and the Gulf crossing",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/ruby-throated-hummingbird-nectar-hovering-and-gulf-crossing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low",
-      "title": "The bus driver kneeling the suspension at a kerb built too low",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low.html",
+      "slug": "crab-eating-fox-wetland-foraging-fruit-seed-dispersal",
+      "title": "Crab-eating fox wetland foraging, fruit eating and savanna seed dispersal",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/crab-eating-fox-wetland-foraging-fruit-seed-dispersal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink",
-      "title": "The calligrapher ruling faint guidelines that vanish under ink",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink.html",
+      "slug": "scarlet-macaw-canopy-fruit-clay-licks-and-nest-cavities",
+      "title": "Scarlet macaw canopy fruit, clay licks and the scarcity of nest cavities",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/scarlet-macaw-canopy-fruit-clay-licks-and-nest-cavities.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "the-cobbler-resoling-walking-boots-before-the-leather-upper-splits",
-      "title": "The cobbler resoling walking boots before the leather upper splits",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-cobbler-resoling-walking-boots-before-the-leather-upper-splits.html",
+      "slug": "keel-billed-toucan-oversized-bill-fruit-and-canopy-nesting",
+      "title": "Keel-billed toucan oversized bill, fruit handling and canopy nesting",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/keel-billed-toucan-oversized-bill-fruit-and-canopy-nesting.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "the-community-fridge-volunteer-checking-dates-on-donated-yoghurt",
-      "title": "The community fridge volunteer checking dates on donated yoghurt",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-community-fridge-volunteer-checking-dates-on-donated-yoghurt.html",
+      "slug": "spectacled-bear-andean-climbing-bromeliad-feeding",
+      "title": "Spectacled bear Andean climbing, bromeliad feeding and cloud forest survival",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/spectacled-bear-andean-climbing-bromeliad-feeding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope",
-      "title": "The ferry gangway at low tide and the passengers who cannot climb its slope",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope.html",
+      "slug": "common-kingfisher-river-diving-bank-nests-and-water-quality",
+      "title": "Common kingfisher river diving, bank tunnels and water quality signals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/common-kingfisher-river-diving-bank-nests-and-water-quality.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling",
-      "title": "The ferry timetable printed for a route the winter storms keep cancelling",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling.html",
+      "slug": "great-spotted-woodpecker-drumming-deadwood-and-pine-cones",
+      "title": "Great spotted woodpecker drumming, deadwood excavation and pine cones",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/great-spotted-woodpecker-drumming-deadwood-and-pine-cones.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week",
-      "title": "The greenhouse shading paint that washes off before the hottest week",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week.html",
+      "slug": "american-black-bear-forest-omnivory-denning-fat-cycles",
+      "title": "American black bear forest omnivory, denning and seasonal fat cycles",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/american-black-bear-forest-omnivory-denning-fat-cycles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger",
-      "title": "The harbour master logging small boat arrivals in a paper ledger",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger.html",
+      "slug": "european-robin-red-breast-territory-song-and-winter-gardens",
+      "title": "European robin red breast, year-round territory and winter garden life",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/european-robin-red-breast-territory-song-and-winter-gardens.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue",
-      "title": "The language cafe table where beginners order coffee in a new tongue",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue.html",
+      "slug": "fisher-forest-hunting-porcupine-predation-snow-country",
+      "title": "Fisher forest hunting, porcupine predation and snow-country movement ecology",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/fisher-forest-hunting-porcupine-predation-snow-country.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots",
-      "title": "The lighthouse visitor climbing spiral stairs worn hollow by boots",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots.html",
+      "slug": "common-raven-problem-solving-caching-and-mountain-scavenging",
+      "title": "Common raven problem solving, food caching and mountain scavenging",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/common-raven-problem-solving-caching-and-mountain-scavenging.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning",
-      "title": "The museum guard noticing a painting hung slightly crooked after cleaning",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning.html",
+      "slug": "eurasian-magpie-iridescence-hoarding-and-social-intelligence",
+      "title": "Eurasian magpie iridescence, hoarding behaviour and social intelligence",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/eurasian-magpie-iridescence-hoarding-and-social-intelligence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight",
-      "title": "The night porter at a small hotel answering the bell after midnight",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight.html",
+      "slug": "wolverine-scavenging-snow-dens-northern-ranges",
+      "title": "Wolverine scavenging, snow dens and vast northern home ranges",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/wolverine-scavenging-snow-dens-northern-ranges.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers",
-      "title": "The night train conductor checking tickets without waking sleeping passengers",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers.html",
+      "slug": "white-stork-roof-nests-wetland-feeding-and-african-migration",
+      "title": "White stork roof nests, wetland feeding and migration to Africa",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/white-stork-roof-nests-wetland-feeding-and-african-migration.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest",
-      "title": "The orchard ladder footing on wet grass during the apple harvest",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest.html",
+      "slug": "giant-otter-family-groups-river-hunting-fish-nurseries",
+      "title": "Giant otter family groups, river hunting and Amazonian fish nurseries",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/giant-otter-family-groups-river-hunting-fish-nurseries.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall",
-      "title": "The piano tuner listening for beats between strings in a school hall",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall.html",
+      "slug": "whooping-crane-wetland-recovery-migration-and-captive-release",
+      "title": "Whooping crane wetland recovery, guided migration and captive release",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/whooping-crane-wetland-recovery-migration-and-captive-release.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf",
-      "title": "The pottery kiln pyrometer and the glaze that runs onto the shelf",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf.html",
+      "slug": "mallard-dabbling-ponds-hybridisation-and-urban-adaptation",
+      "title": "Mallard dabbling, pond ecology, hybridisation and urban adaptation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mallard-dabbling-ponds-hybridisation-and-urban-adaptation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf",
-      "title": "The repair volunteer testing donated toasters before they reach the shelf",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf.html",
+      "slug": "mute-swan-neck-display-aquatic-grazing-and-territorial-defence",
+      "title": "Mute swan neck displays, aquatic grazing and fierce territorial defence",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mute-swan-neck-display-aquatic-grazing-and-territorial-defence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months",
-      "title": "The reshelving cart and the novel that hides on the wrong shelf for months",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months.html",
+      "slug": "canada-goose-grazing-v-formations-and-urban-conflict",
+      "title": "Canada goose grazing lawns, V formations and urban conflict management",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/canada-goose-grazing-v-formations-and-urban-conflict.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "the-school-caretaker-gritting-icy-steps-before-the-first-bell",
-      "title": "The school caretaker gritting icy steps before the first bell",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-school-caretaker-gritting-icy-steps-before-the-first-bell.html",
+      "slug": "tayra-canopy-raids-fruit-caching-forest-hunting",
+      "title": "Tayra canopy raids, fruit caching and Neotropical forest hunting",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/tayra-canopy-raids-fruit-caching-forest-hunting.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "the-school-cook-tasting-soup-before-service-and-adjusting-salt",
-      "title": "The school cook tasting soup before service and adjusting salt",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-school-cook-tasting-soup-before-service-and-adjusting-salt.html",
+      "slug": "osprey-fish-diving-reversible-toes-and-nest-platforms",
+      "title": "Osprey fish diving, reversible toes and recovery on nest platforms",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/osprey-fish-diving-reversible-toes-and-nest-platforms.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover",
-      "title": "The second hand bookshop pricing pencilled inside the front cover",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover.html",
+      "slug": "white-nosed-coati-band-foraging-nose-probing-seeds",
+      "title": "White-nosed coati band foraging, nose probing and tropical forest seed dispersal",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/white-nosed-coati-band-foraging-nose-probing-seeds.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "the-sign-writer-painting-shop-lettering-freehand-on-glass",
-      "title": "The sign writer painting shop lettering freehand on glass",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/the-sign-writer-painting-shop-lettering-freehand-on-glass.html",
+      "slug": "eurasian-kestrel-hovering-vole-hunting-and-roadside-verges",
+      "title": "Eurasian kestrel hovering, vole hunting and roadside verge ecology",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/eurasian-kestrel-hovering-vole-hunting-and-roadside-verges.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
