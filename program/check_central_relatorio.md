@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 02:59:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 03:15:11 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10040
+- catalogo_total: 10065
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -22,152 +22,152 @@ Data/hora: 2026-12-23 02:59:08 -03 (America/Sao_Paulo)
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS bloch-principle-hope-anticipatory-consciousness-not-yet
-- titulo: Bloch and the Principle of Hope: Anticipatory Consciousness and the Not-Yet
+### PASS non-monotonic-default-reasoning-reiter
+- titulo: Non-Monotonic Reasoning: Defaults, Exceptions, and the Logic of Normally
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/bloch-principle-hope-anticipatory-consciousness-not-yet.html
+- url: https://d-fly.pages.dev/papers/non-monotonic-default-reasoning-reiter.html
 - erro: nenhum
 
-### PASS bultmann-demythologizing-existential-interpretation-kerygma
-- titulo: Bultmann on Demythologizing: Existential Interpretation and the Kerygma
+### PASS formal-argumentation-dung-frameworks
+- titulo: Formal Argumentation: Dung Frameworks, Acceptability, and Defeasible Debate
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/bultmann-demythologizing-existential-interpretation-kerygma.html
+- url: https://d-fly.pages.dev/papers/formal-argumentation-dung-frameworks.html
 - erro: nenhum
 
-### PASS lugones-world-travelling-playfulness-loving-perception
-- titulo: Lugones on World-Travelling: Playfulness and Loving Perception across Worlds
+### PASS logical-consequence-tarski-bolzano
+- titulo: Logical Consequence from Bolzano to Tarski: Models, Substitution, and Necessity
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/lugones-world-travelling-playfulness-loving-perception.html
+- url: https://d-fly.pages.dev/papers/logical-consequence-tarski-bolzano.html
 - erro: nenhum
 
-### PASS lorde-erotic-anger-poetry-illumination
-- titulo: Audre Lorde on the Erotic, Anger and Poetry as Illumination
+### PASS normativity-of-logic-bridge-principles
+- titulo: Is Logic Normative for Thought? Bridge Principles between Validity and Belief
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/lorde-erotic-anger-poetry-illumination.html
+- url: https://d-fly.pages.dev/papers/normativity-of-logic-bridge-principles.html
 - erro: nenhum
 
-### PASS jonas-imperative-responsibility-heuristics-fear-technology
-- titulo: Jonas and the Imperative of Responsibility: Heuristics of Fear for Technological Power
+### PASS logical-pluralism-beall-restall
+- titulo: Logical Pluralism: One Consequence Relation or Many Legitimate Logics?
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/jonas-imperative-responsibility-heuristics-fear-technology.html
+- url: https://d-fly.pages.dev/papers/logical-pluralism-beall-restall.html
 - erro: nenhum
 
-### PASS evidentials-epistemic-modality-language
-- titulo: Evidentials: Grammar for Sources of Information and Degrees of Commitment
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/evidentials-epistemic-modality-language.html
-- erro: nenhum
-
-### PASS gradable-adjectives-degree-semantics
-- titulo: Gradable Adjectives and Degree Semantics: Scales, Standards, and Vagueness
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/gradable-adjectives-degree-semantics.html
-- erro: nenhum
-
-### PASS soap-removing-grease-micelles-amphiphilic-molecules
-- titulo: How soap removes grease: amphiphilic molecules, micelles and emulsification
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/soap-removing-grease-micelles-amphiphilic-molecules.html
-- erro: nenhum
-
-### PASS zap70-lat-signalosome-calcium-nfat-t-cell-receptor-amplification
-- titulo: ZAP-70 LAT signalosome assembly, calcium NFAT activation and T cell receptor signal amplification
+### PASS psilotum-whisk-fern-reduced-body-plan
+- titulo: Psilotum whisk fern and the reduced body plan of a rootless vascular plant
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/zap70-lat-signalosome-calcium-nfat-t-cell-receptor-amplification.html
+- url: https://d-fly.pages.dev/papers/psilotum-whisk-fern-reduced-body-plan.html
 - erro: nenhum
 
-### PASS mass-count-nouns-individuation
-- titulo: Mass and Count Nouns: Individuation, Measurement, and the Grammar of Stuff
+### PASS curry-howard-propositions-as-types
+- titulo: Propositions as Types: The Curry-Howard Correspondence between Proofs and Programs
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/mass-count-nouns-individuation.html
+- url: https://d-fly.pages.dev/papers/curry-howard-propositions-as-types.html
 - erro: nenhum
 
-### PASS anders-obsolescence-humankind-promethean-shame-gap
-- titulo: Anders on the Obsolescence of Humankind: Promethean Shame and the Gap
+### PASS common-potoo-bark-camouflage-huge-gape-and-nocturnal-insect-sallies
+- titulo: Common potoo: bark camouflage, huge gape and nocturnal insect sallies
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/common-potoo-bark-camouflage-huge-gape-and-nocturnal-insect-sallies.html
+- erro: nenhum
+
+### PASS argentine-tegu-seasonal-warmth-omnivory-burrow-refuges
+- titulo: Argentine tegu seasonal warmth, omnivory and burrow refuges
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/argentine-tegu-seasonal-warmth-omnivory-burrow-refuges.html
+- erro: nenhum
+
+### PASS asian-elephant-trunk-dexterity-seed-dispersal-forest-corridors
+- titulo: Asian elephant trunk dexterity, seed dispersal and forest corridor needs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/asian-elephant-trunk-dexterity-seed-dispersal-forest-corridors.html
+- erro: nenhum
+
+### PASS pygmy-hippopotamus-forest-streams-secretive-grazing-west-africa
+- titulo: Pygmy hippopotamus forest streams, secretive grazing and West African refuges
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/pygmy-hippopotamus-forest-streams-secretive-grazing-west-africa.html
+- erro: nenhum
+
+### PASS red-shanked-douc-colourful-coat-leaf-diet-canopy-forests
+- titulo: Red-shanked douc colour, leaf digestion and canopy life in Indochina
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/red-shanked-douc-colourful-coat-leaf-diet-canopy-forests.html
+- erro: nenhum
+
+### PASS white-whiskered-puffbird-still-perch-ambush-understory-insects
+- titulo: White-whiskered puffbird still ambush, whisker feathers and understory prey
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/white-whiskered-puffbird-still-perch-ambush-understory-insects.html
+- erro: nenhum
+
+### PASS moral-testimony-deference-pessimism
+- titulo: Moral Testimony and the Pessimism about Pure Moral Deference
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/anders-obsolescence-humankind-promethean-shame-gap.html
+- url: https://d-fly.pages.dev/papers/moral-testimony-deference-pessimism.html
 - erro: nenhum
 
-### PASS slurs-pejoratives-expressivism
-- titulo: Slurs and Pejoratives: Expressive Meaning, Offense, and Social Hierarchy
+### PASS motivated-reasoning-confirmation-bias
+- titulo: Motivated Reasoning and Confirmation Bias: When Goals Steer the Search for Evidence
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/slurs-pejoratives-expressivism.html
+- url: https://d-fly.pages.dev/papers/motivated-reasoning-confirmation-bias.html
 - erro: nenhum
 
-### PASS aboriginal-songlines-country-law-australia
-- titulo: Aboriginal songlines: Country, law and sung maps of Australia
+### PASS mertk-efferocytosis-macrophage-apoptotic-clearance-inflammation-resolution
+- titulo: MerTK efferocytosis, macrophage engulfment of apoptotic cells and resolution of tissue inflammation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mertk-efferocytosis-macrophage-apoptotic-clearance-inflammation-resolution.html
+- erro: nenhum
+
+### PASS illusion-explanatory-depth
+- titulo: The Illusion of Explanatory Depth: Mistaking Familiarity for Understanding
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/aboriginal-songlines-country-law-australia.html
+- url: https://d-fly.pages.dev/papers/illusion-explanatory-depth.html
 - erro: nenhum
 
-### PASS equisetum-silica-stems-horsetail-wetlands
-- titulo: Equisetum horsetail silica stems, jointed growth and wetland persistence
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/equisetum-silica-stems-horsetail-wetlands.html
-- erro: nenhum
-
-### PASS temporal-logic-model-checking
-- titulo: Temporal Logic and Model Checking: Verifying Systems That Unfold in Time
+### PASS conjunction-fallacy-representativeness
+- titulo: The Conjunction Fallacy and the Representativeness Heuristic in Probabilistic Reasoning
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/temporal-logic-model-checking.html
+- url: https://d-fly.pages.dev/papers/conjunction-fallacy-representativeness.html
 - erro: nenhum
 
-### PASS oilbird-cave-echolocation-oil-rich-fruit-and-seed-dispersal
-- titulo: Oilbird: cave echolocation, oil-rich fruit and seed dispersal
+### PASS alaotra-reed-marsh-bamboo-lemur
+- titulo: Alaotra reed marshes: bamboo lemurs, invasive fish and rice expansion
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/oilbird-cave-echolocation-oil-rich-fruit-and-seed-dispersal.html
+- url: https://d-fly.pages.dev/papers/alaotra-reed-marsh-bamboo-lemur.html
 - erro: nenhum
 
-### PASS description-logics-ontology-reasoning
-- titulo: Description Logics and Ontology Reasoning: Concepts, Roles, and Decidable Inference
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/description-logics-ontology-reasoning.html
-- erro: nenhum
-
-### PASS american-lobster-claws-moulting-cold
-- titulo: American lobsters, crusher claws and moulting growth in cold rocky seas
+### PASS alberta-boreal-fen-caribou-seismic-lines
+- titulo: Boreal fen caribou and seismic lines: wolf travel routes through peatland forest
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/american-lobster-claws-moulting-cold.html
+- url: https://d-fly.pages.dev/papers/alberta-boreal-fen-caribou-seismic-lines.html
 - erro: nenhum
 
-### PASS bat-eared-fox-huge-ears-termite-hearing-kalahari-nights
-- titulo: Bat-eared fox hearing, termite harvesting and Kalahari night foraging
+### PASS antarctic-moss-banks-invasive-poa
+- titulo: Antarctic moss banks and invasive annual grass: warming, meltwater and biosecurity
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bat-eared-fox-huge-ears-termite-hearing-kalahari-nights.html
+- url: https://d-fly.pages.dev/papers/antarctic-moss-banks-invasive-poa.html
 - erro: nenhum
 
-### PASS chimpanzee-tool-traditions-social-learning-forest-communities
-- titulo: Chimpanzee tool traditions, social learning and forest community politics
+### PASS aral-sea-saxaul-salt-dust-planting
+- titulo: Saxaul planting on the exposed Aral seabed: salt dust, shrubs and desert stabilisation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chimpanzee-tool-traditions-social-learning-forest-communities.html
+- url: https://d-fly.pages.dev/papers/aral-sea-saxaul-salt-dust-planting.html
 - erro: nenhum
 
-### PASS gelada-highland-grass-grazing-chest-patch-multilevel-society
-- titulo: Gelada grass grazing, chest signals and multilevel society in Ethiopian highlands
+### PASS australia-myrtle-rust-host-jumps
+- titulo: Myrtle rust host jumps in eastern Australia: rainforest myrtles under a new pathogen
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gelada-highland-grass-grazing-chest-patch-multilevel-society.html
+- url: https://d-fly.pages.dev/papers/australia-myrtle-rust-host-jumps.html
 - erro: nenhum
 
-### PASS mexican-beaded-lizard-venom-glands-slow-foraging-dry-forests
-- titulo: Mexican beaded lizard venom, bead scales and slow dry-forest foraging
+### PASS baltic-bladderwrack-rocky-shore-eutrophication
+- titulo: Bladderwrack belts on Baltic rocky shores: eutrophication, grazers and algal canopies
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mexican-beaded-lizard-venom-glands-slow-foraging-dry-forests.html
+- url: https://d-fly.pages.dev/papers/baltic-bladderwrack-rocky-shore-eutrophication.html
 - erro: nenhum
 
-### PASS northern-leopard-frog-spotted-coat-wetland-migrations-wintering
-- titulo: Northern leopard frog spotted coats, wetland migrations and winter refuges
+### PASS barro-colorado-liana-forest-dynamics
+- titulo: Lianas on Barro Colorado Island: increasing vines, tree growth and forest carbon
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/northern-leopard-frog-spotted-coat-wetland-migrations-wintering.html
-- erro: nenhum
-
-### PASS paradise-jacamar-iridescent-plumage-perch-hunting-amazon-streams
-- titulo: Paradise jacamar iridescence, perch hunting and Amazon stream edges
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/paradise-jacamar-iridescent-plumage-perch-hunting-amazon-streams.html
-- erro: nenhum
-
-### PASS south-american-bushmaster-large-viper-ambush-rainforest-floor
-- titulo: South American bushmaster ambush hunting, large vipers and rainforest floors
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/south-american-bushmaster-large-viper-ambush-rainforest-floor.html
+- url: https://d-fly.pages.dev/papers/barro-colorado-liana-forest-dynamics.html
 - erro: nenhum
