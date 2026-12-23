@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 21:53:59 -03",
+  "gerado_em": "2026-12-22 21:59:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7316,
+    "catalogo_total": 7362,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4489
+    "restantes": 4510
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4489",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4510",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "golden-eagle-mountain-hunting-rabbit-prey-and-wind-farms",
-      "title": "Golden eagle mountain hunting, rabbit prey and wind-farm risk",
+      "slug": "leafcutter-ant-atta-cephalotes-fungus-agriculture-and",
+      "title": "Leafcutter ant (Atta cephalotes): fungus agriculture and caste-based leaf harvesting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/golden-eagle-mountain-hunting-rabbit-prey-and-wind-farms.html",
+      "url": "https://d-fly.pages.dev/papers/leafcutter-ant-atta-cephalotes-fungus-agriculture-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "eurasian-griffon-vulture-cliff-colonies-carrion-and-poisoning",
-      "title": "Eurasian griffon vulture cliff colonies, carrion and poisoning risk",
+      "slug": "virginia-opossum-pouch-development-omnivory-winter-survival",
+      "title": "Virginia opossum pouch development, omnivory and winter survival strategies",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eurasian-griffon-vulture-cliff-colonies-carrion-and-poisoning.html",
+      "url": "https://d-fly.pages.dev/papers/virginia-opossum-pouch-development-omnivory-winter-survival.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "muskox-arctic-herds-qiviut-insulation-defence-circles",
-      "title": "Muskox Arctic herds, qiviut insulation and predator defence circles",
+      "slug": "buff-tailed-bumblebee-bombus-terrestris-buzz-pollination-and",
+      "title": "Buff-tailed bumblebee (Bombus terrestris): buzz pollination and early spring colony founding",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/muskox-arctic-herds-qiviut-insulation-defence-circles.html",
+      "url": "https://d-fly.pages.dev/papers/buff-tailed-bumblebee-bombus-terrestris-buzz-pollination-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "brown-pelican-pouch-diving-coastal-colonies-and-oil-spills",
-      "title": "Brown pelican plunge diving, throat pouch and coastal colony threats",
+      "slug": "water-opossum-river-hunting-waterproof-pouch-streams",
+      "title": "Water opossum river hunting, waterproof pouch and Neotropical stream survival",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/brown-pelican-pouch-diving-coastal-colonies-and-oil-spills.html",
+      "url": "https://d-fly.pages.dev/papers/water-opossum-river-hunting-waterproof-pouch-streams.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "great-cormorant-underwater-pursuit-colonies-and-fishery-conflict",
-      "title": "Great cormorant underwater pursuit, colonies and fishery conflict",
+      "slug": "asian-giant-hornet-vespa-mandarinia-powerful-predation-and",
+      "title": "Asian giant hornet (Vespa mandarinia): powerful predation and coordinated nest defence",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/great-cormorant-underwater-pursuit-colonies-and-fishery-conflict.html",
+      "url": "https://d-fly.pages.dev/papers/asian-giant-hornet-vespa-mandarinia-powerful-predation-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "bighorn-sheep-cliff-climbing-ram-contests-alpine-forage",
-      "title": "Bighorn sheep cliff climbing, ram contests and alpine forage ecology",
+      "slug": "golden-lion-tamarin-family-groups-fragments-reintroduction",
+      "title": "Golden lion tamarin family groups, forest fragments and reintroduction recovery",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bighorn-sheep-cliff-climbing-ram-contests-alpine-forage.html",
+      "url": "https://d-fly.pages.dev/papers/golden-lion-tamarin-family-groups-fragments-reintroduction.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "eurasian-spoonbill-sweeping-bill-shallow-wetlands-and-colonies",
-      "title": "Eurasian spoonbill sweeping bill, shallow wetlands and colony recovery",
+      "slug": "harlequin-ladybird-harmonia-axyridis-invasion-success-and",
+      "title": "Harlequin ladybird (Harmonia axyridis): invasion success and broad prey generalism",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eurasian-spoonbill-sweeping-bill-shallow-wetlands-and-colonies.html",
+      "url": "https://d-fly.pages.dev/papers/harlequin-ladybird-harmonia-axyridis-invasion-success-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "mountain-goat-alpine-climbing-mineral-licks-cliff-refuges",
-      "title": "Mountain goat alpine climbing, mineral licks and cliff refuge survival",
+      "slug": "mantled-howler-dawn-calls-leaf-eating-canopy-territoriality",
+      "title": "Mantled howler dawn calls, leaf eating and canopy group territoriality",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mountain-goat-alpine-climbing-mineral-licks-cliff-refuges.html",
+      "url": "https://d-fly.pages.dev/papers/mantled-howler-dawn-calls-leaf-eating-canopy-territoriality.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "glossy-ibis-iridescent-plumage-marsh-probing-and-range-expansion",
-      "title": "Glossy ibis iridescent plumage, marsh probing and range expansion",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/glossy-ibis-iridescent-plumage-marsh-probing-and-range-expansion.html",
+      "slug": "stirling-engine-regenerator-mesh-porosity-and-shaft-power-at-low-temperature-difference",
+      "title": "Stirling engine regenerator mesh porosity and shaft power at low temperature difference",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/stirling-engine-regenerator-mesh-porosity-and-shaft-power-at-low-temperature-difference.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "grey-heron-still-hunting-heronries-and-fish-ponds",
-      "title": "Grey heron still hunting, treetop heronries and fish-pond conflict",
+      "slug": "stag-beetle-lucanus-cervus-oversized-male-mandibles",
+      "title": "Stag beetle (Lucanus cervus): oversized male mandibles and deadwood dependence",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/grey-heron-still-hunting-heronries-and-fish-ponds.html",
+      "url": "https://d-fly.pages.dev/papers/stag-beetle-lucanus-cervus-oversized-male-mandibles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "white-lipped-peccary-herd-movements-fruit-tracking-seeds",
-      "title": "White-lipped peccary herd movements, fruit tracking and forest seed predation",
+      "slug": "hercules-beetle-dynastes-hercules-giant-horns-and",
+      "title": "Hercules beetle (Dynastes hercules): giant horns and exceptional load-bearing strength",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/white-lipped-peccary-herd-movements-fruit-tracking-seeds.html",
+      "url": "https://d-fly.pages.dev/papers/hercules-beetle-dynastes-hercules-giant-horns-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "little-egret-white-plumes-shallow-hunting-and-plume-trade-history",
-      "title": "Little egret white plumes, shallow-water hunting and the plume trade",
+      "slug": "common-squirrel-monkey-large-troops-insect-hunting-canopy",
+      "title": "Common squirrel monkey large troops, insect hunting and Amazon canopy movement",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/little-egret-white-plumes-shallow-hunting-and-plume-trade-history.html",
+      "url": "https://d-fly.pages.dev/papers/common-squirrel-monkey-large-troops-insect-hunting-canopy.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "common-ostrich-flightless-running-savanna-eggs-and-communal-nests",
-      "title": "Common ostrich flightless running, savanna eggs and communal nesting",
+      "slug": "blue-morpho-butterfly-morpho-peleides-structural-blue-colour",
+      "title": "Blue morpho butterfly (Morpho peleides): structural blue colour and flashing flight",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/common-ostrich-flightless-running-savanna-eggs-and-communal-nests.html",
+      "url": "https://d-fly.pages.dev/papers/blue-morpho-butterfly-morpho-peleides-structural-blue-colour.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "collared-peccary-scent-marking-desert-foraging-herds",
-      "title": "Collared peccary scent marking, desert foraging and social herd defence",
+      "slug": "azara-night-monkey-moonlight-foraging-pair-bonds-chaco",
+      "title": "Azara night monkey moonlight foraging, pair bonds and Chaco forest survival",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/collared-peccary-scent-marking-desert-foraging-herds.html",
+      "url": "https://d-fly.pages.dev/papers/azara-night-monkey-moonlight-foraging-pair-bonds-chaco.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "emu-wandering-grazing-drum-calls-and-father-only-care",
-      "title": "Emu wandering grazing, booming drum calls and father-only chick care",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/emu-wandering-grazing-drum-calls-and-father-only-care.html",
+      "slug": "arc-fault-breaker-waveform-signature-and-nuisance-tripping-from-vacuum-cleaners",
+      "title": "Arc fault breaker waveform signature and nuisance tripping from vacuum cleaners",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/arc-fault-breaker-waveform-signature-and-nuisance-tripping-from-vacuum-cleaners.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "guanaco-patagonian-grazing-social-herds-arid-steppe",
-      "title": "Guanaco Patagonian grazing, social herds and arid steppe survival",
+      "slug": "atlas-moth-attacus-atlas-huge-wings-and",
+      "title": "Atlas moth (Attacus atlas): huge wings and snake-head wing tips",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/guanaco-patagonian-grazing-social-herds-arid-steppe.html",
+      "url": "https://d-fly.pages.dev/papers/atlas-moth-attacus-atlas-huge-wings-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "greater-rhea-grassland-grazing-male-incubation-and-farmland",
-      "title": "Greater rhea grassland grazing, male incubation and farmland pressures",
+      "slug": "common-vampire-bat-blood-feeding-heat-sensing-sharing",
+      "title": "Common vampire bat blood feeding, heat sensing and social food sharing",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/greater-rhea-grassland-grazing-male-incubation-and-farmland.html",
+      "url": "https://d-fly.pages.dev/papers/common-vampire-bat-blood-feeding-heat-sensing-sharing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "indian-peafowl-train-display-eye-spots-and-forest-edge-life",
-      "title": "Indian peafowl train display, eye-spots and forest-edge life",
+      "slug": "violet-carpenter-bee-xylocopa-violacea-wood-excavation-and",
+      "title": "Violet carpenter bee (Xylocopa violacea): wood excavation and solitary nesting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/indian-peafowl-train-display-eye-spots-and-forest-edge-life.html",
+      "url": "https://d-fly.pages.dev/papers/violet-carpenter-bee-xylocopa-violacea-wood-excavation-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "giant-anteater-ant-feeding-claw-defence-cerrado",
-      "title": "Giant anteater ant feeding, claw defence and Cerrado grassland survival",
+      "slug": "mexican-free-tailed-bat-cave-colonies-moth-suppression",
+      "title": "Mexican free-tailed bat cave colonies, high flight and moth suppression",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/giant-anteater-ant-feeding-claw-defence-cerrado.html",
+      "url": "https://d-fly.pages.dev/papers/mexican-free-tailed-bat-cave-colonies-moth-suppression.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "red-junglefowl-forest-ancestor-of-chickens-and-hybridisation",
-      "title": "Red junglefowl forest life, chicken ancestry and hybridisation risk",
+      "slug": "malaria-mosquito-anopheles-gambiae-human-host-seeking",
+      "title": "Malaria mosquito (Anopheles gambiae): human host seeking and malaria transmission",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/red-junglefowl-forest-ancestor-of-chickens-and-hybridisation.html",
+      "url": "https://d-fly.pages.dev/papers/malaria-mosquito-anopheles-gambiae-human-host-seeking.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "rock-pigeon-cliff-ancestry-city-flocks-and-homing-ability",
-      "title": "Rock pigeon cliff ancestry, city flocks and homing navigation",
+      "slug": "honduran-white-bat-leaf-tents-fig-feeding-lowlands",
+      "title": "Honduran white bat leaf tents, fig feeding and Caribbean lowland survival",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/rock-pigeon-cliff-ancestry-city-flocks-and-homing-ability.html",
+      "url": "https://d-fly.pages.dev/papers/honduran-white-bat-leaf-tents-fig-feeding-lowlands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "nine-banded-armadillo-burrowing-insect-foraging-quadruplets",
-      "title": "Nine-banded armadillo burrowing, insect foraging and quadruplet reproduction",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/nine-banded-armadillo-burrowing-insect-foraging-quadruplets.html",
+      "slug": "screw-conveyor-pitch-fill-factor-and-motor-torque-for-wet-sand",
+      "title": "Screw conveyor pitch fill factor and motor torque for wet sand",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/screw-conveyor-pitch-fill-factor-and-motor-torque-for-wet-sand.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "monarch-butterfly-danaus-plexippus-continental-migration-and",
-      "title": "Monarch butterfly (Danaus plexippus): continental migration and sun-compass navigation",
+      "slug": "tsetse-fly-glossina-morsitans-live-birth-and",
+      "title": "Tsetse fly (Glossina morsitans): live birth and sleeping-sickness transmission",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/monarch-butterfly-danaus-plexippus-continental-migration-and.html",
+      "url": "https://d-fly.pages.dev/papers/tsetse-fly-glossina-morsitans-live-birth-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "pink-fairy-armadillo-sand-swimming-burrow-life-argentina",
-      "title": "Pink fairy armadillo sand swimming, burrow life and arid Argentine survival",
+      "slug": "black-tailed-prairie-dog-towns-alarm-calls-grassland",
+      "title": "Black-tailed prairie dog towns, alarm calls and grassland engineering",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pink-fairy-armadillo-sand-swimming-burrow-life-argentina.html",
+      "url": "https://d-fly.pages.dev/papers/black-tailed-prairie-dog-towns-alarm-calls-grassland.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "eurasian-hoopoe-crest-probing-bill-and-nest-odour-defence",
-      "title": "Eurasian hoopoe crest, probing bill and nest odour defence",
+      "slug": "mole-cricket-gryllotalpa-gryllotalpa-shovel-like-forelegs-and",
+      "title": "Mole cricket (Gryllotalpa gryllotalpa): shovel-like forelegs and underground song",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eurasian-hoopoe-crest-probing-bill-and-nest-odour-defence.html",
+      "url": "https://d-fly.pages.dev/papers/mole-cricket-gryllotalpa-gryllotalpa-shovel-like-forelegs-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
