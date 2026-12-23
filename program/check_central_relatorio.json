@@ -1,470 +1,401 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 23:32:33 -03",
+  "gerado_em": "2026-12-22 23:38:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7931,
+    "catalogo_total": 7932,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 2,
-    "falharam": 23,
-    "restantes": 4779
+    "passaram": 25,
+    "falharam": 0,
+    "restantes": 4778
   },
   "prova": {
-    "resultado": "RESULT: 2/25 passed, 23 failed, remaining needing check: 4779",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4778",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "steel-needle-floating-on-water-surface-tension-meniscus",
-      "title": "Why a steel needle can rest on water: surface tension and the meniscus",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/steel-needle-floating-on-water-surface-tension-meniscus.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bathroom-scale-reading-changing-accelerating-elevator-apparent-weight",
-      "title": "Why a bathroom scale reading changes in an accelerating elevator: apparent weight and the normal force",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/bathroom-scale-reading-changing-accelerating-elevator-apparent-weight.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once",
       "title": "Aho Corasick scanning of log streams for many error signatures at once",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once/"
-      ]
+      "erros": []
     },
     {
       "slug": "bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days",
       "title": "Bipartite matching assigning volunteers to festival shifts with rest days",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days/"
-      ]
+      "erros": []
     },
     {
       "slug": "borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust",
       "title": "Borrow checker lifetimes in a sensor driver written in Rust",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust/"
-      ]
+      "erros": []
     },
     {
       "slug": "byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static",
       "title": "Byte pair merges learned from harbour radio transcripts with heavy static",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static/"
-      ]
+      "erros": []
     },
     {
       "slug": "checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop",
       "title": "Checkpoint restart for glacier camera processing on an ageing laptop",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop/"
-      ]
+      "erros": []
     },
     {
       "slug": "cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing",
       "title": "Cold start recommendations on a seed library shelf with sparse borrowing",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing/"
-      ]
+      "erros": []
     },
     {
       "slug": "conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station",
       "title": "Conformal prediction intervals for river level forecasts at a gauging station",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station/"
-      ]
+      "erros": []
     },
     {
       "slug": "consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge",
       "title": "Consistent snapshots across canal pump controllers during a storm surge",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge/"
-      ]
+      "erros": []
     },
     {
       "slug": "coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive",
       "title": "Coverage guided fuzzing of a MIDI parser for a community orchestra archive",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive/"
-      ]
+      "erros": []
     },
     {
       "slug": "cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding",
       "title": "Cuckoo hashing for a ferry passenger manifest lookup at boarding",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding/"
-      ]
+      "erros": []
     },
     {
       "slug": "d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot",
       "title": "D star lite replanning for a yard rover crossing a gravel depot",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot/"
-      ]
+      "erros": []
     },
     {
       "slug": "dbscan-clustering-of-lightning-strikes-over-a-moorland-summer",
       "title": "DBSCAN clustering of lightning strikes over a moorland summer",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer/"
-      ]
+      "erros": []
     },
     {
       "slug": "deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour",
       "title": "Deadline scheduling for a robotic arm sorting recycled bottles by colour",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour/"
-      ]
+      "erros": []
     },
     {
       "slug": "disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map",
       "title": "Disjoint set path compression grouping connected ponds on a wetland map",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map/"
-      ]
+      "erros": []
     },
     {
       "slug": "dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays",
       "title": "Dynamic time warping matching whale song units across hydrophone arrays",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays/"
-      ]
+      "erros": []
     },
     {
       "slug": "federated-averaging-across-farm-weather-stations-that-guard-raw-readings",
       "title": "Federated averaging across farm weather stations that guard raw readings",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/federated-averaging-across-farm-weather-stations-that-guard-raw-readings/"
-      ]
+      "erros": []
     },
     {
       "slug": "fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry",
       "title": "Fencing tokens and zombie writers in a shared greenhouse controller registry",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry/"
-      ]
+      "erros": []
     },
     {
       "slug": "gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys",
       "title": "Gossip membership among harbour tide sensors mounted on solar buoys",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys/"
-      ]
+      "erros": []
     },
     {
       "slug": "hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn",
       "title": "Hedged requests against a slow satellite image tile store at dawn",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn/"
-      ]
+      "erros": []
     },
     {
       "slug": "homomorphic-tallying-of-votes-in-a-residents-association-ballot",
       "title": "Homomorphic tallying of votes in a residents association ballot",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/homomorphic-tallying-of-votes-in-a-residents-association-ballot.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/homomorphic-tallying-of-votes-in-a-residents-association-ballot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/homomorphic-tallying-of-votes-in-a-residents-association-ballot/"
-      ]
+      "erros": []
     },
     {
       "slug": "jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage",
       "title": "Jittered retry delays for air quality sensors reconnecting after a power outage",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage/"
-      ]
+      "erros": []
     },
     {
       "slug": "kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races",
       "title": "Kalman gain tuning for a rowing boat track smoothed after club races",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races/"
-      ]
+      "erros": []
     },
     {
       "slug": "knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder",
       "title": "Knowledge distillation for a bird call recogniser on a solar recorder",
       "discipline": "Dragonfly Computer Science",
       "url": "https://d-fly.pages.dev/papers/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder/"
-      ]
+      "erros": []
+    },
+    {
+      "slug": "sealed-bottle-water-freezing-top-down-physics",
+      "title": "Why a Sealed Bottle of Water Can Freeze from the Top Down",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/sealed-bottle-water-freezing-top-down-physics.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "load-shedding-when-a-smoke-plume-map-draws-a-sudden-crowd-online",
+      "title": "Load shedding when a smoke plume map draws a sudden crowd online",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/load-shedding-when-a-smoke-plume-map-draws-a-sudden-crowd-online.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
     }
   ]
 }
