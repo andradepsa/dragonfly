@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 08:11:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 08:35:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 11098
+- catalogo_total: 11148
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,27 +14,14 @@ Data/hora: 2026-12-23 08:11:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 0
 - falharam: 25
-- restantes: 25
+- restantes: 75
 
 ## Prova
-- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 25
+- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 75
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### FAIL citation-functions-beyond-support-contrast-method-borrowing-positioning
-- titulo: Citation Functions beyond Support: Contrast, Method Borrowing and Positioning
-- disciplina: Dragonfly English
-- url: https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html
-- erro: JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']
-- erro: title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'
-- erro: canonical does not contain slug: https://d-fly.pages.dev/
-- erro: missing section: Abstract
-- erro: missing section: References
-- erro: empty href/src attribute
-- erro: no PDF download link on central page
-- erro: broken link/asset HTTP 404: https://andradepsa.github.io
-
 ### FAIL learning-basic-sign-language-greetings-for-a-deaf-colleague
 - titulo: Learning basic sign language greetings for a deaf colleague
 - disciplina: Dragonfly General Knowledge
@@ -316,6 +303,19 @@ Data/hora: 2026-12-23 08:11:01 -03 (America/Sao_Paulo)
 - disciplina: Dragonfly General Knowledge
 - url: https://d-fly.pages.dev/papers/making-paneer-by-curdling-hot-milk-with-lemon-juice.html
 - erro: title mismatch: discipline='Making paneer by curdling hot milk with lemon juice' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL citation-functions-beyond-support-contrast-method-borrowing-positioning
+- titulo: Citation Functions beyond Support: Contrast, Method Borrowing and Positioning
+- disciplina: Dragonfly English
+- url: https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html
+- erro: JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']
+- erro: title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'
 - erro: canonical does not contain slug: https://d-fly.pages.dev/
 - erro: missing section: Abstract
 - erro: missing section: References
