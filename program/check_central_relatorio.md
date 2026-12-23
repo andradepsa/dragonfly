@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 22:03:42 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 22:17:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 22:03:42 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4507
+- restantes: 4482
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4507
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4482
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS north-american-porcupine-quill-defence-bark-feeding-winter
-- titulo: North American porcupine quill defence, bark feeding and winter tree survival
+### PASS red-wood-ant-formica-rufa-huge-thatched-nests
+- titulo: Red wood ant (Formica rufa): huge thatched nests and aphid herding
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/north-american-porcupine-quill-defence-bark-feeding-winter.html
+- url: https://d-fly.pages.dev/papers/red-wood-ant-formica-rufa-huge-thatched-nests.html
 - erro: nenhum
 
-### PASS orchid-mantis-hymenopus-coronatus-flower-mimicry-and
-- titulo: Orchid mantis (Hymenopus coronatus): flower mimicry and ambush predation
+### PASS red-imported-fire-ant-solenopsis-invicta-painful-stings-and
+- titulo: Red imported fire ant (Solenopsis invicta): painful stings and aggressive colony defence
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/orchid-mantis-hymenopus-coronatus-flower-mimicry-and.html
+- url: https://d-fly.pages.dev/papers/red-imported-fire-ant-solenopsis-invicta-painful-stings-and.html
 - erro: nenhum
 
-### PASS lowland-paca-night-foraging-burrow-refuges-seed-dispersal
-- titulo: Lowland paca night foraging, burrow refuges and rainforest seed dispersal
+### PASS formosan-subterranean-termite-coptotermes-formosanus-hidden-colony-growth
+- titulo: Formosan subterranean termite (Coptotermes formosanus): hidden colony growth and structural damage
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lowland-paca-night-foraging-burrow-refuges-seed-dispersal.html
+- url: https://d-fly.pages.dev/papers/formosan-subterranean-termite-coptotermes-formosanus-hidden-colony-growth.html
 - erro: nenhum
 
-### PASS american-cockroach-periplaneta-americana-rapid-escape-running
-- titulo: American cockroach (Periplaneta americana): rapid escape running and disease carriage
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/american-cockroach-periplaneta-americana-rapid-escape-running.html
-- erro: nenhum
-
-### PASS snowshoe-hare-coat-change-boreal-browsing-lynx-cycles
-- titulo: Snowshoe hare coat change, boreal browsing and lynx prey cycles
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/snowshoe-hare-coat-change-boreal-browsing-lynx-cycles.html
-- erro: nenhum
-
-### PASS orchestra-metronome-drift-and-tempo-error-over-a-long-movement
-- titulo: Orchestra metronome drift and tempo error over a long movement
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/orchestra-metronome-drift-and-tempo-error-over-a-long-movement.html
-- erro: nenhum
-
-### PASS green-lacewing-chrysoperla-carnea-aphid-predation-and
-- titulo: Green lacewing (Chrysoperla carnea): aphid predation and vibrational courtship
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/green-lacewing-chrysoperla-carnea-aphid-predation-and.html
-- erro: nenhum
-
-### PASS amazon-river-dolphin-floodplain-hunting-echolocation-pink
-- titulo: Amazon river dolphin floodplain hunting, echolocation and pink river survival
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/amazon-river-dolphin-floodplain-hunting-echolocation-pink.html
-- erro: nenhum
-
-### PASS postal-van-route-detour-lengths-and-delivery-window-slack
-- titulo: Postal van route detour lengths and delivery window slack
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/postal-van-route-detour-lengths-and-delivery-window-slack.html
-- erro: nenhum
-
-### PASS antlion-myrmeleon-formicarius-pitfall-traps-built
-- titulo: Antlion (Myrmeleon formicarius): pitfall traps built by the larva
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/antlion-myrmeleon-formicarius-pitfall-traps-built.html
-- erro: nenhum
-
-### PASS california-sea-lion-coastal-colonies-fish-hunting-warming
-- titulo: California sea lion coastal colonies, fish hunting and ocean warming responses
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/california-sea-lion-coastal-colonies-fish-hunting-warming.html
-- erro: nenhum
-
-### PASS rowing-eight-stroke-rate-and-boat-speed-through-a-regatta-course
-- titulo: Rowing eight stroke rate and boat speed through a regatta course
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/rowing-eight-stroke-rate-and-boat-speed-through-a-regatta-course.html
-- erro: nenhum
-
-### PASS surge-protector-metal-oxide-varistor-clamping-voltage-and-energy-absorption-rating
-- titulo: Surge protector metal oxide varistor clamping voltage and energy absorption rating
+### PASS baghouse-filter-cake-pressure-drop-pulse-cleaning-and-fan-energy-demand
+- titulo: Baghouse filter cake pressure drop pulse cleaning and fan energy demand
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/surge-protector-metal-oxide-varistor-clamping-voltage-and-energy-absorption-rating.html
+- url: https://d-fly.pages.dev/papers/baghouse-filter-cake-pressure-drop-pulse-cleaning-and-fan-energy-demand.html
 - erro: nenhum
 
-### PASS glow-worm-lampyris-noctiluca-female-bioluminescence-and
-- titulo: Glow-worm (Lampyris noctiluca): female bioluminescence and mate attraction
+### PASS silverfish-lepisma-saccharinum-ancient-wingless-body
+- titulo: Silverfish (Lepisma saccharinum): ancient wingless body plan and nocturnal grazing
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/glow-worm-lampyris-noctiluca-female-bioluminescence-and.html
+- url: https://d-fly.pages.dev/papers/silverfish-lepisma-saccharinum-ancient-wingless-body.html
 - erro: nenhum
 
-### PASS hill-farm-sheep-dip-bath-concentration-and-top-up-volumes
-- titulo: Hill farm sheep dip bath concentration and top up volumes
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/hill-farm-sheep-dip-bath-concentration-and-top-up-volumes.html
-- erro: nenhum
-
-### PASS red-palm-weevil-rhynchophorus-ferrugineus-hidden-trunk-boring
-- titulo: Red palm weevil (Rhynchophorus ferrugineus): hidden trunk boring and palm collapse
+### PASS bed-bug-cimex-lectularius-harbourage-behaviour-and
+- titulo: Bed bug (Cimex lectularius): harbourage behaviour and insecticide resistance
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-palm-weevil-rhynchophorus-ferrugineus-hidden-trunk-boring.html
+- url: https://d-fly.pages.dev/papers/bed-bug-cimex-lectularius-harbourage-behaviour-and.html
 - erro: nenhum
 
-### PASS school-canteen-tray-return-counts-and-washing-machine-rack-loads
-- titulo: School canteen tray return counts and washing machine rack loads
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/school-canteen-tray-return-counts-and-washing-machine-rack-loads.html
-- erro: nenhum
-
-### PASS colorado-potato-beetle-leptinotarsa-decemlineata-insecticide-resistance-and
-- titulo: Colorado potato beetle (Leptinotarsa decemlineata): insecticide resistance and crop defoliation
+### PASS european-garden-spider-araneus-diadematus-orb-web-engineering-and
+- titulo: European garden spider (Araneus diadematus): orb-web engineering and prey wrapping
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/colorado-potato-beetle-leptinotarsa-decemlineata-insecticide-resistance-and.html
+- url: https://d-fly.pages.dev/papers/european-garden-spider-araneus-diadematus-orb-web-engineering-and.html
 - erro: nenhum
 
-### PASS belt-conveyor-idler-spacing-belt-sag-and-drive-pulley-slip
-- titulo: Belt conveyor idler spacing belt sag and drive pulley slip
+### PASS soft-starter-ramp-voltage-compressor-torque-and-light-flicker-on-starting
+- titulo: Soft starter ramp voltage compressor torque and light flicker on starting
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/belt-conveyor-idler-spacing-belt-sag-and-drive-pulley-slip.html
+- url: https://d-fly.pages.dev/papers/soft-starter-ramp-voltage-compressor-torque-and-light-flicker-on-starting.html
 - erro: nenhum
 
-### PASS red-admiral-butterfly-vanessa-atalanta-seasonal-migration-and
-- titulo: Red admiral butterfly (Vanessa atalanta): seasonal migration and territorial perching
+### PASS borax-crosslinks-turning-polyvinyl-alcohol-solution-into-a-stretchable-slime
+- titulo: Borax crosslinks turning polyvinyl alcohol solution into a stretchable slime
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/borax-crosslinks-turning-polyvinyl-alcohol-solution-into-a-stretchable-slime.html
+- erro: nenhum
+
+### PASS black-widow-spider-latrodectus-mactans-neurotoxic-venom-and
+- titulo: Black widow spider (Latrodectus mactans): neurotoxic venom and irregular cobwebs
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-admiral-butterfly-vanessa-atalanta-seasonal-migration-and.html
+- url: https://d-fly.pages.dev/papers/black-widow-spider-latrodectus-mactans-neurotoxic-venom-and.html
 - erro: nenhum
 
-### PASS market-garden-salad-leaf-cut-heights-and-regrowth-intervals
-- titulo: Market garden salad leaf cut heights and regrowth intervals
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/market-garden-salad-leaf-cut-heights-and-regrowth-intervals.html
+### PASS copper-sulphate-crystals-growing-on-a-seed-thread-in-saturated-solution
+- titulo: Copper sulphate crystals growing on a seed thread in saturated solution
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/copper-sulphate-crystals-growing-on-a-seed-thread-in-saturated-solution.html
 - erro: nenhum
 
-### PASS hummingbird-hawk-moth-macroglossum-stellatarum-hovering-flight-and
-- titulo: Hummingbird hawk-moth (Macroglossum stellatarum): hovering flight and a very long proboscis
+### PASS brown-recluse-spider-loxosceles-reclusa-necrotic-venom-and
+- titulo: Brown recluse spider (Loxosceles reclusa): necrotic venom and violin-shaped marking
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hummingbird-hawk-moth-macroglossum-stellatarum-hovering-flight-and.html
+- url: https://d-fly.pages.dev/papers/brown-recluse-spider-loxosceles-reclusa-necrotic-venom-and.html
 - erro: nenhum
 
-### PASS school-playground-hopscotch-grid-dimensions-and-throwing-accuracy-counts
-- titulo: School playground hopscotch grid dimensions and throwing accuracy counts
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/school-playground-hopscotch-grid-dimensions-and-throwing-accuracy-counts.html
+### PASS iron-filings-rusting-faster-in-vinegar-mist-than-in-dry-classroom-air
+- titulo: Iron filings rusting faster in vinegar mist than in dry classroom air
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/iron-filings-rusting-faster-in-vinegar-mist-than-in-dry-classroom-air.html
 - erro: nenhum
 
-### PASS red-mason-bee-osmia-bicornis-mud-walled-cavity-nesting
-- titulo: Red mason bee (Osmia bicornis): mud-walled cavity nesting and orchard pollination
+### PASS golden-silk-orb-weaver-trichonephila-clavipes-golden-silk-and
+- titulo: Golden silk orb-weaver (Trichonephila clavipes): golden silk and extreme web persistence
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-mason-bee-osmia-bicornis-mud-walled-cavity-nesting.html
+- url: https://d-fly.pages.dev/papers/golden-silk-orb-weaver-trichonephila-clavipes-golden-silk-and.html
 - erro: nenhum
 
-### PASS phase-change-material-wallboard-melting-range-and-evening-room-temperature
-- titulo: Phase change material wallboard melting range and evening room temperature
+### PASS overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control
+- titulo: Overshot waterwheel bucket filling torque and sluice gate flow control
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/phase-change-material-wallboard-melting-range-and-evening-room-temperature.html
+- url: https://d-fly.pages.dev/papers/overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control.html
+- erro: nenhum
+
+### PASS sodium-acetate-hand-warmers-crystallising-after-a-metal-disc-is-flexed
+- titulo: Sodium acetate hand warmers crystallising after a metal disc is flexed
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/sodium-acetate-hand-warmers-crystallising-after-a-metal-disc-is-flexed.html
+- erro: nenhum
+
+### PASS wasp-spider-argiope-bruennichi-zigzag-stabilimentum-and
+- titulo: Wasp spider (Argiope bruennichi): zigzag stabilimentum and rapid prey wrapping
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/wasp-spider-argiope-bruennichi-zigzag-stabilimentum-and.html
+- erro: nenhum
+
+### PASS chlorophyll-fluorescence-fading-in-spinach-extract-under-ultraviolet-light
+- titulo: Chlorophyll fluorescence fading in spinach extract under ultraviolet light
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/chlorophyll-fluorescence-fading-in-spinach-extract-under-ultraviolet-light.html
+- erro: nenhum
+
+### PASS crab-spider-misumena-vatia-reversible-colour-change
+- titulo: Crab spider (Misumena vatia): reversible colour change and flower ambush
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/crab-spider-misumena-vatia-reversible-colour-change.html
+- erro: nenhum
+
+### PASS activated-alumina-removing-fluoride-from-well-water-in-a-village-filter
+- titulo: Activated alumina removing fluoride from well water in a village filter
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/activated-alumina-removing-fluoride-from-well-water-in-a-village-filter.html
+- erro: nenhum
+
+### PASS spitting-spider-scytodes-thoracica-venomous-glue-spat
+- titulo: Spitting spider (Scytodes thoracica): venomous glue spat from the fangs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/spitting-spider-scytodes-thoracica-venomous-glue-spat.html
+- erro: nenhum
+
+### PASS underfloor-heating-manifold-flow-balancing-and-floor-surface-temperature-stripes
+- titulo: Underfloor heating manifold flow balancing and floor surface temperature stripes
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/underfloor-heating-manifold-flow-balancing-and-floor-surface-temperature-stripes.html
+- erro: nenhum
+
+### PASS silver-nitrate-darkening-fingerprints-on-glass-under-laboratory-light
+- titulo: Silver nitrate darkening fingerprints on glass under laboratory light
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/silver-nitrate-darkening-fingerprints-on-glass-under-laboratory-light.html
+- erro: nenhum
+
+### PASS ogre-faced-spider-deinopis-subrufa-expandable-net-casting
+- titulo: Ogre-faced spider (Deinopis subrufa): expandable net casting and huge night eyes
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ogre-faced-spider-deinopis-subrufa-expandable-net-casting.html
+- erro: nenhum
+
+### PASS magnesium-ribbon-burning-with-a-white-flame-and-alkaline-ash-residue
+- titulo: Magnesium ribbon burning with a white flame and alkaline ash residue
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/magnesium-ribbon-burning-with-a-white-flame-and-alkaline-ash-residue.html
 - erro: nenhum
