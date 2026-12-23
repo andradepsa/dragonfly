@@ -1,4 +1,8 @@
 # Dragonfly 🪰
+## Correção do envio — 23/12/2026 17:00 (-03)
+
+Erro 405 achado pelo Queen no teste seco da página oficial. Causa: rota de produção /api/* do Cloudflare Pages não respondia e o POST caía no estático. Correção: página oficial https://d-fly.pages.dev/submit.html ligando no caminho Netlify provado https://d-fly-teste-envio.netlify.app/api/submit-article, com CORS (OPTIONS e Access-Control-Allow-Origin para https://d-fly.pages.dev) em netlify/functions/submit-article.mjs. Trava literal na página antes do envio real: mil ou mais artigos na fila (mínimo 1000); menos de 1000 não entra; quem tiver mais manda tudo para a fila; liberação 50 a cada 5 minutos. Teste seco continua validando sem publicar. Papers já na fila e publicador sem alteração. Especificações antigas mantidas.
+
 Scientific publishing by **Paulo Sérgio de Andrade** (ORCID [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008)): articles of **10 to 15 pages** across **14 disciplines**, showcase page + LaTeX + PDF on GitHub, every article with its **Dragonfly code**. **Everything in English — articles, names, showcase and manual. No Portuguese in the articles.**
 
 **New AI taking over? Start here: [START-HERE.md](START-HERE.md) — complete handover, everything in one page (site: https://d-fly.pages.dev/start-here). Paulo only passes that URL; the page has everything.**
