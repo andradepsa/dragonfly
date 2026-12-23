@@ -45,3 +45,10 @@ jobs:
             sleep 20
           done
           exit 1
+
+      # Rotinazinha (Paulo 2026-12-22): indexador terminou, chama verificador.
+      - name: Chamar verificador
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run check-central.yml --ref main
