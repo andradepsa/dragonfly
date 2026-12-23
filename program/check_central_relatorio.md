@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 02:22:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 02:33:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9920
+- catalogo_total: 9973
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 02:22:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6172
+- restantes: 6200
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6172
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6200
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS yasuni-oil-road-wildlife-hunting-ecuador
-- titulo: Oil roads and wildlife hunting in Yasuni: access, markets and forest game decline
+### PASS mcluhan-medium-extensions-numbing-retrieval
+- titulo: McLuhan on Media as Extensions, Numbing and Retrieval
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/mcluhan-medium-extensions-numbing-retrieval.html
+- erro: nenhum
+
+### PASS mumford-megamachine-technics-civilization
+- titulo: Mumford on the Megamachine, Technics and Civilization
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/mumford-megamachine-technics-civilization.html
+- erro: nenhum
+
+### PASS nishida-pure-experience-basho-absolute-nothingness
+- titulo: Nishida on Pure Experience, Basho and Absolute Nothingness
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/nishida-pure-experience-basho-absolute-nothingness.html
+- erro: nenhum
+
+### PASS ratcliffe-feelings-being-existential-feeling-depression
+- titulo: Ratcliffe on Feelings of Being, Existential Feeling and Depression
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/ratcliffe-feelings-being-existential-feeling-depression.html
+- erro: nenhum
+
+### PASS reinach-social-acts-promising-apriori-foundations
+- titulo: Reinach on Social Acts, Promising and A Priori Foundations
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/reinach-social-acts-promising-apriori-foundations.html
+- erro: nenhum
+
+### PASS relph-placelessness-place-identity-geography
+- titulo: Relph on Place, Placelessness and Geographical Identity
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/relph-placelessness-place-identity-geography.html
+- erro: nenhum
+
+### PASS saito-familiar-everyday-aesthetics-world-making
+- titulo: Saito on the Familiar: Everyday Aesthetics and World-Making
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/saito-familiar-everyday-aesthetics-world-making.html
+- erro: nenhum
+
+### PASS shusterman-somaesthetics-body-consciousness-practice
+- titulo: Shusterman on Somaesthetics, Body Consciousness and Practice
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/shusterman-somaesthetics-body-consciousness-practice.html
+- erro: nenhum
+
+### PASS simondon-individuation-metastability-technical-objects
+- titulo: Simondon on Individuation, Metastability and Technical Objects
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/simondon-individuation-metastability-technical-objects.html
+- erro: nenhum
+
+### PASS tanabe-metanoetics-absolute-mediation-repentance
+- titulo: Tanabe on Metanoetics, Absolute Mediation and Repentance
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/tanabe-metanoetics-absolute-mediation-repentance.html
+- erro: nenhum
+
+### PASS tillich-courage-to-be-anxiety-nonbeing
+- titulo: Tillich on the Courage to Be, Anxiety and Nonbeing
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/tillich-courage-to-be-anxiety-nonbeing.html
+- erro: nenhum
+
+### PASS tuan-topophilia-space-place-experience
+- titulo: Tuan on Topophilia, Space, Place and Lived Experience
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/tuan-topophilia-space-place-experience.html
+- erro: nenhum
+
+### PASS verbeek-mediation-moralizing-technology-design
+- titulo: Verbeek on Mediation and Moralizing Technology through Design
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/verbeek-mediation-moralizing-technology-design.html
+- erro: nenhum
+
+### PASS virilio-dromology-speed-disappearance-vision-machine
+- titulo: Virilio on Dromology, Speed and the Vision Machine
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/virilio-dromology-speed-disappearance-vision-machine.html
+- erro: nenhum
+
+### PASS walther-social-ontology-community-shared-experience
+- titulo: Gerda Walther on Social Ontology, Community and Shared Experience
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/walther-social-ontology-community-shared-experience.html
+- erro: nenhum
+
+### PASS winner-artifacts-politics-technological-momentum
+- titulo: Winner on Artifacts, Politics and Technological Momentum
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/winner-artifacts-politics-technological-momentum.html
+- erro: nenhum
+
+### PASS zahavi-minimal-self-for-me-ness-phenomenology
+- titulo: Zahavi on the Minimal Self, For-Me-Ness and Phenomenology
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/zahavi-minimal-self-for-me-ness-phenomenology.html
+- erro: nenhum
+
+### PASS zapffe-last-messiah-consciousness-defence-mechanisms
+- titulo: Zapffe on the Last Messiah, Consciousness and Defence Mechanisms
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/zapffe-last-messiah-consciousness-defence-mechanisms.html
+- erro: nenhum
+
+### PASS zubiri-sentient-intelligence-reality-relegation
+- titulo: Zubiri on Sentient Intelligence, Reality and Relegation
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/zubiri-sentient-intelligence-reality-relegation.html
+- erro: nenhum
+
+### PASS marchantia-liverwort-gemma-cups-clonal-dispersal
+- titulo: Marchantia liverwort gemma cups, splash dispersal and clonal growth on damp ground
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/yasuni-oil-road-wildlife-hunting-ecuador.html
+- url: https://d-fly.pages.dev/papers/marchantia-liverwort-gemma-cups-clonal-dispersal.html
 - erro: nenhum
 
-### PASS patagonian-mara-bounding-escape-pair-bonds-and-communal-creches
-- titulo: Patagonian mara: bounding escape, pair bonds and communal crèches
+### PASS grey-slender-loris-slow-climbing-huge-eyes-and-nocturnal-insect-hunting
+- titulo: Grey slender loris: slow climbing, huge eyes and nocturnal insect hunting
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/patagonian-mara-bounding-escape-pair-bonds-and-communal-creches.html
+- url: https://d-fly.pages.dev/papers/grey-slender-loris-slow-climbing-huge-eyes-and-nocturnal-insect-hunting.html
 - erro: nenhum
 
-### PASS red-rumped-agouti-scatter-hoarding-brazil-nut-dispersal-and-forest-trails
-- titulo: Red-rumped agouti: scatter-hoarding, Brazil nut dispersal and forest trails
+### PASS polymeric-immunoglobulin-receptor-transcytosis-secretory-iga-mucosal
+- titulo: Polymeric immunoglobulin receptor transcytosis, secretory IgA delivery and mucosal surface protection
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-rumped-agouti-scatter-hoarding-brazil-nut-dispersal-and-forest-trails.html
+- url: https://d-fly.pages.dev/papers/polymeric-immunoglobulin-receptor-transcytosis-secretory-iga-mucosal.html
 - erro: nenhum
 
-### PASS bushy-tailed-olingo-nocturnal-canopy-travel-fruit-diet-and-forest-fragmentation
-- titulo: Bushy-tailed olingo: nocturnal canopy travel, fruit diet and forest fragmentation
+### PASS hornwort-pyrenoid-carbon-concentration-symbiosis
+- titulo: Hornwort pyrenoids, carbon concentration and Nostoc symbiosis in a horn-shaped sporophyte
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bushy-tailed-olingo-nocturnal-canopy-travel-fruit-diet-and-forest-fragmentation.html
+- url: https://d-fly.pages.dev/papers/hornwort-pyrenoid-carbon-concentration-symbiosis.html
 - erro: nenhum
 
-### PASS greater-grison-bounding-hunts-wetland-prey-and-rodent-regulation
-- titulo: Greater grison: bounding hunts, wetland prey and rodent regulation
+### PASS kea-alpine-curiosity-play-behaviour-and-lead-poisoning
+- titulo: Kea: alpine curiosity, play behaviour and lead poisoning
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/greater-grison-bounding-hunts-wetland-prey-and-rodent-regulation.html
+- url: https://d-fly.pages.dev/papers/kea-alpine-curiosity-play-behaviour-and-lead-poisoning.html
 - erro: nenhum
 
-### PASS european-mink-riverbank-dens-american-mink-competition-and-clean-water-indication
-- titulo: European mink: riverbank dens, American mink competition and clean-water indication
+### PASS btk-b-cell-receptor-signalling-bruton-agammaglobulinemia-antibody
+- titulo: BTK B cell receptor signalling, Bruton agammaglobulinemia and antibody production failure mechanisms
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-mink-riverbank-dens-american-mink-competition-and-clean-water-indication.html
-- erro: nenhum
-
-### PASS pygmy-shrew-extreme-metabolism-invertebrate-hunting-and-hedgerow-refuges
-- titulo: Pygmy shrew: extreme metabolism, invertebrate hunting and hedgerow refuges
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pygmy-shrew-extreme-metabolism-invertebrate-hunting-and-hedgerow-refuges.html
-- erro: nenhum
-
-### PASS auge-non-places-supermodernity-anonymity
-- titulo: Augé on Non-Places, Supermodernity and Anonymity
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/auge-non-places-supermodernity-anonymity.html
-- erro: nenhum
-
-### PASS azuma-database-animals-otaku-postmodernity
-- titulo: Azuma on Database Animals, Otaku Culture and Postmodernity
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/azuma-database-animals-otaku-postmodernity.html
-- erro: nenhum
-
-### PASS berleant-aesthetic-engagement-environment-continuity
-- titulo: Berleant on Aesthetic Engagement, Environment and Continuity
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/berleant-aesthetic-engagement-environment-continuity.html
-- erro: nenhum
-
-### PASS borgmann-focal-practices-device-paradigm
-- titulo: Borgmann on Focal Practices and the Device Paradigm
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/borgmann-focal-practices-device-paradigm.html
-- erro: nenhum
-
-### PASS bratton-stack-planetary-computation-governance
-- titulo: Bratton on the Stack: Planetary Computation and Governance
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/bratton-stack-planetary-computation-governance.html
-- erro: nenhum
-
-### PASS casey-place-memory-getting-back-into-place
-- titulo: Casey on Place, Memory and Getting Back into Place
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/casey-place-memory-getting-back-into-place.html
-- erro: nenhum
-
-### PASS cavell-film-ordinary-acknowledgment-skepticism
-- titulo: Cavell on Film, the Ordinary and Acknowledgment against Skepticism
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/cavell-film-ordinary-acknowledgment-skepticism.html
-- erro: nenhum
-
-### PASS feenberg-technosystem-democratic-rationalization
-- titulo: Feenberg on the Technosystem and Democratic Rationalization
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/feenberg-technosystem-democratic-rationalization.html
-- erro: nenhum
-
-### PASS fink-play-symbol-world-oasis-happiness
-- titulo: Eugen Fink on Play as Symbol of the World and Oasis of Happiness
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/fink-play-symbol-world-oasis-happiness.html
-- erro: nenhum
-
-### PASS forsey-aesthetics-design-function-beauty-use
-- titulo: Forsey on the Aesthetics of Design, Function and Beauty in Use
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/forsey-aesthetics-design-function-beauty-use.html
-- erro: nenhum
-
-### PASS fuchs-intercorporeality-embodied-brain-social-understanding
-- titulo: Fuchs on Intercorporeality, the Embodied Brain and Social Understanding
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/fuchs-intercorporeality-embodied-brain-social-understanding.html
-- erro: nenhum
-
-### PASS geiger-aesthetic-enjoyment-empathy-phenomenology
-- titulo: Geiger on Aesthetic Enjoyment, Empathy and Phenomenological Aesthetics
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/geiger-aesthetic-enjoyment-empathy-phenomenology.html
-- erro: nenhum
-
-### PASS gurwitsch-field-consciousness-thematic-field-margin
-- titulo: Gurwitsch on the Field of Consciousness, Theme and Margin
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/gurwitsch-field-consciousness-thematic-field-margin.html
-- erro: nenhum
-
-### PASS heidegger-enframing-standing-reserve-question-technology
-- titulo: Heidegger on Enframing, Standing-Reserve and the Question of Technology
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/heidegger-enframing-standing-reserve-question-technology.html
-- erro: nenhum
-
-### PASS ingarden-literary-work-strata-concretization
-- titulo: Ingarden on the Literary Work, Its Strata and Concretization
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/ingarden-literary-work-strata-concretization.html
-- erro: nenhum
-
-### PASS kittler-media-materiality-discourse-networks
-- titulo: Kittler on Media Materiality and Discourse Networks
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/kittler-media-materiality-discourse-networks.html
-- erro: nenhum
-
-### PASS korsmeyer-disgust-taste-food-aesthetic-value
-- titulo: Korsmeyer on Disgust, Taste and the Aesthetic Value of Food
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/korsmeyer-disgust-taste-food-aesthetic-value.html
-- erro: nenhum
-
-### PASS kuki-iki-aesthetic-contingency-japanese-culture
-- titulo: Kuki on Iki: Aesthetic Contingency and Japanese Culture
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/kuki-iki-aesthetic-contingency-japanese-culture.html
+- url: https://d-fly.pages.dev/papers/btk-b-cell-receptor-signalling-bruton-agammaglobulinemia-antibody.html
 - erro: nenhum

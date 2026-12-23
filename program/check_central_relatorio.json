@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 02:22:27 -03",
+  "gerado_em": "2026-12-23 02:33:14 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9920,
+    "catalogo_total": 9973,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,304 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6172
+    "restantes": 6200
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6172",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6200",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "yasuni-oil-road-wildlife-hunting-ecuador",
-      "title": "Oil roads and wildlife hunting in Yasuni: access, markets and forest game decline",
+      "slug": "mcluhan-medium-extensions-numbing-retrieval",
+      "title": "McLuhan on Media as Extensions, Numbing and Retrieval",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/mcluhan-medium-extensions-numbing-retrieval.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mumford-megamachine-technics-civilization",
+      "title": "Mumford on the Megamachine, Technics and Civilization",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/mumford-megamachine-technics-civilization.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nishida-pure-experience-basho-absolute-nothingness",
+      "title": "Nishida on Pure Experience, Basho and Absolute Nothingness",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/nishida-pure-experience-basho-absolute-nothingness.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ratcliffe-feelings-being-existential-feeling-depression",
+      "title": "Ratcliffe on Feelings of Being, Existential Feeling and Depression",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/ratcliffe-feelings-being-existential-feeling-depression.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reinach-social-acts-promising-apriori-foundations",
+      "title": "Reinach on Social Acts, Promising and A Priori Foundations",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/reinach-social-acts-promising-apriori-foundations.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "relph-placelessness-place-identity-geography",
+      "title": "Relph on Place, Placelessness and Geographical Identity",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/relph-placelessness-place-identity-geography.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "saito-familiar-everyday-aesthetics-world-making",
+      "title": "Saito on the Familiar: Everyday Aesthetics and World-Making",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/saito-familiar-everyday-aesthetics-world-making.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shusterman-somaesthetics-body-consciousness-practice",
+      "title": "Shusterman on Somaesthetics, Body Consciousness and Practice",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/shusterman-somaesthetics-body-consciousness-practice.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simondon-individuation-metastability-technical-objects",
+      "title": "Simondon on Individuation, Metastability and Technical Objects",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/simondon-individuation-metastability-technical-objects.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tanabe-metanoetics-absolute-mediation-repentance",
+      "title": "Tanabe on Metanoetics, Absolute Mediation and Repentance",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/tanabe-metanoetics-absolute-mediation-repentance.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tillich-courage-to-be-anxiety-nonbeing",
+      "title": "Tillich on the Courage to Be, Anxiety and Nonbeing",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/tillich-courage-to-be-anxiety-nonbeing.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tuan-topophilia-space-place-experience",
+      "title": "Tuan on Topophilia, Space, Place and Lived Experience",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/tuan-topophilia-space-place-experience.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "verbeek-mediation-moralizing-technology-design",
+      "title": "Verbeek on Mediation and Moralizing Technology through Design",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/verbeek-mediation-moralizing-technology-design.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "virilio-dromology-speed-disappearance-vision-machine",
+      "title": "Virilio on Dromology, Speed and the Vision Machine",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/virilio-dromology-speed-disappearance-vision-machine.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "walther-social-ontology-community-shared-experience",
+      "title": "Gerda Walther on Social Ontology, Community and Shared Experience",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/walther-social-ontology-community-shared-experience.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "winner-artifacts-politics-technological-momentum",
+      "title": "Winner on Artifacts, Politics and Technological Momentum",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/winner-artifacts-politics-technological-momentum.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zahavi-minimal-self-for-me-ness-phenomenology",
+      "title": "Zahavi on the Minimal Self, For-Me-Ness and Phenomenology",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/zahavi-minimal-self-for-me-ness-phenomenology.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zapffe-last-messiah-consciousness-defence-mechanisms",
+      "title": "Zapffe on the Last Messiah, Consciousness and Defence Mechanisms",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/zapffe-last-messiah-consciousness-defence-mechanisms.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zubiri-sentient-intelligence-reality-relegation",
+      "title": "Zubiri on Sentient Intelligence, Reality and Relegation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/zubiri-sentient-intelligence-reality-relegation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marchantia-liverwort-gemma-cups-clonal-dispersal",
+      "title": "Marchantia liverwort gemma cups, splash dispersal and clonal growth on damp ground",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/yasuni-oil-road-wildlife-hunting-ecuador.html",
+      "url": "https://d-fly.pages.dev/papers/marchantia-liverwort-gemma-cups-clonal-dispersal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "patagonian-mara-bounding-escape-pair-bonds-and-communal-creches",
-      "title": "Patagonian mara: bounding escape, pair bonds and communal crèches",
+      "slug": "grey-slender-loris-slow-climbing-huge-eyes-and-nocturnal-insect-hunting",
+      "title": "Grey slender loris: slow climbing, huge eyes and nocturnal insect hunting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/patagonian-mara-bounding-escape-pair-bonds-and-communal-creches.html",
+      "url": "https://d-fly.pages.dev/papers/grey-slender-loris-slow-climbing-huge-eyes-and-nocturnal-insect-hunting.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "red-rumped-agouti-scatter-hoarding-brazil-nut-dispersal-and-forest-trails",
-      "title": "Red-rumped agouti: scatter-hoarding, Brazil nut dispersal and forest trails",
+      "slug": "polymeric-immunoglobulin-receptor-transcytosis-secretory-iga-mucosal",
+      "title": "Polymeric immunoglobulin receptor transcytosis, secretory IgA delivery and mucosal surface protection",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/red-rumped-agouti-scatter-hoarding-brazil-nut-dispersal-and-forest-trails.html",
+      "url": "https://d-fly.pages.dev/papers/polymeric-immunoglobulin-receptor-transcytosis-secretory-iga-mucosal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "bushy-tailed-olingo-nocturnal-canopy-travel-fruit-diet-and-forest-fragmentation",
-      "title": "Bushy-tailed olingo: nocturnal canopy travel, fruit diet and forest fragmentation",
+      "slug": "hornwort-pyrenoid-carbon-concentration-symbiosis",
+      "title": "Hornwort pyrenoids, carbon concentration and Nostoc symbiosis in a horn-shaped sporophyte",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bushy-tailed-olingo-nocturnal-canopy-travel-fruit-diet-and-forest-fragmentation.html",
+      "url": "https://d-fly.pages.dev/papers/hornwort-pyrenoid-carbon-concentration-symbiosis.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "greater-grison-bounding-hunts-wetland-prey-and-rodent-regulation",
-      "title": "Greater grison: bounding hunts, wetland prey and rodent regulation",
+      "slug": "kea-alpine-curiosity-play-behaviour-and-lead-poisoning",
+      "title": "Kea: alpine curiosity, play behaviour and lead poisoning",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/greater-grison-bounding-hunts-wetland-prey-and-rodent-regulation.html",
+      "url": "https://d-fly.pages.dev/papers/kea-alpine-curiosity-play-behaviour-and-lead-poisoning.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,295 +383,10 @@
       "erros": []
     },
     {
-      "slug": "european-mink-riverbank-dens-american-mink-competition-and-clean-water-indication",
-      "title": "European mink: riverbank dens, American mink competition and clean-water indication",
+      "slug": "btk-b-cell-receptor-signalling-bruton-agammaglobulinemia-antibody",
+      "title": "BTK B cell receptor signalling, Bruton agammaglobulinemia and antibody production failure mechanisms",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/european-mink-riverbank-dens-american-mink-competition-and-clean-water-indication.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pygmy-shrew-extreme-metabolism-invertebrate-hunting-and-hedgerow-refuges",
-      "title": "Pygmy shrew: extreme metabolism, invertebrate hunting and hedgerow refuges",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pygmy-shrew-extreme-metabolism-invertebrate-hunting-and-hedgerow-refuges.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "auge-non-places-supermodernity-anonymity",
-      "title": "Augé on Non-Places, Supermodernity and Anonymity",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/auge-non-places-supermodernity-anonymity.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "azuma-database-animals-otaku-postmodernity",
-      "title": "Azuma on Database Animals, Otaku Culture and Postmodernity",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/azuma-database-animals-otaku-postmodernity.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "berleant-aesthetic-engagement-environment-continuity",
-      "title": "Berleant on Aesthetic Engagement, Environment and Continuity",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/berleant-aesthetic-engagement-environment-continuity.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "borgmann-focal-practices-device-paradigm",
-      "title": "Borgmann on Focal Practices and the Device Paradigm",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/borgmann-focal-practices-device-paradigm.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bratton-stack-planetary-computation-governance",
-      "title": "Bratton on the Stack: Planetary Computation and Governance",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/bratton-stack-planetary-computation-governance.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "casey-place-memory-getting-back-into-place",
-      "title": "Casey on Place, Memory and Getting Back into Place",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/casey-place-memory-getting-back-into-place.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cavell-film-ordinary-acknowledgment-skepticism",
-      "title": "Cavell on Film, the Ordinary and Acknowledgment against Skepticism",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/cavell-film-ordinary-acknowledgment-skepticism.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "feenberg-technosystem-democratic-rationalization",
-      "title": "Feenberg on the Technosystem and Democratic Rationalization",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/feenberg-technosystem-democratic-rationalization.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fink-play-symbol-world-oasis-happiness",
-      "title": "Eugen Fink on Play as Symbol of the World and Oasis of Happiness",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/fink-play-symbol-world-oasis-happiness.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "forsey-aesthetics-design-function-beauty-use",
-      "title": "Forsey on the Aesthetics of Design, Function and Beauty in Use",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/forsey-aesthetics-design-function-beauty-use.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fuchs-intercorporeality-embodied-brain-social-understanding",
-      "title": "Fuchs on Intercorporeality, the Embodied Brain and Social Understanding",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/fuchs-intercorporeality-embodied-brain-social-understanding.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geiger-aesthetic-enjoyment-empathy-phenomenology",
-      "title": "Geiger on Aesthetic Enjoyment, Empathy and Phenomenological Aesthetics",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/geiger-aesthetic-enjoyment-empathy-phenomenology.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gurwitsch-field-consciousness-thematic-field-margin",
-      "title": "Gurwitsch on the Field of Consciousness, Theme and Margin",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/gurwitsch-field-consciousness-thematic-field-margin.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heidegger-enframing-standing-reserve-question-technology",
-      "title": "Heidegger on Enframing, Standing-Reserve and the Question of Technology",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/heidegger-enframing-standing-reserve-question-technology.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ingarden-literary-work-strata-concretization",
-      "title": "Ingarden on the Literary Work, Its Strata and Concretization",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ingarden-literary-work-strata-concretization.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kittler-media-materiality-discourse-networks",
-      "title": "Kittler on Media Materiality and Discourse Networks",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/kittler-media-materiality-discourse-networks.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "korsmeyer-disgust-taste-food-aesthetic-value",
-      "title": "Korsmeyer on Disgust, Taste and the Aesthetic Value of Food",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/korsmeyer-disgust-taste-food-aesthetic-value.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kuki-iki-aesthetic-contingency-japanese-culture",
-      "title": "Kuki on Iki: Aesthetic Contingency and Japanese Culture",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/kuki-iki-aesthetic-contingency-japanese-culture.html",
+      "url": "https://d-fly.pages.dev/papers/btk-b-cell-receptor-signalling-bruton-agammaglobulinemia-antibody.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
