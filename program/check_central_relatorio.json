@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 23:13:47 -03",
+  "gerado_em": "2026-12-22 23:20:37 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7675,
+    "catalogo_total": 7725,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4648
+    "restantes": 4673
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4648",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4673",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "sodium-bicarbonate-releasing-carbon-dioxide-in-batter-with-buttermilk-acid",
-      "title": "Sodium bicarbonate releasing carbon dioxide in batter with buttermilk acid",
+      "slug": "acid-mixtures-etching-silicon-wafers-in-chip-plants",
+      "title": "Acid mixtures etching silicon wafers in chip plants",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/sodium-bicarbonate-releasing-carbon-dioxide-in-batter-with-buttermilk-acid.html",
+      "url": "https://d-fly.pages.dev/papers/acid-mixtures-etching-silicon-wafers-in-chip-plants.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "methyl-orange-titration-endpoints-in-vinegar-acidity-testing-for-students",
-      "title": "Methyl orange titration endpoints in vinegar acidity testing for students",
+      "slug": "acrylamide-forming-in-dark-toast-crusts-at-breakfast",
+      "title": "Acrylamide forming in dark toast crusts at breakfast",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/methyl-orange-titration-endpoints-in-vinegar-acidity-testing-for-students.html",
+      "url": "https://d-fly.pages.dev/papers/acrylamide-forming-in-dark-toast-crusts-at-breakfast.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,40 +53,10 @@
       "erros": []
     },
     {
-      "slug": "spectrograph-echelle-order-overlap-blaze-angle-and-detector-wavelength-coverage",
-      "title": "Spectrograph echelle order overlap blaze angle and detector wavelength coverage",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/spectrograph-echelle-order-overlap-blaze-angle-and-detector-wavelength-coverage.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "legislative-term-limits-rotation-incumbency-experience",
-      "title": "Legislative term limits: rotation of office, incumbency advantage and lost experience",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/legislative-term-limits-rotation-incumbency-experience.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion",
-      "title": "Cerium oxide polishing glass through chemical mechanical abrasion",
+      "slug": "aluminium-hydroxide-adjuvants-holding-vaccine-antigens",
+      "title": "Aluminium hydroxide adjuvants holding vaccine antigens",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion.html",
+      "url": "https://d-fly.pages.dev/papers/aluminium-hydroxide-adjuvants-holding-vaccine-antigens.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "lead-acid-battery-sulphation-after-months-stored-discharged-in-a-shed",
-      "title": "Lead acid battery sulphation after months stored discharged in a shed",
+      "slug": "amine-scrubbing-capturing-carbon-dioxide-at-cement-kilns",
+      "title": "Amine scrubbing capturing carbon dioxide at cement kilns",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/lead-acid-battery-sulphation-after-months-stored-discharged-in-a-shed.html",
+      "url": "https://d-fly.pages.dev/papers/amine-scrubbing-capturing-carbon-dioxide-at-cement-kilns.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,25 +83,10 @@
       "erros": []
     },
     {
-      "slug": "recall-elections-representatives-accountability-mandates",
-      "title": "Recall elections: removing representatives between elections without plebiscitary rule",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/recall-elections-representatives-accountability-mandates.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chitosan-films-from-shrimp-shells-slowing-spoilage-on-fresh-fish-fillets",
-      "title": "Chitosan films from shrimp shells slowing spoilage on fresh fish fillets",
+      "slug": "arsenic-accumulating-in-rice-grains-from-irrigation-water",
+      "title": "Arsenic accumulating in rice grains from irrigation water",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/chitosan-films-from-shrimp-shells-slowing-spoilage-on-fresh-fish-fillets.html",
+      "url": "https://d-fly.pages.dev/papers/arsenic-accumulating-in-rice-grains-from-irrigation-water.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "potassium-permanganate-oxidising-ethylene-to-extend-banana-storage-life",
-      "title": "Potassium permanganate oxidising ethylene to extend banana storage life",
+      "slug": "aspartame-breaking-down-in-warm-cans-of-diet-soda",
+      "title": "Aspartame breaking down in warm cans of diet soda",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/potassium-permanganate-oxidising-ethylene-to-extend-banana-storage-life.html",
+      "url": "https://d-fly.pages.dev/papers/aspartame-breaking-down-in-warm-cans-of-diet-soda.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "boron-doped-diamond-electrodes-oxidising-pharmaceutical-residues-in-wastewater",
-      "title": "Boron doped diamond electrodes oxidising pharmaceutical residues in wastewater",
+      "slug": "atrazine-leaching-through-sandy-maize-soils-after-storms",
+      "title": "Atrazine leaching through sandy maize soils after storms",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/boron-doped-diamond-electrodes-oxidising-pharmaceutical-residues-in-wastewater.html",
+      "url": "https://d-fly.pages.dev/papers/atrazine-leaching-through-sandy-maize-soils-after-storms.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,40 +128,10 @@
       "erros": []
     },
     {
-      "slug": "induction-motor-slip-rotor-heating-and-starting-current-on-a-weak-supply",
-      "title": "Induction motor slip rotor heating and starting current on a weak supply",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/induction-motor-slip-rotor-heating-and-starting-current-on-a-weak-supply.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "proportional-representation-thresholds-wasted-votes-fragmentation",
-      "title": "Electoral thresholds in proportional systems: wasted votes against fragmentation",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/proportional-representation-thresholds-wasted-votes-fragmentation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "calcium-alginate-beads-encapsulating-probiotic-cells-for-yoghurt-drinks",
-      "title": "Calcium alginate beads encapsulating probiotic cells for yoghurt drinks",
+      "slug": "bentonite-clay-swelling-to-seal-leaks-in-a-farm-pond-bed",
+      "title": "Bentonite clay swelling to seal leaks in a farm pond bed",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/calcium-alginate-beads-encapsulating-probiotic-cells-for-yoghurt-drinks.html",
+      "url": "https://d-fly.pages.dev/papers/bentonite-clay-swelling-to-seal-leaks-in-a-farm-pond-bed.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "ferric-chloride-etching-copper-circuit-boards-in-a-school-workshop",
-      "title": "Ferric chloride etching copper circuit boards in a school workshop",
+      "slug": "benzoate-preservatives-in-soft-drinks-and-benzene-traces",
+      "title": "Benzoate preservatives in soft drinks and benzene traces",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/ferric-chloride-etching-copper-circuit-boards-in-a-school-workshop.html",
+      "url": "https://d-fly.pages.dev/papers/benzoate-preservatives-in-soft-drinks-and-benzene-traces.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "algae-cell-counts-in-a-village-pond-after-warm-spring-rain",
-      "title": "Algae cell counts in a village pond after warm spring rain",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/algae-cell-counts-in-a-village-pond-after-warm-spring-rain.html",
+      "slug": "betalain-pigments-fading-in-bottled-beetroot-juice",
+      "title": "Betalain pigments fading in bottled beetroot juice",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/betalain-pigments-fading-in-bottled-beetroot-juice.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "archery-arrow-drop-over-target-distances-on-an-outdoor-range",
-      "title": "Archery arrow drop over target distances on an outdoor range",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/archery-arrow-drop-over-target-distances-on-an-outdoor-range.html",
+      "slug": "biodiesel-production-through-methanol-reacting-with-seed-oils",
+      "title": "Biodiesel production through methanol reacting with seed oils",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/biodiesel-production-through-methanol-reacting-with-seed-oils.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "archery-round-scores-and-fatigue-drift-across-a-club-afternoon",
-      "title": "Archery round scores and fatigue drift across a club afternoon",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/archery-round-scores-and-fatigue-drift-across-a-club-afternoon.html",
+      "slug": "bordeaux-mixture-coating-potato-leaves-against-late-blight",
+      "title": "Bordeaux mixture coating potato leaves against late blight",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/bordeaux-mixture-coating-potato-leaves-against-late-blight.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "astronomy-club-telescope-fund-with-matching-donations-each-term",
-      "title": "Astronomy club telescope fund with matching donations each term",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/astronomy-club-telescope-fund-with-matching-donations-each-term.html",
+      "slug": "boric-acid-bait-gels-suppressing-cockroaches-in-home-kitchens",
+      "title": "Boric acid bait gels suppressing cockroaches in home kitchens",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/boric-acid-bait-gels-suppressing-cockroaches-in-home-kitchens.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "bacterial-culture-turbidity-in-a-school-laboratory-broth-tube",
-      "title": "Bacterial culture turbidity in a school laboratory broth tube",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/bacterial-culture-turbidity-in-a-school-laboratory-broth-tube.html",
+      "slug": "bronze-disease-chlorides-pitting-museum-artefacts",
+      "title": "Bronze disease chlorides pitting museum artefacts",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/bronze-disease-chlorides-pitting-museum-artefacts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "barrel-hoop-circumference-and-stave-width-around-a-bulging-cask",
-      "title": "Barrel hoop circumference and stave width around a bulging cask",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/barrel-hoop-circumference-and-stave-width-around-a-bulging-cask.html",
+      "slug": "cadmium-uptake-by-rice-roots-in-waterlogged-paddy-soils",
+      "title": "Cadmium uptake by rice roots in waterlogged paddy soils",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/cadmium-uptake-by-rice-roots-in-waterlogged-paddy-soils.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "bead-necklace-colour-sequences-drawn-from-a-mixed-craft-box",
-      "title": "Bead necklace colour sequences drawn from a mixed craft box",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/bead-necklace-colour-sequences-drawn-from-a-mixed-craft-box.html",
+      "slug": "calcium-carbonate-tablets-neutralising-excess-stomach-acid",
+      "title": "Calcium carbonate tablets neutralising excess stomach acid",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/calcium-carbonate-tablets-neutralising-excess-stomach-acid.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "bird-ringing-wing-lengths-at-a-reedbed-ringing-station",
-      "title": "Bird ringing wing lengths at a reedbed ringing station",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/bird-ringing-wing-lengths-at-a-reedbed-ringing-station.html",
+      "slug": "charcoal-adsorbing-swallowed-drugs-in-emergency-wards",
+      "title": "Charcoal adsorbing swallowed drugs in emergency wards",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/charcoal-adsorbing-swallowed-drugs-in-emergency-wards.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "bookbinding-workshop-press-replacement-fund-from-course-fees",
-      "title": "Bookbinding workshop press replacement fund from course fees",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/bookbinding-workshop-press-replacement-fund-from-course-fees.html",
+      "slug": "chromium-tanning-baths-turning-hides-into-shoe-leather",
+      "title": "Chromium tanning baths turning hides into shoe leather",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/chromium-tanning-baths-turning-hides-into-shoe-leather.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "bottled-juice-cap-seal-failures-on-a-small-bottling-line",
-      "title": "Bottled juice cap seal failures on a small bottling line",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/bottled-juice-cap-seal-failures-on-a-small-bottling-line.html",
+      "slug": "copper-anodes-dissolving-during-electrorecovery-in-sulphate-baths",
+      "title": "Copper anodes dissolving during electrorecovery in sulphate baths",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/copper-anodes-dissolving-during-electrorecovery-in-sulphate-baths.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +308,85 @@
       "erros": []
     },
     {
-      "slug": "catapult-arm-release-angle-and-stone-range-on-a-school-range",
-      "title": "Catapult arm release angle and stone range on a school range",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/catapult-arm-release-angle-and-stone-range-on-a-school-range.html",
+      "slug": "dense-carbon-dioxide-extracting-stimulant-alkaloids-from-beans",
+      "title": "Dense carbon dioxide extracting stimulant alkaloids from beans",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/dense-carbon-dioxide-extracting-stimulant-alkaloids-from-beans.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diatomaceous-earth-abrading-insect-wax-in-stored-grain-bins",
+      "title": "Diatomaceous earth abrading insect wax in stored grain bins",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/diatomaceous-earth-abrading-insect-wax-in-stored-grain-bins.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "disperse-dyes-subliming-from-polyester-sports-shirts",
+      "title": "Disperse dyes subliming from polyester sports shirts",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/disperse-dyes-subliming-from-polyester-sports-shirts.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glucose-test-strips-reading-blood-sugar-through-enzymes",
+      "title": "Glucose test strips reading blood sugar through enzymes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/glucose-test-strips-reading-blood-sugar-through-enzymes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glyphosate-binding-to-iron-oxides-in-clay-crop-soils",
+      "title": "Glyphosate binding to iron oxides in clay crop soils",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/glyphosate-binding-to-iron-oxides-in-clay-crop-soils.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "grease-resistant-coatings-on-paper-wrappers-around-burgers",
+      "title": "Grease resistant coatings on paper wrappers around burgers",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/grease-resistant-coatings-on-paper-wrappers-around-burgers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
