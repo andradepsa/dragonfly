@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:26:56 -03",
+  "gerado_em": "2026-12-23 00:30:59 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 8498,
+    "catalogo_total": 8628,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 5075
+    "restantes": 5180
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5075",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5180",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "ontic-structural-realism-relations-before-objects",
-      "title": "Ontic structural realism: relations before objects in quantum metaphysics",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ontic-structural-realism-relations-before-objects.html",
+      "slug": "english-oak-acorns-jays-woodland-carbon",
+      "title": "English oak acorns, jay dispersal, woodland food webs and long-lived carbon storage",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/english-oak-acorns-jays-woodland-carbon.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "conventional-truth-cowherds-madhyamaka-debate",
-      "title": "Conventional truth without intrinsic nature: the Cowherds debate in Madhyamaka",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/conventional-truth-cowherds-madhyamaka-debate.html",
+      "slug": "scots-pine-boreal-fire-resin-seeds",
+      "title": "Scots pine boreal forests, fire survival, resin defence and wind-borne seed",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/scots-pine-boreal-fire-resin-seeds.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "mathematical-structuralism-ante-rem-positions",
-      "title": "Mathematical structuralism: ante rem structures and positions without objects",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/mathematical-structuralism-ante-rem-positions.html",
+      "slug": "norway-spruce-shade-timber-beetle-risk",
+      "title": "Norway spruce shade tolerance, timber growth and bark beetle outbreak risk",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/norway-spruce-shade-timber-beetle-risk.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "group-agency-collective-persons-social-ontology",
-      "title": "Group agency and collective persons in social ontology",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/group-agency-collective-persons-social-ontology.html",
+      "slug": "european-beech-mast-shade-forest-soils",
+      "title": "European beech mast, deep shade and the making of forest soils",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/european-beech-mast-shade-forest-soils.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "created-abstract-artifacts-fictional-characters-thomasson",
-      "title": "Created abstract artifacts: fictional characters as dependent creations",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/created-abstract-artifacts-fictional-characters-thomasson.html",
+      "slug": "common-ash-dieback-wind-seeds-woodlands",
+      "title": "Common ash dieback, winged keys and the future of mixed woodlands",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/common-ash-dieback-wind-seeds-woodlands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "indonesian-peat-swamp-canal-blocks-and-smoke-lookout-towers",
-      "title": "Indonesian peat swamp canal blocks and smoke lookout towers",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/indonesian-peat-swamp-canal-blocks-and-smoke-lookout-towers.html",
+      "slug": "wych-elm-dutch-disease-river-woods",
+      "title": "Wych elm survival, Dutch elm disease and northern river woods",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/wych-elm-dutch-disease-river-woods.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,205 +113,10 @@
       "erros": []
     },
     {
-      "slug": "kenya-soda-lakes-and-pink-wading-bird-feeding-shallows",
-      "title": "Kenya soda lakes and pink wading bird feeding shallows",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/kenya-soda-lakes-and-pink-wading-bird-feeding-shallows.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "madagascar-vanilla-curing-sheds-under-cyclone-shelter-roofs",
-      "title": "Madagascar vanilla curing sheds under cyclone shelter roofs",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/madagascar-vanilla-curing-sheds-under-cyclone-shelter-roofs.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mekong-market-boats-at-dawn-and-canal-bank-house-stilts",
-      "title": "Mekong market boats at dawn and canal bank house stilts",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/mekong-market-boats-at-dawn-and-canal-bank-house-stilts.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "moroccan-ksar-mudbrick-granaries-above-oasis-palm-channels",
-      "title": "Moroccan ksar mudbrick granaries above oasis palm channels",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/moroccan-ksar-mudbrick-granaries-above-oasis-palm-channels.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "namib-fog-harvesting-nets-above-gravel-plain-lichen-crusts",
-      "title": "Namib fog harvesting nets above gravel plain lichen crusts",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/namib-fog-harvesting-nets-above-gravel-plain-lichen-crusts.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nepal-terraced-rice-bunds-below-monsoon-landslide-scars",
-      "title": "Nepal terraced rice bunds below monsoon landslide scars",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/nepal-terraced-rice-bunds-below-monsoon-landslide-scars.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "norwegian-fjord-ferry-crossings-beneath-avalanche-prone-slopes",
-      "title": "Norwegian fjord ferry crossings beneath avalanche prone slopes",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/norwegian-fjord-ferry-crossings-beneath-avalanche-prone-slopes.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "patagonian-poplar-windbreak-rows-and-estancia-water-troughs",
-      "title": "Patagonian poplar windbreak rows and estancia water troughs",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/patagonian-poplar-windbreak-rows-and-estancia-water-troughs.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "salar-de-uyuni-salt-crust-polygons-and-brine-pumping-wells",
-      "title": "Salar de Uyuni salt crust polygons and brine pumping wells",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/salar-de-uyuni-salt-crust-polygons-and-brine-pumping-wells.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "satoyama-coppice-woodlots-and-charcoal-kiln-clearings-in-japan",
-      "title": "Satoyama coppice woodlots and charcoal kiln clearings in Japan",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/satoyama-coppice-woodlots-and-charcoal-kiln-clearings-in-japan.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "senegal-peanut-basin-seed-stores-and-laterite-road-washouts",
-      "title": "Senegal peanut basin seed stores and laterite road washouts",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/senegal-peanut-basin-seed-stores-and-laterite-road-washouts.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spanish-dehesa-oak-pastures-and-acorn-pig-grazing-routes",
-      "title": "Spanish dehesa oak pastures and acorn pig grazing routes",
-      "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/spanish-dehesa-oak-pastures-and-acorn-pig-grazing-routes.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "truthmaker-maximalism-negative-truths-absences",
-      "title": "Truthmaker maximalism and the problem of negative truths and absences",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/truthmaker-maximalism-negative-truths-absences.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aquarium-divers-scrubbing-tank-glass-while-visitors-watch-from-dry-land",
-      "title": "Aquarium divers scrubbing tank glass while visitors watch from dry land",
+      "slug": "cobblers-resoling-boots-and-remembering-every-regular-by-their-gait",
+      "title": "Cobblers resoling boots and remembering every regular by their gait",
       "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/aquarium-divers-scrubbing-tank-glass-while-visitors-watch-from-dry-land.html",
+      "url": "https://d-fly.pages.dev/papers/cobblers-resoling-boots-and-remembering-every-regular-by-their-gait.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "bowling-lane-mechanics-crawling-behind-the-pins-during-league-night",
-      "title": "Bowling lane mechanics crawling behind the pins during league night",
+      "slug": "elevator-technicians-talking-trapped-passengers-down-through-the-shaft",
+      "title": "Elevator technicians talking trapped passengers down through the shaft",
       "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/bowling-lane-mechanics-crawling-behind-the-pins-during-league-night.html",
+      "url": "https://d-fly.pages.dev/papers/elevator-technicians-talking-trapped-passengers-down-through-the-shaft.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "campground-wardens-enforcing-quiet-hours-among-holiday-strangers",
-      "title": "Campground wardens enforcing quiet hours among holiday strangers",
+      "slug": "examination-markers-grading-scripts-at-kitchen-tables-late-at-night",
+      "title": "Examination markers grading scripts at kitchen tables late at night",
       "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/campground-wardens-enforcing-quiet-hours-among-holiday-strangers.html",
+      "url": "https://d-fly.pages.dev/papers/examination-markers-grading-scripts-at-kitchen-tables-late-at-night.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "canal-lock-keepers-sequencing-boats-through-a-narrow-summer-waterway",
-      "title": "Canal lock keepers sequencing boats through a narrow summer waterway",
+      "slug": "ferry-deckhands-loading-cars-in-rain-on-a-forty-minute-crossing",
+      "title": "Ferry deckhands loading cars in rain on a forty minute crossing",
       "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/canal-lock-keepers-sequencing-boats-through-a-narrow-summer-waterway.html",
+      "url": "https://d-fly.pages.dev/papers/ferry-deckhands-loading-cars-in-rain-on-a-forty-minute-crossing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "cemetery-groundskeepers-mowing-around-fresh-graves-with-care",
-      "title": "Cemetery groundskeepers mowing around fresh graves with care",
+      "slug": "harbor-pilots-climbing-rope-ladders-to-board-ships-in-rough-weather",
+      "title": "Harbor pilots climbing rope ladders to board ships in rough weather",
       "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/cemetery-groundskeepers-mowing-around-fresh-graves-with-care.html",
+      "url": "https://d-fly.pages.dev/papers/harbor-pilots-climbing-rope-ladders-to-board-ships-in-rough-weather.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +188,205 @@
       "erros": []
     },
     {
-      "slug": "census-enumerators-knocking-on-doors-that-stay-closed-for-weeks",
-      "title": "Census enumerators knocking on doors that stay closed for weeks",
+      "slug": "lifeboat-crews-launching-through-surf-when-the-pager-sounds-at-night",
+      "title": "Lifeboat crews launching through surf when the pager sounds at night",
       "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/census-enumerators-knocking-on-doors-that-stay-closed-for-weeks.html",
+      "url": "https://d-fly.pages.dev/papers/lifeboat-crews-launching-through-surf-when-the-pager-sounds-at-night.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "locksmiths-answering-night-callouts-from-people-locked-out-at-home",
+      "title": "Locksmiths answering night callouts from people locked out at home",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/locksmiths-answering-night-callouts-from-people-locked-out-at-home.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mountain-rescue-volunteers-leaving-supper-for-a-callout-in-sleet",
+      "title": "Mountain rescue volunteers leaving supper for a callout in sleet",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/mountain-rescue-volunteers-leaving-supper-for-a-callout-in-sleet.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "night-cashiers-selling-fuel-through-glass-at-a-rural-petrol-station",
+      "title": "Night cashiers selling fuel through glass at a rural petrol station",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/night-cashiers-selling-fuel-through-glass-at-a-rural-petrol-station.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "orchestra-librarians-marking-bowings-into-parts-before-rehearsal",
+      "title": "Orchestra librarians marking bowings into parts before rehearsal",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/orchestra-librarians-marking-bowings-into-parts-before-rehearsal.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phone-repair-technicians-seeing-private-photographs-on-cracked-screens",
+      "title": "Phone repair technicians seeing private photographs on cracked screens",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/phone-repair-technicians-seeing-private-photographs-on-cracked-screens.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "poll-workers-counting-ballots-past-midnight-under-bright-hall-lights",
+      "title": "Poll workers counting ballots past midnight under bright hall lights",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/poll-workers-counting-ballots-past-midnight-under-bright-hall-lights.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "puppy-raisers-handing-back-a-guide-dog-they-raised-from-eight-weeks",
+      "title": "Puppy raisers handing back a guide dog they raised from eight weeks",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/puppy-raisers-handing-back-a-guide-dog-they-raised-from-eight-weeks.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "recycling-belt-sorters-pulling-batteries-from-a-river-of-household-waste",
+      "title": "Recycling belt sorters pulling batteries from a river of household waste",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/recycling-belt-sorters-pulling-batteries-from-a-river-of-household-waste.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "smoke-lookout-watchers-spending-a-season-alone-above-the-tree-line",
+      "title": "Smoke lookout watchers spending a season alone above the tree line",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/smoke-lookout-watchers-spending-a-season-alone-above-the-tree-line.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stagehands-changing-a-whole-room-in-ninety-seconds-of-blackout",
+      "title": "Stagehands changing a whole room in ninety seconds of blackout",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/stagehands-changing-a-whole-room-in-ninety-seconds-of-blackout.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "strangers-taking-turns-at-a-station-piano-between-departing-trains",
+      "title": "Strangers taking turns at a station piano between departing trains",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/strangers-taking-turns-at-a-station-piano-between-departing-trains.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "surtitle-operators-timing-translated-lines-to-a-held-breath-on-stage",
+      "title": "Surtitle operators timing translated lines to a held breath on stage",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/surtitle-operators-timing-translated-lines-to-a-held-breath-on-stage.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "veterinary-nurses-holding-frightened-animals-through-the-night-clinic",
+      "title": "Veterinary nurses holding frightened animals through the night clinic",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/veterinary-nurses-holding-frightened-animals-through-the-night-clinic.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
