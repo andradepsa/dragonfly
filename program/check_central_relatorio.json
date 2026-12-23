@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 21:21:31 -03",
+  "gerado_em": "2026-12-22 21:27:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7074,
+    "catalogo_total": 7098,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4347
+    "restantes": 4346
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4347",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4346",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "seed-packet-sowing-instructions-and-the-calendar-hidden-in-short-imperatives",
-      "title": "Seed packet sowing instructions and the calendar hidden in short imperatives",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/seed-packet-sowing-instructions-and-the-calendar-hidden-in-short-imperatives.html",
+      "slug": "testing-a-rain-gauge-against-the-official-station-across-the-valley",
+      "title": "Testing a rain gauge against the official station across the valley",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/testing-a-rain-gauge-against-the-official-station-across-the-valley.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "beekeeping-suits-with-a-torn-veil-zip-repaired-before-the-season",
-      "title": "Beekeeping suits with a torn veil zip repaired before the season",
+      "slug": "the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face",
+      "title": "The allotment show judge measuring marrows with a tape and a straight face",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/beekeeping-suits-with-a-torn-veil-zip-repaired-before-the-season.html",
+      "url": "https://d-fly.pages.dev/papers/the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "broom-bristles-wearing-shorter-on-cobblestones-in-the-old-town-lanes",
-      "title": "Broom bristles wearing shorter on cobblestones in the old town lanes",
+      "slug": "the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden",
+      "title": "The amateur astronomer collimating a telescope mirror in a cold garden",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/broom-bristles-wearing-shorter-on-cobblestones-in-the-old-town-lanes.html",
+      "url": "https://d-fly.pages.dev/papers/the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "bus-stop-timetable-cases-fogging-on-cold-mornings-in-the-valley",
-      "title": "Bus stop timetable cases fogging on cold mornings in the valley",
+      "slug": "the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low",
+      "title": "The bus driver kneeling the suspension at a kerb built too low",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/bus-stop-timetable-cases-fogging-on-cold-mornings-in-the-valley.html",
+      "url": "https://d-fly.pages.dev/papers/the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "canal-towpath-puddles-and-the-cyclists-who-splash-walkers-after-rain",
-      "title": "Canal towpath puddles and the cyclists who splash walkers after rain",
+      "slug": "the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink",
+      "title": "The calligrapher ruling faint guidelines that vanish under ink",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/canal-towpath-puddles-and-the-cyclists-who-splash-walkers-after-rain.html",
+      "url": "https://d-fly.pages.dev/papers/the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "counting-migrating-swallows-over-the-reservoir-at-dusk-in-september",
-      "title": "Counting migrating swallows over the reservoir at dusk in September",
+      "slug": "the-cobbler-resoling-walking-boots-before-the-leather-upper-splits",
+      "title": "The cobbler resoling walking boots before the leather upper splits",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/counting-migrating-swallows-over-the-reservoir-at-dusk-in-september.html",
+      "url": "https://d-fly.pages.dev/papers/the-cobbler-resoling-walking-boots-before-the-leather-upper-splits.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "draining-a-flooded-allotment-path-with-a-shallow-gravel-trench",
-      "title": "Draining a flooded allotment path with a shallow gravel trench",
+      "slug": "the-community-fridge-volunteer-checking-dates-on-donated-yoghurt",
+      "title": "The community fridge volunteer checking dates on donated yoghurt",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/draining-a-flooded-allotment-path-with-a-shallow-gravel-trench.html",
+      "url": "https://d-fly.pages.dev/papers/the-community-fridge-volunteer-checking-dates-on-donated-yoghurt.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "drying-herbs-in-paper-bags-hung-above-the-kitchen-door",
-      "title": "Drying herbs in paper bags hung above the kitchen door",
+      "slug": "the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope",
+      "title": "The ferry gangway at low tide and the passengers who cannot climb its slope",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/drying-herbs-in-paper-bags-hung-above-the-kitchen-door.html",
+      "url": "https://d-fly.pages.dev/papers/the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear",
-      "title": "Fitting a child bicycle helmet so the straps form a V under each ear",
+      "slug": "the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling",
+      "title": "The ferry timetable printed for a route the winter storms keep cancelling",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear.html",
+      "url": "https://d-fly.pages.dev/papers/the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "flattening-curled-maps-under-weights-in-the-archive-reading-room",
-      "title": "Flattening curled maps under weights in the archive reading room",
+      "slug": "the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week",
+      "title": "The greenhouse shading paint that washes off before the hottest week",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/flattening-curled-maps-under-weights-in-the-archive-reading-room.html",
+      "url": "https://d-fly.pages.dev/papers/the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "folding-a-fitted-sheet-alone-and-the-elastic-corners-that-fight-back",
-      "title": "Folding a fitted sheet alone and the elastic corners that fight back",
+      "slug": "the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger",
+      "title": "The harbour master logging small boat arrivals in a paper ledger",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/folding-a-fitted-sheet-alone-and-the-elastic-corners-that-fight-back.html",
+      "url": "https://d-fly.pages.dev/papers/the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "ice-blocks-shaved-before-dawn-for-the-fish-stalls-at-the-night-market",
-      "title": "Ice blocks shaved before dawn for the fish stalls at the night market",
+      "slug": "the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue",
+      "title": "The language cafe table where beginners order coffee in a new tongue",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/ice-blocks-shaved-before-dawn-for-the-fish-stalls-at-the-night-market.html",
+      "url": "https://d-fly.pages.dev/papers/the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "insulating-a-loft-hatch-that-leaks-warm-air-into-the-roof-space",
-      "title": "Insulating a loft hatch that leaks warm air into the roof space",
+      "slug": "the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots",
+      "title": "The lighthouse visitor climbing spiral stairs worn hollow by boots",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/insulating-a-loft-hatch-that-leaks-warm-air-into-the-roof-space.html",
+      "url": "https://d-fly.pages.dev/papers/the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "laying-a-dry-stone-wall-without-mortar-on-a-hillside-field-edge",
-      "title": "Laying a dry stone wall without mortar on a hillside field edge",
+      "slug": "the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning",
+      "title": "The museum guard noticing a painting hung slightly crooked after cleaning",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/laying-a-dry-stone-wall-without-mortar-on-a-hillside-field-edge.html",
+      "url": "https://d-fly.pages.dev/papers/the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "learning-to-juggle-three-balls-in-a-hallway-with-a-low-ceiling",
-      "title": "Learning to juggle three balls in a hallway with a low ceiling",
+      "slug": "the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight",
+      "title": "The night porter at a small hotel answering the bell after midnight",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/learning-to-juggle-three-balls-in-a-hallway-with-a-low-ceiling.html",
+      "url": "https://d-fly.pages.dev/papers/the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "migrating-a-family-photo-archive-from-shoeboxes-to-labelled-albums",
-      "title": "Migrating a family photo archive from shoeboxes to labelled albums",
+      "slug": "the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers",
+      "title": "The night train conductor checking tickets without waking sleeping passengers",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/migrating-a-family-photo-archive-from-shoeboxes-to-labelled-albums.html",
+      "url": "https://d-fly.pages.dev/papers/the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "patching-a-bicycle-inner-tube-beside-a-rural-bus-stop-with-a-borrowed-pump",
-      "title": "Patching a bicycle inner tube beside a rural bus stop with a borrowed pump",
+      "slug": "the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest",
+      "title": "The orchard ladder footing on wet grass during the apple harvest",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/patching-a-bicycle-inner-tube-beside-a-rural-bus-stop-with-a-borrowed-pump.html",
+      "url": "https://d-fly.pages.dev/papers/the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "preserving-lemons-in-salt-inside-a-jar-on-the-pantry-shelf",
-      "title": "Preserving lemons in salt inside a jar on the pantry shelf",
+      "slug": "the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall",
+      "title": "The piano tuner listening for beats between strings in a school hall",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/preserving-lemons-in-salt-inside-a-jar-on-the-pantry-shelf.html",
+      "url": "https://d-fly.pages.dev/papers/the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise",
-      "title": "Pruning grape vines in late winter before the sap begins to rise",
+      "slug": "the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf",
+      "title": "The pottery kiln pyrometer and the glaze that runs onto the shelf",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise.html",
+      "url": "https://d-fly.pages.dev/papers/the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "rain-chains-guiding-roof-water-into-a-gravel-garden-bed",
-      "title": "Rain chains guiding roof water into a gravel garden bed",
+      "slug": "the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf",
+      "title": "The repair volunteer testing donated toasters before they reach the shelf",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/rain-chains-guiding-roof-water-into-a-gravel-garden-bed.html",
+      "url": "https://d-fly.pages.dev/papers/the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "seed-potatoes-chitting-on-a-windowsill-before-the-spring-planting",
-      "title": "Seed potatoes chitting on a windowsill before the spring planting",
+      "slug": "the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months",
+      "title": "The reshelving cart and the novel that hides on the wrong shelf for months",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/seed-potatoes-chitting-on-a-windowsill-before-the-spring-planting.html",
+      "url": "https://d-fly.pages.dev/papers/the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "sharpening-kitchen-knives-on-a-whetstone-soaked-before-use",
-      "title": "Sharpening kitchen knives on a whetstone soaked before use",
+      "slug": "the-school-caretaker-gritting-icy-steps-before-the-first-bell",
+      "title": "The school caretaker gritting icy steps before the first bell",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/sharpening-kitchen-knives-on-a-whetstone-soaked-before-use.html",
+      "url": "https://d-fly.pages.dev/papers/the-school-caretaker-gritting-icy-steps-before-the-first-bell.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "sorting-donated-spectacles-by-lens-strength-at-a-charity-depot",
-      "title": "Sorting donated spectacles by lens strength at a charity depot",
+      "slug": "the-school-cook-tasting-soup-before-service-and-adjusting-salt",
+      "title": "The school cook tasting soup before service and adjusting salt",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/sorting-donated-spectacles-by-lens-strength-at-a-charity-depot.html",
+      "url": "https://d-fly.pages.dev/papers/the-school-cook-tasting-soup-before-service-and-adjusting-salt.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "sorting-screws-and-bolts-from-a-grandfather-workshop-into-labelled-jars",
-      "title": "Sorting screws and bolts from a grandfather workshop into labelled jars",
+      "slug": "the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover",
+      "title": "The second hand bookshop pricing pencilled inside the front cover",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/sorting-screws-and-bolts-from-a-grandfather-workshop-into-labelled-jars.html",
+      "url": "https://d-fly.pages.dev/papers/the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "storing-onions-in-net-bags-hung-from-the-shed-rafters",
-      "title": "Storing onions in net bags hung from the shed rafters",
+      "slug": "the-sign-writer-painting-shop-lettering-freehand-on-glass",
+      "title": "The sign writer painting shop lettering freehand on glass",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/storing-onions-in-net-bags-hung-from-the-shed-rafters.html",
+      "url": "https://d-fly.pages.dev/papers/the-sign-writer-painting-shop-lettering-freehand-on-glass.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 21:21:31 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 21:27:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7074
+- catalogo_total: 7098
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 21:21:31 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4347
+- restantes: 4346
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4347
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4346
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS seed-packet-sowing-instructions-and-the-calendar-hidden-in-short-imperatives
-- titulo: Seed packet sowing instructions and the calendar hidden in short imperatives
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/seed-packet-sowing-instructions-and-the-calendar-hidden-in-short-imperatives.html
+### PASS testing-a-rain-gauge-against-the-official-station-across-the-valley
+- titulo: Testing a rain gauge against the official station across the valley
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/testing-a-rain-gauge-against-the-official-station-across-the-valley.html
 - erro: nenhum
 
-### PASS beekeeping-suits-with-a-torn-veil-zip-repaired-before-the-season
-- titulo: Beekeeping suits with a torn veil zip repaired before the season
+### PASS the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face
+- titulo: The allotment show judge measuring marrows with a tape and a straight face
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/beekeeping-suits-with-a-torn-veil-zip-repaired-before-the-season.html
+- url: https://d-fly.pages.dev/papers/the-allotment-show-judge-measuring-marrows-with-a-tape-and-a-straight-face.html
 - erro: nenhum
 
-### PASS broom-bristles-wearing-shorter-on-cobblestones-in-the-old-town-lanes
-- titulo: Broom bristles wearing shorter on cobblestones in the old town lanes
+### PASS the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden
+- titulo: The amateur astronomer collimating a telescope mirror in a cold garden
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/broom-bristles-wearing-shorter-on-cobblestones-in-the-old-town-lanes.html
+- url: https://d-fly.pages.dev/papers/the-amateur-astronomer-collimating-a-telescope-mirror-in-a-cold-garden.html
 - erro: nenhum
 
-### PASS bus-stop-timetable-cases-fogging-on-cold-mornings-in-the-valley
-- titulo: Bus stop timetable cases fogging on cold mornings in the valley
+### PASS the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low
+- titulo: The bus driver kneeling the suspension at a kerb built too low
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/bus-stop-timetable-cases-fogging-on-cold-mornings-in-the-valley.html
+- url: https://d-fly.pages.dev/papers/the-bus-driver-kneeling-the-suspension-at-a-kerb-built-too-low.html
 - erro: nenhum
 
-### PASS canal-towpath-puddles-and-the-cyclists-who-splash-walkers-after-rain
-- titulo: Canal towpath puddles and the cyclists who splash walkers after rain
+### PASS the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink
+- titulo: The calligrapher ruling faint guidelines that vanish under ink
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/canal-towpath-puddles-and-the-cyclists-who-splash-walkers-after-rain.html
+- url: https://d-fly.pages.dev/papers/the-calligrapher-ruling-faint-guidelines-that-vanish-under-ink.html
 - erro: nenhum
 
-### PASS counting-migrating-swallows-over-the-reservoir-at-dusk-in-september
-- titulo: Counting migrating swallows over the reservoir at dusk in September
+### PASS the-cobbler-resoling-walking-boots-before-the-leather-upper-splits
+- titulo: The cobbler resoling walking boots before the leather upper splits
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/counting-migrating-swallows-over-the-reservoir-at-dusk-in-september.html
+- url: https://d-fly.pages.dev/papers/the-cobbler-resoling-walking-boots-before-the-leather-upper-splits.html
 - erro: nenhum
 
-### PASS draining-a-flooded-allotment-path-with-a-shallow-gravel-trench
-- titulo: Draining a flooded allotment path with a shallow gravel trench
+### PASS the-community-fridge-volunteer-checking-dates-on-donated-yoghurt
+- titulo: The community fridge volunteer checking dates on donated yoghurt
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/draining-a-flooded-allotment-path-with-a-shallow-gravel-trench.html
+- url: https://d-fly.pages.dev/papers/the-community-fridge-volunteer-checking-dates-on-donated-yoghurt.html
 - erro: nenhum
 
-### PASS drying-herbs-in-paper-bags-hung-above-the-kitchen-door
-- titulo: Drying herbs in paper bags hung above the kitchen door
+### PASS the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope
+- titulo: The ferry gangway at low tide and the passengers who cannot climb its slope
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/drying-herbs-in-paper-bags-hung-above-the-kitchen-door.html
+- url: https://d-fly.pages.dev/papers/the-ferry-gangway-at-low-tide-and-the-passengers-who-cannot-climb-its-slope.html
 - erro: nenhum
 
-### PASS fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear
-- titulo: Fitting a child bicycle helmet so the straps form a V under each ear
+### PASS the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling
+- titulo: The ferry timetable printed for a route the winter storms keep cancelling
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear.html
+- url: https://d-fly.pages.dev/papers/the-ferry-timetable-printed-for-a-route-the-winter-storms-keep-cancelling.html
 - erro: nenhum
 
-### PASS flattening-curled-maps-under-weights-in-the-archive-reading-room
-- titulo: Flattening curled maps under weights in the archive reading room
+### PASS the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week
+- titulo: The greenhouse shading paint that washes off before the hottest week
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/flattening-curled-maps-under-weights-in-the-archive-reading-room.html
+- url: https://d-fly.pages.dev/papers/the-greenhouse-shading-paint-that-washes-off-before-the-hottest-week.html
 - erro: nenhum
 
-### PASS folding-a-fitted-sheet-alone-and-the-elastic-corners-that-fight-back
-- titulo: Folding a fitted sheet alone and the elastic corners that fight back
+### PASS the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger
+- titulo: The harbour master logging small boat arrivals in a paper ledger
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/folding-a-fitted-sheet-alone-and-the-elastic-corners-that-fight-back.html
+- url: https://d-fly.pages.dev/papers/the-harbour-master-logging-small-boat-arrivals-in-a-paper-ledger.html
 - erro: nenhum
 
-### PASS ice-blocks-shaved-before-dawn-for-the-fish-stalls-at-the-night-market
-- titulo: Ice blocks shaved before dawn for the fish stalls at the night market
+### PASS the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue
+- titulo: The language cafe table where beginners order coffee in a new tongue
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/ice-blocks-shaved-before-dawn-for-the-fish-stalls-at-the-night-market.html
+- url: https://d-fly.pages.dev/papers/the-language-cafe-table-where-beginners-order-coffee-in-a-new-tongue.html
 - erro: nenhum
 
-### PASS insulating-a-loft-hatch-that-leaks-warm-air-into-the-roof-space
-- titulo: Insulating a loft hatch that leaks warm air into the roof space
+### PASS the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots
+- titulo: The lighthouse visitor climbing spiral stairs worn hollow by boots
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/insulating-a-loft-hatch-that-leaks-warm-air-into-the-roof-space.html
+- url: https://d-fly.pages.dev/papers/the-lighthouse-visitor-climbing-spiral-stairs-worn-hollow-by-boots.html
 - erro: nenhum
 
-### PASS laying-a-dry-stone-wall-without-mortar-on-a-hillside-field-edge
-- titulo: Laying a dry stone wall without mortar on a hillside field edge
+### PASS the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning
+- titulo: The museum guard noticing a painting hung slightly crooked after cleaning
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/laying-a-dry-stone-wall-without-mortar-on-a-hillside-field-edge.html
+- url: https://d-fly.pages.dev/papers/the-museum-guard-noticing-a-painting-hung-slightly-crooked-after-cleaning.html
 - erro: nenhum
 
-### PASS learning-to-juggle-three-balls-in-a-hallway-with-a-low-ceiling
-- titulo: Learning to juggle three balls in a hallway with a low ceiling
+### PASS the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight
+- titulo: The night porter at a small hotel answering the bell after midnight
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/learning-to-juggle-three-balls-in-a-hallway-with-a-low-ceiling.html
+- url: https://d-fly.pages.dev/papers/the-night-porter-at-a-small-hotel-answering-the-bell-after-midnight.html
 - erro: nenhum
 
-### PASS migrating-a-family-photo-archive-from-shoeboxes-to-labelled-albums
-- titulo: Migrating a family photo archive from shoeboxes to labelled albums
+### PASS the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers
+- titulo: The night train conductor checking tickets without waking sleeping passengers
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/migrating-a-family-photo-archive-from-shoeboxes-to-labelled-albums.html
+- url: https://d-fly.pages.dev/papers/the-night-train-conductor-checking-tickets-without-waking-sleeping-passengers.html
 - erro: nenhum
 
-### PASS patching-a-bicycle-inner-tube-beside-a-rural-bus-stop-with-a-borrowed-pump
-- titulo: Patching a bicycle inner tube beside a rural bus stop with a borrowed pump
+### PASS the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest
+- titulo: The orchard ladder footing on wet grass during the apple harvest
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/patching-a-bicycle-inner-tube-beside-a-rural-bus-stop-with-a-borrowed-pump.html
+- url: https://d-fly.pages.dev/papers/the-orchard-ladder-footing-on-wet-grass-during-the-apple-harvest.html
 - erro: nenhum
 
-### PASS preserving-lemons-in-salt-inside-a-jar-on-the-pantry-shelf
-- titulo: Preserving lemons in salt inside a jar on the pantry shelf
+### PASS the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall
+- titulo: The piano tuner listening for beats between strings in a school hall
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/preserving-lemons-in-salt-inside-a-jar-on-the-pantry-shelf.html
+- url: https://d-fly.pages.dev/papers/the-piano-tuner-listening-for-beats-between-strings-in-a-school-hall.html
 - erro: nenhum
 
-### PASS pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise
-- titulo: Pruning grape vines in late winter before the sap begins to rise
+### PASS the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf
+- titulo: The pottery kiln pyrometer and the glaze that runs onto the shelf
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise.html
+- url: https://d-fly.pages.dev/papers/the-pottery-kiln-pyrometer-and-the-glaze-that-runs-onto-the-shelf.html
 - erro: nenhum
 
-### PASS rain-chains-guiding-roof-water-into-a-gravel-garden-bed
-- titulo: Rain chains guiding roof water into a gravel garden bed
+### PASS the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf
+- titulo: The repair volunteer testing donated toasters before they reach the shelf
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/rain-chains-guiding-roof-water-into-a-gravel-garden-bed.html
+- url: https://d-fly.pages.dev/papers/the-repair-volunteer-testing-donated-toasters-before-they-reach-the-shelf.html
 - erro: nenhum
 
-### PASS seed-potatoes-chitting-on-a-windowsill-before-the-spring-planting
-- titulo: Seed potatoes chitting on a windowsill before the spring planting
+### PASS the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months
+- titulo: The reshelving cart and the novel that hides on the wrong shelf for months
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/seed-potatoes-chitting-on-a-windowsill-before-the-spring-planting.html
+- url: https://d-fly.pages.dev/papers/the-reshelving-cart-and-the-novel-that-hides-on-the-wrong-shelf-for-months.html
 - erro: nenhum
 
-### PASS sharpening-kitchen-knives-on-a-whetstone-soaked-before-use
-- titulo: Sharpening kitchen knives on a whetstone soaked before use
+### PASS the-school-caretaker-gritting-icy-steps-before-the-first-bell
+- titulo: The school caretaker gritting icy steps before the first bell
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/sharpening-kitchen-knives-on-a-whetstone-soaked-before-use.html
+- url: https://d-fly.pages.dev/papers/the-school-caretaker-gritting-icy-steps-before-the-first-bell.html
 - erro: nenhum
 
-### PASS sorting-donated-spectacles-by-lens-strength-at-a-charity-depot
-- titulo: Sorting donated spectacles by lens strength at a charity depot
+### PASS the-school-cook-tasting-soup-before-service-and-adjusting-salt
+- titulo: The school cook tasting soup before service and adjusting salt
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/sorting-donated-spectacles-by-lens-strength-at-a-charity-depot.html
+- url: https://d-fly.pages.dev/papers/the-school-cook-tasting-soup-before-service-and-adjusting-salt.html
 - erro: nenhum
 
-### PASS sorting-screws-and-bolts-from-a-grandfather-workshop-into-labelled-jars
-- titulo: Sorting screws and bolts from a grandfather workshop into labelled jars
+### PASS the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover
+- titulo: The second hand bookshop pricing pencilled inside the front cover
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/sorting-screws-and-bolts-from-a-grandfather-workshop-into-labelled-jars.html
+- url: https://d-fly.pages.dev/papers/the-second-hand-bookshop-pricing-pencilled-inside-the-front-cover.html
 - erro: nenhum
 
-### PASS storing-onions-in-net-bags-hung-from-the-shed-rafters
-- titulo: Storing onions in net bags hung from the shed rafters
+### PASS the-sign-writer-painting-shop-lettering-freehand-on-glass
+- titulo: The sign writer painting shop lettering freehand on glass
 - disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/storing-onions-in-net-bags-hung-from-the-shed-rafters.html
+- url: https://d-fly.pages.dev/papers/the-sign-writer-painting-shop-lettering-freehand-on-glass.html
 - erro: nenhum
