@@ -111,13 +111,6 @@ jobs:
             sleep 20
           done
           exit 1
-      - name: Verify Dragonfly codes resolve live (code + URL, after push)
-        # Paulo 2026-12-21: paper out -> test the generated code and URL
-        # resolving for real. Retries while Pages deploys; still failing
-        # = red run with the exact paper/code, never announced as ready.
-        env:
-          DRAGONFLY_ROOT: ${{ github.workspace }}
-        run: python3 .dragonfly-pattern/program/verify_code.py --report latest-report.json --live --retries 10 --delay 30
       # SAIDA (Paulo 2026-12-22): artigo caiu/publicou na disciplina -> avisa e
       # ativa o indexador central, sem depender do schedule. So acrescenta;
       # nao altera publicacao, fila nem indexador. Falha aqui nao derruba paper.
@@ -141,7 +134,7 @@ jobs:
       # min. Nao cria laco: o Sync data grava na pasta de dados do Resolver
       # e nao dispara esta publicacao. So acrescenta; resto intocado.
       - name: Notify resolver sync (Sync data)
-        if: success()
+        if:  ${{ !cancelled() }}
         continue-on-error: true
         env:
           CENTRAL_SYNC_TOKEN: ${{ secrets.CENTRAL_SYNC_TOKEN }}
@@ -166,3 +159,11 @@ jobs:
         if: ${{ !cancelled() && steps.cache-compilador.outputs.cache-hit != 'true' && steps.marcador-compilador.outputs.pronto == 'true' }}
         uses: actions/cache/save@v4
         with: {path: '~/compilador', key: "${{ steps.cache-compilador.outputs.cache-primary-key }}"}
+      # VERIFICACAO DEPOIS DO CADASTRO (Paulo 2026-12-22 22:01 America/Sao_Paulo):
+      # verificar antes de avisar o Resolver dava 503/code not found e o aviso
+      # era pulado por success(). Agora avisa indexador e Resolver primeiro,
+      # depois verifica o codigo resolvendo, com retries.
+      - name: Verify Dragonfly codes resolve live (code + URL, after push)
+        env:
+          DRAGONFLY_ROOT: ${{ github.workspace }}
+        run: python3 .dragonfly-pattern/program/verify_code.py --report latest-report.json --live --retries 10 --delay 30
