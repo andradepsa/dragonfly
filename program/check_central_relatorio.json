@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 07:11:05 -03",
+  "gerado_em": "2026-12-23 07:19:06 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 11005,
+    "catalogo_total": 11049,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,139 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6457
+    "restantes": 6476
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6457",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6476",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "aquaporin-water-selectivity-proton-exclusion",
-      "title": "Aquaporin water channels: fast water flux with proton exclusion",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/aquaporin-water-selectivity-proton-exclusion.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "smoothened-ciliary-trafficking-hedgehog-gli-processing",
-      "title": "Smoothened ciliary trafficking, Hedgehog signal transduction and Gli transcription factor processing",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/smoothened-ciliary-trafficking-hedgehog-gli-processing.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "camellia-tea-shrub-caffeine-catechins",
-      "title": "Camellia tea shrubs, caffeine and catechins in cultivated leaves",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/camellia-tea-shrub-caffeine-catechins.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "miller-rabin-witnesses-probable-primes-keys",
-      "title": "Miller Rabin witnesses and probable primes for key generation",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/miller-rabin-witnesses-probable-primes-keys.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cytoplasmic-dynein-dynactin-lis1-minus-end-cargo-movement",
-      "title": "Cytoplasmic dynein dynactin LIS1 force production and cargo movement toward microtubule minus ends",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cytoplasmic-dynein-dynactin-lis1-minus-end-cargo-movement.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "guard-cell-potassium-malate-stomatal-opening",
-      "title": "Guard cell potassium and malate fluxes in stomatal opening",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/guard-cell-potassium-malate-stomatal-opening.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blueberry-bush-pollination-acid-soils",
-      "title": "Blueberry bushes, bee pollination and acid soil fruit production",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/blueberry-bush-pollination-acid-soils.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "elliptic-curves-point-addition-prime-modulus",
-      "title": "Elliptic curves and point addition over a prime modulus",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/elliptic-curves-point-addition-prime-modulus.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "single-photon-indistinguishability-from-resonantly-driven-quantum-dot-micropillars",
-      "title": "Single photon indistinguishability from resonantly driven quantum dot micropillars",
+      "slug": "slow-light-delay-and-pulse-distortion-in-silicon-photonic-crystal-waveguides",
+      "title": "Slow light delay and pulse distortion in silicon photonic crystal waveguides",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/single-photon-indistinguishability-from-resonantly-driven-quantum-dot-micropillars.html",
+      "url": "https://d-fly.pages.dev/papers/slow-light-delay-and-pulse-distortion-in-silicon-photonic-crystal-waveguides.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "kinesin-1-cargo-adaptors-axonal-transport-neurons",
-      "title": "Kinesin-1 cargo adaptors, microtubule tracks and long distance axonal transport in neurons",
+      "slug": "caveolae-cavin-membrane-tension-buffering",
+      "title": "Caveolae and cavin coats as buffers of plasma membrane tension",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/kinesin-1-cargo-adaptors-axonal-transport-neurons.html",
+      "url": "https://d-fly.pages.dev/papers/caveolae-cavin-membrane-tension-buffering.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,25 +53,10 @@
       "erros": []
     },
     {
-      "slug": "cranberry-bog-vines-flood-harvest",
-      "title": "Cranberry bog vines, flood harvest and wetland fruit ecology",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cranberry-bog-vines-flood-harvest.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "key-exchange-discrete-logarithms-cyclic-group",
-      "title": "Key exchange through discrete logarithms in a cyclic group",
+      "slug": "kruskal-spanning-trees-campus-cable-network",
+      "title": "Kruskal spanning trees and cable length for a campus network",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/key-exchange-discrete-logarithms-cyclic-group.html",
+      "url": "https://d-fly.pages.dev/papers/kruskal-spanning-trees-campus-cable-network.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,40 +68,10 @@
       "erros": []
     },
     {
-      "slug": "escrt-iii-membrane-scission-midbody-abscission-cytokinesis",
-      "title": "ESCRT-III membrane scission, midbody abscission and sealing of the intercellular bridge",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/escrt-iii-membrane-scission-midbody-abscission-cytokinesis.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photosystem-two-d1-repair-cycle-thylakoid",
-      "title": "The photosystem II D1 repair cycle in thylakoid membranes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/photosystem-two-d1-repair-cycle-thylakoid.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reed-solomon-parity-erased-data-shards",
-      "title": "Reed Solomon parity symbols and recovery of erased data shards",
+      "slug": "eulerian-trails-route-inspection-street-sweeping",
+      "title": "Eulerian trails and route inspection on a street sweeping network",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/reed-solomon-parity-erased-data-shards.html",
+      "url": "https://d-fly.pages.dev/papers/eulerian-trails-route-inspection-street-sweeping.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,85 +83,10 @@
       "erros": []
     },
     {
-      "slug": "chloroplast-toc-tic-protein-import-translocons",
-      "title": "TOC and TIC translocons and protein import into chloroplasts",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/chloroplast-toc-tic-protein-import-translocons.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "copi-coatomer-kdel-receptor-golgi-endoplasmic-reticulum-retrieval",
-      "title": "COPI coatomer retrograde retrieval and KDEL receptor recycling between Golgi and endoplasmic reticulum",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/copi-coatomer-kdel-receptor-golgi-endoplasmic-reticulum-retrieval.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "victoria-amazonica-giant-water-lily-leaves",
-      "title": "Victoria amazonica giant water lily leaves, buoyancy and beetle pollination",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/victoria-amazonica-giant-water-lily-leaves.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "derangements-inclusion-exclusion-letters-home",
-      "title": "Derangements and inclusion exclusion when no letter reaches home",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/derangements-inclusion-exclusion-letters-home.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "catalan-numbers-balanced-parentheses-expressions",
-      "title": "Catalan numbers and balanced parentheses in nested arithmetic expressions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/catalan-numbers-balanced-parentheses-expressions.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kerr-soliton-step-formation-in-silicon-nitride-microring-resonators",
-      "title": "Kerr soliton step formation in silicon nitride microring resonators",
+      "slug": "anderson-localization-of-microwaves-inside-random-alumina-sphere-assemblies",
+      "title": "Anderson localization of microwaves inside random alumina sphere assemblies",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/kerr-soliton-step-formation-in-silicon-nitride-microring-resonators.html",
+      "url": "https://d-fly.pages.dev/papers/anderson-localization-of-microwaves-inside-random-alumina-sphere-assemblies.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "retromer-vps35-endosomal-cargo-recycling",
-      "title": "Retromer and VPS35 in endosomal cargo recycling to the Golgi",
+      "slug": "formin-profilin-actin-filament-elongation",
+      "title": "Formins, profilin and processive elongation of actin filaments",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/retromer-vps35-endosomal-cargo-recycling.html",
+      "url": "https://d-fly.pages.dev/papers/formin-profilin-actin-filament-elongation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,25 +113,10 @@
       "erros": []
     },
     {
-      "slug": "gale-shapley-stable-matching-medical-residents",
-      "title": "Gale Shapley matching and stable assignments for medical residents",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/gale-shapley-stable-matching-medical-residents.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rab5-rab7-endosomal-maturation-conversion",
-      "title": "Rab5 to Rab7 conversion and the maturation of endosomes",
+      "slug": "talin-vinculin-focal-adhesion-force-transmission",
+      "title": "Talin and vinculin in focal adhesions: force transmission to the matrix",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/rab5-rab7-endosomal-maturation-conversion.html",
+      "url": "https://d-fly.pages.dev/papers/talin-vinculin-focal-adhesion-force-transmission.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +128,265 @@
       "erros": []
     },
     {
-      "slug": "maximum-throughput-minimum-cuts-water-grid",
-      "title": "Maximum network throughput and minimum cuts in a water grid",
+      "slug": "dna-origami-self-assembly-nanostructure-design",
+      "title": "DNA origami self-assembly and programmable nanostructure design",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/dna-origami-self-assembly-nanostructure-design.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spherical-excess-navigation-triangle-angles",
+      "title": "Spherical excess and angle sums on a large navigation triangle",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/maximum-throughput-minimum-cuts-water-grid.html",
+      "url": "https://d-fly.pages.dev/papers/spherical-excess-navigation-triangle-angles.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "intestinal-organoid-stem-cell-crypt-culture",
+      "title": "Intestinal organoids, stem cell crypt culture and epithelial renewal",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/intestinal-organoid-stem-cell-crypt-culture.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "euler-characteristic-vertices-edges-faces-holes",
+      "title": "Euler characteristic and holes counted through vertices edges and faces",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/euler-characteristic-vertices-edges-faces-holes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sliding-charge-density-wave-noise-in-niobium-triselenide-whisker-crystals",
+      "title": "Sliding charge density wave noise in niobium triselenide whisker crystals",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/sliding-charge-density-wave-noise-in-niobium-triselenide-whisker-crystals.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bezier-control-points-letter-outline-curvature",
+      "title": "Bezier control points and curvature in a drawn letter outline",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/bezier-control-points-letter-outline-curvature.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ran-gtp-gradient-nucleocytoplasmic-directionality",
+      "title": "The Ran GTP gradient and directionality of nucleocytoplasmic transport",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/ran-gtp-gradient-nucleocytoplasmic-directionality.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "delaunay-triangles-terrain-interpolation-peaks",
+      "title": "Delaunay triangles and terrain interpolation between surveyed peaks",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/delaunay-triangles-terrain-interpolation-peaks.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-surgeon-rehearsing-an-apology-before-knowing-the-outcome",
+      "title": "A surgeon rehearsing an apology before knowing the outcome",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/a-surgeon-rehearsing-an-apology-before-knowing-the-outcome.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "amateur-football-referees-borrowing-whistles-and-absorbing-weekly-abuse",
+      "title": "Amateur football referees borrowing whistles and absorbing weekly abuse",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/amateur-football-referees-borrowing-whistles-and-absorbing-weekly-abuse.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "voronoi-cells-rain-gauges-areal-rainfall",
+      "title": "Voronoi cells around rain gauges and areal rainfall estimates",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/voronoi-cells-rain-gauges-areal-rainfall.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rapid-decay-equations-explicit-step-limits",
+      "title": "Rapid decay equations and why explicit steps demand tiny intervals",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/rapid-decay-equations-explicit-step-limits.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anomalous-nernst-thermopower-in-weyl-semimetal-crystals-under-tilted-magnetic-fields",
+      "title": "Anomalous Nernst thermopower in Weyl semimetal crystals under tilted magnetic fields",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/anomalous-nernst-thermopower-in-weyl-semimetal-crystals-under-tilted-magnetic-fields.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "runge-kutta-steps-falling-droplet-model",
+      "title": "Runge Kutta steps and local error in a falling droplet model",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/runge-kutta-steps-falling-droplet-model.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "separation-variables-heat-metal-rod",
+      "title": "Separation of variables for heat spreading along a metal rod",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/separation-variables-heat-metal-rod.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "skyrmion-hall-drift-and-pinning-in-chiral-magnetic-multilayers",
+      "title": "Skyrmion Hall drift and pinning in chiral magnetic multilayers",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/skyrmion-hall-drift-and-pinning-in-chiral-magnetic-multilayers.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "convolution-integrals-linear-sensor-memory",
+      "title": "Convolution integrals and the memory of a linear sensor response",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/convolution-integrals-linear-sensor-memory.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "magnon-condensation-thresholds-in-parametrically-pumped-yttrium-iron-garnet-films",
+      "title": "Magnon condensation thresholds in parametrically pumped yttrium iron garnet films",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/magnon-condensation-thresholds-in-parametrically-pumped-yttrium-iron-garnet-films.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
