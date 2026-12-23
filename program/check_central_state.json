@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 8134,
-  "checked_total": 3303,
-  "failed": 5,
-  "passed": 3298,
-  "remaining_never_checked": 4831,
-  "updated_at": "2026-12-23T03:14:50Z"
+  "catalog_total": 8151,
+  "checked_total": 3323,
+  "failed": 0,
+  "passed": 3323,
+  "remaining_never_checked": 4828,
+  "updated_at": "2026-12-23T03:17:02Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -3000,15 +3000,12 @@
   },
   "belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner": {
    "central_url": "https://d-fly.pages.dev/articles/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner/",
-   "checked_at": "2026-12-23T03:14:50Z",
+   "checked_at": "2026-12-23T03:17:02Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner/"
-   ],
+   "errors": [],
    "fingerprint": "4470370ef09d0f96",
    "published_at": "2026-12-22T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Belay checks at a climbing wall and the English calls that guard a partner"
   },
   "bell-casting-weight-as-the-bell-diameter-grows-for-a-village-tower": {
@@ -3953,15 +3950,12 @@
   },
   "booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band": {
    "central_url": "https://d-fly.pages.dev/articles/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band/",
-   "checked_at": "2026-12-23T03:14:50Z",
+   "checked_at": "2026-12-23T03:17:02Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band/"
-   ],
+   "errors": [],
    "fingerprint": "d814222f38547995",
    "published_at": "2026-12-22T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Booking a rehearsal room and drum kit in English for a teenage band"
   },
   "bookshelf-assembly-instructions-order-reference-portuguese-review": {
@@ -4886,15 +4880,12 @@
   },
   "canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer": {
    "central_url": "https://d-fly.pages.dev/articles/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer/",
-   "checked_at": "2026-12-23T03:14:50Z",
+   "checked_at": "2026-12-23T03:17:02Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer/"
-   ],
+   "errors": [],
    "fingerprint": "4f736e53ba28967e",
    "published_at": "2026-12-22T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Canal lock gates and the English exchanged with a lock keeper in summer"
   },
   "canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates": {
@@ -10299,15 +10290,12 @@
   },
   "english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse": {
    "central_url": "https://d-fly.pages.dev/articles/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse/",
-   "checked_at": "2026-12-23T03:14:50Z",
+   "checked_at": "2026-12-23T03:17:02Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse/"
-   ],
+   "errors": [],
    "fingerprint": "c5a38bbac3c95f31",
    "published_at": "2026-12-22T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English labels on seedling trays and the watering rota in a school greenhouse"
   },
   "english-lingua-franca-global-communication": {
@@ -11192,16 +11180,23 @@
   },
   "explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull": {
    "central_url": "https://d-fly.pages.dev/articles/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull/",
-   "checked_at": "2026-12-23T03:14:50Z",
+   "checked_at": "2026-12-23T03:17:02Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull/"
-   ],
+   "errors": [],
    "fingerprint": "8987302801a75abb",
    "published_at": "2026-12-22T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Explaining a broken coat zipper to a tailor and English choices of teeth tape and pull"
+  },
+  "explaining-a-leaking-aquarium-seal-to-a-pet-shop-assistant-in-english": {
+   "central_url": "https://d-fly.pages.dev/articles/explaining-a-leaking-aquarium-seal-to-a-pet-shop-assistant-in-english/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "2621120a31a8c393",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Explaining a leaking aquarium seal to a pet shop assistant in English"
   },
   "explaining-antibiotic-resistance-english-primary-care-viral-colds-safety-nets": {
    "central_url": "https://d-fly.pages.dev/articles/explaining-antibiotic-resistance-english-primary-care-viral-colds-safety-nets/",
@@ -13793,6 +13788,16 @@
    "status": "pass",
    "title": "Glyphosate binding to iron oxides in clay crop soils"
   },
+  "go-kart-safety-cards-and-the-english-talk-before-a-junior-race": {
+   "central_url": "https://d-fly.pages.dev/articles/go-kart-safety-cards-and-the-english-talk-before-a-junior-race/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "c27cbda8aa140e5f",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Go kart safety cards and the English talk before a junior race"
+  },
   "goalkeeper-kick-midfield-rain": {
    "central_url": "https://d-fly.pages.dev/articles/goalkeeper-kick-midfield-rain/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -15492,6 +15497,16 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "Holography and Wavefront Reconstruction: Recording Phase as Well as Intensity"
+  },
+  "home-compost-bin-instructions-and-english-words-for-worms-layers-and-moisture": {
+   "central_url": "https://d-fly.pages.dev/articles/home-compost-bin-instructions-and-english-words-for-worms-layers-and-moisture/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "1bc9095268e3bfb0",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Home compost bin instructions and English words for worms layers and moisture"
   },
   "home-place-belonging-memory-and-identity": {
    "central_url": "https://d-fly.pages.dev/articles/home-place-belonging-memory-and-identity/",
@@ -20853,6 +20868,16 @@
    "status": "pass",
    "title": "Mountain rescue callout logs and the grid references repeated over radio"
   },
+  "moving-a-used-piano-up-narrow-stairs-and-the-english-of-weight-corners-and-pauses": {
+   "central_url": "https://d-fly.pages.dev/articles/moving-a-used-piano-up-narrow-stairs-and-the-english-of-weight-corners-and-pauses/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "f8a5f6e731e96f06",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Moving a used piano up narrow stairs and the English of weight corners and pauses"
+  },
   "mrna-lipid-nanoparticles-endosomal-escape-biology-review": {
    "central_url": "https://d-fly.pages.dev/articles/mrna-lipid-nanoparticles-endosomal-escape-biology-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -21492,6 +21517,16 @@
    "published_at": "2026-12-21T18:11:00Z",
    "status": "pass",
    "title": "Nigerian English lexical innovation between local creativity and the examination standard"
+  },
+  "night-bakery-queue-talk-in-english-before-the-dawn-shift-begins": {
+   "central_url": "https://d-fly.pages.dev/articles/night-bakery-queue-talk-in-english-before-the-dawn-shift-begins/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "abbca72df6646f6c",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Night bakery queue talk in English before the dawn shift begins"
   },
   "night-market-stall-takings-by-hour-and-the-shape-of-a-skewed-evening": {
    "central_url": "https://d-fly.pages.dev/articles/night-market-stall-takings-by-hour-and-the-shape-of-a-skewed-evening/",
@@ -22773,6 +22808,26 @@
    "status": "pass",
    "title": "Pangolin scales, ant and termite diets, trafficking and protection"
   },
+  "paper-plane-dihedral-winglet-and-glide-ratio-in-a-hall": {
+   "central_url": "https://d-fly.pages.dev/articles/paper-plane-dihedral-winglet-and-glide-ratio-in-a-hall/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "6f59f3afc17299ae",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Paper plane dihedral winglet and glide ratio in a hall"
+  },
+  "paper-plane-loops-in-a-classroom-contest-and-english-instructions-that-fold-soar-and-land": {
+   "central_url": "https://d-fly.pages.dev/articles/paper-plane-loops-in-a-classroom-contest-and-english-instructions-that-fold-soar-and-land/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "58c18e9ddc3a7cbb",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Paper plane loops in a classroom contest and English instructions that fold soar and land"
+  },
   "parabolic-solar-cooker-pan-placement-and-focal-depth-at-noon": {
    "central_url": "https://d-fly.pages.dev/articles/parabolic-solar-cooker-pan-placement-and-focal-depth-at-noon/",
    "checked_at": "2026-12-23T02:26:51Z",
@@ -22782,6 +22837,16 @@
    "published_at": "2026-12-22T14:00:00Z",
    "status": "pass",
    "title": "Parabolic solar cooker pan placement and focal depth at noon"
+  },
+  "parachute-canopy-porosity-and-descent-oscillation-under-load": {
+   "central_url": "https://d-fly.pages.dev/articles/parachute-canopy-porosity-and-descent-oscillation-under-load/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "aae44868e935d426",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Parachute canopy porosity and descent oscillation under load"
   },
   "paraguayan-vendors-ponte-amizade-foz-geography-review": {
    "central_url": "https://d-fly.pages.dev/articles/paraguayan-vendors-ponte-amizade-foz-geography-review/",
@@ -23062,6 +23127,16 @@
    "published_at": "2026-12-22T14:12:00Z",
    "status": "pass",
    "title": "Pellet stove auger feed rate combustion air and ash clinker formation"
+  },
+  "pelton-turbine-jet-splitter-buckets-and-runner-torque": {
+   "central_url": "https://d-fly.pages.dev/articles/pelton-turbine-jet-splitter-buckets-and-runner-torque/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "6d99311d5fa7165a",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Pelton turbine jet splitter buckets and runner torque"
   },
   "pen-ink-paper-chromatography-alcohol-dyes-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/pen-ink-paper-chromatography-alcohol-dyes-chemistry-review/",
@@ -24113,6 +24188,16 @@
    "status": "pass",
    "title": "Street pole transformers step voltage down toward homes"
   },
+  "pole-vault-pole-bend-energy-return-and-plant-box-angle": {
+   "central_url": "https://d-fly.pages.dev/articles/pole-vault-pole-bend-energy-return-and-plant-box-angle/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "4b1912c1480fb991",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Pole vault pole bend energy return and plant box angle"
+  },
   "police-body-cameras-discretion-accountability-privacy": {
    "central_url": "https://d-fly.pages.dev/articles/police-body-cameras-discretion-accountability-privacy/",
    "checked_at": "2026-12-23T01:26:45Z",
@@ -24973,6 +25058,16 @@
    "status": "pass",
    "title": "Prototype Concepts, Typicality, and Categorization Judgments"
   },
+  "pruning-day-at-a-community-orchard-and-english-tool-talk-among-volunteers": {
+   "central_url": "https://d-fly.pages.dev/articles/pruning-day-at-a-community-orchard-and-english-tool-talk-among-volunteers/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "e337ae6c16809477",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Pruning day at a community orchard and English tool talk among volunteers"
+  },
   "pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise": {
    "central_url": "https://d-fly.pages.dev/articles/pruning-grape-vines-in-late-winter-before-the-sap-begins-to-rise/",
    "checked_at": "2026-12-23T00:21:31Z",
@@ -25313,6 +25408,16 @@
    "status": "pass",
    "title": "R genes and gene-for-gene recognition in plant immunity"
   },
+  "radiator-thermostatic-valve-wax-expansion-and-room-temperature-swing": {
+   "central_url": "https://d-fly.pages.dev/articles/radiator-thermostatic-valve-wax-expansion-and-room-temperature-swing/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "d42410d68345ff2f",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Radiator thermostatic valve wax expansion and room temperature swing"
+  },
   "radical-halogenation-chain-selectivity": {
    "central_url": "https://d-fly.pages.dev/articles/radical-halogenation-chain-selectivity/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -25352,6 +25457,16 @@
    "published_at": "2026-12-22T14:00:00Z",
    "status": "pass",
    "title": "Radioactive tracer decay in a geology teaching sample cabinet"
+  },
+  "radiosonde-balloon-ascent-rate-and-burst-altitude-telemetry": {
+   "central_url": "https://d-fly.pages.dev/articles/radiosonde-balloon-ascent-rate-and-burst-altitude-telemetry/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "0a27fa6b2e915165",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Radiosonde balloon ascent rate and burst altitude telemetry"
   },
   "radon-basement-granite-ventilation-risk-review": {
    "central_url": "https://d-fly.pages.dev/articles/radon-basement-granite-ventilation-risk-review/",
@@ -26213,6 +26328,16 @@
    "status": "pass",
    "title": "Reusable Sodium Acetate Heat Pack and Triggered Crystallization"
   },
+  "reverse-osmosis-membrane-pressure-and-brine-concentrate-recovery": {
+   "central_url": "https://d-fly.pages.dev/articles/reverse-osmosis-membrane-pressure-and-brine-concentrate-recovery/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "ccdcb2439b175abe",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Reverse osmosis membrane pressure and brine concentrate recovery"
+  },
   "reverse-osmosis-seawater-desalination-tourist-island-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/reverse-osmosis-seawater-desalination-tourist-island-chemistry-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -26583,6 +26708,16 @@
    "status": "pass",
    "title": "Rosy wolfsnail (Euglandina rosea): predatory tracking of snail mucus trails"
   },
+  "rowing-blade-catch-slip-and-hull-surge-between-strokes": {
+   "central_url": "https://d-fly.pages.dev/articles/rowing-blade-catch-slip-and-hull-surge-between-strokes/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "bb9cdb4d3ca4806a",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Rowing blade catch slip and hull surge between strokes"
+  },
   "rowing-eight-stroke-rate-and-boat-speed-through-a-regatta-course": {
    "central_url": "https://d-fly.pages.dev/articles/rowing-eight-stroke-rate-and-boat-speed-through-a-regatta-course/",
    "checked_at": "2026-12-23T01:03:42Z",
@@ -26762,6 +26897,16 @@
    "published_at": "2026-12-21T17:40:00Z",
    "status": "pass",
    "title": "Saiga steppe nose, migration, disease, poaching and recovery in Central Asia"
+  },
+  "sailboat-keel-bulb-righting-moment-under-gust-heel": {
+   "central_url": "https://d-fly.pages.dev/articles/sailboat-keel-bulb-righting-moment-under-gust-heel/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "b265ac98c1f2b528",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Sailboat keel bulb righting moment under gust heel"
   },
   "sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind": {
    "central_url": "https://d-fly.pages.dev/articles/sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind/",
@@ -28113,6 +28258,16 @@
    "status": "pass",
    "title": "A skateboarder jumping from a ramp and landing on a moving board"
   },
+  "ski-wax-glide-and-snow-crystal-temperature-on-a-groomed-slope": {
+   "central_url": "https://d-fly.pages.dev/articles/ski-wax-glide-and-snow-crystal-temperature-on-a-groomed-slope/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "22507ab8a9a1e76e",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Ski wax glide and snow crystal temperature on a groomed slope"
+  },
   "skin-barrier-keratinocytes-microbes-and-wound-healing": {
    "central_url": "https://d-fly.pages.dev/articles/skin-barrier-keratinocytes-microbes-and-wound-healing/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -28122,6 +28277,16 @@
    "published_at": "2026-12-21T11:53:00Z",
    "status": "pass",
    "title": "Skin barrier, keratinocytes, resident microbes and wound healing as one system"
+  },
+  "skipping-stone-spin-angle-and-bounce-count-across-a-lake": {
+   "central_url": "https://d-fly.pages.dev/articles/skipping-stone-spin-angle-and-bounce-count-across-a-lake/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "d9ad253c941c43c2",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Skipping stone spin angle and bounce count across a lake"
   },
   "sleep-little-one-lullabies-diminutives-portuguese": {
    "central_url": "https://d-fly.pages.dev/articles/sleep-little-one-lullabies-diminutives-portuguese/",
@@ -29883,6 +30048,16 @@
    "status": "pass",
    "title": "Takin golden fleece, bamboo mountains and seasonal herd migration"
   },
+  "talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english": {
+   "central_url": "https://d-fly.pages.dev/articles/talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "66a0f8129341c5b9",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Talking with a chocolatier about tempering heat and cocoa origin in English"
+  },
   "tampouco-and-tao-pouco-in-a-cooperative-budget-speech": {
    "central_url": "https://d-fly.pages.dev/articles/tampouco-and-tao-pouco-in-a-cooperative-budget-speech/",
    "checked_at": "2026-12-23T03:14:50Z",
@@ -31532,6 +31707,16 @@
    "published_at": "2026-12-21T17:30:00Z",
    "status": "pass",
    "title": "A Budget of Three Guesses Before the Dictionary"
+  },
+  "unloading-a-pottery-kiln-and-english-words-for-glaze-cracks-and-cooling-shelves": {
+   "central_url": "https://d-fly.pages.dev/articles/unloading-a-pottery-kiln-and-english-words-for-glaze-cracks-and-cooling-shelves/",
+   "checked_at": "2026-12-23T03:17:02Z",
+   "discipline": "Dragonfly English",
+   "errors": [],
+   "fingerprint": "e095098c67bf47bf",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Unloading a pottery kiln and English words for glaze cracks and cooling shelves"
   },
   "unreliable-narration-contemporary-english-novels-reader-repair": {
    "central_url": "https://d-fly.pages.dev/articles/unreliable-narration-contemporary-english-novels-reader-repair/",

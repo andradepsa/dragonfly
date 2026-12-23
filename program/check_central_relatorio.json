@@ -1,416 +1,401 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:14:50 -03",
+  "gerado_em": "2026-12-23 00:17:03 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 8134,
+    "catalogo_total": 8151,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 20,
-    "falharam": 5,
-    "restantes": 4831
+    "passaram": 25,
+    "falharam": 0,
+    "restantes": 4828
   },
   "prova": {
-    "resultado": "RESULT: 20/25 passed, 5 failed, remaining needing check: 4831",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4828",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "kkkk-and-rsrs-in-a-chat-thread-and-laughter-spelled-with-letters-alone",
-      "title": "Kkkk and rsrs in a chat thread and laughter spelled with letters alone",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/kkkk-and-rsrs-in-a-chat-thread-and-laughter-spelled-with-letters-alone.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "linguica-without-a-trema-on-a-sausage-stall-menu-and-an-old-spelling-mark",
-      "title": "Linguica without a trema on a sausage stall menu and an old spelling mark",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/linguica-without-a-trema-on-a-sausage-stall-menu-and-an-old-spelling-mark.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness",
-      "title": "Mal passado ao ponto and bem passado at a barbecue grill and a scale for doneness",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manha-beside-mania-in-a-diary-page-and-a-nasal-sound-spelled-with-nh",
-      "title": "Manha beside mania in a diary page and a nasal sound spelled with nh",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/manha-beside-mania-in-a-diary-page-and-a-nasal-sound-spelled-with-nh.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mas-against-mais-on-a-repair-estimate-and-the-sound-that-hides-a-contrast",
-      "title": "Mas against mais on a repair estimate and the sound that hides a contrast",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/mas-against-mais-on-a-repair-estimate-and-the-sound-that-hides-a-contrast.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mau-and-mal-in-a-mechanic-note-about-a-worn-brake-pad",
-      "title": "Mau and mal in a mechanic note about a worn brake pad",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/mau-and-mal-in-a-mechanic-note-about-a-worn-brake-pad.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "medico-and-lampada-on-a-clinic-poster-and-stress-that-always-takes-an-accent",
-      "title": "Medico and lampada on a clinic poster and stress that always takes an accent",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/medico-and-lampada-on-a-clinic-poster-and-stress-that-always-takes-an-accent.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nascer-and-crescer-on-a-birth-notice-and-a-garden-sign-with-letter-pair-sc",
-      "title": "Nascer and crescer on a birth notice and a garden sign with letter pair sc",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/nascer-and-crescer-on-a-birth-notice-and-a-garden-sign-with-letter-pair-sc.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "onde-and-aonde-in-directions-to-a-rural-chapel-at-a-road-junction",
-      "title": "Onde and aonde in directions to a rural chapel at a road junction",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/onde-and-aonde-in-directions-to-a-rural-chapel-at-a-road-junction.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "os-olhos-read-aloud-in-a-story-circle-and-consonants-that-move-across-words",
-      "title": "Os olhos read aloud in a story circle and consonants that move across words",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/os-olhos-read-aloud-in-a-story-circle-and-consonants-that-move-across-words.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pingado-and-media-at-a-cafe-counter-and-regional-names-for-a-milky-drink",
-      "title": "Pingado and media at a cafe counter and regional names for a milky drink",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/pingado-and-media-at-a-cafe-counter-and-regional-names-for-a-milky-drink.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "proibido-mergulhar-at-a-pool-edge-and-grades-of-prohibition-on-wet-tiles",
-      "title": "Proibido mergulhar at a pool edge and grades of prohibition on wet tiles",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/proibido-mergulhar-at-a-pool-edge-and-grades-of-prohibition-on-wet-tiles.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reaver-in-a-lost-property-claim-and-a-verb-with-missing-persons",
-      "title": "Reaver in a lost property claim and a verb with missing persons",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/reaver-in-a-lost-property-claim-and-a-verb-with-missing-persons.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "segundas-feiras-on-a-dance-studio-timetable-and-plurals-with-a-hyphen",
-      "title": "Segundas feiras on a dance studio timetable and plurals with a hyphen",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/segundas-feiras-on-a-dance-studio-timetable-and-plurals-with-a-hyphen.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sinistro-on-a-car-insurance-claim-form-and-a-hard-word-at-a-hard-moment",
-      "title": "Sinistro on a car insurance claim form and a hard word at a hard moment",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/sinistro-on-a-car-insurance-claim-form-and-a-hard-word-at-a-hard-moment.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "so-as-pontas-at-a-barber-chair-and-an-instruction-measured-in-centimetres",
-      "title": "So as pontas at a barber chair and an instruction measured in centimetres",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/so-as-pontas-at-a-barber-chair-and-an-instruction-measured-in-centimetres.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tampouco-and-tao-pouco-in-a-cooperative-budget-speech",
-      "title": "Tampouco and tao pouco in a cooperative budget speech",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/tampouco-and-tao-pouco-in-a-cooperative-budget-speech.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "truco-seis-and-nove-at-a-card-table-and-calls-that-raise-a-stake",
-      "title": "Truco seis and nove at a card table and calls that raise a stake",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/truco-seis-and-nove-at-a-card-table-and-calls-that-raise-a-stake.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "uma-xicara-de-manha-in-a-pet-sitter-note-and-measures-that-travel-between-houses",
-      "title": "Uma xicara de manha in a pet sitter note and measures that travel between houses",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/uma-xicara-de-manha-in-a-pet-sitter-note-and-measures-that-travel-between-houses.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voo-without-an-accent-on-a-departure-board-and-a-vowel-pair-that-stands-alone",
-      "title": "Voo without an accent on a departure board and a vowel pair that stands alone",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/voo-without-an-accent-on-a-departure-board-and-a-vowel-pair-that-stands-alone.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner",
       "title": "Belay checks at a climbing wall and the English calls that guard a partner",
       "discipline": "Dragonfly English",
       "url": "https://d-fly.pages.dev/papers/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner/"
-      ]
+      "erros": []
     },
     {
       "slug": "booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band",
       "title": "Booking a rehearsal room and drum kit in English for a teenage band",
       "discipline": "Dragonfly English",
       "url": "https://d-fly.pages.dev/papers/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band/"
-      ]
+      "erros": []
     },
     {
       "slug": "canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer",
       "title": "Canal lock gates and the English exchanged with a lock keeper in summer",
       "discipline": "Dragonfly English",
       "url": "https://d-fly.pages.dev/papers/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer/"
-      ]
+      "erros": []
     },
     {
       "slug": "english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse",
       "title": "English labels on seedling trays and the watering rota in a school greenhouse",
       "discipline": "Dragonfly English",
       "url": "https://d-fly.pages.dev/papers/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse/"
-      ]
+      "erros": []
     },
     {
       "slug": "explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull",
       "title": "Explaining a broken coat zipper to a tailor and English choices of teeth tape and pull",
       "discipline": "Dragonfly English",
       "url": "https://d-fly.pages.dev/papers/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
-        "central page HTTP 404  at https://d-fly.pages.dev/articles/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull/"
-      ]
+      "erros": []
+    },
+    {
+      "slug": "explaining-a-leaking-aquarium-seal-to-a-pet-shop-assistant-in-english",
+      "title": "Explaining a leaking aquarium seal to a pet shop assistant in English",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/explaining-a-leaking-aquarium-seal-to-a-pet-shop-assistant-in-english.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "go-kart-safety-cards-and-the-english-talk-before-a-junior-race",
+      "title": "Go kart safety cards and the English talk before a junior race",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/go-kart-safety-cards-and-the-english-talk-before-a-junior-race.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "home-compost-bin-instructions-and-english-words-for-worms-layers-and-moisture",
+      "title": "Home compost bin instructions and English words for worms layers and moisture",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/home-compost-bin-instructions-and-english-words-for-worms-layers-and-moisture.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "moving-a-used-piano-up-narrow-stairs-and-the-english-of-weight-corners-and-pauses",
+      "title": "Moving a used piano up narrow stairs and the English of weight corners and pauses",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/moving-a-used-piano-up-narrow-stairs-and-the-english-of-weight-corners-and-pauses.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "night-bakery-queue-talk-in-english-before-the-dawn-shift-begins",
+      "title": "Night bakery queue talk in English before the dawn shift begins",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/night-bakery-queue-talk-in-english-before-the-dawn-shift-begins.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "paper-plane-loops-in-a-classroom-contest-and-english-instructions-that-fold-soar-and-land",
+      "title": "Paper plane loops in a classroom contest and English instructions that fold soar and land",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/paper-plane-loops-in-a-classroom-contest-and-english-instructions-that-fold-soar-and-land.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pruning-day-at-a-community-orchard-and-english-tool-talk-among-volunteers",
+      "title": "Pruning day at a community orchard and English tool talk among volunteers",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/pruning-day-at-a-community-orchard-and-english-tool-talk-among-volunteers.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english",
+      "title": "Talking with a chocolatier about tempering heat and cocoa origin in English",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "unloading-a-pottery-kiln-and-english-words-for-glaze-cracks-and-cooling-shelves",
+      "title": "Unloading a pottery kiln and English words for glaze cracks and cooling shelves",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/unloading-a-pottery-kiln-and-english-words-for-glaze-cracks-and-cooling-shelves.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "paper-plane-dihedral-winglet-and-glide-ratio-in-a-hall",
+      "title": "Paper plane dihedral winglet and glide ratio in a hall",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/paper-plane-dihedral-winglet-and-glide-ratio-in-a-hall.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parachute-canopy-porosity-and-descent-oscillation-under-load",
+      "title": "Parachute canopy porosity and descent oscillation under load",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/parachute-canopy-porosity-and-descent-oscillation-under-load.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pelton-turbine-jet-splitter-buckets-and-runner-torque",
+      "title": "Pelton turbine jet splitter buckets and runner torque",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/pelton-turbine-jet-splitter-buckets-and-runner-torque.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pole-vault-pole-bend-energy-return-and-plant-box-angle",
+      "title": "Pole vault pole bend energy return and plant box angle",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/pole-vault-pole-bend-energy-return-and-plant-box-angle.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "radiator-thermostatic-valve-wax-expansion-and-room-temperature-swing",
+      "title": "Radiator thermostatic valve wax expansion and room temperature swing",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/radiator-thermostatic-valve-wax-expansion-and-room-temperature-swing.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "radiosonde-balloon-ascent-rate-and-burst-altitude-telemetry",
+      "title": "Radiosonde balloon ascent rate and burst altitude telemetry",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/radiosonde-balloon-ascent-rate-and-burst-altitude-telemetry.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reverse-osmosis-membrane-pressure-and-brine-concentrate-recovery",
+      "title": "Reverse osmosis membrane pressure and brine concentrate recovery",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/reverse-osmosis-membrane-pressure-and-brine-concentrate-recovery.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rowing-blade-catch-slip-and-hull-surge-between-strokes",
+      "title": "Rowing blade catch slip and hull surge between strokes",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/rowing-blade-catch-slip-and-hull-surge-between-strokes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sailboat-keel-bulb-righting-moment-under-gust-heel",
+      "title": "Sailboat keel bulb righting moment under gust heel",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/sailboat-keel-bulb-righting-moment-under-gust-heel.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ski-wax-glide-and-snow-crystal-temperature-on-a-groomed-slope",
+      "title": "Ski wax glide and snow crystal temperature on a groomed slope",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/ski-wax-glide-and-snow-crystal-temperature-on-a-groomed-slope.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "skipping-stone-spin-angle-and-bounce-count-across-a-lake",
+      "title": "Skipping stone spin angle and bounce count across a lake",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/skipping-stone-spin-angle-and-bounce-count-across-a-lake.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
     }
   ]
 }
