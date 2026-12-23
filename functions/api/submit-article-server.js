@@ -179,3 +179,6 @@ const result={ok:!failed.length,batch:batchId.slice(0,16),delivered,failed,messa
 if(!failed.length)await env.DB.prepare('UPDATE dg_submit_log SET state=?,result=? WHERE id=?').bind('done',JSON.stringify(result),batchId).run();
 return jr(result,failed.length?207:200);
 }
+
+export async function onRequest(context){ try{ return await serveSubmitArticle(context.request, context.env); }catch(e){ return jr({ok:false,error:'submit_route_error',message:String(e&&e.stack||e)},500); } }
+
