@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 06:27:31 -03",
+  "gerado_em": "2026-12-23 06:51:51 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10889,
+    "catalogo_total": 10915,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6391
+    "restantes": 6392
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6391",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6392",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "a-teacher-marking-an-essay-she-suspects-a-parent-wrote",
-      "title": "A teacher marking an essay she suspects a parent wrote",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/a-teacher-marking-an-essay-she-suspects-a-parent-wrote.html",
+      "slug": "choir-members-covering-parts-when-altos-miss-winter-rehearsals",
+      "title": "Choir members covering parts when altos miss winter rehearsals",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/choir-members-covering-parts-when-altos-miss-winter-rehearsals.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "saving-seeds-from-a-plant-whose-fruit-she-dislikes-eating",
-      "title": "Saving seeds from a plant whose fruit she dislikes eating",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/saving-seeds-from-a-plant-whose-fruit-she-dislikes-eating.html",
+      "slug": "hair-braiders-working-from-plastic-chairs-along-a-market-arcade",
+      "title": "Hair braiders working from plastic chairs along a market arcade",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/hair-braiders-working-from-plastic-chairs-along-a-market-arcade.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "returning-a-borrowed-ladder-that-broke-under-your-weight",
-      "title": "Returning a borrowed ladder that broke under your weight",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/returning-a-borrowed-ladder-that-broke-under-your-weight.html",
+      "slug": "funeral-caterers-feeding-mourners-who-arrive-without-invitations",
+      "title": "Funeral caterers feeding mourners who arrive without invitations",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/funeral-caterers-feeding-mourners-who-arrive-without-invitations.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "a-scientist-publishing-a-result-that-ends-her-own-programme",
-      "title": "A scientist publishing a result that ends her own programme",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/a-scientist-publishing-a-result-that-ends-her-own-programme.html",
+      "slug": "shoe-shiners-guarding-pitches-outside-a-railway-terminus",
+      "title": "Shoe shiners guarding pitches outside a railway terminus",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/shoe-shiners-guarding-pitches-outside-a-railway-terminus.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,40 @@
       "erros": []
     },
     {
-      "slug": "palmaria-dulse-red-seaweed-shores",
-      "title": "Palmaria dulse red seaweed, rocky shores and traditional food harvest",
+      "slug": "crematorium-attendants-pacing-families-through-a-final-viewing-room",
+      "title": "Crematorium attendants pacing families through a final viewing room",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/crematorium-attendants-pacing-families-through-a-final-viewing-room.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zuboff-surveillance-capitalism-behavioural-surplus-instrumentarian-power",
+      "title": "Zuboff on Surveillance Capitalism: Behavioural Surplus and Instrumentarian Power",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/zuboff-surveillance-capitalism-behavioural-surplus-instrumentarian-power.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "drosera-sundew-tentacle-trapping-bogs",
+      "title": "Drosera sundews, sticky tentacles and insect trapping in bogs",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/palmaria-dulse-red-seaweed-shores.html",
+      "url": "https://d-fly.pages.dev/papers/drosera-sundew-tentacle-trapping-bogs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,25 +128,10 @@
       "erros": []
     },
     {
-      "slug": "red-bellied-pacu-molar-teeth-fruit-diet-and-floodplain-seed-dispersal",
-      "title": "Red-bellied pacu: molar teeth, fruit diet and floodplain seed dispersal",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/red-bellied-pacu-molar-teeth-fruit-diet-and-floodplain-seed-dispersal.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "principal-components-variance-correlated-measurements",
-      "title": "Principal components and variance directions in correlated measurements",
+      "slug": "permutation-tests-exact-p-values-assumptions",
+      "title": "Permutation tests and exact p values without distributional assumptions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/principal-components-variance-correlated-measurements.html",
+      "url": "https://d-fly.pages.dev/papers/permutation-tests-exact-p-values-assumptions.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "hsp70-j-domain-cochaperones-nucleotide-exchange-folding-cycles",
-      "title": "Hsp70 J-domain cochaperones, nucleotide exchange factors and folding cycles for cytosolic client proteins",
+      "slug": "acetylcholinesterase-synaptic-cleft-signal-termination",
+      "title": "Acetylcholinesterase and termination of cholinergic signals in the synaptic cleft",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hsp70-j-domain-cochaperones-nucleotide-exchange-folding-cycles.html",
+      "url": "https://d-fly.pages.dev/papers/acetylcholinesterase-synaptic-cleft-signal-termination.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "ip3-receptor-calcium-puffs-endoplasmic-reticulum",
-      "title": "IP3 receptors, calcium puffs and local signalling from the endoplasmic reticulum",
+      "slug": "g3bp-stress-granule-condensation-translation-arrest-mrna-triage",
+      "title": "G3BP stress granule condensation, translation arrest and messenger RNA triage under cellular stress",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ip3-receptor-calcium-puffs-endoplasmic-reticulum.html",
+      "url": "https://d-fly.pages.dev/papers/g3bp-stress-granule-condensation-translation-arrest-mrna-triage.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,40 +173,10 @@
       "erros": []
     },
     {
-      "slug": "rafflesia-parasitic-flower-host-vine",
-      "title": "Rafflesia parasitic flowers, host vines and rainforest conservation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/rafflesia-parasitic-flower-host-vine.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tambaqui-seed-crushing-long-migrations-and-floodplain-fisheries",
-      "title": "Tambaqui: seed crushing, long migrations and floodplain fisheries",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tambaqui-seed-crushing-long-migrations-and-floodplain-fisheries.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "metropolis-sampling-acceptance-rugged-posterior",
-      "title": "Metropolis sampling and acceptance ratios for a rugged posterior surface",
+      "slug": "receiver-operating-curves-threshold-error-costs",
+      "title": "Receiver operating curves and threshold choice under unequal error costs",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/metropolis-sampling-acceptance-rugged-posterior.html",
+      "url": "https://d-fly.pages.dev/papers/receiver-operating-curves-threshold-error-costs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "blackbody-radiation-shift-uncertainty-in-strontium-optical-lattice-clocks",
-      "title": "Blackbody radiation shift uncertainty in strontium optical lattice clocks",
+      "slug": "squeezed-vacuum-noise-reduction-below-shot-noise-in-parametric-oscillators",
+      "title": "Squeezed vacuum noise reduction below shot noise in parametric oscillators",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/blackbody-radiation-shift-uncertainty-in-strontium-optical-lattice-clocks.html",
+      "url": "https://d-fly.pages.dev/papers/squeezed-vacuum-noise-reduction-below-shot-noise-in-parametric-oscillators.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "lysosomal-mtorc1-rag-gtpase-amino-acid-sensing",
-      "title": "Lysosomal mTORC1 amino acid sensing through Rag GTPases, Ragulator and vacuolar ATPase signalling",
+      "slug": "serca-calcium-pump-sarcoplasmic-reticulum-refilling",
+      "title": "SERCA calcium pumps and refilling of the sarcoplasmic reticulum",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lysosomal-mtorc1-rag-gtpase-amino-acid-sensing.html",
+      "url": "https://d-fly.pages.dev/papers/serca-calcium-pump-sarcoplasmic-reticulum-refilling.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "thrombopoietin-mpl-megakaryocyte-platelet-production",
-      "title": "Thrombopoietin, MPL signalling and platelet production by megakaryocytes",
+      "slug": "ve-cadherin-adherens-junctions-endothelial-permeability-inflammation",
+      "title": "VE-cadherin adherens junctions, endothelial permeability and vascular barrier responses to inflammation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/thrombopoietin-mpl-megakaryocyte-platelet-production.html",
+      "url": "https://d-fly.pages.dev/papers/ve-cadherin-adherens-junctions-endothelial-permeability-inflammation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +233,40 @@
       "erros": []
     },
     {
-      "slug": "amorphophallus-titan-arum-thermogenesis",
-      "title": "Amorphophallus titan arum thermogenesis, odour and beetle pollination",
+      "slug": "potassium-versus-lithium-atomic-radius-firework-colours",
+      "title": "Potassium versus lithium atomic radius and firework colours",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/potassium-versus-lithium-atomic-radius-firework-colours.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coeckelbergh-ai-ethics-responsibility-vulnerability-relational-machines",
+      "title": "Coeckelbergh on AI Ethics: Responsibility, Vulnerability and Relational Machines",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/coeckelbergh-ai-ethics-responsibility-vulnerability-relational-machines.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lithops-living-stones-window-leaves-desert",
+      "title": "Lithops living stones, window leaves and camouflage in arid gravel",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/amorphophallus-titan-arum-thermogenesis.html",
+      "url": "https://d-fly.pages.dev/papers/lithops-living-stones-window-leaves-desert.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,25 +278,10 @@
       "erros": []
     },
     {
-      "slug": "wolf-fish-ambush-lunge-fang-teeth-and-nest-guarding",
-      "title": "Wolf fish: ambush lunge, fang teeth and nest guarding",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/wolf-fish-ambush-lunge-fang-teeth-and-nest-guarding.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kullback-leibler-divergence-wrong-probability-model",
-      "title": "Kullback Leibler divergence and the cost of a wrong probability model",
+      "slug": "cox-hazard-ratios-proportional-treatment-cohort",
+      "title": "Cox hazard ratios and proportional risks in a treatment cohort",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/kullback-leibler-divergence-wrong-probability-model.html",
+      "url": "https://d-fly.pages.dev/papers/cox-hazard-ratios-proportional-treatment-cohort.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "glucose-oxidase-electrochemical-biosensor-design",
-      "title": "Glucose oxidase electrochemical biosensors and diabetes monitoring",
+      "slug": "chloride-bicarbonate-exchanger-red-cell-band3",
+      "title": "The chloride-bicarbonate exchanger Band 3 in red blood cells",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/glucose-oxidase-electrochemical-biosensor-design.html",
+      "url": "https://d-fly.pages.dev/papers/chloride-bicarbonate-exchanger-red-cell-band3.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "golgi-cisternal-maturation-glycosyltransferase-glycan-processing",
-      "title": "Golgi cisternal maturation, glycosyltransferase ordering and sequential glycan processing of secretory cargo",
+      "slug": "desmoglein-plakoglobin-desmosomes-keratin-skin-shear",
+      "title": "Desmoglein plakoglobin desmosomes, keratin anchorage and resistance of skin to mechanical shear",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/golgi-cisternal-maturation-glycosyltransferase-glycan-processing.html",
+      "url": "https://d-fly.pages.dev/papers/desmoglein-plakoglobin-desmosomes-keratin-skin-shear.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,40 @@
       "erros": []
     },
     {
-      "slug": "senegal-bichir-paired-lungs-finlet-row-and-mud-walking",
-      "title": "Senegal bichir: paired lungs, finlet row and mud walking",
+      "slug": "taxi-rank-marshals-settling-disputes-over-the-next-airport-fare",
+      "title": "Taxi rank marshals settling disputes over the next airport fare",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/taxi-rank-marshals-settling-disputes-over-the-next-airport-fare.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chun-discriminating-data-correlation-neighbourhoods-new-media",
+      "title": "Chun on Discriminating Data: Correlation, Neighbourhoods and New Media",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/chun-discriminating-data-correlation-neighbourhoods-new-media.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vanilla-orchid-hand-pollination-flavour",
+      "title": "Vanilla orchids, hand pollination and flavour chemistry of cured pods",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/senegal-bichir-paired-lungs-finlet-row-and-mud-walking.html",
+      "url": "https://d-fly.pages.dev/papers/vanilla-orchid-hand-pollination-flavour.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "shannon-entropy-average-code-length-alphabet",
-      "title": "Shannon entropy and average code length for a skewed alphabet",
+      "slug": "kaplan-meier-survival-censored-records",
+      "title": "Kaplan Meier curves and survival estimates under censored records",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/shannon-entropy-average-code-length-alphabet.html",
+      "url": "https://d-fly.pages.dev/papers/kaplan-meier-survival-censored-records.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,40 +383,10 @@
       "erros": []
     },
     {
-      "slug": "cold-atom-gravimeter-fringe-contrast-under-platform-vibration-noise",
-      "title": "Cold atom gravimeter fringe contrast under platform vibration noise",
+      "slug": "hong-ou-mandel-interference-visibility-using-weak-coherent-pulse-pairs",
+      "title": "Hong Ou Mandel interference visibility using weak coherent pulse pairs",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/cold-atom-gravimeter-fringe-contrast-under-platform-vibration-noise.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "erad-hrd1-retrotranslocation-proteasomal-disposal-misfolded-proteins",
-      "title": "ER associated degradation, Hrd1 retrotranslocation and proteasomal disposal of misfolded secretory proteins",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/erad-hrd1-retrotranslocation-proteasomal-disposal-misfolded-proteins.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "potassium-channel-selectivity-filter-carbonyl-oxygens",
-      "title": "Potassium channel selectivity filters and carbonyl oxygen coordination",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/potassium-channel-selectivity-filter-carbonyl-oxygens.html",
+      "url": "https://d-fly.pages.dev/papers/hong-ou-mandel-interference-visibility-using-weak-coherent-pulse-pairs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
