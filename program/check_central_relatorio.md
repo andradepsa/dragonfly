@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 23:38:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:02:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7932
+- catalogo_total: 7982
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 23:38:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4778
+- restantes: 4803
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4778
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4803
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once
-- titulo: Aho Corasick scanning of log streams for many error signatures at once
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.html
+### PASS bandaging-a-sprained-ankle-with-a-crepe-wrap-at-rugby-training
+- titulo: Bandaging a sprained ankle with a crepe wrap at rugby training
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/bandaging-a-sprained-ankle-with-a-crepe-wrap-at-rugby-training.html
 - erro: nenhum
 
-### PASS bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days
-- titulo: Bipartite matching assigning volunteers to festival shifts with rest days
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.html
+### PASS bottling-tomato-sauce-in-sterilised-jars-with-a-water-bath
+- titulo: Bottling tomato sauce in sterilised jars with a water bath
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/bottling-tomato-sauce-in-sterilised-jars-with-a-water-bath.html
 - erro: nenhum
 
-### PASS borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust
-- titulo: Borrow checker lifetimes in a sensor driver written in Rust
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.html
+### PASS brushing-a-muddy-pony-before-saddling-for-a-morning-ride
+- titulo: Brushing a muddy pony before saddling for a morning ride
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/brushing-a-muddy-pony-before-saddling-for-a-morning-ride.html
 - erro: nenhum
 
-### PASS byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static
-- titulo: Byte pair merges learned from harbour radio transcripts with heavy static
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.html
+### PASS building-a-snowman-with-carrot-nose-and-coal-eyes
+- titulo: Building a snowman with carrot nose and coal eyes
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/building-a-snowman-with-carrot-nose-and-coal-eyes.html
 - erro: nenhum
 
-### PASS checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop
-- titulo: Checkpoint restart for glacier camera processing on an ageing laptop
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.html
+### PASS carrying-a-hod-of-bricks-up-a-ladder-to-a-chimney-repair
+- titulo: Carrying a hod of bricks up a ladder to a chimney repair
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/carrying-a-hod-of-bricks-up-a-ladder-to-a-chimney-repair.html
 - erro: nenhum
 
-### PASS cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing
-- titulo: Cold start recommendations on a seed library shelf with sparse borrowing
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.html
+### PASS chalking-a-cue-tip-and-racking-balls-on-a-worn-pool-table
+- titulo: Chalking a cue tip and racking balls on a worn pool table
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/chalking-a-cue-tip-and-racking-balls-on-a-worn-pool-table.html
 - erro: nenhum
 
-### PASS conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station
-- titulo: Conformal prediction intervals for river level forecasts at a gauging station
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.html
+### PASS counting-change-back-to-a-customer-at-a-bakery-till
+- titulo: Counting change back to a customer at a bakery till
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/counting-change-back-to-a-customer-at-a-bakery-till.html
 - erro: nenhum
 
-### PASS consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge
-- titulo: Consistent snapshots across canal pump controllers during a storm surge
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.html
+### PASS drying-mushrooms-on-mesh-trays-above-a-warm-stove
+- titulo: Drying mushrooms on mesh trays above a warm stove
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/drying-mushrooms-on-mesh-trays-above-a-warm-stove.html
 - erro: nenhum
 
-### PASS coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive
-- titulo: Coverage guided fuzzing of a MIDI parser for a community orchestra archive
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.html
+### PASS folding-a-paper-aeroplane-and-testing-its-glide-indoors
+- titulo: Folding a paper aeroplane and testing its glide indoors
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/folding-a-paper-aeroplane-and-testing-its-glide-indoors.html
 - erro: nenhum
 
-### PASS cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding
-- titulo: Cuckoo hashing for a ferry passenger manifest lookup at boarding
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.html
+### PASS gluing-a-broken-chair-rung-and-clamping-it-overnight
+- titulo: Gluing a broken chair rung and clamping it overnight
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/gluing-a-broken-chair-rung-and-clamping-it-overnight.html
 - erro: nenhum
 
-### PASS d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot
-- titulo: D star lite replanning for a yard rover crossing a gravel depot
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.html
+### PASS greasing-a-gate-hinge-that-squeaks-over-the-yard
+- titulo: Greasing a gate hinge that squeaks over the yard
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/greasing-a-gate-hinge-that-squeaks-over-the-yard.html
 - erro: nenhum
 
-### PASS dbscan-clustering-of-lightning-strikes-over-a-moorland-summer
-- titulo: DBSCAN clustering of lightning strikes over a moorland summer
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.html
+### PASS hanging-a-framed-print-level-with-two-hooks-and-cord
+- titulo: Hanging a framed print level with two hooks and cord
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/hanging-a-framed-print-level-with-two-hooks-and-cord.html
 - erro: nenhum
 
-### PASS deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour
-- titulo: Deadline scheduling for a robotic arm sorting recycled bottles by colour
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.html
+### PASS hanging-wet-laundry-on-a-rotary-line-between-rain-showers
+- titulo: Hanging wet laundry on a rotary line between rain showers
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/hanging-wet-laundry-on-a-rotary-line-between-rain-showers.html
 - erro: nenhum
 
-### PASS disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map
-- titulo: Disjoint set path compression grouping connected ponds on a wetland map
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.html
+### PASS icing-a-birthday-cake-with-a-palette-knife-and-sprinkles
+- titulo: Icing a birthday cake with a palette knife and sprinkles
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/icing-a-birthday-cake-with-a-palette-knife-and-sprinkles.html
 - erro: nenhum
 
-### PASS dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays
-- titulo: Dynamic time warping matching whale song units across hydrophone arrays
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.html
+### PASS ironing-a-linen-shirt-collar-on-a-padded-board
+- titulo: Ironing a linen shirt collar on a padded board
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/ironing-a-linen-shirt-collar-on-a-padded-board.html
 - erro: nenhum
 
-### PASS federated-averaging-across-farm-weather-stations-that-guard-raw-readings
-- titulo: Federated averaging across farm weather stations that guard raw readings
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.html
+### PASS kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals
+- titulo: Kneading soda bread dough in a cast iron pot over coals
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals.html
 - erro: nenhum
 
-### PASS fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry
-- titulo: Fencing tokens and zombie writers in a shared greenhouse controller registry
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.html
+### PASS knotting-a-necktie-in-a-mirror-before-a-job-interview
+- titulo: Knotting a necktie in a mirror before a job interview
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/knotting-a-necktie-in-a-mirror-before-a-job-interview.html
 - erro: nenhum
 
-### PASS gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys
-- titulo: Gossip membership among harbour tide sensors mounted on solar buoys
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.html
+### PASS lacing-ice-skates-tight-at-the-ankle-before-a-frozen-pond-skate
+- titulo: Lacing ice skates tight at the ankle before a frozen pond skate
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/lacing-ice-skates-tight-at-the-ankle-before-a-frozen-pond-skate.html
 - erro: nenhum
 
-### PASS hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn
-- titulo: Hedged requests against a slow satellite image tile store at dawn
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.html
+### PASS laying-ceramic-tiles-around-a-hearth-with-spacers-and-grout
+- titulo: Laying ceramic tiles around a hearth with spacers and grout
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/laying-ceramic-tiles-around-a-hearth-with-spacers-and-grout.html
 - erro: nenhum
 
-### PASS homomorphic-tallying-of-votes-in-a-residents-association-ballot
-- titulo: Homomorphic tallying of votes in a residents association ballot
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/homomorphic-tallying-of-votes-in-a-residents-association-ballot.html
+### PASS marking-a-cricket-pitch-crease-with-whitewash-and-string
+- titulo: Marking a cricket pitch crease with whitewash and string
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/marking-a-cricket-pitch-crease-with-whitewash-and-string.html
 - erro: nenhum
 
-### PASS jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage
-- titulo: Jittered retry delays for air quality sensors reconnecting after a power outage
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.html
+### PASS measuring-a-child-against-a-door-frame-each-birthday
+- titulo: Measuring a child against a door frame each birthday
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/measuring-a-child-against-a-door-frame-each-birthday.html
 - erro: nenhum
 
-### PASS kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races
-- titulo: Kalman gain tuning for a rowing boat track smoothed after club races
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.html
+### PASS mending-a-torn-umbrella-rib-with-wire-and-pliers
+- titulo: Mending a torn umbrella rib with wire and pliers
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/mending-a-torn-umbrella-rib-with-wire-and-pliers.html
 - erro: nenhum
 
-### PASS knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder
-- titulo: Knowledge distillation for a bird call recogniser on a solar recorder
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.html
+### PASS painting-a-garden-gate-with-linseed-paint-on-a-dry-morning
+- titulo: Painting a garden gate with linseed paint on a dry morning
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/painting-a-garden-gate-with-linseed-paint-on-a-dry-morning.html
 - erro: nenhum
 
-### PASS sealed-bottle-water-freezing-top-down-physics
-- titulo: Why a Sealed Bottle of Water Can Freeze from the Top Down
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/sealed-bottle-water-freezing-top-down-physics.html
+### PASS pegging-out-a-canvas-tent-on-a-windy-campsite-before-supper
+- titulo: Pegging out a canvas tent on a windy campsite before supper
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/pegging-out-a-canvas-tent-on-a-windy-campsite-before-supper.html
 - erro: nenhum
 
-### PASS load-shedding-when-a-smoke-plume-map-draws-a-sudden-crowd-online
-- titulo: Load shedding when a smoke plume map draws a sudden crowd online
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/load-shedding-when-a-smoke-plume-map-draws-a-sudden-crowd-online.html
+### PASS planting-garlic-cloves-point-upward-in-a-raised-bed
+- titulo: Planting garlic cloves point upward in a raised bed
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/planting-garlic-cloves-point-upward-in-a-raised-bed.html
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 23:38:13 -03",
+  "gerado_em": "2026-12-23 00:02:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7932,
+    "catalogo_total": 7982,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4778
+    "restantes": 4803
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4778",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4803",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once",
-      "title": "Aho Corasick scanning of log streams for many error signatures at once",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.html",
+      "slug": "bandaging-a-sprained-ankle-with-a-crepe-wrap-at-rugby-training",
+      "title": "Bandaging a sprained ankle with a crepe wrap at rugby training",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/bandaging-a-sprained-ankle-with-a-crepe-wrap-at-rugby-training.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days",
-      "title": "Bipartite matching assigning volunteers to festival shifts with rest days",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.html",
+      "slug": "bottling-tomato-sauce-in-sterilised-jars-with-a-water-bath",
+      "title": "Bottling tomato sauce in sterilised jars with a water bath",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/bottling-tomato-sauce-in-sterilised-jars-with-a-water-bath.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust",
-      "title": "Borrow checker lifetimes in a sensor driver written in Rust",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.html",
+      "slug": "brushing-a-muddy-pony-before-saddling-for-a-morning-ride",
+      "title": "Brushing a muddy pony before saddling for a morning ride",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/brushing-a-muddy-pony-before-saddling-for-a-morning-ride.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static",
-      "title": "Byte pair merges learned from harbour radio transcripts with heavy static",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.html",
+      "slug": "building-a-snowman-with-carrot-nose-and-coal-eyes",
+      "title": "Building a snowman with carrot nose and coal eyes",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/building-a-snowman-with-carrot-nose-and-coal-eyes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop",
-      "title": "Checkpoint restart for glacier camera processing on an ageing laptop",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.html",
+      "slug": "carrying-a-hod-of-bricks-up-a-ladder-to-a-chimney-repair",
+      "title": "Carrying a hod of bricks up a ladder to a chimney repair",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/carrying-a-hod-of-bricks-up-a-ladder-to-a-chimney-repair.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing",
-      "title": "Cold start recommendations on a seed library shelf with sparse borrowing",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.html",
+      "slug": "chalking-a-cue-tip-and-racking-balls-on-a-worn-pool-table",
+      "title": "Chalking a cue tip and racking balls on a worn pool table",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/chalking-a-cue-tip-and-racking-balls-on-a-worn-pool-table.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station",
-      "title": "Conformal prediction intervals for river level forecasts at a gauging station",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.html",
+      "slug": "counting-change-back-to-a-customer-at-a-bakery-till",
+      "title": "Counting change back to a customer at a bakery till",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/counting-change-back-to-a-customer-at-a-bakery-till.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge",
-      "title": "Consistent snapshots across canal pump controllers during a storm surge",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.html",
+      "slug": "drying-mushrooms-on-mesh-trays-above-a-warm-stove",
+      "title": "Drying mushrooms on mesh trays above a warm stove",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/drying-mushrooms-on-mesh-trays-above-a-warm-stove.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive",
-      "title": "Coverage guided fuzzing of a MIDI parser for a community orchestra archive",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.html",
+      "slug": "folding-a-paper-aeroplane-and-testing-its-glide-indoors",
+      "title": "Folding a paper aeroplane and testing its glide indoors",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/folding-a-paper-aeroplane-and-testing-its-glide-indoors.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding",
-      "title": "Cuckoo hashing for a ferry passenger manifest lookup at boarding",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.html",
+      "slug": "gluing-a-broken-chair-rung-and-clamping-it-overnight",
+      "title": "Gluing a broken chair rung and clamping it overnight",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/gluing-a-broken-chair-rung-and-clamping-it-overnight.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot",
-      "title": "D star lite replanning for a yard rover crossing a gravel depot",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.html",
+      "slug": "greasing-a-gate-hinge-that-squeaks-over-the-yard",
+      "title": "Greasing a gate hinge that squeaks over the yard",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/greasing-a-gate-hinge-that-squeaks-over-the-yard.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "dbscan-clustering-of-lightning-strikes-over-a-moorland-summer",
-      "title": "DBSCAN clustering of lightning strikes over a moorland summer",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.html",
+      "slug": "hanging-a-framed-print-level-with-two-hooks-and-cord",
+      "title": "Hanging a framed print level with two hooks and cord",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/hanging-a-framed-print-level-with-two-hooks-and-cord.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour",
-      "title": "Deadline scheduling for a robotic arm sorting recycled bottles by colour",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.html",
+      "slug": "hanging-wet-laundry-on-a-rotary-line-between-rain-showers",
+      "title": "Hanging wet laundry on a rotary line between rain showers",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/hanging-wet-laundry-on-a-rotary-line-between-rain-showers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map",
-      "title": "Disjoint set path compression grouping connected ponds on a wetland map",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.html",
+      "slug": "icing-a-birthday-cake-with-a-palette-knife-and-sprinkles",
+      "title": "Icing a birthday cake with a palette knife and sprinkles",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/icing-a-birthday-cake-with-a-palette-knife-and-sprinkles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays",
-      "title": "Dynamic time warping matching whale song units across hydrophone arrays",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.html",
+      "slug": "ironing-a-linen-shirt-collar-on-a-padded-board",
+      "title": "Ironing a linen shirt collar on a padded board",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/ironing-a-linen-shirt-collar-on-a-padded-board.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "federated-averaging-across-farm-weather-stations-that-guard-raw-readings",
-      "title": "Federated averaging across farm weather stations that guard raw readings",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.html",
+      "slug": "kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals",
+      "title": "Kneading soda bread dough in a cast iron pot over coals",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry",
-      "title": "Fencing tokens and zombie writers in a shared greenhouse controller registry",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.html",
+      "slug": "knotting-a-necktie-in-a-mirror-before-a-job-interview",
+      "title": "Knotting a necktie in a mirror before a job interview",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/knotting-a-necktie-in-a-mirror-before-a-job-interview.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys",
-      "title": "Gossip membership among harbour tide sensors mounted on solar buoys",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.html",
+      "slug": "lacing-ice-skates-tight-at-the-ankle-before-a-frozen-pond-skate",
+      "title": "Lacing ice skates tight at the ankle before a frozen pond skate",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/lacing-ice-skates-tight-at-the-ankle-before-a-frozen-pond-skate.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn",
-      "title": "Hedged requests against a slow satellite image tile store at dawn",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.html",
+      "slug": "laying-ceramic-tiles-around-a-hearth-with-spacers-and-grout",
+      "title": "Laying ceramic tiles around a hearth with spacers and grout",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/laying-ceramic-tiles-around-a-hearth-with-spacers-and-grout.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "homomorphic-tallying-of-votes-in-a-residents-association-ballot",
-      "title": "Homomorphic tallying of votes in a residents association ballot",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/homomorphic-tallying-of-votes-in-a-residents-association-ballot.html",
+      "slug": "marking-a-cricket-pitch-crease-with-whitewash-and-string",
+      "title": "Marking a cricket pitch crease with whitewash and string",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/marking-a-cricket-pitch-crease-with-whitewash-and-string.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage",
-      "title": "Jittered retry delays for air quality sensors reconnecting after a power outage",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.html",
+      "slug": "measuring-a-child-against-a-door-frame-each-birthday",
+      "title": "Measuring a child against a door frame each birthday",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/measuring-a-child-against-a-door-frame-each-birthday.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races",
-      "title": "Kalman gain tuning for a rowing boat track smoothed after club races",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.html",
+      "slug": "mending-a-torn-umbrella-rib-with-wire-and-pliers",
+      "title": "Mending a torn umbrella rib with wire and pliers",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/mending-a-torn-umbrella-rib-with-wire-and-pliers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder",
-      "title": "Knowledge distillation for a bird call recogniser on a solar recorder",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.html",
+      "slug": "painting-a-garden-gate-with-linseed-paint-on-a-dry-morning",
+      "title": "Painting a garden gate with linseed paint on a dry morning",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/painting-a-garden-gate-with-linseed-paint-on-a-dry-morning.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "sealed-bottle-water-freezing-top-down-physics",
-      "title": "Why a Sealed Bottle of Water Can Freeze from the Top Down",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/sealed-bottle-water-freezing-top-down-physics.html",
+      "slug": "pegging-out-a-canvas-tent-on-a-windy-campsite-before-supper",
+      "title": "Pegging out a canvas tent on a windy campsite before supper",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/pegging-out-a-canvas-tent-on-a-windy-campsite-before-supper.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "load-shedding-when-a-smoke-plume-map-draws-a-sudden-crowd-online",
-      "title": "Load shedding when a smoke plume map draws a sudden crowd online",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/load-shedding-when-a-smoke-plume-map-draws-a-sudden-crowd-online.html",
+      "slug": "planting-garlic-cloves-point-upward-in-a-raised-bed",
+      "title": "Planting garlic cloves point upward in a raised bed",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/planting-garlic-cloves-point-upward-in-a-raised-bed.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
