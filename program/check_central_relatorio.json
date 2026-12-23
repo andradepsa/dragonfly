@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 22:17:57 -03",
+  "gerado_em": "2026-12-22 22:22:47 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7384,
+    "catalogo_total": 7421,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4482
+    "restantes": 4494
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4482",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4494",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "red-wood-ant-formica-rufa-huge-thatched-nests",
-      "title": "Red wood ant (Formica rufa): huge thatched nests and aphid herding",
+      "slug": "bolas-spider-mastophora-hutchinsoni-chemical-mimicry-and",
+      "title": "Bolas spider (Mastophora hutchinsoni): chemical mimicry and a swinging silk bolas",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/red-wood-ant-formica-rufa-huge-thatched-nests.html",
+      "url": "https://d-fly.pages.dev/papers/bolas-spider-mastophora-hutchinsoni-chemical-mimicry-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "red-imported-fire-ant-solenopsis-invicta-painful-stings-and",
-      "title": "Red imported fire ant (Solenopsis invicta): painful stings and aggressive colony defence",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/red-imported-fire-ant-solenopsis-invicta-painful-stings-and.html",
+      "slug": "hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue",
+      "title": "Hydrogen peroxide bleaching tea stains through catalase rich potato tissue",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "formosan-subterranean-termite-coptotermes-formosanus-hidden-colony-growth",
-      "title": "Formosan subterranean termite (Coptotermes formosanus): hidden colony growth and structural damage",
+      "slug": "varroa-mite-varroa-destructor-parasitic-reproduction-inside",
+      "title": "Varroa mite (Varroa destructor): parasitic reproduction inside capped brood",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/formosan-subterranean-termite-coptotermes-formosanus-hidden-colony-growth.html",
+      "url": "https://d-fly.pages.dev/papers/varroa-mite-varroa-destructor-parasitic-reproduction-inside.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "baghouse-filter-cake-pressure-drop-pulse-cleaning-and-fan-energy-demand",
-      "title": "Baghouse filter cake pressure drop pulse cleaning and fan energy demand",
+      "slug": "raman-scattering-fingerprint-peaks-laser-power-and-fluorescence-background-masking",
+      "title": "Raman scattering fingerprint peaks laser power and fluorescence background masking",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/baghouse-filter-cake-pressure-drop-pulse-cleaning-and-fan-energy-demand.html",
+      "url": "https://d-fly.pages.dev/papers/raman-scattering-fingerprint-peaks-laser-power-and-fluorescence-background-masking.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,25 @@
       "erros": []
     },
     {
-      "slug": "silverfish-lepisma-saccharinum-ancient-wingless-body",
-      "title": "Silverfish (Lepisma saccharinum): ancient wingless body plan and nocturnal grazing",
+      "slug": "calcium-chloride-dissolving-exothermically-in-a-self-heating-meal-pouch",
+      "title": "Calcium chloride dissolving exothermically in a self heating meal pouch",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/calcium-chloride-dissolving-exothermically-in-a-self-heating-meal-pouch.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "house-dust-mite-dermatophagoides-pteronyssinus-allergen-production-in",
+      "title": "House dust mite (Dermatophagoides pteronyssinus): allergen production in faecal pellets",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/silverfish-lepisma-saccharinum-ancient-wingless-body.html",
+      "url": "https://d-fly.pages.dev/papers/house-dust-mite-dermatophagoides-pteronyssinus-allergen-production-in.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +113,25 @@
       "erros": []
     },
     {
-      "slug": "bed-bug-cimex-lectularius-harbourage-behaviour-and",
-      "title": "Bed bug (Cimex lectularius): harbourage behaviour and insecticide resistance",
+      "slug": "iodine-clock-mixtures-turning-blue-black-after-a-hidden-delay",
+      "title": "Iodine clock mixtures turning blue black after a hidden delay",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/iodine-clock-mixtures-turning-blue-black-after-a-hidden-delay.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and",
+      "title": "Giant vinegaroon (Mastigoproctus giganteus): acetic-acid spray and whip-like tail",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bed-bug-cimex-lectularius-harbourage-behaviour-and.html",
+      "url": "https://d-fly.pages.dev/papers/giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +143,25 @@
       "erros": []
     },
     {
-      "slug": "european-garden-spider-araneus-diadematus-orb-web-engineering-and",
-      "title": "European garden spider (Araneus diadematus): orb-web engineering and prey wrapping",
+      "slug": "copper-plating-a-key-from-acidified-copper-sulphate-with-direct-current",
+      "title": "Copper plating a key from acidified copper sulphate with direct current",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/copper-plating-a-key-from-acidified-copper-sulphate-with-direct-current.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "garden-snail-cornu-aspersum-homing-behaviour-and",
+      "title": "Garden snail (Cornu aspersum): homing behaviour and mucus-based locomotion",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/european-garden-spider-araneus-diadematus-orb-web-engineering-and.html",
+      "url": "https://d-fly.pages.dev/papers/garden-snail-cornu-aspersum-homing-behaviour-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "soft-starter-ramp-voltage-compressor-torque-and-light-flicker-on-starting",
-      "title": "Soft starter ramp voltage compressor torque and light flicker on starting",
+      "slug": "cyclone-separator-cut-diameter-inlet-velocity-and-dust-collection-efficiency",
+      "title": "Cyclone separator cut diameter inlet velocity and dust collection efficiency",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/soft-starter-ramp-voltage-compressor-torque-and-light-flicker-on-starting.html",
+      "url": "https://d-fly.pages.dev/papers/cyclone-separator-cut-diameter-inlet-velocity-and-dust-collection-efficiency.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "borax-crosslinks-turning-polyvinyl-alcohol-solution-into-a-stretchable-slime",
-      "title": "Borax crosslinks turning polyvinyl alcohol solution into a stretchable slime",
+      "slug": "limestone-powder-neutralising-acid-mine-drainage-in-a-settling-pond",
+      "title": "Limestone powder neutralising acid mine drainage in a settling pond",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/borax-crosslinks-turning-polyvinyl-alcohol-solution-into-a-stretchable-slime.html",
+      "url": "https://d-fly.pages.dev/papers/limestone-powder-neutralising-acid-mine-drainage-in-a-settling-pond.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "black-widow-spider-latrodectus-mactans-neurotoxic-venom-and",
-      "title": "Black widow spider (Latrodectus mactans): neurotoxic venom and irregular cobwebs",
+      "slug": "giant-african-land-snail-lissachatina-fulica-rapid-invasion-and",
+      "title": "Giant African land snail (Lissachatina fulica): rapid invasion and enormous egg output",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/black-widow-spider-latrodectus-mactans-neurotoxic-venom-and.html",
+      "url": "https://d-fly.pages.dev/papers/giant-african-land-snail-lissachatina-fulica-rapid-invasion-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +218,25 @@
       "erros": []
     },
     {
-      "slug": "copper-sulphate-crystals-growing-on-a-seed-thread-in-saturated-solution",
-      "title": "Copper sulphate crystals growing on a seed thread in saturated solution",
+      "slug": "spanish-slug-arion-vulgaris-invasive-herbivory-and",
+      "title": "Spanish slug (Arion vulgaris): invasive herbivory and mass emergence",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/spanish-slug-arion-vulgaris-invasive-herbivory-and.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bromothymol-blue-shifting-colour-as-pond-water-absorbs-carbon-dioxide",
+      "title": "Bromothymol blue shifting colour as pond water absorbs carbon dioxide",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/copper-sulphate-crystals-growing-on-a-seed-thread-in-saturated-solution.html",
+      "url": "https://d-fly.pages.dev/papers/bromothymol-blue-shifting-colour-as-pond-water-absorbs-carbon-dioxide.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "brown-recluse-spider-loxosceles-reclusa-necrotic-venom-and",
-      "title": "Brown recluse spider (Loxosceles reclusa): necrotic venom and violin-shaped marking",
+      "slug": "leopard-slug-limax-maximus-aerial-mating-on",
+      "title": "Leopard slug (Limax maximus): aerial mating on a mucus thread",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/brown-recluse-spider-loxosceles-reclusa-necrotic-venom-and.html",
+      "url": "https://d-fly.pages.dev/papers/leopard-slug-limax-maximus-aerial-mating-on.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +263,25 @@
       "erros": []
     },
     {
-      "slug": "iron-filings-rusting-faster-in-vinegar-mist-than-in-dry-classroom-air",
-      "title": "Iron filings rusting faster in vinegar mist than in dry classroom air",
+      "slug": "grove-snail-cepaea-nemoralis-shell-colour-polymorphism",
+      "title": "Grove snail (Cepaea nemoralis): shell colour polymorphism and selection",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/grove-snail-cepaea-nemoralis-shell-colour-polymorphism.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "polyethylene-glycol-preserving-waterlogged-wood-from-a-shipwreck-excavation",
+      "title": "Polyethylene glycol preserving waterlogged wood from a shipwreck excavation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/iron-filings-rusting-faster-in-vinegar-mist-than-in-dry-classroom-air.html",
+      "url": "https://d-fly.pages.dev/papers/polyethylene-glycol-preserving-waterlogged-wood-from-a-shipwreck-excavation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "golden-silk-orb-weaver-trichonephila-clavipes-golden-silk-and",
-      "title": "Golden silk orb-weaver (Trichonephila clavipes): golden silk and extreme web persistence",
+      "slug": "rosy-wolfsnail-euglandina-rosea-predatory-tracking-of",
+      "title": "Rosy wolfsnail (Euglandina rosea): predatory tracking of snail mucus trails",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/golden-silk-orb-weaver-trichonephila-clavipes-golden-silk-and.html",
+      "url": "https://d-fly.pages.dev/papers/rosy-wolfsnail-euglandina-rosea-predatory-tracking-of.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +308,40 @@
       "erros": []
     },
     {
-      "slug": "overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control",
-      "title": "Overshot waterwheel bucket filling torque and sluice gate flow control",
+      "slug": "nitrogen-fixation-by-lightning-forming-nitrates-in-storm-rainwater",
+      "title": "Nitrogen fixation by lightning forming nitrates in storm rainwater",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/nitrogen-fixation-by-lightning-forming-nitrates-in-storm-rainwater.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "polynesian-tree-snail-partula-taeniata-live-birth-and",
+      "title": "Polynesian tree snail (Partula taeniata): live birth and island endemism",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/polynesian-tree-snail-partula-taeniata-live-birth-and.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trebuchet-counterweight-arm-ratio-and-projectile-release-angle",
+      "title": "Trebuchet counterweight arm ratio and projectile release angle",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control.html",
+      "url": "https://d-fly.pages.dev/papers/trebuchet-counterweight-arm-ratio-and-projectile-release-angle.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "sodium-acetate-hand-warmers-crystallising-after-a-metal-disc-is-flexed",
-      "title": "Sodium acetate hand warmers crystallising after a metal disc is flexed",
+      "slug": "graphene-oxide-membranes-rejecting-dye-molecules-from-textile-wastewater",
+      "title": "Graphene oxide membranes rejecting dye molecules from textile wastewater",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/sodium-acetate-hand-warmers-crystallising-after-a-metal-disc-is-flexed.html",
+      "url": "https://d-fly.pages.dev/papers/graphene-oxide-membranes-rejecting-dye-molecules-from-textile-wastewater.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "wasp-spider-argiope-bruennichi-zigzag-stabilimentum-and",
-      "title": "Wasp spider (Argiope bruennichi): zigzag stabilimentum and rapid prey wrapping",
+      "slug": "giant-land-snail-powelliphanta-hochstetteri-large-size-and",
+      "title": "Giant land snail (Powelliphanta hochstetteri): large size and carnivorous feeding",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/wasp-spider-argiope-bruennichi-zigzag-stabilimentum-and.html",
+      "url": "https://d-fly.pages.dev/papers/giant-land-snail-powelliphanta-hochstetteri-large-size-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,115 +383,10 @@
       "erros": []
     },
     {
-      "slug": "chlorophyll-fluorescence-fading-in-spinach-extract-under-ultraviolet-light",
-      "title": "Chlorophyll fluorescence fading in spinach extract under ultraviolet light",
+      "slug": "lithium-iron-phosphate-cathodes-surviving-heat-better-than-cobalt-oxides",
+      "title": "Lithium iron phosphate cathodes surviving heat better than cobalt oxides",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/chlorophyll-fluorescence-fading-in-spinach-extract-under-ultraviolet-light.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crab-spider-misumena-vatia-reversible-colour-change",
-      "title": "Crab spider (Misumena vatia): reversible colour change and flower ambush",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/crab-spider-misumena-vatia-reversible-colour-change.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "activated-alumina-removing-fluoride-from-well-water-in-a-village-filter",
-      "title": "Activated alumina removing fluoride from well water in a village filter",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/activated-alumina-removing-fluoride-from-well-water-in-a-village-filter.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spitting-spider-scytodes-thoracica-venomous-glue-spat",
-      "title": "Spitting spider (Scytodes thoracica): venomous glue spat from the fangs",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/spitting-spider-scytodes-thoracica-venomous-glue-spat.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "underfloor-heating-manifold-flow-balancing-and-floor-surface-temperature-stripes",
-      "title": "Underfloor heating manifold flow balancing and floor surface temperature stripes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/underfloor-heating-manifold-flow-balancing-and-floor-surface-temperature-stripes.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "silver-nitrate-darkening-fingerprints-on-glass-under-laboratory-light",
-      "title": "Silver nitrate darkening fingerprints on glass under laboratory light",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/silver-nitrate-darkening-fingerprints-on-glass-under-laboratory-light.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ogre-faced-spider-deinopis-subrufa-expandable-net-casting",
-      "title": "Ogre-faced spider (Deinopis subrufa): expandable net casting and huge night eyes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ogre-faced-spider-deinopis-subrufa-expandable-net-casting.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magnesium-ribbon-burning-with-a-white-flame-and-alkaline-ash-residue",
-      "title": "Magnesium ribbon burning with a white flame and alkaline ash residue",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/magnesium-ribbon-burning-with-a-white-flame-and-alkaline-ash-residue.html",
+      "url": "https://d-fly.pages.dev/papers/lithium-iron-phosphate-cathodes-surviving-heat-better-than-cobalt-oxides.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

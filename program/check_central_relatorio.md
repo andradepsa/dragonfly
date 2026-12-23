@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 22:17:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 22:22:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7384
+- catalogo_total: 7421
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 22:17:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4482
+- restantes: 4494
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4482
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4494
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS red-wood-ant-formica-rufa-huge-thatched-nests
-- titulo: Red wood ant (Formica rufa): huge thatched nests and aphid herding
+### PASS bolas-spider-mastophora-hutchinsoni-chemical-mimicry-and
+- titulo: Bolas spider (Mastophora hutchinsoni): chemical mimicry and a swinging silk bolas
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-wood-ant-formica-rufa-huge-thatched-nests.html
+- url: https://d-fly.pages.dev/papers/bolas-spider-mastophora-hutchinsoni-chemical-mimicry-and.html
 - erro: nenhum
 
-### PASS red-imported-fire-ant-solenopsis-invicta-painful-stings-and
-- titulo: Red imported fire ant (Solenopsis invicta): painful stings and aggressive colony defence
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-imported-fire-ant-solenopsis-invicta-painful-stings-and.html
+### PASS hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue
+- titulo: Hydrogen peroxide bleaching tea stains through catalase rich potato tissue
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue.html
 - erro: nenhum
 
-### PASS formosan-subterranean-termite-coptotermes-formosanus-hidden-colony-growth
-- titulo: Formosan subterranean termite (Coptotermes formosanus): hidden colony growth and structural damage
+### PASS varroa-mite-varroa-destructor-parasitic-reproduction-inside
+- titulo: Varroa mite (Varroa destructor): parasitic reproduction inside capped brood
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/formosan-subterranean-termite-coptotermes-formosanus-hidden-colony-growth.html
+- url: https://d-fly.pages.dev/papers/varroa-mite-varroa-destructor-parasitic-reproduction-inside.html
 - erro: nenhum
 
-### PASS baghouse-filter-cake-pressure-drop-pulse-cleaning-and-fan-energy-demand
-- titulo: Baghouse filter cake pressure drop pulse cleaning and fan energy demand
+### PASS raman-scattering-fingerprint-peaks-laser-power-and-fluorescence-background-masking
+- titulo: Raman scattering fingerprint peaks laser power and fluorescence background masking
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/baghouse-filter-cake-pressure-drop-pulse-cleaning-and-fan-energy-demand.html
+- url: https://d-fly.pages.dev/papers/raman-scattering-fingerprint-peaks-laser-power-and-fluorescence-background-masking.html
 - erro: nenhum
 
-### PASS silverfish-lepisma-saccharinum-ancient-wingless-body
-- titulo: Silverfish (Lepisma saccharinum): ancient wingless body plan and nocturnal grazing
+### PASS calcium-chloride-dissolving-exothermically-in-a-self-heating-meal-pouch
+- titulo: Calcium chloride dissolving exothermically in a self heating meal pouch
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/calcium-chloride-dissolving-exothermically-in-a-self-heating-meal-pouch.html
+- erro: nenhum
+
+### PASS house-dust-mite-dermatophagoides-pteronyssinus-allergen-production-in
+- titulo: House dust mite (Dermatophagoides pteronyssinus): allergen production in faecal pellets
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/silverfish-lepisma-saccharinum-ancient-wingless-body.html
+- url: https://d-fly.pages.dev/papers/house-dust-mite-dermatophagoides-pteronyssinus-allergen-production-in.html
 - erro: nenhum
 
-### PASS bed-bug-cimex-lectularius-harbourage-behaviour-and
-- titulo: Bed bug (Cimex lectularius): harbourage behaviour and insecticide resistance
+### PASS iodine-clock-mixtures-turning-blue-black-after-a-hidden-delay
+- titulo: Iodine clock mixtures turning blue black after a hidden delay
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/iodine-clock-mixtures-turning-blue-black-after-a-hidden-delay.html
+- erro: nenhum
+
+### PASS giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and
+- titulo: Giant vinegaroon (Mastigoproctus giganteus): acetic-acid spray and whip-like tail
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bed-bug-cimex-lectularius-harbourage-behaviour-and.html
+- url: https://d-fly.pages.dev/papers/giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and.html
 - erro: nenhum
 
-### PASS european-garden-spider-araneus-diadematus-orb-web-engineering-and
-- titulo: European garden spider (Araneus diadematus): orb-web engineering and prey wrapping
+### PASS copper-plating-a-key-from-acidified-copper-sulphate-with-direct-current
+- titulo: Copper plating a key from acidified copper sulphate with direct current
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/copper-plating-a-key-from-acidified-copper-sulphate-with-direct-current.html
+- erro: nenhum
+
+### PASS garden-snail-cornu-aspersum-homing-behaviour-and
+- titulo: Garden snail (Cornu aspersum): homing behaviour and mucus-based locomotion
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-garden-spider-araneus-diadematus-orb-web-engineering-and.html
+- url: https://d-fly.pages.dev/papers/garden-snail-cornu-aspersum-homing-behaviour-and.html
 - erro: nenhum
 
-### PASS soft-starter-ramp-voltage-compressor-torque-and-light-flicker-on-starting
-- titulo: Soft starter ramp voltage compressor torque and light flicker on starting
+### PASS cyclone-separator-cut-diameter-inlet-velocity-and-dust-collection-efficiency
+- titulo: Cyclone separator cut diameter inlet velocity and dust collection efficiency
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/soft-starter-ramp-voltage-compressor-torque-and-light-flicker-on-starting.html
+- url: https://d-fly.pages.dev/papers/cyclone-separator-cut-diameter-inlet-velocity-and-dust-collection-efficiency.html
 - erro: nenhum
 
-### PASS borax-crosslinks-turning-polyvinyl-alcohol-solution-into-a-stretchable-slime
-- titulo: Borax crosslinks turning polyvinyl alcohol solution into a stretchable slime
+### PASS limestone-powder-neutralising-acid-mine-drainage-in-a-settling-pond
+- titulo: Limestone powder neutralising acid mine drainage in a settling pond
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/borax-crosslinks-turning-polyvinyl-alcohol-solution-into-a-stretchable-slime.html
+- url: https://d-fly.pages.dev/papers/limestone-powder-neutralising-acid-mine-drainage-in-a-settling-pond.html
 - erro: nenhum
 
-### PASS black-widow-spider-latrodectus-mactans-neurotoxic-venom-and
-- titulo: Black widow spider (Latrodectus mactans): neurotoxic venom and irregular cobwebs
+### PASS giant-african-land-snail-lissachatina-fulica-rapid-invasion-and
+- titulo: Giant African land snail (Lissachatina fulica): rapid invasion and enormous egg output
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/black-widow-spider-latrodectus-mactans-neurotoxic-venom-and.html
+- url: https://d-fly.pages.dev/papers/giant-african-land-snail-lissachatina-fulica-rapid-invasion-and.html
 - erro: nenhum
 
-### PASS copper-sulphate-crystals-growing-on-a-seed-thread-in-saturated-solution
-- titulo: Copper sulphate crystals growing on a seed thread in saturated solution
+### PASS spanish-slug-arion-vulgaris-invasive-herbivory-and
+- titulo: Spanish slug (Arion vulgaris): invasive herbivory and mass emergence
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/spanish-slug-arion-vulgaris-invasive-herbivory-and.html
+- erro: nenhum
+
+### PASS bromothymol-blue-shifting-colour-as-pond-water-absorbs-carbon-dioxide
+- titulo: Bromothymol blue shifting colour as pond water absorbs carbon dioxide
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/copper-sulphate-crystals-growing-on-a-seed-thread-in-saturated-solution.html
+- url: https://d-fly.pages.dev/papers/bromothymol-blue-shifting-colour-as-pond-water-absorbs-carbon-dioxide.html
 - erro: nenhum
 
-### PASS brown-recluse-spider-loxosceles-reclusa-necrotic-venom-and
-- titulo: Brown recluse spider (Loxosceles reclusa): necrotic venom and violin-shaped marking
+### PASS leopard-slug-limax-maximus-aerial-mating-on
+- titulo: Leopard slug (Limax maximus): aerial mating on a mucus thread
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/brown-recluse-spider-loxosceles-reclusa-necrotic-venom-and.html
+- url: https://d-fly.pages.dev/papers/leopard-slug-limax-maximus-aerial-mating-on.html
 - erro: nenhum
 
-### PASS iron-filings-rusting-faster-in-vinegar-mist-than-in-dry-classroom-air
-- titulo: Iron filings rusting faster in vinegar mist than in dry classroom air
+### PASS grove-snail-cepaea-nemoralis-shell-colour-polymorphism
+- titulo: Grove snail (Cepaea nemoralis): shell colour polymorphism and selection
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/grove-snail-cepaea-nemoralis-shell-colour-polymorphism.html
+- erro: nenhum
+
+### PASS polyethylene-glycol-preserving-waterlogged-wood-from-a-shipwreck-excavation
+- titulo: Polyethylene glycol preserving waterlogged wood from a shipwreck excavation
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/iron-filings-rusting-faster-in-vinegar-mist-than-in-dry-classroom-air.html
+- url: https://d-fly.pages.dev/papers/polyethylene-glycol-preserving-waterlogged-wood-from-a-shipwreck-excavation.html
 - erro: nenhum
 
-### PASS golden-silk-orb-weaver-trichonephila-clavipes-golden-silk-and
-- titulo: Golden silk orb-weaver (Trichonephila clavipes): golden silk and extreme web persistence
+### PASS rosy-wolfsnail-euglandina-rosea-predatory-tracking-of
+- titulo: Rosy wolfsnail (Euglandina rosea): predatory tracking of snail mucus trails
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/golden-silk-orb-weaver-trichonephila-clavipes-golden-silk-and.html
+- url: https://d-fly.pages.dev/papers/rosy-wolfsnail-euglandina-rosea-predatory-tracking-of.html
 - erro: nenhum
 
-### PASS overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control
-- titulo: Overshot waterwheel bucket filling torque and sluice gate flow control
+### PASS nitrogen-fixation-by-lightning-forming-nitrates-in-storm-rainwater
+- titulo: Nitrogen fixation by lightning forming nitrates in storm rainwater
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/nitrogen-fixation-by-lightning-forming-nitrates-in-storm-rainwater.html
+- erro: nenhum
+
+### PASS polynesian-tree-snail-partula-taeniata-live-birth-and
+- titulo: Polynesian tree snail (Partula taeniata): live birth and island endemism
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/polynesian-tree-snail-partula-taeniata-live-birth-and.html
+- erro: nenhum
+
+### PASS trebuchet-counterweight-arm-ratio-and-projectile-release-angle
+- titulo: Trebuchet counterweight arm ratio and projectile release angle
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control.html
+- url: https://d-fly.pages.dev/papers/trebuchet-counterweight-arm-ratio-and-projectile-release-angle.html
 - erro: nenhum
 
-### PASS sodium-acetate-hand-warmers-crystallising-after-a-metal-disc-is-flexed
-- titulo: Sodium acetate hand warmers crystallising after a metal disc is flexed
+### PASS graphene-oxide-membranes-rejecting-dye-molecules-from-textile-wastewater
+- titulo: Graphene oxide membranes rejecting dye molecules from textile wastewater
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/sodium-acetate-hand-warmers-crystallising-after-a-metal-disc-is-flexed.html
+- url: https://d-fly.pages.dev/papers/graphene-oxide-membranes-rejecting-dye-molecules-from-textile-wastewater.html
 - erro: nenhum
 
-### PASS wasp-spider-argiope-bruennichi-zigzag-stabilimentum-and
-- titulo: Wasp spider (Argiope bruennichi): zigzag stabilimentum and rapid prey wrapping
+### PASS giant-land-snail-powelliphanta-hochstetteri-large-size-and
+- titulo: Giant land snail (Powelliphanta hochstetteri): large size and carnivorous feeding
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/wasp-spider-argiope-bruennichi-zigzag-stabilimentum-and.html
+- url: https://d-fly.pages.dev/papers/giant-land-snail-powelliphanta-hochstetteri-large-size-and.html
 - erro: nenhum
 
-### PASS chlorophyll-fluorescence-fading-in-spinach-extract-under-ultraviolet-light
-- titulo: Chlorophyll fluorescence fading in spinach extract under ultraviolet light
+### PASS lithium-iron-phosphate-cathodes-surviving-heat-better-than-cobalt-oxides
+- titulo: Lithium iron phosphate cathodes surviving heat better than cobalt oxides
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/chlorophyll-fluorescence-fading-in-spinach-extract-under-ultraviolet-light.html
-- erro: nenhum
-
-### PASS crab-spider-misumena-vatia-reversible-colour-change
-- titulo: Crab spider (Misumena vatia): reversible colour change and flower ambush
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/crab-spider-misumena-vatia-reversible-colour-change.html
-- erro: nenhum
-
-### PASS activated-alumina-removing-fluoride-from-well-water-in-a-village-filter
-- titulo: Activated alumina removing fluoride from well water in a village filter
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/activated-alumina-removing-fluoride-from-well-water-in-a-village-filter.html
-- erro: nenhum
-
-### PASS spitting-spider-scytodes-thoracica-venomous-glue-spat
-- titulo: Spitting spider (Scytodes thoracica): venomous glue spat from the fangs
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/spitting-spider-scytodes-thoracica-venomous-glue-spat.html
-- erro: nenhum
-
-### PASS underfloor-heating-manifold-flow-balancing-and-floor-surface-temperature-stripes
-- titulo: Underfloor heating manifold flow balancing and floor surface temperature stripes
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/underfloor-heating-manifold-flow-balancing-and-floor-surface-temperature-stripes.html
-- erro: nenhum
-
-### PASS silver-nitrate-darkening-fingerprints-on-glass-under-laboratory-light
-- titulo: Silver nitrate darkening fingerprints on glass under laboratory light
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/silver-nitrate-darkening-fingerprints-on-glass-under-laboratory-light.html
-- erro: nenhum
-
-### PASS ogre-faced-spider-deinopis-subrufa-expandable-net-casting
-- titulo: Ogre-faced spider (Deinopis subrufa): expandable net casting and huge night eyes
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ogre-faced-spider-deinopis-subrufa-expandable-net-casting.html
-- erro: nenhum
-
-### PASS magnesium-ribbon-burning-with-a-white-flame-and-alkaline-ash-residue
-- titulo: Magnesium ribbon burning with a white flame and alkaline ash residue
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/magnesium-ribbon-burning-with-a-white-flame-and-alkaline-ash-residue.html
+- url: https://d-fly.pages.dev/papers/lithium-iron-phosphate-cathodes-surviving-heat-better-than-cobalt-oxides.html
 - erro: nenhum
