@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 06:51:51 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 07:11:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10915
+- catalogo_total: 11005
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 06:51:51 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6392
+- restantes: 6457
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6392
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6457
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS choir-members-covering-parts-when-altos-miss-winter-rehearsals
-- titulo: Choir members covering parts when altos miss winter rehearsals
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/choir-members-covering-parts-when-altos-miss-winter-rehearsals.html
-- erro: nenhum
-
-### PASS hair-braiders-working-from-plastic-chairs-along-a-market-arcade
-- titulo: Hair braiders working from plastic chairs along a market arcade
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/hair-braiders-working-from-plastic-chairs-along-a-market-arcade.html
-- erro: nenhum
-
-### PASS funeral-caterers-feeding-mourners-who-arrive-without-invitations
-- titulo: Funeral caterers feeding mourners who arrive without invitations
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/funeral-caterers-feeding-mourners-who-arrive-without-invitations.html
-- erro: nenhum
-
-### PASS shoe-shiners-guarding-pitches-outside-a-railway-terminus
-- titulo: Shoe shiners guarding pitches outside a railway terminus
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/shoe-shiners-guarding-pitches-outside-a-railway-terminus.html
-- erro: nenhum
-
-### PASS crematorium-attendants-pacing-families-through-a-final-viewing-room
-- titulo: Crematorium attendants pacing families through a final viewing room
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/crematorium-attendants-pacing-families-through-a-final-viewing-room.html
-- erro: nenhum
-
-### PASS zuboff-surveillance-capitalism-behavioural-surplus-instrumentarian-power
-- titulo: Zuboff on Surveillance Capitalism: Behavioural Surplus and Instrumentarian Power
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/zuboff-surveillance-capitalism-behavioural-surplus-instrumentarian-power.html
-- erro: nenhum
-
-### PASS drosera-sundew-tentacle-trapping-bogs
-- titulo: Drosera sundews, sticky tentacles and insect trapping in bogs
+### PASS aquaporin-water-selectivity-proton-exclusion
+- titulo: Aquaporin water channels: fast water flux with proton exclusion
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/drosera-sundew-tentacle-trapping-bogs.html
+- url: https://d-fly.pages.dev/papers/aquaporin-water-selectivity-proton-exclusion.html
 - erro: nenhum
 
-### PASS permutation-tests-exact-p-values-assumptions
-- titulo: Permutation tests and exact p values without distributional assumptions
+### PASS smoothened-ciliary-trafficking-hedgehog-gli-processing
+- titulo: Smoothened ciliary trafficking, Hedgehog signal transduction and Gli transcription factor processing
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/smoothened-ciliary-trafficking-hedgehog-gli-processing.html
+- erro: nenhum
+
+### PASS camellia-tea-shrub-caffeine-catechins
+- titulo: Camellia tea shrubs, caffeine and catechins in cultivated leaves
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/camellia-tea-shrub-caffeine-catechins.html
+- erro: nenhum
+
+### PASS miller-rabin-witnesses-probable-primes-keys
+- titulo: Miller Rabin witnesses and probable primes for key generation
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/permutation-tests-exact-p-values-assumptions.html
+- url: https://d-fly.pages.dev/papers/miller-rabin-witnesses-probable-primes-keys.html
 - erro: nenhum
 
-### PASS acetylcholinesterase-synaptic-cleft-signal-termination
-- titulo: Acetylcholinesterase and termination of cholinergic signals in the synaptic cleft
+### PASS cytoplasmic-dynein-dynactin-lis1-minus-end-cargo-movement
+- titulo: Cytoplasmic dynein dynactin LIS1 force production and cargo movement toward microtubule minus ends
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/acetylcholinesterase-synaptic-cleft-signal-termination.html
+- url: https://d-fly.pages.dev/papers/cytoplasmic-dynein-dynactin-lis1-minus-end-cargo-movement.html
 - erro: nenhum
 
-### PASS g3bp-stress-granule-condensation-translation-arrest-mrna-triage
-- titulo: G3BP stress granule condensation, translation arrest and messenger RNA triage under cellular stress
+### PASS guard-cell-potassium-malate-stomatal-opening
+- titulo: Guard cell potassium and malate fluxes in stomatal opening
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/g3bp-stress-granule-condensation-translation-arrest-mrna-triage.html
+- url: https://d-fly.pages.dev/papers/guard-cell-potassium-malate-stomatal-opening.html
 - erro: nenhum
 
-### PASS receiver-operating-curves-threshold-error-costs
-- titulo: Receiver operating curves and threshold choice under unequal error costs
+### PASS blueberry-bush-pollination-acid-soils
+- titulo: Blueberry bushes, bee pollination and acid soil fruit production
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/blueberry-bush-pollination-acid-soils.html
+- erro: nenhum
+
+### PASS elliptic-curves-point-addition-prime-modulus
+- titulo: Elliptic curves and point addition over a prime modulus
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/receiver-operating-curves-threshold-error-costs.html
+- url: https://d-fly.pages.dev/papers/elliptic-curves-point-addition-prime-modulus.html
 - erro: nenhum
 
-### PASS squeezed-vacuum-noise-reduction-below-shot-noise-in-parametric-oscillators
-- titulo: Squeezed vacuum noise reduction below shot noise in parametric oscillators
+### PASS single-photon-indistinguishability-from-resonantly-driven-quantum-dot-micropillars
+- titulo: Single photon indistinguishability from resonantly driven quantum dot micropillars
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/squeezed-vacuum-noise-reduction-below-shot-noise-in-parametric-oscillators.html
+- url: https://d-fly.pages.dev/papers/single-photon-indistinguishability-from-resonantly-driven-quantum-dot-micropillars.html
 - erro: nenhum
 
-### PASS serca-calcium-pump-sarcoplasmic-reticulum-refilling
-- titulo: SERCA calcium pumps and refilling of the sarcoplasmic reticulum
+### PASS kinesin-1-cargo-adaptors-axonal-transport-neurons
+- titulo: Kinesin-1 cargo adaptors, microtubule tracks and long distance axonal transport in neurons
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/serca-calcium-pump-sarcoplasmic-reticulum-refilling.html
+- url: https://d-fly.pages.dev/papers/kinesin-1-cargo-adaptors-axonal-transport-neurons.html
 - erro: nenhum
 
-### PASS ve-cadherin-adherens-junctions-endothelial-permeability-inflammation
-- titulo: VE-cadherin adherens junctions, endothelial permeability and vascular barrier responses to inflammation
+### PASS cranberry-bog-vines-flood-harvest
+- titulo: Cranberry bog vines, flood harvest and wetland fruit ecology
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ve-cadherin-adherens-junctions-endothelial-permeability-inflammation.html
+- url: https://d-fly.pages.dev/papers/cranberry-bog-vines-flood-harvest.html
 - erro: nenhum
 
-### PASS potassium-versus-lithium-atomic-radius-firework-colours
-- titulo: Potassium versus lithium atomic radius and firework colours
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/potassium-versus-lithium-atomic-radius-firework-colours.html
-- erro: nenhum
-
-### PASS coeckelbergh-ai-ethics-responsibility-vulnerability-relational-machines
-- titulo: Coeckelbergh on AI Ethics: Responsibility, Vulnerability and Relational Machines
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/coeckelbergh-ai-ethics-responsibility-vulnerability-relational-machines.html
-- erro: nenhum
-
-### PASS lithops-living-stones-window-leaves-desert
-- titulo: Lithops living stones, window leaves and camouflage in arid gravel
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lithops-living-stones-window-leaves-desert.html
-- erro: nenhum
-
-### PASS cox-hazard-ratios-proportional-treatment-cohort
-- titulo: Cox hazard ratios and proportional risks in a treatment cohort
+### PASS key-exchange-discrete-logarithms-cyclic-group
+- titulo: Key exchange through discrete logarithms in a cyclic group
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/cox-hazard-ratios-proportional-treatment-cohort.html
+- url: https://d-fly.pages.dev/papers/key-exchange-discrete-logarithms-cyclic-group.html
 - erro: nenhum
 
-### PASS chloride-bicarbonate-exchanger-red-cell-band3
-- titulo: The chloride-bicarbonate exchanger Band 3 in red blood cells
+### PASS escrt-iii-membrane-scission-midbody-abscission-cytokinesis
+- titulo: ESCRT-III membrane scission, midbody abscission and sealing of the intercellular bridge
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chloride-bicarbonate-exchanger-red-cell-band3.html
+- url: https://d-fly.pages.dev/papers/escrt-iii-membrane-scission-midbody-abscission-cytokinesis.html
 - erro: nenhum
 
-### PASS desmoglein-plakoglobin-desmosomes-keratin-skin-shear
-- titulo: Desmoglein plakoglobin desmosomes, keratin anchorage and resistance of skin to mechanical shear
+### PASS photosystem-two-d1-repair-cycle-thylakoid
+- titulo: The photosystem II D1 repair cycle in thylakoid membranes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/desmoglein-plakoglobin-desmosomes-keratin-skin-shear.html
+- url: https://d-fly.pages.dev/papers/photosystem-two-d1-repair-cycle-thylakoid.html
 - erro: nenhum
 
-### PASS taxi-rank-marshals-settling-disputes-over-the-next-airport-fare
-- titulo: Taxi rank marshals settling disputes over the next airport fare
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/taxi-rank-marshals-settling-disputes-over-the-next-airport-fare.html
-- erro: nenhum
-
-### PASS chun-discriminating-data-correlation-neighbourhoods-new-media
-- titulo: Chun on Discriminating Data: Correlation, Neighbourhoods and New Media
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/chun-discriminating-data-correlation-neighbourhoods-new-media.html
-- erro: nenhum
-
-### PASS vanilla-orchid-hand-pollination-flavour
-- titulo: Vanilla orchids, hand pollination and flavour chemistry of cured pods
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/vanilla-orchid-hand-pollination-flavour.html
-- erro: nenhum
-
-### PASS kaplan-meier-survival-censored-records
-- titulo: Kaplan Meier curves and survival estimates under censored records
+### PASS reed-solomon-parity-erased-data-shards
+- titulo: Reed Solomon parity symbols and recovery of erased data shards
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/kaplan-meier-survival-censored-records.html
+- url: https://d-fly.pages.dev/papers/reed-solomon-parity-erased-data-shards.html
 - erro: nenhum
 
-### PASS hong-ou-mandel-interference-visibility-using-weak-coherent-pulse-pairs
-- titulo: Hong Ou Mandel interference visibility using weak coherent pulse pairs
+### PASS chloroplast-toc-tic-protein-import-translocons
+- titulo: TOC and TIC translocons and protein import into chloroplasts
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/chloroplast-toc-tic-protein-import-translocons.html
+- erro: nenhum
+
+### PASS copi-coatomer-kdel-receptor-golgi-endoplasmic-reticulum-retrieval
+- titulo: COPI coatomer retrograde retrieval and KDEL receptor recycling between Golgi and endoplasmic reticulum
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/copi-coatomer-kdel-receptor-golgi-endoplasmic-reticulum-retrieval.html
+- erro: nenhum
+
+### PASS victoria-amazonica-giant-water-lily-leaves
+- titulo: Victoria amazonica giant water lily leaves, buoyancy and beetle pollination
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/victoria-amazonica-giant-water-lily-leaves.html
+- erro: nenhum
+
+### PASS derangements-inclusion-exclusion-letters-home
+- titulo: Derangements and inclusion exclusion when no letter reaches home
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/derangements-inclusion-exclusion-letters-home.html
+- erro: nenhum
+
+### PASS catalan-numbers-balanced-parentheses-expressions
+- titulo: Catalan numbers and balanced parentheses in nested arithmetic expressions
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/catalan-numbers-balanced-parentheses-expressions.html
+- erro: nenhum
+
+### PASS kerr-soliton-step-formation-in-silicon-nitride-microring-resonators
+- titulo: Kerr soliton step formation in silicon nitride microring resonators
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/hong-ou-mandel-interference-visibility-using-weak-coherent-pulse-pairs.html
+- url: https://d-fly.pages.dev/papers/kerr-soliton-step-formation-in-silicon-nitride-microring-resonators.html
+- erro: nenhum
+
+### PASS retromer-vps35-endosomal-cargo-recycling
+- titulo: Retromer and VPS35 in endosomal cargo recycling to the Golgi
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/retromer-vps35-endosomal-cargo-recycling.html
+- erro: nenhum
+
+### PASS gale-shapley-stable-matching-medical-residents
+- titulo: Gale Shapley matching and stable assignments for medical residents
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/gale-shapley-stable-matching-medical-residents.html
+- erro: nenhum
+
+### PASS rab5-rab7-endosomal-maturation-conversion
+- titulo: Rab5 to Rab7 conversion and the maturation of endosomes
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/rab5-rab7-endosomal-maturation-conversion.html
+- erro: nenhum
+
+### PASS maximum-throughput-minimum-cuts-water-grid
+- titulo: Maximum network throughput and minimum cuts in a water grid
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/maximum-throughput-minimum-cuts-water-grid.html
 - erro: nenhum
