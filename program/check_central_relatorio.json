@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 22:22:47 -03",
+  "gerado_em": "2026-12-22 22:26:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7421,
+    "catalogo_total": 7488,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,349 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4494
+    "restantes": 4536
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4494",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4536",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "bolas-spider-mastophora-hutchinsoni-chemical-mimicry-and",
-      "title": "Bolas spider (Mastophora hutchinsoni): chemical mimicry and a swinging silk bolas",
+      "slug": "jury-nullification-conscience-verdicts-acquittals",
+      "title": "Jury nullification and conscience verdicts: acquittal against the letter of law",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/jury-nullification-conscience-verdicts-acquittals.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "compulsory-schooling-exit-rights-children-autonomy",
+      "title": "Compulsory schooling and exit rights: children between parents and the state",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/compulsory-schooling-exit-rights-children-autonomy.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "police-body-cameras-discretion-accountability-privacy",
+      "title": "Police body cameras: recorded discretion, accountability and the privacy of the policed",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/police-body-cameras-discretion-accountability-privacy.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exclusionary-zoning-housing-segregation-local-vetoes",
+      "title": "Exclusionary zoning and housing segregation: local vetoes against regional need",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/exclusionary-zoning-housing-segregation-local-vetoes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "occupational-licensing-entry-barriers-consumer-safety",
+      "title": "Occupational licensing: entry barriers, consumer safety and the right to work",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/occupational-licensing-entry-barriers-consumer-safety.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "eminent-domain-takings-public-use-compensation",
+      "title": "Eminent domain and just compensation: public use, holdouts and displaced owners",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/eminent-domain-takings-public-use-compensation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "prisoner-voting-disenfranchisement-civic-death",
+      "title": "Prisoner voting and civic death: disenfranchisement during and after custody",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/prisoner-voting-disenfranchisement-civic-death.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peremptory-challenges-jury-selection-racial-bias",
+      "title": "Peremptory challenges in jury selection: hunches, racial bias and equal protection",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/peremptory-challenges-jury-selection-racial-bias.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sovereign-wealth-funds-intergenerational-savings-resource-rents",
+      "title": "Sovereign wealth funds: resource rents, intergenerational savings and democratic control",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/sovereign-wealth-funds-intergenerational-savings-resource-rents.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "land-value-taxation-georgist-rent-speculation",
+      "title": "Land value taxation after Henry George: rent, speculation and the unearned increment",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/land-value-taxation-georgist-rent-speculation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rent-stabilization-tenant-security-housing-supply",
+      "title": "Rent stabilization: tenant security, landlord exit and the supply of homes",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/rent-stabilization-tenant-security-housing-supply.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "codetermination-worker-representation-corporate-boards",
+      "title": "Codetermination: worker seats on corporate boards and the government of firms",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/codetermination-worker-representation-corporate-boards.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "secret-evidence-closed-material-procedures-fair-trials",
+      "title": "Secret evidence and closed material procedures: fair trials against national security",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/secret-evidence-closed-material-procedures-fair-trials.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "preventive-detention-dangerousness-risk-prediction-liberty",
+      "title": "Preventive detention and predicted dangerousness: liberty before any offence",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/preventive-detention-dangerousness-risk-prediction-liberty.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cash-bail-pretrial-detention-wealth-liberty",
+      "title": "Cash bail and pretrial detention: wealth as the price of liberty before trial",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/cash-bail-pretrial-detention-wealth-liberty.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "restorative-conferencing-victims-offenders-repair",
+      "title": "Restorative conferencing: victims, offenders and repair beyond retribution",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/restorative-conferencing-victims-offenders-repair.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "truth-commissions-amnesties-transitional-justice-memory",
+      "title": "Truth commissions and conditional amnesties: memory, accountability and transition",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/truth-commissions-amnesties-transitional-justice-memory.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lustration-vetting-officials-post-authoritarian-states",
+      "title": "Lustration and vetting of officials: collaboration files in post-authoritarian states",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/lustration-vetting-officials-post-authoritarian-states.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "indigenous-land-restitution-treaties-sovereignty-repair",
+      "title": "Indigenous land restitution: treaties, sovereignty and repair of dispossession",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/indigenous-land-restitution-treaties-sovereignty-repair.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "official-language-rights-multilingual-states-recognition",
+      "title": "Official language rights in multilingual states: recognition, services and secession risks",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/official-language-rights-multilingual-states-recognition.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "religious-exemptions-antidiscrimination-law-equal-citizenship",
+      "title": "Religious exemptions from anti-discrimination law: conscience against equal citizenship",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/religious-exemptions-antidiscrimination-law-equal-citizenship.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "military-conscientious-objection-alternative-service-conscription",
+      "title": "Conscientious objection to military service: conscience, fairness and alternative service",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/military-conscientious-objection-alternative-service-conscription.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shelled-slug-testacella-haliotidea-reduced-shell-and",
+      "title": "Shelled slug (Testacella haliotidea): reduced shell and subterranean hunting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bolas-spider-mastophora-hutchinsoni-chemical-mimicry-and.html",
+      "url": "https://d-fly.pages.dev/papers/shelled-slug-testacella-haliotidea-reduced-shell-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,25 +368,10 @@
       "erros": []
     },
     {
-      "slug": "hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue",
-      "title": "Hydrogen peroxide bleaching tea stains through catalase rich potato tissue",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "varroa-mite-varroa-destructor-parasitic-reproduction-inside",
-      "title": "Varroa mite (Varroa destructor): parasitic reproduction inside capped brood",
+      "slug": "giant-south-american-snail-megalobulimus-oblongus-large-shell-and",
+      "title": "Giant South American snail (Megalobulimus oblongus): large shell and seasonal aestivation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/varroa-mite-varroa-destructor-parasitic-reproduction-inside.html",
+      "url": "https://d-fly.pages.dev/papers/giant-south-american-snail-megalobulimus-oblongus-large-shell-and.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,325 +383,10 @@
       "erros": []
     },
     {
-      "slug": "raman-scattering-fingerprint-peaks-laser-power-and-fluorescence-background-masking",
-      "title": "Raman scattering fingerprint peaks laser power and fluorescence background masking",
+      "slug": "pellet-stove-auger-feed-rate-combustion-air-and-ash-clinker-formation",
+      "title": "Pellet stove auger feed rate combustion air and ash clinker formation",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/raman-scattering-fingerprint-peaks-laser-power-and-fluorescence-background-masking.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "calcium-chloride-dissolving-exothermically-in-a-self-heating-meal-pouch",
-      "title": "Calcium chloride dissolving exothermically in a self heating meal pouch",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/calcium-chloride-dissolving-exothermically-in-a-self-heating-meal-pouch.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "house-dust-mite-dermatophagoides-pteronyssinus-allergen-production-in",
-      "title": "House dust mite (Dermatophagoides pteronyssinus): allergen production in faecal pellets",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/house-dust-mite-dermatophagoides-pteronyssinus-allergen-production-in.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "iodine-clock-mixtures-turning-blue-black-after-a-hidden-delay",
-      "title": "Iodine clock mixtures turning blue black after a hidden delay",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/iodine-clock-mixtures-turning-blue-black-after-a-hidden-delay.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and",
-      "title": "Giant vinegaroon (Mastigoproctus giganteus): acetic-acid spray and whip-like tail",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/giant-vinegaroon-mastigoproctus-giganteus-acetic-acid-spray-and.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "copper-plating-a-key-from-acidified-copper-sulphate-with-direct-current",
-      "title": "Copper plating a key from acidified copper sulphate with direct current",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/copper-plating-a-key-from-acidified-copper-sulphate-with-direct-current.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "garden-snail-cornu-aspersum-homing-behaviour-and",
-      "title": "Garden snail (Cornu aspersum): homing behaviour and mucus-based locomotion",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/garden-snail-cornu-aspersum-homing-behaviour-and.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cyclone-separator-cut-diameter-inlet-velocity-and-dust-collection-efficiency",
-      "title": "Cyclone separator cut diameter inlet velocity and dust collection efficiency",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/cyclone-separator-cut-diameter-inlet-velocity-and-dust-collection-efficiency.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "limestone-powder-neutralising-acid-mine-drainage-in-a-settling-pond",
-      "title": "Limestone powder neutralising acid mine drainage in a settling pond",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/limestone-powder-neutralising-acid-mine-drainage-in-a-settling-pond.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "giant-african-land-snail-lissachatina-fulica-rapid-invasion-and",
-      "title": "Giant African land snail (Lissachatina fulica): rapid invasion and enormous egg output",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/giant-african-land-snail-lissachatina-fulica-rapid-invasion-and.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spanish-slug-arion-vulgaris-invasive-herbivory-and",
-      "title": "Spanish slug (Arion vulgaris): invasive herbivory and mass emergence",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/spanish-slug-arion-vulgaris-invasive-herbivory-and.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bromothymol-blue-shifting-colour-as-pond-water-absorbs-carbon-dioxide",
-      "title": "Bromothymol blue shifting colour as pond water absorbs carbon dioxide",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/bromothymol-blue-shifting-colour-as-pond-water-absorbs-carbon-dioxide.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "leopard-slug-limax-maximus-aerial-mating-on",
-      "title": "Leopard slug (Limax maximus): aerial mating on a mucus thread",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/leopard-slug-limax-maximus-aerial-mating-on.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grove-snail-cepaea-nemoralis-shell-colour-polymorphism",
-      "title": "Grove snail (Cepaea nemoralis): shell colour polymorphism and selection",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/grove-snail-cepaea-nemoralis-shell-colour-polymorphism.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polyethylene-glycol-preserving-waterlogged-wood-from-a-shipwreck-excavation",
-      "title": "Polyethylene glycol preserving waterlogged wood from a shipwreck excavation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/polyethylene-glycol-preserving-waterlogged-wood-from-a-shipwreck-excavation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rosy-wolfsnail-euglandina-rosea-predatory-tracking-of",
-      "title": "Rosy wolfsnail (Euglandina rosea): predatory tracking of snail mucus trails",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/rosy-wolfsnail-euglandina-rosea-predatory-tracking-of.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nitrogen-fixation-by-lightning-forming-nitrates-in-storm-rainwater",
-      "title": "Nitrogen fixation by lightning forming nitrates in storm rainwater",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/nitrogen-fixation-by-lightning-forming-nitrates-in-storm-rainwater.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polynesian-tree-snail-partula-taeniata-live-birth-and",
-      "title": "Polynesian tree snail (Partula taeniata): live birth and island endemism",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/polynesian-tree-snail-partula-taeniata-live-birth-and.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trebuchet-counterweight-arm-ratio-and-projectile-release-angle",
-      "title": "Trebuchet counterweight arm ratio and projectile release angle",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/trebuchet-counterweight-arm-ratio-and-projectile-release-angle.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "graphene-oxide-membranes-rejecting-dye-molecules-from-textile-wastewater",
-      "title": "Graphene oxide membranes rejecting dye molecules from textile wastewater",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/graphene-oxide-membranes-rejecting-dye-molecules-from-textile-wastewater.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "giant-land-snail-powelliphanta-hochstetteri-large-size-and",
-      "title": "Giant land snail (Powelliphanta hochstetteri): large size and carnivorous feeding",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/giant-land-snail-powelliphanta-hochstetteri-large-size-and.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lithium-iron-phosphate-cathodes-surviving-heat-better-than-cobalt-oxides",
-      "title": "Lithium iron phosphate cathodes surviving heat better than cobalt oxides",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/lithium-iron-phosphate-cathodes-surviving-heat-better-than-cobalt-oxides.html",
+      "url": "https://d-fly.pages.dev/papers/pellet-stove-auger-feed-rate-combustion-air-and-ash-clinker-formation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
