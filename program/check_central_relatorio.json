@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:17:03 -03",
+  "gerado_em": "2026-12-23 00:19:51 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 8151,
+    "catalogo_total": 8201,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4828
+    "restantes": 4853
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4828",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4853",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner",
-      "title": "Belay checks at a climbing wall and the English calls that guard a partner",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner.html",
+      "slug": "hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation",
+      "title": "Why hand sanitiser gel feels cool and works: ethanol, water, carbomer and protein denaturation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band",
-      "title": "Booking a rehearsal room and drum kit in English for a teenage band",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band.html",
+      "slug": "garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day",
+      "title": "Why garlic breath lasts until tomorrow: allyl methyl sulfide from gut to blood to lungs",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer",
-      "title": "Canal lock gates and the English exchanged with a lock keeper in summer",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer.html",
+      "slug": "low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days",
+      "title": "Why low-dose aspirin outlasts its plasma life: irreversible COX-1 acetylation in anucleate platelets",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse",
-      "title": "English labels on seedling trays and the watering rota in a school greenhouse",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse.html",
+      "slug": "chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief",
+      "title": "Why chilli peppers burn: capsaicin, the TRPV1 heat channel, Scoville units and why milk beats water",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull",
-      "title": "Explaining a broken coat zipper to a tailor and English choices of teeth tape and pull",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull.html",
+      "slug": "antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour",
+      "title": "How antiperspirant aluminium salts form a gel plug in the sweat duct",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "explaining-a-leaking-aquarium-seal-to-a-pet-shop-assistant-in-english",
-      "title": "Explaining a leaking aquarium seal to a pet shop assistant in English",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/explaining-a-leaking-aquarium-seal-to-a-pet-shop-assistant-in-english.html",
+      "slug": "mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification",
+      "title": "Why hot mozzarella stretches into strands: casein fibres, calcium and the pasta filata network",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "go-kart-safety-cards-and-the-english-talk-before-a-junior-race",
-      "title": "Go kart safety cards and the English talk before a junior race",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/go-kart-safety-cards-and-the-english-talk-before-a-junior-race.html",
+      "slug": "old-books-vanilla-smell-lignin-degradation-vanillin-volatiles",
+      "title": "Why Old Books Smell Sweet Like Vanilla: Lignin Degradation to Vanillin, Cellulose Hydrolysis and Volatile Organic Compounds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/old-books-vanilla-smell-lignin-degradation-vanillin-volatiles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "home-compost-bin-instructions-and-english-words-for-worms-layers-and-moisture",
-      "title": "Home compost bin instructions and English words for worms layers and moisture",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/home-compost-bin-instructions-and-english-words-for-worms-layers-and-moisture.html",
+      "slug": "iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen",
+      "title": "Why Iron Rusts Faster in Salt Water: Electrochemical Corrosion, Oxygen and Chloride",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "moving-a-used-piano-up-narrow-stairs-and-the-english-of-weight-corners-and-pauses",
-      "title": "Moving a used piano up narrow stairs and the English of weight corners and pauses",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/moving-a-used-piano-up-narrow-stairs-and-the-english-of-weight-corners-and-pauses.html",
+      "slug": "fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph",
+      "title": "Why fluoride toothpaste protects enamel: remineralisation, fluorapatite and the critical pH",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "night-bakery-queue-talk-in-english-before-the-dawn-shift-begins",
-      "title": "Night bakery queue talk in English before the dawn shift begins",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/night-bakery-queue-talk-in-english-before-the-dawn-shift-begins.html",
+      "slug": "milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat",
+      "title": "Why Milk Curdles in Hot Coffee or Lemon Tea: Casein Micelles, the Isoelectric Point, Acid and Heat",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "paper-plane-loops-in-a-classroom-contest-and-english-instructions-that-fold-soar-and-land",
-      "title": "Paper plane loops in a classroom contest and English instructions that fold soar and land",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/paper-plane-loops-in-a-classroom-contest-and-english-instructions-that-fold-soar-and-land.html",
+      "slug": "gelatin-dessert-setting-melting-collagen-triple-helix-gel",
+      "title": "Why a Gelatin Dessert Sets in the Fridge and Melts Again: Collagen Triple Helices in a Thermoreversible Gel",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/gelatin-dessert-setting-melting-collagen-triple-helix-gel.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "pruning-day-at-a-community-orchard-and-english-tool-talk-among-volunteers",
-      "title": "Pruning day at a community orchard and English tool talk among volunteers",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/pruning-day-at-a-community-orchard-and-english-tool-talk-among-volunteers.html",
+      "slug": "cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation",
+      "title": "Why cooked shrimp turn pink: astaxanthin unmasked when carotenoproteins denature",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english",
-      "title": "Talking with a chocolatier about tempering heat and cocoa origin in English",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/talking-with-a-chocolatier-about-tempering-heat-and-cocoa-origin-in-english.html",
+      "slug": "glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps",
+      "title": "Glow-in-the-dark stars on a bedroom ceiling storing daylight and releasing it slowly at night",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "unloading-a-pottery-kiln-and-english-words-for-glaze-cracks-and-cooling-shelves",
-      "title": "Unloading a pottery kiln and English words for glaze cracks and cooling shelves",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/unloading-a-pottery-kiln-and-english-words-for-glaze-cracks-and-cooling-shelves.html",
+      "slug": "honey-crystallising-in-the-jar-glucose-supersaturation-nucleation",
+      "title": "Why Honey Crystallises in the Jar: Glucose Supersaturation, Nucleation, Sugar Ratios, Temperature and Controlled Setting",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/honey-crystallising-in-the-jar-glucose-supersaturation-nucleation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "paper-plane-dihedral-winglet-and-glide-ratio-in-a-hall",
-      "title": "Paper plane dihedral winglet and glide ratio in a hall",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/paper-plane-dihedral-winglet-and-glide-ratio-in-a-hall.html",
+      "slug": "double-acting-baking-powder-second-rise-heat-activated-acid",
+      "title": "Double-Acting Baking Powder and the Second Rise in the Oven: Fast Acid, Heat-Activated Acid, Carbon Dioxide and pH Balance",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/double-acting-baking-powder-second-rise-heat-activated-acid.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "parachute-canopy-porosity-and-descent-oscillation-under-load",
-      "title": "Parachute canopy porosity and descent oscillation under load",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/parachute-canopy-porosity-and-descent-oscillation-under-load.html",
+      "slug": "cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance",
+      "title": "Cast-Iron Skillet Seasoning as Oxidative Polymerisation: Unsaturated Fatty Acids, Thin Films, Temperature and Maintenance",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "pelton-turbine-jet-splitter-buckets-and-runner-torque",
-      "title": "Pelton turbine jet splitter buckets and runner torque",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/pelton-turbine-jet-splitter-buckets-and-runner-torque.html",
+      "slug": "menthol-feels-cold-skin-trpm8-receptor-activation",
+      "title": "Why Menthol Feels Cold Without Cooling the Skin: TRPM8 Receptor Activation, Ion Flux, and Concentration",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/menthol-feels-cold-skin-trpm8-receptor-activation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "pole-vault-pole-bend-energy-return-and-plant-box-angle",
-      "title": "Pole vault pole bend energy return and plant box angle",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/pole-vault-pole-bend-energy-return-and-plant-box-angle.html",
+      "slug": "dry-ice-fog-hugging-floor-sublimation-carbon-dioxide-density",
+      "title": "Why dry-ice fog hugs the floor: sublimation, carbon dioxide density, and ventilation safety",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/dry-ice-fog-hugging-floor-sublimation-carbon-dioxide-density.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "radiator-thermostatic-valve-wax-expansion-and-room-temperature-swing",
-      "title": "Radiator thermostatic valve wax expansion and room temperature swing",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/radiator-thermostatic-valve-wax-expansion-and-room-temperature-swing.html",
+      "slug": "pickled-garlic-turning-blue-green-pyrrole-pigments-acid",
+      "title": "Why pickled garlic turns blue-green: pyrrole pigments, acid, and alliinase chemistry",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/pickled-garlic-turning-blue-green-pyrrole-pigments-acid.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "radiosonde-balloon-ascent-rate-and-burst-altitude-telemetry",
-      "title": "Radiosonde balloon ascent rate and burst altitude telemetry",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/radiosonde-balloon-ascent-rate-and-burst-altitude-telemetry.html",
+      "slug": "cutting-onions-eyes-water-lachrymatory-factor-synthase",
+      "title": "Why cutting onions makes eyes water: alliinase, lachrymatory factor synthase, syn-propanethial S-oxide and TRPA1",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/cutting-onions-eyes-water-lachrymatory-factor-synthase.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "reverse-osmosis-membrane-pressure-and-brine-concentrate-recovery",
-      "title": "Reverse osmosis membrane pressure and brine concentrate recovery",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/reverse-osmosis-membrane-pressure-and-brine-concentrate-recovery.html",
+      "slug": "glow-stick-brightness-hot-water-chemiluminescence-kinetics",
+      "title": "Why a glow stick shines brighter and dies sooner in hot water: peroxyoxalate chemiluminescence, fluorescent dyes and Arrhenius kinetics",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/glow-stick-brightness-hot-water-chemiluminescence-kinetics.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "rowing-blade-catch-slip-and-hull-surge-between-strokes",
-      "title": "Rowing blade catch slip and hull surge between strokes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/rowing-blade-catch-slip-and-hull-surge-between-strokes.html",
+      "slug": "bananas-ripening-faster-paper-bag-ethylene-climacteric",
+      "title": "Why bananas ripen faster in a paper bag: ethylene accumulation, climacteric respiration and enzyme-driven softening",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/bananas-ripening-faster-paper-bag-ethylene-climacteric.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "sailboat-keel-bulb-righting-moment-under-gust-heel",
-      "title": "Sailboat keel bulb righting moment under gust heel",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/sailboat-keel-bulb-righting-moment-under-gust-heel.html",
+      "slug": "cloudy-centre-home-ice-cubes-dissolved-gas-solute-rejection",
+      "title": "Why home ice cubes turn cloudy in the centre: dissolved gases, mineral solutes and directional freezing",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/cloudy-centre-home-ice-cubes-dissolved-gas-solute-rejection.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "ski-wax-glide-and-snow-crystal-temperature-on-a-groomed-slope",
-      "title": "Ski wax glide and snow crystal temperature on a groomed slope",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/ski-wax-glide-and-snow-crystal-temperature-on-a-groomed-slope.html",
+      "slug": "iodine-drops-turning-starchy-foods-blue-black-amylose-complex",
+      "title": "Why iodine drops turn starchy foods blue-black: the amylose helix complex",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/iodine-drops-turning-starchy-foods-blue-black-amylose-complex.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "skipping-stone-spin-angle-and-bounce-count-across-a-lake",
-      "title": "Skipping stone spin angle and bounce count across a lake",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/skipping-stone-spin-angle-and-bounce-count-across-a-lake.html",
+      "slug": "green-beans-olive-chlorophyll-pheophytin-magnesium-acid",
+      "title": "Why cooked green beans turn olive: chlorophyll, pheophytin and acid",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/green-beans-olive-chlorophyll-pheophytin-magnesium-acid.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
