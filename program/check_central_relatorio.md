@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 03:15:11 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 03:16:19 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10065
+- catalogo_total: 10086
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 03:15:11 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6167
+- restantes: 6163
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6167
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6163
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS non-monotonic-default-reasoning-reiter
-- titulo: Non-Monotonic Reasoning: Defaults, Exceptions, and the Logic of Normally
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/non-monotonic-default-reasoning-reiter.html
-- erro: nenhum
-
-### PASS formal-argumentation-dung-frameworks
-- titulo: Formal Argumentation: Dung Frameworks, Acceptability, and Defeasible Debate
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/formal-argumentation-dung-frameworks.html
-- erro: nenhum
-
-### PASS logical-consequence-tarski-bolzano
-- titulo: Logical Consequence from Bolzano to Tarski: Models, Substitution, and Necessity
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/logical-consequence-tarski-bolzano.html
-- erro: nenhum
-
-### PASS normativity-of-logic-bridge-principles
-- titulo: Is Logic Normative for Thought? Bridge Principles between Validity and Belief
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/normativity-of-logic-bridge-principles.html
-- erro: nenhum
-
-### PASS logical-pluralism-beall-restall
-- titulo: Logical Pluralism: One Consequence Relation or Many Legitimate Logics?
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/logical-pluralism-beall-restall.html
-- erro: nenhum
-
-### PASS psilotum-whisk-fern-reduced-body-plan
-- titulo: Psilotum whisk fern and the reduced body plan of a rootless vascular plant
+### PASS bohai-spartina-invasion-mudflat
+- titulo: Smooth cordgrass invasion of Bohai Bay mudflats: sediment trapping and native salt marsh loss
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/psilotum-whisk-fern-reduced-body-plan.html
+- url: https://d-fly.pages.dev/papers/bohai-spartina-invasion-mudflat.html
 - erro: nenhum
 
-### PASS curry-howard-propositions-as-types
-- titulo: Propositions as Types: The Curry-Howard Correspondence between Proofs and Programs
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/curry-howard-propositions-as-types.html
-- erro: nenhum
-
-### PASS common-potoo-bark-camouflage-huge-gape-and-nocturnal-insect-sallies
-- titulo: Common potoo: bark camouflage, huge gape and nocturnal insect sallies
+### PASS california-vernal-pools-fairy-shrimp
+- titulo: California vernal pools: hardpan basins, fairy shrimp and urban fragmentation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/common-potoo-bark-camouflage-huge-gape-and-nocturnal-insect-sallies.html
+- url: https://d-fly.pages.dev/papers/california-vernal-pools-fairy-shrimp.html
 - erro: nenhum
 
-### PASS argentine-tegu-seasonal-warmth-omnivory-burrow-refuges
-- titulo: Argentine tegu seasonal warmth, omnivory and burrow refuges
+### PASS carpathian-beech-lynx-corridors
+- titulo: Carpathian beech forests and lynx corridors: deadwood, deer and cross-border movement
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/argentine-tegu-seasonal-warmth-omnivory-burrow-refuges.html
+- url: https://d-fly.pages.dev/papers/carpathian-beech-lynx-corridors.html
 - erro: nenhum
 
-### PASS asian-elephant-trunk-dexterity-seed-dispersal-forest-corridors
-- titulo: Asian elephant trunk dexterity, seed dispersal and forest corridor needs
+### PASS chesapeake-eelgrass-heat-dieback-recovery
+- titulo: Eelgrass meadows in Chesapeake Bay: summer heat, turbidity and seed-based recovery
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/asian-elephant-trunk-dexterity-seed-dispersal-forest-corridors.html
+- url: https://d-fly.pages.dev/papers/chesapeake-eelgrass-heat-dieback-recovery.html
 - erro: nenhum
 
-### PASS pygmy-hippopotamus-forest-streams-secretive-grazing-west-africa
-- titulo: Pygmy hippopotamus forest streams, secretive grazing and West African refuges
+### PASS colorado-delta-pulse-flow-cottonwood
+- titulo: Colorado River delta pulse flow: cottonwood germination after a managed flood
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pygmy-hippopotamus-forest-streams-secretive-grazing-west-africa.html
+- url: https://d-fly.pages.dev/papers/colorado-delta-pulse-flow-cottonwood.html
 - erro: nenhum
 
-### PASS red-shanked-douc-colourful-coat-leaf-diet-canopy-forests
-- titulo: Red-shanked douc colour, leaf digestion and canopy life in Indochina
+### PASS coorong-ruppia-hypersaline-lagoon
+- titulo: Ruppia beds in the Coorong lagoon: hypersalinity, shorebirds and barrage flows
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-shanked-douc-colourful-coat-leaf-diet-canopy-forests.html
+- url: https://d-fly.pages.dev/papers/coorong-ruppia-hypersaline-lagoon.html
 - erro: nenhum
 
-### PASS white-whiskered-puffbird-still-perch-ambush-understory-insects
-- titulo: White-whiskered puffbird still ambush, whisker feathers and understory prey
+### PASS danube-delta-floating-reed-islands-plaur
+- titulo: Floating reed islands of the Danube Delta: plaur mats, fish shelter and shifting channels
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/white-whiskered-puffbird-still-perch-ambush-understory-insects.html
+- url: https://d-fly.pages.dev/papers/danube-delta-floating-reed-islands-plaur.html
 - erro: nenhum
 
-### PASS moral-testimony-deference-pessimism
-- titulo: Moral Testimony and the Pessimism about Pure Moral Deference
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/moral-testimony-deference-pessimism.html
-- erro: nenhum
-
-### PASS motivated-reasoning-confirmation-bias
-- titulo: Motivated Reasoning and Confirmation Bias: When Goals Steer the Search for Evidence
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/motivated-reasoning-confirmation-bias.html
-- erro: nenhum
-
-### PASS mertk-efferocytosis-macrophage-apoptotic-clearance-inflammation-resolution
-- titulo: MerTK efferocytosis, macrophage engulfment of apoptotic cells and resolution of tissue inflammation
+### PASS finnish-aapa-mires-string-flark
+- titulo: Aapa mires of Finland: string and flark patterns, snowmelt and breeding waders
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mertk-efferocytosis-macrophage-apoptotic-clearance-inflammation-resolution.html
+- url: https://d-fly.pages.dev/papers/finnish-aapa-mires-string-flark.html
 - erro: nenhum
 
-### PASS illusion-explanatory-depth
-- titulo: The Illusion of Explanatory Depth: Mistaking Familiarity for Understanding
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/illusion-explanatory-depth.html
-- erro: nenhum
-
-### PASS conjunction-fallacy-representativeness
-- titulo: The Conjunction Fallacy and the Representativeness Heuristic in Probabilistic Reasoning
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/conjunction-fallacy-representativeness.html
-- erro: nenhum
-
-### PASS alaotra-reed-marsh-bamboo-lemur
-- titulo: Alaotra reed marshes: bamboo lemurs, invasive fish and rice expansion
+### PASS fynbos-invasive-pine-clearing-water-yield
+- titulo: Clearing invasive pines from fynbos catchments: streamflow recovery and protea fire ecology
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/alaotra-reed-marsh-bamboo-lemur.html
+- url: https://d-fly.pages.dev/papers/fynbos-invasive-pine-clearing-water-yield.html
 - erro: nenhum
 
-### PASS alberta-boreal-fen-caribou-seismic-lines
-- titulo: Boreal fen caribou and seismic lines: wolf travel routes through peatland forest
+### PASS greenland-proglacial-willow-scrub-expansion
+- titulo: Willow scrub expansion at Greenland ice margins: proglacial lakes and warming summers
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/alberta-boreal-fen-caribou-seismic-lines.html
+- url: https://d-fly.pages.dev/papers/greenland-proglacial-willow-scrub-expansion.html
 - erro: nenhum
 
-### PASS antarctic-moss-banks-invasive-poa
-- titulo: Antarctic moss banks and invasive annual grass: warming, meltwater and biosecurity
+### PASS hawaii-ohia-rapid-death-fungal-invasion
+- titulo: Rapid ohia death in Hawaii: fungal invasion, canopy loss and watershed forests
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/antarctic-moss-banks-invasive-poa.html
+- url: https://d-fly.pages.dev/papers/hawaii-ohia-rapid-death-fungal-invasion.html
 - erro: nenhum
 
-### PASS aral-sea-saxaul-salt-dust-planting
-- titulo: Saxaul planting on the exposed Aral seabed: salt dust, shrubs and desert stabilisation
+### PASS hudson-bay-snow-goose-grubbing-marsh
+- titulo: Snow goose grubbing in Hudson Bay marshes: grazing lawns turning to bare mud
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/aral-sea-saxaul-salt-dust-planting.html
+- url: https://d-fly.pages.dev/papers/hudson-bay-snow-goose-grubbing-marsh.html
 - erro: nenhum
 
-### PASS australia-myrtle-rust-host-jumps
-- titulo: Myrtle rust host jumps in eastern Australia: rainforest myrtles under a new pathogen
+### PASS hula-valley-peat-crane-feeding
+- titulo: Hula Valley peat soils: drained wetlands, crane feeding stations and soil subsidence
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/australia-myrtle-rust-host-jumps.html
+- url: https://d-fly.pages.dev/papers/hula-valley-peat-crane-feeding.html
 - erro: nenhum
 
-### PASS baltic-bladderwrack-rocky-shore-eutrophication
-- titulo: Bladderwrack belts on Baltic rocky shores: eutrophication, grazers and algal canopies
+### PASS ibera-wetlands-marsh-deer-reintroduction
+- titulo: Ibera wetlands marsh deer return: reintroduction, floating meadows and cattle landscapes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/baltic-bladderwrack-rocky-shore-eutrophication.html
+- url: https://d-fly.pages.dev/papers/ibera-wetlands-marsh-deer-reintroduction.html
 - erro: nenhum
 
-### PASS barro-colorado-liana-forest-dynamics
-- titulo: Lianas on Barro Colorado Island: increasing vines, tree growth and forest carbon
+### PASS irish-raised-bogs-sphagnum-turf
+- titulo: Irish raised bogs after turf cutting: Sphagnum recovery, pools and carbon balance
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/barro-colorado-liana-forest-dynamics.html
+- url: https://d-fly.pages.dev/papers/irish-raised-bogs-sphagnum-turf.html
+- erro: nenhum
+
+### PASS japan-satoyama-rice-terrace-ponds
+- titulo: Satoyama rice terrace ponds in Japan: medaka fish, dragonflies and farming mosaics
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/japan-satoyama-rice-terrace-ponds.html
+- erro: nenhum
+
+### PASS juan-fernandez-endemic-plants-goat-removal
+- titulo: Juan Fernandez endemic plants after goat removal: island forest recovery and erosion
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/juan-fernandez-endemic-plants-goat-removal.html
+- erro: nenhum
+
+### PASS kafue-flats-lechwe-floodplain-dams
+- titulo: Kafue Flats lechwe floodplains: dam releases, grazing lawns and termite mounds
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/kafue-flats-lechwe-floodplain-dams.html
+- erro: nenhum
+
+### PASS kaziranga-tall-grassland-flood-rhino
+- titulo: Kaziranga tall grasslands: Brahmaputra floods, rhino grazing and invasive climbers
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/kaziranga-tall-grassland-flood-rhino.html
+- erro: nenhum
+
+### PASS lena-delta-polygonal-tundra-thaw
+- titulo: Lena Delta polygonal tundra: ice wedges, thaw ponds and nesting geese
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/lena-delta-polygonal-tundra-thaw.html
+- erro: nenhum
+
+### PASS makgadikgadi-flamingo-pan-zebra-migration
+- titulo: Makgadikgadi salt pans: flamingo breeding, ephemeral algae and zebra migrations
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/makgadikgadi-flamingo-pan-zebra-migration.html
+- erro: nenhum
+
+### PASS mana-pools-winterthorn-elephant-pods
+- titulo: Mana Pools winterthorn woodlands: elephant pod feeding and Zambezi floodplain soils
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mana-pools-winterthorn-elephant-pods.html
+- erro: nenhum
+
+### PASS mauritius-ebony-forest-weed-restoration
+- titulo: Mauritian ebony forest restoration: invasive weeds, endemic birds and canopy gaps
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mauritius-ebony-forest-weed-restoration.html
+- erro: nenhum
+
+### PASS mississippi-birdfoot-crevasse-land-building
+- titulo: Birdfoot Delta crevasses: sediment splays building marsh in a sinking delta
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mississippi-birdfoot-crevasse-land-building.html
+- erro: nenhum
+
+### PASS mongolia-steppe-gazelle-dzud-mortality
+- titulo: Mongolian gazelle steppe migrations: dzud winters, fences and grassland connectivity
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mongolia-steppe-gazelle-dzud-mortality.html
 - erro: nenhum
