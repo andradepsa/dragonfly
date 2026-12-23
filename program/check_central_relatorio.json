@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 01:55:02 -03",
+  "gerado_em": "2026-12-23 02:01:37 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9823,
+    "catalogo_total": 9920,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6125
+    "restantes": 6197
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6125",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6197",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "zoanthid-palythoa-palytoxin-colonies-reef-flats",
-      "title": "Zoanthid colonies, palytoxin defence and reef flat competition",
+      "slug": "india-vulture-decline-carcass-disease-regulation",
+      "title": "Vulture decline, carcass persistence and disease regulation in India",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/zoanthid-palythoa-palytoxin-colonies-reef-flats.html",
+      "url": "https://d-fly.pages.dev/papers/india-vulture-decline-carcass-disease-regulation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "common-degu-diurnal-colonies-communal-burrows-and-seed-dispersal",
-      "title": "Common degu: diurnal colonies, communal burrows and seed dispersal",
+      "slug": "kilimanjaro-giant-groundsel-rosette-radiation",
+      "title": "Giant groundsels of Kilimanjaro: afroalpine rosettes, frost nights and radiation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/common-degu-diurnal-colonies-communal-burrows-and-seed-dispersal.html",
+      "url": "https://d-fly.pages.dev/papers/kilimanjaro-giant-groundsel-rosette-radiation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "alaska-salmon-carcass-riparian-nutrients",
-      "title": "Salmon carcasses and riparian forest nutrients in coastal Alaska watersheds",
+      "slug": "kwongan-sandplain-heath-fire-diversity",
+      "title": "Kwongan sandplain heath of Western Australia: fire, phosphorus poverty and plant diversity",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/alaska-salmon-carcass-riparian-nutrients.html",
+      "url": "https://d-fly.pages.dev/papers/kwongan-sandplain-heath-fire-diversity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "alpine-whitefish-ecotype-divergence-lakes",
-      "title": "Whitefish ecotypes in alpine lakes: gill rakers, depth and incipient speciation",
+      "slug": "lake-tanganyika-cichlid-sensory-drive-speciation",
+      "title": "Sensory drive and cichlid speciation in Lake Tanganyika: light, colour and mate choice",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/alpine-whitefish-ecotype-divergence-lakes.html",
+      "url": "https://d-fly.pages.dev/papers/lake-tanganyika-cichlid-sensory-drive-speciation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "apoyo-midas-cichlid-sympatric-divergence",
-      "title": "Sympatric divergence of Midas cichlids in Lake Apoyo crater lake, Nicaragua",
+      "slug": "lake-victoria-cichlid-eutrophication-colour-loss",
+      "title": "Eutrophication and colour-based isolation in Lake Victoria haplochromine cichlids",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/apoyo-midas-cichlid-sympatric-divergence.html",
+      "url": "https://d-fly.pages.dev/papers/lake-victoria-cichlid-eutrophication-colour-loss.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "appalachian-mountaintop-mining-reclamation",
-      "title": "Mountaintop mining reclamation in Appalachia: compacted soils and forest return",
+      "slug": "loess-plateau-terrace-revegetation-china",
+      "title": "Loess Plateau revegetation in China: terraces, check dams and sediment decline",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/appalachian-mountaintop-mining-reclamation.html",
+      "url": "https://d-fly.pages.dev/papers/loess-plateau-terrace-revegetation-china.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "arizona-sky-islands-jaguar-corridor",
-      "title": "Sky island corridors in Arizona: jaguars, ocelots and border fence fragmentation",
+      "slug": "maasai-mara-conservancy-lease-payments",
+      "title": "Conservancy lease payments around the Maasai Mara: lions, livestock and land subdivision",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/arizona-sky-islands-jaguar-corridor.html",
+      "url": "https://d-fly.pages.dev/papers/maasai-mara-conservancy-lease-payments.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "australian-alps-snow-gum-dieback-beetles",
-      "title": "Snow gum dieback in the Australian Alps: wood-boring beetles and drought stress",
+      "slug": "monarch-butterfly-oyamel-forest-mexico",
+      "title": "Monarch butterfly overwintering colonies and oyamel fir forest microclimate",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/australian-alps-snow-gum-dieback-beetles.html",
+      "url": "https://d-fly.pages.dev/papers/monarch-butterfly-oyamel-forest-mexico.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "ayeyarwady-dolphin-cooperative-fishery-myanmar",
-      "title": "Irrawaddy dolphins and cooperative cast-net fishing on the Ayeyarwady River",
+      "slug": "montado-cork-oak-decline-portugal",
+      "title": "Montado cork oak decline in Portugal: drought, root disease and grazing balance",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ayeyarwady-dolphin-cooperative-fishery-myanmar.html",
+      "url": "https://d-fly.pages.dev/papers/montado-cork-oak-decline-portugal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "azores-laurisilva-cloud-forest-invasives",
-      "title": "Azorean laurisilva cloud forest: endemic junipers and invasive ginger control",
+      "slug": "namib-fairy-circles-grass-pattern-formation",
+      "title": "Fairy circles of the Namib: patterned grass rings, termites and water competition",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/azores-laurisilva-cloud-forest-invasives.html",
+      "url": "https://d-fly.pages.dev/papers/namib-fairy-circles-grass-pattern-formation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "british-columbia-stickleback-benthic-limnetic-pairs",
-      "title": "Benthic and limnetic stickleback pairs: ecological speciation in young British Columbia lakes",
+      "slug": "namibia-communal-conservancy-wildlife-economy",
+      "title": "Communal conservancies in Namibia: wildlife quotas, tourism and desert elephants",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/british-columbia-stickleback-benthic-limnetic-pairs.html",
+      "url": "https://d-fly.pages.dev/papers/namibia-communal-conservancy-wildlife-economy.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "bwindi-gorilla-buffer-tea-plantations",
-      "title": "Tea buffer plantations around Bwindi: gorilla crop raiding and forest edge management",
+      "slug": "new-caledonia-maquis-ultramafic-shrubland",
+      "title": "Maquis shrubland on New Caledonian ultramafic soils: nickel, fire and endemism",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bwindi-gorilla-buffer-tea-plantations.html",
+      "url": "https://d-fly.pages.dev/papers/new-caledonia-maquis-ultramafic-shrubland.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "cairngorms-caledonian-pinewood-deer-management",
-      "title": "Caledonian pinewood recovery in the Cairngorms: red deer density and seedling escape",
+      "slug": "niger-farmer-managed-natural-regeneration",
+      "title": "Farmer-managed natural regeneration in Niger: parkland trees and millet yields",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cairngorms-caledonian-pinewood-deer-management.html",
+      "url": "https://d-fly.pages.dev/papers/niger-farmer-managed-natural-regeneration.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "caribbean-anolis-ecomorph-convergence",
-      "title": "Anolis ecomorph convergence across Caribbean islands: repeated evolution of perch specialists",
+      "slug": "prespa-lake-pelican-reedbed-management",
+      "title": "Prespa Lake pelican colonies: reedbed cutting, water levels and fish stocks",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/caribbean-anolis-ecomorph-convergence.html",
+      "url": "https://d-fly.pages.dev/papers/prespa-lake-pelican-reedbed-management.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "daphne-major-finch-beak-hybridisation",
-      "title": "Beak evolution and hybridisation among Darwin finches on Daphne Major",
+      "slug": "raja-ampat-shark-sanctuary-reef-fisheries",
+      "title": "Shark sanctuary and reef fisheries governance in Raja Ampat, Indonesia",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/daphne-major-finch-beak-hybridisation.html",
+      "url": "https://d-fly.pages.dev/papers/raja-ampat-shark-sanctuary-reef-fisheries.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "dhofar-fog-woodland-monsoon-arabia",
-      "title": "Fog woodlands of Dhofar: monsoon cloud, frankincense trees and Arabian leopards",
+      "slug": "rhagoletis-apple-maggot-host-shift",
+      "title": "Host shifting in Rhagoletis fruit flies: hawthorn, apple and sympatric divergence",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dhofar-fog-woodland-monsoon-arabia.html",
+      "url": "https://d-fly.pages.dev/papers/rhagoletis-apple-maggot-host-shift.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "donana-aquifer-strawberry-irrigation-wetlands",
-      "title": "Donana wetlands and strawberry irrigation: aquifer drawdown and marsh drying",
+      "slug": "rocky-mountain-pollination-network-phenology",
+      "title": "Pollination networks and flowering phenology in Rocky Mountain alpine meadows",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/donana-aquifer-strawberry-irrigation-wetlands.html",
+      "url": "https://d-fly.pages.dev/papers/rocky-mountain-pollination-network-phenology.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "dung-beetle-mammal-decline-seed-burial",
-      "title": "Dung beetles, mammal decline and secondary seed dispersal in tropical forests",
+      "slug": "ruwenzori-bog-giant-groundsel-valleys",
+      "title": "Ruwenzori bog valleys: giant groundsels, peat and equatorial glacier retreat",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dung-beetle-mammal-decline-seed-burial.html",
+      "url": "https://d-fly.pages.dev/papers/ruwenzori-bog-giant-groundsel-valleys.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "galapagos-scalesia-forest-blackberry-invasion",
-      "title": "Scalesia forest of the Galapagos highlands: invasive blackberry and finch habitat",
+      "slug": "sahara-gueltat-rock-pool-fish-refugia",
+      "title": "Gueltat rock pools in the Sahara: fish refugia in Tassili sandstone gorges",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/galapagos-scalesia-forest-blackberry-invasion.html",
+      "url": "https://d-fly.pages.dev/papers/sahara-gueltat-rock-pool-fish-refugia.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "gishwati-forest-corridor-chimpanzee-rwanda",
-      "title": "Gishwati forest restoration in Rwanda: chimpanzee corridors through tea landscapes",
+      "slug": "serengeti-wildebeest-grass-fire-nutrient-cycle",
+      "title": "Wildebeest grazing, grass growth and fire in the Serengeti nutrient cycle",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gishwati-forest-corridor-chimpanzee-rwanda.html",
+      "url": "https://d-fly.pages.dev/papers/serengeti-wildebeest-grass-fire-nutrient-cycle.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "gorongosa-floodplain-restoration-mozambique",
-      "title": "Gorongosa floodplain restoration: antelope recovery, lions and Lake Urema dynamics",
+      "slug": "solomon-islands-community-marine-closures",
+      "title": "Community marine closures in the Solomon Islands: periodic harvests and reef recovery",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gorongosa-floodplain-restoration-mozambique.html",
+      "url": "https://d-fly.pages.dev/papers/solomon-islands-community-marine-closures.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "guanacaste-dry-forest-restoration-fire",
-      "title": "Guanacaste dry forest restoration: fire exclusion, seed dispersal and pasture recovery",
+      "slug": "southern-ocean-krill-whale-iron-recycling",
+      "title": "Krill, whales and iron recycling in the Southern Ocean food web",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/guanacaste-dry-forest-restoration-fire.html",
+      "url": "https://d-fly.pages.dev/papers/southern-ocean-krill-whale-iron-recycling.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "heliconius-butterfly-mimicry-hybrid-speciation",
-      "title": "Heliconius butterflies and hybrid speciation: mimicry patterns, host plants and gene flow",
+      "slug": "stream-insect-subsidy-riparian-spiders",
+      "title": "Emerging stream insects subsidising riparian spiders and birds in forest headwaters",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/heliconius-butterfly-mimicry-hybrid-speciation.html",
+      "url": "https://d-fly.pages.dev/papers/stream-insect-subsidy-riparian-spiders.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "himalaya-rhododendron-treeline-advance",
-      "title": "Rhododendron treeline advance in the Himalaya under warming and grazing release",
+      "slug": "tibetan-plateau-pika-alpine-meadow-engineering",
+      "title": "Plateau pikas as ecosystem engineers in Tibetan alpine meadows",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/himalaya-rhododendron-treeline-advance.html",
+      "url": "https://d-fly.pages.dev/papers/tibetan-plateau-pika-alpine-meadow-engineering.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "howea-palm-soil-speciation-lord-howe",
-      "title": "Soil-driven speciation of Howea palms on Lord Howe Island: calcarenite and volcanic ground",
+      "slug": "timema-stick-insect-host-ecotypes",
+      "title": "Timema stick insects on different host plants: camouflage, gene flow and ecotype formation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/howea-palm-soil-speciation-lord-howe.html",
+      "url": "https://d-fly.pages.dev/papers/timema-stick-insect-host-ecotypes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
