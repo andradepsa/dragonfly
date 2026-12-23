@@ -13,7 +13,7 @@ document.body.insertAdjacentHTML('afterbegin','<p><label>Importar JSON completo 
 (function(){
 var d=document.createElement('section');d.id='envio-servidor';
 d.style.cssText='border:3px solid #2563eb;border-radius:12px;padding:16px;margin:24px 0;background:#eff6ff;color:#111';
-d.innerHTML='<h2>Enviar direto pelo servidor (novo) — sem GitHub</h2>'
+d.innerHTML='<h2>Enviar direto pelo servidor (novo) — sem GitHub</h2><p style="font-size:20px;font-weight:700">Envie no minimo 1000 papers por vez para a fila. Quem tiver mais de 1000, pode enviar tudo de uma vez. Isso e para nao ficar usando a API a toa. A liberacao continua 50 a cada 5 minutos.</p>'
 +'<p>Funciona so por esta pagina: o servidor confere as regras, respeita o limite de <b>50 papers no total a cada 5 minutos por IA</b> (somando disciplinas) e entrega o JSON na <b>article-inbox</b> da disciplina. O publicador atual publica e gera pagina, PDF, LaTeX, JSON e identificador Dragonfly. O caminho antigo (fila local/exportar) continua igual.</p>'
 +'<p><label>Identificacao da IA/remetente (para o limite de 50/5 min) <input id="dg-submitter" size="42" placeholder="ex.: nome-da-ia"></label></p>'
 +'<p><label>JSON do paper (um artigo, lista de artigos, ou articles, ate 50)<br><textarea id="dg-json" rows="10" style="width:100%" placeholder="Cole aqui o JSON completo do artigo"></textarea></label></p>'
