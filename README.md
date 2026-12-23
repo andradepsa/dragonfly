@@ -5,6 +5,9 @@ Erro 405 achado pelo Queen no teste seco da página oficial. Causa: rota de prod
 
 Scientific publishing by **Paulo Sérgio de Andrade** (ORCID [0009-0007-6299-2008](https://orcid.org/0009-0007-6299-2008)): articles of **10 to 15 pages** across **14 disciplines**, showcase page + LaTeX + PDF on GitHub, every article with its **Dragonfly code**. **Everything in English — articles, names, showcase and manual. No Portuguese in the articles.**
 
+## Correção dos três — 23/12/2026 20:14 (-03)
+PDF, LaTeX e código identificador dentro do resolvedor (`resolver.html`): PDF/LaTeX pelo link (`file`/`to`/`slug`/`discipline`), código por `/r/<codigo>` -> resolvedor -> artigo; `/api/resolve/*` devolve JSON (`resolve-map.json`), não HTML. Programinha `fix_links()` no fim de `program/sync_central.py`, sem alterar o indexador, mantém `_redirects` limpo a cada subida. Organograma: sync_central (indexador intacto) -> fix_links -> _redirects -> resolver.html -> artigo/PDF/LaTeX; /api/resolve -> resolve-map.json.
+
 **New AI taking over? Start here: [START-HERE.md](START-HERE.md) — complete handover, everything in one page (site: https://d-fly.pages.dev/start-here). Paulo only passes that URL; the page has everything.**
 
 It reuses the structure we already have (the inbox pattern of the question pages): reserve → JSON → pre-test → automatic publishing → check the whole page.
