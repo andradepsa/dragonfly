@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 02:34:30 -03",
+  "gerado_em": "2026-12-23 02:54:19 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9973,
+    "catalogo_total": 9996,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6175
+    "restantes": 6173
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6175",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6173",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "interoceptive-inference-feeling-body-seth",
-      "title": "Interoceptive Inference: How Feeling the Body Shapes Emotion and Selfhood",
+      "slug": "generalized-quantifiers-natural-language",
+      "title": "Generalized Quantifiers: Determiners as Relations between Sets",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/interoceptive-inference-feeling-body-seth.html",
+      "url": "https://d-fly.pages.dev/papers/generalized-quantifiers-natural-language.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "markov-blanket-realism-free-energy-ontology",
-      "title": "Markov Blankets and Realism: Are Boundaries of Selves Discovered or Drawn?",
+      "slug": "discourse-coherence-rhetorical-structure",
+      "title": "Discourse Coherence: Rhetorical Relations, Connectives, and the Glue of Text",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/markov-blanket-realism-free-energy-ontology.html",
+      "url": "https://d-fly.pages.dev/papers/discourse-coherence-rhetorical-structure.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "mary-knowledge-argument-phenomenal-learning",
-      "title": "Mary and the Knowledge Argument: What Phenomenal Learning Adds to Physical Facts",
+      "slug": "inquisitive-semantics-questions",
+      "title": "Inquisitive Semantics: Questions, Alternatives, and the Dynamics of Inquiry",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/mary-knowledge-argument-phenomenal-learning.html",
+      "url": "https://d-fly.pages.dev/papers/inquisitive-semantics-questions.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "masked-abilities-conditional-analysis-freedom",
-      "title": "Masked Abilities and the Conditional Analysis of Could Have Done Otherwise",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/masked-abilities-conditional-analysis-freedom.html",
+      "slug": "hoatzin-leaf-fermentation-wing-clawed-chicks-and-flooded-forest",
+      "title": "Hoatzin: leaf fermentation, wing-clawed chicks and flooded forest",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/hoatzin-leaf-fermentation-wing-clawed-chicks-and-flooded-forest.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "mind-uploading-pattern-identity-substrate",
-      "title": "Mind Uploading and Pattern Identity: Would a Copy of You Be You?",
+      "slug": "agricultural-equipment-repair-software-locks",
+      "title": "Tractor Software Locks: Farmers, Repair Rights and Manufacturer Control",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/mind-uploading-pattern-identity-substrate.html",
+      "url": "https://d-fly.pages.dev/papers/agricultural-equipment-repair-software-locks.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "no-report-paradigms-consciousness-measurement",
-      "title": "No-Report Paradigms: Measuring Consciousness Without Asking Subjects",
+      "slug": "biodiversity-credits-habitat-offsetting-limits",
+      "title": "Biodiversity Credits: Offsetting Habitat Destruction That Cannot Be Replaced",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/no-report-paradigms-consciousness-measurement.html",
+      "url": "https://d-fly.pages.dev/papers/biodiversity-credits-habitat-offsetting-limits.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "ontological-pluralism-modes-of-being-mcdaniel",
-      "title": "Ontological Pluralism: Are There Different Ways for Things to Exist?",
+      "slug": "carbon-offset-credits-forest-additionality-integrity",
+      "title": "Forest Carbon Offsets: Additionality, Permanence and the Integrity of Credits",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ontological-pluralism-modes-of-being-mcdaniel.html",
+      "url": "https://d-fly.pages.dev/papers/carbon-offset-credits-forest-additionality-integrity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "phenomenal-concepts-strategy-type-b-physicalism",
-      "title": "The Phenomenal Concepts Strategy and the Defence of Type-B Physicalism",
+      "slug": "cobalt-mining-electric-vehicle-supply-chains",
+      "title": "Cobalt for Electric Vehicles: Clean Cars and Dirty Supply Chains",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/phenomenal-concepts-strategy-type-b-physicalism.html",
+      "url": "https://d-fly.pages.dev/papers/cobalt-mining-electric-vehicle-supply-chains.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "phenomenal-overflow-sperling-partial-report",
-      "title": "Phenomenal Overflow: Sperling Arrays and the Richness of Visual Experience",
+      "slug": "consumer-dna-ancestry-relatives-privacy-consent",
+      "title": "Consumer DNA Ancestry Tests: Relatives Who Never Consented to Be Found",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/phenomenal-overflow-sperling-partial-report.html",
+      "url": "https://d-fly.pages.dev/papers/consumer-dna-ancestry-relatives-privacy-consent.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "polysemy-generative-lexicon-pustejovsky",
-      "title": "Polysemy and the Generative Lexicon: How Words Stretch without Breaking",
+      "slug": "contraceptive-implant-promotion-welfare-coercion",
+      "title": "Contraceptive Implant Promotion: Public Health Goals and Welfare Coercion",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/polysemy-generative-lexicon-pustejovsky.html",
+      "url": "https://d-fly.pages.dev/papers/contraceptive-implant-promotion-welfare-coercion.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "postdiction-flash-lag-temporal-order-illusion",
-      "title": "Postdiction and the Flash-Lag Effect: When Later Signals Rewrite Earlier Experience",
+      "slug": "cultivated-meat-labeling-farmer-livelihoods",
+      "title": "Cultivated Meat Labels: Consumer Information or Protection for Livestock Farmers",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/postdiction-flash-lag-temporal-order-illusion.html",
+      "url": "https://d-fly.pages.dev/papers/cultivated-meat-labeling-farmer-livelihoods.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "prince-cobbler-locke-body-swap-identity",
-      "title": "The Prince and the Cobbler: Body Swaps and What Makes a Person Continue",
+      "slug": "data-center-water-use-drought-communities",
+      "title": "Data Centers in Dry Places: Cooling Water Against Community Needs",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/prince-cobbler-locke-body-swap-identity.html",
+      "url": "https://d-fly.pages.dev/papers/data-center-water-use-drought-communities.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "problem-of-many-unger-clouds-persons",
-      "title": "The Problem of the Many: Clouds, Cats and Too Many Candidate Objects",
+      "slug": "delivery-rider-deactivation-algorithmic-appeal",
+      "title": "Delivery Rider Deactivation: Algorithmic Dismissal Without a Hearing",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/problem-of-many-unger-clouds-persons.html",
+      "url": "https://d-fly.pages.dev/papers/delivery-rider-deactivation-algorithmic-appeal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "prospective-retrospective-duration-paradox-waiting",
-      "title": "The Duration Paradox: Why Boring Hours Drag and Busy Years Fly",
+      "slug": "egg-donor-compensation-ovarian-risk-disclosure",
+      "title": "Egg Donor Compensation: Ovarian Risk, Recruitment and Informed Refusal",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/prospective-retrospective-duration-paradox-waiting.html",
+      "url": "https://d-fly.pages.dev/papers/egg-donor-compensation-ovarian-risk-disclosure.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "q-memory-shoemaker-psychological-continuity-circularity",
-      "title": "Quasi-Memory and Circularity in Psychological Theories of Personal Identity",
+      "slug": "electroconvulsive-therapy-memory-consent-capacity",
+      "title": "Electroconvulsive Therapy: Memory Loss, Capacity and Consent in Crisis",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/q-memory-shoemaker-psychological-continuity-circularity.html",
+      "url": "https://d-fly.pages.dev/papers/electroconvulsive-therapy-memory-consent-capacity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "reasons-responsiveness-guidance-control-fischer",
-      "title": "Reasons-Responsiveness and Guidance Control in Fischer and Ravizza",
+      "slug": "fast-fashion-living-wages-garment-workers",
+      "title": "Fast Fashion Prices: Living Wages for the Garment Workers Who Sew Them",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/reasons-responsiveness-guidance-control-fischer.html",
+      "url": "https://d-fly.pages.dev/papers/fast-fashion-living-wages-garment-workers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "recurrent-processing-lamme-visual-awareness",
-      "title": "Recurrent Processing Theory: Feedback Loops and the Making of Visual Awareness",
+      "slug": "floodplain-home-buyouts-managed-retreat-fairness",
+      "title": "Floodplain Buyouts: Managed Retreat Without Abandoning Poor Homeowners",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/recurrent-processing-lamme-visual-awareness.html",
+      "url": "https://d-fly.pages.dev/papers/floodplain-home-buyouts-managed-retreat-fairness.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "reference-magnetism-naturalness-eligibility-lewis",
-      "title": "Reference Magnetism: Natural Properties and the Eligibility of Meanings",
+      "slug": "greyhound-racing-injury-retirement-welfare",
+      "title": "Greyhound Racing: Injury Rates, Retirement and the End of a Sport",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/reference-magnetism-naturalness-eligibility-lewis.html",
+      "url": "https://d-fly.pages.dev/papers/greyhound-racing-injury-retirement-welfare.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "retentional-extensional-models-temporal-experience",
-      "title": "Retentional and Extensional Models of Temporal Experience Compared",
+      "slug": "heat-protection-standards-outdoor-workers",
+      "title": "Heat Protection for Outdoor Workers: Rest, Shade and the Right to Stop",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/retentional-extensional-models-temporal-experience.html",
+      "url": "https://d-fly.pages.dev/papers/heat-protection-standards-outdoor-workers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "rollback-argument-luck-libertarian-choice",
-      "title": "The Rollback Argument: Luck, Replay and Libertarian Choice",
+      "slug": "household-water-shutoffs-unpaid-bills-health",
+      "title": "Household Water Shutoffs: Unpaid Bills Against Public Health and Dignity",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/rollback-argument-luck-libertarian-choice.html",
+      "url": "https://d-fly.pages.dev/papers/household-water-shutoffs-unpaid-bills-health.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "semicompatibilism-moral-responsibility-alternatives",
-      "title": "Semicompatibilism: Moral Responsibility Without Alternative Possibilities",
+      "slug": "influencer-advertising-children-sponsorship-disclosure",
+      "title": "Influencer Advertising to Children: Sponsorship Hidden Inside Entertainment",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/semicompatibilism-moral-responsibility-alternatives.html",
+      "url": "https://d-fly.pages.dev/papers/influencer-advertising-children-sponsorship-disclosure.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "simulation-theory-mindreading-empathy-debate",
-      "title": "Simulation Theory and Mindreading: Do We Understand Others by Pretending?",
+      "slug": "intersex-infant-surgery-deferral-bodily-integrity",
+      "title": "Intersex Infant Surgery: Deferral, Bodily Integrity and Parental Authority",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/simulation-theory-mindreading-empathy-debate.html",
+      "url": "https://d-fly.pages.dev/papers/intersex-infant-surgery-deferral-bodily-integrity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "subjective-time-acceleration-ageing-memory-density",
-      "title": "Why Time Seems to Accelerate with Age: Memory, Novelty and Proportion",
+      "slug": "ketamine-clinics-depression-commercial-oversight",
+      "title": "Commercial Ketamine Clinics: Selling Relief for Depression Without Oversight",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/subjective-time-acceleration-ageing-memory-density.html",
+      "url": "https://d-fly.pages.dev/papers/ketamine-clinics-depression-commercial-oversight.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "thin-red-line-branching-time-future",
-      "title": "The Thin Red Line: Branching Time and the Reality of One Future",
+      "slug": "legacy-admissions-inherited-privilege-universities",
+      "title": "Legacy Admissions: Inherited Privilege at Selective Universities",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/thin-red-line-branching-time-future.html",
+      "url": "https://d-fly.pages.dev/papers/legacy-admissions-inherited-privilege-universities.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "yablo-proportionality-mental-causation-determinables",
-      "title": "Proportionality and Mental Causation: Yablo on Determinables That Do Work",
+      "slug": "library-overdue-fines-equitable-access",
+      "title": "Library Overdue Fines: Small Penalties That Exclude the Poorest Readers",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/yablo-proportionality-mental-causation-determinables.html",
+      "url": "https://d-fly.pages.dev/papers/library-overdue-fines-equitable-access.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

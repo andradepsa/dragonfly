@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 02:34:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 02:54:19 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9973
+- catalogo_total: 9996
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 02:34:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6175
+- restantes: 6173
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6175
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6173
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS interoceptive-inference-feeling-body-seth
-- titulo: Interoceptive Inference: How Feeling the Body Shapes Emotion and Selfhood
+### PASS generalized-quantifiers-natural-language
+- titulo: Generalized Quantifiers: Determiners as Relations between Sets
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/interoceptive-inference-feeling-body-seth.html
+- url: https://d-fly.pages.dev/papers/generalized-quantifiers-natural-language.html
 - erro: nenhum
 
-### PASS markov-blanket-realism-free-energy-ontology
-- titulo: Markov Blankets and Realism: Are Boundaries of Selves Discovered or Drawn?
+### PASS discourse-coherence-rhetorical-structure
+- titulo: Discourse Coherence: Rhetorical Relations, Connectives, and the Glue of Text
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/markov-blanket-realism-free-energy-ontology.html
+- url: https://d-fly.pages.dev/papers/discourse-coherence-rhetorical-structure.html
 - erro: nenhum
 
-### PASS mary-knowledge-argument-phenomenal-learning
-- titulo: Mary and the Knowledge Argument: What Phenomenal Learning Adds to Physical Facts
+### PASS inquisitive-semantics-questions
+- titulo: Inquisitive Semantics: Questions, Alternatives, and the Dynamics of Inquiry
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/mary-knowledge-argument-phenomenal-learning.html
+- url: https://d-fly.pages.dev/papers/inquisitive-semantics-questions.html
 - erro: nenhum
 
-### PASS masked-abilities-conditional-analysis-freedom
-- titulo: Masked Abilities and the Conditional Analysis of Could Have Done Otherwise
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/masked-abilities-conditional-analysis-freedom.html
+### PASS hoatzin-leaf-fermentation-wing-clawed-chicks-and-flooded-forest
+- titulo: Hoatzin: leaf fermentation, wing-clawed chicks and flooded forest
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/hoatzin-leaf-fermentation-wing-clawed-chicks-and-flooded-forest.html
 - erro: nenhum
 
-### PASS mind-uploading-pattern-identity-substrate
-- titulo: Mind Uploading and Pattern Identity: Would a Copy of You Be You?
+### PASS agricultural-equipment-repair-software-locks
+- titulo: Tractor Software Locks: Farmers, Repair Rights and Manufacturer Control
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/mind-uploading-pattern-identity-substrate.html
+- url: https://d-fly.pages.dev/papers/agricultural-equipment-repair-software-locks.html
 - erro: nenhum
 
-### PASS no-report-paradigms-consciousness-measurement
-- titulo: No-Report Paradigms: Measuring Consciousness Without Asking Subjects
+### PASS biodiversity-credits-habitat-offsetting-limits
+- titulo: Biodiversity Credits: Offsetting Habitat Destruction That Cannot Be Replaced
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/no-report-paradigms-consciousness-measurement.html
+- url: https://d-fly.pages.dev/papers/biodiversity-credits-habitat-offsetting-limits.html
 - erro: nenhum
 
-### PASS ontological-pluralism-modes-of-being-mcdaniel
-- titulo: Ontological Pluralism: Are There Different Ways for Things to Exist?
+### PASS carbon-offset-credits-forest-additionality-integrity
+- titulo: Forest Carbon Offsets: Additionality, Permanence and the Integrity of Credits
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/ontological-pluralism-modes-of-being-mcdaniel.html
+- url: https://d-fly.pages.dev/papers/carbon-offset-credits-forest-additionality-integrity.html
 - erro: nenhum
 
-### PASS phenomenal-concepts-strategy-type-b-physicalism
-- titulo: The Phenomenal Concepts Strategy and the Defence of Type-B Physicalism
+### PASS cobalt-mining-electric-vehicle-supply-chains
+- titulo: Cobalt for Electric Vehicles: Clean Cars and Dirty Supply Chains
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/phenomenal-concepts-strategy-type-b-physicalism.html
+- url: https://d-fly.pages.dev/papers/cobalt-mining-electric-vehicle-supply-chains.html
 - erro: nenhum
 
-### PASS phenomenal-overflow-sperling-partial-report
-- titulo: Phenomenal Overflow: Sperling Arrays and the Richness of Visual Experience
+### PASS consumer-dna-ancestry-relatives-privacy-consent
+- titulo: Consumer DNA Ancestry Tests: Relatives Who Never Consented to Be Found
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/phenomenal-overflow-sperling-partial-report.html
+- url: https://d-fly.pages.dev/papers/consumer-dna-ancestry-relatives-privacy-consent.html
 - erro: nenhum
 
-### PASS polysemy-generative-lexicon-pustejovsky
-- titulo: Polysemy and the Generative Lexicon: How Words Stretch without Breaking
+### PASS contraceptive-implant-promotion-welfare-coercion
+- titulo: Contraceptive Implant Promotion: Public Health Goals and Welfare Coercion
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/polysemy-generative-lexicon-pustejovsky.html
+- url: https://d-fly.pages.dev/papers/contraceptive-implant-promotion-welfare-coercion.html
 - erro: nenhum
 
-### PASS postdiction-flash-lag-temporal-order-illusion
-- titulo: Postdiction and the Flash-Lag Effect: When Later Signals Rewrite Earlier Experience
+### PASS cultivated-meat-labeling-farmer-livelihoods
+- titulo: Cultivated Meat Labels: Consumer Information or Protection for Livestock Farmers
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/postdiction-flash-lag-temporal-order-illusion.html
+- url: https://d-fly.pages.dev/papers/cultivated-meat-labeling-farmer-livelihoods.html
 - erro: nenhum
 
-### PASS prince-cobbler-locke-body-swap-identity
-- titulo: The Prince and the Cobbler: Body Swaps and What Makes a Person Continue
+### PASS data-center-water-use-drought-communities
+- titulo: Data Centers in Dry Places: Cooling Water Against Community Needs
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/prince-cobbler-locke-body-swap-identity.html
+- url: https://d-fly.pages.dev/papers/data-center-water-use-drought-communities.html
 - erro: nenhum
 
-### PASS problem-of-many-unger-clouds-persons
-- titulo: The Problem of the Many: Clouds, Cats and Too Many Candidate Objects
+### PASS delivery-rider-deactivation-algorithmic-appeal
+- titulo: Delivery Rider Deactivation: Algorithmic Dismissal Without a Hearing
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/problem-of-many-unger-clouds-persons.html
+- url: https://d-fly.pages.dev/papers/delivery-rider-deactivation-algorithmic-appeal.html
 - erro: nenhum
 
-### PASS prospective-retrospective-duration-paradox-waiting
-- titulo: The Duration Paradox: Why Boring Hours Drag and Busy Years Fly
+### PASS egg-donor-compensation-ovarian-risk-disclosure
+- titulo: Egg Donor Compensation: Ovarian Risk, Recruitment and Informed Refusal
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/prospective-retrospective-duration-paradox-waiting.html
+- url: https://d-fly.pages.dev/papers/egg-donor-compensation-ovarian-risk-disclosure.html
 - erro: nenhum
 
-### PASS q-memory-shoemaker-psychological-continuity-circularity
-- titulo: Quasi-Memory and Circularity in Psychological Theories of Personal Identity
+### PASS electroconvulsive-therapy-memory-consent-capacity
+- titulo: Electroconvulsive Therapy: Memory Loss, Capacity and Consent in Crisis
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/q-memory-shoemaker-psychological-continuity-circularity.html
+- url: https://d-fly.pages.dev/papers/electroconvulsive-therapy-memory-consent-capacity.html
 - erro: nenhum
 
-### PASS reasons-responsiveness-guidance-control-fischer
-- titulo: Reasons-Responsiveness and Guidance Control in Fischer and Ravizza
+### PASS fast-fashion-living-wages-garment-workers
+- titulo: Fast Fashion Prices: Living Wages for the Garment Workers Who Sew Them
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/reasons-responsiveness-guidance-control-fischer.html
+- url: https://d-fly.pages.dev/papers/fast-fashion-living-wages-garment-workers.html
 - erro: nenhum
 
-### PASS recurrent-processing-lamme-visual-awareness
-- titulo: Recurrent Processing Theory: Feedback Loops and the Making of Visual Awareness
+### PASS floodplain-home-buyouts-managed-retreat-fairness
+- titulo: Floodplain Buyouts: Managed Retreat Without Abandoning Poor Homeowners
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/recurrent-processing-lamme-visual-awareness.html
+- url: https://d-fly.pages.dev/papers/floodplain-home-buyouts-managed-retreat-fairness.html
 - erro: nenhum
 
-### PASS reference-magnetism-naturalness-eligibility-lewis
-- titulo: Reference Magnetism: Natural Properties and the Eligibility of Meanings
+### PASS greyhound-racing-injury-retirement-welfare
+- titulo: Greyhound Racing: Injury Rates, Retirement and the End of a Sport
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/reference-magnetism-naturalness-eligibility-lewis.html
+- url: https://d-fly.pages.dev/papers/greyhound-racing-injury-retirement-welfare.html
 - erro: nenhum
 
-### PASS retentional-extensional-models-temporal-experience
-- titulo: Retentional and Extensional Models of Temporal Experience Compared
+### PASS heat-protection-standards-outdoor-workers
+- titulo: Heat Protection for Outdoor Workers: Rest, Shade and the Right to Stop
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/retentional-extensional-models-temporal-experience.html
+- url: https://d-fly.pages.dev/papers/heat-protection-standards-outdoor-workers.html
 - erro: nenhum
 
-### PASS rollback-argument-luck-libertarian-choice
-- titulo: The Rollback Argument: Luck, Replay and Libertarian Choice
+### PASS household-water-shutoffs-unpaid-bills-health
+- titulo: Household Water Shutoffs: Unpaid Bills Against Public Health and Dignity
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/rollback-argument-luck-libertarian-choice.html
+- url: https://d-fly.pages.dev/papers/household-water-shutoffs-unpaid-bills-health.html
 - erro: nenhum
 
-### PASS semicompatibilism-moral-responsibility-alternatives
-- titulo: Semicompatibilism: Moral Responsibility Without Alternative Possibilities
+### PASS influencer-advertising-children-sponsorship-disclosure
+- titulo: Influencer Advertising to Children: Sponsorship Hidden Inside Entertainment
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/semicompatibilism-moral-responsibility-alternatives.html
+- url: https://d-fly.pages.dev/papers/influencer-advertising-children-sponsorship-disclosure.html
 - erro: nenhum
 
-### PASS simulation-theory-mindreading-empathy-debate
-- titulo: Simulation Theory and Mindreading: Do We Understand Others by Pretending?
+### PASS intersex-infant-surgery-deferral-bodily-integrity
+- titulo: Intersex Infant Surgery: Deferral, Bodily Integrity and Parental Authority
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/simulation-theory-mindreading-empathy-debate.html
+- url: https://d-fly.pages.dev/papers/intersex-infant-surgery-deferral-bodily-integrity.html
 - erro: nenhum
 
-### PASS subjective-time-acceleration-ageing-memory-density
-- titulo: Why Time Seems to Accelerate with Age: Memory, Novelty and Proportion
+### PASS ketamine-clinics-depression-commercial-oversight
+- titulo: Commercial Ketamine Clinics: Selling Relief for Depression Without Oversight
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/subjective-time-acceleration-ageing-memory-density.html
+- url: https://d-fly.pages.dev/papers/ketamine-clinics-depression-commercial-oversight.html
 - erro: nenhum
 
-### PASS thin-red-line-branching-time-future
-- titulo: The Thin Red Line: Branching Time and the Reality of One Future
+### PASS legacy-admissions-inherited-privilege-universities
+- titulo: Legacy Admissions: Inherited Privilege at Selective Universities
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/thin-red-line-branching-time-future.html
+- url: https://d-fly.pages.dev/papers/legacy-admissions-inherited-privilege-universities.html
 - erro: nenhum
 
-### PASS yablo-proportionality-mental-causation-determinables
-- titulo: Proportionality and Mental Causation: Yablo on Determinables That Do Work
+### PASS library-overdue-fines-equitable-access
+- titulo: Library Overdue Fines: Small Penalties That Exclude the Poorest Readers
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/yablo-proportionality-mental-causation-determinables.html
+- url: https://d-fly.pages.dev/papers/library-overdue-fines-equitable-access.html
 - erro: nenhum
