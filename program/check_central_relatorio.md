@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:36:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:41:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 8927
+- catalogo_total: 9273
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:36:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 5429
+- restantes: 5750
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5429
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5750
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS causal-discovery-faithfulness-assumption
-- titulo: Causal Discovery Algorithms and the Faithfulness Assumption in Observational Data
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/causal-discovery-faithfulness-assumption.html
+### PASS acetabularia-acetabulum-giant-cell-nucleus-morphogenesis
+- titulo: Acetabularia acetabulum, a giant single cell that builds a cap
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/acetabularia-acetabulum-giant-cell-nucleus-morphogenesis.html
 - erro: nenhum
 
-### PASS negative-polarity-items-downward-entailment
-- titulo: Negative Polarity Items and the Licensing of Any under Downward Entailment
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/negative-polarity-items-downward-entailment.html
+### PASS ascophyllum-nodosum-egg-wrack-harvest-longevity
+- titulo: Ascophyllum nodosum, egg wrack longevity and seaweed harvest
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ascophyllum-nodosum-egg-wrack-harvest-longevity.html
 - erro: nenhum
 
-### PASS surrogate-endpoints-clinical-evidence
-- titulo: Surrogate Endpoints in Clinical Evidence: Faster Trials, Weaker Warrant?
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/surrogate-endpoints-clinical-evidence.html
+### PASS azotobacter-vinelandii-cysts-alginate-oxygen-protection
+- titulo: Azotobacter vinelandii, cysts, alginate and oxygen protection
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/azotobacter-vinelandii-cysts-alginate-oxygen-protection.html
 - erro: nenhum
 
-### PASS alpha-fold-ai-scientific-discovery
-- titulo: AlphaFold and AI-Driven Discovery: Prediction, Understanding, and Protein Structure
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/alpha-fold-ai-scientific-discovery.html
+### PASS bacillus-thuringiensis-cry-toxins-insect-biocontrol
+- titulo: Bacillus thuringiensis, crystal toxins and insect biocontrol
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bacillus-thuringiensis-cry-toxins-insect-biocontrol.html
 - erro: nenhum
 
-### PASS machine-learning-black-box-explainability-science
-- titulo: Black-Box Models and Explainability: Understanding without Transparency in Machine Learning
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/machine-learning-black-box-explainability-science.html
+### PASS bdellovibrio-bacteriovorus-predatory-bacteria-prey-invasion
+- titulo: Bdellovibrio bacteriovorus, a predatory bacterium that invades prey
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bdellovibrio-bacteriovorus-predatory-bacteria-prey-invasion.html
 - erro: nenhum
 
-### PASS model-selection-aic-bic-evidence
-- titulo: Model Selection between AIC and BIC: Prediction, Truth, and Parsimony
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/model-selection-aic-bic-evidence.html
+### PASS biological-soil-crusts-dryland-surface-stability-carbon
+- titulo: Biological soil crusts, dryland stability, carbon and nitrogen inputs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/biological-soil-crusts-dryland-surface-stability-carbon.html
 - erro: nenhum
 
-### PASS severe-testing-error-statistics-mayo
-- titulo: Severe Testing and Error Statistics: Learning from Probing beyond Significance
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/severe-testing-error-statistics-mayo.html
+### PASS caulerpa-taxifolia-invasive-siphonous-algae-mediterranean
+- titulo: Caulerpa taxifolia, an invasive siphonous alga in the Mediterranean
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/caulerpa-taxifolia-invasive-siphonous-algae-mediterranean.html
 - erro: nenhum
 
-### PASS covering-law-explanation-hempel
-- titulo: The Covering-Law Model of Explanation and Its Causal Critics
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/covering-law-explanation-hempel.html
+### PASS caulobacter-crescentus-stalked-cell-cycle-dimorphism
+- titulo: Caulobacter crescentus, stalked cells and asymmetric division
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/caulobacter-crescentus-stalked-cell-cycle-dimorphism.html
 - erro: nenhum
 
-### PASS adversarial-collaboration-consciousness-theories-testing
-- titulo: Adversarial Collaboration in Consciousness Science: Testing Rival Theories Fairly
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/adversarial-collaboration-consciousness-theories-testing.html
+### PASS chara-vulgaris-stonewort-calcified-meadows-ponds
+- titulo: Chara vulgaris, stonewort meadows and calcified pond stems
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/chara-vulgaris-stonewort-calcified-meadows-ponds.html
 - erro: nenhum
 
-### PASS basic-desert-hard-incompatibilism-pereboom
-- titulo: Basic Desert and Hard Incompatibilism: Life Without Ultimate Blameworthiness
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/basic-desert-hard-incompatibilism-pereboom.html
+### PASS cryphonectria-parasitica-chestnut-blight-hypovirus-control
+- titulo: Cryphonectria parasitica, chestnut blight and virus-based control
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cryphonectria-parasitica-chestnut-blight-hypovirus-control.html
 - erro: nenhum
 
-### PASS chronostasis-stopped-clock-duration-illusion
-- titulo: Chronostasis: Why the First Second of a Clock Seems to Last Too Long
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/chronostasis-stopped-clock-duration-illusion.html
+### PASS didymosphenia-geminata-rock-snot-stalk-mats-rivers
+- titulo: Didymosphenia geminata, rock snot stalks and river mat outbreaks
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/didymosphenia-geminata-rock-snot-stalk-mats-rivers.html
 - erro: nenhum
 
-### PASS cognitive-bloat-mark-of-cognitive-extended
-- titulo: Cognitive Bloat and the Mark of the Cognitive in Extended Mind Debates
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/cognitive-bloat-mark-of-cognitive-extended.html
+### PASS euglena-gracilis-eyespot-paramylon-mixotrophy
+- titulo: Euglena gracilis, eyespot navigation and paramylon storage
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/euglena-gracilis-eyespot-paramylon-mixotrophy.html
 - erro: nenhum
 
-### PASS composition-as-identity-baxter-parts-whole
-- titulo: Composition as Identity: Are Wholes Literally Identical to Their Parts?
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/composition-as-identity-baxter-parts-whole.html
+### PASS frankia-alni-actinorhizal-nodules-alder-roots
+- titulo: Frankia alni, actinorhizal nodules and nitrogen for alder trees
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/frankia-alni-actinorhizal-nodules-alder-roots.html
 - erro: nenhum
 
-### PASS conjoined-twins-shared-sensation-subject-counting
-- titulo: Conjoined Twins and Shared Sensation: Counting Subjects of Experience
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/conjoined-twins-shared-sensation-subject-counting.html
+### PASS fucus-vesiculosus-bladder-wrack-shore-zonation
+- titulo: Fucus vesiculosus, bladder wrack zonation on rocky shores
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/fucus-vesiculosus-bladder-wrack-shore-zonation.html
 - erro: nenhum
 
-### PASS consequence-argument-van-inwagen-beta-principle
-- titulo: The Consequence Argument and the Beta Principle: Transferring Non-Responsibility
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/consequence-argument-van-inwagen-beta-principle.html
+### PASS geobacter-sulfurreducens-electric-biofilms-iron-reduction
+- titulo: Geobacter sulfurreducens, electric biofilms and iron reduction
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/geobacter-sulfurreducens-electric-biofilms-iron-reduction.html
 - erro: nenhum
 
-### PASS cosmopsychism-priority-monism-conscious-whole
-- titulo: Cosmopsychism: Could the Universe as a Whole Be the Primary Subject?
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/cosmopsychism-priority-monism-conscious-whole.html
+### PASS gluconacetobacter-diazotrophicus-sugarcane-endophyte-nitrogen
+- titulo: Gluconacetobacter diazotrophicus, a sugarcane endophyte fixing nitrogen
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/gluconacetobacter-diazotrophicus-sugarcane-endophyte-nitrogen.html
 - erro: nenhum
 
-### PASS dimensioned-realization-gillett-mechanisms
-- titulo: Dimensioned Realization: How Mental Properties Sit in Organised Mechanisms
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/dimensioned-realization-gillett-mechanisms.html
+### PASS myxococcus-xanthus-social-predation-fruiting-bodies
+- titulo: Myxococcus xanthus, social predation and fruiting body formation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/myxococcus-xanthus-social-predation-fruiting-bodies.html
 - erro: nenhum
 
-### PASS disjunction-problem-frog-representation-fodor
-- titulo: The Disjunction Problem: Frogs, Flies and the Fixing of Mental Content
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/disjunction-problem-frog-representation-fodor.html
+### PASS phytophthora-ramorum-sudden-oak-death-spread
+- titulo: Phytophthora ramorum, sudden oak death and nursery plant spread
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/phytophthora-ramorum-sudden-oak-death-spread.html
 - erro: nenhum
 
-### PASS episodic-self-strawson-anti-narrative
-- titulo: The Episodic Self: Against the Narrative Requirement for a Life
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/episodic-self-strawson-anti-narrative.html
+### PASS pseudomonas-fluorescens-root-siderophores-disease-suppression
+- titulo: Pseudomonas fluorescens, root siderophores and disease suppression
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/pseudomonas-fluorescens-root-siderophores-disease-suppression.html
 - erro: nenhum
 
-### PASS explanatory-gap-levine-physical-explanation
-- titulo: The Explanatory Gap: Why Physical Explanation Seems to Leave Experience Out
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/explanatory-gap-levine-physical-explanation.html
+### PASS aldrovanda-vesiculosa-snap-trap-aquatic-carnivory
+- titulo: Aldrovanda vesiculosa, snap traps and rootless aquatic carnivory
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/aldrovanda-vesiculosa-snap-trap-aquatic-carnivory.html
 - erro: nenhum
 
-### PASS flicker-of-freedom-frankfurt-cases-kane
-- titulo: Flickers of Freedom: Residual Alternatives in Frankfurt-Style Cases
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/flicker-of-freedom-frankfurt-cases-kane.html
+### PASS aspergillus-fumigatus-compost-thermophile-spore-allergy
+- titulo: Aspergillus fumigatus, compost heat, airborne spores and allergy
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/aspergillus-fumigatus-compost-thermophile-spore-allergy.html
 - erro: nenhum
 
-### PASS future-self-continuity-temporal-discounting-prudence
-- titulo: Future Self-Continuity and Temporal Discounting: Why Tomorrow Feels Like a Stranger
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/future-self-continuity-temporal-discounting-prudence.html
+### PASS erodium-cicutarium-hygroscopic-awn-seed-burial
+- titulo: Erodium cicutarium, hygroscopic awns that drill seeds into soil
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/erodium-cicutarium-hygroscopic-awn-seed-burial.html
 - erro: nenhum
 
-### PASS growing-block-epistemic-objection-present-knowledge
-- titulo: The Growing Block and the Epistemic Objection: How Do We Know It Is Now?
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/growing-block-epistemic-objection-present-knowledge.html
+### PASS genlisea-repens-corkscrew-traps-soil-protozoa
+- titulo: Genlisea repens, corkscrew traps that harvest soil protozoa
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/genlisea-repens-corkscrew-traps-soil-protozoa.html
 - erro: nenhum
 
-### PASS institutional-facts-status-functions-searle
-- titulo: Institutional Facts and Status Functions: How Money and Marriage Exist
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/institutional-facts-status-functions-searle.html
+### PASS hydnophytum-formicarum-ant-chambers-caudex
+- titulo: Hydnophytum formicarum, ant chambers inside a swollen caudex
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/hydnophytum-formicarum-ant-chambers-caudex.html
 - erro: nenhum
 
-### PASS intentional-binding-agency-time-compression
-- titulo: Intentional Binding: How Agency Compresses the Felt Time of Action
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/intentional-binding-agency-time-compression.html
+### PASS impatiens-capensis-explosive-pod-seed-scatter
+- titulo: Impatiens capensis, explosive pods and ballistic seed scatter
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/impatiens-capensis-explosive-pod-seed-scatter.html
 - erro: nenhum
