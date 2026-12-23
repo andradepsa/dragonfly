@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 21:02:50 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 21:04:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 21:02:50 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4325
+- restantes: 4300
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4325
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4300
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS greater-kudu-browsing-spiral-horns-and-rainfall
-- titulo: Greater kudu browsing, spiral horns and rainfall-driven survival in thornveld
+### PASS gray-fox-tree-climbing-omnivory-woodland-edges
+- titulo: Gray fox tree climbing, omnivory and woodland edge survival in the Americas
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/greater-kudu-browsing-spiral-horns-and-rainfall.html
+- url: https://d-fly.pages.dev/papers/gray-fox-tree-climbing-omnivory-woodland-edges.html
 - erro: nenhum
 
-### PASS grey-headed-flying-fox-camps-pollination-and-heat
-- titulo: Grey-headed flying fox camps, long-distance pollination and heatwave mortality
+### PASS snowy-owl-arctic-lemmings-white-plumage-and-irruptive-winters
+- titulo: Snowy owl Arctic breeding, lemming cycles, white plumage and irruptive winters
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/grey-headed-flying-fox-camps-pollination-and-heat.html
+- url: https://d-fly.pages.dev/papers/snowy-owl-arctic-lemmings-white-plumage-and-irruptive-winters.html
 - erro: nenhum
 
-### PASS grey-seal-colonies-pupping-and-fisheries-interactions
-- titulo: Grey seal breeding colonies, white-coated pups and fisheries interactions in the North Atlantic
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/grey-seal-colonies-pupping-and-fisheries-interactions.html
+### PASS airport-bird-control-logs-and-the-flock-words-that-clear-a-runway
+- titulo: Airport bird control logs and the flock words that clear a runway
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/airport-bird-control-logs-and-the-flock-words-that-clear-a-runway.html
 - erro: nenhum
 
-### PASS hazel-dormouse-hedgerows-torpor-and-nut-feeding
-- titulo: Hazel dormouse hedgerow travel, summer torpor and hazelnut feeding
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hazel-dormouse-hedgerows-torpor-and-nut-feeding.html
+### PASS aquarium-shop-water-test-slips-and-the-colour-words-that-grade-invisible-chemistry
+- titulo: Aquarium shop water test slips and the colour words that grade invisible chemistry
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/aquarium-shop-water-test-slips-and-the-colour-words-that-grade-invisible-chemistry.html
 - erro: nenhum
 
-### PASS honey-badger-digging-venom-and-opportunistic-diet
-- titulo: Honey badger digging, venom tolerance and opportunistic diet in dry woodlands
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/honey-badger-digging-venom-and-opportunistic-diet.html
+### PASS archery-range-scorecards-and-the-end-by-end-language-of-arrows-and-golds
+- titulo: Archery range scorecards and the end by end language of arrows and golds
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/archery-range-scorecards-and-the-end-by-end-language-of-arrows-and-golds.html
 - erro: nenhum
 
-### PASS honey-possum-nectar-pollination-and-fire-recovery
-- titulo: Honey possum nectar feeding, Banksia pollination and fire recovery in heathlands
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/honey-possum-nectar-pollination-and-fire-recovery.html
+### PASS beekeeping-inspection-cards-and-the-calm-shorthand-for-frames-queens-and-smoke
+- titulo: Beekeeping inspection cards and the calm shorthand for frames, queens and smoke
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/beekeeping-inspection-cards-and-the-calm-shorthand-for-frames-queens-and-smoke.html
 - erro: nenhum
 
-### PASS impala-allogrooming-herds-and-edge-habitats
-- titulo: Impala allogrooming, mixed herds and edge habitats between grassland and woodland
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/impala-allogrooming-herds-and-edge-habitats.html
+### PASS bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand
+- titulo: Bird ringing notebooks and the feather codes that age a bird in the hand
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand.html
 - erro: nenhum
 
-### PASS indian-rhinoceros-floodplain-grasslands-and-poaching
-- titulo: Indian rhinoceros floodplain grasslands, wallowing and anti-poaching recovery in Assam
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/indian-rhinoceros-floodplain-grasslands-and-poaching.html
+### PASS bowling-league-handicap-sheets-and-the-averages-recalculated-every-week
+- titulo: Bowling league handicap sheets and the averages recalculated every week
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/bowling-league-handicap-sheets-and-the-averages-recalculated-every-week.html
 - erro: nenhum
 
-### PASS japanese-macaque-snow-bathing-and-cultural-learning
-- titulo: Japanese macaque snow bathing, potato washing and cultural learning on Koshima
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/japanese-macaque-snow-bathing-and-cultural-learning.html
+### PASS bridge-club-convention-cards-and-the-bidding-meanings-partners-disclose-to-opponents
+- titulo: Bridge club convention cards and the bidding meanings partners disclose to opponents
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/bridge-club-convention-cards-and-the-bidding-meanings-partners-disclose-to-opponents.html
 - erro: nenhum
 
-### PASS lar-gibbon-duets-pair-bonds-and-canopy-fruit
-- titulo: Lar gibbon duets, pair bonds and canopy fruit tracking in Thai rainforests
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lar-gibbon-duets-pair-bonds-and-canopy-fruit.html
+### PASS cable-car-operator-announcements-and-the-wind-limits-that-pause-a-cabin
+- titulo: Cable car operator announcements and the wind limits that pause a cabin
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/cable-car-operator-announcements-and-the-wind-limits-that-pause-a-cabin.html
 - erro: nenhum
 
-### PASS leadbeater-possum-hollow-trees-and-mountain-ash
-- titulo: Leadbeater possum colonies, hollow trees and mountain ash forest decline
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/leadbeater-possum-hollow-trees-and-mountain-ash.html
+### PASS canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates
+- titulo: Canal lock keeper instructions and the rope words that move boats through gates
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates.html
 - erro: nenhum
 
-### PASS matschie-tree-kangaroo-canopy-leaves-and-hunting-pressure
-- titulo: Matschie tree kangaroo canopy leaf eating and hunting pressure in New Guinea
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/matschie-tree-kangaroo-canopy-leaves-and-hunting-pressure.html
+### PASS cemetery-grave-tending-notes-and-the-seasonal-tasks-families-leave-for-caretakers
+- titulo: Cemetery grave tending notes and the seasonal tasks families leave for caretakers
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/cemetery-grave-tending-notes-and-the-seasonal-tasks-families-leave-for-caretakers.html
 - erro: nenhum
 
-### PASS pine-marten-woodland-climbing-and-squirrel-prey
-- titulo: Pine marten woodland climbing, den trees and red squirrel interactions
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pine-marten-woodland-climbing-and-squirrel-prey.html
+### PASS charity-auction-lot-cards-and-the-provenance-phrases-that-raise-a-paddle
+- titulo: Charity auction lot cards and the provenance phrases that raise a paddle
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/charity-auction-lot-cards-and-the-provenance-phrases-that-raise-a-paddle.html
 - erro: nenhum
 
-### PASS plains-zebra-stripes-grazing-and-migration-routes
-- titulo: Plains zebra stripes, grazing lawns and migration routes across East African grasslands
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/plains-zebra-stripes-grazing-and-migration-routes.html
+### PASS chess-club-pairing-sheets-and-the-abbreviations-that-announce-who-faces-whom
+- titulo: Chess club pairing sheets and the abbreviations that announce who faces whom
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/chess-club-pairing-sheets-and-the-abbreviations-that-announce-who-faces-whom.html
 - erro: nenhum
 
-### PASS przewalski-horse-reintroduction-steppe-and-genetics
-- titulo: Przewalski horse reintroduction, steppe grazing and genetic rescue in Mongolia
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/przewalski-horse-reintroduction-steppe-and-genetics.html
+### PASS climbing-wall-route-cards-and-the-colour-grades-climbers-argue-about-kindly
+- titulo: Climbing wall route cards and the colour grades climbers argue about kindly
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/climbing-wall-route-cards-and-the-colour-grades-climbers-argue-about-kindly.html
 - erro: nenhum
 
-### PASS pyrenean-desman-stream-invertebrates-and-river-quality
-- titulo: Pyrenean desman stream invertebrates, sensitive snouts and river quality
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pyrenean-desman-stream-invertebrates-and-river-quality.html
+### PASS coastguard-lookout-logs-and-the-vessel-descriptions-written-through-binoculars
+- titulo: Coastguard lookout logs and the vessel descriptions written through binoculars
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/coastguard-lookout-logs-and-the-vessel-descriptions-written-through-binoculars.html
 - erro: nenhum
 
-### PASS red-necked-wallaby-forest-edges-and-grazing
-- titulo: Red-necked wallaby forest edge grazing, solitary ranging and fire mosaics
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-necked-wallaby-forest-edges-and-grazing.html
+### PASS crossword-setter-clue-lists-and-the-definition-halves-solvers-test-against-wordplay
+- titulo: Crossword setter clue lists and the definition halves solvers test against wordplay
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/crossword-setter-clue-lists-and-the-definition-halves-solvers-test-against-wordplay.html
 - erro: nenhum
 
-### PASS red-squirrel-conifer-seeds-and-grey-squirrel-competition
-- titulo: Red squirrel conifer seed caching and competition with introduced grey squirrels
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-squirrel-conifer-seeds-and-grey-squirrel-competition.html
+### PASS cycling-time-trial-start-sheets-and-the-minute-gaps-that-separate-riders
+- titulo: Cycling time trial start sheets and the minute gaps that separate riders
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/cycling-time-trial-start-sheets-and-the-minute-gaps-that-separate-riders.html
 - erro: nenhum
 
-### PASS sloth-bear-termite-digging-and-human-encounters
-- titulo: Sloth bear termite digging, nocturnal foraging and human encounters in dry forests
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sloth-bear-termite-digging-and-human-encounters.html
+### PASS dog-agility-course-maps-and-the-handling-words-shouted-between-obstacles
+- titulo: Dog agility course maps and the handling words shouted between obstacles
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/dog-agility-course-maps-and-the-handling-words-shouted-between-obstacles.html
 - erro: nenhum
 
-### PASS spotted-hyena-clans-rank-and-scavenging
-- titulo: Spotted hyena clans, inherited rank and scavenging in Serengeti food webs
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/spotted-hyena-clans-rank-and-scavenging.html
+### PASS farmers-market-stall-permits-and-the-pitch-rules-printed-behind-the-till
+- titulo: Farmers market stall permits and the pitch rules printed behind the till
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/farmers-market-stall-permits-and-the-pitch-rules-printed-behind-the-till.html
 - erro: nenhum
 
-### PASS springbok-pronking-arid-grasslands-and-mobility
-- titulo: Springbok pronking, arid grassland mobility and drought tracking in the Karoo
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/springbok-pronking-arid-grasslands-and-mobility.html
+### PASS fencing-bout-sheets-and-the-priority-words-referees-use-at-the-piste
+- titulo: Fencing bout sheets and the priority words referees use at the piste
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/fencing-bout-sheets-and-the-priority-words-referees-use-at-the-piste.html
 - erro: nenhum
 
-### PASS sugar-glider-gliding-membranes-and-tree-hollows
-- titulo: Sugar glider gliding membranes, sap feeding and tree hollow networks
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sugar-glider-gliding-membranes-and-tree-hollows.html
+### PASS fire-drill-muster-lists-and-the-names-called-twice-in-a-schoolyard
+- titulo: Fire drill muster lists and the names called twice in a schoolyard
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/fire-drill-muster-lists-and-the-names-called-twice-in-a-schoolyard.html
 - erro: nenhum
 
-### PASS tasmanian-devil-facial-tumour-and-scavenging
-- titulo: Tasmanian devil facial tumour disease, scavenging and evolutionary rescue
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tasmanian-devil-facial-tumour-and-scavenging.html
+### PASS food-bank-parcel-labels-and-the-dietary-codes-volunteers-read-at-speed
+- titulo: Food bank parcel labels and the dietary codes volunteers read at speed
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/food-bank-parcel-labels-and-the-dietary-codes-volunteers-read-at-speed.html
 - erro: nenhum
 
-### PASS wild-yak-tibetan-plateau-grazing-and-hybridisation
-- titulo: Wild yak grazing, cold adaptation and hybridisation on the Tibetan Plateau
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/wild-yak-tibetan-plateau-grazing-and-hybridisation.html
+### PASS fossil-preparation-lab-notes-and-the-consolidant-words-written-beside-fragile-bone
+- titulo: Fossil preparation lab notes and the consolidant words written beside fragile bone
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/fossil-preparation-lab-notes-and-the-consolidant-words-written-beside-fragile-bone.html
 - erro: nenhum
 
-### PASS barn-owl-heart-face-hunting-rough-grassland-and-rodent-cycles
-- titulo: Barn owl facial discs, silent hunting over rough grassland and rodent cycles
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/barn-owl-heart-face-hunting-rough-grassland-and-rodent-cycles.html
+### PASS guide-dog-training-logs-and-the-obstacle-words-handlers-record-after-routes
+- titulo: Guide dog training logs and the obstacle words handlers record after routes
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/guide-dog-training-logs-and-the-obstacle-words-handlers-record-after-routes.html
 - erro: nenhum
