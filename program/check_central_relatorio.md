@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 05:02:21 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 05:04:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10696
+- catalogo_total: 10743
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 05:02:21 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6398
+- restantes: 6420
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6398
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6420
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation
-- titulo: Why large grains rise in a shaken mixture: void filling, convection, percolation and the reverse Brazil nut effect
+### PASS mott-insulator-doublon-hole-dynamics-after-interaction-quenches-in-optical-lattices
+- titulo: Mott insulator doublon hole dynamics after interaction quenches in optical lattices
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation.html
+- url: https://d-fly.pages.dev/papers/mott-insulator-doublon-hole-dynamics-after-interaction-quenches-in-optical-lattices.html
 - erro: nenhum
 
-### PASS brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960
-- titulo: Cold Cellars, Heavy Barrels: Brewery Cellarmen, Beer Draymen and Urban Thirst in Brazil, 1880-1960
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960.html
+### PASS unitary-fermi-gas-tan-contact-extraction-from-momentum-distribution-tails
+- titulo: Unitary Fermi gas Tan contact extraction from momentum distribution tails
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/unitary-fermi-gas-tan-contact-extraction-from-momentum-distribution-tails.html
 - erro: nenhum
 
-### PASS who-global-malaria-eradication-programme-1955-1969-ddt
-- titulo: Spraying the World: The WHO Global Malaria Eradication Programme, DDT and the Limits of Vertical Public Health, 1955-1969
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/who-global-malaria-eradication-programme-1955-1969-ddt.html
+### PASS bubble-collapse-sonoluminescence-flash-timing-under-strong-acoustic-driving
+- titulo: Bubble collapse sonoluminescence flash timing under strong acoustic driving
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/bubble-collapse-sonoluminescence-flash-timing-under-strong-acoustic-driving.html
 - erro: nenhum
 
-### PASS eniac-1945-women-programmers-ballistics-computing-pennsylvania
-- titulo: Programming by Cable and Switch: ENIAC, Its Women Programmers and the Birth of Electronic Computing, 1945-1955
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/eniac-1945-women-programmers-ballistics-computing-pennsylvania.html
+### PASS acoustic-metamaterial-membrane-resonators-with-negative-effective-mass-density
+- titulo: Acoustic metamaterial membrane resonators with negative effective mass density
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/acoustic-metamaterial-membrane-resonators-with-negative-effective-mass-density.html
 - erro: nenhum
 
-### PASS bell-laboratories-transistor-1947-1956-solid-state-industry
-- titulo: The Crystal That Replaced the Tube: Bell Laboratories, the Transistor of 1947 and the Making of Solid-State Industry
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/bell-laboratories-transistor-1947-1956-solid-state-industry.html
+### PASS martensitic-transformation-hysteresis-in-nickel-titanium-shape-memory-wires
+- titulo: Martensitic transformation hysteresis in nickel titanium shape memory wires
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/martensitic-transformation-hysteresis-in-nickel-titanium-shape-memory-wires.html
 - erro: nenhum
 
-### PASS cern-founding-1954-european-particle-physics-collaboration-geneva
-- titulo: A Laboratory Without a Country: The Founding of CERN in 1954 and the Invention of European Big Science
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/cern-founding-1954-european-particle-physics-collaboration-geneva.html
+### PASS hydrogen-embrittlement-crack-growth-in-high-strength-pipeline-steels
+- titulo: Hydrogen embrittlement crack growth in high strength pipeline steels
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/hydrogen-embrittlement-crack-growth-in-high-strength-pipeline-steels.html
 - erro: nenhum
 
-### PASS salk-polio-vaccine-field-trial-1954-march-of-dimes-children
-- titulo: One Million Children: The 1954 Salk Polio Vaccine Field Trial, the March of Dimes and the Making of Mass Prevention
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/salk-polio-vaccine-field-trial-1954-march-of-dimes-children.html
+### PASS thermoelectric-skutterudite-phonon-scattering-and-filler-rattling-mode-lifetimes
+- titulo: Thermoelectric skutterudite phonon scattering and filler rattling mode lifetimes
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/thermoelectric-skutterudite-phonon-scattering-and-filler-rattling-mode-lifetimes.html
 - erro: nenhum
 
-### PASS insulin-discovery-toronto-1921-1923-patent-connaught-laboratories
-- titulo: From Dog Pancreas to Drug Factory: Insulin in Toronto, 1921-1923, and the Birth of a Manufactured Hormone
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/insulin-discovery-toronto-1921-1923-patent-connaught-laboratories.html
+### PASS lithium-dendrite-penetration-along-ceramic-solid-electrolyte-grain-boundaries
+- titulo: Lithium dendrite penetration along ceramic solid electrolyte grain boundaries
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/lithium-dendrite-penetration-along-ceramic-solid-electrolyte-grain-boundaries.html
 - erro: nenhum
 
-### PASS flexner-report-1910-medical-education-reform-united-states-canada
-- titulo: Closing the Diploma Mills: The Flexner Report of 1910 and the Remaking of Medical Education in North America
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/flexner-report-1910-medical-education-reform-united-states-canada.html
+### PASS droplet-impact-splashing-thresholds-on-rough-hydrophobic-solid-surfaces
+- titulo: Droplet impact splashing thresholds on rough hydrophobic solid surfaces
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/droplet-impact-splashing-thresholds-on-rough-hydrophobic-solid-surfaces.html
 - erro: nenhum
 
-### PASS pasteur-institute-paris-rabies-serum-therapy-network-1885-1914
-- titulo: Rabies, Serum and Subscription: The Pasteur Institute in Paris and Its Global Laboratory Network, 1885-1914
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/pasteur-institute-paris-rabies-serum-therapy-network-1885-1914.html
+### PASS granular-chute-flow-segregation-by-kinetic-sieving-of-mixed-particle-sizes
+- titulo: Granular chute flow segregation by kinetic sieving of mixed particle sizes
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/granular-chute-flow-segregation-by-kinetic-sieving-of-mixed-particle-sizes.html
 - erro: nenhum
 
-### PASS supermarket-cashiers-checkouts-self-service-brazil-1953-2000
-- titulo: At the Checkout: Supermarket Cashiers, Self-Service and Consumer Labour in Brazil, 1953-2000
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/supermarket-cashiers-checkouts-self-service-brazil-1953-2000.html
+### PASS dusty-plasma-crystal-melting-and-shear-viscosity-near-yukawa-coupling-limits
+- titulo: Dusty plasma crystal melting and shear viscosity near Yukawa coupling limits
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/dusty-plasma-crystal-melting-and-shear-viscosity-near-yukawa-coupling-limits.html
 - erro: nenhum
 
-### PASS construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970
-- titulo: On the Scaffold: Construction Labourers, Building Booms and Accidents in Brazilian Cities, 1890-1970
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970.html
+### PASS plasma-wakefield-electron-bunch-emittance-preservation-through-density-ramps
+- titulo: Plasma wakefield electron bunch emittance preservation through density ramps
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/plasma-wakefield-electron-bunch-emittance-preservation-through-density-ramps.html
 - erro: nenhum
 
-### PASS newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980
-- titulo: The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980.html
+### PASS laser-fusion-capsule-hotspot-mix-from-rayleigh-taylor-spike-growth
+- titulo: Laser fusion capsule hotspot mix from Rayleigh Taylor spike growth
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/laser-fusion-capsule-hotspot-mix-from-rayleigh-taylor-spike-growth.html
 - erro: nenhum
 
-### PASS waiters-cafes-restaurants-tips-unions-brazil-1880-1960
-- titulo: Between Kitchen and Table: Waiters, Tips and Union Sociability in Brazilian Cafes, 1880-1960
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/waiters-cafes-restaurants-tips-unions-brazil-1880-1960.html
+### PASS stellarator-island-divertor-detachment-and-radiation-front-movement
+- titulo: Stellarator island divertor detachment and radiation front movement
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/stellarator-island-divertor-detachment-and-radiation-front-movement.html
 - erro: nenhum
 
-### PASS apartment-doormen-porters-keys-residents-brazil-1920-1990
-- titulo: Keys at the Lobby Desk: Apartment Doormen, Residents and Threshold Labour in Brazil, 1920-1990
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/apartment-doormen-porters-keys-residents-brazil-1920-1990.html
+### PASS secondary-microseism-generation-by-opposing-ocean-wave-trains
+- titulo: Secondary microseism generation by opposing ocean wave trains
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/secondary-microseism-generation-by-opposing-ocean-wave-trains.html
 - erro: nenhum
 
-### PASS postal-carriers-letter-routes-postboxes-brazil-1844-1970
-- titulo: Walking the Letter Route: Postal Carriers, Postboxes and Address Knowledge in Brazil, 1844-1970
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/postal-carriers-letter-routes-postboxes-brazil-1844-1970.html
+### PASS ocean-internal-wave-displacement-measured-through-acoustic-travel-time-tomography
+- titulo: Ocean internal wave displacement measured through acoustic travel time tomography
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/ocean-internal-wave-displacement-measured-through-acoustic-travel-time-tomography.html
 - erro: nenhum
 
-### PASS krauss-expanded-field-sculpture-medium-specificity
-- titulo: Krauss and the Expanded Field: Sculpture after Modernist Medium Specificity
+### PASS volcanic-infrasound-resonance-and-conduit-geometry-inference-at-open-vents
+- titulo: Volcanic infrasound resonance and conduit geometry inference at open vents
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/volcanic-infrasound-resonance-and-conduit-geometry-inference-at-open-vents.html
+- erro: nenhum
+
+### PASS mesospheric-gravity-wave-breaking-traced-by-airglow-layer-perturbations
+- titulo: Mesospheric gravity wave breaking traced by airglow layer perturbations
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/mesospheric-gravity-wave-breaking-traced-by-airglow-layer-perturbations.html
+- erro: nenhum
+
+### PASS sprite-discharge-nitrogen-band-emission-profiles-above-mesoscale-thunderstorms
+- titulo: Sprite discharge nitrogen band emission profiles above mesoscale thunderstorms
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/sprite-discharge-nitrogen-band-emission-profiles-above-mesoscale-thunderstorms.html
+- erro: nenhum
+
+### PASS lightning-leader-stepping-and-brief-x-ray-bursts-near-tower-tips
+- titulo: Lightning leader stepping and brief X ray bursts near tower tips
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/lightning-leader-stepping-and-brief-x-ray-bursts-near-tower-tips.html
+- erro: nenhum
+
+### PASS equatorial-plasma-bubble-scintillation-and-satellite-navigation-signal-fading
+- titulo: Equatorial plasma bubble scintillation and satellite navigation signal fading
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/equatorial-plasma-bubble-scintillation-and-satellite-navigation-signal-fading.html
+- erro: nenhum
+
+### PASS auroral-kilometric-radiation-source-cavities-and-electron-cyclotron-maser-growth
+- titulo: Auroral kilometric radiation source cavities and electron cyclotron maser growth
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/auroral-kilometric-radiation-source-cavities-and-electron-cyclotron-maser-growth.html
+- erro: nenhum
+
+### PASS maleo-geothermal-egg-burial-communal-grounds-and-sulawesi-forest
+- titulo: Maleo: Geothermal egg burial, communal grounds and Sulawesi forest
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/maleo-geothermal-egg-burial-communal-grounds-and-sulawesi-forest.html
+- erro: nenhum
+
+### PASS diplomatic-immunity-crimes-impunity
+- titulo: Diplomatic Immunity: Functional Necessity Against Impunity
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/krauss-expanded-field-sculpture-medium-specificity.html
+- url: https://d-fly.pages.dev/papers/diplomatic-immunity-crimes-impunity.html
 - erro: nenhum
 
-### PASS taxus-yew-taxol-bark-conservation
-- titulo: Taxus yew trees, taxol chemistry and bark harvest conservation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/taxus-yew-taxol-bark-conservation.html
-- erro: nenhum
-
-### PASS black-rat-snake-climbing-constriction-rodent-control-and-barn-refuges
-- titulo: Black rat snake: climbing constriction, rodent control and barn refuges
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/black-rat-snake-climbing-constriction-rodent-control-and-barn-refuges.html
-- erro: nenhum
-
-### PASS brazilian-merganser-sawbill-fishing-tree-hole-nests-and-pristine-river-rarity
-- titulo: Brazilian merganser: Sawbill fishing, tree-hole nests and pristine river rarity
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/brazilian-merganser-sawbill-fishing-tree-hole-nests-and-pristine-river-rarity.html
-- erro: nenhum
-
-### PASS rpe65-retinoid-isomerase-visual-cycle-photoreceptor-chromophore
-- titulo: RPE65 retinoid isomerase, visual cycle regeneration and photoreceptor chromophore supply in retina
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rpe65-retinoid-isomerase-visual-cycle-photoreceptor-chromophore.html
-- erro: nenhum
-
-### PASS synthetic-genetic-circuit-toggle-switch-repressilator
-- titulo: Synthetic genetic circuits: toggle switches and the repressilator oscillator
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/synthetic-genetic-circuit-toggle-switch-repressilator.html
-- erro: nenhum
-
-### PASS prc2-h3k27-trimethylation-polycomb-repression
-- titulo: Polycomb PRC2 and H3K27 Trimethylation in Heritable Gene Repression
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/prc2-h3k27-trimethylation-polycomb-repression.html
-- erro: nenhum
-
-### PASS juniper-berry-cones-bird-dispersal-mountains
-- titulo: Juniper berry-like cones, bird dispersal and mountain shrub ecology
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/juniper-berry-cones-bird-dispersal-mountains.html
-- erro: nenhum
-
-### PASS common-garter-snake-communal-dens-live-birth-and-wetland-prey
-- titulo: Common garter snake: communal dens, live birth and wetland prey
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/common-garter-snake-communal-dens-live-birth-and-wetland-prey.html
+### PASS magnetar-giant-flare-quasiperiodic-oscillations-and-crustal-shear-modes
+- titulo: Magnetar giant flare quasiperiodic oscillations and crustal shear modes
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/magnetar-giant-flare-quasiperiodic-oscillations-and-crustal-shear-modes.html
 - erro: nenhum
