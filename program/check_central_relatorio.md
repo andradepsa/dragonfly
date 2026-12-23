@@ -1,173 +1,173 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:02:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:05:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7982
+- catalogo_total: 8027
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 25
-- falharam: 0
-- restantes: 4803
+- passaram: 24
+- falharam: 1
+- restantes: 4823
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4803
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 4823
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS bandaging-a-sprained-ankle-with-a-crepe-wrap-at-rugby-training
-- titulo: Bandaging a sprained ankle with a crepe wrap at rugby training
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/bandaging-a-sprained-ankle-with-a-crepe-wrap-at-rugby-training.html
+### PASS bell-casting-weight-as-the-bell-diameter-grows-for-a-village-tower
+- titulo: Bell casting weight as the bell diameter grows for a village tower
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/bell-casting-weight-as-the-bell-diameter-grows-for-a-village-tower.html
 - erro: nenhum
 
-### PASS bottling-tomato-sauce-in-sterilised-jars-with-a-water-bath
-- titulo: Bottling tomato sauce in sterilised jars with a water bath
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/bottling-tomato-sauce-in-sterilised-jars-with-a-water-bath.html
+### PASS camera-aperture-stops-and-the-exposure-time-for-a-dim-chapel-interior
+- titulo: Camera aperture stops and the exposure time for a dim chapel interior
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/camera-aperture-stops-and-the-exposure-time-for-a-dim-chapel-interior.html
 - erro: nenhum
 
-### PASS brushing-a-muddy-pony-before-saddling-for-a-morning-ride
-- titulo: Brushing a muddy pony before saddling for a morning ride
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/brushing-a-muddy-pony-before-saddling-for-a-morning-ride.html
+### PASS candle-burn-rate-and-the-hours-left-in-a-tall-church-candle
+- titulo: Candle burn rate and the hours left in a tall church candle
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/candle-burn-rate-and-the-hours-left-in-a-tall-church-candle.html
 - erro: nenhum
 
-### PASS building-a-snowman-with-carrot-nose-and-coal-eyes
-- titulo: Building a snowman with carrot nose and coal eyes
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/building-a-snowman-with-carrot-nose-and-coal-eyes.html
+### PASS clock-gear-teeth-counts-and-the-slow-turn-of-an-hour-wheel
+- titulo: Clock gear teeth counts and the slow turn of an hour wheel
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/clock-gear-teeth-counts-and-the-slow-turn-of-an-hour-wheel.html
 - erro: nenhum
 
-### PASS carrying-a-hod-of-bricks-up-a-ladder-to-a-chimney-repair
-- titulo: Carrying a hod of bricks up a ladder to a chimney repair
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/carrying-a-hod-of-bricks-up-a-ladder-to-a-chimney-repair.html
+### PASS compost-heap-cooling-after-turning-on-a-community-garden-plot
+- titulo: Compost heap cooling after turning on a community garden plot
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/compost-heap-cooling-after-turning-on-a-community-garden-plot.html
 - erro: nenhum
 
-### PASS chalking-a-cue-tip-and-racking-balls-on-a-worn-pool-table
-- titulo: Chalking a cue tip and racking balls on a worn pool table
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/chalking-a-cue-tip-and-racking-balls-on-a-worn-pool-table.html
+### PASS decibel-fall-with-distance-from-a-brass-band-in-the-park
+- titulo: Decibel fall with distance from a brass band in the park
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/decibel-fall-with-distance-from-a-brass-band-in-the-park.html
 - erro: nenhum
 
-### PASS counting-change-back-to-a-customer-at-a-bakery-till
-- titulo: Counting change back to a customer at a bakery till
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/counting-change-back-to-a-customer-at-a-bakery-till.html
+### PASS drone-battery-voltage-sag-as-throttle-demand-climbs-during-a-survey-sortie
+- titulo: Drone battery voltage sag as throttle demand climbs during a survey sortie
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/drone-battery-voltage-sag-as-throttle-demand-climbs-during-a-survey-sortie.html
 - erro: nenhum
 
-### PASS drying-mushrooms-on-mesh-trays-above-a-warm-stove
-- titulo: Drying mushrooms on mesh trays above a warm stove
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/drying-mushrooms-on-mesh-trays-above-a-warm-stove.html
+### PASS echo-delay-across-a-canyon-and-the-distance-to-the-far-rock-wall
+- titulo: Echo delay across a canyon and the distance to the far rock wall
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/echo-delay-across-a-canyon-and-the-distance-to-the-far-rock-wall.html
 - erro: nenhum
 
-### PASS folding-a-paper-aeroplane-and-testing-its-glide-indoors
-- titulo: Folding a paper aeroplane and testing its glide indoors
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/folding-a-paper-aeroplane-and-testing-its-glide-indoors.html
+### PASS electric-scooter-range-on-cold-mornings-along-a-commuter-route
+- titulo: Electric scooter range on cold mornings along a commuter route
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/electric-scooter-range-on-cold-mornings-along-a-commuter-route.html
 - erro: nenhum
 
-### PASS gluing-a-broken-chair-rung-and-clamping-it-overnight
-- titulo: Gluing a broken chair rung and clamping it overnight
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/gluing-a-broken-chair-rung-and-clamping-it-overnight.html
+### PASS ferris-wheel-cabin-height-through-one-slow-turn-above-the-fairground
+- titulo: Ferris wheel cabin height through one slow turn above the fairground
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/ferris-wheel-cabin-height-through-one-slow-turn-above-the-fairground.html
 - erro: nenhum
 
-### PASS greasing-a-gate-hinge-that-squeaks-over-the-yard
-- titulo: Greasing a gate hinge that squeaks over the yard
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/greasing-a-gate-hinge-that-squeaks-over-the-yard.html
+### PASS fountain-jet-height-and-landing-distance-in-a-paved-town-square
+- titulo: Fountain jet height and landing distance in a paved town square
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/fountain-jet-height-and-landing-distance-in-a-paved-town-square.html
 - erro: nenhum
 
-### PASS hanging-a-framed-print-level-with-two-hooks-and-cord
-- titulo: Hanging a framed print level with two hooks and cord
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/hanging-a-framed-print-level-with-two-hooks-and-cord.html
+### PASS grain-silo-cone-volume-and-the-tonnes-stored-below-the-eaves
+- titulo: Grain silo cone volume and the tonnes stored below the eaves
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/grain-silo-cone-volume-and-the-tonnes-stored-below-the-eaves.html
 - erro: nenhum
 
-### PASS hanging-wet-laundry-on-a-rotary-line-between-rain-showers
-- titulo: Hanging wet laundry on a rotary line between rain showers
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/hanging-wet-laundry-on-a-rotary-line-between-rain-showers.html
+### PASS guitar-string-tension-as-the-tuning-peg-raises-pitch-toward-concert-a
+- titulo: Guitar string tension as the tuning peg raises pitch toward concert A
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/guitar-string-tension-as-the-tuning-peg-raises-pitch-toward-concert-a.html
 - erro: nenhum
 
-### PASS icing-a-birthday-cake-with-a-palette-knife-and-sprinkles
-- titulo: Icing a birthday cake with a palette knife and sprinkles
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/icing-a-birthday-cake-with-a-palette-knife-and-sprinkles.html
+### PASS ice-rink-resurfacer-water-use-across-a-weekend-of-public-skating-sessions
+- titulo: Ice rink resurfacer water use across a weekend of public skating sessions
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/ice-rink-resurfacer-water-use-across-a-weekend-of-public-skating-sessions.html
 - erro: nenhum
 
-### PASS ironing-a-linen-shirt-collar-on-a-padded-board
-- titulo: Ironing a linen shirt collar on a padded board
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/ironing-a-linen-shirt-collar-on-a-padded-board.html
+### PASS kite-string-angle-and-the-height-reached-above-a-windy-school-oval
+- titulo: Kite string angle and the height reached above a windy school oval
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/kite-string-angle-and-the-height-reached-above-a-windy-school-oval.html
 - erro: nenhum
 
-### PASS kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals
-- titulo: Kneading soda bread dough in a cast iron pot over coals
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals.html
+### FAIL maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush
+- titulo: Maple sap runs on freeze and thaw days at a hillside sugar bush
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+
+### PASS marathon-pace-drift-across-the-second-half-of-a-city-race
+- titulo: Marathon pace drift across the second half of a city race
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/marathon-pace-drift-across-the-second-half-of-a-city-race.html
 - erro: nenhum
 
-### PASS knotting-a-necktie-in-a-mirror-before-a-job-interview
-- titulo: Knotting a necktie in a mirror before a job interview
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/knotting-a-necktie-in-a-mirror-before-a-job-interview.html
+### PASS metronome-tempo-setting-and-the-beat-interval-for-a-slow-chorale
+- titulo: Metronome tempo setting and the beat interval for a slow chorale
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/metronome-tempo-setting-and-the-beat-interval-for-a-slow-chorale.html
 - erro: nenhum
 
-### PASS lacing-ice-skates-tight-at-the-ankle-before-a-frozen-pond-skate
-- titulo: Lacing ice skates tight at the ankle before a frozen pond skate
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/lacing-ice-skates-tight-at-the-ankle-before-a-frozen-pond-skate.html
+### PASS moon-phase-illumination-and-the-brightness-of-a-night-garden-path
+- titulo: Moon phase illumination and the brightness of a night garden path
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/moon-phase-illumination-and-the-brightness-of-a-night-garden-path.html
 - erro: nenhum
 
-### PASS laying-ceramic-tiles-around-a-hearth-with-spacers-and-grout
-- titulo: Laying ceramic tiles around a hearth with spacers and grout
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/laying-ceramic-tiles-around-a-hearth-with-spacers-and-grout.html
+### PASS museum-showcase-humidity-damping-from-a-tray-of-silica-gel
+- titulo: Museum showcase humidity damping from a tray of silica gel
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/museum-showcase-humidity-damping-from-a-tray-of-silica-gel.html
 - erro: nenhum
 
-### PASS marking-a-cricket-pitch-crease-with-whitewash-and-string
-- titulo: Marking a cricket pitch crease with whitewash and string
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/marking-a-cricket-pitch-crease-with-whitewash-and-string.html
+### PASS orchard-ladder-angle-and-reach-into-the-top-of-an-old-apple-tree
+- titulo: Orchard ladder angle and reach into the top of an old apple tree
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/orchard-ladder-angle-and-reach-into-the-top-of-an-old-apple-tree.html
 - erro: nenhum
 
-### PASS measuring-a-child-against-a-door-frame-each-birthday
-- titulo: Measuring a child against a door frame each birthday
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/measuring-a-child-against-a-door-frame-each-birthday.html
+### PASS pendulum-clock-period-as-the-brass-bob-slides-down-its-threaded-rod
+- titulo: Pendulum clock period as the brass bob slides down its threaded rod
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/pendulum-clock-period-as-the-brass-bob-slides-down-its-threaded-rod.html
 - erro: nenhum
 
-### PASS mending-a-torn-umbrella-rib-with-wire-and-pliers
-- titulo: Mending a torn umbrella rib with wire and pliers
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/mending-a-torn-umbrella-rib-with-wire-and-pliers.html
+### PASS piano-tuning-beats-between-paired-strings-in-the-middle-register
+- titulo: Piano tuning beats between paired strings in the middle register
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/piano-tuning-beats-between-paired-strings-in-the-middle-register.html
 - erro: nenhum
 
-### PASS painting-a-garden-gate-with-linseed-paint-on-a-dry-morning
-- titulo: Painting a garden gate with linseed paint on a dry morning
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/painting-a-garden-gate-with-linseed-paint-on-a-dry-morning.html
+### PASS pottery-kiln-cooling-curve-through-the-night-past-a-glaze-burn
+- titulo: Pottery kiln cooling curve through the night past a glaze burn
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/pottery-kiln-cooling-curve-through-the-night-past-a-glaze-burn.html
 - erro: nenhum
 
-### PASS pegging-out-a-canvas-tent-on-a-windy-campsite-before-supper
-- titulo: Pegging out a canvas tent on a windy campsite before supper
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/pegging-out-a-canvas-tent-on-a-windy-campsite-before-supper.html
-- erro: nenhum
-
-### PASS planting-garlic-cloves-point-upward-in-a-raised-bed
-- titulo: Planting garlic cloves point upward in a raised bed
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/planting-garlic-cloves-point-upward-in-a-raised-bed.html
+### PASS quilt-block-scaling-and-the-fabric-needed-for-a-larger-bed-cover
+- titulo: Quilt block scaling and the fabric needed for a larger bed cover
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/quilt-block-scaling-and-the-fabric-needed-for-a-larger-bed-cover.html
 - erro: nenhum
