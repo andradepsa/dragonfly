@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 04:54:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 04:57:35 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10630
+- catalogo_total: 10679
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 04:54:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6407
+- restantes: 6431
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6407
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6431
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS bad-company-abstraction-principles-logicism
-- titulo: The Bad Company Objection to Abstraction Principles
+### PASS decoherence-einselection-pointer-basis-emergence
+- titulo: Decoherence, Einselection, and Pointer Basis Emergence
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/bad-company-abstraction-principles-logicism.html
+- url: https://d-fly.pages.dev/papers/decoherence-einselection-pointer-basis-emergence.html
 - erro: nenhum
 
-### PASS boolean-valued-models-forcing-truth
-- titulo: Boolean-Valued Models, Forcing, and Truth
+### PASS dimensional-analysis-buckingham-pi-similarity
+- titulo: Dimensional Analysis, Buckingham Pi, and Similarity
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/boolean-valued-models-forcing-truth.html
+- url: https://d-fly.pages.dev/papers/dimensional-analysis-buckingham-pi-similarity.html
 - erro: nenhum
 
-### PASS blind-analysis-confirmation-bias-physics
-- titulo: Blind Analysis against Confirmation Bias in Physics
+### PASS doomsday-argument-reference-classes-typicality
+- titulo: The Doomsday Argument, Reference Classes, and Typicality
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/blind-analysis-confirmation-bias-physics.html
+- url: https://d-fly.pages.dev/papers/doomsday-argument-reference-classes-typicality.html
 - erro: nenhum
 
-### PASS ai-creativity-generative-models-artistic-authorship
-- titulo: AI Creativity: Generative Models, Originality, and Artistic Authorship
+### PASS fine-tuning-multiverse-testability-cosmology
+- titulo: Fine-Tuning, the Multiverse, and Testability in Cosmology
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/ai-creativity-generative-models-artistic-authorship.html
+- url: https://d-fly.pages.dev/papers/fine-tuning-multiverse-testability-cosmology.html
 - erro: nenhum
 
-### PASS anderson-democratic-equality-luck-egalitarianism-relations
-- titulo: Anderson on Democratic Equality Against Luck Egalitarianism
+### PASS pbr-theorem-psi-ontic-quantum-states
+- titulo: The PBR Theorem and Psi-Ontic Quantum States
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/anderson-democratic-equality-luck-egalitarianism-relations.html
+- url: https://d-fly.pages.dev/papers/pbr-theorem-psi-ontic-quantum-states.html
 - erro: nenhum
 
-### PASS anzaldua-borderlands-mestiza-consciousness-identity
-- titulo: Anzaldua on Borderlands: Mestiza Consciousness and Identity
+### PASS qbism-quantum-bayesian-agent-centered-probability
+- titulo: QBism and Agent-Centered Quantum Probability
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/anzaldua-borderlands-mestiza-consciousness-identity.html
+- url: https://d-fly.pages.dev/papers/qbism-quantum-bayesian-agent-centered-probability.html
 - erro: nenhum
 
-### PASS bhabha-hybridity-mimicry-colonial-discourse-ambivalence
-- titulo: Bhabha on Hybridity, Mimicry, and Colonial Ambivalence
+### PASS conversational-repair-turn-taking-shared-understanding
+- titulo: Conversational Repair, Turn-Taking, and Shared Understanding
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/bhabha-hybridity-mimicry-colonial-discourse-ambivalence.html
+- url: https://d-fly.pages.dev/papers/conversational-repair-turn-taking-shared-understanding.html
 - erro: nenhum
 
-### PASS blockchain-trust-decentralization-institutional-design
-- titulo: Blockchain: Trust, Decentralization, and Institutional Design
+### PASS dependent-type-theory-identity-types-paths
+- titulo: Dependent Type Theory: Identity Types as Paths
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/blockchain-trust-decentralization-institutional-design.html
+- url: https://d-fly.pages.dev/papers/dependent-type-theory-identity-types-paths.html
 - erro: nenhum
 
-### PASS care-robots-companionship-dependency-vulnerability
-- titulo: Care Robots: Companionship, Dependency, and Vulnerability
+### PASS dynamic-semantics-discourse-representation-anaphora
+- titulo: Dynamic Semantics and Discourse Representation
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/care-robots-companionship-dependency-vulnerability.html
+- url: https://d-fly.pages.dev/papers/dynamic-semantics-discourse-representation-anaphora.html
 - erro: nenhum
 
-### PASS astroturfing-fake-grassroots-deception
-- titulo: Astroturfing: Fake Grassroots Campaigns and Democratic Deception
+### PASS presupposition-failure-truth-value-gaps
+- titulo: Presupposition Failure and Truth-Value Gaps
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/astroturfing-fake-grassroots-deception.html
+- url: https://d-fly.pages.dev/papers/presupposition-failure-truth-value-gaps.html
 - erro: nenhum
 
-### PASS child-influencers-earnings-protection
-- titulo: Child Influencers: Earnings, Consent and a Childhood on Camera
+### PASS realizability-interpretation-constructive-meaning
+- titulo: Realizability Interpretations of Constructive Meaning
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/child-influencers-earnings-protection.html
+- url: https://d-fly.pages.dev/papers/realizability-interpretation-constructive-meaning.html
 - erro: nenhum
 
-### PASS bullfighting-cultural-heritage-animal-suffering
-- titulo: Bullfighting: Cultural Heritage Against Animal Suffering
+### PASS epistemic-utility-accuracy-first-veritism
+- titulo: Epistemic Utility and Accuracy-First Veritism
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/bullfighting-cultural-heritage-animal-suffering.html
+- url: https://d-fly.pages.dev/papers/epistemic-utility-accuracy-first-veritism.html
 - erro: nenhum
 
-### PASS asteroid-mining-property-extraterrestrial-resources
-- titulo: Asteroid Mining: Property Claims Beyond Earth
+### PASS opinion-pooling-linear-logarithmic-aggregation
+- titulo: Opinion Pooling: Linear and Logarithmic Aggregation Rules
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/asteroid-mining-property-extraterrestrial-resources.html
+- url: https://d-fly.pages.dev/papers/opinion-pooling-linear-logarithmic-aggregation.html
 - erro: nenhum
 
-### PASS collared-trogon-colour-bands-cavity-nests-montane-forests
-- titulo: Collared trogon colour bands, cavity nests and montane forest fruit
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/collared-trogon-colour-bands-cavity-nests-montane-forests.html
-- erro: nenhum
-
-### PASS ensatina-ring-species-colour-variation-california-woodlands
-- titulo: Ensatina ring variation, colour morphs and California woodland salamanders
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ensatina-ring-species-colour-variation-california-woodlands.html
-- erro: nenhum
-
-### PASS turquoise-browed-motmot-tail-pendulum-burrow-nests-dry-forest
-- titulo: Turquoise-browed motmot tail pendulums, burrow nests and dry forest hunting
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/turquoise-browed-motmot-tail-pendulum-burrow-nests-dry-forest.html
-- erro: nenhum
-
-### PASS malleefowl-compost-mound-incubation-bill-thermometry-and-mallee-litter
-- titulo: Malleefowl: Compost mound incubation, bill thermometry and mallee litter
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/malleefowl-compost-mound-incubation-bill-thermometry-and-mallee-litter.html
-- erro: nenhum
-
-### PASS mulvey-visual-pleasure-scopophilia-gaze-narrative-cinema
-- titulo: Mulvey on Visual Pleasure: Scopophilia, the Gaze and Narrative Cinema
+### PASS principal-principle-chance-credence-coordination
+- titulo: The Principal Principle: Chance and Credence Coordination
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/mulvey-visual-pleasure-scopophilia-gaze-narrative-cinema.html
+- url: https://d-fly.pages.dev/papers/principal-principle-chance-credence-coordination.html
 - erro: nenhum
 
-### PASS gnetum-vessels-seed-plant-evolution-tropics
-- titulo: Gnetum vessels, broad leaves and seed plant evolution in tropical forests
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gnetum-vessels-seed-plant-evolution-tropics.html
+### PASS registered-reports-results-blind-review
+- titulo: Registered Reports and Results-Blind Review
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/registered-reports-results-blind-review.html
 - erro: nenhum
 
-### PASS banded-krait-snake-eating-habits-banded-warning-and-nocturnal-hunting
-- titulo: Banded krait: snake-eating habits, banded warning and nocturnal hunting
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/banded-krait-snake-eating-habits-banded-warning-and-nocturnal-hunting.html
+### PASS regression-to-mean-selection-effects-inference
+- titulo: Regression to the Mean and Selection Effects
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/regression-to-mean-selection-effects-inference.html
 - erro: nenhum
 
-### PASS horned-screamer-horn-projection-spurred-wings-and-floating-marsh-grazing
-- titulo: Horned screamer: Horn projection, spurred wings and floating marsh grazing
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/horned-screamer-horn-projection-spurred-wings-and-floating-marsh-grazing.html
+### PASS executive-pardons-allies-self-dealing-mercy
+- titulo: Executive Pardons for Allies: Mercy, Loyalty and Self-Dealing
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/executive-pardons-allies-self-dealing-mercy.html
 - erro: nenhum
 
-### PASS ipsc-reprogramming-yamanaka-factor-pluripotency
-- titulo: Induced pluripotent stem cells and Yamanaka factor reprogramming
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ipsc-reprogramming-yamanaka-factor-pluripotency.html
+### PASS plea-bargaining-innocence-trial-penalty
+- titulo: Plea Bargaining and the Trial Penalty: Consent Under Pressure
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/plea-bargaining-innocence-trial-penalty.html
 - erro: nenhum
 
-### PASS piezo2-mechanotransduction-merkel-touch-proprioceptive-feedback
-- titulo: Piezo2 mechanotransduction, Merkel cell touch encoding and proprioceptive feedback from muscle spindles
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/piezo2-mechanotransduction-merkel-touch-proprioceptive-feedback.html
+### PASS culinary-aesthetics-flavor-chefs-artistic-authorship
+- titulo: Culinary Aesthetics: Flavor, Chefs, and Artistic Authorship
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/culinary-aesthetics-flavor-chefs-artistic-authorship.html
 - erro: nenhum
 
-### PASS ephedra-desert-shrub-alkaloids-pollination
-- titulo: Ephedra desert shrubs, alkaloids and pollination drops in arid lands
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ephedra-desert-shrub-alkaloids-pollination.html
+### PASS degrowth-postgrowth-ecological-limits-wellbeing
+- titulo: Degrowth and Postgrowth: Ecological Limits and Human Wellbeing
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/degrowth-postgrowth-ecological-limits-wellbeing.html
 - erro: nenhum
 
-### PASS eastern-coral-snake-ringed-warning-colours-litter-hunting-and-neurotoxic-venom
-- titulo: Eastern coral snake: ringed warning colours, litter hunting and neurotoxic venom
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eastern-coral-snake-ringed-warning-colours-litter-hunting-and-neurotoxic-venom.html
+### PASS digital-twins-simulation-ontology-model-reality
+- titulo: Digital Twins: Simulation, Models, and the Ontology of Copies
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/digital-twins-simulation-ontology-model-reality.html
+- erro: nenhum
+
+### PASS dotson-epistemic-violence-silencing-testimonial-oppression
+- titulo: Dotson on Epistemic Violence, Silencing, and Testimonial Oppression
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/dotson-epistemic-violence-silencing-testimonial-oppression.html
+- erro: nenhum
+
+### PASS drone-warfare-remote-killing-moral-distance
+- titulo: Drone Warfare: Remote Killing, Moral Distance, and Responsibility
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/drone-warfare-remote-killing-moral-distance.html
+- erro: nenhum
+
+### PASS eco-anxiety-climate-emotions-hope-action
+- titulo: Eco-Anxiety: Climate Emotions, Hope, and Moral Action
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/eco-anxiety-climate-emotions-hope-action.html
+- erro: nenhum
+
+### PASS extinction-value-species-loss-moral-grief
+- titulo: Extinction: Species Loss, Value, and Moral Grief
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/extinction-value-species-loss-moral-grief.html
 - erro: nenhum
