@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 04:04:19 -03",
+  "gerado_em": "2026-12-23 04:20:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10393,
+    "catalogo_total": 10479,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6320
+    "restantes": 6381
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6320",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6381",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "harvestman-opiliones-long-legs-chemical-defence",
-      "title": "Harvestmen: long legs, scent glands and life without venom or silk",
+      "slug": "sawfly-symphyta-larval-herbivory-defence",
+      "title": "Sawflies: plant-feeding larvae, saw ovipositors and chemical defence",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/harvestman-opiliones-long-legs-chemical-defence.html",
+      "url": "https://d-fly.pages.dev/papers/sawfly-symphyta-larval-herbivory-defence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "heteropod-atlanta-transparent-swimming-snails",
-      "title": "Heteropods: Atlanta and transparent swimming snails of open oceans",
+      "slug": "scorpionfly-mecoptera-nuptial-gifts",
+      "title": "Scorpionflies: nuptial gifts, hangingflies and beaked heads",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/heteropod-atlanta-transparent-swimming-snails.html",
+      "url": "https://d-fly.pages.dev/papers/scorpionfly-mecoptera-nuptial-gifts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "janthina-violet-snail-bubble-raft",
-      "title": "Janthina: violet snails floating on bubble rafts at the sea surface",
+      "slug": "sipunculan-peanut-worm-introvert-burrows",
+      "title": "Sipunculans: peanut worms, retractable introverts and sediment burrows",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/janthina-violet-snail-bubble-raft.html",
+      "url": "https://d-fly.pages.dev/papers/sipunculan-peanut-worm-introvert-burrows.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "loriciferan-anoxic-sediment-lorica",
-      "title": "Loriciferans in anoxic sediment: the lorica and life without oxygen",
+      "slug": "snakefly-raphidioptera-bark-predators",
+      "title": "Snakeflies: elongated prothoraxes and bark-hunting larvae",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/loriciferan-anoxic-sediment-lorica.html",
+      "url": "https://d-fly.pages.dev/papers/snakefly-raphidioptera-bark-predators.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "magnapinna-bigfin-squid-elbowed-arms",
-      "title": "Magnapinna: bigfin squids with elbowed arms in the deep ocean",
+      "slug": "solifuge-camel-spider-jaws-desert",
+      "title": "Solifuges: camel spiders, giant chelicerae and desert night hunting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/magnapinna-bigfin-squid-elbowed-arms.html",
+      "url": "https://d-fly.pages.dev/papers/solifuge-camel-spider-jaws-desert.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "mantophasmatodean-heelwalker-namib-desert",
-      "title": "Mantophasmatodeans: heelwalkers, a new insect order from the Namib",
+      "slug": "stalked-jellyfish-staurozoan-kelp-attachment",
+      "title": "Stalked jellyfishes: staurozoans anchored to kelp in cold shallows",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mantophasmatodean-heelwalker-namib-desert.html",
+      "url": "https://d-fly.pages.dev/papers/stalked-jellyfish-staurozoan-kelp-attachment.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "metridium-plumose-anemone-filter-feeding",
-      "title": "Metridium: plumose anemones filtering currents on cold-water reefs",
+      "slug": "strepsipteran-twisted-wing-endoparasites",
+      "title": "Strepsipterans: twisted-wing parasites feminising their insect hosts",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/metridium-plumose-anemone-filter-feeding.html",
+      "url": "https://d-fly.pages.dev/papers/strepsipteran-twisted-wing-endoparasites.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "micrognathozoan-limnognathia-moss-springs",
-      "title": "Micrognathozoans: Limnognathia, complex jaws and cold moss springs",
+      "slug": "tadpole-shrimp-triops-ephemeral-pools",
+      "title": "Tadpole shrimps: Triops racing through ephemeral desert pools",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/micrognathozoan-limnognathia-moss-springs.html",
+      "url": "https://d-fly.pages.dev/papers/tadpole-shrimp-triops-ephemeral-pools.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "mysid-opossum-shrimp-brood-pouch",
-      "title": "Mysids: opossum shrimps brooding young in a marsupium",
+      "slug": "talitrid-sandhopper-beach-wrack-navigation",
+      "title": "Talitrid sandhoppers: beach wrack, sun compasses and night foraging",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mysid-opossum-shrimp-brood-pouch.html",
+      "url": "https://d-fly.pages.dev/papers/talitrid-sandhopper-beach-wrack-navigation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "mystacocarid-interstitial-crustacean-beaches",
-      "title": "Mystacocarids: moustache shrimps living between beach sand grains",
+      "slug": "tanaidacean-tube-dwelling-peracarids",
+      "title": "Tanaidaceans: tube-dwelling peracarids grazing detritus in sediment",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mystacocarid-interstitial-crustacean-beaches.html",
+      "url": "https://d-fly.pages.dev/papers/tanaidacean-tube-dwelling-peracarids.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "palpigrade-microwhip-scorpion-soil",
-      "title": "Palpigrades: microwhip scorpions in soil pores and cave darkness",
+      "slug": "webspinner-silk-galleries-bark",
+      "title": "Webspinners: silk galleries spun from front feet on bark and stone",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/palpigrade-microwhip-scorpion-soil.html",
+      "url": "https://d-fly.pages.dev/papers/webspinner-silk-galleries-bark.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "pentastomid-tongue-worm-reptile-parasites",
-      "title": "Pentastomids: tongue worms parasitising reptile lungs and airways",
+      "slug": "zoanthid-colonial-anemone-toxins",
+      "title": "Zoanthids: colonial anemones, palytoxin and reef surface carpets",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pentastomid-tongue-worm-reptile-parasites.html",
+      "url": "https://d-fly.pages.dev/papers/zoanthid-colonial-anemone-toxins.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "phoronid-horseshoe-worm-lophophore-tubes",
-      "title": "Phoronids: horseshoe worms, lophophores and chitinous tubes in sediment",
+      "slug": "zorapteran-angel-insect-rotting-wood",
+      "title": "Zorapterans: angel insects shedding wings inside rotting wood",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/phoronid-horseshoe-worm-lophophore-tubes.html",
+      "url": "https://d-fly.pages.dev/papers/zorapteran-angel-insect-rotting-wood.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "proturan-conehead-soil-hexapods",
-      "title": "Proturans: conehead hexapods walking on four legs through soil",
+      "slug": "lepraria-incana-dust-lichen-shaded-walls-bark",
+      "title": "Lepraria incana dust lichen coats shaded walls and bark with grey granules",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/proturan-conehead-soil-hexapods.html",
+      "url": "https://d-fly.pages.dev/papers/lepraria-incana-dust-lichen-shaded-walls-bark.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "pseudoscorpion-phoresy-book-scorpions",
-      "title": "Pseudoscorpions: book scorpions, silk nests and phoretic journeys",
+      "slug": "micrasterias-rotata-desmid-semicell-symmetry-peat-pools",
+      "title": "Micrasterias rotata desmid builds ornate semicells in acid peat pools",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pseudoscorpion-phoresy-book-scorpions.html",
+      "url": "https://d-fly.pages.dev/papers/micrasterias-rotata-desmid-semicell-symmetry-peat-pools.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "renilla-sea-pansy-bioluminescent-colonies",
-      "title": "Renilla: sea pansies glowing blue in sandy shallows",
+      "slug": "microcystis-aeruginosa-cyanobacterial-blooms-lake-toxins",
+      "title": "Microcystis aeruginosa cyanobacterial scums release microcystins in warm lakes",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/renilla-sea-pansy-bioluminescent-colonies.html",
+      "url": "https://d-fly.pages.dev/papers/microcystis-aeruginosa-cyanobacterial-blooms-lake-toxins.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "ricinuleid-hooded-tickspider-rainforest-litter",
-      "title": "Ricinuleids: hooded tickspiders with a movable cucullus shield",
+      "slug": "nypa-fruticans-nipa-palm-tidal-rivers-southeast-asia",
+      "title": "Nypa fruticans nipa palm lines tidal rivers of Southeast Asia",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ricinuleid-hooded-tickspider-rainforest-litter.html",
+      "url": "https://d-fly.pages.dev/papers/nypa-fruticans-nipa-palm-tidal-rivers-southeast-asia.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "halimeda-tuna-calcified-green-alga-reef-sand-production",
-      "title": "Halimeda tuna calcified segments crumble into reef sand across tropical lagoons",
+      "slug": "parmelia-sulcata-shield-lichen-bark-air-quality",
+      "title": "Parmelia sulcata shield lichen maps air quality on tree bark",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/halimeda-tuna-calcified-green-alga-reef-sand-production.html",
+      "url": "https://d-fly.pages.dev/papers/parmelia-sulcata-shield-lichen-bark-air-quality.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "heliamphora-nutans-sun-pitcher-tepui-summit-rain",
-      "title": "Heliamphora nutans sun pitcher drains excess rain on tepui summits",
+      "slug": "peltigera-canina-dog-lichen-nitrogen-fixing-cyanobacteria",
+      "title": "Peltigera canina dog lichen fixes nitrogen through cyanobacterial partners",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/heliamphora-nutans-sun-pitcher-tepui-summit-rain.html",
+      "url": "https://d-fly.pages.dev/papers/peltigera-canina-dog-lichen-nitrogen-fixing-cyanobacteria.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "hydnora-africana-underground-parasite-beetle-pollination-karoo",
-      "title": "Hydnora africana hides underground and traps beetles for pollination in the Karoo",
+      "slug": "pereskia-aculeata-leafy-cactus-ancestral-traits-brazil",
+      "title": "Pereskia aculeata leafy cactus retains ancestral leaves in Brazilian forests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hydnora-africana-underground-parasite-beetle-pollination-karoo.html",
+      "url": "https://d-fly.pages.dev/papers/pereskia-aculeata-leafy-cactus-ancestral-traits-brazil.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "hydnum-repandum-hedgehog-mushroom-tooth-spores-woods",
-      "title": "Hydnum repandum hedgehog mushroom drops spores from teeth under woodland caps",
+      "slug": "phyllospadix-torreyi-surfgrass-rocky-shores-pacific",
+      "title": "Phyllospadix torreyi surfgrass clings to wave beaten rocky Pacific shores",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hydnum-repandum-hedgehog-mushroom-tooth-spores-woods.html",
+      "url": "https://d-fly.pages.dev/papers/phyllospadix-torreyi-surfgrass-rocky-shores-pacific.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "inonotus-obliquus-chaga-birch-canker-northern-forests",
-      "title": "Inonotus obliquus chaga forms sterile cankers on birch in northern forests",
+      "slug": "physarum-polycephalum-slime-mould-network-optimisation",
+      "title": "Physarum polycephalum slime mould builds efficient networks without a brain",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/inonotus-obliquus-chaga-birch-canker-northern-forests.html",
+      "url": "https://d-fly.pages.dev/papers/physarum-polycephalum-slime-mould-network-optimisation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "isoetes-lacustris-quillwort-lake-bottoms-carbon-uptake",
-      "title": "Isoetes lacustris quillwort absorbs carbon through roots on lake bottoms",
+      "slug": "pyrocystis-fusiformis-bioluminescent-dinoflagellate-night-seas",
+      "title": "Pyrocystis fusiformis flashes blue light when disturbed in night seas",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/isoetes-lacustris-quillwort-lake-bottoms-carbon-uptake.html",
+      "url": "https://d-fly.pages.dev/papers/pyrocystis-fusiformis-bioluminescent-dinoflagellate-night-seas.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "karenia-brevis-red-tide-brevetoxin-florida-coasts",
-      "title": "Karenia brevis red tides release brevetoxins along Florida Gulf coasts",
+      "slug": "ramalina-farinacea-shrubby-lichen-coastal-rocks-bark",
+      "title": "Ramalina farinacea shrubby lichen colonises coastal rocks and wayside trees",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/karenia-brevis-red-tide-brevetoxin-florida-coasts.html",
+      "url": "https://d-fly.pages.dev/papers/ramalina-farinacea-shrubby-lichen-coastal-rocks-bark.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "lactarius-deliciosus-saffron-milkcap-pine-forests-mediterranean",
-      "title": "Lactarius deliciosus saffron milkcap bleeds orange latex in Mediterranean pine forests",
+      "slug": "rhipsalis-baccifera-mistletoe-cactus-old-world-dispersal",
+      "title": "Rhipsalis baccifera mistletoe cactus reached the Old World by bird dispersal",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lactarius-deliciosus-saffron-milkcap-pine-forests-mediterranean.html",
+      "url": "https://d-fly.pages.dev/papers/rhipsalis-baccifera-mistletoe-cactus-old-world-dispersal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
