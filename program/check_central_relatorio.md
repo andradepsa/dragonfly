@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:11:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:12:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 8075
+- catalogo_total: 8134
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:11:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4822
+- restantes: 4856
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4822
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4856
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS crossbow-cam-easing-and-draw-force-near-full-cocking
-- titulo: Crossbow cam easing and draw force near full cocking
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/crossbow-cam-easing-and-draw-force-near-full-cocking.html
+### PASS a-par-and-ao-par-on-a-currency-exchange-board-at-a-border-town
+- titulo: A par and ao par on a currency exchange board at a border town
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/a-par-and-ao-par-on-a-currency-exchange-board-at-a-border-town.html
 - erro: nenhum
 
-### PASS cup-anemometer-rotor-overspeeding-in-gusty-rooftop-wind
-- titulo: Cup anemometer rotor overspeeding in gusty rooftop wind
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/cup-anemometer-rotor-overspeeding-in-gusty-rooftop-wind.html
+### PASS a-purpose-phrase-on-a-neighbourhood-club-notice-board-and-a-kinship-adjective
+- titulo: A purpose phrase on a neighbourhood club notice board and a kinship adjective
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/a-purpose-phrase-on-a-neighbourhood-club-notice-board-and-a-kinship-adjective.html
 - erro: nenhum
 
-### PASS curling-stone-curl-and-pebble-ice-grip-asymmetry-on-a-rink-sheet
-- titulo: Curling stone curl and pebble ice grip asymmetry on a rink sheet
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/curling-stone-curl-and-pebble-ice-grip-asymmetry-on-a-rink-sheet.html
+### PASS a-senha-da-porta-in-a-short-stay-check-in-message-and-order-in-arrival-instructions
+- titulo: A senha da porta in a short stay check in message and order in arrival instructions
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/a-senha-da-porta-in-a-short-stay-check-in-message-and-order-in-arrival-instructions.html
 - erro: nenhum
 
-### PASS diabolo-axle-spin-decay-and-string-climb-control-in-juggling
-- titulo: Diabolo axle spin decay and string climb control in juggling
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/diabolo-axle-spin-decay-and-string-climb-control-in-juggling.html
+### PASS acerca-de-a-cerca-de-and-ha-cerca-de-in-a-roadworks-distance-report
+- titulo: Acerca de a cerca de and ha cerca de in a roadworks distance report
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/acerca-de-a-cerca-de-and-ha-cerca-de-in-a-roadworks-distance-report.html
 - erro: nenhum
 
-### PASS district-heating-buried-pipe-insulation-and-soil-moisture-loss
-- titulo: District heating buried pipe insulation and soil moisture loss
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/district-heating-buried-pipe-insulation-and-soil-moisture-loss.html
+### PASS agorinha-in-a-clinic-queue-and-a-small-word-that-stretches-waiting-time
+- titulo: Agorinha in a clinic queue and a small word that stretches waiting time
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/agorinha-in-a-clinic-queue-and-a-small-word-that-stretches-waiting-time.html
 - erro: nenhum
 
-### PASS drone-propeller-wash-ground-cushion-and-hover-height-stability
-- titulo: Drone propeller wash ground cushion and hover height stability
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/drone-propeller-wash-ground-cushion-and-hover-height-stability.html
+### PASS aperte-o-numero-on-a-museum-audio-guide-and-commands-for-a-borrowed-handset
+- titulo: Aperte o numero on a museum audio guide and commands for a borrowed handset
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/aperte-o-numero-on-a-museum-audio-guide-and-commands-for-a-borrowed-handset.html
 - erro: nenhum
 
-### PASS electric-guitar-pickup-height-and-magnetic-string-pull
-- titulo: Electric guitar pickup height and magnetic string pull
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/electric-guitar-pickup-height-and-magnetic-string-pull.html
+### PASS arroz-feijao-e-carne-called-at-a-market-stall-and-melody-across-a-shopping-list
+- titulo: Arroz feijao e carne called at a market stall and melody across a shopping list
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/arroz-feijao-e-carne-called-at-a-market-stall-and-melody-across-a-shopping-list.html
 - erro: nenhum
 
-### PASS fog-net-mesh-shade-ratio-and-droplet-capture-on-a-ridge
-- titulo: Fog net mesh shade ratio and droplet capture on a ridge
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/fog-net-mesh-shade-ratio-and-droplet-capture-on-a-ridge.html
+### PASS bastante-gente-beside-bastantes-sacolas-at-a-wholesale-market-gate
+- titulo: Bastante gente beside bastantes sacolas at a wholesale market gate
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/bastante-gente-beside-bastantes-sacolas-at-a-wholesale-market-gate.html
 - erro: nenhum
 
-### PASS geothermal-borehole-grout-conductivity-and-ground-loop-temperature
-- titulo: Geothermal borehole grout conductivity and ground loop temperature
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/geothermal-borehole-grout-conductivity-and-ground-loop-temperature.html
+### PASS bem-vindos-on-a-guesthouse-sign-and-agreement-inside-a-welcome-word
+- titulo: Bem vindos on a guesthouse sign and agreement inside a welcome word
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/bem-vindos-on-a-guesthouse-sign-and-agreement-inside-a-welcome-word.html
 - erro: nenhum
 
-### PASS hair-hygrometer-strand-length-and-humidity-lag-indoors
-- titulo: Hair hygrometer strand length and humidity lag indoors
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/hair-hygrometer-strand-length-and-humidity-lag-indoors.html
+### PASS cachorro-preto-pequeno-e-docil-on-a-lost-dog-poster-and-order-among-describing-words
+- titulo: Cachorro preto pequeno e docil on a lost dog poster and order among describing words
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/cachorro-preto-pequeno-e-docil-on-a-lost-dog-poster-and-order-among-describing-words.html
 - erro: nenhum
 
-### PASS hammer-throw-wire-tension-and-release-angle-from-the-circle
-- titulo: Hammer throw wire tension and release angle from the circle
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/hammer-throw-wire-tension-and-release-angle-from-the-circle.html
+### PASS com-acucar-ou-sem-at-a-juice-bar-and-a-missing-noun-hearers-supply
+- titulo: Com acucar ou sem at a juice bar and a missing noun hearers supply
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/com-acucar-ou-sem-at-a-juice-bar-and-a-missing-noun-hearers-supply.html
 - erro: nenhum
 
-### PASS hang-glider-weight-shift-control-bar-pressure-in-a-thermal-turn
-- titulo: Hang glider weight shift control bar pressure in a thermal turn
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/hang-glider-weight-shift-control-bar-pressure-in-a-thermal-turn.html
+### PASS conserto-on-a-repair-banner-beside-concerto-on-a-concert-poster
+- titulo: Conserto on a repair banner beside concerto on a concert poster
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/conserto-on-a-repair-banner-beside-concerto-on-a-concert-poster.html
 - erro: nenhum
 
-### PASS helicopter-rotor-blade-hinge-motion-and-lead-lag-damping
-- titulo: Helicopter rotor blade hinge motion and lead lag damping
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/helicopter-rotor-blade-hinge-motion-and-lead-lag-damping.html
+### PASS custou-caro-beside-pneu-caro-in-tyre-shop-talk-about-price
+- titulo: Custou caro beside pneu caro in tyre shop talk about price
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/custou-caro-beside-pneu-caro-in-tyre-shop-talk-about-price.html
 - erro: nenhum
 
-### PASS high-jump-bar-clearance-with-body-mass-centre-passing-underneath
-- titulo: High jump bar clearance with body mass centre passing underneath
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/high-jump-bar-clearance-with-body-mass-centre-passing-underneath.html
+### PASS de-encontro-a-and-ao-encontro-de-in-a-residents-meeting-notice
+- titulo: De encontro a and ao encontro de in a residents meeting notice
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/de-encontro-a-and-ao-encontro-de-in-a-residents-meeting-notice.html
 - erro: nenhum
 
-### PASS hula-hoop-waist-driving-phase-and-hoop-radius-choice
-- titulo: Hula hoop waist driving phase and hoop radius choice
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/hula-hoop-waist-driving-phase-and-hoop-radius-choice.html
+### PASS demais-and-de-mais-beside-market-scales-and-a-heap-of-oranges
+- titulo: Demais and de mais beside market scales and a heap of oranges
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/demais-and-de-mais-beside-market-scales-and-a-heap-of-oranges.html
 - erro: nenhum
 
-### PASS ice-hockey-slapshot-blade-bend-and-puck-launch-speed
-- titulo: Ice hockey slapshot blade bend and puck launch speed
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/ice-hockey-slapshot-blade-bend-and-puck-launch-speed.html
+### PASS demolir-and-colorir-in-a-renovation-quote-and-verbs-that-dodge-some-persons
+- titulo: Demolir and colorir in a renovation quote and verbs that dodge some persons
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/demolir-and-colorir-in-a-renovation-quote-and-verbs-that-dodge-some-persons.html
 - erro: nenhum
 
-### PASS ice-storage-cooling-melt-rate-and-afternoon-peak-shaving
-- titulo: Ice storage cooling melt rate and afternoon peak shaving
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/ice-storage-cooling-melt-rate-and-afternoon-peak-shaving.html
+### PASS desejavel-experiencia-in-a-job-advertisement-and-a-requirement-softened-on-purpose
+- titulo: Desejavel experiencia in a job advertisement and a requirement softened on purpose
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/desejavel-experiencia-in-a-job-advertisement-and-a-requirement-softened-on-purpose.html
 - erro: nenhum
 
-### PASS javelin-shaft-vibration-and-cord-grip-release-at-the-runway
-- titulo: Javelin shaft vibration and cord grip release at the runway
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/javelin-shaft-vibration-and-cord-grip-release-at-the-runway.html
+### PASS dia-sim-dia-nao-on-a-nursery-watering-card-and-rhythm-in-an-alternating-instruction
+- titulo: Dia sim dia nao on a nursery watering card and rhythm in an alternating instruction
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/dia-sim-dia-nao-on-a-nursery-watering-card-and-rhythm-in-an-alternating-instruction.html
 - erro: nenhum
 
-### PASS juggling-cascade-throw-timing-and-dwell-ratio-on-stage
-- titulo: Juggling cascade throw timing and dwell ratio on stage
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/juggling-cascade-throw-timing-and-dwell-ratio-on-stage.html
+### PASS ele-interveio-in-meeting-minutes-and-the-verb-that-borrows-from-vir
+- titulo: Ele interveio in meeting minutes and the verb that borrows from vir
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/ele-interveio-in-meeting-minutes-and-the-verb-that-borrows-from-vir.html
 - erro: nenhum
 
-### PASS jump-rope-wave-speed-and-handle-rotation-rhythm
-- titulo: Jump rope wave speed and handle rotation rhythm
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/jump-rope-wave-speed-and-handle-rotation-rhythm.html
+### PASS encorpado-seco-and-frutado-on-a-wine-list-and-taste-described-through-body-and-weather
+- titulo: Encorpado seco and frutado on a wine list and taste described through body and weather
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/encorpado-seco-and-frutado-on-a-wine-list-and-taste-described-through-body-and-weather.html
 - erro: nenhum
 
-### PASS kaplan-turbine-blade-pitch-and-river-head-variation
-- titulo: Kaplan turbine blade pitch and river head variation
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/kaplan-turbine-blade-pitch-and-river-head-variation.html
+### PASS faz-por-dez-at-a-secondhand-stall-and-a-bargain-shaped-as-a-question
+- titulo: Faz por dez at a secondhand stall and a bargain shaped as a question
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/faz-por-dez-at-a-secondhand-stall-and-a-bargain-shaped-as-a-question.html
 - erro: nenhum
 
-### PASS lacrosse-pocket-depth-and-release-whip-on-a-hard-shot
-- titulo: Lacrosse pocket depth and release whip on a hard shot
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/lacrosse-pocket-depth-and-release-whip-on-a-hard-shot.html
+### PASS franquia-de-dados-in-a-mobile-plan-and-a-borrowed-word-for-a-monthly-allowance
+- titulo: Franquia de dados in a mobile plan and a borrowed word for a monthly allowance
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/franquia-de-dados-in-a-mobile-plan-and-a-borrowed-word-for-a-monthly-allowance.html
 - erro: nenhum
 
-### PASS lithotripter-shock-wave-focus-and-kidney-stone-breakup
-- titulo: Lithotripter shock wave focus and kidney stone breakup
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/lithotripter-shock-wave-focus-and-kidney-stone-breakup.html
+### PASS guerra-queijo-and-cinquenta-in-a-dictation-and-the-two-jobs-of-letter-u
+- titulo: Guerra queijo and cinquenta in a dictation and the two jobs of letter u
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/guerra-queijo-and-cinquenta-in-a-dictation-and-the-two-jobs-of-letter-u.html
 - erro: nenhum
 
-### PASS loudspeaker-port-tuning-and-helmholtz-resonance-in-a-bookshelf-cabinet
-- titulo: Loudspeaker port tuning and Helmholtz resonance in a bookshelf cabinet
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/loudspeaker-port-tuning-and-helmholtz-resonance-in-a-bookshelf-cabinet.html
+### PASS ha-dois-dias-and-daqui-a-dois-dias-on-a-parcel-receipt
+- titulo: Ha dois dias and daqui a dois dias on a parcel receipt
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/ha-dois-dias-and-daqui-a-dois-dias-on-a-parcel-receipt.html
 - erro: nenhum
 
-### PASS optical-coherence-tomography-retinal-layer-echoes-and-scan-depth
-- titulo: Optical coherence tomography retinal layer echoes and scan depth
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/optical-coherence-tomography-retinal-layer-echoes-and-scan-depth.html
+### PASS ja-chegou-beside-ainda-nao-chegou-at-a-rural-bus-depot-board
+- titulo: Ja chegou beside ainda nao chegou at a rural bus depot board
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/ja-chegou-beside-ainda-nao-chegou-at-a-rural-bus-depot-board.html
 - erro: nenhum
