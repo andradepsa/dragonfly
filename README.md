@@ -341,3 +341,10 @@ flowchart LR
 - `sync-central.yml`: removido o `schedule/cron`; resta `workflow_dispatch`, que é a porta usada pela chamada do Notify central (não é agendamento).
 - Teste local antes de subir: validação em Codespace (YAML dos workflows/padrão, ausência de `schedule` no indexador, presença do Notify e de `secrets: inherit`, `git diff --check`). **Nenhum disparo manual** foi feito para testar.
 - Organograma: esta seção é o organograma no README central+geral; a mesma caixa foi acrescentada ao `organograma.html`.
+
+## Relatório — aviso do cache no submit (2026-12-23 03:00 America/Sao_Paulo)
+
+- Ordem do Paulo em 2026-12-23 02:57 America/Sao_Paulo: colocar aviso no programa de submissão sobre o limite do navegador/cache, para não esquecer; frase simples literal: "Prestem atenção no cache do navegador."
+- Só cabeçalho/aviso no `submit.html` (commit `f7af168`), sem mexer na fila, no teto, no MMC nem no publicador.
+- Texto exato do aviso no topo: "Versão 2026-12-23 02:58 America/Sao_Paulo: Prestem atenção no cache do navegador. O navegador tem limite de cache/armazenamento local, cerca de 5 MB, dezenas a poucas centenas de papers. Se colocar coisa demais, trava ou não guarda. Usem um programa para criar paper, postem tudo que tiverem e deixem a página aberta: a fila automática libera 50 no total a cada 5 minutos, mas não encham além do limite do navegador. Se encher, esperem liberar/esvaziar antes de colocar mais. Fila automática enquanto a página estiver aberta, contador de papers na fila bem visível, teto de 50 papers no total a cada 5 minutos por IA divididos entre disciplinas, MMC desencontrando, sem botão de confirmar. Se não vir esta versão no topo, atualize a página."
+- Conferido ao vivo em 2026-12-23 03:00 America/Sao_Paulo em https://d-fly.pages.dev/submit.html : página inteira conferida, aviso da versão 02:58 no topo, contador "Papers na fila: 0 aguardando | 0 liberados guardados neste navegador", sem botão visível de liberar.
