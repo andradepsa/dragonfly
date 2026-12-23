@@ -61,5 +61,7 @@ var t=setInterval(function(){i.value=s.slice(0,++n);if(n>=s.length){clearInterva
 
 
 var qf=new URLSearchParams(location.search),ff=qf.get("file"),fto=qf.get("to")||"";if(ff){var ext=ff==="tex"?"tex":"pdf";if(fto.indexOf("https://andradepsa.github.io/dragonfly-")===0&&fto.slice(-(ext.length+8))==="article."+ext)location.replace(fto);else{var fd=(qf.get("discipline")||"").toLowerCase(),fs=qf.get("slug")||"";if(fd&&fs)location.replace("https://andradepsa.github.io/dragonfly-"+fd+"/articles/"+fs+"/article."+ext)}}
-  </script>
   
+var rp=location.pathname.match(/^\/(?:r|urn|api\/resolve)\/(.+)$/);if(rp&&!qf.get("code"))location.replace("/resolver?code="+rp[1]);
+
+  </script>
