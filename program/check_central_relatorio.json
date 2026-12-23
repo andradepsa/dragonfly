@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 01:43:22 -03",
+  "gerado_em": "2026-12-23 01:55:02 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6150
+    "restantes": 6125
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6150",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6125",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "giant-triton-crown-of-thorns-predator-reefs",
-      "title": "Giant triton snails as predators of crown-of-thorns starfish",
+      "slug": "zoanthid-palythoa-palytoxin-colonies-reef-flats",
+      "title": "Zoanthid colonies, palytoxin defence and reef flat competition",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/giant-triton-crown-of-thorns-predator-reefs.html",
+      "url": "https://d-fly.pages.dev/papers/zoanthid-palythoa-palytoxin-colonies-reef-flats.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "glass-sponge-euplectella-silica-lattice-deep-reefs",
-      "title": "Glass sponges, silica lattices and deep reef habitat building",
+      "slug": "common-degu-diurnal-colonies-communal-burrows-and-seed-dispersal",
+      "title": "Common degu: diurnal colonies, communal burrows and seed dispersal",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/glass-sponge-euplectella-silica-lattice-deep-reefs.html",
+      "url": "https://d-fly.pages.dev/papers/common-degu-diurnal-colonies-communal-burrows-and-seed-dispersal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "hydra-regeneration-stem-cells-budding-freshwater",
-      "title": "Hydra regeneration, stem cells and budding in fresh waters",
+      "slug": "alaska-salmon-carcass-riparian-nutrients",
+      "title": "Salmon carcasses and riparian forest nutrients in coastal Alaska watersheds",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hydra-regeneration-stem-cells-budding-freshwater.html",
+      "url": "https://d-fly.pages.dev/papers/alaska-salmon-carcass-riparian-nutrients.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "jewel-beetle-infrared-sensors-burned-forests",
-      "title": "Jewel beetles, infrared fire sensors and mating in burned forests",
+      "slug": "alpine-whitefish-ecotype-divergence-lakes",
+      "title": "Whitefish ecotypes in alpine lakes: gill rakers, depth and incipient speciation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/jewel-beetle-infrared-sensors-burned-forests.html",
+      "url": "https://d-fly.pages.dev/papers/alpine-whitefish-ecotype-divergence-lakes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "megarhyssa-ichneumon-ovipositor-wood-boring-hosts",
-      "title": "Megarhyssa ichneumons, long ovipositors and hosts hidden in dead wood",
+      "slug": "apoyo-midas-cichlid-sympatric-divergence",
+      "title": "Sympatric divergence of Midas cichlids in Lake Apoyo crater lake, Nicaragua",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/megarhyssa-ichneumon-ovipositor-wood-boring-hosts.html",
+      "url": "https://d-fly.pages.dev/papers/apoyo-midas-cichlid-sympatric-divergence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "mole-crab-swash-zone-filter-feeding-beaches",
-      "title": "Mole crabs, swash zone burrowing and filter feeding on sandy beaches",
+      "slug": "appalachian-mountaintop-mining-reclamation",
+      "title": "Mountaintop mining reclamation in Appalachia: compacted soils and forest return",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mole-crab-swash-zone-filter-feeding-beaches.html",
+      "url": "https://d-fly.pages.dev/papers/appalachian-mountaintop-mining-reclamation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "parchment-worm-bioluminescent-mucus-tubes-sediment",
-      "title": "Parchment worms, bioluminescent mucus and U-shaped sediment tubes",
+      "slug": "arizona-sky-islands-jaguar-corridor",
+      "title": "Sky island corridors in Arizona: jaguars, ocelots and border fence fragmentation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/parchment-worm-bioluminescent-mucus-tubes-sediment.html",
+      "url": "https://d-fly.pages.dev/papers/arizona-sky-islands-jaguar-corridor.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "pisaster-ochre-star-keystone-predator-shores",
-      "title": "Pisaster ochre stars, keystone predation and rocky shore diversity",
+      "slug": "australian-alps-snow-gum-dieback-beetles",
+      "title": "Snow gum dieback in the Australian Alps: wood-boring beetles and drought stress",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pisaster-ochre-star-keystone-predator-shores.html",
+      "url": "https://d-fly.pages.dev/papers/australian-alps-snow-gum-dieback-beetles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "pistol-shrimp-cavitation-snap-burrow-defence",
-      "title": "Pistol shrimp cavitation snaps, burrows and acoustic defence",
+      "slug": "ayeyarwady-dolphin-cooperative-fishery-myanmar",
+      "title": "Irrawaddy dolphins and cooperative cast-net fishing on the Ayeyarwady River",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pistol-shrimp-cavitation-snap-burrow-defence.html",
+      "url": "https://d-fly.pages.dev/papers/ayeyarwady-dolphin-cooperative-fishery-myanmar.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "remipede-cave-crustacean-anchialine-eyes-absent",
-      "title": "Remipede cave crustaceans and anchialine groundwater food webs",
+      "slug": "azores-laurisilva-cloud-forest-invasives",
+      "title": "Azorean laurisilva cloud forest: endemic junipers and invasive ginger control",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/remipede-cave-crustacean-anchialine-eyes-absent.html",
+      "url": "https://d-fly.pages.dev/papers/azores-laurisilva-cloud-forest-invasives.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "resin-assassin-bug-sticky-legs-ambush",
-      "title": "Resin assassin bugs, sticky forelegs and ambush hunting on shrubs",
+      "slug": "british-columbia-stickleback-benthic-limnetic-pairs",
+      "title": "Benthic and limnetic stickleback pairs: ecological speciation in young British Columbia lakes",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/resin-assassin-bug-sticky-legs-ambush.html",
+      "url": "https://d-fly.pages.dev/papers/british-columbia-stickleback-benthic-limnetic-pairs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "sacculina-parasitic-barnacle-crab-castration",
-      "title": "Sacculina parasitic barnacles, rootlets and crab castration",
+      "slug": "bwindi-gorilla-buffer-tea-plantations",
+      "title": "Tea buffer plantations around Bwindi: gorilla crop raiding and forest edge management",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sacculina-parasitic-barnacle-crab-castration.html",
+      "url": "https://d-fly.pages.dev/papers/bwindi-gorilla-buffer-tea-plantations.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "sea-apple-filter-feeding-toxic-skin-reefs",
-      "title": "Sea apples, filter feeding tentacles and toxic skin defences",
+      "slug": "cairngorms-caledonian-pinewood-deer-management",
+      "title": "Caledonian pinewood recovery in the Cairngorms: red deer density and seedling escape",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sea-apple-filter-feeding-toxic-skin-reefs.html",
+      "url": "https://d-fly.pages.dev/papers/cairngorms-caledonian-pinewood-deer-management.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "sea-gooseberry-pleurobrachia-comb-rows-prey",
-      "title": "Sea gooseberries, comb rows and predation on copepod plankton",
+      "slug": "caribbean-anolis-ecomorph-convergence",
+      "title": "Anolis ecomorph convergence across Caribbean islands: repeated evolution of perch specialists",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sea-gooseberry-pleurobrachia-comb-rows-prey.html",
+      "url": "https://d-fly.pages.dev/papers/caribbean-anolis-ecomorph-convergence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "sea-pen-colonial-polyps-soft-sediment-gardens",
-      "title": "Sea pens, colonial polyps and gardens on soft deep sediments",
+      "slug": "daphne-major-finch-beak-hybridisation",
+      "title": "Beak evolution and hybridisation among Darwin finches on Daphne Major",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sea-pen-colonial-polyps-soft-sediment-gardens.html",
+      "url": "https://d-fly.pages.dev/papers/daphne-major-finch-beak-hybridisation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "sea-pig-abyssal-holothurian-detritus-feeding",
-      "title": "Sea pigs, abyssal detritus feeding and leg-like tube feet",
+      "slug": "dhofar-fog-woodland-monsoon-arabia",
+      "title": "Fog woodlands of Dhofar: monsoon cloud, frankincense trees and Arabian leopards",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sea-pig-abyssal-holothurian-detritus-feeding.html",
+      "url": "https://d-fly.pages.dev/papers/dhofar-fog-woodland-monsoon-arabia.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "stalked-crinoid-sea-lily-deep-currents",
-      "title": "Stalked crinoids, sea lilies and feeding in deep currents",
+      "slug": "donana-aquifer-strawberry-irrigation-wetlands",
+      "title": "Donana wetlands and strawberry irrigation: aquifer drawdown and marsh drying",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/stalked-crinoid-sea-lily-deep-currents.html",
+      "url": "https://d-fly.pages.dev/papers/donana-aquifer-strawberry-irrigation-wetlands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "tarantula-hawk-wasp-paralysing-sting-spider-hosts",
-      "title": "Tarantula hawk wasps, paralysing stings and spider hosts in deserts",
+      "slug": "dung-beetle-mammal-decline-seed-burial",
+      "title": "Dung beetles, mammal decline and secondary seed dispersal in tropical forests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tarantula-hawk-wasp-paralysing-sting-spider-hosts.html",
+      "url": "https://d-fly.pages.dev/papers/dung-beetle-mammal-decline-seed-burial.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "tubastraea-sun-coral-invasive-reefs-shipwrecks",
-      "title": "Tubastraea sun corals, invasion of reefs, rigs and shipwrecks",
+      "slug": "galapagos-scalesia-forest-blackberry-invasion",
+      "title": "Scalesia forest of the Galapagos highlands: invasive blackberry and finch habitat",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tubastraea-sun-coral-invasive-reefs-shipwrecks.html",
+      "url": "https://d-fly.pages.dev/papers/galapagos-scalesia-forest-blackberry-invasion.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "tusk-shell-burrowing-captacula-sediment-feeding",
-      "title": "Tusk shells, burrowing tubes and captacula feeding in sediments",
+      "slug": "gishwati-forest-corridor-chimpanzee-rwanda",
+      "title": "Gishwati forest restoration in Rwanda: chimpanzee corridors through tea landscapes",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tusk-shell-burrowing-captacula-sediment-feeding.html",
+      "url": "https://d-fly.pages.dev/papers/gishwati-forest-corridor-chimpanzee-rwanda.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "vampire-squid-oxygen-minimum-zones-detritus",
-      "title": "Vampire squid in oxygen minimum zones feeding on marine snow",
+      "slug": "gorongosa-floodplain-restoration-mozambique",
+      "title": "Gorongosa floodplain restoration: antelope recovery, lions and Lake Urema dynamics",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/vampire-squid-oxygen-minimum-zones-detritus.html",
+      "url": "https://d-fly.pages.dev/papers/gorongosa-floodplain-restoration-mozambique.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "velella-by-the-wind-sailor-surface-drift",
-      "title": "Velella by-the-wind sailors, sails and surface drift strandings",
+      "slug": "guanacaste-dry-forest-restoration-fire",
+      "title": "Guanacaste dry forest restoration: fire exclusion, seed dispersal and pasture recovery",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/velella-by-the-wind-sailor-surface-drift.html",
+      "url": "https://d-fly.pages.dev/papers/guanacaste-dry-forest-restoration-fire.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "velvet-ant-wingless-females-cow-killer-sting",
-      "title": "Velvet ant wingless females, dense setae and solitary parasitoid life",
+      "slug": "heliconius-butterfly-mimicry-hybrid-speciation",
+      "title": "Heliconius butterflies and hybrid speciation: mimicry patterns, host plants and gene flow",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/velvet-ant-wingless-females-cow-killer-sting.html",
+      "url": "https://d-fly.pages.dev/papers/heliconius-butterfly-mimicry-hybrid-speciation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "venus-girdle-cestum-ribbon-swimming-plankton",
-      "title": "Venus girdle ctenophores, ribbon swimming and plankton capture",
+      "slug": "himalaya-rhododendron-treeline-advance",
+      "title": "Rhododendron treeline advance in the Himalaya under warming and grazing release",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/venus-girdle-cestum-ribbon-swimming-plankton.html",
+      "url": "https://d-fly.pages.dev/papers/himalaya-rhododendron-treeline-advance.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "whirligig-beetle-divided-eyes-surface-swimming",
-      "title": "Whirligig beetles, divided eyes and surface swimming on still ponds",
+      "slug": "howea-palm-soil-speciation-lord-howe",
+      "title": "Soil-driven speciation of Howea palms on Lord Howe Island: calcarenite and volcanic ground",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/whirligig-beetle-divided-eyes-surface-swimming.html",
+      "url": "https://d-fly.pages.dev/papers/howea-palm-soil-speciation-lord-howe.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

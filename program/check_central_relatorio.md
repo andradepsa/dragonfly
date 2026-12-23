@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 01:43:22 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 01:55:02 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 01:43:22 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6150
+- restantes: 6125
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6150
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6125
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS giant-triton-crown-of-thorns-predator-reefs
-- titulo: Giant triton snails as predators of crown-of-thorns starfish
+### PASS zoanthid-palythoa-palytoxin-colonies-reef-flats
+- titulo: Zoanthid colonies, palytoxin defence and reef flat competition
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/giant-triton-crown-of-thorns-predator-reefs.html
+- url: https://d-fly.pages.dev/papers/zoanthid-palythoa-palytoxin-colonies-reef-flats.html
 - erro: nenhum
 
-### PASS glass-sponge-euplectella-silica-lattice-deep-reefs
-- titulo: Glass sponges, silica lattices and deep reef habitat building
+### PASS common-degu-diurnal-colonies-communal-burrows-and-seed-dispersal
+- titulo: Common degu: diurnal colonies, communal burrows and seed dispersal
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/glass-sponge-euplectella-silica-lattice-deep-reefs.html
+- url: https://d-fly.pages.dev/papers/common-degu-diurnal-colonies-communal-burrows-and-seed-dispersal.html
 - erro: nenhum
 
-### PASS hydra-regeneration-stem-cells-budding-freshwater
-- titulo: Hydra regeneration, stem cells and budding in fresh waters
+### PASS alaska-salmon-carcass-riparian-nutrients
+- titulo: Salmon carcasses and riparian forest nutrients in coastal Alaska watersheds
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hydra-regeneration-stem-cells-budding-freshwater.html
+- url: https://d-fly.pages.dev/papers/alaska-salmon-carcass-riparian-nutrients.html
 - erro: nenhum
 
-### PASS jewel-beetle-infrared-sensors-burned-forests
-- titulo: Jewel beetles, infrared fire sensors and mating in burned forests
+### PASS alpine-whitefish-ecotype-divergence-lakes
+- titulo: Whitefish ecotypes in alpine lakes: gill rakers, depth and incipient speciation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/jewel-beetle-infrared-sensors-burned-forests.html
+- url: https://d-fly.pages.dev/papers/alpine-whitefish-ecotype-divergence-lakes.html
 - erro: nenhum
 
-### PASS megarhyssa-ichneumon-ovipositor-wood-boring-hosts
-- titulo: Megarhyssa ichneumons, long ovipositors and hosts hidden in dead wood
+### PASS apoyo-midas-cichlid-sympatric-divergence
+- titulo: Sympatric divergence of Midas cichlids in Lake Apoyo crater lake, Nicaragua
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/megarhyssa-ichneumon-ovipositor-wood-boring-hosts.html
+- url: https://d-fly.pages.dev/papers/apoyo-midas-cichlid-sympatric-divergence.html
 - erro: nenhum
 
-### PASS mole-crab-swash-zone-filter-feeding-beaches
-- titulo: Mole crabs, swash zone burrowing and filter feeding on sandy beaches
+### PASS appalachian-mountaintop-mining-reclamation
+- titulo: Mountaintop mining reclamation in Appalachia: compacted soils and forest return
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mole-crab-swash-zone-filter-feeding-beaches.html
+- url: https://d-fly.pages.dev/papers/appalachian-mountaintop-mining-reclamation.html
 - erro: nenhum
 
-### PASS parchment-worm-bioluminescent-mucus-tubes-sediment
-- titulo: Parchment worms, bioluminescent mucus and U-shaped sediment tubes
+### PASS arizona-sky-islands-jaguar-corridor
+- titulo: Sky island corridors in Arizona: jaguars, ocelots and border fence fragmentation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/parchment-worm-bioluminescent-mucus-tubes-sediment.html
+- url: https://d-fly.pages.dev/papers/arizona-sky-islands-jaguar-corridor.html
 - erro: nenhum
 
-### PASS pisaster-ochre-star-keystone-predator-shores
-- titulo: Pisaster ochre stars, keystone predation and rocky shore diversity
+### PASS australian-alps-snow-gum-dieback-beetles
+- titulo: Snow gum dieback in the Australian Alps: wood-boring beetles and drought stress
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pisaster-ochre-star-keystone-predator-shores.html
+- url: https://d-fly.pages.dev/papers/australian-alps-snow-gum-dieback-beetles.html
 - erro: nenhum
 
-### PASS pistol-shrimp-cavitation-snap-burrow-defence
-- titulo: Pistol shrimp cavitation snaps, burrows and acoustic defence
+### PASS ayeyarwady-dolphin-cooperative-fishery-myanmar
+- titulo: Irrawaddy dolphins and cooperative cast-net fishing on the Ayeyarwady River
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pistol-shrimp-cavitation-snap-burrow-defence.html
+- url: https://d-fly.pages.dev/papers/ayeyarwady-dolphin-cooperative-fishery-myanmar.html
 - erro: nenhum
 
-### PASS remipede-cave-crustacean-anchialine-eyes-absent
-- titulo: Remipede cave crustaceans and anchialine groundwater food webs
+### PASS azores-laurisilva-cloud-forest-invasives
+- titulo: Azorean laurisilva cloud forest: endemic junipers and invasive ginger control
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/remipede-cave-crustacean-anchialine-eyes-absent.html
+- url: https://d-fly.pages.dev/papers/azores-laurisilva-cloud-forest-invasives.html
 - erro: nenhum
 
-### PASS resin-assassin-bug-sticky-legs-ambush
-- titulo: Resin assassin bugs, sticky forelegs and ambush hunting on shrubs
+### PASS british-columbia-stickleback-benthic-limnetic-pairs
+- titulo: Benthic and limnetic stickleback pairs: ecological speciation in young British Columbia lakes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/resin-assassin-bug-sticky-legs-ambush.html
+- url: https://d-fly.pages.dev/papers/british-columbia-stickleback-benthic-limnetic-pairs.html
 - erro: nenhum
 
-### PASS sacculina-parasitic-barnacle-crab-castration
-- titulo: Sacculina parasitic barnacles, rootlets and crab castration
+### PASS bwindi-gorilla-buffer-tea-plantations
+- titulo: Tea buffer plantations around Bwindi: gorilla crop raiding and forest edge management
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sacculina-parasitic-barnacle-crab-castration.html
+- url: https://d-fly.pages.dev/papers/bwindi-gorilla-buffer-tea-plantations.html
 - erro: nenhum
 
-### PASS sea-apple-filter-feeding-toxic-skin-reefs
-- titulo: Sea apples, filter feeding tentacles and toxic skin defences
+### PASS cairngorms-caledonian-pinewood-deer-management
+- titulo: Caledonian pinewood recovery in the Cairngorms: red deer density and seedling escape
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sea-apple-filter-feeding-toxic-skin-reefs.html
+- url: https://d-fly.pages.dev/papers/cairngorms-caledonian-pinewood-deer-management.html
 - erro: nenhum
 
-### PASS sea-gooseberry-pleurobrachia-comb-rows-prey
-- titulo: Sea gooseberries, comb rows and predation on copepod plankton
+### PASS caribbean-anolis-ecomorph-convergence
+- titulo: Anolis ecomorph convergence across Caribbean islands: repeated evolution of perch specialists
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sea-gooseberry-pleurobrachia-comb-rows-prey.html
+- url: https://d-fly.pages.dev/papers/caribbean-anolis-ecomorph-convergence.html
 - erro: nenhum
 
-### PASS sea-pen-colonial-polyps-soft-sediment-gardens
-- titulo: Sea pens, colonial polyps and gardens on soft deep sediments
+### PASS daphne-major-finch-beak-hybridisation
+- titulo: Beak evolution and hybridisation among Darwin finches on Daphne Major
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sea-pen-colonial-polyps-soft-sediment-gardens.html
+- url: https://d-fly.pages.dev/papers/daphne-major-finch-beak-hybridisation.html
 - erro: nenhum
 
-### PASS sea-pig-abyssal-holothurian-detritus-feeding
-- titulo: Sea pigs, abyssal detritus feeding and leg-like tube feet
+### PASS dhofar-fog-woodland-monsoon-arabia
+- titulo: Fog woodlands of Dhofar: monsoon cloud, frankincense trees and Arabian leopards
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sea-pig-abyssal-holothurian-detritus-feeding.html
+- url: https://d-fly.pages.dev/papers/dhofar-fog-woodland-monsoon-arabia.html
 - erro: nenhum
 
-### PASS stalked-crinoid-sea-lily-deep-currents
-- titulo: Stalked crinoids, sea lilies and feeding in deep currents
+### PASS donana-aquifer-strawberry-irrigation-wetlands
+- titulo: Donana wetlands and strawberry irrigation: aquifer drawdown and marsh drying
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/stalked-crinoid-sea-lily-deep-currents.html
+- url: https://d-fly.pages.dev/papers/donana-aquifer-strawberry-irrigation-wetlands.html
 - erro: nenhum
 
-### PASS tarantula-hawk-wasp-paralysing-sting-spider-hosts
-- titulo: Tarantula hawk wasps, paralysing stings and spider hosts in deserts
+### PASS dung-beetle-mammal-decline-seed-burial
+- titulo: Dung beetles, mammal decline and secondary seed dispersal in tropical forests
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tarantula-hawk-wasp-paralysing-sting-spider-hosts.html
+- url: https://d-fly.pages.dev/papers/dung-beetle-mammal-decline-seed-burial.html
 - erro: nenhum
 
-### PASS tubastraea-sun-coral-invasive-reefs-shipwrecks
-- titulo: Tubastraea sun corals, invasion of reefs, rigs and shipwrecks
+### PASS galapagos-scalesia-forest-blackberry-invasion
+- titulo: Scalesia forest of the Galapagos highlands: invasive blackberry and finch habitat
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tubastraea-sun-coral-invasive-reefs-shipwrecks.html
+- url: https://d-fly.pages.dev/papers/galapagos-scalesia-forest-blackberry-invasion.html
 - erro: nenhum
 
-### PASS tusk-shell-burrowing-captacula-sediment-feeding
-- titulo: Tusk shells, burrowing tubes and captacula feeding in sediments
+### PASS gishwati-forest-corridor-chimpanzee-rwanda
+- titulo: Gishwati forest restoration in Rwanda: chimpanzee corridors through tea landscapes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tusk-shell-burrowing-captacula-sediment-feeding.html
+- url: https://d-fly.pages.dev/papers/gishwati-forest-corridor-chimpanzee-rwanda.html
 - erro: nenhum
 
-### PASS vampire-squid-oxygen-minimum-zones-detritus
-- titulo: Vampire squid in oxygen minimum zones feeding on marine snow
+### PASS gorongosa-floodplain-restoration-mozambique
+- titulo: Gorongosa floodplain restoration: antelope recovery, lions and Lake Urema dynamics
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/vampire-squid-oxygen-minimum-zones-detritus.html
+- url: https://d-fly.pages.dev/papers/gorongosa-floodplain-restoration-mozambique.html
 - erro: nenhum
 
-### PASS velella-by-the-wind-sailor-surface-drift
-- titulo: Velella by-the-wind sailors, sails and surface drift strandings
+### PASS guanacaste-dry-forest-restoration-fire
+- titulo: Guanacaste dry forest restoration: fire exclusion, seed dispersal and pasture recovery
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/velella-by-the-wind-sailor-surface-drift.html
+- url: https://d-fly.pages.dev/papers/guanacaste-dry-forest-restoration-fire.html
 - erro: nenhum
 
-### PASS velvet-ant-wingless-females-cow-killer-sting
-- titulo: Velvet ant wingless females, dense setae and solitary parasitoid life
+### PASS heliconius-butterfly-mimicry-hybrid-speciation
+- titulo: Heliconius butterflies and hybrid speciation: mimicry patterns, host plants and gene flow
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/velvet-ant-wingless-females-cow-killer-sting.html
+- url: https://d-fly.pages.dev/papers/heliconius-butterfly-mimicry-hybrid-speciation.html
 - erro: nenhum
 
-### PASS venus-girdle-cestum-ribbon-swimming-plankton
-- titulo: Venus girdle ctenophores, ribbon swimming and plankton capture
+### PASS himalaya-rhododendron-treeline-advance
+- titulo: Rhododendron treeline advance in the Himalaya under warming and grazing release
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/venus-girdle-cestum-ribbon-swimming-plankton.html
+- url: https://d-fly.pages.dev/papers/himalaya-rhododendron-treeline-advance.html
 - erro: nenhum
 
-### PASS whirligig-beetle-divided-eyes-surface-swimming
-- titulo: Whirligig beetles, divided eyes and surface swimming on still ponds
+### PASS howea-palm-soil-speciation-lord-howe
+- titulo: Soil-driven speciation of Howea palms on Lord Howe Island: calcarenite and volcanic ground
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/whirligig-beetle-divided-eyes-surface-swimming.html
+- url: https://d-fly.pages.dev/papers/howea-palm-soil-speciation-lord-howe.html
 - erro: nenhum
