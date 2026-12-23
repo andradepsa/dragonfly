@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 01:24:13 -03",
+  "gerado_em": "2026-12-23 01:43:22 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9723,
+    "catalogo_total": 9823,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,79 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6075
+    "restantes": 6150
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6075",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6150",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "qualified-immunity-police-accountability",
-      "title": "Qualified Immunity: Shielding Officials or Blocking Accountability",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/qualified-immunity-police-accountability.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "salary-transparency-pay-equity-negotiation",
-      "title": "Salary Transparency: Publishing Pay Bands Against Hidden Inequality",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/salary-transparency-pay-equity-negotiation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "supermajority-filibuster-minority-veto",
-      "title": "The Filibuster: Minority Veto or Deliberative Brake",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/supermajority-filibuster-minority-veto.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tobacco-generational-sales-ban-endgame",
-      "title": "A Smoke-Free Generation: Banning Tobacco Sales by Birth Year",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/tobacco-generational-sales-ban-endgame.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cuban-hutia-island-scrub-herbivory-family-groups-and-hunting-pressure",
-      "title": "Cuban hutia: island scrub herbivory, family groups and hunting pressure",
+      "slug": "giant-triton-crown-of-thorns-predator-reefs",
+      "title": "Giant triton snails as predators of crown-of-thorns starfish",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cuban-hutia-island-scrub-herbivory-family-groups-and-hunting-pressure.html",
+      "url": "https://d-fly.pages.dev/papers/giant-triton-crown-of-thorns-predator-reefs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "plains-viscacha-colonial-burrows-facial-stripes-and-grassland-engineering",
-      "title": "Plains viscacha: colonial burrows, facial stripes and grassland engineering",
+      "slug": "glass-sponge-euplectella-silica-lattice-deep-reefs",
+      "title": "Glass sponges, silica lattices and deep reef habitat building",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/plains-viscacha-colonial-burrows-facial-stripes-and-grassland-engineering.html",
+      "url": "https://d-fly.pages.dev/papers/glass-sponge-euplectella-silica-lattice-deep-reefs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "argonaut-paper-shell-egg-cases-pelagic-life",
-      "title": "Argonaut paper shells, egg cases and life in the open ocean",
+      "slug": "hydra-regeneration-stem-cells-budding-freshwater",
+      "title": "Hydra regeneration, stem cells and budding in fresh waters",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/argonaut-paper-shell-egg-cases-pelagic-life.html",
+      "url": "https://d-fly.pages.dev/papers/hydra-regeneration-stem-cells-budding-freshwater.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "aureococcus-brown-tide-blooms-seagrass-shading",
-      "title": "Aureococcus brown tides, tiny algae and seagrass shading",
+      "slug": "jewel-beetle-infrared-sensors-burned-forests",
+      "title": "Jewel beetles, infrared fire sensors and mating in burned forests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/aureococcus-brown-tide-blooms-seagrass-shading.html",
+      "url": "https://d-fly.pages.dev/papers/jewel-beetle-infrared-sensors-burned-forests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "basket-star-branching-arms-plankton-capture",
-      "title": "Basket stars, branching arms and plankton capture in deep water",
+      "slug": "megarhyssa-ichneumon-ovipositor-wood-boring-hosts",
+      "title": "Megarhyssa ichneumons, long ovipositors and hosts hidden in dead wood",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/basket-star-branching-arms-plankton-capture.html",
+      "url": "https://d-fly.pages.dev/papers/megarhyssa-ichneumon-ovipositor-wood-boring-hosts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "bathymodiolus-cold-seep-mussels-methane-symbionts",
-      "title": "Bathymodiolus cold seep mussels and methane-oxidising symbionts",
+      "slug": "mole-crab-swash-zone-filter-feeding-beaches",
+      "title": "Mole crabs, swash zone burrowing and filter feeding on sandy beaches",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bathymodiolus-cold-seep-mussels-methane-symbionts.html",
+      "url": "https://d-fly.pages.dev/papers/mole-crab-swash-zone-filter-feeding-beaches.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "blanket-octopus-sexual-dimorphism-venomous-tentacles",
-      "title": "Blanket octopus extreme sexual dimorphism and borrowed venom",
+      "slug": "parchment-worm-bioluminescent-mucus-tubes-sediment",
+      "title": "Parchment worms, bioluminescent mucus and U-shaped sediment tubes",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/blanket-octopus-sexual-dimorphism-venomous-tentacles.html",
+      "url": "https://d-fly.pages.dev/papers/parchment-worm-bioluminescent-mucus-tubes-sediment.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "blue-ringed-octopus-tetrodotoxin-tide-pools",
-      "title": "Blue-ringed octopus tetrodotoxin, warning rings and tide pool hunting",
+      "slug": "pisaster-ochre-star-keystone-predator-shores",
+      "title": "Pisaster ochre stars, keystone predation and rocky shore diversity",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/blue-ringed-octopus-tetrodotoxin-tide-pools.html",
+      "url": "https://d-fly.pages.dev/papers/pisaster-ochre-star-keystone-predator-shores.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "bobbit-worm-ambush-jaws-sediment-burrows",
-      "title": "Bobbit worms, ambush jaws and burrows in reef sediments",
+      "slug": "pistol-shrimp-cavitation-snap-burrow-defence",
+      "title": "Pistol shrimp cavitation snaps, burrows and acoustic defence",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bobbit-worm-ambush-jaws-sediment-burrows.html",
+      "url": "https://d-fly.pages.dev/papers/pistol-shrimp-cavitation-snap-burrow-defence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "christmas-tree-worm-coral-burrows-feather-crowns",
-      "title": "Christmas tree worms, coral burrows and feather-like crowns",
+      "slug": "remipede-cave-crustacean-anchialine-eyes-absent",
+      "title": "Remipede cave crustaceans and anchialine groundwater food webs",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/christmas-tree-worm-coral-burrows-feather-crowns.html",
+      "url": "https://d-fly.pages.dev/papers/remipede-cave-crustacean-anchialine-eyes-absent.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "clione-sea-angel-pteropod-predation-arctic",
-      "title": "Clione sea angels, wing-like parapodia and pteropod predation",
+      "slug": "resin-assassin-bug-sticky-legs-ambush",
+      "title": "Resin assassin bugs, sticky forelegs and ambush hunting on shrubs",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/clione-sea-angel-pteropod-predation-arctic.html",
+      "url": "https://d-fly.pages.dev/papers/resin-assassin-bug-sticky-legs-ambush.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "cymothoa-tongue-eating-isopod-fish-parasite",
-      "title": "Cymothoa tongue-eating isopods and fish mouth parasitism",
+      "slug": "sacculina-parasitic-barnacle-crab-castration",
+      "title": "Sacculina parasitic barnacles, rootlets and crab castration",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cymothoa-tongue-eating-isopod-fish-parasite.html",
+      "url": "https://d-fly.pages.dev/papers/sacculina-parasitic-barnacle-crab-castration.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "daphnia-water-flea-clonal-reproduction-ponds",
-      "title": "Daphnia water fleas, clonal reproduction and pond food webs",
+      "slug": "sea-apple-filter-feeding-toxic-skin-reefs",
+      "title": "Sea apples, filter feeding tentacles and toxic skin defences",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/daphnia-water-flea-clonal-reproduction-ponds.html",
+      "url": "https://d-fly.pages.dev/papers/sea-apple-filter-feeding-toxic-skin-reefs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "decorator-crab-camouflage-sponges-algae-reefs",
-      "title": "Decorator crabs, living camouflage and sponge gardens on reefs",
+      "slug": "sea-gooseberry-pleurobrachia-comb-rows-prey",
+      "title": "Sea gooseberries, comb rows and predation on copepod plankton",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/decorator-crab-camouflage-sponges-algae-reefs.html",
+      "url": "https://d-fly.pages.dev/papers/sea-gooseberry-pleurobrachia-comb-rows-prey.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "diadema-antillarum-long-spined-urchin-grazing",
-      "title": "Diadema long-spined urchins, grazing and Caribbean reef recovery",
+      "slug": "sea-pen-colonial-polyps-soft-sediment-gardens",
+      "title": "Sea pens, colonial polyps and gardens on soft deep sediments",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/diadema-antillarum-long-spined-urchin-grazing.html",
+      "url": "https://d-fly.pages.dev/papers/sea-pen-colonial-polyps-soft-sediment-gardens.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "dobsonfly-hellgrammite-larvae-oxygenated-streams",
-      "title": "Dobsonfly hellgrammite larvae and oxygen-rich rocky streams",
+      "slug": "sea-pig-abyssal-holothurian-detritus-feeding",
+      "title": "Sea pigs, abyssal detritus feeding and leg-like tube feet",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dobsonfly-hellgrammite-larvae-oxygenated-streams.html",
+      "url": "https://d-fly.pages.dev/papers/sea-pig-abyssal-holothurian-detritus-feeding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "doliolid-jet-propulsion-alternating-generations-plankton",
-      "title": "Doliolids, jet propulsion and alternating generations in plankton",
+      "slug": "stalked-crinoid-sea-lily-deep-currents",
+      "title": "Stalked crinoids, sea lilies and feeding in deep currents",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/doliolid-jet-propulsion-alternating-generations-plankton.html",
+      "url": "https://d-fly.pages.dev/papers/stalked-crinoid-sea-lily-deep-currents.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "dumbo-octopus-ear-fins-abyssal-seafloor",
-      "title": "Dumbo octopus ear-like fins and life above abyssal seafloors",
+      "slug": "tarantula-hawk-wasp-paralysing-sting-spider-hosts",
+      "title": "Tarantula hawk wasps, paralysing stings and spider hosts in deserts",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dumbo-octopus-ear-fins-abyssal-seafloor.html",
+      "url": "https://d-fly.pages.dev/papers/tarantula-hawk-wasp-paralysing-sting-spider-hosts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "elysia-chlorotica-kleptoplasty-stolen-chloroplasts",
-      "title": "Elysia chlorotica kleptoplasty and stolen algal chloroplasts",
+      "slug": "tubastraea-sun-coral-invasive-reefs-shipwrecks",
+      "title": "Tubastraea sun corals, invasion of reefs, rigs and shipwrecks",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/elysia-chlorotica-kleptoplasty-stolen-chloroplasts.html",
+      "url": "https://d-fly.pages.dev/papers/tubastraea-sun-coral-invasive-reefs-shipwrecks.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "fiddler-crab-major-claw-signalling-mudflats",
-      "title": "Fiddler crab major claws, waving displays and mudflat burrows",
+      "slug": "tusk-shell-burrowing-captacula-sediment-feeding",
+      "title": "Tusk shells, burrowing tubes and captacula feeding in sediments",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/fiddler-crab-major-claw-signalling-mudflats.html",
+      "url": "https://d-fly.pages.dev/papers/tusk-shell-burrowing-captacula-sediment-feeding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +323,70 @@
       "erros": []
     },
     {
-      "slug": "fire-coral-millepora-hydrocoral-stinging-reefs",
-      "title": "Fire corals, hydrocoral skeletons and stinging reef surfaces",
+      "slug": "vampire-squid-oxygen-minimum-zones-detritus",
+      "title": "Vampire squid in oxygen minimum zones feeding on marine snow",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/fire-coral-millepora-hydrocoral-stinging-reefs.html",
+      "url": "https://d-fly.pages.dev/papers/vampire-squid-oxygen-minimum-zones-detritus.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "velella-by-the-wind-sailor-surface-drift",
+      "title": "Velella by-the-wind sailors, sails and surface drift strandings",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/velella-by-the-wind-sailor-surface-drift.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "velvet-ant-wingless-females-cow-killer-sting",
+      "title": "Velvet ant wingless females, dense setae and solitary parasitoid life",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/velvet-ant-wingless-females-cow-killer-sting.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "venus-girdle-cestum-ribbon-swimming-plankton",
+      "title": "Venus girdle ctenophores, ribbon swimming and plankton capture",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/venus-girdle-cestum-ribbon-swimming-plankton.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "whirligig-beetle-divided-eyes-surface-swimming",
+      "title": "Whirligig beetles, divided eyes and surface swimming on still ponds",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/whirligig-beetle-divided-eyes-surface-swimming.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
