@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:23:43 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:26:56 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 8292
+- catalogo_total: 8498
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:23:43 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4894
+- restantes: 5075
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4894
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5075
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests
-- titulo: Indian Ocean dhow sail repairs and clove cargo manifests
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests.html
+### PASS ontic-structural-realism-relations-before-objects
+- titulo: Ontic structural realism: relations before objects in quantum metaphysics
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/ontic-structural-realism-relations-before-objects.html
 - erro: nenhum
 
-### PASS janissary-soup-kitchens-and-daily-bread-ration-tokens
-- titulo: Janissary soup kitchens and daily bread ration tokens
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/janissary-soup-kitchens-and-daily-bread-ration-tokens.html
+### PASS conventional-truth-cowherds-madhyamaka-debate
+- titulo: Conventional truth without intrinsic nature: the Cowherds debate in Madhyamaka
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/conventional-truth-cowherds-madhyamaka-debate.html
 - erro: nenhum
 
-### PASS joseon-metal-printing-type-and-royal-annals-scribes
-- titulo: Joseon metal printing type and royal annals scribes
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/joseon-metal-printing-type-and-royal-annals-scribes.html
+### PASS mathematical-structuralism-ante-rem-positions
+- titulo: Mathematical structuralism: ante rem structures and positions without objects
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/mathematical-structuralism-ante-rem-positions.html
 - erro: nenhum
 
-### PASS mali-gold-dust-weights-and-timbuktu-manuscript-copyists
-- titulo: Mali gold dust weights and Timbuktu manuscript copyists
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/mali-gold-dust-weights-and-timbuktu-manuscript-copyists.html
+### PASS group-agency-collective-persons-social-ontology
+- titulo: Group agency and collective persons in social ontology
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/group-agency-collective-persons-social-ontology.html
 - erro: nenhum
 
-### PASS maya-cacao-bean-currency-and-market-tribute-tallies
-- titulo: Maya cacao bean currency and market tribute tallies
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/maya-cacao-bean-currency-and-market-tribute-tallies.html
+### PASS created-abstract-artifacts-fictional-characters-thomasson
+- titulo: Created abstract artifacts: fictional characters as dependent creations
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/created-abstract-artifacts-fictional-characters-thomasson.html
 - erro: nenhum
 
-### PASS mughal-miniature-painters-and-imperial-atelier-pigment-stores
-- titulo: Mughal miniature painters and imperial atelier pigment stores
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/mughal-miniature-painters-and-imperial-atelier-pigment-stores.html
-- erro: nenhum
-
-### PASS ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers
-- titulo: Ottoman storytellers in kahvehane rooms and guild tax registers
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers.html
-- erro: nenhum
-
-### PASS persian-royal-road-relay-stations-and-courier-horse-fodder
-- titulo: Persian royal road relay stations and courier horse fodder
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/persian-royal-road-relay-stations-and-courier-horse-fodder.html
-- erro: nenhum
-
-### PASS phoenician-purple-dye-vats-and-murex-shell-middens
-- titulo: Phoenician purple dye vats and murex shell middens
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/phoenician-purple-dye-vats-and-murex-shell-middens.html
-- erro: nenhum
-
-### PASS roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps
-- titulo: Roman aqueduct channel inspectors and lead pipe workshop stamps
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps.html
-- erro: nenhum
-
-### PASS tang-canal-grain-barges-and-lock-gate-timber-repairs
-- titulo: Tang canal grain barges and lock gate timber repairs
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/tang-canal-grain-barges-and-lock-gate-timber-repairs.html
-- erro: nenhum
-
-### PASS viking-thing-assemblies-and-the-law-speaker-recited-code
-- titulo: Viking thing assemblies and the law speaker recited code
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/viking-thing-assemblies-and-the-law-speaker-recited-code.html
-- erro: nenhum
-
-### PASS welsh-castle-garrisons-and-longbow-levy-muster-rolls
-- titulo: Welsh castle garrisons and longbow levy muster rolls
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/welsh-castle-garrisons-and-longbow-levy-muster-rolls.html
-- erro: nenhum
-
-### PASS zulu-cattle-kraals-and-regimental-shield-makers-workshops
-- titulo: Zulu cattle kraals and regimental shield makers workshops
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/zulu-cattle-kraals-and-regimental-shield-makers-workshops.html
-- erro: nenhum
-
-### PASS atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies
-- titulo: Atacama lithium evaporation ponds beside high lagoon bird colonies
+### PASS indonesian-peat-swamp-canal-blocks-and-smoke-lookout-towers
+- titulo: Indonesian peat swamp canal blocks and smoke lookout towers
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies.html
+- url: https://d-fly.pages.dev/papers/indonesian-peat-swamp-canal-blocks-and-smoke-lookout-towers.html
 - erro: nenhum
 
-### PASS australian-artesian-bore-drains-and-cattle-watering-points
-- titulo: Australian artesian bore drains and cattle watering points
+### PASS kenya-soda-lakes-and-pink-wading-bird-feeding-shallows
+- titulo: Kenya soda lakes and pink wading bird feeding shallows
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/australian-artesian-bore-drains-and-cattle-watering-points.html
+- url: https://d-fly.pages.dev/papers/kenya-soda-lakes-and-pink-wading-bird-feeding-shallows.html
 - erro: nenhum
 
-### PASS banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls
-- titulo: Banaue rice terrace irrigation turns and stone retaining walls
+### PASS madagascar-vanilla-curing-sheds-under-cyclone-shelter-roofs
+- titulo: Madagascar vanilla curing sheds under cyclone shelter roofs
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls.html
+- url: https://d-fly.pages.dev/papers/madagascar-vanilla-curing-sheds-under-cyclone-shelter-roofs.html
 - erro: nenhum
 
-### PASS bangladesh-char-island-ferry-landings-and-erosion-marker-stakes
-- titulo: Bangladesh char island ferry landings and erosion marker stakes
+### PASS mekong-market-boats-at-dawn-and-canal-bank-house-stilts
+- titulo: Mekong market boats at dawn and canal bank house stilts
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/bangladesh-char-island-ferry-landings-and-erosion-marker-stakes.html
+- url: https://d-fly.pages.dev/papers/mekong-market-boats-at-dawn-and-canal-bank-house-stilts.html
 - erro: nenhum
 
-### PASS canadian-prairie-pothole-wetlands-and-duck-nesting-cover
-- titulo: Canadian prairie pothole wetlands and duck nesting cover
+### PASS moroccan-ksar-mudbrick-granaries-above-oasis-palm-channels
+- titulo: Moroccan ksar mudbrick granaries above oasis palm channels
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/canadian-prairie-pothole-wetlands-and-duck-nesting-cover.html
+- url: https://d-fly.pages.dev/papers/moroccan-ksar-mudbrick-granaries-above-oasis-palm-channels.html
 - erro: nenhum
 
-### PASS cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies
-- titulo: Cappadocia cave dwellings cut into volcanic rock erosion gullies
+### PASS namib-fog-harvesting-nets-above-gravel-plain-lichen-crusts
+- titulo: Namib fog harvesting nets above gravel plain lichen crusts
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies.html
+- url: https://d-fly.pages.dev/papers/namib-fog-harvesting-nets-above-gravel-plain-lichen-crusts.html
 - erro: nenhum
 
-### PASS danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows
-- titulo: Danube Delta reed cutting channels and sturgeon spawning shallows
+### PASS nepal-terraced-rice-bunds-below-monsoon-landslide-scars
+- titulo: Nepal terraced rice bunds below monsoon landslide scars
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows.html
+- url: https://d-fly.pages.dev/papers/nepal-terraced-rice-bunds-below-monsoon-landslide-scars.html
 - erro: nenhum
 
-### PASS dutch-polder-pumping-stations-and-peat-subsidence-gauges
-- titulo: Dutch polder pumping stations and peat subsidence gauges
+### PASS norwegian-fjord-ferry-crossings-beneath-avalanche-prone-slopes
+- titulo: Norwegian fjord ferry crossings beneath avalanche prone slopes
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/dutch-polder-pumping-stations-and-peat-subsidence-gauges.html
+- url: https://d-fly.pages.dev/papers/norwegian-fjord-ferry-crossings-beneath-avalanche-prone-slopes.html
 - erro: nenhum
 
-### PASS ethiopian-rock-hewn-church-drainage-and-barley-terraces
-- titulo: Ethiopian rock hewn church drainage and barley terraces
+### PASS patagonian-poplar-windbreak-rows-and-estancia-water-troughs
+- titulo: Patagonian poplar windbreak rows and estancia water troughs
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/ethiopian-rock-hewn-church-drainage-and-barley-terraces.html
+- url: https://d-fly.pages.dev/papers/patagonian-poplar-windbreak-rows-and-estancia-water-troughs.html
 - erro: nenhum
 
-### PASS faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons
-- titulo: Faroe grass roofs drainage channels and sheep grazing commons
+### PASS salar-de-uyuni-salt-crust-polygons-and-brine-pumping-wells
+- titulo: Salar de Uyuni salt crust polygons and brine pumping wells
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons.html
+- url: https://d-fly.pages.dev/papers/salar-de-uyuni-salt-crust-polygons-and-brine-pumping-wells.html
 - erro: nenhum
 
-### PASS iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines
-- titulo: Iceland geothermal greenhouse tomato rows and hot water pipelines
+### PASS satoyama-coppice-woodlots-and-charcoal-kiln-clearings-in-japan
+- titulo: Satoyama coppice woodlots and charcoal kiln clearings in Japan
 - disciplina: Dragonfly Geography
-- url: https://d-fly.pages.dev/papers/iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines.html
+- url: https://d-fly.pages.dev/papers/satoyama-coppice-woodlots-and-charcoal-kiln-clearings-in-japan.html
+- erro: nenhum
+
+### PASS senegal-peanut-basin-seed-stores-and-laterite-road-washouts
+- titulo: Senegal peanut basin seed stores and laterite road washouts
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/senegal-peanut-basin-seed-stores-and-laterite-road-washouts.html
+- erro: nenhum
+
+### PASS spanish-dehesa-oak-pastures-and-acorn-pig-grazing-routes
+- titulo: Spanish dehesa oak pastures and acorn pig grazing routes
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/spanish-dehesa-oak-pastures-and-acorn-pig-grazing-routes.html
+- erro: nenhum
+
+### PASS truthmaker-maximalism-negative-truths-absences
+- titulo: Truthmaker maximalism and the problem of negative truths and absences
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/truthmaker-maximalism-negative-truths-absences.html
+- erro: nenhum
+
+### PASS aquarium-divers-scrubbing-tank-glass-while-visitors-watch-from-dry-land
+- titulo: Aquarium divers scrubbing tank glass while visitors watch from dry land
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/aquarium-divers-scrubbing-tank-glass-while-visitors-watch-from-dry-land.html
+- erro: nenhum
+
+### PASS bowling-lane-mechanics-crawling-behind-the-pins-during-league-night
+- titulo: Bowling lane mechanics crawling behind the pins during league night
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/bowling-lane-mechanics-crawling-behind-the-pins-during-league-night.html
+- erro: nenhum
+
+### PASS campground-wardens-enforcing-quiet-hours-among-holiday-strangers
+- titulo: Campground wardens enforcing quiet hours among holiday strangers
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/campground-wardens-enforcing-quiet-hours-among-holiday-strangers.html
+- erro: nenhum
+
+### PASS canal-lock-keepers-sequencing-boats-through-a-narrow-summer-waterway
+- titulo: Canal lock keepers sequencing boats through a narrow summer waterway
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/canal-lock-keepers-sequencing-boats-through-a-narrow-summer-waterway.html
+- erro: nenhum
+
+### PASS cemetery-groundskeepers-mowing-around-fresh-graves-with-care
+- titulo: Cemetery groundskeepers mowing around fresh graves with care
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/cemetery-groundskeepers-mowing-around-fresh-graves-with-care.html
+- erro: nenhum
+
+### PASS census-enumerators-knocking-on-doors-that-stay-closed-for-weeks
+- titulo: Census enumerators knocking on doors that stay closed for weeks
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/census-enumerators-knocking-on-doors-that-stay-closed-for-weeks.html
 - erro: nenhum

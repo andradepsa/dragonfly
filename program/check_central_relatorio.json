@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:23:43 -03",
+  "gerado_em": "2026-12-23 00:26:56 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 8292,
+    "catalogo_total": 8498,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4894
+    "restantes": 5075
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4894",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5075",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests",
-      "title": "Indian Ocean dhow sail repairs and clove cargo manifests",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests.html",
+      "slug": "ontic-structural-realism-relations-before-objects",
+      "title": "Ontic structural realism: relations before objects in quantum metaphysics",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/ontic-structural-realism-relations-before-objects.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "janissary-soup-kitchens-and-daily-bread-ration-tokens",
-      "title": "Janissary soup kitchens and daily bread ration tokens",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/janissary-soup-kitchens-and-daily-bread-ration-tokens.html",
+      "slug": "conventional-truth-cowherds-madhyamaka-debate",
+      "title": "Conventional truth without intrinsic nature: the Cowherds debate in Madhyamaka",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/conventional-truth-cowherds-madhyamaka-debate.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "joseon-metal-printing-type-and-royal-annals-scribes",
-      "title": "Joseon metal printing type and royal annals scribes",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/joseon-metal-printing-type-and-royal-annals-scribes.html",
+      "slug": "mathematical-structuralism-ante-rem-positions",
+      "title": "Mathematical structuralism: ante rem structures and positions without objects",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/mathematical-structuralism-ante-rem-positions.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "mali-gold-dust-weights-and-timbuktu-manuscript-copyists",
-      "title": "Mali gold dust weights and Timbuktu manuscript copyists",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/mali-gold-dust-weights-and-timbuktu-manuscript-copyists.html",
+      "slug": "group-agency-collective-persons-social-ontology",
+      "title": "Group agency and collective persons in social ontology",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/group-agency-collective-persons-social-ontology.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "maya-cacao-bean-currency-and-market-tribute-tallies",
-      "title": "Maya cacao bean currency and market tribute tallies",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/maya-cacao-bean-currency-and-market-tribute-tallies.html",
+      "slug": "created-abstract-artifacts-fictional-characters-thomasson",
+      "title": "Created abstract artifacts: fictional characters as dependent creations",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/created-abstract-artifacts-fictional-characters-thomasson.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,145 +98,10 @@
       "erros": []
     },
     {
-      "slug": "mughal-miniature-painters-and-imperial-atelier-pigment-stores",
-      "title": "Mughal miniature painters and imperial atelier pigment stores",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/mughal-miniature-painters-and-imperial-atelier-pigment-stores.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers",
-      "title": "Ottoman storytellers in kahvehane rooms and guild tax registers",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "persian-royal-road-relay-stations-and-courier-horse-fodder",
-      "title": "Persian royal road relay stations and courier horse fodder",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/persian-royal-road-relay-stations-and-courier-horse-fodder.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phoenician-purple-dye-vats-and-murex-shell-middens",
-      "title": "Phoenician purple dye vats and murex shell middens",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/phoenician-purple-dye-vats-and-murex-shell-middens.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps",
-      "title": "Roman aqueduct channel inspectors and lead pipe workshop stamps",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tang-canal-grain-barges-and-lock-gate-timber-repairs",
-      "title": "Tang canal grain barges and lock gate timber repairs",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/tang-canal-grain-barges-and-lock-gate-timber-repairs.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "viking-thing-assemblies-and-the-law-speaker-recited-code",
-      "title": "Viking thing assemblies and the law speaker recited code",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/viking-thing-assemblies-and-the-law-speaker-recited-code.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "welsh-castle-garrisons-and-longbow-levy-muster-rolls",
-      "title": "Welsh castle garrisons and longbow levy muster rolls",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/welsh-castle-garrisons-and-longbow-levy-muster-rolls.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zulu-cattle-kraals-and-regimental-shield-makers-workshops",
-      "title": "Zulu cattle kraals and regimental shield makers workshops",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/zulu-cattle-kraals-and-regimental-shield-makers-workshops.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies",
-      "title": "Atacama lithium evaporation ponds beside high lagoon bird colonies",
+      "slug": "indonesian-peat-swamp-canal-blocks-and-smoke-lookout-towers",
+      "title": "Indonesian peat swamp canal blocks and smoke lookout towers",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies.html",
+      "url": "https://d-fly.pages.dev/papers/indonesian-peat-swamp-canal-blocks-and-smoke-lookout-towers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "australian-artesian-bore-drains-and-cattle-watering-points",
-      "title": "Australian artesian bore drains and cattle watering points",
+      "slug": "kenya-soda-lakes-and-pink-wading-bird-feeding-shallows",
+      "title": "Kenya soda lakes and pink wading bird feeding shallows",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/australian-artesian-bore-drains-and-cattle-watering-points.html",
+      "url": "https://d-fly.pages.dev/papers/kenya-soda-lakes-and-pink-wading-bird-feeding-shallows.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls",
-      "title": "Banaue rice terrace irrigation turns and stone retaining walls",
+      "slug": "madagascar-vanilla-curing-sheds-under-cyclone-shelter-roofs",
+      "title": "Madagascar vanilla curing sheds under cyclone shelter roofs",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls.html",
+      "url": "https://d-fly.pages.dev/papers/madagascar-vanilla-curing-sheds-under-cyclone-shelter-roofs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "bangladesh-char-island-ferry-landings-and-erosion-marker-stakes",
-      "title": "Bangladesh char island ferry landings and erosion marker stakes",
+      "slug": "mekong-market-boats-at-dawn-and-canal-bank-house-stilts",
+      "title": "Mekong market boats at dawn and canal bank house stilts",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/bangladesh-char-island-ferry-landings-and-erosion-marker-stakes.html",
+      "url": "https://d-fly.pages.dev/papers/mekong-market-boats-at-dawn-and-canal-bank-house-stilts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "canadian-prairie-pothole-wetlands-and-duck-nesting-cover",
-      "title": "Canadian prairie pothole wetlands and duck nesting cover",
+      "slug": "moroccan-ksar-mudbrick-granaries-above-oasis-palm-channels",
+      "title": "Moroccan ksar mudbrick granaries above oasis palm channels",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/canadian-prairie-pothole-wetlands-and-duck-nesting-cover.html",
+      "url": "https://d-fly.pages.dev/papers/moroccan-ksar-mudbrick-granaries-above-oasis-palm-channels.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies",
-      "title": "Cappadocia cave dwellings cut into volcanic rock erosion gullies",
+      "slug": "namib-fog-harvesting-nets-above-gravel-plain-lichen-crusts",
+      "title": "Namib fog harvesting nets above gravel plain lichen crusts",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies.html",
+      "url": "https://d-fly.pages.dev/papers/namib-fog-harvesting-nets-above-gravel-plain-lichen-crusts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows",
-      "title": "Danube Delta reed cutting channels and sturgeon spawning shallows",
+      "slug": "nepal-terraced-rice-bunds-below-monsoon-landslide-scars",
+      "title": "Nepal terraced rice bunds below monsoon landslide scars",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows.html",
+      "url": "https://d-fly.pages.dev/papers/nepal-terraced-rice-bunds-below-monsoon-landslide-scars.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "dutch-polder-pumping-stations-and-peat-subsidence-gauges",
-      "title": "Dutch polder pumping stations and peat subsidence gauges",
+      "slug": "norwegian-fjord-ferry-crossings-beneath-avalanche-prone-slopes",
+      "title": "Norwegian fjord ferry crossings beneath avalanche prone slopes",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/dutch-polder-pumping-stations-and-peat-subsidence-gauges.html",
+      "url": "https://d-fly.pages.dev/papers/norwegian-fjord-ferry-crossings-beneath-avalanche-prone-slopes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "ethiopian-rock-hewn-church-drainage-and-barley-terraces",
-      "title": "Ethiopian rock hewn church drainage and barley terraces",
+      "slug": "patagonian-poplar-windbreak-rows-and-estancia-water-troughs",
+      "title": "Patagonian poplar windbreak rows and estancia water troughs",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/ethiopian-rock-hewn-church-drainage-and-barley-terraces.html",
+      "url": "https://d-fly.pages.dev/papers/patagonian-poplar-windbreak-rows-and-estancia-water-troughs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons",
-      "title": "Faroe grass roofs drainage channels and sheep grazing commons",
+      "slug": "salar-de-uyuni-salt-crust-polygons-and-brine-pumping-wells",
+      "title": "Salar de Uyuni salt crust polygons and brine pumping wells",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons.html",
+      "url": "https://d-fly.pages.dev/papers/salar-de-uyuni-salt-crust-polygons-and-brine-pumping-wells.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +248,145 @@
       "erros": []
     },
     {
-      "slug": "iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines",
-      "title": "Iceland geothermal greenhouse tomato rows and hot water pipelines",
+      "slug": "satoyama-coppice-woodlots-and-charcoal-kiln-clearings-in-japan",
+      "title": "Satoyama coppice woodlots and charcoal kiln clearings in Japan",
       "discipline": "Dragonfly Geography",
-      "url": "https://d-fly.pages.dev/papers/iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines.html",
+      "url": "https://d-fly.pages.dev/papers/satoyama-coppice-woodlots-and-charcoal-kiln-clearings-in-japan.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "senegal-peanut-basin-seed-stores-and-laterite-road-washouts",
+      "title": "Senegal peanut basin seed stores and laterite road washouts",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/senegal-peanut-basin-seed-stores-and-laterite-road-washouts.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spanish-dehesa-oak-pastures-and-acorn-pig-grazing-routes",
+      "title": "Spanish dehesa oak pastures and acorn pig grazing routes",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/spanish-dehesa-oak-pastures-and-acorn-pig-grazing-routes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "truthmaker-maximalism-negative-truths-absences",
+      "title": "Truthmaker maximalism and the problem of negative truths and absences",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/truthmaker-maximalism-negative-truths-absences.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aquarium-divers-scrubbing-tank-glass-while-visitors-watch-from-dry-land",
+      "title": "Aquarium divers scrubbing tank glass while visitors watch from dry land",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/aquarium-divers-scrubbing-tank-glass-while-visitors-watch-from-dry-land.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bowling-lane-mechanics-crawling-behind-the-pins-during-league-night",
+      "title": "Bowling lane mechanics crawling behind the pins during league night",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/bowling-lane-mechanics-crawling-behind-the-pins-during-league-night.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "campground-wardens-enforcing-quiet-hours-among-holiday-strangers",
+      "title": "Campground wardens enforcing quiet hours among holiday strangers",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/campground-wardens-enforcing-quiet-hours-among-holiday-strangers.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "canal-lock-keepers-sequencing-boats-through-a-narrow-summer-waterway",
+      "title": "Canal lock keepers sequencing boats through a narrow summer waterway",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/canal-lock-keepers-sequencing-boats-through-a-narrow-summer-waterway.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cemetery-groundskeepers-mowing-around-fresh-graves-with-care",
+      "title": "Cemetery groundskeepers mowing around fresh graves with care",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/cemetery-groundskeepers-mowing-around-fresh-graves-with-care.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "census-enumerators-knocking-on-doors-that-stay-closed-for-weeks",
+      "title": "Census enumerators knocking on doors that stay closed for weeks",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/census-enumerators-knocking-on-doors-that-stay-closed-for-weeks.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
