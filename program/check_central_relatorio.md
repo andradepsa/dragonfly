@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 04:47:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 04:48:16 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10526
+- catalogo_total: 10531
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 04:47:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6378
+- restantes: 6358
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6378
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6358
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS koji-aspergillus-oryzae-enzymes-fermented-foods
-- titulo: Koji and Aspergillus oryzae: Enzyme Production for Traditional Fermented Foods
+### PASS african-bullfrog-tadpole-guarding-channel-digging-and-savanna-rain-pans
+- titulo: African bullfrog: Tadpole guarding, channel digging and savanna rain pans
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/koji-aspergillus-oryzae-enzymes-fermented-foods.html
+- url: https://d-fly.pages.dev/papers/african-bullfrog-tadpole-guarding-channel-digging-and-savanna-rain-pans.html
 - erro: nenhum
 
-### PASS goliath-frog-stone-river-nests-giant-size-and-waterfall-spray-zones
-- titulo: Goliath frog: Stone river nests, giant size and waterfall spray zones
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/goliath-frog-stone-river-nests-giant-size-and-waterfall-spray-zones.html
-- erro: nenhum
-
-### PASS oxygen-depolarised-cathode-caustic-production-in-membrane-cells
-- titulo: Oxygen depolarised cathode caustic production in membrane cells
+### PASS propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth
+- titulo: Propane dehydrogenation over platinum tin alumina and coke growth
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/oxygen-depolarised-cathode-caustic-production-in-membrane-cells.html
+- url: https://d-fly.pages.dev/papers/propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth.html
 - erro: nenhum
 
-### PASS sourdough-lactobacilli-acidification-bread-flavour
-- titulo: Sourdough Lactobacilli: Acidification, Proteolysis and Flavour Formation in Bread
+### PASS shingleback-skink-pinecone-scales-lifelong-pairs-and-live-born-giant-young
+- titulo: Shingleback skink: Pinecone scales, lifelong pairs and live-born giant young
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sourdough-lactobacilli-acidification-bread-flavour.html
+- url: https://d-fly.pages.dev/papers/shingleback-skink-pinecone-scales-lifelong-pairs-and-live-born-giant-young.html
 - erro: nenhum
 
-### PASS hairy-frog-bone-claws-hair-like-filaments-and-rocky-stream-guarding
-- titulo: Hairy frog: Bone claws, hair-like filaments and rocky stream guarding
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hairy-frog-bone-claws-hair-like-filaments-and-rocky-stream-guarding.html
-- erro: nenhum
-
-### PASS glycerol-hydrochlorination-toward-epichlorohydrin-and-water-removal
-- titulo: Glycerol hydrochlorination toward epichlorohydrin and water removal
+### PASS electrocatalytic-nitrogen-reduction-selectivity-against-hydrogen-evolution
+- titulo: Electrocatalytic nitrogen reduction selectivity against hydrogen evolution
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/glycerol-hydrochlorination-toward-epichlorohydrin-and-water-removal.html
+- url: https://d-fly.pages.dev/papers/electrocatalytic-nitrogen-reduction-selectivity-against-hydrogen-evolution.html
 - erro: nenhum
 
-### PASS dictyostelium-aggregation-camp-social-amoeba-development
-- titulo: Dictyostelium Aggregation: Cyclic AMP Waves, Social Behaviour and Multicellular Development
+### PASS macula-densa-renin-release-tubuloglomerular-feedback
+- titulo: Macula Densa Salt Sensing, Renin Release and Tubuloglomerular Feedback in the Kidney
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/dictyostelium-aggregation-camp-social-amoeba-development.html
+- url: https://d-fly.pages.dev/papers/macula-densa-renin-release-tubuloglomerular-feedback.html
 - erro: nenhum
 
-### PASS southern-corroboree-frog-striped-warning-colours-sphagnum-nests-and-alpine-bogs
-- titulo: Southern corroboree frog: Striped warning colours, sphagnum nests and alpine bogs
+### PASS chinese-crocodile-lizard-armoured-tail-stream-branches-and-pet-trade-rarity
+- titulo: Chinese crocodile lizard: Armoured tail, stream branches and pet-trade rarity
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/southern-corroboree-frog-striped-warning-colours-sphagnum-nests-and-alpine-bogs.html
+- url: https://d-fly.pages.dev/papers/chinese-crocodile-lizard-armoured-tail-stream-branches-and-pet-trade-rarity.html
 - erro: nenhum
 
-### PASS cyanobacterial-heterocysts-nitrogen-fixation-patterning
-- titulo: Cyanobacterial Heterocysts: Patterned Cell Differentiation for Nitrogen Fixation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cyanobacterial-heterocysts-nitrogen-fixation-patterning.html
-- erro: nenhum
-
-### PASS waxy-monkey-frog-waxy-skin-sealing-leaf-wrapped-eggs-and-chaco-drought
-- titulo: Waxy monkey frog: Waxy skin sealing, leaf-wrapped eggs and Chaco drought
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/waxy-monkey-frog-waxy-skin-sealing-leaf-wrapped-eggs-and-chaco-drought.html
-- erro: nenhum
-
-### PASS propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate
-- titulo: Propene ammoxidation to acrylonitrile on bismuth molybdate
+### PASS iridium-oxide-dissolution-at-acidic-oxygen-evolution-anodes
+- titulo: Iridium oxide dissolution at acidic oxygen evolution anodes
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate.html
+- url: https://d-fly.pages.dev/papers/iridium-oxide-dissolution-at-acidic-oxygen-evolution-anodes.html
 - erro: nenhum
 
-### PASS anammox-bacteria-nitrogen-removal-wastewater
-- titulo: Anammox Bacteria: Anaerobic Ammonium Oxidation and Energy-Saving Nitrogen Removal
+### PASS glymphatic-clearance-sleep-brain-waste
+- titulo: Glymphatic Clearance during Sleep: Cerebrospinal Fluid Flow and Brain Waste Removal
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/anammox-bacteria-nitrogen-removal-wastewater.html
+- url: https://d-fly.pages.dev/papers/glymphatic-clearance-sleep-brain-waste.html
 - erro: nenhum
 
-### PASS colorado-river-toad-monsoon-breeding-parotoid-secretions-and-sonoran-washes
-- titulo: Colorado River toad: Monsoon breeding, parotoid secretions and Sonoran washes
+### PASS alligator-snapping-turtle-tongue-lure-fishing-ridged-shell-and-deep-river-channels
+- titulo: Alligator snapping turtle: Tongue lure fishing, ridged shell and deep river channels
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/colorado-river-toad-monsoon-breeding-parotoid-secretions-and-sonoran-washes.html
+- url: https://d-fly.pages.dev/papers/alligator-snapping-turtle-tongue-lure-fishing-ridged-shell-and-deep-river-channels.html
 - erro: nenhum
 
-### PASS butane-oxidation-to-maleic-anhydride-over-vanadium-phosphorus-oxide
-- titulo: Butane oxidation to maleic anhydride over vanadium phosphorus oxide
+### PASS copper-cathode-selectivity-toward-ethylene-during-carbon-dioxide-electrolysis
+- titulo: Copper cathode selectivity toward ethylene during carbon dioxide electrolysis
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/butane-oxidation-to-maleic-anhydride-over-vanadium-phosphorus-oxide.html
+- url: https://d-fly.pages.dev/papers/copper-cathode-selectivity-toward-ethylene-during-carbon-dioxide-electrolysis.html
 - erro: nenhum
 
-### PASS magnetotactic-bacteria-magnetosomes-geomagnetic-navigation
-- titulo: Magnetotactic Bacteria and Magnetosomes: Biomineralised Compasses for Geomagnetic Navigation
+### PASS pancake-tortoise-flattened-shell-crevice-wedging-and-kopje-refuges
+- titulo: Pancake tortoise: Flattened shell, crevice wedging and kopje refuges
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/magnetotactic-bacteria-magnetosomes-geomagnetic-navigation.html
+- url: https://d-fly.pages.dev/papers/pancake-tortoise-flattened-shell-crevice-wedging-and-kopje-refuges.html
 - erro: nenhum
 
-### PASS natterjack-toad-yellow-stripe-running-gait-and-warm-dune-pools
-- titulo: Natterjack toad: Yellow stripe, running gait and warm dune pools
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/natterjack-toad-yellow-stripe-running-gait-and-warm-dune-pools.html
-- erro: nenhum
-
-### PASS ethylene-oxide-selectivity-on-promoted-silver-catalysts
-- titulo: Ethylene oxide selectivity on promoted silver catalysts
+### PASS photoredox-decarboxylative-coupling-through-alkyl-radical-capture
+- titulo: Photoredox decarboxylative coupling through alkyl radical capture
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/ethylene-oxide-selectivity-on-promoted-silver-catalysts.html
+- url: https://d-fly.pages.dev/papers/photoredox-decarboxylative-coupling-through-alkyl-radical-capture.html
 - erro: nenhum
 
-### PASS syncytiotrophoblast-placenta-hcg-exchange
-- titulo: Syncytiotrophoblast Biology: Placental Exchange Surface, Hormones and Maternal Tolerance
+### PASS fgf23-phosphate-balance-kidney-bone-axis
+- titulo: FGF23 and the Bone-Kidney Axis in Phosphate Balance and Vitamin D Regulation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/syncytiotrophoblast-placenta-hcg-exchange.html
+- url: https://d-fly.pages.dev/papers/fgf23-phosphate-balance-kidney-bone-axis.html
 - erro: nenhum
 
-### PASS beckmann-rearrangement-of-cyclohexanone-oxime-over-silicalite
-- titulo: Beckmann rearrangement of cyclohexanone oxime over silicalite
+### PASS chinese-alligator-bank-burrows-mound-nests-and-yangtze-marsh-survival
+- titulo: Chinese alligator: Bank burrows, mound nests and Yangtze marsh survival
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/chinese-alligator-bank-burrows-mound-nests-and-yangtze-marsh-survival.html
+- erro: nenhum
+
+### PASS microreactor-nitration-heat-removal-and-runaway-onset-control
+- titulo: Microreactor nitration heat removal and runaway onset control
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/beckmann-rearrangement-of-cyclohexanone-oxime-over-silicalite.html
+- url: https://d-fly.pages.dev/papers/microreactor-nitration-heat-removal-and-runaway-onset-control.html
 - erro: nenhum
 
-### PASS kisspeptin-gnrh-pulse-puberty-reproduction
-- titulo: Kisspeptin Neurons, GnRH Pulses and the Neuroendocrine Trigger of Puberty
+### PASS gastric-parietal-cell-acid-secretion-proton-pump
+- titulo: Gastric Parietal Cells: Proton Pump Trafficking and Regulation of Acid Secretion
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/kisspeptin-gnrh-pulse-puberty-reproduction.html
+- url: https://d-fly.pages.dev/papers/gastric-parietal-cell-acid-secretion-proton-pump.html
 - erro: nenhum
 
-### PASS rough-skinned-newt-tetrodotoxin-skin-pond-migrations-and-snake-coevolution
-- titulo: Rough-skinned newt: Tetrodotoxin skin, pond migrations and snake coevolution
+### PASS emerald-tree-boa-saddle-coils-heat-pits-and-canopy-ambush
+- titulo: Emerald tree boa: Saddle coils, heat pits and canopy ambush
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rough-skinned-newt-tetrodotoxin-skin-pond-migrations-and-snake-coevolution.html
+- url: https://d-fly.pages.dev/papers/emerald-tree-boa-saddle-coils-heat-pits-and-canopy-ambush.html
 - erro: nenhum
 
-### PASS dibenzothiophene-hydrodesulphurisation-over-molybdenum-sulphide-edges
-- titulo: Dibenzothiophene hydrodesulphurisation over molybdenum sulphide edges
+### PASS ball-milling-cocrystal-conversion-between-metastable-polymorphs
+- titulo: Ball milling cocrystal conversion between metastable polymorphs
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/dibenzothiophene-hydrodesulphurisation-over-molybdenum-sulphide-edges.html
+- url: https://d-fly.pages.dev/papers/ball-milling-cocrystal-conversion-between-metastable-polymorphs.html
 - erro: nenhum
 
-### PASS adenosine-sleep-pressure-homeostatic-regulation
-- titulo: Adenosine Accumulation and Homeostatic Sleep Pressure during Prolonged Wakefulness
+### PASS ancient-dna-neanderthal-admixture-human-genomes
+- titulo: Ancient DNA and Neanderthal Admixture: Archaic Ancestry in Modern Human Genomes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/adenosine-sleep-pressure-homeostatic-regulation.html
+- url: https://d-fly.pages.dev/papers/ancient-dna-neanderthal-admixture-human-genomes.html
 - erro: nenhum
 
-### PASS texas-blind-salamander-blind-cave-life-external-gills-and-aquifer-dependence
-- titulo: Texas blind salamander: Blind cave life, external gills and aquifer dependence
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/texas-blind-salamander-blind-cave-life-external-gills-and-aquifer-dependence.html
-- erro: nenhum
-
-### PASS methanol-conversion-over-sapo-34-and-cage-coke-deactivation
-- titulo: Methanol conversion over SAPO-34 and cage coke deactivation
+### PASS deep-eutectic-solvent-leaching-of-cobalt-from-spent-cathode-powder
+- titulo: Deep eutectic solvent leaching of cobalt from spent cathode powder
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/methanol-conversion-over-sapo-34-and-cage-coke-deactivation.html
+- url: https://d-fly.pages.dev/papers/deep-eutectic-solvent-leaching-of-cobalt-from-spent-cathode-powder.html
+- erro: nenhum
+
+### PASS epigenetic-clock-dna-methylation-biological-age
+- titulo: Epigenetic Clocks: DNA Methylation Patterns as Measures of Biological Age
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/epigenetic-clock-dna-methylation-biological-age.html
+- erro: nenhum
+
+### PASS eyelash-viper-eyelash-scales-colour-morphs-and-understory-ambush
+- titulo: Eyelash viper: Eyelash scales, colour morphs and understory ambush
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/eyelash-viper-eyelash-scales-colour-morphs-and-understory-ambush.html
+- erro: nenhum
+
+### PASS borate-crosslinked-guar-gels-under-shear-in-hydraulic-fracturing
+- titulo: Borate crosslinked guar gels under shear in hydraulic fracturing
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/borate-crosslinked-guar-gels-under-shear-in-hydraulic-fracturing.html
+- erro: nenhum
+
+### PASS factor-h-complement-regulation-alternative-pathway-host-surfaces
+- titulo: Factor H complement regulation, alternative pathway amplification and protection of host cell surfaces
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/factor-h-complement-regulation-alternative-pathway-host-surfaces.html
+- erro: nenhum
+
+### PASS clonal-haematopoiesis-dnmt3a-somatic-mutation-ageing
+- titulo: Clonal Haematopoiesis: DNMT3A Somatic Mutations, Ageing Blood and Disease Risk
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/clonal-haematopoiesis-dnmt3a-somatic-mutation-ageing.html
 - erro: nenhum

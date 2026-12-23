@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 04:47:33 -03",
+  "gerado_em": "2026-12-23 04:48:16 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10526,
+    "catalogo_total": 10531,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6378
+    "restantes": 6358
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6378",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6358",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "koji-aspergillus-oryzae-enzymes-fermented-foods",
-      "title": "Koji and Aspergillus oryzae: Enzyme Production for Traditional Fermented Foods",
+      "slug": "african-bullfrog-tadpole-guarding-channel-digging-and-savanna-rain-pans",
+      "title": "African bullfrog: Tadpole guarding, channel digging and savanna rain pans",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/koji-aspergillus-oryzae-enzymes-fermented-foods.html",
+      "url": "https://d-fly.pages.dev/papers/african-bullfrog-tadpole-guarding-channel-digging-and-savanna-rain-pans.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,25 +38,10 @@
       "erros": []
     },
     {
-      "slug": "goliath-frog-stone-river-nests-giant-size-and-waterfall-spray-zones",
-      "title": "Goliath frog: Stone river nests, giant size and waterfall spray zones",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/goliath-frog-stone-river-nests-giant-size-and-waterfall-spray-zones.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oxygen-depolarised-cathode-caustic-production-in-membrane-cells",
-      "title": "Oxygen depolarised cathode caustic production in membrane cells",
+      "slug": "propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth",
+      "title": "Propane dehydrogenation over platinum tin alumina and coke growth",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/oxygen-depolarised-cathode-caustic-production-in-membrane-cells.html",
+      "url": "https://d-fly.pages.dev/papers/propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "sourdough-lactobacilli-acidification-bread-flavour",
-      "title": "Sourdough Lactobacilli: Acidification, Proteolysis and Flavour Formation in Bread",
+      "slug": "shingleback-skink-pinecone-scales-lifelong-pairs-and-live-born-giant-young",
+      "title": "Shingleback skink: Pinecone scales, lifelong pairs and live-born giant young",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sourdough-lactobacilli-acidification-bread-flavour.html",
+      "url": "https://d-fly.pages.dev/papers/shingleback-skink-pinecone-scales-lifelong-pairs-and-live-born-giant-young.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,25 +68,10 @@
       "erros": []
     },
     {
-      "slug": "hairy-frog-bone-claws-hair-like-filaments-and-rocky-stream-guarding",
-      "title": "Hairy frog: Bone claws, hair-like filaments and rocky stream guarding",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hairy-frog-bone-claws-hair-like-filaments-and-rocky-stream-guarding.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "glycerol-hydrochlorination-toward-epichlorohydrin-and-water-removal",
-      "title": "Glycerol hydrochlorination toward epichlorohydrin and water removal",
+      "slug": "electrocatalytic-nitrogen-reduction-selectivity-against-hydrogen-evolution",
+      "title": "Electrocatalytic nitrogen reduction selectivity against hydrogen evolution",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/glycerol-hydrochlorination-toward-epichlorohydrin-and-water-removal.html",
+      "url": "https://d-fly.pages.dev/papers/electrocatalytic-nitrogen-reduction-selectivity-against-hydrogen-evolution.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "dictyostelium-aggregation-camp-social-amoeba-development",
-      "title": "Dictyostelium Aggregation: Cyclic AMP Waves, Social Behaviour and Multicellular Development",
+      "slug": "macula-densa-renin-release-tubuloglomerular-feedback",
+      "title": "Macula Densa Salt Sensing, Renin Release and Tubuloglomerular Feedback in the Kidney",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dictyostelium-aggregation-camp-social-amoeba-development.html",
+      "url": "https://d-fly.pages.dev/papers/macula-densa-renin-release-tubuloglomerular-feedback.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "southern-corroboree-frog-striped-warning-colours-sphagnum-nests-and-alpine-bogs",
-      "title": "Southern corroboree frog: Striped warning colours, sphagnum nests and alpine bogs",
+      "slug": "chinese-crocodile-lizard-armoured-tail-stream-branches-and-pet-trade-rarity",
+      "title": "Chinese crocodile lizard: Armoured tail, stream branches and pet-trade rarity",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/southern-corroboree-frog-striped-warning-colours-sphagnum-nests-and-alpine-bogs.html",
+      "url": "https://d-fly.pages.dev/papers/chinese-crocodile-lizard-armoured-tail-stream-branches-and-pet-trade-rarity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,40 +113,10 @@
       "erros": []
     },
     {
-      "slug": "cyanobacterial-heterocysts-nitrogen-fixation-patterning",
-      "title": "Cyanobacterial Heterocysts: Patterned Cell Differentiation for Nitrogen Fixation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cyanobacterial-heterocysts-nitrogen-fixation-patterning.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "waxy-monkey-frog-waxy-skin-sealing-leaf-wrapped-eggs-and-chaco-drought",
-      "title": "Waxy monkey frog: Waxy skin sealing, leaf-wrapped eggs and Chaco drought",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/waxy-monkey-frog-waxy-skin-sealing-leaf-wrapped-eggs-and-chaco-drought.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate",
-      "title": "Propene ammoxidation to acrylonitrile on bismuth molybdate",
+      "slug": "iridium-oxide-dissolution-at-acidic-oxygen-evolution-anodes",
+      "title": "Iridium oxide dissolution at acidic oxygen evolution anodes",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate.html",
+      "url": "https://d-fly.pages.dev/papers/iridium-oxide-dissolution-at-acidic-oxygen-evolution-anodes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "anammox-bacteria-nitrogen-removal-wastewater",
-      "title": "Anammox Bacteria: Anaerobic Ammonium Oxidation and Energy-Saving Nitrogen Removal",
+      "slug": "glymphatic-clearance-sleep-brain-waste",
+      "title": "Glymphatic Clearance during Sleep: Cerebrospinal Fluid Flow and Brain Waste Removal",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/anammox-bacteria-nitrogen-removal-wastewater.html",
+      "url": "https://d-fly.pages.dev/papers/glymphatic-clearance-sleep-brain-waste.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "colorado-river-toad-monsoon-breeding-parotoid-secretions-and-sonoran-washes",
-      "title": "Colorado River toad: Monsoon breeding, parotoid secretions and Sonoran washes",
+      "slug": "alligator-snapping-turtle-tongue-lure-fishing-ridged-shell-and-deep-river-channels",
+      "title": "Alligator snapping turtle: Tongue lure fishing, ridged shell and deep river channels",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/colorado-river-toad-monsoon-breeding-parotoid-secretions-and-sonoran-washes.html",
+      "url": "https://d-fly.pages.dev/papers/alligator-snapping-turtle-tongue-lure-fishing-ridged-shell-and-deep-river-channels.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "butane-oxidation-to-maleic-anhydride-over-vanadium-phosphorus-oxide",
-      "title": "Butane oxidation to maleic anhydride over vanadium phosphorus oxide",
+      "slug": "copper-cathode-selectivity-toward-ethylene-during-carbon-dioxide-electrolysis",
+      "title": "Copper cathode selectivity toward ethylene during carbon dioxide electrolysis",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/butane-oxidation-to-maleic-anhydride-over-vanadium-phosphorus-oxide.html",
+      "url": "https://d-fly.pages.dev/papers/copper-cathode-selectivity-toward-ethylene-during-carbon-dioxide-electrolysis.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "magnetotactic-bacteria-magnetosomes-geomagnetic-navigation",
-      "title": "Magnetotactic Bacteria and Magnetosomes: Biomineralised Compasses for Geomagnetic Navigation",
+      "slug": "pancake-tortoise-flattened-shell-crevice-wedging-and-kopje-refuges",
+      "title": "Pancake tortoise: Flattened shell, crevice wedging and kopje refuges",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/magnetotactic-bacteria-magnetosomes-geomagnetic-navigation.html",
+      "url": "https://d-fly.pages.dev/papers/pancake-tortoise-flattened-shell-crevice-wedging-and-kopje-refuges.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,25 +188,10 @@
       "erros": []
     },
     {
-      "slug": "natterjack-toad-yellow-stripe-running-gait-and-warm-dune-pools",
-      "title": "Natterjack toad: Yellow stripe, running gait and warm dune pools",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/natterjack-toad-yellow-stripe-running-gait-and-warm-dune-pools.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ethylene-oxide-selectivity-on-promoted-silver-catalysts",
-      "title": "Ethylene oxide selectivity on promoted silver catalysts",
+      "slug": "photoredox-decarboxylative-coupling-through-alkyl-radical-capture",
+      "title": "Photoredox decarboxylative coupling through alkyl radical capture",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/ethylene-oxide-selectivity-on-promoted-silver-catalysts.html",
+      "url": "https://d-fly.pages.dev/papers/photoredox-decarboxylative-coupling-through-alkyl-radical-capture.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "syncytiotrophoblast-placenta-hcg-exchange",
-      "title": "Syncytiotrophoblast Biology: Placental Exchange Surface, Hormones and Maternal Tolerance",
+      "slug": "fgf23-phosphate-balance-kidney-bone-axis",
+      "title": "FGF23 and the Bone-Kidney Axis in Phosphate Balance and Vitamin D Regulation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/syncytiotrophoblast-placenta-hcg-exchange.html",
+      "url": "https://d-fly.pages.dev/papers/fgf23-phosphate-balance-kidney-bone-axis.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +218,25 @@
       "erros": []
     },
     {
-      "slug": "beckmann-rearrangement-of-cyclohexanone-oxime-over-silicalite",
-      "title": "Beckmann rearrangement of cyclohexanone oxime over silicalite",
+      "slug": "chinese-alligator-bank-burrows-mound-nests-and-yangtze-marsh-survival",
+      "title": "Chinese alligator: Bank burrows, mound nests and Yangtze marsh survival",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/chinese-alligator-bank-burrows-mound-nests-and-yangtze-marsh-survival.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "microreactor-nitration-heat-removal-and-runaway-onset-control",
+      "title": "Microreactor nitration heat removal and runaway onset control",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/beckmann-rearrangement-of-cyclohexanone-oxime-over-silicalite.html",
+      "url": "https://d-fly.pages.dev/papers/microreactor-nitration-heat-removal-and-runaway-onset-control.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "kisspeptin-gnrh-pulse-puberty-reproduction",
-      "title": "Kisspeptin Neurons, GnRH Pulses and the Neuroendocrine Trigger of Puberty",
+      "slug": "gastric-parietal-cell-acid-secretion-proton-pump",
+      "title": "Gastric Parietal Cells: Proton Pump Trafficking and Regulation of Acid Secretion",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/kisspeptin-gnrh-pulse-puberty-reproduction.html",
+      "url": "https://d-fly.pages.dev/papers/gastric-parietal-cell-acid-secretion-proton-pump.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "rough-skinned-newt-tetrodotoxin-skin-pond-migrations-and-snake-coevolution",
-      "title": "Rough-skinned newt: Tetrodotoxin skin, pond migrations and snake coevolution",
+      "slug": "emerald-tree-boa-saddle-coils-heat-pits-and-canopy-ambush",
+      "title": "Emerald tree boa: Saddle coils, heat pits and canopy ambush",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/rough-skinned-newt-tetrodotoxin-skin-pond-migrations-and-snake-coevolution.html",
+      "url": "https://d-fly.pages.dev/papers/emerald-tree-boa-saddle-coils-heat-pits-and-canopy-ambush.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "dibenzothiophene-hydrodesulphurisation-over-molybdenum-sulphide-edges",
-      "title": "Dibenzothiophene hydrodesulphurisation over molybdenum sulphide edges",
+      "slug": "ball-milling-cocrystal-conversion-between-metastable-polymorphs",
+      "title": "Ball milling cocrystal conversion between metastable polymorphs",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/dibenzothiophene-hydrodesulphurisation-over-molybdenum-sulphide-edges.html",
+      "url": "https://d-fly.pages.dev/papers/ball-milling-cocrystal-conversion-between-metastable-polymorphs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "adenosine-sleep-pressure-homeostatic-regulation",
-      "title": "Adenosine Accumulation and Homeostatic Sleep Pressure during Prolonged Wakefulness",
+      "slug": "ancient-dna-neanderthal-admixture-human-genomes",
+      "title": "Ancient DNA and Neanderthal Admixture: Archaic Ancestry in Modern Human Genomes",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/adenosine-sleep-pressure-homeostatic-regulation.html",
+      "url": "https://d-fly.pages.dev/papers/ancient-dna-neanderthal-admixture-human-genomes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,25 +308,85 @@
       "erros": []
     },
     {
-      "slug": "texas-blind-salamander-blind-cave-life-external-gills-and-aquifer-dependence",
-      "title": "Texas blind salamander: Blind cave life, external gills and aquifer dependence",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/texas-blind-salamander-blind-cave-life-external-gills-and-aquifer-dependence.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "methanol-conversion-over-sapo-34-and-cage-coke-deactivation",
-      "title": "Methanol conversion over SAPO-34 and cage coke deactivation",
+      "slug": "deep-eutectic-solvent-leaching-of-cobalt-from-spent-cathode-powder",
+      "title": "Deep eutectic solvent leaching of cobalt from spent cathode powder",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/methanol-conversion-over-sapo-34-and-cage-coke-deactivation.html",
+      "url": "https://d-fly.pages.dev/papers/deep-eutectic-solvent-leaching-of-cobalt-from-spent-cathode-powder.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "epigenetic-clock-dna-methylation-biological-age",
+      "title": "Epigenetic Clocks: DNA Methylation Patterns as Measures of Biological Age",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/epigenetic-clock-dna-methylation-biological-age.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "eyelash-viper-eyelash-scales-colour-morphs-and-understory-ambush",
+      "title": "Eyelash viper: Eyelash scales, colour morphs and understory ambush",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/eyelash-viper-eyelash-scales-colour-morphs-and-understory-ambush.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "borate-crosslinked-guar-gels-under-shear-in-hydraulic-fracturing",
+      "title": "Borate crosslinked guar gels under shear in hydraulic fracturing",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/borate-crosslinked-guar-gels-under-shear-in-hydraulic-fracturing.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "factor-h-complement-regulation-alternative-pathway-host-surfaces",
+      "title": "Factor H complement regulation, alternative pathway amplification and protection of host cell surfaces",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/factor-h-complement-regulation-alternative-pathway-host-surfaces.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clonal-haematopoiesis-dnmt3a-somatic-mutation-ageing",
+      "title": "Clonal Haematopoiesis: DNMT3A Somatic Mutations, Ageing Blood and Disease Risk",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/clonal-haematopoiesis-dnmt3a-somatic-mutation-ageing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
