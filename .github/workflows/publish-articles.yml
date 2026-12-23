@@ -35,6 +35,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           persist-credentials: true
+          ref: main
       - name: Check out the single central pattern (fresh every run)
         uses: actions/checkout@v4
         with:
