@@ -1,11 +1,11 @@
 {
  "_summary": {
   "catalog_total": 8134,
-  "checked_total": 3278,
-  "failed": 0,
-  "passed": 3278,
-  "remaining_never_checked": 4856,
-  "updated_at": "2026-12-23T03:12:38Z"
+  "checked_total": 3303,
+  "failed": 5,
+  "passed": 3298,
+  "remaining_never_checked": 4831,
+  "updated_at": "2026-12-23T03:14:50Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -2998,6 +2998,19 @@
    "status": "pass",
    "title": "Beer Lambert Law and Deviations in Ultraviolet Visible Absorbance"
   },
+  "belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner": {
+   "central_url": "https://d-fly.pages.dev/articles/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner/"
+   ],
+   "fingerprint": "4470370ef09d0f96",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Belay checks at a climbing wall and the English calls that guard a partner"
+  },
   "bell-casting-weight-as-the-bell-diameter-grows-for-a-village-tower": {
    "central_url": "https://d-fly.pages.dev/articles/bell-casting-weight-as-the-bell-diameter-grows-for-a-village-tower/",
    "checked_at": "2026-12-23T03:05:13Z",
@@ -3938,6 +3951,19 @@
    "status": "pass",
    "title": "Bookbinding workshop press replacement fund from course fees"
   },
+  "booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band": {
+   "central_url": "https://d-fly.pages.dev/articles/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band/"
+   ],
+   "fingerprint": "d814222f38547995",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Booking a rehearsal room and drum kit in English for a teenage band"
+  },
   "bookshelf-assembly-instructions-order-reference-portuguese-review": {
    "central_url": "https://d-fly.pages.dev/articles/bookshelf-assembly-instructions-order-reference-portuguese-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -4857,6 +4883,19 @@
    "published_at": "2026-12-22T15:21:27Z",
    "status": "pass",
    "title": "Canada goose grazing lawns, V formations and urban conflict management"
+  },
+  "canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer": {
+   "central_url": "https://d-fly.pages.dev/articles/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer/"
+   ],
+   "fingerprint": "4f736e53ba28967e",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Canal lock gates and the English exchanged with a lock keeper in summer"
   },
   "canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates": {
    "central_url": "https://d-fly.pages.dev/articles/canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates/",
@@ -10258,6 +10297,19 @@
    "status": "pass",
    "title": "English job interviews for hotel reception: preparing communication for high-season service encounters"
   },
+  "english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse": {
+   "central_url": "https://d-fly.pages.dev/articles/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse/"
+   ],
+   "fingerprint": "c5a38bbac3c95f31",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "English labels on seedling trays and the watering rota in a school greenhouse"
+  },
   "english-lingua-franca-global-communication": {
    "central_url": "https://d-fly.pages.dev/articles/english-lingua-franca-global-communication/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -11137,6 +11189,19 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Experimental Philosophy: Intuitions, Surveys, and Conceptual Analysis"
+  },
+  "explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull": {
+   "central_url": "https://d-fly.pages.dev/articles/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly English",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull/"
+   ],
+   "fingerprint": "8987302801a75abb",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Explaining a broken coat zipper to a tailor and English choices of teeth tape and pull"
   },
   "explaining-antibiotic-resistance-english-primary-care-viral-colds-safety-nets": {
    "central_url": "https://d-fly.pages.dev/articles/explaining-antibiotic-resistance-english-primary-care-viral-colds-safety-nets/",
@@ -17558,6 +17623,16 @@
    "status": "pass",
    "title": "Kite string angle and the height reached above a windy school oval"
   },
+  "kkkk-and-rsrs-in-a-chat-thread-and-laughter-spelled-with-letters-alone": {
+   "central_url": "https://d-fly.pages.dev/articles/kkkk-and-rsrs-in-a-chat-thread-and-laughter-spelled-with-letters-alone/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "e37186f0dfdc1d88",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Kkkk and rsrs in a chat thread and laughter spelled with letters alone"
+  },
   "kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals": {
    "central_url": "https://d-fly.pages.dev/articles/kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals/",
    "checked_at": "2026-12-23T03:02:07Z",
@@ -18608,6 +18683,16 @@
    "status": "pass",
    "title": "The Lingua Franca Core: which pronunciation features protect intelligibility between non-native speakers of English"
   },
+  "linguica-without-a-trema-on-a-sausage-stall-menu-and-an-old-spelling-mark": {
+   "central_url": "https://d-fly.pages.dev/articles/linguica-without-a-trema-on-a-sausage-stall-menu-and-an-old-spelling-mark/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "1e1dd5addef6bdaf",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Linguica without a trema on a sausage stall menu and an old spelling mark"
+  },
   "linguistic-relativity-color-categories-and-cognition": {
    "central_url": "https://d-fly.pages.dev/articles/linguistic-relativity-color-categories-and-cognition/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -19208,6 +19293,16 @@
    "status": "pass",
    "title": "Mainland serow: rugged karst, montane forest browsing and solitary life in Asia"
   },
+  "mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness": {
+   "central_url": "https://d-fly.pages.dev/articles/mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "f764b72baed71993",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Mal passado ao ponto and bem passado at a barbecue grill and a scale for doneness"
+  },
   "malaria-mosquito-anopheles-gambiae-human-host-seeking": {
    "central_url": "https://d-fly.pages.dev/articles/malaria-mosquito-anopheles-gambiae-human-host-seeking/",
    "checked_at": "2026-12-23T00:59:13Z",
@@ -19277,6 +19372,16 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "Carbon held for centuries in coastal mangrove sediment: blue carbon storage and biogeochemistry in review"
+  },
+  "manha-beside-mania-in-a-diary-page-and-a-nasal-sound-spelled-with-nh": {
+   "central_url": "https://d-fly.pages.dev/articles/manha-beside-mania-in-a-diary-page-and-a-nasal-sound-spelled-with-nh/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "021d0bacf93579a0",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Manha beside mania in a diary page and a nasal sound spelled with nh"
   },
   "manter-contato-collocation-contact-portuguese": {
    "central_url": "https://d-fly.pages.dev/articles/manter-contato-collocation-contact-portuguese/",
@@ -19508,6 +19613,16 @@
    "status": "pass",
    "title": "Mary knows every fact about red: colour experience and the limits of physical knowledge"
   },
+  "mas-against-mais-on-a-repair-estimate-and-the-sound-that-hides-a-contrast": {
+   "central_url": "https://d-fly.pages.dev/articles/mas-against-mais-on-a-repair-estimate-and-the-sound-that-hides-a-contrast/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "a8549165abde0d13",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Mas against mais on a repair estimate and the sound that hides a contrast"
+  },
   "mass-production-penicillin-second-world-war-britain-united-states": {
    "central_url": "https://d-fly.pages.dev/articles/mass-production-penicillin-second-world-war-britain-united-states/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -19537,6 +19652,16 @@
    "published_at": "2026-12-22T15:30:59Z",
    "status": "pass",
    "title": "Matschie tree kangaroo canopy leaf eating and hunting pressure in New Guinea"
+  },
+  "mau-and-mal-in-a-mechanic-note-about-a-worn-brake-pad": {
+   "central_url": "https://d-fly.pages.dev/articles/mau-and-mal-in-a-mechanic-note-about-a-worn-brake-pad/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "82b1da6628beb212",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Mau and mal in a mechanic note about a worn brake pad"
   },
   "mauveine-perkin-dye-industry": {
    "central_url": "https://d-fly.pages.dev/articles/mauveine-perkin-dye-industry/",
@@ -19707,6 +19832,16 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Medicinal leeches, hirudin and controlled blood feeding in surgery and wetlands"
+  },
+  "medico-and-lampada-on-a-clinic-poster-and-stress-that-always-takes-an-accent": {
+   "central_url": "https://d-fly.pages.dev/articles/medico-and-lampada-on-a-clinic-poster-and-stress-that-always-takes-an-accent/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "d6577e7b59e1ffd9",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Medico and lampada on a clinic poster and stress that always takes an accent"
   },
   "meerkat-cooperation-sentinels-desert-and-predators": {
    "central_url": "https://d-fly.pages.dev/articles/meerkat-cooperation-sentinels-desert-and-predators/",
@@ -21018,6 +21153,16 @@
    "status": "pass",
    "title": "Nasal vowels beside oral neighbours in Brazilian Portuguese speech"
   },
+  "nascer-and-crescer-on-a-birth-notice-and-a-garden-sign-with-letter-pair-sc": {
+   "central_url": "https://d-fly.pages.dev/articles/nascer-and-crescer-on-a-birth-notice-and-a-garden-sign-with-letter-pair-sc/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "936efa546aab951e",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Nascer and crescer on a birth notice and a garden sign with letter pair sc"
+  },
   "national-census-forms-and-who-counts-as-a-brazilian-household": {
    "central_url": "https://d-fly.pages.dev/articles/national-census-forms-and-who-counts-as-a-brazilian-household/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -22088,6 +22233,16 @@
    "status": "pass",
    "title": "Left at Reception: Omitted Subjects and Responsibility in a Key Handover Work Message"
   },
+  "onde-and-aonde-in-directions-to-a-rural-chapel-at-a-road-junction": {
+   "central_url": "https://d-fly.pages.dev/articles/onde-and-aonde-in-directions-to-a-rural-chapel-at-a-road-junction/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "291fd7758c1352a0",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Onde and aonde in directions to a rural chapel at a road junction"
+  },
   "onde-aonde-motion-location-brazilian-portuguese": {
    "central_url": "https://d-fly.pages.dev/articles/onde-aonde-motion-location-brazilian-portuguese/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -22367,6 +22522,16 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Oribatid mites, armoured litter dwellers that pace decomposition in forest soils"
+  },
+  "os-olhos-read-aloud-in-a-story-circle-and-consonants-that-move-across-words": {
+   "central_url": "https://d-fly.pages.dev/articles/os-olhos-read-aloud-in-a-story-circle-and-consonants-that-move-across-words/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "f0d9cf6628dceef3",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Os olhos read aloud in a story circle and consonants that move across words"
   },
   "oscillators-from-harmonic-motion-to-nonlinear-and-quantum-dynamics": {
    "central_url": "https://d-fly.pages.dev/articles/oscillators-from-harmonic-motion-to-nonlinear-and-quantum-dynamics/",
@@ -23558,6 +23723,16 @@
    "status": "pass",
    "title": "Pine marten woodland climbing, den trees and red squirrel interactions"
   },
+  "pingado-and-media-at-a-cafe-counter-and-regional-names-for-a-milky-drink": {
+   "central_url": "https://d-fly.pages.dev/articles/pingado-and-media-at-a-cafe-counter-and-regional-names-for-a-milky-drink/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "8218eab6f606498e",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Pingado and media at a cafe counter and regional names for a milky drink"
+  },
   "pink-fairy-armadillo-sand-swimming-burrow-life-argentina": {
    "central_url": "https://d-fly.pages.dev/articles/pink-fairy-armadillo-sand-swimming-burrow-life-argentina/",
    "checked_at": "2026-12-23T00:53:59Z",
@@ -24668,6 +24843,16 @@
    "status": "pass",
    "title": "Process Writing in English: Drafting, Feedback and Revision Cycles"
   },
+  "proibido-mergulhar-at-a-pool-edge-and-grades-of-prohibition-on-wet-tiles": {
+   "central_url": "https://d-fly.pages.dev/articles/proibido-mergulhar-at-a-pool-edge-and-grades-of-prohibition-on-wet-tiles/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "ba5409e2c8a08ea7",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Proibido mergulhar at a pool edge and grades of prohibition on wet tiles"
+  },
   "project-based-english-learning-public-products-audiences": {
    "central_url": "https://d-fly.pages.dev/articles/project-based-english-learning-public-products-audiences/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -25427,6 +25612,16 @@
    "published_at": "2026-12-21T20:00:00Z",
    "status": "pass",
    "title": "Reading Privacy Policies and Cookie Consent in English: Data, Refusal and Consent Decisions"
+  },
+  "reaver-in-a-lost-property-claim-and-a-verb-with-missing-persons": {
+   "central_url": "https://d-fly.pages.dev/articles/reaver-in-a-lost-property-claim-and-a-verb-with-missing-persons/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "a41e99885725b0a3",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Reaver in a lost property claim and a verb with missing persons"
   },
   "recall-elections-representatives-accountability-mandates": {
    "central_url": "https://d-fly.pages.dev/articles/recall-elections-representatives-accountability-mandates/",
@@ -27358,6 +27553,16 @@
    "status": "pass",
    "title": "Seeds, germination and dormancy: how reserves, water and light time emergence"
   },
+  "segundas-feiras-on-a-dance-studio-timetable-and-plurals-with-a-hyphen": {
+   "central_url": "https://d-fly.pages.dev/articles/segundas-feiras-on-a-dance-studio-timetable-and-plurals-with-a-hyphen/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "75a753e33a7dcee8",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Segundas feiras on a dance studio timetable and plurals with a hyphen"
+  },
   "selective-statistics-criminal-majority-school-debate-philosophy-review": {
    "central_url": "https://d-fly.pages.dev/articles/selective-statistics-criminal-majority-school-debate-philosophy-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -27878,6 +28083,16 @@
    "status": "pass",
    "title": "Lah, lor and meh: Singlish particles, code-switching and identity in Singapore English"
   },
+  "sinistro-on-a-car-insurance-claim-form-and-a-hard-word-at-a-hard-moment": {
+   "central_url": "https://d-fly.pages.dev/articles/sinistro-on-a-car-insurance-claim-form-and-a-hard-word-at-a-hard-moment/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "2f967955fc268220",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Sinistro on a car insurance claim form and a hard word at a hard moment"
+  },
   "skate-park-youth-rules-care-territory-geography-review": {
    "central_url": "https://d-fly.pages.dev/articles/skate-park-youth-rules-care-territory-geography-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -28077,6 +28292,16 @@
    "published_at": "2026-12-22T15:30:05Z",
    "status": "pass",
    "title": "Snowy owl Arctic breeding, lemming cycles, white plumage and irruptive winters"
+  },
+  "so-as-pontas-at-a-barber-chair-and-an-instruction-measured-in-centimetres": {
+   "central_url": "https://d-fly.pages.dev/articles/so-as-pontas-at-a-barber-chair-and-an-instruction-measured-in-centimetres/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "e2e576f1e1656b9a",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "So as pontas at a barber chair and an instruction measured in centimetres"
   },
   "soap-micelles-grease-removal-washing-water-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/soap-micelles-grease-removal-washing-water-chemistry-review/",
@@ -29658,6 +29883,16 @@
    "status": "pass",
    "title": "Takin golden fleece, bamboo mountains and seasonal herd migration"
   },
+  "tampouco-and-tao-pouco-in-a-cooperative-budget-speech": {
+   "central_url": "https://d-fly.pages.dev/articles/tampouco-and-tao-pouco-in-a-cooperative-budget-speech/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "70fb039cd9f88b89",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Tampouco and tao pouco in a cooperative budget speech"
+  },
   "tango-port-city-migration-working-class-sociability-buenos-aires-1880-1930": {
    "central_url": "https://d-fly.pages.dev/articles/tango-port-city-migration-working-class-sociability-buenos-aires-1880-1930/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -30908,6 +31143,16 @@
    "status": "pass",
    "title": "Trihalomethanes from chlorine disinfection in drinking water: formation, exposure and control"
   },
+  "truco-seis-and-nove-at-a-card-table-and-calls-that-raise-a-stake": {
+   "central_url": "https://d-fly.pages.dev/articles/truco-seis-and-nove-at-a-card-table-and-calls-that-raise-a-stake/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "24e966efbff96568",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Truco seis and nove at a card table and calls that raise a stake"
+  },
   "truncated-axis-graphs-misleading-statistical-interpretation-review": {
    "central_url": "https://d-fly.pages.dev/articles/truncated-axis-graphs-misleading-statistical-interpretation-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -31137,6 +31382,16 @@
    "published_at": "2026-12-21T12:18:00Z",
    "status": "pass",
    "title": "Ultraviolet light disinfecting well water in a rural community: dose, turbidity and safety in review"
+  },
+  "uma-xicara-de-manha-in-a-pet-sitter-note-and-measures-that-travel-between-houses": {
+   "central_url": "https://d-fly.pages.dev/articles/uma-xicara-de-manha-in-a-pet-sitter-note-and-measures-that-travel-between-houses/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "0fab3863eb27350c",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Uma xicara de manha in a pet sitter note and measures that travel between houses"
   },
   "umbanda-kardecist-table-terreiro-legitimacy-brazil-1908-1941": {
    "central_url": "https://d-fly.pages.dev/articles/umbanda-kardecist-table-terreiro-legitimacy-brazil-1908-1941/",
@@ -31827,6 +32082,16 @@
    "published_at": "2026-12-21T14:00:00Z",
    "status": "pass",
    "title": "Volunteering at an International Sports Event: Guiding Fans in English With Care"
+  },
+  "voo-without-an-accent-on-a-departure-board-and-a-vowel-pair-that-stands-alone": {
+   "central_url": "https://d-fly.pages.dev/articles/voo-without-an-accent-on-a-departure-board-and-a-vowel-pair-that-stands-alone/",
+   "checked_at": "2026-12-23T03:14:50Z",
+   "discipline": "Dragonfly Portuguese",
+   "errors": [],
+   "fingerprint": "00271831b10fda1a",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Voo without an accent on a departure board and a vowel pair that stands alone"
   },
   "voter-candidate-promise-municipal-budget-philosophy-review": {
    "central_url": "https://d-fly.pages.dev/articles/voter-candidate-promise-municipal-budget-philosophy-review/",

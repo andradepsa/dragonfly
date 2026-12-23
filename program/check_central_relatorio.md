@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:12:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:14:50 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -12,162 +12,167 @@ Data/hora: 2026-12-23 00:12:38 -03 (America/Sao_Paulo)
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 25
-- falharam: 0
-- restantes: 4856
+- passaram: 20
+- falharam: 5
+- restantes: 4831
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4856
+- resultado: RESULT: 20/25 passed, 5 failed, remaining needing check: 4831
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS a-par-and-ao-par-on-a-currency-exchange-board-at-a-border-town
-- titulo: A par and ao par on a currency exchange board at a border town
+### PASS kkkk-and-rsrs-in-a-chat-thread-and-laughter-spelled-with-letters-alone
+- titulo: Kkkk and rsrs in a chat thread and laughter spelled with letters alone
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/a-par-and-ao-par-on-a-currency-exchange-board-at-a-border-town.html
+- url: https://d-fly.pages.dev/papers/kkkk-and-rsrs-in-a-chat-thread-and-laughter-spelled-with-letters-alone.html
 - erro: nenhum
 
-### PASS a-purpose-phrase-on-a-neighbourhood-club-notice-board-and-a-kinship-adjective
-- titulo: A purpose phrase on a neighbourhood club notice board and a kinship adjective
+### PASS linguica-without-a-trema-on-a-sausage-stall-menu-and-an-old-spelling-mark
+- titulo: Linguica without a trema on a sausage stall menu and an old spelling mark
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/a-purpose-phrase-on-a-neighbourhood-club-notice-board-and-a-kinship-adjective.html
+- url: https://d-fly.pages.dev/papers/linguica-without-a-trema-on-a-sausage-stall-menu-and-an-old-spelling-mark.html
 - erro: nenhum
 
-### PASS a-senha-da-porta-in-a-short-stay-check-in-message-and-order-in-arrival-instructions
-- titulo: A senha da porta in a short stay check in message and order in arrival instructions
+### PASS mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness
+- titulo: Mal passado ao ponto and bem passado at a barbecue grill and a scale for doneness
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/a-senha-da-porta-in-a-short-stay-check-in-message-and-order-in-arrival-instructions.html
+- url: https://d-fly.pages.dev/papers/mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness.html
 - erro: nenhum
 
-### PASS acerca-de-a-cerca-de-and-ha-cerca-de-in-a-roadworks-distance-report
-- titulo: Acerca de a cerca de and ha cerca de in a roadworks distance report
+### PASS manha-beside-mania-in-a-diary-page-and-a-nasal-sound-spelled-with-nh
+- titulo: Manha beside mania in a diary page and a nasal sound spelled with nh
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/acerca-de-a-cerca-de-and-ha-cerca-de-in-a-roadworks-distance-report.html
+- url: https://d-fly.pages.dev/papers/manha-beside-mania-in-a-diary-page-and-a-nasal-sound-spelled-with-nh.html
 - erro: nenhum
 
-### PASS agorinha-in-a-clinic-queue-and-a-small-word-that-stretches-waiting-time
-- titulo: Agorinha in a clinic queue and a small word that stretches waiting time
+### PASS mas-against-mais-on-a-repair-estimate-and-the-sound-that-hides-a-contrast
+- titulo: Mas against mais on a repair estimate and the sound that hides a contrast
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/agorinha-in-a-clinic-queue-and-a-small-word-that-stretches-waiting-time.html
+- url: https://d-fly.pages.dev/papers/mas-against-mais-on-a-repair-estimate-and-the-sound-that-hides-a-contrast.html
 - erro: nenhum
 
-### PASS aperte-o-numero-on-a-museum-audio-guide-and-commands-for-a-borrowed-handset
-- titulo: Aperte o numero on a museum audio guide and commands for a borrowed handset
+### PASS mau-and-mal-in-a-mechanic-note-about-a-worn-brake-pad
+- titulo: Mau and mal in a mechanic note about a worn brake pad
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/aperte-o-numero-on-a-museum-audio-guide-and-commands-for-a-borrowed-handset.html
+- url: https://d-fly.pages.dev/papers/mau-and-mal-in-a-mechanic-note-about-a-worn-brake-pad.html
 - erro: nenhum
 
-### PASS arroz-feijao-e-carne-called-at-a-market-stall-and-melody-across-a-shopping-list
-- titulo: Arroz feijao e carne called at a market stall and melody across a shopping list
+### PASS medico-and-lampada-on-a-clinic-poster-and-stress-that-always-takes-an-accent
+- titulo: Medico and lampada on a clinic poster and stress that always takes an accent
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/arroz-feijao-e-carne-called-at-a-market-stall-and-melody-across-a-shopping-list.html
+- url: https://d-fly.pages.dev/papers/medico-and-lampada-on-a-clinic-poster-and-stress-that-always-takes-an-accent.html
 - erro: nenhum
 
-### PASS bastante-gente-beside-bastantes-sacolas-at-a-wholesale-market-gate
-- titulo: Bastante gente beside bastantes sacolas at a wholesale market gate
+### PASS nascer-and-crescer-on-a-birth-notice-and-a-garden-sign-with-letter-pair-sc
+- titulo: Nascer and crescer on a birth notice and a garden sign with letter pair sc
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/bastante-gente-beside-bastantes-sacolas-at-a-wholesale-market-gate.html
+- url: https://d-fly.pages.dev/papers/nascer-and-crescer-on-a-birth-notice-and-a-garden-sign-with-letter-pair-sc.html
 - erro: nenhum
 
-### PASS bem-vindos-on-a-guesthouse-sign-and-agreement-inside-a-welcome-word
-- titulo: Bem vindos on a guesthouse sign and agreement inside a welcome word
+### PASS onde-and-aonde-in-directions-to-a-rural-chapel-at-a-road-junction
+- titulo: Onde and aonde in directions to a rural chapel at a road junction
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/bem-vindos-on-a-guesthouse-sign-and-agreement-inside-a-welcome-word.html
+- url: https://d-fly.pages.dev/papers/onde-and-aonde-in-directions-to-a-rural-chapel-at-a-road-junction.html
 - erro: nenhum
 
-### PASS cachorro-preto-pequeno-e-docil-on-a-lost-dog-poster-and-order-among-describing-words
-- titulo: Cachorro preto pequeno e docil on a lost dog poster and order among describing words
+### PASS os-olhos-read-aloud-in-a-story-circle-and-consonants-that-move-across-words
+- titulo: Os olhos read aloud in a story circle and consonants that move across words
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/cachorro-preto-pequeno-e-docil-on-a-lost-dog-poster-and-order-among-describing-words.html
+- url: https://d-fly.pages.dev/papers/os-olhos-read-aloud-in-a-story-circle-and-consonants-that-move-across-words.html
 - erro: nenhum
 
-### PASS com-acucar-ou-sem-at-a-juice-bar-and-a-missing-noun-hearers-supply
-- titulo: Com acucar ou sem at a juice bar and a missing noun hearers supply
+### PASS pingado-and-media-at-a-cafe-counter-and-regional-names-for-a-milky-drink
+- titulo: Pingado and media at a cafe counter and regional names for a milky drink
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/com-acucar-ou-sem-at-a-juice-bar-and-a-missing-noun-hearers-supply.html
+- url: https://d-fly.pages.dev/papers/pingado-and-media-at-a-cafe-counter-and-regional-names-for-a-milky-drink.html
 - erro: nenhum
 
-### PASS conserto-on-a-repair-banner-beside-concerto-on-a-concert-poster
-- titulo: Conserto on a repair banner beside concerto on a concert poster
+### PASS proibido-mergulhar-at-a-pool-edge-and-grades-of-prohibition-on-wet-tiles
+- titulo: Proibido mergulhar at a pool edge and grades of prohibition on wet tiles
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/conserto-on-a-repair-banner-beside-concerto-on-a-concert-poster.html
+- url: https://d-fly.pages.dev/papers/proibido-mergulhar-at-a-pool-edge-and-grades-of-prohibition-on-wet-tiles.html
 - erro: nenhum
 
-### PASS custou-caro-beside-pneu-caro-in-tyre-shop-talk-about-price
-- titulo: Custou caro beside pneu caro in tyre shop talk about price
+### PASS reaver-in-a-lost-property-claim-and-a-verb-with-missing-persons
+- titulo: Reaver in a lost property claim and a verb with missing persons
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/custou-caro-beside-pneu-caro-in-tyre-shop-talk-about-price.html
+- url: https://d-fly.pages.dev/papers/reaver-in-a-lost-property-claim-and-a-verb-with-missing-persons.html
 - erro: nenhum
 
-### PASS de-encontro-a-and-ao-encontro-de-in-a-residents-meeting-notice
-- titulo: De encontro a and ao encontro de in a residents meeting notice
+### PASS segundas-feiras-on-a-dance-studio-timetable-and-plurals-with-a-hyphen
+- titulo: Segundas feiras on a dance studio timetable and plurals with a hyphen
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/de-encontro-a-and-ao-encontro-de-in-a-residents-meeting-notice.html
+- url: https://d-fly.pages.dev/papers/segundas-feiras-on-a-dance-studio-timetable-and-plurals-with-a-hyphen.html
 - erro: nenhum
 
-### PASS demais-and-de-mais-beside-market-scales-and-a-heap-of-oranges
-- titulo: Demais and de mais beside market scales and a heap of oranges
+### PASS sinistro-on-a-car-insurance-claim-form-and-a-hard-word-at-a-hard-moment
+- titulo: Sinistro on a car insurance claim form and a hard word at a hard moment
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/demais-and-de-mais-beside-market-scales-and-a-heap-of-oranges.html
+- url: https://d-fly.pages.dev/papers/sinistro-on-a-car-insurance-claim-form-and-a-hard-word-at-a-hard-moment.html
 - erro: nenhum
 
-### PASS demolir-and-colorir-in-a-renovation-quote-and-verbs-that-dodge-some-persons
-- titulo: Demolir and colorir in a renovation quote and verbs that dodge some persons
+### PASS so-as-pontas-at-a-barber-chair-and-an-instruction-measured-in-centimetres
+- titulo: So as pontas at a barber chair and an instruction measured in centimetres
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/demolir-and-colorir-in-a-renovation-quote-and-verbs-that-dodge-some-persons.html
+- url: https://d-fly.pages.dev/papers/so-as-pontas-at-a-barber-chair-and-an-instruction-measured-in-centimetres.html
 - erro: nenhum
 
-### PASS desejavel-experiencia-in-a-job-advertisement-and-a-requirement-softened-on-purpose
-- titulo: Desejavel experiencia in a job advertisement and a requirement softened on purpose
+### PASS tampouco-and-tao-pouco-in-a-cooperative-budget-speech
+- titulo: Tampouco and tao pouco in a cooperative budget speech
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/desejavel-experiencia-in-a-job-advertisement-and-a-requirement-softened-on-purpose.html
+- url: https://d-fly.pages.dev/papers/tampouco-and-tao-pouco-in-a-cooperative-budget-speech.html
 - erro: nenhum
 
-### PASS dia-sim-dia-nao-on-a-nursery-watering-card-and-rhythm-in-an-alternating-instruction
-- titulo: Dia sim dia nao on a nursery watering card and rhythm in an alternating instruction
+### PASS truco-seis-and-nove-at-a-card-table-and-calls-that-raise-a-stake
+- titulo: Truco seis and nove at a card table and calls that raise a stake
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/dia-sim-dia-nao-on-a-nursery-watering-card-and-rhythm-in-an-alternating-instruction.html
+- url: https://d-fly.pages.dev/papers/truco-seis-and-nove-at-a-card-table-and-calls-that-raise-a-stake.html
 - erro: nenhum
 
-### PASS ele-interveio-in-meeting-minutes-and-the-verb-that-borrows-from-vir
-- titulo: Ele interveio in meeting minutes and the verb that borrows from vir
+### PASS uma-xicara-de-manha-in-a-pet-sitter-note-and-measures-that-travel-between-houses
+- titulo: Uma xicara de manha in a pet sitter note and measures that travel between houses
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/ele-interveio-in-meeting-minutes-and-the-verb-that-borrows-from-vir.html
+- url: https://d-fly.pages.dev/papers/uma-xicara-de-manha-in-a-pet-sitter-note-and-measures-that-travel-between-houses.html
 - erro: nenhum
 
-### PASS encorpado-seco-and-frutado-on-a-wine-list-and-taste-described-through-body-and-weather
-- titulo: Encorpado seco and frutado on a wine list and taste described through body and weather
+### PASS voo-without-an-accent-on-a-departure-board-and-a-vowel-pair-that-stands-alone
+- titulo: Voo without an accent on a departure board and a vowel pair that stands alone
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/encorpado-seco-and-frutado-on-a-wine-list-and-taste-described-through-body-and-weather.html
+- url: https://d-fly.pages.dev/papers/voo-without-an-accent-on-a-departure-board-and-a-vowel-pair-that-stands-alone.html
 - erro: nenhum
 
-### PASS faz-por-dez-at-a-secondhand-stall-and-a-bargain-shaped-as-a-question
-- titulo: Faz por dez at a secondhand stall and a bargain shaped as a question
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/faz-por-dez-at-a-secondhand-stall-and-a-bargain-shaped-as-a-question.html
-- erro: nenhum
+### FAIL belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner
+- titulo: Belay checks at a climbing wall and the English calls that guard a partner
+- disciplina: Dragonfly English
+- url: https://d-fly.pages.dev/papers/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/belay-checks-at-a-climbing-wall-and-the-english-calls-that-guard-a-partner/
 
-### PASS franquia-de-dados-in-a-mobile-plan-and-a-borrowed-word-for-a-monthly-allowance
-- titulo: Franquia de dados in a mobile plan and a borrowed word for a monthly allowance
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/franquia-de-dados-in-a-mobile-plan-and-a-borrowed-word-for-a-monthly-allowance.html
-- erro: nenhum
+### FAIL booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band
+- titulo: Booking a rehearsal room and drum kit in English for a teenage band
+- disciplina: Dragonfly English
+- url: https://d-fly.pages.dev/papers/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/booking-a-rehearsal-room-and-drum-kit-in-english-for-a-teenage-band/
 
-### PASS guerra-queijo-and-cinquenta-in-a-dictation-and-the-two-jobs-of-letter-u
-- titulo: Guerra queijo and cinquenta in a dictation and the two jobs of letter u
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/guerra-queijo-and-cinquenta-in-a-dictation-and-the-two-jobs-of-letter-u.html
-- erro: nenhum
+### FAIL canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer
+- titulo: Canal lock gates and the English exchanged with a lock keeper in summer
+- disciplina: Dragonfly English
+- url: https://d-fly.pages.dev/papers/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer/
 
-### PASS ha-dois-dias-and-daqui-a-dois-dias-on-a-parcel-receipt
-- titulo: Ha dois dias and daqui a dois dias on a parcel receipt
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/ha-dois-dias-and-daqui-a-dois-dias-on-a-parcel-receipt.html
-- erro: nenhum
+### FAIL english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse
+- titulo: English labels on seedling trays and the watering rota in a school greenhouse
+- disciplina: Dragonfly English
+- url: https://d-fly.pages.dev/papers/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse/
 
-### PASS ja-chegou-beside-ainda-nao-chegou-at-a-rural-bus-depot-board
-- titulo: Ja chegou beside ainda nao chegou at a rural bus depot board
-- disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/ja-chegou-beside-ainda-nao-chegou-at-a-rural-bus-depot-board.html
-- erro: nenhum
+### FAIL explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull
+- titulo: Explaining a broken coat zipper to a tailor and English choices of teeth tape and pull
+- disciplina: Dragonfly English
+- url: https://d-fly.pages.dev/papers/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/explaining-a-broken-coat-zipper-to-a-tailor-and-english-choices-of-teeth-tape-and-pull/
