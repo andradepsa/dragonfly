@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 11049,
-  "checked_total": 11049,
-  "failed": 1,
+  "catalog_total": 11098,
+  "checked_total": 11073,
+  "failed": 25,
   "passed": 11048,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-23T10:42:32Z"
+  "remaining_never_checked": 25,
+  "updated_at": "2026-12-23T11:11:01Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -8627,6 +8627,24 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "Archives and Power: Silences, Classification and Who Gets Remembered"
+  },
+  "archiving-family-letters-with-acid-free-folders-and-an-index": {
+   "central_url": "https://d-fly.pages.dev/articles/archiving-family-letters-with-acid-free-folders-and-an-index/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Archiving family letters with acid free folders and an index' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "2b9e89218099e339",
+   "published_at": "2026-12-22T16:00:00Z",
+   "status": "fail",
+   "title": "Archiving family letters with acid free folders and an index"
   },
   "archivists-appraisal-decisions-future-histories-shaped-keeping-paper": {
    "central_url": "https://d-fly.pages.dev/articles/archivists-appraisal-decisions-future-histories-shaped-keeping-paper/",
@@ -17518,6 +17536,24 @@
    "status": "pass",
    "title": "Building a cold frame from old windows to shelter winter lettuce"
   },
+  "building-a-compost-bay-from-pallets-for-grass-and-leaf-layers": {
+   "central_url": "https://d-fly.pages.dev/articles/building-a-compost-bay-from-pallets-for-grass-and-leaf-layers/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Building a compost bay from pallets for grass and leaf layers' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "e2a2d704fbede59a",
+   "published_at": "2026-12-22T14:38:00Z",
+   "status": "fail",
+   "title": "Building a compost bay from pallets for grass and leaf layers"
+  },
   "building-a-coracle-from-willow-rods-and-tarred-canvas": {
    "central_url": "https://d-fly.pages.dev/articles/building-a-coracle-from-willow-rods-and-tarred-canvas/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -17547,6 +17583,24 @@
    "published_at": "2026-12-22T15:00:00Z",
    "status": "pass",
    "title": "Building a nest box with a guarded entrance hole for garden birds"
+  },
+  "building-a-rain-garden-swale-to-slow-runoff-from-a-driveway": {
+   "central_url": "https://d-fly.pages.dev/articles/building-a-rain-garden-swale-to-slow-runoff-from-a-driveway/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Building a rain garden swale to slow runoff from a driveway' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "44637066bdd19a18",
+   "published_at": "2026-12-22T14:37:00Z",
+   "status": "fail",
+   "title": "Building a rain garden swale to slow runoff from a driveway"
   },
   "building-a-snowman-with-carrot-nose-and-coal-eyes": {
    "central_url": "https://d-fly.pages.dev/articles/building-a-snowman-with-carrot-nose-and-coal-eyes/",
@@ -23120,10 +23174,17 @@
   },
   "citation-functions-beyond-support-contrast-method-borrowing-positioning": {
    "central_url": "https://d-fly.pages.dev/articles/citation-functions-beyond-support-contrast-method-borrowing-positioning/",
-   "checked_at": "2026-12-23T10:42:32Z",
+   "checked_at": "2026-12-23T11:11:01Z",
    "discipline": "Dragonfly English",
    "errors": [
-    "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']"
+    "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']",
+    "title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
    ],
    "fingerprint": "804ff17d7c6f4e9f",
    "published_at": "2026-12-21T22:00:00Z",
@@ -23549,6 +23610,42 @@
    "published_at": "2026-12-21T18:55:00Z",
    "status": "pass",
    "title": "Cleaners: Mansions, Intimate Knowledge, Class Distance, Wealthy Homes"
+  },
+  "cleaning-a-washing-machine-filter-and-detergent-drawer-to-stop-musty-smells": {
+   "central_url": "https://d-fly.pages.dev/articles/cleaning-a-washing-machine-filter-and-detergent-drawer-to-stop-musty-smells/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Cleaning a washing machine filter and detergent drawer to stop musty smells' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "2f5dc8532e37bfc7",
+   "published_at": "2026-12-22T16:49:00Z",
+   "status": "fail",
+   "title": "Cleaning a washing machine filter and detergent drawer to stop musty smells"
+  },
+  "cleaning-aquarium-filter-media-without-killing-beneficial-bacteria": {
+   "central_url": "https://d-fly.pages.dev/articles/cleaning-aquarium-filter-media-without-killing-beneficial-bacteria/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Cleaning aquarium filter media without killing beneficial bacteria' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "77c5037817409456",
+   "published_at": "2026-12-22T13:34:00Z",
+   "status": "fail",
+   "title": "Cleaning aquarium filter media without killing beneficial bacteria"
   },
   "cleaning-home-hygiene-chemicals-safety": {
    "central_url": "https://d-fly.pages.dev/articles/cleaning-home-hygiene-chemicals-safety/",
@@ -28730,6 +28827,24 @@
    "status": "pass",
    "title": "Creating library book clubs around migration stories empathy and narrative perspective"
   },
+  "creating-strong-passphrases-and-storing-them-in-a-password-manager": {
+   "central_url": "https://d-fly.pages.dev/articles/creating-strong-passphrases-and-storing-them-in-a-password-manager/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Creating strong passphrases and storing them in a password manager' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "21153fe2ee3caa97",
+   "published_at": "2026-12-22T13:33:00Z",
+   "status": "fail",
+   "title": "Creating strong passphrases and storing them in a password manager"
+  },
   "creative-city-florida-thesis-critique": {
    "central_url": "https://d-fly.pages.dev/articles/creative-city-florida-thesis-critique/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -28949,6 +29064,24 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "Critical Thinking in the Curriculum: Reasoning as an Educational Ideal"
+  },
+  "crocheting-a-granny-square-blanket-from-leftover-yarn-balls": {
+   "central_url": "https://d-fly.pages.dev/articles/crocheting-a-granny-square-blanket-from-leftover-yarn-balls/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Crocheting a granny square blanket from leftover yarn balls' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "8856c033a176520c",
+   "published_at": "2026-12-22T14:39:00Z",
+   "status": "fail",
+   "title": "Crocheting a granny square blanket from leftover yarn balls"
   },
   "crocodile-nesting-temperature-sex-and-rivers": {
    "central_url": "https://d-fly.pages.dev/articles/crocodile-nesting-temperature-sex-and-rivers/",
@@ -29359,6 +29492,24 @@
    "published_at": "2026-12-22T15:00:00Z",
    "status": "pass",
    "title": "Curie temperature collapse in nickel heated past magnetic ordering"
+  },
+  "curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta": {
+   "central_url": "https://d-fly.pages.dev/articles/curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Curing egg yolks in salt and sugar for grating over pasta' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "b0e3cc328c39475d",
+   "published_at": "2026-12-22T14:36:00Z",
+   "status": "fail",
+   "title": "Curing egg yolks in salt and sugar for grating over pasta"
   },
   "curiosity-wonder-question-learning-and-knowledge": {
    "central_url": "https://d-fly.pages.dev/articles/curiosity-wonder-question-learning-and-knowledge/",
@@ -53960,6 +54111,24 @@
    "status": "pass",
    "title": "Idempotent retries for a donation page on an unstable mobile link"
   },
+  "identifying-garden-birds-by-song-at-dawn-with-a-field-notebook": {
+   "central_url": "https://d-fly.pages.dev/articles/identifying-garden-birds-by-song-at-dawn-with-a-field-notebook/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Identifying garden birds by song at dawn with a field notebook' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "bbed4bab0d6256c7",
+   "published_at": "2026-12-22T13:31:00Z",
+   "status": "fail",
+   "title": "Identifying garden birds by song at dawn with a field notebook"
+  },
   "ignition-coil-spark-plug": {
    "central_url": "https://d-fly.pages.dev/articles/ignition-coil-spark-plug/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -55259,6 +55428,24 @@
    "published_at": "2026-12-22T16:02:00Z",
    "status": "pass",
    "title": "Insulating an attic hatch with rigid foam board and weatherstripping tape"
+  },
+  "insulating-hot-water-pipes-under-floorboards-with-foam-sleeves": {
+   "central_url": "https://d-fly.pages.dev/articles/insulating-hot-water-pipes-under-floorboards-with-foam-sleeves/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Insulating hot water pipes under floorboards with foam sleeves' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "f59d00d36c68df5c",
+   "published_at": "2026-12-22T14:35:00Z",
+   "status": "fail",
+   "title": "Insulating hot water pipes under floorboards with foam sleeves"
   },
   "insulin-aggregating-inside-vials-kept-warm-during-travel": {
    "central_url": "https://d-fly.pages.dev/articles/insulin-aggregating-inside-vials-kept-warm-during-travel/",
@@ -58460,6 +58647,24 @@
    "status": "pass",
    "title": "Knitting Pattern Abbreviations in English: Charts, Repeats, Tension and the Work of Counting"
   },
+  "knitting-socks-on-double-pointed-needles-and-turning-the-heel": {
+   "central_url": "https://d-fly.pages.dev/articles/knitting-socks-on-double-pointed-needles-and-turning-the-heel/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Knitting socks on double pointed needles and turning the heel' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "f3309746e065e538",
+   "published_at": "2026-12-22T13:32:00Z",
+   "status": "fail",
+   "title": "Knitting socks on double pointed needles and turning the heel"
+  },
   "knotting-a-necktie-in-a-mirror-before-a-job-interview": {
    "central_url": "https://d-fly.pages.dev/articles/knotting-a-necktie-in-a-mirror-before-a-job-interview/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -60159,6 +60364,42 @@
    "published_at": "2026-12-22T12:00:00Z",
    "status": "pass",
    "title": "Learning a dead language for pleasure and the value of useless knowledge"
+  },
+  "learning-a-king-and-pawn-endgame-with-opposition-in-chess": {
+   "central_url": "https://d-fly.pages.dev/articles/learning-a-king-and-pawn-endgame-with-opposition-in-chess/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Learning a king and pawn endgame with opposition in chess' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "a9cc3311227575fd",
+   "published_at": "2026-12-22T15:48:00Z",
+   "status": "fail",
+   "title": "Learning a king and pawn endgame with opposition in chess"
+  },
+  "learning-basic-sign-language-greetings-for-a-deaf-colleague": {
+   "central_url": "https://d-fly.pages.dev/articles/learning-basic-sign-language-greetings-for-a-deaf-colleague/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Learning basic sign language greetings for a deaf colleague' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "1481b4651df6013d",
+   "published_at": "2026-12-22T16:54:00Z",
+   "status": "fail",
+   "title": "Learning basic sign language greetings for a deaf colleague"
   },
   "learning-card-tricks-that-rely-on-a-controlled-cut-and-patter": {
    "central_url": "https://d-fly.pages.dev/articles/learning-card-tricks-that-rely-on-a-controlled-cut-and-patter/",
@@ -63590,6 +63831,24 @@
    "status": "pass",
    "title": "Makgadikgadi salt pans: flamingo breeding, ephemeral algae and zebra migrations"
   },
+  "making-beeswax-wraps-for-covering-bowls-instead-of-plastic-film": {
+   "central_url": "https://d-fly.pages.dev/articles/making-beeswax-wraps-for-covering-bowls-instead-of-plastic-film/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Making beeswax wraps for covering bowls instead of plastic film' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "c800235a6414ee24",
+   "published_at": "2026-12-22T15:46:00Z",
+   "status": "fail",
+   "title": "Making beeswax wraps for covering bowls instead of plastic film"
+  },
   "making-blackberry-jam-and-testing-the-set-on-a-cold-saucer": {
    "central_url": "https://d-fly.pages.dev/articles/making-blackberry-jam-and-testing-the-set-on-a-cold-saucer/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -63630,6 +63889,24 @@
    "status": "pass",
    "title": "Making leaf mould from autumn leaves in a wire mesh bin"
   },
+  "making-paneer-by-curdling-hot-milk-with-lemon-juice": {
+   "central_url": "https://d-fly.pages.dev/articles/making-paneer-by-curdling-hot-milk-with-lemon-juice/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Making paneer by curdling hot milk with lemon juice' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "615d3fe491e93c9e",
+   "published_at": "2026-12-22T13:29:00Z",
+   "status": "fail",
+   "title": "Making paneer by curdling hot milk with lemon juice"
+  },
   "making-soap-in-community-workshops-while-tracking-saponification-and-safety-routines": {
    "central_url": "https://d-fly.pages.dev/articles/making-soap-in-community-workshops-while-tracking-saponification-and-safety-routines/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -63649,6 +63926,24 @@
    "published_at": "2026-12-22T15:00:00Z",
    "status": "pass",
    "title": "Making stream water safer with a squeeze pouch on a mountain trail"
+  },
+  "making-tofu-from-soy-milk-with-nigari-as-the-curdling-agent": {
+   "central_url": "https://d-fly.pages.dev/articles/making-tofu-from-soy-milk-with-nigari-as-the-curdling-agent/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Making tofu from soy milk with nigari as the curdling agent' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "71e6432a1e6f69d2",
+   "published_at": "2026-12-22T13:30:00Z",
+   "status": "fail",
+   "title": "Making tofu from soy milk with nigari as the curdling agent"
   },
   "mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness": {
    "central_url": "https://d-fly.pages.dev/articles/mal-passado-ao-ponto-and-bem-passado-at-a-barbecue-grill-and-a-scale-for-doneness/",
@@ -83460,6 +83755,24 @@
    "status": "pass",
    "title": "Proofreaders marginal marks and correcting errors before the press run"
   },
+  "propagating-rosemary-cuttings-in-gritty-compost-on-a-windowsill": {
+   "central_url": "https://d-fly.pages.dev/articles/propagating-rosemary-cuttings-in-gritty-compost-on-a-windowsill/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Propagating rosemary cuttings in gritty compost on a windowsill' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "cbbb8fee905f9451",
+   "published_at": "2026-12-22T15:44:00Z",
+   "status": "fail",
+   "title": "Propagating rosemary cuttings in gritty compost on a windowsill"
+  },
   "propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth": {
    "central_url": "https://d-fly.pages.dev/articles/propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -83679,6 +83992,24 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Protected Area Effectiveness, Leakage and Additionality in Conservation Evaluation"
+  },
+  "protecting-brassicas-with-fine-mesh-netting-against-cabbage-white-butterflies": {
+   "central_url": "https://d-fly.pages.dev/articles/protecting-brassicas-with-fine-mesh-netting-against-cabbage-white-butterflies/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Protecting brassicas with fine mesh netting against cabbage white butterflies' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "f7c86b6d58dc2f8e",
+   "published_at": "2026-12-22T16:52:00Z",
+   "status": "fail",
+   "title": "Protecting brassicas with fine mesh netting against cabbage white butterflies"
   },
   "protein-folding-energy-landscapes": {
    "central_url": "https://d-fly.pages.dev/articles/protein-folding-energy-landscapes/",
@@ -86229,6 +86560,24 @@
    "published_at": "2026-12-22T12:00:00Z",
    "status": "pass",
    "title": "Reading a notebook left behind on a night train"
+  },
+  "reading-a-payslip-to-check-tax-pension-and-overtime-deductions": {
+   "central_url": "https://d-fly.pages.dev/articles/reading-a-payslip-to-check-tax-pension-and-overtime-deductions/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Reading a payslip to check tax pension and overtime deductions' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "cfafb45338faab28",
+   "published_at": "2026-12-22T15:47:00Z",
+   "status": "fail",
+   "title": "Reading a payslip to check tax pension and overtime deductions"
   },
   "reading-a-pharmacy-blood-pressure-printout-and-the-numbers-that-need-context": {
    "central_url": "https://d-fly.pages.dev/articles/reading-a-pharmacy-blood-pressure-printout-and-the-numbers-that-need-context/",
@@ -89689,6 +90038,24 @@
    "published_at": "2026-12-22T15:06:00Z",
    "status": "pass",
    "title": "Roaring bitmaps intersecting audience segments for a theatre newsletter"
+  },
+  "roasting-coffee-beans-in-a-heavy-pan-until-first-crack": {
+   "central_url": "https://d-fly.pages.dev/articles/roasting-coffee-beans-in-a-heavy-pan-until-first-crack/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Roasting coffee beans in a heavy pan until first crack' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "2887ca9097729824",
+   "published_at": "2026-12-22T15:43:00Z",
+   "status": "fail",
+   "title": "Roasting coffee beans in a heavy pan until first crack"
   },
   "robert-grosseteste-light-form-knowledge": {
    "central_url": "https://d-fly.pages.dev/articles/robert-grosseteste-light-form-knowledge/",
@@ -98680,6 +99047,24 @@
    "status": "pass",
    "title": "Spotted-tailed quoll carnivore ecology, dens, prey and cane toad toxins"
   },
+  "spotting-phishing-messages-that-imitate-bank-alerts": {
+   "central_url": "https://d-fly.pages.dev/articles/spotting-phishing-messages-that-imitate-bank-alerts/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Spotting phishing messages that imitate bank alerts' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "748134c7dadf606c",
+   "published_at": "2026-12-22T14:40:00Z",
+   "status": "fail",
+   "title": "Spotting phishing messages that imitate bank alerts"
+  },
   "springbok-pronking-arid-grasslands-and-mobility": {
    "central_url": "https://d-fly.pages.dev/articles/springbok-pronking-arid-grasslands-and-mobility/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -99969,6 +100354,24 @@
    "published_at": "2026-12-21T18:47:00Z",
    "status": "pass",
    "title": "Stretching flexibility joint range and claims about warm up routines"
+  },
+  "stretching-hand-pulled-noodles-from-rested-wheat-dough": {
+   "central_url": "https://d-fly.pages.dev/articles/stretching-hand-pulled-noodles-from-rested-wheat-dough/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Stretching hand pulled noodles from rested wheat dough' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "18c83d41f94241d5",
+   "published_at": "2026-12-22T16:50:00Z",
+   "status": "fail",
+   "title": "Stretching hand pulled noodles from rested wheat dough"
   },
   "strict-two-phase-locking-in-a-pharmacy-stock-database": {
    "central_url": "https://d-fly.pages.dev/articles/strict-two-phase-locking-in-a-pharmacy-stock-database/",
@@ -104850,6 +105253,24 @@
    "status": "pass",
    "title": "Trained immunity reprograms monocytes after first encounters"
   },
+  "training-a-fig-tree-as-an-espalier-against-a-sunny-brick-wall": {
+   "central_url": "https://d-fly.pages.dev/articles/training-a-fig-tree-as-an-espalier-against-a-sunny-brick-wall/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Training a fig tree as an espalier against a sunny brick wall' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "acdf06f2aa283b78",
+   "published_at": "2026-12-22T16:51:00Z",
+   "status": "fail",
+   "title": "Training a fig tree as an espalier against a sunny brick wall"
+  },
   "training-a-sheepdog-to-gather-ewes-from-a-bracken-slope": {
    "central_url": "https://d-fly.pages.dev/articles/training-a-sheepdog-to-gather-ewes-from-a-bracken-slope/",
    "checked_at": "2026-12-23T10:42:32Z",
@@ -106339,6 +106760,24 @@
    "published_at": "2026-12-22T12:00:00Z",
    "status": "pass",
    "title": "Updating a voter registration after moving house and the deadline before an election"
+  },
+  "upholstering-a-dining-chair-seat-with-foam-batting-and-fabric": {
+   "central_url": "https://d-fly.pages.dev/articles/upholstering-a-dining-chair-seat-with-foam-batting-and-fabric/",
+   "checked_at": "2026-12-23T11:11:01Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [
+    "title mismatch: discipline='Upholstering a dining chair seat with foam batting and fabric' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/",
+    "missing section: Abstract",
+    "missing section: References",
+    "empty href/src attribute",
+    "no PDF download link on central page",
+    "broken link/asset HTTP 404: https://andradepsa.github.io"
+   ],
+   "fingerprint": "71295eca2a230ac6",
+   "published_at": "2026-12-22T16:53:00Z",
+   "status": "fail",
+   "title": "Upholstering a dining chair seat with foam batting and fabric"
   },
   "ur-iii-cuneiform-ration-tablets-and-brewery-workers-in-sumerian-cities": {
    "central_url": "https://d-fly.pages.dev/articles/ur-iii-cuneiform-ration-tablets-and-brewery-workers-in-sumerian-cities/",
