@@ -189,6 +189,7 @@ def main():
     report={"approved":approved,"rejected":rejected,"deferred":deferred,"test":test,"max_per_batch":MAX_PER_BATCH,"batch_inbox_bytes":total_bytes,"github_safety":"one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository","showcase_error":_show_err,"code_error":_code_err,"code_check":[f"Dragonfly-{x['code']}" for x in approved] if not test else []}
     (base/"latest-report.json").parent.mkdir(parents=True,exist_ok=True)
     _write_json(base/"latest-report.json",report,indent=2)
+    
     print(json.dumps(report,ensure_ascii=False,indent=2))
     if _code_err:
         raise SystemExit(f"Dragonfly code registration/verification failed, nothing committed: {_code_err}")
@@ -199,4 +200,14 @@ def main():
         # the inbox JSON is still in the repo, so a rerun loses nothing
         # and no code is consumed in the pushed history.
         raise SystemExit(f"showcase generation failed, nothing committed: {_show_err}")
+    if not test:
+        # Automatic cleanup (Paulo 2026-12-22): after latest-report.json with the exact error is saved, delete only JSON confirmed rejected in this report; approved, deferred and unprocessed papers stay.
+        _approved_names={f.name for f in approved_files}
+        _deleted_rejected=0
+        for _item in rejected:
+            _name=_item.get("file","")
+            if _name.endswith(".json") and _name not in _approved_names:
+                _path=R/"article-inbox"/_name
+                if _path.exists(): _path.unlink(); _deleted_rejected+=1
+        print(f"Rejected inbox JSON deleted automatically: {_deleted_rejected}")
 if __name__=="__main__": main()
