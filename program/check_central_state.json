@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 7856,
-  "checked_total": 3127,
-  "failed": 0,
-  "passed": 3127,
-  "remaining_never_checked": 4729,
-  "updated_at": "2026-12-23T02:29:38Z"
+  "catalog_total": 7931,
+  "checked_total": 3152,
+  "failed": 23,
+  "passed": 3129,
+  "remaining_never_checked": 4779,
+  "updated_at": "2026-12-23T02:32:33Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -607,6 +607,19 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "The Aharonov-Bohm Effect: Potentials, Phase and Magnetic Flux Without Fields"
+  },
+  "aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once": {
+   "central_url": "https://d-fly.pages.dev/articles/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once/"
+   ],
+   "fingerprint": "df8b27b71ca5121a",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Aho Corasick scanning of log streams for many error signatures at once"
   },
   "ai-assisted-student-work-plagiarism-authorship-and-learning": {
    "central_url": "https://d-fly.pages.dev/articles/ai-assisted-student-work-plagiarism-authorship-and-learning/",
@@ -2758,6 +2771,16 @@
    "status": "pass",
    "title": "Bater a Meta: The Collocation That Turns Targets into Drums"
   },
+  "bathroom-scale-reading-changing-accelerating-elevator-apparent-weight": {
+   "central_url": "https://d-fly.pages.dev/articles/bathroom-scale-reading-changing-accelerating-elevator-apparent-weight/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "8701f270523c29a9",
+   "published_at": "2026-12-22T17:30:00Z",
+   "status": "pass",
+   "title": "Why a bathroom scale reading changes in an accelerating elevator: apparent weight and the normal force"
+  },
   "battery-recycling-materials-recovery": {
    "central_url": "https://d-fly.pages.dev/articles/battery-recycling-materials-recovery/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -3287,6 +3310,19 @@
    "published_at": "2026-12-21T13:40:00Z",
    "status": "pass",
    "title": "Bioluminescence in fireflies and the deep sea: communication, camouflage and controlled information in darkness"
+  },
+  "bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days": {
+   "central_url": "https://d-fly.pages.dev/articles/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days/"
+   ],
+   "fingerprint": "115e896eee2a56b9",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Bipartite matching assigning volunteers to festival shifts with rest days"
   },
   "birch-forest-pioneer-soils-fungi-and-succession": {
    "central_url": "https://d-fly.pages.dev/articles/birch-forest-pioneer-soils-fungi-and-succession/",
@@ -3868,6 +3904,19 @@
    "status": "pass",
    "title": "Boron doped diamond electrodes oxidising pharmaceutical residues in wastewater"
   },
+  "borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust": {
+   "central_url": "https://d-fly.pages.dev/articles/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust/"
+   ],
+   "fingerprint": "29709714a89325dc",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Borrow checker lifetimes in a sensor driver written in Rust"
+  },
   "bose-einstein-condensate-vortex-lattices": {
    "central_url": "https://d-fly.pages.dev/articles/bose-einstein-condensate-vortex-lattices/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -4427,6 +4476,19 @@
    "published_at": "2026-12-21T14:00:00Z",
    "status": "pass",
    "title": "Buying From a Foreign Website in English: Deadlines, Sizes, Returns and Small Print"
+  },
+  "byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static": {
+   "central_url": "https://d-fly.pages.dev/articles/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static/"
+   ],
+   "fingerprint": "bb89ff720f01d2c0",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Byte pair merges learned from harbour radio transcripts with heavy static"
   },
   "c4-bundle-sheath-leakiness-carbon-concentrating": {
    "central_url": "https://d-fly.pages.dev/articles/c4-bundle-sheath-leakiness-carbon-concentrating/",
@@ -5458,6 +5520,19 @@
    "status": "pass",
    "title": "Checking a viral miracle cure claim against primary sources"
   },
+  "checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop": {
+   "central_url": "https://d-fly.pages.dev/articles/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop/"
+   ],
+   "fingerprint": "9611b1b05914c016",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Checkpoint restart for glacier camera processing on an ageing laptop"
+  },
   "cheetah-speed-hunting-grasslands-and-genetic-bottleneck": {
    "central_url": "https://d-fly.pages.dev/articles/cheetah-speed-hunting-grasslands-and-genetic-bottleneck/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -6208,6 +6283,19 @@
    "status": "pass",
    "title": "When a Coffee Study Becomes a Cure: Headlines, Exaggeration and the Custody of Claims"
   },
+  "cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing": {
+   "central_url": "https://d-fly.pages.dev/articles/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing/"
+   ],
+   "fingerprint": "dc373d9c7762fc47",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Cold start recommendations on a seed library shelf with sparse borrowing"
+  },
   "collaborative-flood-mapping-cartographic-digital-languages-review": {
    "central_url": "https://d-fly.pages.dev/articles/collaborative-flood-mapping-cartographic-digital-languages-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -6778,6 +6866,19 @@
    "status": "pass",
    "title": "Cone snail venoms, weaponised insulin and the pharmacology of prey capture"
   },
+  "conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station": {
+   "central_url": "https://d-fly.pages.dev/articles/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station/"
+   ],
+   "fingerprint": "09bbaf53538926b5",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Conformal prediction intervals for river level forecasts at a gauging station"
+  },
   "confucius-filial-piety-ageing-parents-china-philosophy-review": {
    "central_url": "https://d-fly.pages.dev/articles/confucius-filial-piety-ageing-parents-china-philosophy-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -6847,6 +6948,19 @@
    "published_at": "2026-12-21T14:40:00Z",
    "status": "pass",
    "title": "Consent banners that exhaust the reader: dark patterns, defaults and meaningful choice online"
+  },
+  "consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge": {
+   "central_url": "https://d-fly.pages.dev/articles/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge/"
+   ],
+   "fingerprint": "6b1fecd8f707d7a0",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Consistent snapshots across canal pump controllers during a storm surge"
   },
   "conspiracy-theories-warrant-trust-and-institutions": {
    "central_url": "https://d-fly.pages.dev/articles/conspiracy-theories-warrant-trust-and-institutions/",
@@ -7398,6 +7512,19 @@
    "status": "pass",
    "title": "The Cover Letter in Portuguese: From Polite Formula to a Story of Fit"
   },
+  "coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive": {
+   "central_url": "https://d-fly.pages.dev/articles/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive/"
+   ],
+   "fingerprint": "ad3cb07532cab81d",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Coverage guided fuzzing of a MIDI parser for a community orchestra archive"
+  },
   "coyote-vocal-packs-flexible-diets-human-landscapes": {
    "central_url": "https://d-fly.pages.dev/articles/coyote-vocal-packs-flexible-diets-human-landscapes/",
    "checked_at": "2026-12-23T00:00:20Z",
@@ -7598,6 +7725,19 @@
    "status": "pass",
    "title": "CubeSat Constellations for Earth Observation Coverage"
   },
+  "cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding": {
+   "central_url": "https://d-fly.pages.dev/articles/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding/"
+   ],
+   "fingerprint": "559730222e702f87",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Cuckoo hashing for a ferry passenger manifest lookup at boarding"
+  },
   "cuprate-superconductor-pairing-mechanism": {
    "central_url": "https://d-fly.pages.dev/articles/cuprate-superconductor-pairing-mechanism/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -7738,6 +7878,19 @@
    "status": "pass",
    "title": "Cytoskeleton Mechanics Driving Cell Migration"
   },
+  "d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot": {
+   "central_url": "https://d-fly.pages.dev/articles/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot/"
+   ],
+   "fingerprint": "8c66d709c990aeb3",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "D star lite replanning for a yard rover crossing a gravel depot"
+  },
   "dalton-trevisan-mini-stories-brief-forms-review": {
    "central_url": "https://d-fly.pages.dev/articles/dalton-trevisan-mini-stories-brief-forms-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -7837,6 +7990,32 @@
    "published_at": "2026-12-21T20:00:00Z",
    "status": "pass",
    "title": "Data Dashboards and Charts in English: Denominators, Axes, Comparisons and Uncertainty"
+  },
+  "dbscan-clustering-of-lightning-strikes-over-a-moorland-summer": {
+   "central_url": "https://d-fly.pages.dev/articles/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer/"
+   ],
+   "fingerprint": "1d5a01bd379e335a",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "DBSCAN clustering of lightning strikes over a moorland summer"
+  },
+  "deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour": {
+   "central_url": "https://d-fly.pages.dev/articles/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour/"
+   ],
+   "fingerprint": "c91d84bc112fe784",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Deadline scheduling for a robotic arm sorting recycled bottles by colour"
   },
   "deaf-community-libras-interpreter-public-hearing-sociology-review": {
    "central_url": "https://d-fly.pages.dev/articles/deaf-community-libras-interpreter-public-hearing-sociology-review/",
@@ -8398,6 +8577,19 @@
    "status": "pass",
    "title": "Discourse Markers in English: Well, Actually, Anyway and the Management of Talk"
   },
+  "disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map": {
+   "central_url": "https://d-fly.pages.dev/articles/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map/"
+   ],
+   "fingerprint": "bf665024de88b51d",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Disjoint set path compression grouping connected ponds on a wetland map"
+  },
   "disperse-dyes-subliming-from-polyester-sports-shirts": {
    "central_url": "https://d-fly.pages.dev/articles/disperse-dyes-subliming-from-polyester-sports-shirts/",
    "checked_at": "2026-12-23T02:20:37Z",
@@ -8897,6 +9089,19 @@
    "published_at": "2026-12-21T16:12:00Z",
    "status": "pass",
    "title": "Dworkin on rights as trumps, law as integrity and equal concern"
+  },
+  "dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays": {
+   "central_url": "https://d-fly.pages.dev/articles/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays/"
+   ],
+   "fingerprint": "584ccc8212537c6d",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Dynamic time warping matching whale song units across hydrophone arrays"
   },
   "e1-e2-elimination-alkene-formation": {
    "central_url": "https://d-fly.pages.dev/articles/e1-e2-elimination-alkene-formation/",
@@ -10868,6 +11073,19 @@
    "status": "pass",
    "title": "Federalism and local autonomy: equal citizenship, policy experimentation and spillovers"
   },
+  "federated-averaging-across-farm-weather-stations-that-guard-raw-readings": {
+   "central_url": "https://d-fly.pages.dev/articles/federated-averaging-across-farm-weather-stations-that-guard-raw-readings/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/federated-averaging-across-farm-weather-stations-that-guard-raw-readings/"
+   ],
+   "fingerprint": "3eb76e01ec4358c0",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Federated averaging across farm weather stations that guard raw readings"
+  },
   "feedback-in-game-design-loops-juice-flow": {
    "central_url": "https://d-fly.pages.dev/articles/feedback-in-game-design-loops-juice-flow/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -10917,6 +11135,19 @@
    "published_at": "2026-12-22T15:30:00Z",
    "status": "pass",
    "title": "Fencing bout sheets and the priority words referees use at the piste"
+  },
+  "fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry": {
+   "central_url": "https://d-fly.pages.dev/articles/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry/"
+   ],
+   "fingerprint": "0bd67c4d996fdd62",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Fencing tokens and zombie writers in a shared greenhouse controller registry"
   },
   "fennec-fox-huge-ears-sahara-burrows-and-water-economy": {
    "central_url": "https://d-fly.pages.dev/articles/fennec-fox-huge-ears-sahara-burrows-and-water-economy/",
@@ -13118,6 +13349,19 @@
    "status": "pass",
    "title": "Gorilla social groups, forest diets and protection across African rainforests"
   },
+  "gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys": {
+   "central_url": "https://d-fly.pages.dev/articles/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys/"
+   ],
+   "fingerprint": "fe462b678d18dbb9",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Gossip membership among harbour tide sensors mounted on solar buoys"
+  },
   "gothic-doubles-frankenstein-jekyll-hyde-respectability": {
    "central_url": "https://d-fly.pages.dev/articles/gothic-doubles-frankenstein-jekyll-hyde-respectability/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -14188,6 +14432,19 @@
    "status": "pass",
    "title": "Heavy metals in river sediments from industrial effluent: storage, mobility and ecological risk"
   },
+  "hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn": {
+   "central_url": "https://d-fly.pages.dev/articles/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn/"
+   ],
+   "fingerprint": "fad4dbc4bebba0b3",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Hedged requests against a slow satellite image tile store at dawn"
+  },
   "hedgehog-spines-hibernation-insects-and-gardens": {
    "central_url": "https://d-fly.pages.dev/articles/hedgehog-spines-hibernation-insects-and-gardens/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -14617,6 +14874,19 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "Homemade lunchbox versus delivery application lunch: monthly cost, time value, and break even analysis"
+  },
+  "homomorphic-tallying-of-votes-in-a-residents-association-ballot": {
+   "central_url": "https://d-fly.pages.dev/articles/homomorphic-tallying-of-votes-in-a-residents-association-ballot/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/homomorphic-tallying-of-votes-in-a-residents-association-ballot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/homomorphic-tallying-of-votes-in-a-residents-association-ballot/"
+   ],
+   "fingerprint": "5677a5ce44bd5790",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Homomorphic tallying of votes in a residents association ballot"
   },
   "honduran-white-bat-leaf-tents-fig-feeding-lowlands": {
    "central_url": "https://d-fly.pages.dev/articles/honduran-white-bat-leaf-tents-fig-feeding-lowlands/",
@@ -16178,6 +16448,19 @@
    "status": "pass",
    "title": "Jet Streams and Atmospheric Circulation Under Warming"
   },
+  "jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage": {
+   "central_url": "https://d-fly.pages.dev/articles/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage/"
+   ],
+   "fingerprint": "f5ce22bbf7767638",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Jittered retry delays for air quality sensors reconnecting after a power outage"
+  },
   "job-interviews-english-preparation": {
    "central_url": "https://d-fly.pages.dev/articles/job-interviews-english-preparation/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -16347,6 +16630,19 @@
    "published_at": "2026-12-21T18:53:00Z",
    "status": "pass",
    "title": "Kaleidoscope plane mirrors and symmetry from coloured beads in a triangular tube"
+  },
+  "kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races": {
+   "central_url": "https://d-fly.pages.dev/articles/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races/"
+   ],
+   "fingerprint": "5fc2ae0ddbccf3d5",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Kalman gain tuning for a rowing boat track smoothed after club races"
   },
   "kangaroo-hopping-pouch-grasslands-and-drought": {
    "central_url": "https://d-fly.pages.dev/articles/kangaroo-hopping-pouch-grasslands-and-drought/",
@@ -16577,6 +16873,19 @@
    "published_at": "2026-12-21T15:05:00Z",
    "status": "pass",
    "title": "Knights, knaves and one unreliable answer: truth tables in a village logic game"
+  },
+  "knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder": {
+   "central_url": "https://d-fly.pages.dev/articles/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Computer Science",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder/"
+   ],
+   "fingerprint": "3218c871d316c41b",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "fail",
+   "title": "Knowledge distillation for a bird call recogniser on a solar recorder"
   },
   "knowledge-justification-belief-truth-and-luck": {
    "central_url": "https://d-fly.pages.dev/articles/knowledge-justification-belief-truth-and-luck/",
@@ -27477,6 +27786,16 @@
    "published_at": "2026-12-21T14:00:00Z",
    "status": "pass",
    "title": "Notebook stock before the return to school: the critical fractile in a small shop"
+  },
+  "steel-needle-floating-on-water-surface-tension-meniscus": {
+   "central_url": "https://d-fly.pages.dev/articles/steel-needle-floating-on-water-surface-tension-meniscus/",
+   "checked_at": "2026-12-23T02:32:33Z",
+   "discipline": "Dragonfly Physics",
+   "errors": [],
+   "fingerprint": "43421ddaf9d39f15",
+   "published_at": "2026-12-22T18:25:00Z",
+   "status": "pass",
+   "title": "Why a steel needle can rest on water: surface tension and the meniscus"
   },
   "steel-vacuum-flask-ordinary-bottle-school-lunch-review": {
    "central_url": "https://d-fly.pages.dev/articles/steel-vacuum-flask-ordinary-bottle-school-lunch-review/",

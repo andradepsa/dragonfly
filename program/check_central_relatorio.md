@@ -1,173 +1,196 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 23:29:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 23:32:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7856
+- catalogo_total: 7931
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 25
-- falharam: 0
-- restantes: 4729
+- passaram: 2
+- falharam: 23
+- restantes: 4779
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4729
+- resultado: RESULT: 2/25 passed, 23 failed, remaining needing check: 4779
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor
-- titulo: Why a seat belt locks on a fast pull: the emergency-locking retractor and its inertia sensors
+### PASS steel-needle-floating-on-water-surface-tension-meniscus
+- titulo: Why a steel needle can rest on water: surface tension and the meniscus
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor.html
+- url: https://d-fly.pages.dev/papers/steel-needle-floating-on-water-surface-tension-meniscus.html
 - erro: nenhum
 
-### PASS fibre-optic-cable-light-bending-total-internal-reflection-critical-angle
-- titulo: How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary
+### PASS bathroom-scale-reading-changing-accelerating-elevator-apparent-weight
+- titulo: Why a bathroom scale reading changes in an accelerating elevator: apparent weight and the normal force
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle.html
+- url: https://d-fly.pages.dev/papers/bathroom-scale-reading-changing-accelerating-elevator-apparent-weight.html
 - erro: nenhum
 
-### PASS transformer-humming-twice-mains-frequency-magnetostriction-core-laminations
-- titulo: Why a transformer hums at twice the mains frequency: magnetostriction, Maxwell forces and the vibrating laminated core
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/transformer-humming-twice-mains-frequency-magnetostriction-core-laminations.html
-- erro: nenhum
+### FAIL aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once
+- titulo: Aho Corasick scanning of log streams for many error signatures at once
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once/
 
-### PASS gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset
-- titulo: Why GPS satellite clocks gain time: gravity beating motion by thirty-eight microseconds a day
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset.html
-- erro: nenhum
+### FAIL bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days
+- titulo: Bipartite matching assigning volunteers to festival shifts with rest days
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days/
 
-### PASS blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity
-- titulo: Why blowing across a bottle mouth sings: the jet and the Helmholtz cavity in feedback
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity.html
-- erro: nenhum
+### FAIL borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust
+- titulo: Borrow checker lifetimes in a sensor driver written in Rust
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust/
 
-### PASS ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient
-- titulo: Why ice cubes crack in a warm drink: thermal shock, expansion gradients and brittle fracture
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient.html
-- erro: nenhum
+### FAIL byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static
+- titulo: Byte pair merges learned from harbour radio transcripts with heavy static
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static/
 
-### PASS spinning-ball-curving-flight-magnus-effect-boundary-layer
-- titulo: Why a spinning ball curves in flight: the Magnus effect, boundary layer separation, and the contrast between football and basketball
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/spinning-ball-curving-flight-magnus-effect-boundary-layer.html
-- erro: nenhum
+### FAIL checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop
+- titulo: Checkpoint restart for glacier camera processing on an ageing laptop
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop/
 
-### PASS car-windshield-fogging-inside-dew-point-saturation-condensation
-- titulo: Why a Car Windshield Fogs on the Inside: Dew Point, Saturated Vapour Pressure and Defogging by Heating, Air Conditioning and Airflow
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/car-windshield-fogging-inside-dew-point-saturation-condensation.html
-- erro: nenhum
+### FAIL cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing
+- titulo: Cold start recommendations on a seed library shelf with sparse borrowing
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing/
 
-### PASS dropped-slinky-hovering-centre-mass-tension-wave-collapse
-- titulo: Why a Dropped Slinky Seems to Hover: Centre of Mass, Tension Waves and the Collapsing Spring
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/dropped-slinky-hovering-centre-mass-tension-wave-collapse.html
-- erro: nenhum
+### FAIL conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station
+- titulo: Conformal prediction intervals for river level forecasts at a gauging station
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station/
 
-### PASS lightning-rod-protecting-building-electric-field-grounding-surge
-- titulo: Why a Lightning Rod Protects a Building: Electric Field, Leader Attachment, Low-Impedance Path, Earthing, Bonding and Surge Limits
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/lightning-rod-protecting-building-electric-field-grounding-surge.html
-- erro: nenhum
+### FAIL consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge
+- titulo: Consistent snapshots across canal pump controllers during a storm surge
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge/
 
-### PASS spinning-top-staying-upright-precession-angular-momentum-torque-friction
-- titulo: Why a Spinning Top Stays Upright and Precesses: Angular Momentum, Gravitational Torque, Nutation, Friction and the Final Fall
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/spinning-top-staying-upright-precession-angular-momentum-torque-friction.html
-- erro: nenhum
+### FAIL coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive
+- titulo: Coverage guided fuzzing of a MIDI parser for a community orchestra archive
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive/
 
-### PASS why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere
-- titulo: Why the Sky Is Blue and Sunsets Are Red: Rayleigh Scattering, Optical Path and Aerosols in the Atmosphere
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere.html
-- erro: nenhum
+### FAIL cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding
+- titulo: Cuckoo hashing for a ferry passenger manifest lookup at boarding
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding/
 
-### PASS sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind
-- titulo: Why a Sailboat Can Sail Upwind by Tacking: Sail Lift, Keel Grip, Apparent Wind and VMG
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind.html
-- erro: nenhum
+### FAIL d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot
+- titulo: D star lite replanning for a yard rover crossing a gravel depot
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot/
 
-### PASS pendulum-clock-running-slow-hot-weather-thermal-expansion-rod
-- titulo: Why a Pendulum Clock Runs Slow in Hot Weather: Thermal Expansion of the Rod and the Seconds-per-Day Error
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/pendulum-clock-running-slow-hot-weather-thermal-expansion-rod.html
-- erro: nenhum
+### FAIL dbscan-clustering-of-lightning-strikes-over-a-moorland-summer
+- titulo: DBSCAN clustering of lightning strikes over a moorland summer
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer/
 
-### PASS candle-flame-points-up-teardrop-buoyancy-convection-microgravity
-- titulo: Why a Candle Flame Points Up: Buoyancy, Convection, and the Teardrop Shape
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/candle-flame-points-up-teardrop-buoyancy-convection-microgravity.html
-- erro: nenhum
+### FAIL deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour
+- titulo: Deadline scheduling for a robotic arm sorting recycled bottles by colour
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour/
 
-### PASS heating-pipes-ticking-thermal-expansion-stick-slip-supports
-- titulo: Why Heating Pipes Tick as They Warm and Cool: Thermal Expansion, Stick-Slip Supports, and Water Hammer
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/heating-pipes-ticking-thermal-expansion-stick-slip-supports.html
-- erro: nenhum
+### FAIL disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map
+- titulo: Disjoint set path compression grouping connected ponds on a wetland map
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map/
 
-### PASS ice-skate-glide-premelting-layer-friction-pressure-melting-limits
-- titulo: Why Skates Glide on Ice: The Premelting Layer, Friction, and the Limits of Pressure Melting
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/ice-skate-glide-premelting-layer-friction-pressure-melting-limits.html
-- erro: nenhum
+### FAIL dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays
+- titulo: Dynamic time warping matching whale song units across hydrophone arrays
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays/
 
-### PASS moon-looks-larger-near-horizon-angular-size-illusion
-- titulo: Why the Moon Looks Larger Near the Horizon: Angular Size, Perceived Distance and Terrain Scaling
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/moon-looks-larger-near-horizon-angular-size-illusion.html
-- erro: nenhum
+### FAIL federated-averaging-across-farm-weather-stations-that-guard-raw-readings
+- titulo: Federated averaging across farm weather stations that guard raw readings
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/federated-averaging-across-farm-weather-stations-that-guard-raw-readings/
 
-### PASS wet-beach-sand-firmer-walking-capillary-bridges-grains
-- titulo: Why Wet Beach Sand Is Firmer to Walk On: Capillary Bridges, Surface Tension and Partial Saturation Between Grains
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/wet-beach-sand-firmer-walking-capillary-bridges-grains.html
-- erro: nenhum
+### FAIL fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry
+- titulo: Fencing tokens and zombie writers in a shared greenhouse controller registry
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry/
 
-### PASS mirror-reverses-left-right-not-up-down-plane-mirror-parity
-- titulo: Why a Plane Mirror Seems to Reverse Left and Right but Not Up and Down: Parity, Virtual Images and Enantiomorphism
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/mirror-reverses-left-right-not-up-down-plane-mirror-parity.html
-- erro: nenhum
+### FAIL gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys
+- titulo: Gossip membership among harbour tide sensors mounted on solar buoys
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys/
 
-### PASS returning-boomerang-curved-flight-lift-gyroscopic-precession
-- titulo: Why a returning boomerang curves back: lift asymmetry and gyroscopic precession
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/returning-boomerang-curved-flight-lift-gyroscopic-precession.html
-- erro: nenhum
+### FAIL hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn
+- titulo: Hedged requests against a slow satellite image tile store at dawn
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn/
 
-### PASS refrigerator-door-hard-to-reopen-after-closing-pressure-cooling-gasket
-- titulo: Why a refrigerator door is hard to reopen just after closing
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/refrigerator-door-hard-to-reopen-after-closing-pressure-cooling-gasket.html
-- erro: nenhum
+### FAIL homomorphic-tallying-of-votes-in-a-residents-association-ballot
+- titulo: Homomorphic tallying of votes in a residents association ballot
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/homomorphic-tallying-of-votes-in-a-residents-association-ballot.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/homomorphic-tallying-of-votes-in-a-residents-association-ballot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/homomorphic-tallying-of-votes-in-a-residents-association-ballot/
 
-### PASS noise-cancelling-headphones-destructive-interference-active-control-limits
-- titulo: How noise-cancelling headphones work: destructive interference, feedforward and feedback microphones, and the high-frequency limit
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/noise-cancelling-headphones-destructive-interference-active-control-limits.html
-- erro: nenhum
+### FAIL jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage
+- titulo: Jittered retry delays for air quality sensors reconnecting after a power outage
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage/
 
-### PASS kettle-whistle-pitch-rising-steam-flow-edge-tone-resonance
-- titulo: Why a kettle whistle rises in pitch as steam flow increases: edge tone, jet instability, and cavity resonance
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/kettle-whistle-pitch-rising-steam-flow-edge-tone-resonance.html
-- erro: nenhum
+### FAIL kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races
+- titulo: Kalman gain tuning for a rowing boat track smoothed after club races
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races/
 
-### PASS polarized-sunglasses-cutting-glare-from-wet-road-brewster-angle
-- titulo: Why polarized sunglasses cut glare from a wet road: Brewster angle and Fresnel reflection
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/polarized-sunglasses-cutting-glare-from-wet-road-brewster-angle.html
-- erro: nenhum
+### FAIL knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder
+- titulo: Knowledge distillation for a bird call recogniser on a solar recorder
+- disciplina: Dragonfly Computer Science
+- url: https://d-fly.pages.dev/papers/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder/

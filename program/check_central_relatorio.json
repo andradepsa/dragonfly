@@ -1,32 +1,32 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 23:29:38 -03",
+  "gerado_em": "2026-12-22 23:32:33 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7856,
+    "catalogo_total": 7931,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 25,
-    "falharam": 0,
-    "restantes": 4729
+    "passaram": 2,
+    "falharam": 23,
+    "restantes": 4779
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4729",
+    "resultado": "RESULT: 2/25 passed, 23 failed, remaining needing check: 4779",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor",
-      "title": "Why a seat belt locks on a fast pull: the emergency-locking retractor and its inertia sensors",
+      "slug": "steel-needle-floating-on-water-surface-tension-meniscus",
+      "title": "Why a steel needle can rest on water: surface tension and the meniscus",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor.html",
+      "url": "https://d-fly.pages.dev/papers/steel-needle-floating-on-water-surface-tension-meniscus.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "fibre-optic-cable-light-bending-total-internal-reflection-critical-angle",
-      "title": "How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary",
+      "slug": "bathroom-scale-reading-changing-accelerating-elevator-apparent-weight",
+      "title": "Why a bathroom scale reading changes in an accelerating elevator: apparent weight and the normal force",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle.html",
+      "url": "https://d-fly.pages.dev/papers/bathroom-scale-reading-changing-accelerating-elevator-apparent-weight.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,349 +53,418 @@
       "erros": []
     },
     {
-      "slug": "transformer-humming-twice-mains-frequency-magnetostriction-core-laminations",
-      "title": "Why a transformer hums at twice the mains frequency: magnetostriction, Maxwell forces and the vibrating laminated core",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/transformer-humming-twice-mains-frequency-magnetostriction-core-laminations.html",
-      "status": "PASS",
+      "slug": "aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once",
+      "title": "Aho Corasick scanning of log streams for many error signatures at once",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/aho-corasick-scanning-of-log-streams-for-many-error-signatures-at-once/"
+      ]
     },
     {
-      "slug": "gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset",
-      "title": "Why GPS satellite clocks gain time: gravity beating motion by thirty-eight microseconds a day",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset.html",
-      "status": "PASS",
+      "slug": "bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days",
+      "title": "Bipartite matching assigning volunteers to festival shifts with rest days",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/bipartite-matching-assigning-volunteers-to-festival-shifts-with-rest-days/"
+      ]
     },
     {
-      "slug": "blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity",
-      "title": "Why blowing across a bottle mouth sings: the jet and the Helmholtz cavity in feedback",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity.html",
-      "status": "PASS",
+      "slug": "borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust",
+      "title": "Borrow checker lifetimes in a sensor driver written in Rust",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/borrow-checker-lifetimes-in-a-sensor-driver-written-in-rust/"
+      ]
     },
     {
-      "slug": "ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient",
-      "title": "Why ice cubes crack in a warm drink: thermal shock, expansion gradients and brittle fracture",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient.html",
-      "status": "PASS",
+      "slug": "byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static",
+      "title": "Byte pair merges learned from harbour radio transcripts with heavy static",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static/"
+      ]
     },
     {
-      "slug": "spinning-ball-curving-flight-magnus-effect-boundary-layer",
-      "title": "Why a spinning ball curves in flight: the Magnus effect, boundary layer separation, and the contrast between football and basketball",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/spinning-ball-curving-flight-magnus-effect-boundary-layer.html",
-      "status": "PASS",
+      "slug": "checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop",
+      "title": "Checkpoint restart for glacier camera processing on an ageing laptop",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/checkpoint-restart-for-glacier-camera-processing-on-an-ageing-laptop/"
+      ]
     },
     {
-      "slug": "car-windshield-fogging-inside-dew-point-saturation-condensation",
-      "title": "Why a Car Windshield Fogs on the Inside: Dew Point, Saturated Vapour Pressure and Defogging by Heating, Air Conditioning and Airflow",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/car-windshield-fogging-inside-dew-point-saturation-condensation.html",
-      "status": "PASS",
+      "slug": "cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing",
+      "title": "Cold start recommendations on a seed library shelf with sparse borrowing",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing/"
+      ]
     },
     {
-      "slug": "dropped-slinky-hovering-centre-mass-tension-wave-collapse",
-      "title": "Why a Dropped Slinky Seems to Hover: Centre of Mass, Tension Waves and the Collapsing Spring",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/dropped-slinky-hovering-centre-mass-tension-wave-collapse.html",
-      "status": "PASS",
+      "slug": "conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station",
+      "title": "Conformal prediction intervals for river level forecasts at a gauging station",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station/"
+      ]
     },
     {
-      "slug": "lightning-rod-protecting-building-electric-field-grounding-surge",
-      "title": "Why a Lightning Rod Protects a Building: Electric Field, Leader Attachment, Low-Impedance Path, Earthing, Bonding and Surge Limits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/lightning-rod-protecting-building-electric-field-grounding-surge.html",
-      "status": "PASS",
+      "slug": "consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge",
+      "title": "Consistent snapshots across canal pump controllers during a storm surge",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge/"
+      ]
     },
     {
-      "slug": "spinning-top-staying-upright-precession-angular-momentum-torque-friction",
-      "title": "Why a Spinning Top Stays Upright and Precesses: Angular Momentum, Gravitational Torque, Nutation, Friction and the Final Fall",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/spinning-top-staying-upright-precession-angular-momentum-torque-friction.html",
-      "status": "PASS",
+      "slug": "coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive",
+      "title": "Coverage guided fuzzing of a MIDI parser for a community orchestra archive",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/coverage-guided-fuzzing-of-a-midi-parser-for-a-community-orchestra-archive/"
+      ]
     },
     {
-      "slug": "why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere",
-      "title": "Why the Sky Is Blue and Sunsets Are Red: Rayleigh Scattering, Optical Path and Aerosols in the Atmosphere",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere.html",
-      "status": "PASS",
+      "slug": "cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding",
+      "title": "Cuckoo hashing for a ferry passenger manifest lookup at boarding",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/cuckoo-hashing-for-a-ferry-passenger-manifest-lookup-at-boarding/"
+      ]
     },
     {
-      "slug": "sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind",
-      "title": "Why a Sailboat Can Sail Upwind by Tacking: Sail Lift, Keel Grip, Apparent Wind and VMG",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind.html",
-      "status": "PASS",
+      "slug": "d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot",
+      "title": "D star lite replanning for a yard rover crossing a gravel depot",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/d-star-lite-replanning-for-a-yard-rover-crossing-a-gravel-depot/"
+      ]
     },
     {
-      "slug": "pendulum-clock-running-slow-hot-weather-thermal-expansion-rod",
-      "title": "Why a Pendulum Clock Runs Slow in Hot Weather: Thermal Expansion of the Rod and the Seconds-per-Day Error",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/pendulum-clock-running-slow-hot-weather-thermal-expansion-rod.html",
-      "status": "PASS",
+      "slug": "dbscan-clustering-of-lightning-strikes-over-a-moorland-summer",
+      "title": "DBSCAN clustering of lightning strikes over a moorland summer",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/dbscan-clustering-of-lightning-strikes-over-a-moorland-summer/"
+      ]
     },
     {
-      "slug": "candle-flame-points-up-teardrop-buoyancy-convection-microgravity",
-      "title": "Why a Candle Flame Points Up: Buoyancy, Convection, and the Teardrop Shape",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/candle-flame-points-up-teardrop-buoyancy-convection-microgravity.html",
-      "status": "PASS",
+      "slug": "deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour",
+      "title": "Deadline scheduling for a robotic arm sorting recycled bottles by colour",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/deadline-scheduling-for-a-robotic-arm-sorting-recycled-bottles-by-colour/"
+      ]
     },
     {
-      "slug": "heating-pipes-ticking-thermal-expansion-stick-slip-supports",
-      "title": "Why Heating Pipes Tick as They Warm and Cool: Thermal Expansion, Stick-Slip Supports, and Water Hammer",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/heating-pipes-ticking-thermal-expansion-stick-slip-supports.html",
-      "status": "PASS",
+      "slug": "disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map",
+      "title": "Disjoint set path compression grouping connected ponds on a wetland map",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/disjoint-set-path-compression-grouping-connected-ponds-on-a-wetland-map/"
+      ]
     },
     {
-      "slug": "ice-skate-glide-premelting-layer-friction-pressure-melting-limits",
-      "title": "Why Skates Glide on Ice: The Premelting Layer, Friction, and the Limits of Pressure Melting",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/ice-skate-glide-premelting-layer-friction-pressure-melting-limits.html",
-      "status": "PASS",
+      "slug": "dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays",
+      "title": "Dynamic time warping matching whale song units across hydrophone arrays",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/dynamic-time-warping-matching-whale-song-units-across-hydrophone-arrays/"
+      ]
     },
     {
-      "slug": "moon-looks-larger-near-horizon-angular-size-illusion",
-      "title": "Why the Moon Looks Larger Near the Horizon: Angular Size, Perceived Distance and Terrain Scaling",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/moon-looks-larger-near-horizon-angular-size-illusion.html",
-      "status": "PASS",
+      "slug": "federated-averaging-across-farm-weather-stations-that-guard-raw-readings",
+      "title": "Federated averaging across farm weather stations that guard raw readings",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/federated-averaging-across-farm-weather-stations-that-guard-raw-readings.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/federated-averaging-across-farm-weather-stations-that-guard-raw-readings/"
+      ]
     },
     {
-      "slug": "wet-beach-sand-firmer-walking-capillary-bridges-grains",
-      "title": "Why Wet Beach Sand Is Firmer to Walk On: Capillary Bridges, Surface Tension and Partial Saturation Between Grains",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/wet-beach-sand-firmer-walking-capillary-bridges-grains.html",
-      "status": "PASS",
+      "slug": "fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry",
+      "title": "Fencing tokens and zombie writers in a shared greenhouse controller registry",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/fencing-tokens-and-zombie-writers-in-a-shared-greenhouse-controller-registry/"
+      ]
     },
     {
-      "slug": "mirror-reverses-left-right-not-up-down-plane-mirror-parity",
-      "title": "Why a Plane Mirror Seems to Reverse Left and Right but Not Up and Down: Parity, Virtual Images and Enantiomorphism",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/mirror-reverses-left-right-not-up-down-plane-mirror-parity.html",
-      "status": "PASS",
+      "slug": "gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys",
+      "title": "Gossip membership among harbour tide sensors mounted on solar buoys",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys/"
+      ]
     },
     {
-      "slug": "returning-boomerang-curved-flight-lift-gyroscopic-precession",
-      "title": "Why a returning boomerang curves back: lift asymmetry and gyroscopic precession",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/returning-boomerang-curved-flight-lift-gyroscopic-precession.html",
-      "status": "PASS",
+      "slug": "hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn",
+      "title": "Hedged requests against a slow satellite image tile store at dawn",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn/"
+      ]
     },
     {
-      "slug": "refrigerator-door-hard-to-reopen-after-closing-pressure-cooling-gasket",
-      "title": "Why a refrigerator door is hard to reopen just after closing",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/refrigerator-door-hard-to-reopen-after-closing-pressure-cooling-gasket.html",
-      "status": "PASS",
+      "slug": "homomorphic-tallying-of-votes-in-a-residents-association-ballot",
+      "title": "Homomorphic tallying of votes in a residents association ballot",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/homomorphic-tallying-of-votes-in-a-residents-association-ballot.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/homomorphic-tallying-of-votes-in-a-residents-association-ballot.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/homomorphic-tallying-of-votes-in-a-residents-association-ballot/"
+      ]
     },
     {
-      "slug": "noise-cancelling-headphones-destructive-interference-active-control-limits",
-      "title": "How noise-cancelling headphones work: destructive interference, feedforward and feedback microphones, and the high-frequency limit",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/noise-cancelling-headphones-destructive-interference-active-control-limits.html",
-      "status": "PASS",
+      "slug": "jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage",
+      "title": "Jittered retry delays for air quality sensors reconnecting after a power outage",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/jittered-retry-delays-for-air-quality-sensors-reconnecting-after-a-power-outage/"
+      ]
     },
     {
-      "slug": "kettle-whistle-pitch-rising-steam-flow-edge-tone-resonance",
-      "title": "Why a kettle whistle rises in pitch as steam flow increases: edge tone, jet instability, and cavity resonance",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/kettle-whistle-pitch-rising-steam-flow-edge-tone-resonance.html",
-      "status": "PASS",
+      "slug": "kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races",
+      "title": "Kalman gain tuning for a rowing boat track smoothed after club races",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/kalman-gain-tuning-for-a-rowing-boat-track-smoothed-after-club-races/"
+      ]
     },
     {
-      "slug": "polarized-sunglasses-cutting-glare-from-wet-road-brewster-angle",
-      "title": "Why polarized sunglasses cut glare from a wet road: Brewster angle and Fresnel reflection",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/polarized-sunglasses-cutting-glare-from-wet-road-brewster-angle.html",
-      "status": "PASS",
+      "slug": "knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder",
+      "title": "Knowledge distillation for a bird call recogniser on a solar recorder",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.html",
+      "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
+        "pagina": "FAIL",
+        "json": "FAIL",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/knowledge-distillation-for-a-bird-call-recogniser-on-a-solar-recorder/"
+      ]
     }
   ]
 }
