@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:32:02 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:36:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 8628
+- catalogo_total: 8927
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:32:02 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 5155
+- restantes: 5429
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5155
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5429
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records
-- titulo: Weather observers reading manual gauges at dawn for a century of records
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records.html
+### PASS causal-discovery-faithfulness-assumption
+- titulo: Causal Discovery Algorithms and the Faithfulness Assumption in Observational Data
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/causal-discovery-faithfulness-assumption.html
 - erro: nenhum
 
-### PASS anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables
-- titulo: Anne slate breaking and raspberry cordial in Anne of Green Gables
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables.html
+### PASS negative-polarity-items-downward-entailment
+- titulo: Negative Polarity Items and the Licensing of Any under Downward Entailment
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/negative-polarity-items-downward-entailment.html
 - erro: nenhum
 
-### PASS black-beauty-cab-work-and-the-horse-narrator-who-judges-owners
-- titulo: Black Beauty cab work and the horse narrator who judges owners
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/black-beauty-cab-work-and-the-horse-narrator-who-judges-owners.html
+### PASS surrogate-endpoints-clinical-evidence
+- titulo: Surrogate Endpoints in Clinical Evidence: Faster Trials, Weaker Warrant?
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/surrogate-endpoints-clinical-evidence.html
 - erro: nenhum
 
-### PASS comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo
-- titulo: Comala ghost voices and Juan Preciado search in Pedro Paramo
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo.html
+### PASS alpha-fold-ai-scientific-discovery
+- titulo: AlphaFold and AI-Driven Discovery: Prediction, Understanding, and Protein Structure
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/alpha-fold-ai-scientific-discovery.html
 - erro: nenhum
 
-### PASS council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling
-- titulo: Council rock and wolf pack law in The Jungle Book by Rudyard Kipling
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling.html
+### PASS machine-learning-black-box-explainability-science
+- titulo: Black-Box Models and Explainability: Understanding without Transparency in Machine Learning
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/machine-learning-black-box-explainability-science.html
 - erro: nenhum
 
-### PASS heidi-goat-herd-and-grandfather-hut-above-the-swiss-village
-- titulo: Heidi goat herd and grandfather hut above the Swiss village
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/heidi-goat-herd-and-grandfather-hut-above-the-swiss-village.html
+### PASS model-selection-aic-bic-evidence
+- titulo: Model Selection between AIC and BIC: Prediction, Truth, and Parsimony
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/model-selection-aic-bic-evidence.html
 - erro: nenhum
 
-### PASS ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons
-- titulo: Ishmael and the white whale in Moby Dick and obsession measured in harpoons
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons.html
+### PASS severe-testing-error-statistics-mayo
+- titulo: Severe Testing and Error Statistics: Learning from Probing beyond Significance
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/severe-testing-error-statistics-mayo.html
 - erro: nenhum
 
-### PASS jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott
-- titulo: Jo manuscript burning and sister anger in Little Women by Louisa May Alcott
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott.html
+### PASS covering-law-explanation-hempel
+- titulo: The Covering-Law Model of Explanation and Its Causal Critics
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/covering-law-explanation-hempel.html
 - erro: nenhum
 
-### PASS long-john-silver-parrot-and-the-treasure-map-in-treasure-island
-- titulo: Long John Silver parrot and the treasure map in Treasure Island
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/long-john-silver-parrot-and-the-treasure-map-in-treasure-island.html
+### PASS adversarial-collaboration-consciousness-theories-testing
+- titulo: Adversarial Collaboration in Consciousness Science: Testing Rival Theories Fairly
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/adversarial-collaboration-consciousness-theories-testing.html
 - erro: nenhum
 
-### PASS penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof
-- titulo: Penelope loom trick in the Odyssey and weaving as delay and proof
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof.html
+### PASS basic-desert-hard-incompatibilism-pereboom
+- titulo: Basic Desert and Hard Incompatibilism: Life Without Ultimate Blameworthiness
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/basic-desert-hard-incompatibilism-pereboom.html
 - erro: nenhum
 
-### PASS peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds
-- titulo: Peter Rabbit garden gate and the chase through Mr McGregor beds
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds.html
+### PASS chronostasis-stopped-clock-duration-illusion
+- titulo: Chronostasis: Why the First Second of a Clock Seems to Last Too Long
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/chronostasis-stopped-clock-duration-illusion.html
 - erro: nenhum
 
-### PASS peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window
-- titulo: Peter shadow sewn back on in Peter Pan and the nursery window
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window.html
+### PASS cognitive-bloat-mark-of-cognitive-extended
+- titulo: Cognitive Bloat and the Mark of the Cognitive in Extended Mind Debates
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/cognitive-bloat-mark-of-cognitive-extended.html
 - erro: nenhum
 
-### PASS scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol
-- titulo: Scrooge counting house and the three ghosts in A Christmas Carol
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol.html
+### PASS composition-as-identity-baxter-parts-whole
+- titulo: Composition as Identity: Are Wholes Literally Identical to Their Parts?
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/composition-as-identity-baxter-parts-whole.html
 - erro: nenhum
 
-### PASS the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles
-- titulo: The mad tea party in Alice in Wonderland and logic served with riddles
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles.html
+### PASS conjoined-twins-shared-sensation-subject-counting
+- titulo: Conjoined Twins and Shared Sensation: Counting Subjects of Experience
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/conjoined-twins-shared-sensation-subject-counting.html
 - erro: nenhum
 
-### PASS the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide
-- titulo: The red room and the attic in Jane Eyre and rooms that punish and hide
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide.html
+### PASS consequence-argument-van-inwagen-beta-principle
+- titulo: The Consequence Argument and the Beta Principle: Transferring Non-Responsibility
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/consequence-argument-van-inwagen-beta-principle.html
 - erro: nenhum
 
-### PASS the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien
-- titulo: The riddle game in the dark cave in The Hobbit by J R R Tolkien
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien.html
+### PASS cosmopsychism-priority-monism-conscious-whole
+- titulo: Cosmopsychism: Could the Universe as a Whole Be the Primary Subject?
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/cosmopsychism-priority-monism-conscious-whole.html
 - erro: nenhum
 
-### PASS the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story
-- titulo: The speckled band and the locked room in a Sherlock Holmes story
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story.html
+### PASS dimensioned-realization-gillett-mechanisms
+- titulo: Dimensioned Realization: How Mental Properties Sit in Organised Mechanisms
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/dimensioned-realization-gillett-mechanisms.html
 - erro: nenhum
 
-### PASS woland-theatre-show-and-money-rain-in-the-master-and-margarita
-- titulo: Woland theatre show and money rain in The Master and Margarita
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/woland-theatre-show-and-money-rain-in-the-master-and-margarita.html
+### PASS disjunction-problem-frog-representation-fodor
+- titulo: The Disjunction Problem: Frogs, Flies and the Fixing of Mental Content
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/disjunction-problem-frog-representation-fodor.html
 - erro: nenhum
 
-### PASS rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall
-- titulo: Rolling beeswax candles around cotton wicks at a winter market stall
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall.html
+### PASS episodic-self-strawson-anti-narrative
+- titulo: The Episodic Self: Against the Narrative Requirement for a Life
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/episodic-self-strawson-anti-narrative.html
 - erro: nenhum
 
-### PASS rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat
-- titulo: Rowing a dinghy across a harbour to a moored sailboat
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat.html
+### PASS explanatory-gap-levine-physical-explanation
+- titulo: The Explanatory Gap: Why Physical Explanation Seems to Leave Experience Out
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/explanatory-gap-levine-physical-explanation.html
 - erro: nenhum
 
-### PASS salting-cabbage-layers-in-a-stone-crock-for-winter-kraut
-- titulo: Salting cabbage layers in a stone crock for winter kraut
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/salting-cabbage-layers-in-a-stone-crock-for-winter-kraut.html
+### PASS flicker-of-freedom-frankfurt-cases-kane
+- titulo: Flickers of Freedom: Residual Alternatives in Frankfurt-Style Cases
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/flicker-of-freedom-frankfurt-cases-kane.html
 - erro: nenhum
 
-### PASS setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb
-- titulo: Setting a mousetrap behind the pantry sacks without a snapped thumb
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb.html
+### PASS future-self-continuity-temporal-discounting-prudence
+- titulo: Future Self-Continuity and Temporal Discounting: Why Tomorrow Feels Like a Stranger
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/future-self-continuity-temporal-discounting-prudence.html
 - erro: nenhum
 
-### PASS sharpening-a-chisel-on-a-leather-strop-charged-with-compound
-- titulo: Sharpening a chisel on a leather strop charged with compound
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/sharpening-a-chisel-on-a-leather-strop-charged-with-compound.html
+### PASS growing-block-epistemic-objection-present-knowledge
+- titulo: The Growing Block and the Epistemic Objection: How Do We Know It Is Now?
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/growing-block-epistemic-objection-present-knowledge.html
 - erro: nenhum
 
-### PASS shelling-peas-into-a-colander-on-a-shaded-porch-step
-- titulo: Shelling peas into a colander on a shaded porch step
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/shelling-peas-into-a-colander-on-a-shaded-porch-step.html
+### PASS institutional-facts-status-functions-searle
+- titulo: Institutional Facts and Status Functions: How Money and Marriage Exist
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/institutional-facts-status-functions-searle.html
 - erro: nenhum
 
-### PASS sorting-windfall-apples-by-bruise-at-an-orchard-gate
-- titulo: Sorting windfall apples by bruise at an orchard gate
-- disciplina: Dragonfly General Knowledge
-- url: https://d-fly.pages.dev/papers/sorting-windfall-apples-by-bruise-at-an-orchard-gate.html
+### PASS intentional-binding-agency-time-compression
+- titulo: Intentional Binding: How Agency Compresses the Felt Time of Action
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/intentional-binding-agency-time-compression.html
 - erro: nenhum

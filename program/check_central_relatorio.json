@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:32:02 -03",
+  "gerado_em": "2026-12-23 00:36:40 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 8628,
+    "catalogo_total": 8927,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 5155
+    "restantes": 5429
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5155",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5429",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records",
-      "title": "Weather observers reading manual gauges at dawn for a century of records",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records.html",
+      "slug": "causal-discovery-faithfulness-assumption",
+      "title": "Causal Discovery Algorithms and the Faithfulness Assumption in Observational Data",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/causal-discovery-faithfulness-assumption.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables",
-      "title": "Anne slate breaking and raspberry cordial in Anne of Green Gables",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables.html",
+      "slug": "negative-polarity-items-downward-entailment",
+      "title": "Negative Polarity Items and the Licensing of Any under Downward Entailment",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/negative-polarity-items-downward-entailment.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "black-beauty-cab-work-and-the-horse-narrator-who-judges-owners",
-      "title": "Black Beauty cab work and the horse narrator who judges owners",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/black-beauty-cab-work-and-the-horse-narrator-who-judges-owners.html",
+      "slug": "surrogate-endpoints-clinical-evidence",
+      "title": "Surrogate Endpoints in Clinical Evidence: Faster Trials, Weaker Warrant?",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/surrogate-endpoints-clinical-evidence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo",
-      "title": "Comala ghost voices and Juan Preciado search in Pedro Paramo",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo.html",
+      "slug": "alpha-fold-ai-scientific-discovery",
+      "title": "AlphaFold and AI-Driven Discovery: Prediction, Understanding, and Protein Structure",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/alpha-fold-ai-scientific-discovery.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling",
-      "title": "Council rock and wolf pack law in The Jungle Book by Rudyard Kipling",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling.html",
+      "slug": "machine-learning-black-box-explainability-science",
+      "title": "Black-Box Models and Explainability: Understanding without Transparency in Machine Learning",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/machine-learning-black-box-explainability-science.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "heidi-goat-herd-and-grandfather-hut-above-the-swiss-village",
-      "title": "Heidi goat herd and grandfather hut above the Swiss village",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/heidi-goat-herd-and-grandfather-hut-above-the-swiss-village.html",
+      "slug": "model-selection-aic-bic-evidence",
+      "title": "Model Selection between AIC and BIC: Prediction, Truth, and Parsimony",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/model-selection-aic-bic-evidence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons",
-      "title": "Ishmael and the white whale in Moby Dick and obsession measured in harpoons",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons.html",
+      "slug": "severe-testing-error-statistics-mayo",
+      "title": "Severe Testing and Error Statistics: Learning from Probing beyond Significance",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/severe-testing-error-statistics-mayo.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott",
-      "title": "Jo manuscript burning and sister anger in Little Women by Louisa May Alcott",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott.html",
+      "slug": "covering-law-explanation-hempel",
+      "title": "The Covering-Law Model of Explanation and Its Causal Critics",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/covering-law-explanation-hempel.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "long-john-silver-parrot-and-the-treasure-map-in-treasure-island",
-      "title": "Long John Silver parrot and the treasure map in Treasure Island",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/long-john-silver-parrot-and-the-treasure-map-in-treasure-island.html",
+      "slug": "adversarial-collaboration-consciousness-theories-testing",
+      "title": "Adversarial Collaboration in Consciousness Science: Testing Rival Theories Fairly",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/adversarial-collaboration-consciousness-theories-testing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof",
-      "title": "Penelope loom trick in the Odyssey and weaving as delay and proof",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof.html",
+      "slug": "basic-desert-hard-incompatibilism-pereboom",
+      "title": "Basic Desert and Hard Incompatibilism: Life Without Ultimate Blameworthiness",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/basic-desert-hard-incompatibilism-pereboom.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds",
-      "title": "Peter Rabbit garden gate and the chase through Mr McGregor beds",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds.html",
+      "slug": "chronostasis-stopped-clock-duration-illusion",
+      "title": "Chronostasis: Why the First Second of a Clock Seems to Last Too Long",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/chronostasis-stopped-clock-duration-illusion.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window",
-      "title": "Peter shadow sewn back on in Peter Pan and the nursery window",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window.html",
+      "slug": "cognitive-bloat-mark-of-cognitive-extended",
+      "title": "Cognitive Bloat and the Mark of the Cognitive in Extended Mind Debates",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/cognitive-bloat-mark-of-cognitive-extended.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol",
-      "title": "Scrooge counting house and the three ghosts in A Christmas Carol",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol.html",
+      "slug": "composition-as-identity-baxter-parts-whole",
+      "title": "Composition as Identity: Are Wholes Literally Identical to Their Parts?",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/composition-as-identity-baxter-parts-whole.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles",
-      "title": "The mad tea party in Alice in Wonderland and logic served with riddles",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles.html",
+      "slug": "conjoined-twins-shared-sensation-subject-counting",
+      "title": "Conjoined Twins and Shared Sensation: Counting Subjects of Experience",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/conjoined-twins-shared-sensation-subject-counting.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide",
-      "title": "The red room and the attic in Jane Eyre and rooms that punish and hide",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide.html",
+      "slug": "consequence-argument-van-inwagen-beta-principle",
+      "title": "The Consequence Argument and the Beta Principle: Transferring Non-Responsibility",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/consequence-argument-van-inwagen-beta-principle.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien",
-      "title": "The riddle game in the dark cave in The Hobbit by J R R Tolkien",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien.html",
+      "slug": "cosmopsychism-priority-monism-conscious-whole",
+      "title": "Cosmopsychism: Could the Universe as a Whole Be the Primary Subject?",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/cosmopsychism-priority-monism-conscious-whole.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story",
-      "title": "The speckled band and the locked room in a Sherlock Holmes story",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story.html",
+      "slug": "dimensioned-realization-gillett-mechanisms",
+      "title": "Dimensioned Realization: How Mental Properties Sit in Organised Mechanisms",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/dimensioned-realization-gillett-mechanisms.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "woland-theatre-show-and-money-rain-in-the-master-and-margarita",
-      "title": "Woland theatre show and money rain in The Master and Margarita",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/woland-theatre-show-and-money-rain-in-the-master-and-margarita.html",
+      "slug": "disjunction-problem-frog-representation-fodor",
+      "title": "The Disjunction Problem: Frogs, Flies and the Fixing of Mental Content",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/disjunction-problem-frog-representation-fodor.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall",
-      "title": "Rolling beeswax candles around cotton wicks at a winter market stall",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall.html",
+      "slug": "episodic-self-strawson-anti-narrative",
+      "title": "The Episodic Self: Against the Narrative Requirement for a Life",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/episodic-self-strawson-anti-narrative.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat",
-      "title": "Rowing a dinghy across a harbour to a moored sailboat",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat.html",
+      "slug": "explanatory-gap-levine-physical-explanation",
+      "title": "The Explanatory Gap: Why Physical Explanation Seems to Leave Experience Out",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/explanatory-gap-levine-physical-explanation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "salting-cabbage-layers-in-a-stone-crock-for-winter-kraut",
-      "title": "Salting cabbage layers in a stone crock for winter kraut",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/salting-cabbage-layers-in-a-stone-crock-for-winter-kraut.html",
+      "slug": "flicker-of-freedom-frankfurt-cases-kane",
+      "title": "Flickers of Freedom: Residual Alternatives in Frankfurt-Style Cases",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/flicker-of-freedom-frankfurt-cases-kane.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb",
-      "title": "Setting a mousetrap behind the pantry sacks without a snapped thumb",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb.html",
+      "slug": "future-self-continuity-temporal-discounting-prudence",
+      "title": "Future Self-Continuity and Temporal Discounting: Why Tomorrow Feels Like a Stranger",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/future-self-continuity-temporal-discounting-prudence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "sharpening-a-chisel-on-a-leather-strop-charged-with-compound",
-      "title": "Sharpening a chisel on a leather strop charged with compound",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/sharpening-a-chisel-on-a-leather-strop-charged-with-compound.html",
+      "slug": "growing-block-epistemic-objection-present-knowledge",
+      "title": "The Growing Block and the Epistemic Objection: How Do We Know It Is Now?",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/growing-block-epistemic-objection-present-knowledge.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "shelling-peas-into-a-colander-on-a-shaded-porch-step",
-      "title": "Shelling peas into a colander on a shaded porch step",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/shelling-peas-into-a-colander-on-a-shaded-porch-step.html",
+      "slug": "institutional-facts-status-functions-searle",
+      "title": "Institutional Facts and Status Functions: How Money and Marriage Exist",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/institutional-facts-status-functions-searle.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "sorting-windfall-apples-by-bruise-at-an-orchard-gate",
-      "title": "Sorting windfall apples by bruise at an orchard gate",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/sorting-windfall-apples-by-bruise-at-an-orchard-gate.html",
+      "slug": "intentional-binding-agency-time-compression",
+      "title": "Intentional Binding: How Agency Compresses the Felt Time of Action",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/intentional-binding-agency-time-compression.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
