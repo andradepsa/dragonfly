@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 04:48:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 04:50:21 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10531
+- catalogo_total: 10616
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 04:48:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6358
+- restantes: 6418
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6358
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6418
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS african-bullfrog-tadpole-guarding-channel-digging-and-savanna-rain-pans
-- titulo: African bullfrog: Tadpole guarding, channel digging and savanna rain pans
+### PASS nancy-listening-resonance-timbre-sonorous-body
+- titulo: Nancy on Listening: Resonance, Timbre and the Sonorous Body
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/nancy-listening-resonance-timbre-sonorous-body.html
+- erro: nenhum
+
+### PASS lycopodium-clubmoss-strobili-spore-powder
+- titulo: Lycopodium clubmoss strobili, spore powder and slow clonal spread
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/african-bullfrog-tadpole-guarding-channel-digging-and-savanna-rain-pans.html
+- url: https://d-fly.pages.dev/papers/lycopodium-clubmoss-strobili-spore-powder.html
 - erro: nenhum
 
-### PASS propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth
-- titulo: Propane dehydrogenation over platinum tin alumina and coke growth
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth.html
-- erro: nenhum
-
-### PASS shingleback-skink-pinecone-scales-lifelong-pairs-and-live-born-giant-young
-- titulo: Shingleback skink: Pinecone scales, lifelong pairs and live-born giant young
+### PASS loggerhead-shrike-prey-impaling-hooked-bill-and-grassland-decline
+- titulo: Loggerhead shrike: prey impaling, hooked bill and grassland decline
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/shingleback-skink-pinecone-scales-lifelong-pairs-and-live-born-giant-young.html
+- url: https://d-fly.pages.dev/papers/loggerhead-shrike-prey-impaling-hooked-bill-and-grassland-decline.html
 - erro: nenhum
 
-### PASS electrocatalytic-nitrogen-reduction-selectivity-against-hydrogen-evolution
-- titulo: Electrocatalytic nitrogen reduction selectivity against hydrogen evolution
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/electrocatalytic-nitrogen-reduction-selectivity-against-hydrogen-evolution.html
-- erro: nenhum
-
-### PASS macula-densa-renin-release-tubuloglomerular-feedback
-- titulo: Macula Densa Salt Sensing, Renin Release and Tubuloglomerular Feedback in the Kidney
+### PASS amazonian-umbrellabird-crest-booming-calls-riverine-forest
+- titulo: Amazonian umbrellabird crest displays, booming calls and riverine forest
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/macula-densa-renin-release-tubuloglomerular-feedback.html
+- url: https://d-fly.pages.dev/papers/amazonian-umbrellabird-crest-booming-calls-riverine-forest.html
 - erro: nenhum
 
-### PASS chinese-crocodile-lizard-armoured-tail-stream-branches-and-pet-trade-rarity
-- titulo: Chinese crocodile lizard: Armoured tail, stream branches and pet-trade rarity
+### PASS eastern-glass-lizard-legless-body-tail-shedding-grasslands
+- titulo: Eastern glass lizard legless form, tail shedding and grassland foraging
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chinese-crocodile-lizard-armoured-tail-stream-branches-and-pet-trade-rarity.html
+- url: https://d-fly.pages.dev/papers/eastern-glass-lizard-legless-body-tail-shedding-grasslands.html
 - erro: nenhum
 
-### PASS iridium-oxide-dissolution-at-acidic-oxygen-evolution-anodes
-- titulo: Iridium oxide dissolution at acidic oxygen evolution anodes
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/iridium-oxide-dissolution-at-acidic-oxygen-evolution-anodes.html
-- erro: nenhum
-
-### PASS glymphatic-clearance-sleep-brain-waste
-- titulo: Glymphatic Clearance during Sleep: Cerebrospinal Fluid Flow and Brain Waste Removal
+### PASS eastern-spadefoot-explosive-breeding-burrowing-sandy-soils
+- titulo: Eastern spadefoot explosive breeding, burrowing and sandy soil refuges
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/glymphatic-clearance-sleep-brain-waste.html
+- url: https://d-fly.pages.dev/papers/eastern-spadefoot-explosive-breeding-burrowing-sandy-soils.html
 - erro: nenhum
 
-### PASS alligator-snapping-turtle-tongue-lure-fishing-ridged-shell-and-deep-river-channels
-- titulo: Alligator snapping turtle: Tongue lure fishing, ridged shell and deep river channels
+### PASS geoffroy-spider-monkey-prehensile-tail-canopy-fruit-routes
+- titulo: Spider monkey prehensile tails, fission groups and canopy fruit routes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/alligator-snapping-turtle-tongue-lure-fishing-ridged-shell-and-deep-river-channels.html
+- url: https://d-fly.pages.dev/papers/geoffroy-spider-monkey-prehensile-tail-canopy-fruit-routes.html
 - erro: nenhum
 
-### PASS copper-cathode-selectivity-toward-ethylene-during-carbon-dioxide-electrolysis
-- titulo: Copper cathode selectivity toward ethylene during carbon dioxide electrolysis
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/copper-cathode-selectivity-toward-ethylene-during-carbon-dioxide-electrolysis.html
-- erro: nenhum
-
-### PASS pancake-tortoise-flattened-shell-crevice-wedging-and-kopje-refuges
-- titulo: Pancake tortoise: Flattened shell, crevice wedging and kopje refuges
+### PASS great-tinamou-forest-floor-calls-ground-nest-seed-dispersal
+- titulo: Great tinamou forest floor calls, ground nests and seed dispersal
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pancake-tortoise-flattened-shell-crevice-wedging-and-kopje-refuges.html
+- url: https://d-fly.pages.dev/papers/great-tinamou-forest-floor-calls-ground-nest-seed-dispersal.html
 - erro: nenhum
 
-### PASS photoredox-decarboxylative-coupling-through-alkyl-radical-capture
-- titulo: Photoredox decarboxylative coupling through alkyl radical capture
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/photoredox-decarboxylative-coupling-through-alkyl-radical-capture.html
-- erro: nenhum
-
-### PASS fgf23-phosphate-balance-kidney-bone-axis
-- titulo: FGF23 and the Bone-Kidney Axis in Phosphate Balance and Vitamin D Regulation
+### PASS tentacled-snake-snout-tentacles-predictive-strike-and-turbid-lake-life
+- titulo: Tentacled snake: Snout tentacles, predictive strike and turbid lake life
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/fgf23-phosphate-balance-kidney-bone-axis.html
+- url: https://d-fly.pages.dev/papers/tentacled-snake-snout-tentacles-predictive-strike-and-turbid-lake-life.html
 - erro: nenhum
 
-### PASS chinese-alligator-bank-burrows-mound-nests-and-yangtze-marsh-survival
-- titulo: Chinese alligator: Bank burrows, mound nests and Yangtze marsh survival
+### PASS dynamin-clathrin-synaptic-vesicle-endocytosis-auxilin-uncoating
+- titulo: Dynamin clathrin mediated synaptic vesicle endocytosis, auxilin uncoating and vesicle pool replenishment
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chinese-alligator-bank-burrows-mound-nests-and-yangtze-marsh-survival.html
+- url: https://d-fly.pages.dev/papers/dynamin-clathrin-synaptic-vesicle-endocytosis-auxilin-uncoating.html
 - erro: nenhum
 
-### PASS microreactor-nitration-heat-removal-and-runaway-onset-control
-- titulo: Microreactor nitration heat removal and runaway onset control
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/microreactor-nitration-heat-removal-and-runaway-onset-control.html
-- erro: nenhum
-
-### PASS gastric-parietal-cell-acid-secretion-proton-pump
-- titulo: Gastric Parietal Cells: Proton Pump Trafficking and Regulation of Acid Secretion
+### PASS cell-free-dna-prenatal-screening-fetal-fraction
+- titulo: Cell-Free DNA Prenatal Screening: Fetal Fraction, Placental Origin and Test Limits
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gastric-parietal-cell-acid-secretion-proton-pump.html
+- url: https://d-fly.pages.dev/papers/cell-free-dna-prenatal-screening-fetal-fraction.html
 - erro: nenhum
 
-### PASS emerald-tree-boa-saddle-coils-heat-pits-and-canopy-ambush
-- titulo: Emerald tree boa: Saddle coils, heat pits and canopy ambush
+### PASS cycad-coralloid-roots-cyanobacterial-symbiosis
+- titulo: Cycad coralloid roots and cyanobacterial symbiosis in nutrient-poor soils
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/emerald-tree-boa-saddle-coils-heat-pits-and-canopy-ambush.html
+- url: https://d-fly.pages.dev/papers/cycad-coralloid-roots-cyanobacterial-symbiosis.html
 - erro: nenhum
 
-### PASS ball-milling-cocrystal-conversion-between-metastable-polymorphs
-- titulo: Ball milling cocrystal conversion between metastable polymorphs
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/ball-milling-cocrystal-conversion-between-metastable-polymorphs.html
-- erro: nenhum
-
-### PASS ancient-dna-neanderthal-admixture-human-genomes
-- titulo: Ancient DNA and Neanderthal Admixture: Archaic Ancestry in Modern Human Genomes
+### PASS bohemian-waxwing-nomadic-berry-flocks-waxy-wing-tips-and-seed-dispersal
+- titulo: Bohemian waxwing: nomadic berry flocks, waxy wing tips and seed dispersal
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ancient-dna-neanderthal-admixture-human-genomes.html
+- url: https://d-fly.pages.dev/papers/bohemian-waxwing-nomadic-berry-flocks-waxy-wing-tips-and-seed-dispersal.html
 - erro: nenhum
 
-### PASS deep-eutectic-solvent-leaching-of-cobalt-from-spent-cathode-powder
-- titulo: Deep eutectic solvent leaching of cobalt from spent cathode powder
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/deep-eutectic-solvent-leaching-of-cobalt-from-spent-cathode-powder.html
-- erro: nenhum
-
-### PASS epigenetic-clock-dna-methylation-biological-age
-- titulo: Epigenetic Clocks: DNA Methylation Patterns as Measures of Biological Age
+### PASS eastern-diamondback-rattlesnake-rattle-warning-ambush-pine-flatwoods
+- titulo: Eastern diamondback rattlesnake rattle warnings, ambush hunting and pine flatwoods
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/epigenetic-clock-dna-methylation-biological-age.html
+- url: https://d-fly.pages.dev/papers/eastern-diamondback-rattlesnake-rattle-warning-ambush-pine-flatwoods.html
 - erro: nenhum
 
-### PASS eyelash-viper-eyelash-scales-colour-morphs-and-understory-ambush
-- titulo: Eyelash viper: Eyelash scales, colour morphs and understory ambush
+### PASS northern-muriqui-woolly-coat-peaceful-groups-atlantic-forest
+- titulo: Northern muriqui peaceful groups, leaf feeding and Atlantic forest survival
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eyelash-viper-eyelash-scales-colour-morphs-and-understory-ambush.html
+- url: https://d-fly.pages.dev/papers/northern-muriqui-woolly-coat-peaceful-groups-atlantic-forest.html
 - erro: nenhum
 
-### PASS borate-crosslinked-guar-gels-under-shear-in-hydraulic-fracturing
-- titulo: Borate crosslinked guar gels under shear in hydraulic fracturing
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/borate-crosslinked-guar-gels-under-shear-in-hydraulic-fracturing.html
-- erro: nenhum
-
-### PASS factor-h-complement-regulation-alternative-pathway-host-surfaces
-- titulo: Factor H complement regulation, alternative pathway amplification and protection of host cell surfaces
+### PASS oriental-fire-bellied-toad-unkenreflex-bright-belly-pond-breeding
+- titulo: Oriental fire-bellied toad unkenreflex, bright bellies and pond breeding
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/factor-h-complement-regulation-alternative-pathway-host-surfaces.html
+- url: https://d-fly.pages.dev/papers/oriental-fire-bellied-toad-unkenreflex-bright-belly-pond-breeding.html
 - erro: nenhum
 
-### PASS clonal-haematopoiesis-dnmt3a-somatic-mutation-ageing
-- titulo: Clonal Haematopoiesis: DNMT3A Somatic Mutations, Ageing Blood and Disease Risk
+### PASS sand-cat-pale-desert-coat-hairy-paws-night-hunting
+- titulo: Sand cat pale camouflage, hairy paws and night hunting in sandy deserts
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/clonal-haematopoiesis-dnmt3a-somatic-mutation-ageing.html
+- url: https://d-fly.pages.dev/papers/sand-cat-pale-desert-coat-hairy-paws-night-hunting.html
+- erro: nenhum
+
+### PASS wattled-jacana-lily-trotting-toes-floating-vegetation-care
+- titulo: Wattled jacana lily trotting, elongated toes and male chick care
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/wattled-jacana-lily-trotting-toes-floating-vegetation-care.html
+- erro: nenhum
+
+### PASS bog-turtle-orange-blotches-sedge-mounds-and-spring-fed-bogs
+- titulo: Bog turtle: Orange blotches, sedge mounds and spring-fed bogs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bog-turtle-orange-blotches-sedge-mounds-and-spring-fed-bogs.html
+- erro: nenhum
+
+### PASS orexin-hypocretin-neurons-sleep-wake-stability-narcolepsy
+- titulo: Orexin hypocretin neurons, sleep wake stability and narcolepsy from selective neuronal loss
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/orexin-hypocretin-neurons-sleep-wake-stability-narcolepsy.html
+- erro: nenhum
+
+### PASS pharmacogenomics-cyp2d6-drug-metabolism-variation
+- titulo: Pharmacogenomics of CYP2D6: Inherited Variation in Drug Metabolism and Dosing
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/pharmacogenomics-cyp2d6-drug-metabolism-variation.html
+- erro: nenhum
+
+### PASS welwitschia-desert-two-leaves-longevity
+- titulo: Welwitschia mirabilis, two lifelong leaves and fog water in the Namib desert
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/welwitschia-desert-two-leaves-longevity.html
+- erro: nenhum
+
+### PASS kagu-flightless-forest-floor-life-duets-and-introduced-predators
+- titulo: Kagu: flightless forest floor life, duets and introduced predators
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/kagu-flightless-forest-floor-life-duets-and-introduced-predators.html
+- erro: nenhum
+
+### PASS andean-cat-high-rocky-slopes-vizcacha-specialisation
+- titulo: Andean cat rocky highlands, vizcacha hunting and scarce alpine prey
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/andean-cat-high-rocky-slopes-vizcacha-specialisation.html
+- erro: nenhum
+
+### PASS ball-python-defensive-curling-rodent-hunting-west-african-savanna
+- titulo: Ball python defensive curling, rodent hunting and West African savanna life
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ball-python-defensive-curling-rodent-hunting-west-african-savanna.html
 - erro: nenhum
