@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 23:26:51 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 23:29:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7725
+- catalogo_total: 7856
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 23:26:51 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4623
+- restantes: 4729
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4623
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4729
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS ceramic-mug-glaze-pinhole-sampling-on-a-pottery-production-shelf
-- titulo: Ceramic mug glaze pinhole sampling on a pottery production shelf
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/ceramic-mug-glaze-pinhole-sampling-on-a-pottery-production-shelf.html
+### PASS seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor
+- titulo: Why a seat belt locks on a fast pull: the emergency-locking retractor and its inertia sensors
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor.html
 - erro: nenhum
 
-### PASS clay-brick-drying-shrinkage-between-moulding-bench-and-kiln-stacking
-- titulo: Clay brick drying shrinkage between moulding bench and kiln stacking
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/clay-brick-drying-shrinkage-between-moulding-bench-and-kiln-stacking.html
+### PASS fibre-optic-cable-light-bending-total-internal-reflection-critical-angle
+- titulo: How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle.html
 - erro: nenhum
 
-### PASS community-kiln-gas-meter-readings-against-stacked-ware-mass
-- titulo: Community kiln gas meter readings against stacked ware mass
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/community-kiln-gas-meter-readings-against-stacked-ware-mass.html
+### PASS transformer-humming-twice-mains-frequency-magnetostriction-core-laminations
+- titulo: Why a transformer hums at twice the mains frequency: magnetostriction, Maxwell forces and the vibrating laminated core
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/transformer-humming-twice-mains-frequency-magnetostriction-core-laminations.html
 - erro: nenhum
 
-### PASS community-orchard-share-subscriptions-and-harvest-box-credits
-- titulo: Community orchard share subscriptions and harvest box credits
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/community-orchard-share-subscriptions-and-harvest-box-credits.html
+### PASS gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset
+- titulo: Why GPS satellite clocks gain time: gravity beating motion by thirty-eight microseconds a day
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset.html
 - erro: nenhum
 
-### PASS cork-bark-boiling-expansion-and-plank-grading-after-the-harvest
-- titulo: Cork bark boiling expansion and plank grading after the harvest
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/cork-bark-boiling-expansion-and-plank-grading-after-the-harvest.html
+### PASS blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity
+- titulo: Why blowing across a bottle mouth sings: the jet and the Helmholtz cavity in feedback
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity.html
 - erro: nenhum
 
-### PASS dance-studio-term-passes-and-unused-class-rollover-value
-- titulo: Dance studio term passes and unused class rollover value
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/dance-studio-term-passes-and-unused-class-rollover-value.html
+### PASS ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient
+- titulo: Why ice cubes crack in a warm drink: thermal shock, expansion gradients and brittle fracture
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient.html
 - erro: nenhum
 
-### PASS daphnia-population-growth-in-a-classroom-jar-over-two-weeks
-- titulo: Daphnia population growth in a classroom jar over two weeks
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/daphnia-population-growth-in-a-classroom-jar-over-two-weeks.html
+### PASS spinning-ball-curving-flight-magnus-effect-boundary-layer
+- titulo: Why a spinning ball curves in flight: the Magnus effect, boundary layer separation, and the contrast between football and basketball
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/spinning-ball-curving-flight-magnus-effect-boundary-layer.html
 - erro: nenhum
 
-### PASS garden-hose-jet-arc-over-a-raised-bed-at-varied-nozzle-angles
-- titulo: Garden hose jet arc over a raised bed at varied nozzle angles
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/garden-hose-jet-arc-over-a-raised-bed-at-varied-nozzle-angles.html
+### PASS car-windshield-fogging-inside-dew-point-saturation-condensation
+- titulo: Why a Car Windshield Fogs on the Inside: Dew Point, Saturated Vapour Pressure and Defogging by Heating, Air Conditioning and Airflow
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/car-windshield-fogging-inside-dew-point-saturation-condensation.html
 - erro: nenhum
 
-### PASS geodesic-dome-strut-lengths-for-a-school-garden-shelter
-- titulo: Geodesic dome strut lengths for a school garden shelter
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/geodesic-dome-strut-lengths-for-a-school-garden-shelter.html
+### PASS dropped-slinky-hovering-centre-mass-tension-wave-collapse
+- titulo: Why a Dropped Slinky Seems to Hover: Centre of Mass, Tension Waves and the Collapsing Spring
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/dropped-slinky-hovering-centre-mass-tension-wave-collapse.html
 - erro: nenhum
 
-### PASS herb-garden-plot-labels-and-treatment-balance-in-a-school-trial
-- titulo: Herb garden plot labels and treatment balance in a school trial
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/herb-garden-plot-labels-and-treatment-balance-in-a-school-trial.html
+### PASS lightning-rod-protecting-building-electric-field-grounding-surge
+- titulo: Why a Lightning Rod Protects a Building: Electric Field, Leader Attachment, Low-Impedance Path, Earthing, Bonding and Surge Limits
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/lightning-rod-protecting-building-electric-field-grounding-surge.html
 - erro: nenhum
 
-### PASS heritage-railway-sleeper-replacement-levy-spread-over-member-years
-- titulo: Heritage railway sleeper replacement levy spread over member years
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/heritage-railway-sleeper-replacement-levy-spread-over-member-years.html
+### PASS spinning-top-staying-upright-precession-angular-momentum-torque-friction
+- titulo: Why a Spinning Top Stays Upright and Precesses: Angular Momentum, Gravitational Torque, Nutation, Friction and the Final Fall
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/spinning-top-staying-upright-precession-angular-momentum-torque-friction.html
 - erro: nenhum
 
-### PASS heritage-steam-launch-coal-use-against-passenger-load-on-a-river-run
-- titulo: Heritage steam launch coal use against passenger load on a river run
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/heritage-steam-launch-coal-use-against-passenger-load-on-a-river-run.html
+### PASS why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere
+- titulo: Why the Sky Is Blue and Sunsets Are Red: Rayleigh Scattering, Optical Path and Aerosols in the Atmosphere
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere.html
 - erro: nenhum
 
-### PASS hot-air-balloon-burner-bursts-against-climb-rate-in-calm-dawn-air
-- titulo: Hot air balloon burner bursts against climb rate in calm dawn air
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/hot-air-balloon-burner-bursts-against-climb-rate-in-calm-dawn-air.html
+### PASS sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind
+- titulo: Why a Sailboat Can Sail Upwind by Tacking: Sail Lift, Keel Grip, Apparent Wind and VMG
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind.html
 - erro: nenhum
 
-### PASS kite-sail-panel-area-from-diagonal-spars-and-bridle-points
-- titulo: Kite sail panel area from diagonal spars and bridle points
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/kite-sail-panel-area-from-diagonal-spars-and-bridle-points.html
+### PASS pendulum-clock-running-slow-hot-weather-thermal-expansion-rod
+- titulo: Why a Pendulum Clock Runs Slow in Hot Weather: Thermal Expansion of the Rod and the Seconds-per-Day Error
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/pendulum-clock-running-slow-hot-weather-thermal-expansion-rod.html
 - erro: nenhum
 
-### PASS light-attenuation-through-stacked-smoked-glass-panes-in-a-studio
-- titulo: Light attenuation through stacked smoked glass panes in a studio
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/light-attenuation-through-stacked-smoked-glass-panes-in-a-studio.html
+### PASS candle-flame-points-up-teardrop-buoyancy-convection-microgravity
+- titulo: Why a Candle Flame Points Up: Buoyancy, Convection, and the Teardrop Shape
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/candle-flame-points-up-teardrop-buoyancy-convection-microgravity.html
 - erro: nenhum
 
-### PASS memory-matching-card-draws-at-a-senior-centre-games-afternoon
-- titulo: Memory matching card draws at a senior centre games afternoon
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/memory-matching-card-draws-at-a-senior-centre-games-afternoon.html
+### PASS heating-pipes-ticking-thermal-expansion-stick-slip-supports
+- titulo: Why Heating Pipes Tick as They Warm and Cool: Thermal Expansion, Stick-Slip Supports, and Water Hammer
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/heating-pipes-ticking-thermal-expansion-stick-slip-supports.html
 - erro: nenhum
 
-### PASS mobile-sawmill-blade-wear-against-board-metres-cut-in-pine-logs
-- titulo: Mobile sawmill blade wear against board metres cut in pine logs
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/mobile-sawmill-blade-wear-against-board-metres-cut-in-pine-logs.html
+### PASS ice-skate-glide-premelting-layer-friction-pressure-melting-limits
+- titulo: Why Skates Glide on Ice: The Premelting Layer, Friction, and the Limits of Pressure Melting
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/ice-skate-glide-premelting-layer-friction-pressure-melting-limits.html
 - erro: nenhum
 
-### PASS mosaic-medallion-grout-area-in-a-circular-courtyard-fountain
-- titulo: Mosaic medallion grout area in a circular courtyard fountain
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/mosaic-medallion-grout-area-in-a-circular-courtyard-fountain.html
+### PASS moon-looks-larger-near-horizon-angular-size-illusion
+- titulo: Why the Moon Looks Larger Near the Horizon: Angular Size, Perceived Distance and Terrain Scaling
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/moon-looks-larger-near-horizon-angular-size-illusion.html
 - erro: nenhum
 
-### PASS museum-friends-membership-renewal-cohorts-and-lapse-rates-over-years
-- titulo: Museum friends membership renewal cohorts and lapse rates over years
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/museum-friends-membership-renewal-cohorts-and-lapse-rates-over-years.html
+### PASS wet-beach-sand-firmer-walking-capillary-bridges-grains
+- titulo: Why Wet Beach Sand Is Firmer to Walk On: Capillary Bridges, Surface Tension and Partial Saturation Between Grains
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/wet-beach-sand-firmer-walking-capillary-bridges-grains.html
 - erro: nenhum
 
-### PASS museum-visitor-dwell-time-before-a-single-tapestry-case
-- titulo: Museum visitor dwell time before a single tapestry case
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/museum-visitor-dwell-time-before-a-single-tapestry-case.html
+### PASS mirror-reverses-left-right-not-up-down-plane-mirror-parity
+- titulo: Why a Plane Mirror Seems to Reverse Left and Right but Not Up and Down: Parity, Virtual Images and Enantiomorphism
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/mirror-reverses-left-right-not-up-down-plane-mirror-parity.html
 - erro: nenhum
 
-### PASS mushroom-compost-moisture-balance-before-spawning-in-tunnel-beds
-- titulo: Mushroom compost moisture balance before spawning in tunnel beds
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/mushroom-compost-moisture-balance-before-spawning-in-tunnel-beds.html
+### PASS returning-boomerang-curved-flight-lift-gyroscopic-precession
+- titulo: Why a returning boomerang curves back: lift asymmetry and gyroscopic precession
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/returning-boomerang-curved-flight-lift-gyroscopic-precession.html
 - erro: nenhum
 
-### PASS night-market-stall-takings-by-hour-and-the-shape-of-a-skewed-evening
-- titulo: Night market stall takings by hour and the shape of a skewed evening
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/night-market-stall-takings-by-hour-and-the-shape-of-a-skewed-evening.html
+### PASS refrigerator-door-hard-to-reopen-after-closing-pressure-cooling-gasket
+- titulo: Why a refrigerator door is hard to reopen just after closing
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/refrigerator-door-hard-to-reopen-after-closing-pressure-cooling-gasket.html
 - erro: nenhum
 
-### PASS parabolic-solar-cooker-pan-placement-and-focal-depth-at-noon
-- titulo: Parabolic solar cooker pan placement and focal depth at noon
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/parabolic-solar-cooker-pan-placement-and-focal-depth-at-noon.html
+### PASS noise-cancelling-headphones-destructive-interference-active-control-limits
+- titulo: How noise-cancelling headphones work: destructive interference, feedforward and feedback microphones, and the high-frequency limit
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/noise-cancelling-headphones-destructive-interference-active-control-limits.html
 - erro: nenhum
 
-### PASS penalty-kick-placement-zones-and-goalkeeper-dive-choices
-- titulo: Penalty kick placement zones and goalkeeper dive choices
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/penalty-kick-placement-zones-and-goalkeeper-dive-choices.html
+### PASS kettle-whistle-pitch-rising-steam-flow-edge-tone-resonance
+- titulo: Why a kettle whistle rises in pitch as steam flow increases: edge tone, jet instability, and cavity resonance
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/kettle-whistle-pitch-rising-steam-flow-edge-tone-resonance.html
 - erro: nenhum
 
-### PASS radioactive-tracer-decay-in-a-geology-teaching-sample-cabinet
-- titulo: Radioactive tracer decay in a geology teaching sample cabinet
-- disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/radioactive-tracer-decay-in-a-geology-teaching-sample-cabinet.html
+### PASS polarized-sunglasses-cutting-glare-from-wet-road-brewster-angle
+- titulo: Why polarized sunglasses cut glare from a wet road: Brewster angle and Fresnel reflection
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/polarized-sunglasses-cutting-glare-from-wet-road-brewster-angle.html
 - erro: nenhum
