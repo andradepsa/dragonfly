@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 6830,
+  "catalog_total": 6911,
   "checked_total": 2627,
-  "failed": 25,
-  "passed": 2602,
-  "remaining_never_checked": 4203,
-  "updated_at": "2026-12-22T23:45:34Z"
+  "failed": 0,
+  "passed": 2627,
+  "remaining_never_checked": 4284,
+  "updated_at": "2026-12-23T00:00:20Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -450,56 +450,32 @@
   },
   "african-buffalo-herds-tuberculosis-and-riverine-grazing": {
    "central_url": "https://d-fly.pages.dev/articles/african-buffalo-herds-tuberculosis-and-riverine-grazing/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='African buffalo herds, bovine tuberculosis and riverine grazing in floodplain systems' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "f987804859a9d8e6",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "African buffalo herds, bovine tuberculosis and riverine grazing in floodplain systems"
   },
   "african-leopard-camouflage-prey-and-livestock-conflict": {
    "central_url": "https://d-fly.pages.dev/articles/african-leopard-camouflage-prey-and-livestock-conflict/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='African leopard camouflage, solitary hunting and livestock conflict in mosaic landscapes' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "a19e859ba924f226",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "African leopard camouflage, solitary hunting and livestock conflict in mosaic landscapes"
   },
   "african-lion-prides-prey-and-coexistence": {
    "central_url": "https://d-fly.pages.dev/articles/african-lion-prides-prey-and-coexistence/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='African lion prides, large prey and coexistence in fragmented savannas' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "3ec7ff161a02a779",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "African lion prides, large prey and coexistence in fragmented savannas"
   },
   "african-loanwords-cafune-dende-quilombo-lexicon-review": {
@@ -1624,20 +1600,12 @@
   },
   "asian-small-clawed-otter-wetlands-fish-and-family-groups": {
    "central_url": "https://d-fly.pages.dev/articles/asian-small-clawed-otter-wetlands-fish-and-family-groups/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Asian small-clawed otter family groups, wetland fishing and rice-field refuges' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "0a89ce3d40aaea16",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Asian small-clawed otter family groups, wetland fishing and rice-field refuges"
   },
   "asmr-whisper-sibilants-portuguese-short-video": {
@@ -1832,20 +1800,12 @@
   },
   "australian-sea-lion-colonies-fishing-and-entanglement": {
    "central_url": "https://d-fly.pages.dev/articles/australian-sea-lion-colonies-fishing-and-entanglement/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Australian sea lion colonies, benthic foraging and entanglement in fishing debris' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "41cb8632e4c98922",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Australian sea lion colonies, benthic foraging and entanglement in fishing debris"
   },
   "automatic-captions-errors-names-portuguese-short-video": {
@@ -2070,20 +2030,12 @@
   },
   "bactrian-camel-desert-water-and-wild-populations": {
    "central_url": "https://d-fly.pages.dev/articles/bactrian-camel-desert-water-and-wild-populations/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Bactrian camel desert water economy and the last wild populations of Mongolia' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "09d1eb21d54da62d",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bactrian camel desert water economy and the last wild populations of Mongolia"
   },
   "bah-oxe-uai-interjections-regional-identity": {
@@ -2558,20 +2510,12 @@
   },
   "bengal-tiger-prey-density-and-mangrove-swimming": {
    "central_url": "https://d-fly.pages.dev/articles/bengal-tiger-prey-density-and-mangrove-swimming/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Bengal tiger prey density, territorial marking and swimming in mangrove deltas' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "f9935537016d6973",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bengal tiger prey density, territorial marking and swimming in mangrove deltas"
   },
   "benjamin-aura-mechanical-reproduction-and-history": {
@@ -2986,20 +2930,12 @@
   },
   "blackbuck-leks-grasslands-and-wolf-predation": {
    "central_url": "https://d-fly.pages.dev/articles/blackbuck-leks-grasslands-and-wolf-predation/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Blackbuck leks, open grasslands and wolf predation in semi-arid India' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "2fc694423032e2a5",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blackbuck leks, open grasslands and wolf predation in semi-arid India"
   },
   "blacksmith-tools-colonial-mining-town-mechanical-trades-history-review": {
@@ -3104,20 +3040,12 @@
   },
   "blue-wildebeest-migration-calving-and-rinderpest-legacy": {
    "central_url": "https://d-fly.pages.dev/articles/blue-wildebeest-migration-calving-and-rinderpest-legacy/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Blue wildebeest migration, synchronised calving and the rinderpest legacy' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "26d92cfe3502001a",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blue wildebeest migration, synchronised calving and the rinderpest legacy"
   },
   "board-game-double-six-dice-waiting-probability-review": {
@@ -3282,20 +3210,12 @@
   },
   "bonobo-female-bonds-fruit-and-peaceful-society": {
    "central_url": "https://d-fly.pages.dev/articles/bonobo-female-bonds-fruit-and-peaceful-society/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Bonobo female bonds, fruit tracking and peaceful society in Congo Basin forests' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "9905ea1aac0db557",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bonobo female bonds, fruit tracking and peaceful society in Congo Basin forests"
   },
   "book-club-epistolary-novel-letters-shared-reading-review": {
@@ -4740,20 +4660,12 @@
   },
   "chital-herds-forest-edges-and-tiger-prey": {
    "central_url": "https://d-fly.pages.dev/articles/chital-herds-forest-edges-and-tiger-prey/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Chital herds, forest edge feeding and tiger prey dynamics in Indian reserves' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "429f40856a754520",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chital herds, forest edge feeding and tiger prey dynamics in Indian reserves"
   },
   "chiton-magnetite-teeth-radula-scraping": {
@@ -5128,20 +5040,12 @@
   },
   "clouded-leopard-canopy-hunting-and-forest-fragmentation": {
    "central_url": "https://d-fly.pages.dev/articles/clouded-leopard-canopy-hunting-and-forest-fragmentation/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Clouded leopard canopy hunting, marbled camouflage and Asian forest fragmentation' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "f939f236c62df2c8",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clouded leopard canopy hunting, marbled camouflage and Asian forest fragmentation"
   },
   "cloudy-swimming-pool-water-after-a-crowded-weekend": {
@@ -5446,38 +5350,22 @@
   },
   "common-brushtail-possum-nocturnal-browsing-and-invasive-spread": {
    "central_url": "https://d-fly.pages.dev/articles/common-brushtail-possum-nocturnal-browsing-and-invasive-spread/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Common brushtail possum nocturnal browsing and invasive spread in New Zealand forests' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "9ed557db585107ac",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Common brushtail possum nocturnal browsing and invasive spread in New Zealand forests"
   },
   "common-warthog-burrows-grazing-and-drought": {
    "central_url": "https://d-fly.pages.dev/articles/common-warthog-burrows-grazing-and-drought/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Common warthog burrows, kneeling grazing and drought survival in African savannas' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "b06fb10aeef5abda",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Common warthog burrows, kneeling grazing and drought survival in African savannas"
   },
   "common-wombat-burrows-cube-droppings-and-grazing": {
@@ -6312,20 +6200,12 @@
   },
   "coyote-vocal-packs-flexible-diets-human-landscapes": {
    "central_url": "https://d-fly.pages.dev/articles/coyote-vocal-packs-flexible-diets-human-landscapes/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Coyote vocal packs, flexible diets and adaptation to human-shaped landscapes' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "e63ff7bbdef2f345",
    "published_at": "2026-12-22T15:31:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coyote vocal packs, flexible diets and adaptation to human-shaped landscapes"
   },
   "cp-violation-matter-antimatter": {
@@ -7750,20 +7630,12 @@
   },
   "eastern-barred-bandicoot-digging-grasslands-and-reintroduction": {
    "central_url": "https://d-fly.pages.dev/articles/eastern-barred-bandicoot-digging-grasslands-and-reintroduction/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Eastern barred bandicoot digging, grassland invertebrates and fenced reintroduction' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "c420a03131220775",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eastern barred bandicoot digging, grassland invertebrates and fenced reintroduction"
   },
   "eastern-hellbender-stream-salamander-skin-breathing-and-rock-shelters": {
@@ -8958,20 +8830,12 @@
   },
   "eurasian-badger-setts-earthworms-and-tuberculosis": {
    "central_url": "https://d-fly.pages.dev/articles/eurasian-badger-setts-earthworms-and-tuberculosis/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Eurasian badger setts, earthworm foraging and bovine tuberculosis debates' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "7367ce5a364c85f1",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eurasian badger setts, earthworm foraging and bovine tuberculosis debates"
   },
   "europa-orbit-jupiter-radiation": {
@@ -8986,56 +8850,32 @@
   },
   "european-bison-forest-grazing-and-rewilding": {
    "central_url": "https://d-fly.pages.dev/articles/european-bison-forest-grazing-and-rewilding/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='European bison forest grazing, genetic bottlenecks and rewilding across Europe' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "de183a78d05c2671",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "European bison forest grazing, genetic bottlenecks and rewilding across Europe"
   },
   "european-hamster-burrows-cereal-fields-and-decline": {
    "central_url": "https://d-fly.pages.dev/articles/european-hamster-burrows-cereal-fields-and-decline/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='European hamster burrows, cereal field feeding and steep population decline' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "7aac960e8cdbda55",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "European hamster burrows, cereal field feeding and steep population decline"
   },
   "european-rabbit-warrens-grazing-and-keystone-prey": {
    "central_url": "https://d-fly.pages.dev/articles/european-rabbit-warrens-grazing-and-keystone-prey/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='European rabbit warrens, close grazing and keystone prey in Iberian scrub' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "91ba359adbfa8bee",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "European rabbit warrens, close grazing and keystone prey in Iberian scrub"
   },
   "european-retirees-northeastern-coast-exchange-climate-geography-review": {
@@ -9050,20 +8890,12 @@
   },
   "european-wildcat-forest-hunting-and-hybridisation": {
    "central_url": "https://d-fly.pages.dev/articles/european-wildcat-forest-hunting-and-hybridisation/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='European wildcat forest hunting, rodent prey and hybridisation with domestic cats' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "bb7d734433f1e1f2",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "European wildcat forest hunting, rodent prey and hybridisation with domestic cats"
   },
   "evaporative-cooling-in-porous-clay-water-pots": {
@@ -10918,20 +10750,12 @@
   },
   "gaur-forest-grazing-herds-and-disease-interface": {
    "central_url": "https://d-fly.pages.dev/articles/gaur-forest-grazing-herds-and-disease-interface/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Gaur forest grazing, herd vigilance and disease interfaces with village cattle' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "23b2c01525b3e838",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gaur forest grazing, herd vigilance and disease interfaces with village cattle"
   },
   "gc-ms-volatile-analysis-identification": {
@@ -10976,20 +10800,12 @@
   },
   "gemsbok-desert-water-economy-and-horns": {
    "central_url": "https://d-fly.pages.dev/articles/gemsbok-desert-water-economy-and-horns/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Gemsbok desert water economy, straight horns and Kalahari dune foraging' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "40f213551dc18a0c",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gemsbok desert water economy, straight horns and Kalahari dune foraging"
   },
   "gender-inequality-feminist-philosophy-and-recognition": {
@@ -11694,20 +11510,12 @@
   },
   "greater-horseshoe-bat-echolocation-roosts-and-pasture": {
    "central_url": "https://d-fly.pages.dev/articles/greater-horseshoe-bat-echolocation-roosts-and-pasture/",
-   "checked_at": "2026-12-22T23:03:03Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Greater horseshoe bat echolocation, maternity roosts and grazed pasture insects' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "f5626effa064695c",
    "published_at": "2026-12-22T15:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Greater horseshoe bat echolocation, maternity roosts and grazed pasture insects"
   },
   "green-anaconda-swamp-constrictor-floodplain-hunting-and-live-birth": {
@@ -18692,20 +18500,12 @@
   },
   "peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery": {
    "central_url": "https://d-fly.pages.dev/articles/peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery/",
-   "checked_at": "2026-12-22T23:45:34Z",
+   "checked_at": "2026-12-23T00:00:20Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "title mismatch: discipline='Peregrine falcon stoops, cliff eyries, city nests and recovery after pesticides' central='Dragonfly — Science Communication and Scientific Articles'",
-    "canonical does not contain slug: https://d-fly.pages.dev/",
-    "missing section: Abstract",
-    "missing section: References",
-    "empty href/src attribute",
-    "no PDF download link on central page",
-    "broken link/asset HTTP 404: https://andradepsa.github.io"
-   ],
+   "errors": [],
    "fingerprint": "cd37ac3f3dcc3b1b",
    "published_at": "2026-12-22T15:31:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peregrine falcon stoops, cliff eyries, city nests and recovery after pesticides"
   },
   "perfect-forgery-painting-value-philosophy-review": {
