@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 23:20:37 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 23:26:03 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 23:20:37 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4673
+- restantes: 4648
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4673
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4648
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS acid-mixtures-etching-silicon-wafers-in-chip-plants
-- titulo: Acid mixtures etching silicon wafers in chip plants
+### PASS heterocyclic-amines-building-in-grilled-meat-crusts
+- titulo: Heterocyclic amines building in grilled meat crusts
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/acid-mixtures-etching-silicon-wafers-in-chip-plants.html
+- url: https://d-fly.pages.dev/papers/heterocyclic-amines-building-in-grilled-meat-crusts.html
 - erro: nenhum
 
-### PASS acrylamide-forming-in-dark-toast-crusts-at-breakfast
-- titulo: Acrylamide forming in dark toast crusts at breakfast
+### PASS indigo-vats-dyeing-denim-yarn-under-alkaline-reduction
+- titulo: Indigo vats dyeing denim yarn under alkaline reduction
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/acrylamide-forming-in-dark-toast-crusts-at-breakfast.html
+- url: https://d-fly.pages.dev/papers/indigo-vats-dyeing-denim-yarn-under-alkaline-reduction.html
 - erro: nenhum
 
-### PASS aluminium-hydroxide-adjuvants-holding-vaccine-antigens
-- titulo: Aluminium hydroxide adjuvants holding vaccine antigens
+### PASS insulin-aggregating-inside-vials-kept-warm-during-travel
+- titulo: Insulin aggregating inside vials kept warm during travel
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/aluminium-hydroxide-adjuvants-holding-vaccine-antigens.html
+- url: https://d-fly.pages.dev/papers/insulin-aggregating-inside-vials-kept-warm-during-travel.html
 - erro: nenhum
 
-### PASS amine-scrubbing-capturing-carbon-dioxide-at-cement-kilns
-- titulo: Amine scrubbing capturing carbon dioxide at cement kilns
+### PASS iodine-losses-from-iodised-salt-kept-in-humid-kitchens
+- titulo: Iodine losses from iodised salt kept in humid kitchens
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/amine-scrubbing-capturing-carbon-dioxide-at-cement-kilns.html
+- url: https://d-fly.pages.dev/papers/iodine-losses-from-iodised-salt-kept-in-humid-kitchens.html
 - erro: nenhum
 
-### PASS arsenic-accumulating-in-rice-grains-from-irrigation-water
-- titulo: Arsenic accumulating in rice grains from irrigation water
+### PASS lead-shot-oxidising-in-wetland-mud-where-ducks-dabble
+- titulo: Lead shot oxidising in wetland mud where ducks dabble
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/arsenic-accumulating-in-rice-grains-from-irrigation-water.html
+- url: https://d-fly.pages.dev/papers/lead-shot-oxidising-in-wetland-mud-where-ducks-dabble.html
 - erro: nenhum
 
-### PASS aspartame-breaking-down-in-warm-cans-of-diet-soda
-- titulo: Aspartame breaking down in warm cans of diet soda
+### PASS lecithin-thinning-molten-chocolate-before-moulding-bars
+- titulo: Lecithin thinning molten chocolate before moulding bars
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/aspartame-breaking-down-in-warm-cans-of-diet-soda.html
+- url: https://d-fly.pages.dev/papers/lecithin-thinning-molten-chocolate-before-moulding-bars.html
 - erro: nenhum
 
-### PASS atrazine-leaching-through-sandy-maize-soils-after-storms
-- titulo: Atrazine leaching through sandy maize soils after storms
+### PASS lime-mortar-carbonation-hardening-old-masonry-joints
+- titulo: Lime mortar carbonation hardening old masonry joints
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/atrazine-leaching-through-sandy-maize-soils-after-storms.html
+- url: https://d-fly.pages.dev/papers/lime-mortar-carbonation-hardening-old-masonry-joints.html
 - erro: nenhum
 
-### PASS bentonite-clay-swelling-to-seal-leaks-in-a-farm-pond-bed
-- titulo: Bentonite clay swelling to seal leaks in a farm pond bed
+### PASS lithium-brine-concentrating-in-salt-pan-evaporation-ponds
+- titulo: Lithium brine concentrating in salt pan evaporation ponds
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/bentonite-clay-swelling-to-seal-leaks-in-a-farm-pond-bed.html
+- url: https://d-fly.pages.dev/papers/lithium-brine-concentrating-in-salt-pan-evaporation-ponds.html
 - erro: nenhum
 
-### PASS benzoate-preservatives-in-soft-drinks-and-benzene-traces
-- titulo: Benzoate preservatives in soft drinks and benzene traces
+### PASS magnesium-phosphate-cement-patching-runway-slabs-overnight
+- titulo: Magnesium phosphate cement patching runway slabs overnight
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/benzoate-preservatives-in-soft-drinks-and-benzene-traces.html
+- url: https://d-fly.pages.dev/papers/magnesium-phosphate-cement-patching-runway-slabs-overnight.html
 - erro: nenhum
 
-### PASS betalain-pigments-fading-in-bottled-beetroot-juice
-- titulo: Betalain pigments fading in bottled beetroot juice
+### PASS mercury-vapour-released-when-amalgam-burns-in-gold-pans
+- titulo: Mercury vapour released when amalgam burns in gold pans
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/betalain-pigments-fading-in-bottled-beetroot-juice.html
+- url: https://d-fly.pages.dev/papers/mercury-vapour-released-when-amalgam-burns-in-gold-pans.html
 - erro: nenhum
 
-### PASS biodiesel-production-through-methanol-reacting-with-seed-oils
-- titulo: Biodiesel production through methanol reacting with seed oils
+### PASS neem-compounds-washing-from-cabbage-leaves-during-heavy-rain
+- titulo: Neem compounds washing from cabbage leaves during heavy rain
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/biodiesel-production-through-methanol-reacting-with-seed-oils.html
+- url: https://d-fly.pages.dev/papers/neem-compounds-washing-from-cabbage-leaves-during-heavy-rain.html
 - erro: nenhum
 
-### PASS bordeaux-mixture-coating-potato-leaves-against-late-blight
-- titulo: Bordeaux mixture coating potato leaves against late blight
+### PASS peroxide-treatment-destroying-cyanide-in-gold-mine-tailings
+- titulo: Peroxide treatment destroying cyanide in gold mine tailings
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/bordeaux-mixture-coating-potato-leaves-against-late-blight.html
+- url: https://d-fly.pages.dev/papers/peroxide-treatment-destroying-cyanide-in-gold-mine-tailings.html
 - erro: nenhum
 
-### PASS boric-acid-bait-gels-suppressing-cockroaches-in-home-kitchens
-- titulo: Boric acid bait gels suppressing cockroaches in home kitchens
+### PASS phosphogypsum-stacks-leaching-traces-into-coastal-groundwater
+- titulo: Phosphogypsum stacks leaching traces into coastal groundwater
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/boric-acid-bait-gels-suppressing-cockroaches-in-home-kitchens.html
+- url: https://d-fly.pages.dev/papers/phosphogypsum-stacks-leaching-traces-into-coastal-groundwater.html
 - erro: nenhum
 
-### PASS bronze-disease-chlorides-pitting-museum-artefacts
-- titulo: Bronze disease chlorides pitting museum artefacts
+### PASS phosphonate-treatments-guarding-aircraft-seat-cloth-from-ignition
+- titulo: Phosphonate treatments guarding aircraft seat cloth from ignition
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/bronze-disease-chlorides-pitting-museum-artefacts.html
+- url: https://d-fly.pages.dev/papers/phosphonate-treatments-guarding-aircraft-seat-cloth-from-ignition.html
 - erro: nenhum
 
-### PASS cadmium-uptake-by-rice-roots-in-waterlogged-paddy-soils
-- titulo: Cadmium uptake by rice roots in waterlogged paddy soils
+### PASS plasticisers-migrating-from-vinyl-shower-curtains-into-air
+- titulo: Plasticisers migrating from vinyl shower curtains into air
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/cadmium-uptake-by-rice-roots-in-waterlogged-paddy-soils.html
+- url: https://d-fly.pages.dev/papers/plasticisers-migrating-from-vinyl-shower-curtains-into-air.html
 - erro: nenhum
 
-### PASS calcium-carbonate-tablets-neutralising-excess-stomach-acid
-- titulo: Calcium carbonate tablets neutralising excess stomach acid
+### PASS polysulphide-shuttling-draining-lithium-sulphur-cells
+- titulo: Polysulphide shuttling draining lithium sulphur cells
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/calcium-carbonate-tablets-neutralising-excess-stomach-acid.html
+- url: https://d-fly.pages.dev/papers/polysulphide-shuttling-draining-lithium-sulphur-cells.html
 - erro: nenhum
 
-### PASS charcoal-adsorbing-swallowed-drugs-in-emergency-wards
-- titulo: Charcoal adsorbing swallowed drugs in emergency wards
+### PASS reactive-dyes-hydrolysing-inside-cotton-dye-baths
+- titulo: Reactive dyes hydrolysing inside cotton dye baths
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/charcoal-adsorbing-swallowed-drugs-in-emergency-wards.html
+- url: https://d-fly.pages.dev/papers/reactive-dyes-hydrolysing-inside-cotton-dye-baths.html
 - erro: nenhum
 
-### PASS chromium-tanning-baths-turning-hides-into-shoe-leather
-- titulo: Chromium tanning baths turning hides into shoe leather
+### PASS red-mud-neutralisation-with-seawater-at-alumina-plants
+- titulo: Red mud neutralisation with seawater at alumina plants
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/chromium-tanning-baths-turning-hides-into-shoe-leather.html
+- url: https://d-fly.pages.dev/papers/red-mud-neutralisation-with-seawater-at-alumina-plants.html
 - erro: nenhum
 
-### PASS copper-anodes-dissolving-during-electrorecovery-in-sulphate-baths
-- titulo: Copper anodes dissolving during electrorecovery in sulphate baths
+### PASS salt-crystallisation-spalling-sandstone-walls-near-coasts
+- titulo: Salt crystallisation spalling sandstone walls near coasts
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/copper-anodes-dissolving-during-electrorecovery-in-sulphate-baths.html
+- url: https://d-fly.pages.dev/papers/salt-crystallisation-spalling-sandstone-walls-near-coasts.html
 - erro: nenhum
 
-### PASS dense-carbon-dioxide-extracting-stimulant-alkaloids-from-beans
-- titulo: Dense carbon dioxide extracting stimulant alkaloids from beans
+### PASS struvite-crystals-clogging-pipes-at-sewage-digesters
+- titulo: Struvite crystals clogging pipes at sewage digesters
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/dense-carbon-dioxide-extracting-stimulant-alkaloids-from-beans.html
+- url: https://d-fly.pages.dev/papers/struvite-crystals-clogging-pipes-at-sewage-digesters.html
 - erro: nenhum
 
-### PASS diatomaceous-earth-abrading-insect-wax-in-stored-grain-bins
-- titulo: Diatomaceous earth abrading insect wax in stored grain bins
+### PASS sucralose-passing-unchanged-through-sewage-treatment-plants
+- titulo: Sucralose passing unchanged through sewage treatment plants
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/diatomaceous-earth-abrading-insect-wax-in-stored-grain-bins.html
+- url: https://d-fly.pages.dev/papers/sucralose-passing-unchanged-through-sewage-treatment-plants.html
 - erro: nenhum
 
-### PASS disperse-dyes-subliming-from-polyester-sports-shirts
-- titulo: Disperse dyes subliming from polyester sports shirts
+### PASS sulphur-dust-guarding-grape-vines-against-powdery-mildew
+- titulo: Sulphur dust guarding grape vines against powdery mildew
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/disperse-dyes-subliming-from-polyester-sports-shirts.html
+- url: https://d-fly.pages.dev/papers/sulphur-dust-guarding-grape-vines-against-powdery-mildew.html
 - erro: nenhum
 
-### PASS glucose-test-strips-reading-blood-sugar-through-enzymes
-- titulo: Glucose test strips reading blood sugar through enzymes
+### PASS tannins-darkening-red-wine-aged-in-oak-barrels
+- titulo: Tannins darkening red wine aged in oak barrels
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/glucose-test-strips-reading-blood-sugar-through-enzymes.html
+- url: https://d-fly.pages.dev/papers/tannins-darkening-red-wine-aged-in-oak-barrels.html
 - erro: nenhum
 
-### PASS glyphosate-binding-to-iron-oxides-in-clay-crop-soils
-- titulo: Glyphosate binding to iron oxides in clay crop soils
+### PASS vanillin-recovered-from-lignin-waste-at-paper-mills
+- titulo: Vanillin recovered from lignin waste at paper mills
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/glyphosate-binding-to-iron-oxides-in-clay-crop-soils.html
+- url: https://d-fly.pages.dev/papers/vanillin-recovered-from-lignin-waste-at-paper-mills.html
 - erro: nenhum
 
-### PASS grease-resistant-coatings-on-paper-wrappers-around-burgers
-- titulo: Grease resistant coatings on paper wrappers around burgers
+### PASS zinc-oxide-aiding-rubber-curing-in-bicycle-inner-tubes
+- titulo: Zinc oxide aiding rubber curing in bicycle inner tubes
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/grease-resistant-coatings-on-paper-wrappers-around-burgers.html
+- url: https://d-fly.pages.dev/papers/zinc-oxide-aiding-rubber-curing-in-bicycle-inner-tubes.html
 - erro: nenhum
