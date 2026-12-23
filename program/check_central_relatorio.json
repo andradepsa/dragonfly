@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:08:24 -03",
+  "gerado_em": "2026-12-23 00:11:29 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 8027,
+    "catalogo_total": 8075,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4799
+    "restantes": 4822
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4799",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4822",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush",
-      "title": "Maple sap runs on freeze and thaw days at a hillside sugar bush",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush.html",
+      "slug": "crossbow-cam-easing-and-draw-force-near-full-cocking",
+      "title": "Crossbow cam easing and draw force near full cocking",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/crossbow-cam-easing-and-draw-force-near-full-cocking.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "rain-gauge-funnel-area-and-the-depth-recorded-from-a-caught-volume",
-      "title": "Rain gauge funnel area and the depth recorded from a caught volume",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/rain-gauge-funnel-area-and-the-depth-recorded-from-a-caught-volume.html",
+      "slug": "cup-anemometer-rotor-overspeeding-in-gusty-rooftop-wind",
+      "title": "Cup anemometer rotor overspeeding in gusty rooftop wind",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/cup-anemometer-rotor-overspeeding-in-gusty-rooftop-wind.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "river-weir-discharge-as-water-depth-over-the-crest-increases",
-      "title": "River weir discharge as water depth over the crest increases",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/river-weir-discharge-as-water-depth-over-the-crest-increases.html",
+      "slug": "curling-stone-curl-and-pebble-ice-grip-asymmetry-on-a-rink-sheet",
+      "title": "Curling stone curl and pebble ice grip asymmetry on a rink sheet",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/curling-stone-curl-and-pebble-ice-grip-asymmetry-on-a-rink-sheet.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "rowing-split-time-as-stroke-rate-rises-on-a-calm-morning-river",
-      "title": "Rowing split time as stroke rate rises on a calm morning river",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/rowing-split-time-as-stroke-rate-rises-on-a-calm-morning-river.html",
+      "slug": "diabolo-axle-spin-decay-and-string-climb-control-in-juggling",
+      "title": "Diabolo axle spin decay and string climb control in juggling",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/diabolo-axle-spin-decay-and-string-climb-control-in-juggling.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "seed-germination-counts-in-trays-sown-with-a-mixed-meadow-blend",
-      "title": "Seed germination counts in trays sown with a mixed meadow blend",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/seed-germination-counts-in-trays-sown-with-a-mixed-meadow-blend.html",
+      "slug": "district-heating-buried-pipe-insulation-and-soil-moisture-loss",
+      "title": "District heating buried pipe insulation and soil moisture loss",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/district-heating-buried-pipe-insulation-and-soil-moisture-loss.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "shade-netting-layers-over-tomato-rows-and-the-noon-heat-they-spare",
-      "title": "Shade netting layers over tomato rows and the noon heat they spare",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/shade-netting-layers-over-tomato-rows-and-the-noon-heat-they-spare.html",
+      "slug": "drone-propeller-wash-ground-cushion-and-hover-height-stability",
+      "title": "Drone propeller wash ground cushion and hover height stability",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/drone-propeller-wash-ground-cushion-and-hover-height-stability.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "snow-fence-height-and-the-drift-that-forms-on-its-sheltered-side",
-      "title": "Snow fence height and the drift that forms on its sheltered side",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/snow-fence-height-and-the-drift-that-forms-on-its-sheltered-side.html",
+      "slug": "electric-guitar-pickup-height-and-magnetic-string-pull",
+      "title": "Electric guitar pickup height and magnetic string pull",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/electric-guitar-pickup-height-and-magnetic-string-pull.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "soil-lime-dose-and-the-ph-lift-in-an-acid-vegetable-bed",
-      "title": "Soil lime dose and the pH lift in an acid vegetable bed",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/soil-lime-dose-and-the-ph-lift-in-an-acid-vegetable-bed.html",
+      "slug": "fog-net-mesh-shade-ratio-and-droplet-capture-on-a-ridge",
+      "title": "Fog net mesh shade ratio and droplet capture on a ridge",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/fog-net-mesh-shade-ratio-and-droplet-capture-on-a-ridge.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "solar-panel-tilt-angle-and-noon-output-on-a-level-workshop-roof",
-      "title": "Solar panel tilt angle and noon output on a level workshop roof",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/solar-panel-tilt-angle-and-noon-output-on-a-level-workshop-roof.html",
+      "slug": "geothermal-borehole-grout-conductivity-and-ground-loop-temperature",
+      "title": "Geothermal borehole grout conductivity and ground loop temperature",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/geothermal-borehole-grout-conductivity-and-ground-loop-temperature.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "sourdough-starter-mass-after-repeated-feedings-in-a-home-kitchen-jar",
-      "title": "Sourdough starter mass after repeated feedings in a home kitchen jar",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/sourdough-starter-mass-after-repeated-feedings-in-a-home-kitchen-jar.html",
+      "slug": "hair-hygrometer-strand-length-and-humidity-lag-indoors",
+      "title": "Hair hygrometer strand length and humidity lag indoors",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/hair-hygrometer-strand-length-and-humidity-lag-indoors.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "sprinkler-radius-as-water-pressure-rises-in-a-market-garden",
-      "title": "Sprinkler radius as water pressure rises in a market garden",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/sprinkler-radius-as-water-pressure-rises-in-a-market-garden.html",
+      "slug": "hammer-throw-wire-tension-and-release-angle-from-the-circle",
+      "title": "Hammer throw wire tension and release angle from the circle",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/hammer-throw-wire-tension-and-release-angle-from-the-circle.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "stained-glass-leading-length-around-panes-of-a-rose-window",
-      "title": "Stained glass leading length around panes of a rose window",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/stained-glass-leading-length-around-panes-of-a-rose-window.html",
+      "slug": "hang-glider-weight-shift-control-bar-pressure-in-a-thermal-turn",
+      "title": "Hang glider weight shift control bar pressure in a thermal turn",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/hang-glider-weight-shift-control-bar-pressure-in-a-thermal-turn.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "star-magnitude-steps-and-the-brightness-ratio-seen-through-binoculars",
-      "title": "Star magnitude steps and the brightness ratio seen through binoculars",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/star-magnitude-steps-and-the-brightness-ratio-seen-through-binoculars.html",
+      "slug": "helicopter-rotor-blade-hinge-motion-and-lead-lag-damping",
+      "title": "Helicopter rotor blade hinge motion and lead lag damping",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/helicopter-rotor-blade-hinge-motion-and-lead-lag-damping.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "telescope-mirror-diameter-and-the-faint-stars-within-reach",
-      "title": "Telescope mirror diameter and the faint stars within reach",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/telescope-mirror-diameter-and-the-faint-stars-within-reach.html",
+      "slug": "high-jump-bar-clearance-with-body-mass-centre-passing-underneath",
+      "title": "High jump bar clearance with body mass centre passing underneath",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/high-jump-bar-clearance-with-body-mass-centre-passing-underneath.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "terrarium-humidity-decay-after-the-glass-lid-is-vented-at-noon",
-      "title": "Terrarium humidity decay after the glass lid is vented at noon",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/terrarium-humidity-decay-after-the-glass-lid-is-vented-at-noon.html",
+      "slug": "hula-hoop-waist-driving-phase-and-hoop-radius-choice",
+      "title": "Hula hoop waist driving phase and hoop radius choice",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/hula-hoop-waist-driving-phase-and-hoop-radius-choice.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "theatre-spotlight-cone-radius-on-the-stage-boards-from-the-lighting-bar",
-      "title": "Theatre spotlight cone radius on the stage boards from the lighting bar",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/theatre-spotlight-cone-radius-on-the-stage-boards-from-the-lighting-bar.html",
+      "slug": "ice-hockey-slapshot-blade-bend-and-puck-launch-speed",
+      "title": "Ice hockey slapshot blade bend and puck launch speed",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/ice-hockey-slapshot-blade-bend-and-puck-launch-speed.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "weather-balloon-ascent-rate-and-the-height-reached-before-burst",
-      "title": "Weather balloon ascent rate and the height reached before burst",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/weather-balloon-ascent-rate-and-the-height-reached-before-burst.html",
+      "slug": "ice-storage-cooling-melt-rate-and-afternoon-peak-shaving",
+      "title": "Ice storage cooling melt rate and afternoon peak shaving",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/ice-storage-cooling-melt-rate-and-afternoon-peak-shaving.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "weightlifting-plate-loading-combinations-for-a-target-barbell-total",
-      "title": "Weightlifting plate loading combinations for a target barbell total",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/weightlifting-plate-loading-combinations-for-a-target-barbell-total.html",
+      "slug": "javelin-shaft-vibration-and-cord-grip-release-at-the-runway",
+      "title": "Javelin shaft vibration and cord grip release at the runway",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/javelin-shaft-vibration-and-cord-grip-release-at-the-runway.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "well-pump-drawdown-as-pumping-rate-rises-during-a-dry-summer-week",
-      "title": "Well pump drawdown as pumping rate rises during a dry summer week",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/well-pump-drawdown-as-pumping-rate-rises-during-a-dry-summer-week.html",
+      "slug": "juggling-cascade-throw-timing-and-dwell-ratio-on-stage",
+      "title": "Juggling cascade throw timing and dwell ratio on stage",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/juggling-cascade-throw-timing-and-dwell-ratio-on-stage.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "windmill-sail-area-and-the-grinding-rate-on-a-breezy-mill-day",
-      "title": "Windmill sail area and the grinding rate on a breezy mill day",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/windmill-sail-area-and-the-grinding-rate-on-a-breezy-mill-day.html",
+      "slug": "jump-rope-wave-speed-and-handle-rotation-rhythm",
+      "title": "Jump rope wave speed and handle rotation rhythm",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/jump-rope-wave-speed-and-handle-rotation-rhythm.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "yogurt-acidity-growth-during-incubation-in-a-warm-kitchen-oven",
-      "title": "Yogurt acidity growth during incubation in a warm kitchen oven",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/yogurt-acidity-growth-during-incubation-in-a-warm-kitchen-oven.html",
+      "slug": "kaplan-turbine-blade-pitch-and-river-head-variation",
+      "title": "Kaplan turbine blade pitch and river head variation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/kaplan-turbine-blade-pitch-and-river-head-variation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "polishing-brass-door-handles-with-a-soft-cotton-rag",
-      "title": "Polishing brass door handles with a soft cotton rag",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/polishing-brass-door-handles-with-a-soft-cotton-rag.html",
+      "slug": "lacrosse-pocket-depth-and-release-whip-on-a-hard-shot",
+      "title": "Lacrosse pocket depth and release whip on a hard shot",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/lacrosse-pocket-depth-and-release-whip-on-a-hard-shot.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "potting-tomato-seedlings-into-larger-pots-on-a-potting-bench",
-      "title": "Potting tomato seedlings into larger pots on a potting bench",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/potting-tomato-seedlings-into-larger-pots-on-a-potting-bench.html",
+      "slug": "lithotripter-shock-wave-focus-and-kidney-stone-breakup",
+      "title": "Lithotripter shock wave focus and kidney stone breakup",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/lithotripter-shock-wave-focus-and-kidney-stone-breakup.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "pruning-rose-canes-above-an-outward-bud-in-early-spring",
-      "title": "Pruning rose canes above an outward bud in early spring",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/pruning-rose-canes-above-an-outward-bud-in-early-spring.html",
+      "slug": "loudspeaker-port-tuning-and-helmholtz-resonance-in-a-bookshelf-cabinet",
+      "title": "Loudspeaker port tuning and Helmholtz resonance in a bookshelf cabinet",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/loudspeaker-port-tuning-and-helmholtz-resonance-in-a-bookshelf-cabinet.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "reading-a-gas-meter-dial-under-the-stairs-with-a-torch",
-      "title": "Reading a gas meter dial under the stairs with a torch",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/reading-a-gas-meter-dial-under-the-stairs-with-a-torch.html",
+      "slug": "optical-coherence-tomography-retinal-layer-echoes-and-scan-depth",
+      "title": "Optical coherence tomography retinal layer echoes and scan depth",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/optical-coherence-tomography-retinal-layer-echoes-and-scan-depth.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
