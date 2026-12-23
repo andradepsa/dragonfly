@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:30:59 -03",
+  "gerado_em": "2026-12-23 00:32:02 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
@@ -14,109 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 5180
+    "restantes": 5155
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5180",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5155",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "english-oak-acorns-jays-woodland-carbon",
-      "title": "English oak acorns, jay dispersal, woodland food webs and long-lived carbon storage",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/english-oak-acorns-jays-woodland-carbon.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scots-pine-boreal-fire-resin-seeds",
-      "title": "Scots pine boreal forests, fire survival, resin defence and wind-borne seed",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/scots-pine-boreal-fire-resin-seeds.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "norway-spruce-shade-timber-beetle-risk",
-      "title": "Norway spruce shade tolerance, timber growth and bark beetle outbreak risk",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/norway-spruce-shade-timber-beetle-risk.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "european-beech-mast-shade-forest-soils",
-      "title": "European beech mast, deep shade and the making of forest soils",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/european-beech-mast-shade-forest-soils.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "common-ash-dieback-wind-seeds-woodlands",
-      "title": "Common ash dieback, winged keys and the future of mixed woodlands",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/common-ash-dieback-wind-seeds-woodlands.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wych-elm-dutch-disease-river-woods",
-      "title": "Wych elm survival, Dutch elm disease and northern river woods",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/wych-elm-dutch-disease-river-woods.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cobblers-resoling-boots-and-remembering-every-regular-by-their-gait",
-      "title": "Cobblers resoling boots and remembering every regular by their gait",
+      "slug": "weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records",
+      "title": "Weather observers reading manual gauges at dawn for a century of records",
       "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/cobblers-resoling-boots-and-remembering-every-regular-by-their-gait.html",
+      "url": "https://d-fly.pages.dev/papers/weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "elevator-technicians-talking-trapped-passengers-down-through-the-shaft",
-      "title": "Elevator technicians talking trapped passengers down through the shaft",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/elevator-technicians-talking-trapped-passengers-down-through-the-shaft.html",
+      "slug": "anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables",
+      "title": "Anne slate breaking and raspberry cordial in Anne of Green Gables",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "examination-markers-grading-scripts-at-kitchen-tables-late-at-night",
-      "title": "Examination markers grading scripts at kitchen tables late at night",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/examination-markers-grading-scripts-at-kitchen-tables-late-at-night.html",
+      "slug": "black-beauty-cab-work-and-the-horse-narrator-who-judges-owners",
+      "title": "Black Beauty cab work and the horse narrator who judges owners",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/black-beauty-cab-work-and-the-horse-narrator-who-judges-owners.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "ferry-deckhands-loading-cars-in-rain-on-a-forty-minute-crossing",
-      "title": "Ferry deckhands loading cars in rain on a forty minute crossing",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/ferry-deckhands-loading-cars-in-rain-on-a-forty-minute-crossing.html",
+      "slug": "comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo",
+      "title": "Comala ghost voices and Juan Preciado search in Pedro Paramo",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "harbor-pilots-climbing-rope-ladders-to-board-ships-in-rough-weather",
-      "title": "Harbor pilots climbing rope ladders to board ships in rough weather",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/harbor-pilots-climbing-rope-ladders-to-board-ships-in-rough-weather.html",
+      "slug": "council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling",
+      "title": "Council rock and wolf pack law in The Jungle Book by Rudyard Kipling",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "lifeboat-crews-launching-through-surf-when-the-pager-sounds-at-night",
-      "title": "Lifeboat crews launching through surf when the pager sounds at night",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/lifeboat-crews-launching-through-surf-when-the-pager-sounds-at-night.html",
+      "slug": "heidi-goat-herd-and-grandfather-hut-above-the-swiss-village",
+      "title": "Heidi goat herd and grandfather hut above the Swiss village",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/heidi-goat-herd-and-grandfather-hut-above-the-swiss-village.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "locksmiths-answering-night-callouts-from-people-locked-out-at-home",
-      "title": "Locksmiths answering night callouts from people locked out at home",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/locksmiths-answering-night-callouts-from-people-locked-out-at-home.html",
+      "slug": "ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons",
+      "title": "Ishmael and the white whale in Moby Dick and obsession measured in harpoons",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "mountain-rescue-volunteers-leaving-supper-for-a-callout-in-sleet",
-      "title": "Mountain rescue volunteers leaving supper for a callout in sleet",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/mountain-rescue-volunteers-leaving-supper-for-a-callout-in-sleet.html",
+      "slug": "jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott",
+      "title": "Jo manuscript burning and sister anger in Little Women by Louisa May Alcott",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "night-cashiers-selling-fuel-through-glass-at-a-rural-petrol-station",
-      "title": "Night cashiers selling fuel through glass at a rural petrol station",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/night-cashiers-selling-fuel-through-glass-at-a-rural-petrol-station.html",
+      "slug": "long-john-silver-parrot-and-the-treasure-map-in-treasure-island",
+      "title": "Long John Silver parrot and the treasure map in Treasure Island",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/long-john-silver-parrot-and-the-treasure-map-in-treasure-island.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "orchestra-librarians-marking-bowings-into-parts-before-rehearsal",
-      "title": "Orchestra librarians marking bowings into parts before rehearsal",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/orchestra-librarians-marking-bowings-into-parts-before-rehearsal.html",
+      "slug": "penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof",
+      "title": "Penelope loom trick in the Odyssey and weaving as delay and proof",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "phone-repair-technicians-seeing-private-photographs-on-cracked-screens",
-      "title": "Phone repair technicians seeing private photographs on cracked screens",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/phone-repair-technicians-seeing-private-photographs-on-cracked-screens.html",
+      "slug": "peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds",
+      "title": "Peter Rabbit garden gate and the chase through Mr McGregor beds",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "poll-workers-counting-ballots-past-midnight-under-bright-hall-lights",
-      "title": "Poll workers counting ballots past midnight under bright hall lights",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/poll-workers-counting-ballots-past-midnight-under-bright-hall-lights.html",
+      "slug": "peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window",
+      "title": "Peter shadow sewn back on in Peter Pan and the nursery window",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "puppy-raisers-handing-back-a-guide-dog-they-raised-from-eight-weeks",
-      "title": "Puppy raisers handing back a guide dog they raised from eight weeks",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/puppy-raisers-handing-back-a-guide-dog-they-raised-from-eight-weeks.html",
+      "slug": "scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol",
+      "title": "Scrooge counting house and the three ghosts in A Christmas Carol",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "recycling-belt-sorters-pulling-batteries-from-a-river-of-household-waste",
-      "title": "Recycling belt sorters pulling batteries from a river of household waste",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/recycling-belt-sorters-pulling-batteries-from-a-river-of-household-waste.html",
+      "slug": "the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles",
+      "title": "The mad tea party in Alice in Wonderland and logic served with riddles",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "smoke-lookout-watchers-spending-a-season-alone-above-the-tree-line",
-      "title": "Smoke lookout watchers spending a season alone above the tree line",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/smoke-lookout-watchers-spending-a-season-alone-above-the-tree-line.html",
+      "slug": "the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide",
+      "title": "The red room and the attic in Jane Eyre and rooms that punish and hide",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "stagehands-changing-a-whole-room-in-ninety-seconds-of-blackout",
-      "title": "Stagehands changing a whole room in ninety seconds of blackout",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/stagehands-changing-a-whole-room-in-ninety-seconds-of-blackout.html",
+      "slug": "the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien",
+      "title": "The riddle game in the dark cave in The Hobbit by J R R Tolkien",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "strangers-taking-turns-at-a-station-piano-between-departing-trains",
-      "title": "Strangers taking turns at a station piano between departing trains",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/strangers-taking-turns-at-a-station-piano-between-departing-trains.html",
+      "slug": "the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story",
+      "title": "The speckled band and the locked room in a Sherlock Holmes story",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "surtitle-operators-timing-translated-lines-to-a-held-breath-on-stage",
-      "title": "Surtitle operators timing translated lines to a held breath on stage",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/surtitle-operators-timing-translated-lines-to-a-held-breath-on-stage.html",
+      "slug": "woland-theatre-show-and-money-rain-in-the-master-and-margarita",
+      "title": "Woland theatre show and money rain in The Master and Margarita",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/woland-theatre-show-and-money-rain-in-the-master-and-margarita.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +293,100 @@
       "erros": []
     },
     {
-      "slug": "veterinary-nurses-holding-frightened-animals-through-the-night-clinic",
-      "title": "Veterinary nurses holding frightened animals through the night clinic",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/veterinary-nurses-holding-frightened-animals-through-the-night-clinic.html",
+      "slug": "rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall",
+      "title": "Rolling beeswax candles around cotton wicks at a winter market stall",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat",
+      "title": "Rowing a dinghy across a harbour to a moored sailboat",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "salting-cabbage-layers-in-a-stone-crock-for-winter-kraut",
+      "title": "Salting cabbage layers in a stone crock for winter kraut",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/salting-cabbage-layers-in-a-stone-crock-for-winter-kraut.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb",
+      "title": "Setting a mousetrap behind the pantry sacks without a snapped thumb",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sharpening-a-chisel-on-a-leather-strop-charged-with-compound",
+      "title": "Sharpening a chisel on a leather strop charged with compound",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/sharpening-a-chisel-on-a-leather-strop-charged-with-compound.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shelling-peas-into-a-colander-on-a-shaded-porch-step",
+      "title": "Shelling peas into a colander on a shaded porch step",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/shelling-peas-into-a-colander-on-a-shaded-porch-step.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sorting-windfall-apples-by-bruise-at-an-orchard-gate",
+      "title": "Sorting windfall apples by bruise at an orchard gate",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://d-fly.pages.dev/papers/sorting-windfall-apples-by-bruise-at-an-orchard-gate.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

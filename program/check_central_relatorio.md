@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:30:59 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:32:02 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:30:59 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 5180
+- restantes: 5155
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5180
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5155
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS english-oak-acorns-jays-woodland-carbon
-- titulo: English oak acorns, jay dispersal, woodland food webs and long-lived carbon storage
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/english-oak-acorns-jays-woodland-carbon.html
-- erro: nenhum
-
-### PASS scots-pine-boreal-fire-resin-seeds
-- titulo: Scots pine boreal forests, fire survival, resin defence and wind-borne seed
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/scots-pine-boreal-fire-resin-seeds.html
-- erro: nenhum
-
-### PASS norway-spruce-shade-timber-beetle-risk
-- titulo: Norway spruce shade tolerance, timber growth and bark beetle outbreak risk
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/norway-spruce-shade-timber-beetle-risk.html
-- erro: nenhum
-
-### PASS european-beech-mast-shade-forest-soils
-- titulo: European beech mast, deep shade and the making of forest soils
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-beech-mast-shade-forest-soils.html
-- erro: nenhum
-
-### PASS common-ash-dieback-wind-seeds-woodlands
-- titulo: Common ash dieback, winged keys and the future of mixed woodlands
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/common-ash-dieback-wind-seeds-woodlands.html
-- erro: nenhum
-
-### PASS wych-elm-dutch-disease-river-woods
-- titulo: Wych elm survival, Dutch elm disease and northern river woods
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/wych-elm-dutch-disease-river-woods.html
-- erro: nenhum
-
-### PASS cobblers-resoling-boots-and-remembering-every-regular-by-their-gait
-- titulo: Cobblers resoling boots and remembering every regular by their gait
+### PASS weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records
+- titulo: Weather observers reading manual gauges at dawn for a century of records
 - disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/cobblers-resoling-boots-and-remembering-every-regular-by-their-gait.html
+- url: https://d-fly.pages.dev/papers/weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records.html
 - erro: nenhum
 
-### PASS elevator-technicians-talking-trapped-passengers-down-through-the-shaft
-- titulo: Elevator technicians talking trapped passengers down through the shaft
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/elevator-technicians-talking-trapped-passengers-down-through-the-shaft.html
+### PASS anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables
+- titulo: Anne slate breaking and raspberry cordial in Anne of Green Gables
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/anne-slate-breaking-and-raspberry-cordial-in-anne-of-green-gables.html
 - erro: nenhum
 
-### PASS examination-markers-grading-scripts-at-kitchen-tables-late-at-night
-- titulo: Examination markers grading scripts at kitchen tables late at night
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/examination-markers-grading-scripts-at-kitchen-tables-late-at-night.html
+### PASS black-beauty-cab-work-and-the-horse-narrator-who-judges-owners
+- titulo: Black Beauty cab work and the horse narrator who judges owners
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/black-beauty-cab-work-and-the-horse-narrator-who-judges-owners.html
 - erro: nenhum
 
-### PASS ferry-deckhands-loading-cars-in-rain-on-a-forty-minute-crossing
-- titulo: Ferry deckhands loading cars in rain on a forty minute crossing
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/ferry-deckhands-loading-cars-in-rain-on-a-forty-minute-crossing.html
+### PASS comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo
+- titulo: Comala ghost voices and Juan Preciado search in Pedro Paramo
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/comala-ghost-voices-and-juan-preciado-search-in-pedro-paramo.html
 - erro: nenhum
 
-### PASS harbor-pilots-climbing-rope-ladders-to-board-ships-in-rough-weather
-- titulo: Harbor pilots climbing rope ladders to board ships in rough weather
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/harbor-pilots-climbing-rope-ladders-to-board-ships-in-rough-weather.html
+### PASS council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling
+- titulo: Council rock and wolf pack law in The Jungle Book by Rudyard Kipling
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling.html
 - erro: nenhum
 
-### PASS lifeboat-crews-launching-through-surf-when-the-pager-sounds-at-night
-- titulo: Lifeboat crews launching through surf when the pager sounds at night
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/lifeboat-crews-launching-through-surf-when-the-pager-sounds-at-night.html
+### PASS heidi-goat-herd-and-grandfather-hut-above-the-swiss-village
+- titulo: Heidi goat herd and grandfather hut above the Swiss village
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/heidi-goat-herd-and-grandfather-hut-above-the-swiss-village.html
 - erro: nenhum
 
-### PASS locksmiths-answering-night-callouts-from-people-locked-out-at-home
-- titulo: Locksmiths answering night callouts from people locked out at home
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/locksmiths-answering-night-callouts-from-people-locked-out-at-home.html
+### PASS ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons
+- titulo: Ishmael and the white whale in Moby Dick and obsession measured in harpoons
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/ishmael-and-the-white-whale-in-moby-dick-and-obsession-measured-in-harpoons.html
 - erro: nenhum
 
-### PASS mountain-rescue-volunteers-leaving-supper-for-a-callout-in-sleet
-- titulo: Mountain rescue volunteers leaving supper for a callout in sleet
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/mountain-rescue-volunteers-leaving-supper-for-a-callout-in-sleet.html
+### PASS jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott
+- titulo: Jo manuscript burning and sister anger in Little Women by Louisa May Alcott
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/jo-manuscript-burning-and-sister-anger-in-little-women-by-louisa-may-alcott.html
 - erro: nenhum
 
-### PASS night-cashiers-selling-fuel-through-glass-at-a-rural-petrol-station
-- titulo: Night cashiers selling fuel through glass at a rural petrol station
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/night-cashiers-selling-fuel-through-glass-at-a-rural-petrol-station.html
+### PASS long-john-silver-parrot-and-the-treasure-map-in-treasure-island
+- titulo: Long John Silver parrot and the treasure map in Treasure Island
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/long-john-silver-parrot-and-the-treasure-map-in-treasure-island.html
 - erro: nenhum
 
-### PASS orchestra-librarians-marking-bowings-into-parts-before-rehearsal
-- titulo: Orchestra librarians marking bowings into parts before rehearsal
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/orchestra-librarians-marking-bowings-into-parts-before-rehearsal.html
+### PASS penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof
+- titulo: Penelope loom trick in the Odyssey and weaving as delay and proof
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof.html
 - erro: nenhum
 
-### PASS phone-repair-technicians-seeing-private-photographs-on-cracked-screens
-- titulo: Phone repair technicians seeing private photographs on cracked screens
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/phone-repair-technicians-seeing-private-photographs-on-cracked-screens.html
+### PASS peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds
+- titulo: Peter Rabbit garden gate and the chase through Mr McGregor beds
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/peter-rabbit-garden-gate-and-the-chase-through-mr-mcgregor-beds.html
 - erro: nenhum
 
-### PASS poll-workers-counting-ballots-past-midnight-under-bright-hall-lights
-- titulo: Poll workers counting ballots past midnight under bright hall lights
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/poll-workers-counting-ballots-past-midnight-under-bright-hall-lights.html
+### PASS peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window
+- titulo: Peter shadow sewn back on in Peter Pan and the nursery window
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/peter-shadow-sewn-back-on-in-peter-pan-and-the-nursery-window.html
 - erro: nenhum
 
-### PASS puppy-raisers-handing-back-a-guide-dog-they-raised-from-eight-weeks
-- titulo: Puppy raisers handing back a guide dog they raised from eight weeks
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/puppy-raisers-handing-back-a-guide-dog-they-raised-from-eight-weeks.html
+### PASS scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol
+- titulo: Scrooge counting house and the three ghosts in A Christmas Carol
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/scrooge-counting-house-and-the-three-ghosts-in-a-christmas-carol.html
 - erro: nenhum
 
-### PASS recycling-belt-sorters-pulling-batteries-from-a-river-of-household-waste
-- titulo: Recycling belt sorters pulling batteries from a river of household waste
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/recycling-belt-sorters-pulling-batteries-from-a-river-of-household-waste.html
+### PASS the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles
+- titulo: The mad tea party in Alice in Wonderland and logic served with riddles
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/the-mad-tea-party-in-alice-in-wonderland-and-logic-served-with-riddles.html
 - erro: nenhum
 
-### PASS smoke-lookout-watchers-spending-a-season-alone-above-the-tree-line
-- titulo: Smoke lookout watchers spending a season alone above the tree line
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/smoke-lookout-watchers-spending-a-season-alone-above-the-tree-line.html
+### PASS the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide
+- titulo: The red room and the attic in Jane Eyre and rooms that punish and hide
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide.html
 - erro: nenhum
 
-### PASS stagehands-changing-a-whole-room-in-ninety-seconds-of-blackout
-- titulo: Stagehands changing a whole room in ninety seconds of blackout
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/stagehands-changing-a-whole-room-in-ninety-seconds-of-blackout.html
+### PASS the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien
+- titulo: The riddle game in the dark cave in The Hobbit by J R R Tolkien
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/the-riddle-game-in-the-dark-cave-in-the-hobbit-by-j-r-r-tolkien.html
 - erro: nenhum
 
-### PASS strangers-taking-turns-at-a-station-piano-between-departing-trains
-- titulo: Strangers taking turns at a station piano between departing trains
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/strangers-taking-turns-at-a-station-piano-between-departing-trains.html
+### PASS the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story
+- titulo: The speckled band and the locked room in a Sherlock Holmes story
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/the-speckled-band-and-the-locked-room-in-a-sherlock-holmes-story.html
 - erro: nenhum
 
-### PASS surtitle-operators-timing-translated-lines-to-a-held-breath-on-stage
-- titulo: Surtitle operators timing translated lines to a held breath on stage
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/surtitle-operators-timing-translated-lines-to-a-held-breath-on-stage.html
+### PASS woland-theatre-show-and-money-rain-in-the-master-and-margarita
+- titulo: Woland theatre show and money rain in The Master and Margarita
+- disciplina: Dragonfly Literature
+- url: https://d-fly.pages.dev/papers/woland-theatre-show-and-money-rain-in-the-master-and-margarita.html
 - erro: nenhum
 
-### PASS veterinary-nurses-holding-frightened-animals-through-the-night-clinic
-- titulo: Veterinary nurses holding frightened animals through the night clinic
-- disciplina: Dragonfly Sociology
-- url: https://d-fly.pages.dev/papers/veterinary-nurses-holding-frightened-animals-through-the-night-clinic.html
+### PASS rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall
+- titulo: Rolling beeswax candles around cotton wicks at a winter market stall
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/rolling-beeswax-candles-around-cotton-wicks-at-a-winter-market-stall.html
+- erro: nenhum
+
+### PASS rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat
+- titulo: Rowing a dinghy across a harbour to a moored sailboat
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/rowing-a-dinghy-across-a-harbour-to-a-moored-sailboat.html
+- erro: nenhum
+
+### PASS salting-cabbage-layers-in-a-stone-crock-for-winter-kraut
+- titulo: Salting cabbage layers in a stone crock for winter kraut
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/salting-cabbage-layers-in-a-stone-crock-for-winter-kraut.html
+- erro: nenhum
+
+### PASS setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb
+- titulo: Setting a mousetrap behind the pantry sacks without a snapped thumb
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/setting-a-mousetrap-behind-the-pantry-sacks-without-a-snapped-thumb.html
+- erro: nenhum
+
+### PASS sharpening-a-chisel-on-a-leather-strop-charged-with-compound
+- titulo: Sharpening a chisel on a leather strop charged with compound
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/sharpening-a-chisel-on-a-leather-strop-charged-with-compound.html
+- erro: nenhum
+
+### PASS shelling-peas-into-a-colander-on-a-shaded-porch-step
+- titulo: Shelling peas into a colander on a shaded porch step
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/shelling-peas-into-a-colander-on-a-shaded-porch-step.html
+- erro: nenhum
+
+### PASS sorting-windfall-apples-by-bruise-at-an-orchard-gate
+- titulo: Sorting windfall apples by bruise at an orchard gate
+- disciplina: Dragonfly General Knowledge
+- url: https://d-fly.pages.dev/papers/sorting-windfall-apples-by-bruise-at-an-orchard-gate.html
 - erro: nenhum
