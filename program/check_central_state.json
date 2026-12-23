@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 10113,
-  "checked_total": 3973,
-  "failed": 0,
+  "catalog_total": 10229,
+  "checked_total": 3998,
+  "failed": 25,
   "passed": 3973,
-  "remaining_never_checked": 6140,
-  "updated_at": "2026-12-23T06:40:01Z"
+  "remaining_never_checked": 6231,
+  "updated_at": "2026-12-23T06:44:08Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -888,6 +888,19 @@
    "status": "pass",
    "title": "Minimum Alcohol Pricing: Cheap Drink, Poverty and Harm"
   },
+  "alderfly-sialis-larvae-mud-bottoms": {
+   "central_url": "https://d-fly.pages.dev/articles/alderfly-sialis-larvae-mud-bottoms/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/alderfly-sialis-larvae-mud-bottoms.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/alderfly-sialis-larvae-mud-bottoms/"
+   ],
+   "fingerprint": "7d1c9169432fc0e0",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Alderflies: Sialis larvae breathing through abdominal filaments in mud"
+  },
   "aldrovanda-vesiculosa-snap-trap-aquatic-carnivory": {
    "central_url": "https://d-fly.pages.dev/articles/aldrovanda-vesiculosa-snap-trap-aquatic-carnivory/",
    "checked_at": "2026-12-23T03:41:33Z",
@@ -1248,6 +1261,32 @@
    "status": "pass",
    "title": "Ambiguity in Language: Lexical, Structural and Pragmatic Sources"
   },
+  "amblypygid-whip-spider-antenniform-legs": {
+   "central_url": "https://d-fly.pages.dev/articles/amblypygid-whip-spider-antenniform-legs/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/amblypygid-whip-spider-antenniform-legs.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/amblypygid-whip-spider-antenniform-legs/"
+   ],
+   "fingerprint": "eb71b645546bbae7",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Amblypygids: whip spiders feeling the dark with antenniform legs"
+  },
+  "amborella-trichopoda-new-caledonia-flowering-plant-sister": {
+   "central_url": "https://d-fly.pages.dev/articles/amborella-trichopoda-new-caledonia-flowering-plant-sister/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/amborella-trichopoda-new-caledonia-flowering-plant-sister.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/amborella-trichopoda-new-caledonia-flowering-plant-sister/"
+   ],
+   "fingerprint": "541e05e50d76f261",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Amborella trichopoda in New Caledonia and the sister lineage of flowering plants"
+  },
   "ambulance-siren-pitch-observer": {
    "central_url": "https://d-fly.pages.dev/articles/ambulance-siren-pitch-observer/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -1557,6 +1596,19 @@
    "published_at": "2026-12-22T18:07:47Z",
    "status": "pass",
    "title": "Antarctic moss banks and invasive annual grass: warming, meltwater and biosecurity"
+  },
+  "anthopleura-aggregating-anemone-clonal-wars": {
+   "central_url": "https://d-fly.pages.dev/articles/anthopleura-aggregating-anemone-clonal-wars/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/anthopleura-aggregating-anemone-clonal-wars.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/anthopleura-aggregating-anemone-clonal-wars/"
+   ],
+   "fingerprint": "be60bbee436cf07e",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Anthopleura: aggregating anemones waging clonal border wars"
   },
   "anthropogenic-noise-terrestrial-wildlife-communication-habitat": {
    "central_url": "https://d-fly.pages.dev/articles/anthropogenic-noise-terrestrial-wildlife-communication-habitat/",
@@ -4258,6 +4310,19 @@
    "status": "pass",
    "title": "Blast furnace reduction of iron ore with coke to pig iron"
   },
+  "blastocladiella-emersonii-zoospores-pond-fungi-life-cycle": {
+   "central_url": "https://d-fly.pages.dev/articles/blastocladiella-emersonii-zoospores-pond-fungi-life-cycle/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/blastocladiella-emersonii-zoospores-pond-fungi-life-cycle.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/blastocladiella-emersonii-zoospores-pond-fungi-life-cycle/"
+   ],
+   "fingerprint": "ae04957d5d4b8d87",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Blastocladiella emersonii swims as zoospores between pond substrates"
+  },
   "blender-complaint-email-first-week-failure-portuguese-review": {
    "central_url": "https://d-fly.pages.dev/articles/blender-complaint-email-first-week-failure-portuguese-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -4908,6 +4973,19 @@
    "status": "pass",
    "title": "Braking Distances Increasing on Wet Roads in Heavy Rain"
   },
+  "branchiuran-argulus-fish-lice-suckers": {
+   "central_url": "https://d-fly.pages.dev/articles/branchiuran-argulus-fish-lice-suckers/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/branchiuran-argulus-fish-lice-suckers.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/branchiuran-argulus-fish-lice-suckers/"
+   ],
+   "fingerprint": "7a7a3b0f430267cc",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Branchiurans: Argulus fish lice, suction cups and host switching"
+  },
   "brasilia-candangos-pay-slips-construction-history-review": {
    "central_url": "https://d-fly.pages.dev/articles/brasilia-candangos-pay-slips-construction-history-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -5417,6 +5495,19 @@
    "published_at": "2026-12-22T18:18:31Z",
    "status": "pass",
    "title": "Tea buffer plantations around Bwindi: gorilla crop raiding and forest edge management"
+  },
+  "byblis-liniflora-rainbow-plant-sticky-tentacles-australia": {
+   "central_url": "https://d-fly.pages.dev/articles/byblis-liniflora-rainbow-plant-sticky-tentacles-australia/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/byblis-liniflora-rainbow-plant-sticky-tentacles-australia.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/byblis-liniflora-rainbow-plant-sticky-tentacles-australia/"
+   ],
+   "fingerprint": "cf89bb7caa074618",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Byblis liniflora rainbow plant traps insects on sticky tentacles in northern Australia"
   },
   "byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static": {
    "central_url": "https://d-fly.pages.dev/articles/byte-pair-merges-learned-from-harbour-radio-transcripts-with-heavy-static/",
@@ -6328,6 +6419,19 @@
    "status": "pass",
    "title": "Cash machine withdrawal only after balance and PIN checks: flowchart decisions and failure paths"
   },
+  "cassiopea-upside-down-jellyfish-mangroves": {
+   "central_url": "https://d-fly.pages.dev/articles/cassiopea-upside-down-jellyfish-mangroves/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cassiopea-upside-down-jellyfish-mangroves.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cassiopea-upside-down-jellyfish-mangroves/"
+   ],
+   "fingerprint": "80dc264448bd5fe3",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Cassiopea: upside-down jellyfish farming algae in mangrove shallows"
+  },
   "cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance": {
    "central_url": "https://d-fly.pages.dev/articles/cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance/",
    "checked_at": "2026-12-23T03:19:51Z",
@@ -6588,6 +6692,19 @@
    "status": "pass",
    "title": "Centrosome duplication, PLK4 control and centriole biogenesis across the cell division cycle"
   },
+  "cephalotus-follicularis-albany-pitcher-plant-swamp-australia": {
+   "central_url": "https://d-fly.pages.dev/articles/cephalotus-follicularis-albany-pitcher-plant-swamp-australia/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cephalotus-follicularis-albany-pitcher-plant-swamp-australia.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cephalotus-follicularis-albany-pitcher-plant-swamp-australia/"
+   ],
+   "fingerprint": "e7ee7660e5c9fe03",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Cephalotus follicularis Albany pitcher plant hunts ants in swampy Australian heath"
+  },
   "ceramic-mug-glaze-pinhole-sampling-on-a-pottery-production-shelf": {
    "central_url": "https://d-fly.pages.dev/articles/ceramic-mug-glaze-pinhole-sampling-on-a-pottery-production-shelf/",
    "checked_at": "2026-12-23T02:26:51Z",
@@ -6597,6 +6714,19 @@
    "published_at": "2026-12-22T14:00:00Z",
    "status": "pass",
    "title": "Ceramic mug glaze pinhole sampling on a pottery production shelf"
+  },
+  "cerianthid-tube-anemone-burrows": {
+   "central_url": "https://d-fly.pages.dev/articles/cerianthid-tube-anemone-burrows/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cerianthid-tube-anemone-burrows.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cerianthid-tube-anemone-burrows/"
+   ],
+   "fingerprint": "f43de2de2e474159",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Cerianthids: tube anemones in felt-like burrows on soft seabeds"
   },
   "cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion": {
    "central_url": "https://d-fly.pages.dev/articles/cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion/",
@@ -6628,6 +6758,19 @@
    "status": "pass",
    "title": "Certified timber that costs more: forest management, market signals and biodiversity outcomes"
   },
+  "cetraria-islandica-iceland-moss-tundra-edible-lichen": {
+   "central_url": "https://d-fly.pages.dev/articles/cetraria-islandica-iceland-moss-tundra-edible-lichen/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cetraria-islandica-iceland-moss-tundra-edible-lichen.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cetraria-islandica-iceland-moss-tundra-edible-lichen/"
+   ],
+   "fingerprint": "afbbb447a690acce",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Cetraria islandica Iceland moss sustains tundra food webs and northern traditions"
+  },
   "cftr-chloride-channel-gating-airway-surface-liquid": {
    "central_url": "https://d-fly.pages.dev/articles/cftr-chloride-channel-gating-airway-surface-liquid/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -6647,6 +6790,19 @@
    "published_at": "2026-12-21T20:30:00Z",
    "status": "pass",
    "title": "The Chaco War, 1932-1935: Paraguay, Bolivia, Oil, River Access and Indigenous Peoples"
+  },
+  "chaetoceros-debilis-diatom-chains-setae-cold-seas": {
+   "central_url": "https://d-fly.pages.dev/articles/chaetoceros-debilis-diatom-chains-setae-cold-seas/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/chaetoceros-debilis-diatom-chains-setae-cold-seas.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/chaetoceros-debilis-diatom-chains-setae-cold-seas/"
+   ],
+   "fingerprint": "094856fdbe79a7d3",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Chaetoceros debilis diatom chains bristle with setae in cold seas"
   },
   "chain-message-forwarding-geometric-growth-saturation-review": {
    "central_url": "https://d-fly.pages.dev/articles/chain-message-forwarding-geometric-growth-saturation-review/",
@@ -7078,6 +7234,19 @@
    "status": "pass",
    "title": "Chronostasis: Why the First Second of a Clock Seems to Last Too Long"
   },
+  "chrysothrix-candelaris-sulphur-dust-lichen-old-oaks": {
+   "central_url": "https://d-fly.pages.dev/articles/chrysothrix-candelaris-sulphur-dust-lichen-old-oaks/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/chrysothrix-candelaris-sulphur-dust-lichen-old-oaks.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/chrysothrix-candelaris-sulphur-dust-lichen-old-oaks/"
+   ],
+   "fingerprint": "654fc75725e01f46",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Chrysothrix candelaris sulphur dust lichen paints old oaks bright yellow"
+  },
   "cirio-nazare-belem-devotion-procession-1793-2013": {
    "central_url": "https://d-fly.pages.dev/articles/cirio-nazare-belem-devotion-procession-1793-2013/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -7147,6 +7316,32 @@
    "published_at": "2026-12-22T14:12:00Z",
    "status": "pass",
    "title": "Civil service neutrality against the spoils system: expertise, loyalty and administration"
+  },
+  "cladophora-glomerata-blanket-weed-river-nutrient-indicator": {
+   "central_url": "https://d-fly.pages.dev/articles/cladophora-glomerata-blanket-weed-river-nutrient-indicator/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cladophora-glomerata-blanket-weed-river-nutrient-indicator.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cladophora-glomerata-blanket-weed-river-nutrient-indicator/"
+   ],
+   "fingerprint": "b39852698eced25f",
+   "published_at": "2026-12-22T18:38:00Z",
+   "status": "fail",
+   "title": "Cladophora glomerata blanket weed signals nutrient enrichment in rivers and lakes"
+  },
+  "clam-shrimp-conchostracan-temporary-waters": {
+   "central_url": "https://d-fly.pages.dev/articles/clam-shrimp-conchostracan-temporary-waters/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/clam-shrimp-conchostracan-temporary-waters.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/clam-shrimp-conchostracan-temporary-waters/"
+   ],
+   "fingerprint": "65b3659b2e6fd3e8",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Clam shrimps: bivalved conchostracans filtering temporary waters"
   },
   "clara-dos-anjos-race-seduction-suburb-review": {
    "central_url": "https://d-fly.pages.dev/articles/clara-dos-anjos-race-seduction-suburb-review/",
@@ -8848,6 +9043,19 @@
    "status": "pass",
    "title": "Coral reefs, bleaching and symbiosis: why marine protection must complement climate action"
   },
+  "corallimorpharian-mushroom-anemone-reefs": {
+   "central_url": "https://d-fly.pages.dev/articles/corallimorpharian-mushroom-anemone-reefs/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/corallimorpharian-mushroom-anemone-reefs.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/corallimorpharian-mushroom-anemone-reefs/"
+   ],
+   "fingerprint": "3bccb26996628e1f",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Corallimorpharians: mushroom anemones between corals and anemones"
+  },
   "coralline-algae-calcification-reef-cement": {
    "central_url": "https://d-fly.pages.dev/articles/coralline-algae-calcification-reef-cement/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -9218,6 +9426,19 @@
    "status": "pass",
    "title": "Crab spider (Misumena vatia): reversible colour change and flower ambush"
   },
+  "cranchiid-glass-squid-transparency-buoyancy": {
+   "central_url": "https://d-fly.pages.dev/articles/cranchiid-glass-squid-transparency-buoyancy/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cranchiid-glass-squid-transparency-buoyancy.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cranchiid-glass-squid-transparency-buoyancy/"
+   ],
+   "fingerprint": "e5d43909416c9188",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Cranchiid glass squids: transparency, ammonium buoyancy and deep drift"
+  },
   "crase-contraction-a-a-meaning-portuguese-review": {
    "central_url": "https://d-fly.pages.dev/articles/crase-contraction-a-a-meaning-portuguese-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -9428,6 +9649,19 @@
    "status": "pass",
    "title": "Cultivated Meat Labels: Consumer Information or Protection for Livestock Farmers"
   },
+  "cumacean-comma-shrimp-sediment-plankton": {
+   "central_url": "https://d-fly.pages.dev/articles/cumacean-comma-shrimp-sediment-plankton/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cumacean-comma-shrimp-sediment-plankton.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cumacean-comma-shrimp-sediment-plankton/"
+   ],
+   "fingerprint": "e83296ac5cbb6565",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Cumaceans: comma shrimps emerging from sediment at night"
+  },
   "cup-anemometer-rotor-overspeeding-in-gusty-rooftop-wind": {
    "central_url": "https://d-fly.pages.dev/articles/cup-anemometer-rotor-overspeeding-in-gusty-rooftop-wind/",
    "checked_at": "2026-12-23T03:11:29Z",
@@ -9577,6 +9811,19 @@
    "published_at": "2026-12-22T15:30:00Z",
    "status": "pass",
    "title": "Cycling time trial start sheets and the minute gaps that separate riders"
+  },
+  "cycliophoran-symbion-lobster-mouthparts": {
+   "central_url": "https://d-fly.pages.dev/articles/cycliophoran-symbion-lobster-mouthparts/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cycliophoran-symbion-lobster-mouthparts.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/cycliophoran-symbion-lobster-mouthparts/"
+   ],
+   "fingerprint": "0989b110adb726d5",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Cycliophorans: Symbion on lobster mouthparts and a baroque life cycle"
   },
   "cyclist-coasting-steep-hill-speedometer": {
    "central_url": "https://d-fly.pages.dev/articles/cyclist-coasting-steep-hill-speedometer/",
@@ -10518,6 +10765,19 @@
    "status": "pass",
    "title": "Dioecy and young sex chromosomes in papaya and other flowering plants"
   },
+  "dipluran-two-pronged-bristletail-soil": {
+   "central_url": "https://d-fly.pages.dev/articles/dipluran-two-pronged-bristletail-soil/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dipluran-two-pronged-bristletail-soil.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/dipluran-two-pronged-bristletail-soil/"
+   ],
+   "fingerprint": "8b5fc16dc7c5be10",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Diplurans: two-pronged bristletails sensing soil with cerci"
+  },
   "diretas-ja-crowds-congress-vote-denied-transition-1984": {
    "central_url": "https://d-fly.pages.dev/articles/diretas-ja-crowds-congress-vote-denied-transition-1984/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -11387,6 +11647,19 @@
    "published_at": "2026-12-21T19:06:00Z",
    "status": "pass",
    "title": "Eastern hellbender stream life, skin breathing and flat-rock shelters"
+  },
+  "echiuran-spoon-worm-proboscis-sediment": {
+   "central_url": "https://d-fly.pages.dev/articles/echiuran-spoon-worm-proboscis-sediment/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/echiuran-spoon-worm-proboscis-sediment.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/echiuran-spoon-worm-proboscis-sediment/"
+   ],
+   "fingerprint": "064a9af6eca8d1c8",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Echiurans: spoon worms sweeping sediment with a grooved proboscis"
   },
   "echo-chambers-epistemic-bubbles-and-network-segregation": {
    "central_url": "https://d-fly.pages.dev/articles/echo-chambers-epistemic-bubbles-and-network-segregation/",
@@ -12487,6 +12760,19 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "Quantum Entanglement and Bell Inequalities: Correlations Beyond Local Realism"
+  },
+  "entoproct-kamptozoan-stalked-filter-feeders": {
+   "central_url": "https://d-fly.pages.dev/articles/entoproct-kamptozoan-stalked-filter-feeders/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/entoproct-kamptozoan-stalked-filter-feeders.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/entoproct-kamptozoan-stalked-filter-feeders/"
+   ],
+   "fingerprint": "21d764b769e5d2d5",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Entoprocts: stalked kamptozoans filtering water with anus inside the crown"
   },
   "entropy-mixing-disorder-quantification": {
    "central_url": "https://d-fly.pages.dev/articles/entropy-mixing-disorder-quantification/",
@@ -15438,6 +15724,19 @@
    "status": "pass",
    "title": "Gas chromatography detection of pesticide residues in market strawberries"
   },
+  "gastrotrich-interstitial-sand-grains-cilia": {
+   "central_url": "https://d-fly.pages.dev/articles/gastrotrich-interstitial-sand-grains-cilia/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gastrotrich-interstitial-sand-grains-cilia.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/gastrotrich-interstitial-sand-grains-cilia/"
+   ],
+   "fingerprint": "ac6acdc250abf727",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Gastrotrichs between sand grains: cilia, adhesive tubes and interstitial life"
+  },
   "gated-condominiums-watershed-sao-paulo-edge-geography-review": {
    "central_url": "https://d-fly.pages.dev/articles/gated-condominiums-watershed-sao-paulo-edge-geography-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -16197,6 +16496,19 @@
    "published_at": "2026-12-22T15:00:00Z",
    "status": "pass",
    "title": "Glyphosate binding to iron oxides in clay crop soils"
+  },
+  "gnathostomulid-jaw-worm-sulfidic-sand": {
+   "central_url": "https://d-fly.pages.dev/articles/gnathostomulid-jaw-worm-sulfidic-sand/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gnathostomulid-jaw-worm-sulfidic-sand.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/gnathostomulid-jaw-worm-sulfidic-sand/"
+   ],
+   "fingerprint": "3fd7a0f8d8722014",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Gnathostomulids: jaw worms grazing microbes in sulfidic sand"
   },
   "go-kart-safety-cards-and-the-english-talk-before-a-junior-race": {
    "central_url": "https://d-fly.pages.dev/articles/go-kart-safety-cards-and-the-english-talk-before-a-junior-race/",
@@ -16997,6 +17309,19 @@
    "published_at": "2026-12-21T12:56:47Z",
    "status": "pass",
    "title": "Get Ready With Me: Routine Narration, Confession and Sales in Portuguese Beauty Video"
+  },
+  "grylloblattid-ice-crawler-mountain-snowfields": {
+   "central_url": "https://d-fly.pages.dev/articles/grylloblattid-ice-crawler-mountain-snowfields/",
+   "checked_at": "2026-12-23T06:44:08Z",
+   "discipline": "Dragonfly Biology",
+   "errors": [
+    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/grylloblattid-ice-crawler-mountain-snowfields.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)",
+    "central page HTTP 404  at https://d-fly.pages.dev/articles/grylloblattid-ice-crawler-mountain-snowfields/"
+   ],
+   "fingerprint": "43d76919a58360e7",
+   "published_at": "2026-12-22T18:39:05Z",
+   "status": "fail",
+   "title": "Grylloblattids: ice crawlers hunting at the edge of mountain snowfields"
   },
   "guanacaste-dry-forest-restoration-fire": {
    "central_url": "https://d-fly.pages.dev/articles/guanacaste-dry-forest-restoration-fire/",

@@ -1,173 +1,198 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 03:40:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 03:44:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10113
+- catalogo_total: 10229
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 25
-- falharam: 0
-- restantes: 6140
+- passaram: 0
+- falharam: 25
+- restantes: 6231
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6140
+- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 6231
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores
-- titulo: Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores.html
-- erro: nenhum
-
-### PASS plumed-basilisk-water-running-crest-displays-stream-forests
-- titulo: Plumed basilisk water running, crest displays and stream forest escape
+### FAIL alderfly-sialis-larvae-mud-bottoms
+- titulo: Alderflies: Sialis larvae breathing through abdominal filaments in mud
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/plumed-basilisk-water-running-crest-displays-stream-forests.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/alderfly-sialis-larvae-mud-bottoms.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/alderfly-sialis-larvae-mud-bottoms.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/alderfly-sialis-larvae-mud-bottoms/
 
-### PASS strawberry-poison-dart-frog-colour-morphs-tadpole-transport-bromeliads
-- titulo: Strawberry poison dart frog colour morphs, tadpole transport and bromeliad nurseries
+### FAIL amblypygid-whip-spider-antenniform-legs
+- titulo: Amblypygids: whip spiders feeling the dark with antenniform legs
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/strawberry-poison-dart-frog-colour-morphs-tadpole-transport-bromeliads.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/amblypygid-whip-spider-antenniform-legs.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/amblypygid-whip-spider-antenniform-legs.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/amblypygid-whip-spider-antenniform-legs/
 
-### PASS sumatran-rhinoceros-hairy-hide-wallowing-rainforest-browsing
-- titulo: Sumatran rhinoceros hairy hide, wallowing and rainforest browsing
+### FAIL anthopleura-aggregating-anemone-clonal-wars
+- titulo: Anthopleura: aggregating anemones waging clonal border wars
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sumatran-rhinoceros-hairy-hide-wallowing-rainforest-browsing.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/anthopleura-aggregating-anemone-clonal-wars.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/anthopleura-aggregating-anemone-clonal-wars.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/anthopleura-aggregating-anemone-clonal-wars/
 
-### PASS tawny-frogmouth-bark-camouflage-night-perch-insect-hunting
-- titulo: Tawny frogmouth bark camouflage, night perching and insect hunting
+### FAIL branchiuran-argulus-fish-lice-suckers
+- titulo: Branchiurans: Argulus fish lice, suction cups and host switching
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tawny-frogmouth-bark-camouflage-night-perch-insect-hunting.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/branchiuran-argulus-fish-lice-suckers.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/branchiuran-argulus-fish-lice-suckers.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/branchiuran-argulus-fish-lice-suckers/
 
-### PASS epistemic-entitlement-wright-burge
-- titulo: Epistemic Entitlement without Evidence: Wright, Burge, and Warrant for Nothing
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/epistemic-entitlement-wright-burge.html
-- erro: nenhum
-
-### PASS nox2-nadph-oxidase-oxidative-burst-phagosomal-killing-granulomatous
-- titulo: NOX2 NADPH oxidase oxidative burst, phagosomal killing and chronic granulomatous disease susceptibility
+### FAIL cassiopea-upside-down-jellyfish-mangroves
+- titulo: Cassiopea: upside-down jellyfish farming algae in mangrove shallows
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/nox2-nadph-oxidase-oxidative-burst-phagosomal-killing-granulomatous.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/cassiopea-upside-down-jellyfish-mangroves.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cassiopea-upside-down-jellyfish-mangroves.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cassiopea-upside-down-jellyfish-mangroves/
 
-### PASS knowledge-first-factivity-williamson
-- titulo: Knowledge First: Factivity, Evidence, and the Reversal of Epistemological Explanation
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/knowledge-first-factivity-williamson.html
-- erro: nenhum
-
-### PASS suspension-of-judgment-inquiry-norms
-- titulo: Suspension of Judgment as an Achievement of Inquiry, Not a Failure to Decide
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/suspension-of-judgment-inquiry-norms.html
-- erro: nenhum
-
-### PASS enaction-embodied-mind-varela-thompson-rosch-cognition
-- titulo: Enaction and the Embodied Mind: Varela, Thompson and Rosch on Cognition
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/enaction-embodied-mind-varela-thompson-rosch-cognition.html
-- erro: nenhum
-
-### PASS dicksonia-soft-tree-fern-fibrous-trunk
-- titulo: Dicksonia soft tree ferns, fibrous trunks and regeneration after disturbance
+### FAIL cerianthid-tube-anemone-burrows
+- titulo: Cerianthids: tube anemones in felt-like burrows on soft seabeds
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/dicksonia-soft-tree-fern-fibrous-trunk.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/cerianthid-tube-anemone-burrows.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cerianthid-tube-anemone-burrows.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cerianthid-tube-anemone-burrows/
 
-### PASS red-billed-oxpecker-tick-gleaning-host-alarms-and-acaricide-effects
-- titulo: Red-billed oxpecker: tick gleaning, host alarms and acaricide effects
+### FAIL clam-shrimp-conchostracan-temporary-waters
+- titulo: Clam shrimps: bivalved conchostracans filtering temporary waters
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-billed-oxpecker-tick-gleaning-host-alarms-and-acaricide-effects.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/clam-shrimp-conchostracan-temporary-waters.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/clam-shrimp-conchostracan-temporary-waters.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/clam-shrimp-conchostracan-temporary-waters/
 
-### PASS golden-mantella-bright-warning-colours-madagascar-wetlands
-- titulo: Golden mantella warning colours, skin alkaloids and Madagascar wetland refuges
+### FAIL corallimorpharian-mushroom-anemone-reefs
+- titulo: Corallimorpharians: mushroom anemones between corals and anemones
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/golden-mantella-bright-warning-colours-madagascar-wetlands.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/corallimorpharian-mushroom-anemone-reefs.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/corallimorpharian-mushroom-anemone-reefs.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/corallimorpharian-mushroom-anemone-reefs/
 
-### PASS green-anole-dewlap-signals-colour-change-territorial-perches
-- titulo: Green anole dewlap signals, colour change and territorial perch life
+### FAIL cranchiid-glass-squid-transparency-buoyancy
+- titulo: Cranchiid glass squids: transparency, ammonium buoyancy and deep drift
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/green-anole-dewlap-signals-colour-change-territorial-perches.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/cranchiid-glass-squid-transparency-buoyancy.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cranchiid-glass-squid-transparency-buoyancy.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cranchiid-glass-squid-transparency-buoyancy/
 
-### PASS red-legged-seriema-crested-calls-snake-hunting-cerrado
-- titulo: Red-legged seriema crested calls, snake hunting and cerrado grasslands
+### FAIL cumacean-comma-shrimp-sediment-plankton
+- titulo: Cumaceans: comma shrimps emerging from sediment at night
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-legged-seriema-crested-calls-snake-hunting-cerrado.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/cumacean-comma-shrimp-sediment-plankton.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cumacean-comma-shrimp-sediment-plankton.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cumacean-comma-shrimp-sediment-plankton/
 
-### PASS southern-carmine-bee-eater-colony-banks-aerial-insects-rivers
-- titulo: Carmine bee-eater colony banks, aerial hunting and river sand cliffs
+### FAIL cycliophoran-symbion-lobster-mouthparts
+- titulo: Cycliophorans: Symbion on lobster mouthparts and a baroque life cycle
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/southern-carmine-bee-eater-colony-banks-aerial-insects-rivers.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/cycliophoran-symbion-lobster-mouthparts.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cycliophoran-symbion-lobster-mouthparts.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cycliophoran-symbion-lobster-mouthparts/
 
-### PASS c1q-apoptotic-cell-clearance-classical-complement-lupus
-- titulo: C1q recognition of apoptotic cells, classical complement clearance and lupus autoimmunity links
+### FAIL dipluran-two-pronged-bristletail-soil
+- titulo: Diplurans: two-pronged bristletails sensing soil with cerci
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/c1q-apoptotic-cell-clearance-classical-complement-lupus.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/dipluran-two-pronged-bristletail-soil.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/dipluran-two-pronged-bristletail-soil.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/dipluran-two-pronged-bristletail-soil/
 
-### PASS osmunda-royal-fern-fertile-fronds-wetlands
-- titulo: Osmunda royal fern fertile fronds and spore release in wetlands
+### FAIL echiuran-spoon-worm-proboscis-sediment
+- titulo: Echiurans: spoon worms sweeping sediment with a grooved proboscis
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/osmunda-royal-fern-fertile-fronds-wetlands.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/echiuran-spoon-worm-proboscis-sediment.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/echiuran-spoon-worm-proboscis-sediment.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/echiuran-spoon-worm-proboscis-sediment/
 
-### PASS fork-tailed-drongo-false-alarms-food-theft-and-mixed-flock-deception
-- titulo: Fork-tailed drongo: false alarms, food theft and mixed-flock deception
+### FAIL entoproct-kamptozoan-stalked-filter-feeders
+- titulo: Entoprocts: stalked kamptozoans filtering water with anus inside the crown
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/fork-tailed-drongo-false-alarms-food-theft-and-mixed-flock-deception.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/entoproct-kamptozoan-stalked-filter-feeders.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/entoproct-kamptozoan-stalked-filter-feeders.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/entoproct-kamptozoan-stalked-filter-feeders/
 
-### PASS arabian-oryx-white-coat-desert-water-economy-reintroduction
-- titulo: Arabian oryx white coats, desert water economy and reintroduction lessons
+### FAIL gastrotrich-interstitial-sand-grains-cilia
+- titulo: Gastrotrichs between sand grains: cilia, adhesive tubes and interstitial life
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/arabian-oryx-white-coat-desert-water-economy-reintroduction.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/gastrotrich-interstitial-sand-grains-cilia.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gastrotrich-interstitial-sand-grains-cilia.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/gastrotrich-interstitial-sand-grains-cilia/
 
-### PASS bald-uakari-red-face-flooded-forest-fruit-specialisation
-- titulo: Bald uakari red faces, flooded forests and hard-fruit specialisation
+### FAIL gnathostomulid-jaw-worm-sulfidic-sand
+- titulo: Gnathostomulids: jaw worms grazing microbes in sulfidic sand
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bald-uakari-red-face-flooded-forest-fruit-specialisation.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/gnathostomulid-jaw-worm-sulfidic-sand.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/gnathostomulid-jaw-worm-sulfidic-sand.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/gnathostomulid-jaw-worm-sulfidic-sand/
 
-### PASS common-coqui-night-calls-direct-development-puerto-rico-forests
-- titulo: Common coqui night calls, direct development and Puerto Rican forest nights
+### FAIL grylloblattid-ice-crawler-mountain-snowfields
+- titulo: Grylloblattids: ice crawlers hunting at the edge of mountain snowfields
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/common-coqui-night-calls-direct-development-puerto-rico-forests.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/grylloblattid-ice-crawler-mountain-snowfields.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/grylloblattid-ice-crawler-mountain-snowfields.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/grylloblattid-ice-crawler-mountain-snowfields/
 
-### PASS sunbittern-wing-eyespots-stream-foraging-neotropical-forests
-- titulo: Sunbittern wing eyespots, stream foraging and Neotropical forest floors
+### FAIL amborella-trichopoda-new-caledonia-flowering-plant-sister
+- titulo: Amborella trichopoda in New Caledonia and the sister lineage of flowering plants
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sunbittern-wing-eyespots-stream-foraging-neotropical-forests.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/amborella-trichopoda-new-caledonia-flowering-plant-sister.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/amborella-trichopoda-new-caledonia-flowering-plant-sister.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/amborella-trichopoda-new-caledonia-flowering-plant-sister/
 
-### PASS texas-horned-lizard-ant-diet-blood-defence-arid-grasslands
-- titulo: Texas horned lizard ant diet, blood defence and arid grassland decline
+### FAIL blastocladiella-emersonii-zoospores-pond-fungi-life-cycle
+- titulo: Blastocladiella emersonii swims as zoospores between pond substrates
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/texas-horned-lizard-ant-diet-blood-defence-arid-grasslands.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/blastocladiella-emersonii-zoospores-pond-fungi-life-cycle.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/blastocladiella-emersonii-zoospores-pond-fungi-life-cycle.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/blastocladiella-emersonii-zoospores-pond-fungi-life-cycle/
 
-### PASS wire-tailed-manakin-lek-dance-tail-filaments-forest-understory
-- titulo: Wire-tailed manakin lek dances, tail filaments and forest understory display
+### FAIL byblis-liniflora-rainbow-plant-sticky-tentacles-australia
+- titulo: Byblis liniflora rainbow plant traps insects on sticky tentacles in northern Australia
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/wire-tailed-manakin-lek-dance-tail-filaments-forest-understory.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/byblis-liniflora-rainbow-plant-sticky-tentacles-australia.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/byblis-liniflora-rainbow-plant-sticky-tentacles-australia.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/byblis-liniflora-rainbow-plant-sticky-tentacles-australia/
+
+### FAIL cephalotus-follicularis-albany-pitcher-plant-swamp-australia
+- titulo: Cephalotus follicularis Albany pitcher plant hunts ants in swampy Australian heath
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cephalotus-follicularis-albany-pitcher-plant-swamp-australia.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cephalotus-follicularis-albany-pitcher-plant-swamp-australia.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cephalotus-follicularis-albany-pitcher-plant-swamp-australia/
+
+### FAIL cetraria-islandica-iceland-moss-tundra-edible-lichen
+- titulo: Cetraria islandica Iceland moss sustains tundra food webs and northern traditions
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cetraria-islandica-iceland-moss-tundra-edible-lichen.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cetraria-islandica-iceland-moss-tundra-edible-lichen.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cetraria-islandica-iceland-moss-tundra-edible-lichen/
+
+### FAIL chaetoceros-debilis-diatom-chains-setae-cold-seas
+- titulo: Chaetoceros debilis diatom chains bristle with setae in cold seas
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/chaetoceros-debilis-diatom-chains-setae-cold-seas.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/chaetoceros-debilis-diatom-chains-setae-cold-seas.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/chaetoceros-debilis-diatom-chains-setae-cold-seas/
+
+### FAIL chrysothrix-candelaris-sulphur-dust-lichen-old-oaks
+- titulo: Chrysothrix candelaris sulphur dust lichen paints old oaks bright yellow
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/chrysothrix-candelaris-sulphur-dust-lichen-old-oaks.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/chrysothrix-candelaris-sulphur-dust-lichen-old-oaks.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/chrysothrix-candelaris-sulphur-dust-lichen-old-oaks/
+
+### FAIL cladophora-glomerata-blanket-weed-river-nutrient-indicator
+- titulo: Cladophora glomerata blanket weed signals nutrient enrichment in rivers and lakes
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cladophora-glomerata-blanket-weed-river-nutrient-indicator.html
+- erro: paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/cladophora-glomerata-blanket-weed-river-nutrient-indicator.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)
+- erro: central page HTTP 404  at https://d-fly.pages.dev/articles/cladophora-glomerata-blanket-weed-river-nutrient-indicator/
