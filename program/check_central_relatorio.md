@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 06:02:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 06:03:23 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 06:02:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6424
+- restantes: 6399
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6424
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6399
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS southern-tree-hyrax-canopy-climbing-night-screams-and-hollow-tree-dens
-- titulo: Southern tree hyrax: Canopy climbing, night screams and hollow-tree dens
+### PASS argentine-horned-frog-horned-eyelids-ambush-lunge-and-pampas-pools
+- titulo: Argentine horned frog: horned eyelids, ambush lunge and Pampas pools
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/southern-tree-hyrax-canopy-climbing-night-screams-and-hollow-tree-dens.html
+- url: https://d-fly.pages.dev/papers/argentine-horned-frog-horned-eyelids-ambush-lunge-and-pampas-pools.html
 - erro: nenhum
 
-### PASS deep-ice-neutrino-telescope-optical-module-timing-calibration-drift
-- titulo: Deep ice neutrino telescope optical module timing calibration drift
+### PASS fishing-cat-webbed-toes-surface-tapping-and-marsh-fish-hunting
+- titulo: Fishing cat: Webbed toes, surface tapping and marsh fish hunting
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/fishing-cat-webbed-toes-surface-tapping-and-marsh-fish-hunting.html
+- erro: nenhum
+
+### PASS adaptive-quadrature-error-control-integrand-spikes
+- titulo: Adaptive quadrature and error control where an integrand spikes
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/adaptive-quadrature-error-control-integrand-spikes.html
+- erro: nenhum
+
+### PASS reactor-antineutrino-spectral-distortion-and-sterile-oscillation-searches
+- titulo: Reactor antineutrino spectral distortion and sterile oscillation searches
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/deep-ice-neutrino-telescope-optical-module-timing-calibration-drift.html
+- url: https://d-fly.pages.dev/papers/reactor-antineutrino-spectral-distortion-and-sterile-oscillation-searches.html
 - erro: nenhum
 
-### PASS fmr1-cgg-repeat-silencing-fmrp-translation-fragile-x
-- titulo: FMR1 CGG repeat silencing, FMRP loss and translational control in fragile X syndrome
+### PASS nlrp3-inflammasome-asc-speck-caspase-activation
+- titulo: NLRP3 inflammasome assembly, ASC specks and caspase-1 activation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/fmr1-cgg-repeat-silencing-fmrp-translation-fragile-x.html
+- url: https://d-fly.pages.dev/papers/nlrp3-inflammasome-asc-speck-caspase-activation.html
 - erro: nenhum
 
-### PASS persister-cells-toxin-antitoxin-antibiotic-tolerance
-- titulo: Persister cells, toxin-antitoxin modules and antibiotic tolerance
+### PASS xanthoria-orange-lichen-nitrogen-bark
+- titulo: Xanthoria orange lichens, nitrogen enrichment and bark colonisation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/persister-cells-toxin-antitoxin-antibiotic-tolerance.html
+- url: https://d-fly.pages.dev/papers/xanthoria-orange-lichen-nitrogen-bark.html
 - erro: nenhum
 
-### PASS usnea-beard-lichen-air-quality-forests
-- titulo: Usnea beard lichens, hanging thalli and air quality in old forests
+### PASS panamanian-golden-frog-semaphore-waving-stream-toxins-and-chytrid-refuge
+- titulo: Panamanian golden frog: semaphore waving, stream toxins and chytrid refuge
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/usnea-beard-lichen-air-quality-forests.html
+- url: https://d-fly.pages.dev/papers/panamanian-golden-frog-semaphore-waving-stream-toxins-and-chytrid-refuge.html
 - erro: nenhum
 
-### PASS painted-frog-tongue-disc-mediterranean-ponds-and-year-round-calling
-- titulo: Painted frog: tongue disc, Mediterranean ponds and year-round calling
+### PASS baikal-seal-freshwater-seal-life-ice-breathing-holes-and-deep-lake-fish
+- titulo: Baikal seal: Freshwater seal life, ice breathing holes and deep-lake fish
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/painted-frog-tongue-disc-mediterranean-ponds-and-year-round-calling.html
+- url: https://d-fly.pages.dev/papers/baikal-seal-freshwater-seal-life-ice-breathing-holes-and-deep-lake-fish.html
 - erro: nenhum
 
-### PASS element-assembly-truss-displacement-crown-load
-- titulo: Element assembly and truss displacement under a crown load
+### PASS chebyshev-nodes-runge-oscillation-interval-endpoints
+- titulo: Chebyshev nodes and Runge oscillation near interval endpoints
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/element-assembly-truss-displacement-crown-load.html
+- url: https://d-fly.pages.dev/papers/chebyshev-nodes-runge-oscillation-interval-endpoints.html
 - erro: nenhum
 
-### PASS dmpk-ctg-repeat-expansion-mbnl-splicing-myotonic-dystrophy
-- titulo: DMPK CTG repeat expansion, MBNL sequestration and aberrant splicing in myotonic dystrophy
+### PASS timeless-tipin-claspin-fork-protection-replication-stress
+- titulo: TIMELESS TIPIN CLASPIN fork protection complex and replication stress responses at stalled forks
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/dmpk-ctg-repeat-expansion-mbnl-splicing-myotonic-dystrophy.html
+- url: https://d-fly.pages.dev/papers/timeless-tipin-claspin-fork-protection-replication-stress.html
 - erro: nenhum
 
-### PASS two-component-phop-magnesium-sensing-bacteria
-- titulo: Two-component signalling: PhoP-PhoQ magnesium sensing in bacteria
+### PASS tlr4-lipopolysaccharide-sensing-macrophage-activation
+- titulo: TLR4 sensing of lipopolysaccharide and macrophage activation programmes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/two-component-phop-magnesium-sensing-bacteria.html
+- url: https://d-fly.pages.dev/papers/tlr4-lipopolysaccharide-sensing-macrophage-activation.html
 - erro: nenhum
 
-### PASS srp-signal-peptide-translocation-endoplasmic-reticulum
-- titulo: Signal Recognition Particle and Co-translational Translocation into the Endoplasmic Reticulum
+### PASS macrocystis-giant-kelp-forests-upwelling
+- titulo: Macrocystis giant kelp forests, upwelling nutrients and canopy growth
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/srp-signal-peptide-translocation-endoplasmic-reticulum.html
+- url: https://d-fly.pages.dev/papers/macrocystis-giant-kelp-forests-upwelling.html
 - erro: nenhum
 
-### PASS cladonia-reindeer-lichen-tundra-grazing
-- titulo: Cladonia reindeer lichens, tundra mats and winter grazing ecology
+### PASS pebble-toad-ball-rolling-escape-tepui-summits-and-direct-development
+- titulo: Pebble toad: ball-rolling escape, tepui summits and direct development
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cladonia-reindeer-lichen-tundra-grazing.html
+- url: https://d-fly.pages.dev/papers/pebble-toad-ball-rolling-escape-tepui-summits-and-direct-development.html
 - erro: nenhum
 
-### PASS yellow-bellied-toad-warning-belly-display-wheel-rut-pools-and-pioneer-breeding
-- titulo: Yellow-bellied toad: warning belly display, wheel-rut pools and pioneer breeding
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/yellow-bellied-toad-warning-belly-display-wheel-rut-pools-and-pioneer-breeding.html
-- erro: nenhum
-
-### PASS maned-sloth-dark-mane-canopy-slowness-and-atlantic-forest-endemism
-- titulo: Maned sloth: Dark mane, canopy slowness and Atlantic Forest endemism
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/maned-sloth-dark-mane-canopy-slowness-and-atlantic-forest-endemism.html
-- erro: nenhum
-
-### PASS wavelet-scales-transient-spikes-signal-records
-- titulo: Wavelet scales and transient spikes hidden in long signal records
+### PASS conjugate-gradient-sparse-grid-laplacian-systems
+- titulo: Conjugate gradient iterations and sparse systems from a grid Laplacian
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/wavelet-scales-transient-spikes-signal-records.html
+- url: https://d-fly.pages.dev/papers/conjugate-gradient-sparse-grid-laplacian-systems.html
 - erro: nenhum
 
-### PASS gadolinium-loaded-water-cherenkov-neutron-capture-tagging-efficiency
-- titulo: Gadolinium loaded water Cherenkov neutron capture tagging efficiency
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/gadolinium-loaded-water-cherenkov-neutron-capture-tagging-efficiency.html
-- erro: nenhum
-
-### PASS bacterial-chemotaxis-methylation-adaptation-chey
-- titulo: Bacterial chemotaxis: receptor methylation, adaptation and CheY control
+### PASS lysozyme-peptidoglycan-hydrolysis-bacterial-defence
+- titulo: Lysozyme, peptidoglycan hydrolysis and antibacterial defence at body surfaces
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bacterial-chemotaxis-methylation-adaptation-chey.html
+- url: https://d-fly.pages.dev/papers/lysozyme-peptidoglycan-hydrolysis-bacterial-defence.html
 - erro: nenhum
 
-### PASS tet-dioxygenase-methylcytosine-hydroxymethylcytosine-demethylation
-- titulo: TET dioxygenase oxidation of methylcytosine, hydroxymethylcytosine turnover and active DNA demethylation
+### PASS polymerase-eta-translesion-synthesis-ultraviolet-dimer-bypass
+- titulo: Polymerase eta translesion synthesis, ultraviolet dimer bypass and error free lesion tolerance
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tet-dioxygenase-methylcytosine-hydroxymethylcytosine-demethylation.html
+- url: https://d-fly.pages.dev/papers/polymerase-eta-translesion-synthesis-ultraviolet-dimer-bypass.html
 - erro: nenhum
 
-### PASS broussard-technochauvinism-artificial-unintelligence-glitches
-- titulo: Broussard against Technochauvinism: Artificial Unintelligence and Its Glitches
+### PASS gillespie-custodians-internet-moderation-platforms-discourse
+- titulo: Gillespie on Custodians of the Internet: Moderation, Platforms and Public Discourse
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/broussard-technochauvinism-artificial-unintelligence-glitches.html
+- url: https://d-fly.pages.dev/papers/gillespie-custodians-internet-moderation-platforms-discourse.html
 - erro: nenhum
 
-### PASS lobaria-lungwort-old-forest-indicator
-- titulo: Lobaria lungwort lichens, cyanobacterial partners and old forest continuity
+### PASS sargassum-floating-seaweed-atlantic-rafts
+- titulo: Sargassum floating seaweed rafts, Atlantic currents and pelagic habitat
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lobaria-lungwort-old-forest-indicator.html
+- url: https://d-fly.pages.dev/papers/sargassum-floating-seaweed-atlantic-rafts.html
 - erro: nenhum
 
-### PASS silky-anteater-silky-fur-canopy-ants-and-prehensile-tail
-- titulo: Silky anteater: Silky fur, canopy ants and prehensile tail
+### PASS bowfin-air-gulping-rippling-dorsal-fin-and-nest-guarding
+- titulo: Bowfin: air gulping, rippling dorsal fin and nest guarding
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/silky-anteater-silky-fur-canopy-ants-and-prehensile-tail.html
+- url: https://d-fly.pages.dev/papers/bowfin-air-gulping-rippling-dorsal-fin-and-nest-guarding.html
 - erro: nenhum
 
-### PASS fourier-transform-frequency-leakage-window-choice
-- titulo: Fourier transforms and frequency leakage under window choice
+### PASS cancellation-binary-arithmetic-quadratic-root-digits
+- titulo: Cancellation in binary arithmetic and lost digits in a quadratic root
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/fourier-transform-frequency-leakage-window-choice.html
+- url: https://d-fly.pages.dev/papers/cancellation-binary-arithmetic-quadratic-root-digits.html
 - erro: nenhum
 
-### PASS bacterial-flagellar-motor-proton-torque-switching
-- titulo: The bacterial flagellar motor: proton torque and rotational switching
+### PASS dynein-arms-mucociliary-clearance-airway-defence
+- titulo: Dynein arms, ciliary beating and mucociliary clearance in airways
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bacterial-flagellar-motor-proton-torque-switching.html
+- url: https://d-fly.pages.dev/papers/dynein-arms-mucociliary-clearance-airway-defence.html
 - erro: nenhum
 
-### PASS dnmt1-uhrf1-maintenance-methylation-hemimethylated-cpg-inheritance
-- titulo: DNMT1 UHRF1 maintenance methylation, hemimethylated CpG recognition and epigenetic inheritance through division
+### PASS ku-heterodimer-dna-pkcs-ligase-iv-nonhomologous-end-joining
+- titulo: Ku heterodimer DNA-PKcs ligase IV and nonhomologous end joining of broken chromosome ends
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/dnmt1-uhrf1-maintenance-methylation-hemimethylated-cpg-inheritance.html
+- url: https://d-fly.pages.dev/papers/ku-heterodimer-dna-pkcs-ligase-iv-nonhomologous-end-joining.html
 - erro: nenhum
 
-### PASS costanza-chock-design-justice-affordances-dismantling-liberatory
-- titulo: Costanza-Chock on Design Justice: Affordances, Dismantling and Liberatory Design
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/costanza-chock-design-justice-affordances-dismantling-liberatory.html
-- erro: nenhum
-
-### PASS rhizocarpon-map-lichen-rock-dating
-- titulo: Rhizocarpon map lichens, rock colonisation and lichenometric dating
+### PASS porphyra-nori-seaweed-cultivation-intertidal
+- titulo: Porphyra nori seaweed, intertidal life cycle and aquaculture nets
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rhizocarpon-map-lichen-rock-dating.html
+- url: https://d-fly.pages.dev/papers/porphyra-nori-seaweed-cultivation-intertidal.html
+- erro: nenhum
+
+### PASS silver-arowana-surface-leaping-mouthbrooding-and-flooded-forest
+- titulo: Silver arowana: surface leaping, mouthbrooding and flooded forest
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/silver-arowana-surface-leaping-mouthbrooding-and-flooded-forest.html
+- erro: nenhum
+
+### PASS kalman-gain-state-estimation-noisy-position
+- titulo: Kalman gain and state estimation from noisy position readings
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/kalman-gain-state-estimation-noisy-position.html
 - erro: nenhum
