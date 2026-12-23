@@ -30,8 +30,11 @@ var a=document.createElement("a");a.href=r[1];a.textContent=r[1];p.appendChild(a
 var b=document.createElement("button");b.type="button";b.textContent="Open article";
 b.onclick=function(){location.href=r[1]};o.appendChild(b);
 if(r[0]==="Dragonfly"){var code=r[1].split("/r/")[1],bare=code.replace(/^Dragonfly-/i,"");
-fetch("/resolver-map.json",{cache:"force-cache"}).then(function(res){return res.ok?res.json():null}).then(function(map){
-var target=map&&(map[bare]||map[bare.slice(0,10)]);
+fetch("/resolve-map.json",{cache:"force-cache"}).then(function(res){return res.ok?res.json():null}).then(function(map){
+var hit=map&&(map[bare]||map[bare.slice(0,10)]),target=null;
+if(hit&&hit.url){var slug=String(hit.url).split("/articles/")[1];
+if(slug&&hit.discipline)target="https://andradepsa.github.io/dragonfly-"+hit.discipline.toLowerCase().replace(/\s+/g,"-")+"/articles/"+slug;
+else target=hit.url}
 if(target){a.href=target;a.textContent=target;b.onclick=function(){location.href=target};
 var t=document.createElement("p");t.textContent="Registered: "+target;o.appendChild(t);
 if(new URLSearchParams(location.search).get("code"))location.replace(target)}
