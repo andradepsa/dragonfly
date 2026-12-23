@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 03:50:35 -03",
+  "gerado_em": "2026-12-23 03:57:22 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10229,
+    "catalogo_total": 10278,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6231
+    "restantes": 6255
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6231",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6255",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "alderfly-sialis-larvae-mud-bottoms",
-      "title": "Alderflies: Sialis larvae breathing through abdominal filaments in mud",
+      "slug": "clathrus-archeri-octopus-stinkhorn-fly-dispersal",
+      "title": "Clathrus archeri octopus stinkhorn lures flies with carrion scented arms",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/alderfly-sialis-larvae-mud-bottoms.html",
+      "url": "https://d-fly.pages.dev/papers/clathrus-archeri-octopus-stinkhorn-fly-dispersal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "amblypygid-whip-spider-antenniform-legs",
-      "title": "Amblypygids: whip spiders feeling the dark with antenniform legs",
+      "slug": "codium-fragile-dead-mans-fingers-invasive-green-alga",
+      "title": "Codium fragile dead man fingers invades rocky shores as a siphonous green alga",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/amblypygid-whip-spider-antenniform-legs.html",
+      "url": "https://d-fly.pages.dev/papers/codium-fragile-dead-mans-fingers-invasive-green-alga.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "anthopleura-aggregating-anemone-clonal-wars",
-      "title": "Anthopleura: aggregating anemones waging clonal border wars",
+      "slug": "cyathus-striatus-birds-nest-fungus-splash-cup-spores",
+      "title": "Cyathus striatus bird nest fungus splashes spore packets from tiny cups",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/anthopleura-aggregating-anemone-clonal-wars.html",
+      "url": "https://d-fly.pages.dev/papers/cyathus-striatus-birds-nest-fungus-splash-cup-spores.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "branchiuran-argulus-fish-lice-suckers",
-      "title": "Branchiurans: Argulus fish lice, suction cups and host switching",
+      "slug": "cypripedium-calceolus-lady-slipper-orchid-deceptive-pollination",
+      "title": "Cypripedium calceolus lady slipper orchid deceives bees across Eurasian woodlands",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/branchiuran-argulus-fish-lice-suckers.html",
+      "url": "https://d-fly.pages.dev/papers/cypripedium-calceolus-lady-slipper-orchid-deceptive-pollination.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "cassiopea-upside-down-jellyfish-mangroves",
-      "title": "Cassiopea: upside-down jellyfish farming algae in mangrove shallows",
+      "slug": "cytinus-hypocistis-parasitic-flowers-cistus-roots-mediterranean",
+      "title": "Cytinus hypocistis erupts as parasitic flowers from Cistus roots in Mediterranean scrub",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cassiopea-upside-down-jellyfish-mangroves.html",
+      "url": "https://d-fly.pages.dev/papers/cytinus-hypocistis-parasitic-flowers-cistus-roots-mediterranean.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "cerianthid-tube-anemone-burrows",
-      "title": "Cerianthids: tube anemones in felt-like burrows on soft seabeds",
+      "slug": "darlingtonia-californica-cobra-lily-cold-stream-bogs",
+      "title": "Darlingtonia californica cobra lily cools its roots in cold stream bogs",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cerianthid-tube-anemone-burrows.html",
+      "url": "https://d-fly.pages.dev/papers/darlingtonia-californica-cobra-lily-cold-stream-bogs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "clam-shrimp-conchostracan-temporary-waters",
-      "title": "Clam shrimps: bivalved conchostracans filtering temporary waters",
+      "slug": "dibaeis-baeomyces-pink-earth-lichen-bare-soil",
+      "title": "Dibaeis baeomyces pink earth lichen fruits on bare acidic soil",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/clam-shrimp-conchostracan-temporary-waters.html",
+      "url": "https://d-fly.pages.dev/papers/dibaeis-baeomyces-pink-earth-lichen-bare-soil.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "corallimorpharian-mushroom-anemone-reefs",
-      "title": "Corallimorpharians: mushroom anemones between corals and anemones",
+      "slug": "dictyostelium-discoideum-social-amoeba-fruiting-cooperation",
+      "title": "Dictyostelium discoideum social amoeba sacrifices cells to build fruiting bodies",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/corallimorpharian-mushroom-anemone-reefs.html",
+      "url": "https://d-fly.pages.dev/papers/dictyostelium-discoideum-social-amoeba-fruiting-cooperation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "cranchiid-glass-squid-transparency-buoyancy",
-      "title": "Cranchiid glass squids: transparency, ammonium buoyancy and deep drift",
+      "slug": "dinophysis-acuminata-diarrhetic-shellfish-toxins-coasts",
+      "title": "Dinophysis acuminata poisons shellfish at low cell densities on temperate coasts",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cranchiid-glass-squid-transparency-buoyancy.html",
+      "url": "https://d-fly.pages.dev/papers/dinophysis-acuminata-diarrhetic-shellfish-toxins-coasts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "cumacean-comma-shrimp-sediment-plankton",
-      "title": "Cumaceans: comma shrimps emerging from sediment at night",
+      "slug": "enhalus-acoroides-tape-seagrass-mangrove-estuaries-asia",
+      "title": "Enhalus acoroides tape seagrass anchors mangrove estuaries across tropical Asia",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cumacean-comma-shrimp-sediment-plankton.html",
+      "url": "https://d-fly.pages.dev/papers/enhalus-acoroides-tape-seagrass-mangrove-estuaries-asia.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "cycliophoran-symbion-lobster-mouthparts",
-      "title": "Cycliophorans: Symbion on lobster mouthparts and a baroque life cycle",
+      "slug": "fomes-fomentarius-hoof-fungus-tinder-beech-trunks",
+      "title": "Fomes fomentarius hoof fungus builds perennial brackets on beech trunks",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cycliophoran-symbion-lobster-mouthparts.html",
+      "url": "https://d-fly.pages.dev/papers/fomes-fomentarius-hoof-fungus-tinder-beech-trunks.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "dipluran-two-pronged-bristletail-soil",
-      "title": "Diplurans: two-pronged bristletails sensing soil with cerci",
+      "slug": "gambierdiscus-toxicus-ciguatera-reef-fish-toxins",
+      "title": "Gambierdiscus toxicus seeds ciguatera toxins through tropical reef food webs",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dipluran-two-pronged-bristletail-soil.html",
+      "url": "https://d-fly.pages.dev/papers/gambierdiscus-toxicus-ciguatera-reef-fish-toxins.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "echiuran-spoon-worm-proboscis-sediment",
-      "title": "Echiurans: spoon worms sweeping sediment with a grooved proboscis",
+      "slug": "graphis-scripta-script-lichen-smooth-bark-woodlands",
+      "title": "Graphis scripta script lichen writes black lirellae across smooth bark",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/echiuran-spoon-worm-proboscis-sediment.html",
+      "url": "https://d-fly.pages.dev/papers/graphis-scripta-script-lichen-smooth-bark-woodlands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "entoproct-kamptozoan-stalked-filter-feeders",
-      "title": "Entoprocts: stalked kamptozoans filtering water with anus inside the crown",
+      "slug": "dna-data-storage-synthetic-oligonucleotides-archives",
+      "title": "DNA Data Storage: Encoding Digital Archives in Synthetic Oligonucleotide Pools",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/entoproct-kamptozoan-stalked-filter-feeders.html",
+      "url": "https://d-fly.pages.dev/papers/dna-data-storage-synthetic-oligonucleotides-archives.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "gastrotrich-interstitial-sand-grains-cilia",
-      "title": "Gastrotrichs between sand grains: cilia, adhesive tubes and interstitial life",
+      "slug": "alligator-gar-broad-snout-ambush-floodplain-spawning-and-century-scale-longevity",
+      "title": "Alligator gar: Broad snout ambush, floodplain spawning and century-scale longevity",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gastrotrich-interstitial-sand-grains-cilia.html",
+      "url": "https://d-fly.pages.dev/papers/alligator-gar-broad-snout-ambush-floodplain-spawning-and-century-scale-longevity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "gnathostomulid-jaw-worm-sulfidic-sand",
-      "title": "Gnathostomulids: jaw worms grazing microbes in sulfidic sand",
+      "slug": "agrobacterium-t-dna-plant-transformation-breeding",
+      "title": "Agrobacterium T-DNA Transfer and Plant Transformation in Modern Crop Breeding",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gnathostomulid-jaw-worm-sulfidic-sand.html",
+      "url": "https://d-fly.pages.dev/papers/agrobacterium-t-dna-plant-transformation-breeding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "grylloblattid-ice-crawler-mountain-snowfields",
-      "title": "Grylloblattids: ice crawlers hunting at the edge of mountain snowfields",
+      "slug": "blackfin-icefish-haemoglobin-free-blood-stone-nests-and-antarctic-shelf-life",
+      "title": "Blackfin icefish: Haemoglobin-free blood, stone nests and Antarctic shelf life",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/grylloblattid-ice-crawler-mountain-snowfields.html",
+      "url": "https://d-fly.pages.dev/papers/blackfin-icefish-haemoglobin-free-blood-stone-nests-and-antarctic-shelf-life.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "amborella-trichopoda-new-caledonia-flowering-plant-sister",
-      "title": "Amborella trichopoda in New Caledonia and the sister lineage of flowering plants",
+      "slug": "directed-evolution-enzymes-laboratory-selection",
+      "title": "Directed Evolution of Enzymes: Laboratory Selection for New Catalytic Functions",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/amborella-trichopoda-new-caledonia-flowering-plant-sister.html",
+      "url": "https://d-fly.pages.dev/papers/directed-evolution-enzymes-laboratory-selection.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "blastocladiella-emersonii-zoospores-pond-fungi-life-cycle",
-      "title": "Blastocladiella emersonii swims as zoospores between pond substrates",
+      "slug": "four-eyed-fish-split-eyes-surface-skimming-and-live-birth-in-mangroves",
+      "title": "Four-eyed fish: Split eyes, surface skimming and live birth in mangroves",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/blastocladiella-emersonii-zoospores-pond-fungi-life-cycle.html",
+      "url": "https://d-fly.pages.dev/papers/four-eyed-fish-split-eyes-surface-skimming-and-live-birth-in-mangroves.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "byblis-liniflora-rainbow-plant-sticky-tentacles-australia",
-      "title": "Byblis liniflora rainbow plant traps insects on sticky tentacles in northern Australia",
+      "slug": "cell-free-protein-synthesis-extracts-prototyping",
+      "title": "Cell-Free Protein Synthesis: Extract-Based Prototyping without Living Cells",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/byblis-liniflora-rainbow-plant-sticky-tentacles-australia.html",
+      "url": "https://d-fly.pages.dev/papers/cell-free-protein-synthesis-extracts-prototyping.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "cephalotus-follicularis-albany-pitcher-plant-swamp-australia",
-      "title": "Cephalotus follicularis Albany pitcher plant hunts ants in swampy Australian heath",
+      "slug": "elephantnose-fish-electric-pulses-chin-probing-and-muddy-river-cognition",
+      "title": "Elephantnose fish: Electric pulses, chin probing and muddy river cognition",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cephalotus-follicularis-albany-pitcher-plant-swamp-australia.html",
+      "url": "https://d-fly.pages.dev/papers/elephantnose-fish-electric-pulses-chin-probing-and-muddy-river-cognition.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "cetraria-islandica-iceland-moss-tundra-edible-lichen",
-      "title": "Cetraria islandica Iceland moss sustains tundra food webs and northern traditions",
+      "slug": "aphid-buchnera-endosymbiont-genome-reduction",
+      "title": "Aphid-Buchnera Endosymbiosis: Genome Reduction and Amino Acid Provisioning",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cetraria-islandica-iceland-moss-tundra-edible-lichen.html",
+      "url": "https://d-fly.pages.dev/papers/aphid-buchnera-endosymbiont-genome-reduction.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "chaetoceros-debilis-diatom-chains-setae-cold-seas",
-      "title": "Chaetoceros debilis diatom chains bristle with setae in cold seas",
+      "slug": "bacillus-subtilis-sporulation-sigma-factor-cascade",
+      "title": "Bacillus subtilis Sporulation: Sigma Factor Cascades and Asymmetric Cell Division",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/chaetoceros-debilis-diatom-chains-setae-cold-seas.html",
+      "url": "https://d-fly.pages.dev/papers/bacillus-subtilis-sporulation-sigma-factor-cascade.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "chrysothrix-candelaris-sulphur-dust-lichen-old-oaks",
-      "title": "Chrysothrix candelaris sulphur dust lichen paints old oaks bright yellow",
+      "slug": "cookiecutter-shark-flesh-plugs-suction-lips-and-nightly-vertical-migration",
+      "title": "Cookiecutter shark: Flesh plugs, suction lips and nightly vertical migration",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/chrysothrix-candelaris-sulphur-dust-lichen-old-oaks.html",
+      "url": "https://d-fly.pages.dev/papers/cookiecutter-shark-flesh-plugs-suction-lips-and-nightly-vertical-migration.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "cladophora-glomerata-blanket-weed-river-nutrient-indicator",
-      "title": "Cladophora glomerata blanket weed signals nutrient enrichment in rivers and lakes",
+      "slug": "bacterial-cellulose-komagataeibacter-materials-wound-care",
+      "title": "Bacterial Cellulose from Komagataeibacter: Pure Nanofibres for Materials and Wound Care",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cladophora-glomerata-blanket-weed-river-nutrient-indicator.html",
+      "url": "https://d-fly.pages.dev/papers/bacterial-cellulose-komagataeibacter-materials-wound-care.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
