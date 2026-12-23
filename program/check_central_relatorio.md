@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 22:27:56 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 22:38:04 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7576
+- catalogo_total: 7626
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 22:27:56 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4599
+- restantes: 4624
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4599
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4624
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS abalone-nacre-tablets-resisting-cracks-in-layered-shell-armour
-- titulo: Abalone nacre tablets resisting cracks in layered shell armour
+### PASS narwhal-tusk-canals-sensing-salinity-changes-in-arctic-ice-channels
+- titulo: Narwhal tusk canals sensing salinity changes in Arctic ice channels
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/abalone-nacre-tablets-resisting-cracks-in-layered-shell-armour.html
+- url: https://d-fly.pages.dev/papers/narwhal-tusk-canals-sensing-salinity-changes-in-arctic-ice-channels.html
 - erro: nenhum
 
-### PASS army-ant-living-bridges-spanning-gaps-over-forest-litter
-- titulo: Army ant living bridges spanning gaps over forest litter
+### PASS nautilus-chambers-draining-liquid-through-siphuncle-cords-at-depth
+- titulo: Nautilus chambers draining liquid through siphuncle cords at depth
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/army-ant-living-bridges-spanning-gaps-over-forest-litter.html
+- url: https://d-fly.pages.dev/papers/nautilus-chambers-draining-liquid-through-siphuncle-cords-at-depth.html
 - erro: nenhum
 
-### PASS ascaris-egg-shells-surviving-sewage-sludge-and-garden-soil
-- titulo: Ascaris egg shells surviving sewage sludge and garden soil
+### PASS orange-rust-pustules-erupting-beneath-shaded-plantation-leaves-in-rain
+- titulo: Orange rust pustules erupting beneath shaded plantation leaves in rain
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ascaris-egg-shells-surviving-sewage-sludge-and-garden-soil.html
+- url: https://d-fly.pages.dev/papers/orange-rust-pustules-erupting-beneath-shaded-plantation-leaves-in-rain.html
 - erro: nenhum
 
-### PASS ash-dieback-apothecia-fruiting-on-fallen-leaf-stalks-in-woods
-- titulo: Ash dieback apothecia fruiting on fallen leaf stalks in woods
+### PASS pill-woodlice-rolling-shut-and-breathing-through-pleopodal-lungs
+- titulo: Pill woodlice rolling shut and breathing through pleopodal lungs
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ash-dieback-apothecia-fruiting-on-fallen-leaf-stalks-in-woods.html
+- url: https://d-fly.pages.dev/papers/pill-woodlice-rolling-shut-and-breathing-through-pleopodal-lungs.html
 - erro: nenhum
 
-### PASS bed-bug-resilin-pads-cushioning-traumatic-mating-wounds-in-harbourages
-- titulo: Bed bug resilin pads cushioning traumatic mating wounds in harbourages
+### PASS pneumatophore-lenticels-breathing-for-mangrove-roots-at-low-tide
+- titulo: Pneumatophore lenticels breathing for mangrove roots at low tide
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bed-bug-resilin-pads-cushioning-traumatic-mating-wounds-in-harbourages.html
+- url: https://d-fly.pages.dev/papers/pneumatophore-lenticels-breathing-for-mangrove-roots-at-low-tide.html
 - erro: nenhum
 
-### PASS brittle-star-arms-detaching-under-crab-grasp-on-rocky-ledges
-- titulo: Brittle star arms detaching under crab grasp on rocky ledges
+### PASS potato-late-blight-sporangia-spreading-through-wet-canopy-nights
+- titulo: Potato late blight sporangia spreading through wet canopy nights
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/brittle-star-arms-detaching-under-crab-grasp-on-rocky-ledges.html
+- url: https://d-fly.pages.dev/papers/potato-late-blight-sporangia-spreading-through-wet-canopy-nights.html
 - erro: nenhum
 
-### PASS candida-hyphae-invading-oral-mucosa-beneath-loose-dentures
-- titulo: Candida hyphae invading oral mucosa beneath loose dentures
+### PASS praying-mantis-raptorial-arms-timing-strikes-with-binocular-vision
+- titulo: Praying mantis raptorial arms timing strikes with binocular vision
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/candida-hyphae-invading-oral-mucosa-beneath-loose-dentures.html
+- url: https://d-fly.pages.dev/papers/praying-mantis-raptorial-arms-timing-strikes-with-binocular-vision.html
 - erro: nenhum
 
-### PASS chestnut-blight-cankers-girdling-coppice-trunks-year-after-year
-- titulo: Chestnut blight cankers girdling coppice trunks year after year
+### PASS rice-blast-appressoria-building-melanin-pressure-against-leaf-cuticles
+- titulo: Rice blast appressoria building melanin pressure against leaf cuticles
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chestnut-blight-cankers-girdling-coppice-trunks-year-after-year.html
+- url: https://d-fly.pages.dev/papers/rice-blast-appressoria-building-melanin-pressure-against-leaf-cuticles.html
 - erro: nenhum
 
-### PASS cholera-toxin-driving-chloride-secretion-across-small-intestinal-epithelium
-- titulo: Cholera toxin driving chloride secretion across small intestinal epithelium
+### PASS schistosome-cercariae-penetrating-swimmer-skin-in-warm-lake-shallows
+- titulo: Schistosome cercariae penetrating swimmer skin in warm lake shallows
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cholera-toxin-driving-chloride-secretion-across-small-intestinal-epithelium.html
+- url: https://d-fly.pages.dev/papers/schistosome-cercariae-penetrating-swimmer-skin-in-warm-lake-shallows.html
 - erro: nenhum
 
-### PASS coccolith-calcite-plates-altering-alkalinity-in-ocean-bloom-patches
-- titulo: Coccolith calcite plates altering alkalinity in ocean bloom patches
+### PASS sea-anemone-nematocysts-discharging-into-crab-legs-at-rock-pools
+- titulo: Sea anemone nematocysts discharging into crab legs at rock pools
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/coccolith-calcite-plates-altering-alkalinity-in-ocean-bloom-patches.html
+- url: https://d-fly.pages.dev/papers/sea-anemone-nematocysts-discharging-into-crab-legs-at-rock-pools.html
 - erro: nenhum
 
-### PASS corpse-blooms-swelling-on-tetrastigma-vines-in-shaded-rainforest
-- titulo: Corpse blooms swelling on Tetrastigma vines in shaded rainforest
+### PASS sea-star-tube-feet-prising-mussel-shells-on-wave-beaten-shores
+- titulo: Sea star tube feet prising mussel shells on wave beaten shores
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/corpse-blooms-swelling-on-tetrastigma-vines-in-shaded-rainforest.html
+- url: https://d-fly.pages.dev/papers/sea-star-tube-feet-prising-mussel-shells-on-wave-beaten-shores.html
 - erro: nenhum
 
-### PASS dengue-virus-crossing-mosquito-midguts-toward-salivary-glands-after-meals
-- titulo: Dengue virus crossing mosquito midguts toward salivary glands after meals
+### PASS sponge-choanocyte-chambers-pumping-water-through-canal-networks
+- titulo: Sponge choanocyte chambers pumping water through canal networks
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/dengue-virus-crossing-mosquito-midguts-toward-salivary-glands-after-meals.html
+- url: https://d-fly.pages.dev/papers/sponge-choanocyte-chambers-pumping-water-through-canal-networks.html
 - erro: nenhum
 
-### PASS diatom-silica-shells-sinking-from-spring-bloom-surface-waters
-- titulo: Diatom silica shells sinking from spring bloom surface waters
+### PASS springtail-furcula-leaps-escaping-mite-predators-inside-soil-pores
+- titulo: Springtail furcula leaps escaping mite predators inside soil pores
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/diatom-silica-shells-sinking-from-spring-bloom-surface-waters.html
+- url: https://d-fly.pages.dev/papers/springtail-furcula-leaps-escaping-mite-predators-inside-soil-pores.html
 - erro: nenhum
 
-### PASS dutch-elm-beetles-tunnelling-galleries-beneath-bark-of-avenue-elms
-- titulo: Dutch elm beetles tunnelling galleries beneath bark of avenue elms
+### PASS titan-arum-heat-pulses-releasing-carrion-scent-after-dusk
+- titulo: Titan arum heat pulses releasing carrion scent after dusk
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/dutch-elm-beetles-tunnelling-galleries-beneath-bark-of-avenue-elms.html
+- url: https://d-fly.pages.dev/papers/titan-arum-heat-pulses-releasing-carrion-scent-after-dusk.html
 - erro: nenhum
 
-### PASS ephyrae-budding-from-polyps-on-harbour-piles-in-spring
-- titulo: Ephyrae budding from polyps on harbour piles in spring
+### PASS toxoplasma-cysts-persisting-in-mouse-brains-under-cat-predation
+- titulo: Toxoplasma cysts persisting in mouse brains under cat predation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ephyrae-budding-from-polyps-on-harbour-piles-in-spring.html
+- url: https://d-fly.pages.dev/papers/toxoplasma-cysts-persisting-in-mouse-brains-under-cat-predation.html
 - erro: nenhum
 
-### PASS foraminifer-shells-recording-deep-ocean-warmth-in-layered-sediments
-- titulo: Foraminifer shells recording deep ocean warmth in layered sediments
+### PASS trapdoor-spider-burrow-lids-sensing-vibrations-from-passing-beetles
+- titulo: Trapdoor spider burrow lids sensing vibrations from passing beetles
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/foraminifer-shells-recording-deep-ocean-warmth-in-layered-sediments.html
+- url: https://d-fly.pages.dev/papers/trapdoor-spider-burrow-lids-sensing-vibrations-from-passing-beetles.html
 - erro: nenhum
 
-### PASS giardia-ventral-discs-gripping-intestinal-villi-in-contaminated-streams
-- titulo: Giardia ventral discs gripping intestinal villi in contaminated streams
+### PASS trypanosoma-surface-coats-switching-antigens-ahead-of-antibody-attack
+- titulo: Trypanosoma surface coats switching antigens ahead of antibody attack
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/giardia-ventral-discs-gripping-intestinal-villi-in-contaminated-streams.html
+- url: https://d-fly.pages.dev/papers/trypanosoma-surface-coats-switching-antigens-ahead-of-antibody-attack.html
 - erro: nenhum
 
-### PASS helicobacter-urease-raising-ammonia-clouds-inside-gastric-mucus-layers
-- titulo: Helicobacter urease raising ammonia clouds inside gastric mucus layers
+### PASS tsetse-mothers-nourishing-one-larva-with-uterine-milk-glands
+- titulo: Tsetse mothers nourishing one larva with uterine milk glands
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/helicobacter-urease-raising-ammonia-clouds-inside-gastric-mucus-layers.html
+- url: https://d-fly.pages.dev/papers/tsetse-mothers-nourishing-one-larva-with-uterine-milk-glands.html
 - erro: nenhum
 
-### PASS herpes-simplex-genomes-hiding-quietly-in-trigeminal-ganglion-neurons
-- titulo: Herpes simplex genomes hiding quietly in trigeminal ganglion neurons
+### PASS tuberculosis-granulomas-walling-bacilli-inside-caseous-lung-apex-lesions
+- titulo: Tuberculosis granulomas walling bacilli inside caseous lung apex lesions
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/herpes-simplex-genomes-hiding-quietly-in-trigeminal-ganglion-neurons.html
+- url: https://d-fly.pages.dev/papers/tuberculosis-granulomas-walling-bacilli-inside-caseous-lung-apex-lesions.html
 - erro: nenhum
 
-### PASS horseshoe-crab-amoebocytes-clotting-around-bacterial-toxins-in-blood
-- titulo: Horseshoe crab amoebocytes clotting around bacterial toxins in blood
+### PASS velvet-worm-slime-jets-trapping-crickets-among-damp-leaf-litter
+- titulo: Velvet worm slime jets trapping crickets among damp leaf litter
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/horseshoe-crab-amoebocytes-clotting-around-bacterial-toxins-in-blood.html
+- url: https://d-fly.pages.dev/papers/velvet-worm-slime-jets-trapping-crickets-among-damp-leaf-litter.html
 - erro: nenhum
 
-### PASS hydra-buds-renewing-stem-cells-along-pond-polyp-columns
-- titulo: Hydra buds renewing stem cells along pond polyp columns
+### PASS water-jets-from-toxotes-mouths-knocking-beetles-from-mangrove-leaves
+- titulo: Water jets from Toxotes mouths knocking beetles from mangrove leaves
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hydra-buds-renewing-stem-cells-along-pond-polyp-columns.html
+- url: https://d-fly.pages.dev/papers/water-jets-from-toxotes-mouths-knocking-beetles-from-mangrove-leaves.html
 - erro: nenhum
 
-### PASS jumping-spider-retinas-scanning-prey-depth-before-pouncing-attacks
-- titulo: Jumping spider retinas scanning prey depth before pouncing attacks
+### PASS weaver-ants-stitching-leaves-with-silk-from-held-larvae
+- titulo: Weaver ants stitching leaves with silk from held larvae
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/jumping-spider-retinas-scanning-prey-depth-before-pouncing-attacks.html
+- url: https://d-fly.pages.dev/papers/weaver-ants-stitching-leaves-with-silk-from-held-larvae.html
 - erro: nenhum
 
-### PASS legionella-bacteria-multiplying-inside-amoebae-within-cooling-tower-water
-- titulo: Legionella bacteria multiplying inside amoebae within cooling tower water
+### PASS wheat-stem-rust-pustules-releasing-windborne-spores-over-ripening-crops
+- titulo: Wheat stem rust pustules releasing windborne spores over ripening crops
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/legionella-bacteria-multiplying-inside-amoebae-within-cooling-tower-water.html
+- url: https://d-fly.pages.dev/papers/wheat-stem-rust-pustules-releasing-windborne-spores-over-ripening-crops.html
 - erro: nenhum
 
-### PASS listeria-actin-rockets-pushing-bacteria-between-neighbouring-intestinal-cells
-- titulo: Listeria actin rockets pushing bacteria between neighbouring intestinal cells
+### PASS yucca-moths-pollinating-blooms-while-laying-eggs-in-ovaries
+- titulo: Yucca moths pollinating blooms while laying eggs in ovaries
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/listeria-actin-rockets-pushing-bacteria-between-neighbouring-intestinal-cells.html
+- url: https://d-fly.pages.dev/papers/yucca-moths-pollinating-blooms-while-laying-eggs-in-ovaries.html
 - erro: nenhum
 
-### PASS mosquito-saliva-anticoagulants-easing-blood-meals-from-host-skin
-- titulo: Mosquito saliva anticoagulants easing blood meals from host skin
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mosquito-saliva-anticoagulants-easing-blood-meals-from-host-skin.html
+### PASS civil-service-neutrality-spoils-appointments-administration
+- titulo: Civil service neutrality against the spoils system: expertise, loyalty and administration
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/civil-service-neutrality-spoils-appointments-administration.html
 - erro: nenhum
