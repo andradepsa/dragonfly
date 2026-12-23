@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 05:04:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 05:24:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 05:04:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6420
+- restantes: 6395
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6420
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6395
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS mott-insulator-doublon-hole-dynamics-after-interaction-quenches-in-optical-lattices
-- titulo: Mott insulator doublon hole dynamics after interaction quenches in optical lattices
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/mott-insulator-doublon-hole-dynamics-after-interaction-quenches-in-optical-lattices.html
-- erro: nenhum
-
-### PASS unitary-fermi-gas-tan-contact-extraction-from-momentum-distribution-tails
-- titulo: Unitary Fermi gas Tan contact extraction from momentum distribution tails
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/unitary-fermi-gas-tan-contact-extraction-from-momentum-distribution-tails.html
-- erro: nenhum
-
-### PASS bubble-collapse-sonoluminescence-flash-timing-under-strong-acoustic-driving
-- titulo: Bubble collapse sonoluminescence flash timing under strong acoustic driving
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/bubble-collapse-sonoluminescence-flash-timing-under-strong-acoustic-driving.html
-- erro: nenhum
-
-### PASS acoustic-metamaterial-membrane-resonators-with-negative-effective-mass-density
-- titulo: Acoustic metamaterial membrane resonators with negative effective mass density
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/acoustic-metamaterial-membrane-resonators-with-negative-effective-mass-density.html
-- erro: nenhum
-
-### PASS martensitic-transformation-hysteresis-in-nickel-titanium-shape-memory-wires
-- titulo: Martensitic transformation hysteresis in nickel titanium shape memory wires
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/martensitic-transformation-hysteresis-in-nickel-titanium-shape-memory-wires.html
-- erro: nenhum
-
-### PASS hydrogen-embrittlement-crack-growth-in-high-strength-pipeline-steels
-- titulo: Hydrogen embrittlement crack growth in high strength pipeline steels
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/hydrogen-embrittlement-crack-growth-in-high-strength-pipeline-steels.html
-- erro: nenhum
-
-### PASS thermoelectric-skutterudite-phonon-scattering-and-filler-rattling-mode-lifetimes
-- titulo: Thermoelectric skutterudite phonon scattering and filler rattling mode lifetimes
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/thermoelectric-skutterudite-phonon-scattering-and-filler-rattling-mode-lifetimes.html
-- erro: nenhum
-
-### PASS lithium-dendrite-penetration-along-ceramic-solid-electrolyte-grain-boundaries
-- titulo: Lithium dendrite penetration along ceramic solid electrolyte grain boundaries
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/lithium-dendrite-penetration-along-ceramic-solid-electrolyte-grain-boundaries.html
-- erro: nenhum
-
-### PASS droplet-impact-splashing-thresholds-on-rough-hydrophobic-solid-surfaces
-- titulo: Droplet impact splashing thresholds on rough hydrophobic solid surfaces
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/droplet-impact-splashing-thresholds-on-rough-hydrophobic-solid-surfaces.html
-- erro: nenhum
-
-### PASS granular-chute-flow-segregation-by-kinetic-sieving-of-mixed-particle-sizes
-- titulo: Granular chute flow segregation by kinetic sieving of mixed particle sizes
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/granular-chute-flow-segregation-by-kinetic-sieving-of-mixed-particle-sizes.html
-- erro: nenhum
-
-### PASS dusty-plasma-crystal-melting-and-shear-viscosity-near-yukawa-coupling-limits
-- titulo: Dusty plasma crystal melting and shear viscosity near Yukawa coupling limits
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/dusty-plasma-crystal-melting-and-shear-viscosity-near-yukawa-coupling-limits.html
-- erro: nenhum
-
-### PASS plasma-wakefield-electron-bunch-emittance-preservation-through-density-ramps
-- titulo: Plasma wakefield electron bunch emittance preservation through density ramps
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/plasma-wakefield-electron-bunch-emittance-preservation-through-density-ramps.html
-- erro: nenhum
-
-### PASS laser-fusion-capsule-hotspot-mix-from-rayleigh-taylor-spike-growth
-- titulo: Laser fusion capsule hotspot mix from Rayleigh Taylor spike growth
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/laser-fusion-capsule-hotspot-mix-from-rayleigh-taylor-spike-growth.html
-- erro: nenhum
-
-### PASS stellarator-island-divertor-detachment-and-radiation-front-movement
-- titulo: Stellarator island divertor detachment and radiation front movement
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/stellarator-island-divertor-detachment-and-radiation-front-movement.html
-- erro: nenhum
-
-### PASS secondary-microseism-generation-by-opposing-ocean-wave-trains
-- titulo: Secondary microseism generation by opposing ocean wave trains
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/secondary-microseism-generation-by-opposing-ocean-wave-trains.html
-- erro: nenhum
-
-### PASS ocean-internal-wave-displacement-measured-through-acoustic-travel-time-tomography
-- titulo: Ocean internal wave displacement measured through acoustic travel time tomography
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/ocean-internal-wave-displacement-measured-through-acoustic-travel-time-tomography.html
-- erro: nenhum
-
-### PASS volcanic-infrasound-resonance-and-conduit-geometry-inference-at-open-vents
-- titulo: Volcanic infrasound resonance and conduit geometry inference at open vents
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/volcanic-infrasound-resonance-and-conduit-geometry-inference-at-open-vents.html
-- erro: nenhum
-
-### PASS mesospheric-gravity-wave-breaking-traced-by-airglow-layer-perturbations
-- titulo: Mesospheric gravity wave breaking traced by airglow layer perturbations
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/mesospheric-gravity-wave-breaking-traced-by-airglow-layer-perturbations.html
-- erro: nenhum
-
-### PASS sprite-discharge-nitrogen-band-emission-profiles-above-mesoscale-thunderstorms
-- titulo: Sprite discharge nitrogen band emission profiles above mesoscale thunderstorms
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/sprite-discharge-nitrogen-band-emission-profiles-above-mesoscale-thunderstorms.html
-- erro: nenhum
-
-### PASS lightning-leader-stepping-and-brief-x-ray-bursts-near-tower-tips
-- titulo: Lightning leader stepping and brief X ray bursts near tower tips
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/lightning-leader-stepping-and-brief-x-ray-bursts-near-tower-tips.html
-- erro: nenhum
-
-### PASS equatorial-plasma-bubble-scintillation-and-satellite-navigation-signal-fading
-- titulo: Equatorial plasma bubble scintillation and satellite navigation signal fading
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/equatorial-plasma-bubble-scintillation-and-satellite-navigation-signal-fading.html
-- erro: nenhum
-
-### PASS auroral-kilometric-radiation-source-cavities-and-electron-cyclotron-maser-growth
-- titulo: Auroral kilometric radiation source cavities and electron cyclotron maser growth
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/auroral-kilometric-radiation-source-cavities-and-electron-cyclotron-maser-growth.html
-- erro: nenhum
-
-### PASS maleo-geothermal-egg-burial-communal-grounds-and-sulawesi-forest
-- titulo: Maleo: Geothermal egg burial, communal grounds and Sulawesi forest
+### PASS directed-evolution-yeast-display-enzyme-engineering
+- titulo: Directed evolution and yeast display in enzyme engineering
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/maleo-geothermal-egg-burial-communal-grounds-and-sulawesi-forest.html
+- url: https://d-fly.pages.dev/papers/directed-evolution-yeast-display-enzyme-engineering.html
 - erro: nenhum
 
-### PASS diplomatic-immunity-crimes-impunity
-- titulo: Diplomatic Immunity: Functional Necessity Against Impunity
+### PASS enteroendocrine-l-cell-glp1-secretion-nutrient-sensing-insulin
+- titulo: Enteroendocrine L-cell GLP-1 secretion, nutrient sensing and postprandial insulin amplification
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/enteroendocrine-l-cell-glp1-secretion-nutrient-sensing-insulin.html
+- erro: nenhum
+
+### PASS m6a-rna-methylation-mettl3-epitranscriptomics
+- titulo: N6-Methyladenosine RNA Methylation: METTL3 Writers, Readers and Transcript Fate
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/m6a-rna-methylation-mettl3-epitranscriptomics.html
+- erro: nenhum
+
+### PASS steyerl-poor-image-circulation-resolution-visual-value
+- titulo: Steyerl in Defence of the Poor Image: Circulation, Resolution and Visual Value
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/diplomatic-immunity-crimes-impunity.html
+- url: https://d-fly.pages.dev/papers/steyerl-poor-image-circulation-resolution-visual-value.html
 - erro: nenhum
 
-### PASS magnetar-giant-flare-quasiperiodic-oscillations-and-crustal-shear-modes
-- titulo: Magnetar giant flare quasiperiodic oscillations and crustal shear modes
+### PASS amanita-muscaria-fly-agaric-mycorrhiza-toxins
+- titulo: Amanita muscaria fly agaric, mycorrhizal roots and mushroom toxins
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/amanita-muscaria-fly-agaric-mycorrhiza-toxins.html
+- erro: nenhum
+
+### PASS yellow-bellied-sea-snake-ocean-drifting-paddle-tail-and-surface-slick-hunting
+- titulo: Yellow-bellied sea snake: ocean drifting, paddle tail and surface-slick hunting
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/yellow-bellied-sea-snake-ocean-drifting-paddle-tail-and-surface-slick-hunting.html
+- erro: nenhum
+
+### PASS cps1-urea-cycle-hepatic-ammonia-detoxification-hyperammonemia
+- titulo: CPS1 urea cycle entry, hepatic ammonia detoxification and hyperammonemia in inherited enzyme defects
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cps1-urea-cycle-hepatic-ammonia-detoxification-hyperammonemia.html
+- erro: nenhum
+
+### PASS serine-integrase-genome-landing-pad-recombination
+- titulo: Serine integrases and genome landing pads for large DNA insertion
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/serine-integrase-genome-landing-pad-recombination.html
+- erro: nenhum
+
+### PASS piezo1-mechanosensitive-channel-force-sensing
+- titulo: Piezo1 Mechanosensitive Channels: Converting Membrane Tension into Calcium Signals
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/piezo1-mechanosensitive-channel-force-sensing.html
+- erro: nenhum
+
+### PASS tuber-truffle-underground-fruiting-dog-scent
+- titulo: Tuber truffles, underground fruiting bodies and scent-guided dispersal
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/tuber-truffle-underground-fruiting-dog-scent.html
+- erro: nenhum
+
+### PASS brahminy-blind-snake-parthenogenesis-soil-burrowing-and-plant-trade-spread
+- titulo: Brahminy blind snake: parthenogenesis, soil burrowing and plant-trade spread
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/brahminy-blind-snake-parthenogenesis-soil-burrowing-and-plant-trade-spread.html
+- erro: nenhum
+
+### PASS elegant-crested-tinamou-upcurved-crest-covey-running-and-male-ground-incubation
+- titulo: Elegant crested tinamou: Upcurved crest, covey running and male ground incubation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/elegant-crested-tinamou-upcurved-crest-covey-running-and-male-ground-incubation.html
+- erro: nenhum
+
+### PASS philanthropy-tax-deduction-democratic-control
+- titulo: Charitable Tax Deductions: Subsidised Generosity or Private Government
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/philanthropy-tax-deduction-democratic-control.html
+- erro: nenhum
+
+### PASS kilonova-light-curve-heating-from-radioactive-r-process-decay-chains
+- titulo: Kilonova light curve heating from radioactive r process decay chains
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/magnetar-giant-flare-quasiperiodic-oscillations-and-crustal-shear-modes.html
+- url: https://d-fly.pages.dev/papers/kilonova-light-curve-heating-from-radioactive-r-process-decay-chains.html
+- erro: nenhum
+
+### PASS lactase-persistence-convergent-regulatory-evolution
+- titulo: Lactase persistence and convergent regulatory evolution in human populations
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/lactase-persistence-convergent-regulatory-evolution.html
+- erro: nenhum
+
+### PASS morchella-morel-spring-fruiting-disturbance
+- titulo: Morchella morels, spring fruiting and disturbance-linked mushroom flushes
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/morchella-morel-spring-fruiting-disturbance.html
+- erro: nenhum
+
+### PASS iberian-worm-lizard-head-ramming-burrows-soil-prey-and-mediterranean-scrub
+- titulo: Iberian worm lizard: head-ramming burrows, soil prey and Mediterranean scrub
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/iberian-worm-lizard-head-ramming-burrows-soil-prey-and-mediterranean-scrub.html
+- erro: nenhum
+
+### PASS australian-brush-turkey-compost-mounds-bare-red-head-and-rainforest-litter-raking
+- titulo: Australian brush-turkey: Compost mounds, bare red head and rainforest litter raking
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/australian-brush-turkey-compost-mounds-bare-red-head-and-rainforest-litter-raking.html
+- erro: nenhum
+
+### PASS duality-gaps-quality-bounds-convex-optimisation
+- titulo: Duality gaps as quality bounds in convex optimisation
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/duality-gaps-quality-bounds-convex-optimisation.html
+- erro: nenhum
+
+### PASS gene-duplication-neofunctionalisation-ohno-model
+- titulo: Gene duplication, neofunctionalisation and the Ohno model of innovation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/gene-duplication-neofunctionalisation-ohno-model.html
+- erro: nenhum
+
+### PASS ncc-thiazide-cotransporter-distal-tubule-gitelman-syndrome
+- titulo: NCC thiazide sensitive cotransporter, distal convoluted tubule salt reabsorption and Gitelman syndrome
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ncc-thiazide-cotransporter-distal-tubule-gitelman-syndrome.html
+- erro: nenhum
+
+### PASS lc3-lipidation-atg-conjugation-autophagosome-formation
+- titulo: LC3 Lipidation and ATG Conjugation Systems in Autophagosome Membrane Formation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/lc3-lipidation-atg-conjugation-autophagosome-formation.html
+- erro: nenhum
+
+### PASS magpie-goose-partly-webbed-toes-tree-roosting-and-floodplain-flocks
+- titulo: Magpie goose: Partly webbed toes, tree roosting and floodplain flocks
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/magpie-goose-partly-webbed-toes-tree-roosting-and-floodplain-flocks.html
+- erro: nenhum
+
+### PASS black-hole-photon-ring-diameter-as-a-mass-and-distance-calibrator
+- titulo: Black hole photon ring diameter as a mass and distance calibrator
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/black-hole-photon-ring-diameter-as-a-mass-and-distance-calibrator.html
+- erro: nenhum
+
+### PASS nhe3-proximal-tubule-sodium-hydrogen-bicarbonate-reclamation
+- titulo: NHE3 proximal tubule sodium hydrogen exchange, bicarbonate reclamation and volume homeostasis in kidneys
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/nhe3-proximal-tubule-sodium-hydrogen-bicarbonate-reclamation.html
 - erro: nenhum

@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 05:04:40 -03",
+  "gerado_em": "2026-12-23 05:24:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
@@ -14,349 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6420
+    "restantes": 6395
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6420",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6395",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "mott-insulator-doublon-hole-dynamics-after-interaction-quenches-in-optical-lattices",
-      "title": "Mott insulator doublon hole dynamics after interaction quenches in optical lattices",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/mott-insulator-doublon-hole-dynamics-after-interaction-quenches-in-optical-lattices.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "unitary-fermi-gas-tan-contact-extraction-from-momentum-distribution-tails",
-      "title": "Unitary Fermi gas Tan contact extraction from momentum distribution tails",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/unitary-fermi-gas-tan-contact-extraction-from-momentum-distribution-tails.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bubble-collapse-sonoluminescence-flash-timing-under-strong-acoustic-driving",
-      "title": "Bubble collapse sonoluminescence flash timing under strong acoustic driving",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/bubble-collapse-sonoluminescence-flash-timing-under-strong-acoustic-driving.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acoustic-metamaterial-membrane-resonators-with-negative-effective-mass-density",
-      "title": "Acoustic metamaterial membrane resonators with negative effective mass density",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/acoustic-metamaterial-membrane-resonators-with-negative-effective-mass-density.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "martensitic-transformation-hysteresis-in-nickel-titanium-shape-memory-wires",
-      "title": "Martensitic transformation hysteresis in nickel titanium shape memory wires",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/martensitic-transformation-hysteresis-in-nickel-titanium-shape-memory-wires.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hydrogen-embrittlement-crack-growth-in-high-strength-pipeline-steels",
-      "title": "Hydrogen embrittlement crack growth in high strength pipeline steels",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/hydrogen-embrittlement-crack-growth-in-high-strength-pipeline-steels.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermoelectric-skutterudite-phonon-scattering-and-filler-rattling-mode-lifetimes",
-      "title": "Thermoelectric skutterudite phonon scattering and filler rattling mode lifetimes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/thermoelectric-skutterudite-phonon-scattering-and-filler-rattling-mode-lifetimes.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lithium-dendrite-penetration-along-ceramic-solid-electrolyte-grain-boundaries",
-      "title": "Lithium dendrite penetration along ceramic solid electrolyte grain boundaries",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/lithium-dendrite-penetration-along-ceramic-solid-electrolyte-grain-boundaries.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "droplet-impact-splashing-thresholds-on-rough-hydrophobic-solid-surfaces",
-      "title": "Droplet impact splashing thresholds on rough hydrophobic solid surfaces",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/droplet-impact-splashing-thresholds-on-rough-hydrophobic-solid-surfaces.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "granular-chute-flow-segregation-by-kinetic-sieving-of-mixed-particle-sizes",
-      "title": "Granular chute flow segregation by kinetic sieving of mixed particle sizes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/granular-chute-flow-segregation-by-kinetic-sieving-of-mixed-particle-sizes.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dusty-plasma-crystal-melting-and-shear-viscosity-near-yukawa-coupling-limits",
-      "title": "Dusty plasma crystal melting and shear viscosity near Yukawa coupling limits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/dusty-plasma-crystal-melting-and-shear-viscosity-near-yukawa-coupling-limits.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "plasma-wakefield-electron-bunch-emittance-preservation-through-density-ramps",
-      "title": "Plasma wakefield electron bunch emittance preservation through density ramps",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/plasma-wakefield-electron-bunch-emittance-preservation-through-density-ramps.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "laser-fusion-capsule-hotspot-mix-from-rayleigh-taylor-spike-growth",
-      "title": "Laser fusion capsule hotspot mix from Rayleigh Taylor spike growth",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/laser-fusion-capsule-hotspot-mix-from-rayleigh-taylor-spike-growth.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stellarator-island-divertor-detachment-and-radiation-front-movement",
-      "title": "Stellarator island divertor detachment and radiation front movement",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/stellarator-island-divertor-detachment-and-radiation-front-movement.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "secondary-microseism-generation-by-opposing-ocean-wave-trains",
-      "title": "Secondary microseism generation by opposing ocean wave trains",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/secondary-microseism-generation-by-opposing-ocean-wave-trains.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ocean-internal-wave-displacement-measured-through-acoustic-travel-time-tomography",
-      "title": "Ocean internal wave displacement measured through acoustic travel time tomography",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/ocean-internal-wave-displacement-measured-through-acoustic-travel-time-tomography.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volcanic-infrasound-resonance-and-conduit-geometry-inference-at-open-vents",
-      "title": "Volcanic infrasound resonance and conduit geometry inference at open vents",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/volcanic-infrasound-resonance-and-conduit-geometry-inference-at-open-vents.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mesospheric-gravity-wave-breaking-traced-by-airglow-layer-perturbations",
-      "title": "Mesospheric gravity wave breaking traced by airglow layer perturbations",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/mesospheric-gravity-wave-breaking-traced-by-airglow-layer-perturbations.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sprite-discharge-nitrogen-band-emission-profiles-above-mesoscale-thunderstorms",
-      "title": "Sprite discharge nitrogen band emission profiles above mesoscale thunderstorms",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/sprite-discharge-nitrogen-band-emission-profiles-above-mesoscale-thunderstorms.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lightning-leader-stepping-and-brief-x-ray-bursts-near-tower-tips",
-      "title": "Lightning leader stepping and brief X ray bursts near tower tips",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/lightning-leader-stepping-and-brief-x-ray-bursts-near-tower-tips.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "equatorial-plasma-bubble-scintillation-and-satellite-navigation-signal-fading",
-      "title": "Equatorial plasma bubble scintillation and satellite navigation signal fading",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/equatorial-plasma-bubble-scintillation-and-satellite-navigation-signal-fading.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "auroral-kilometric-radiation-source-cavities-and-electron-cyclotron-maser-growth",
-      "title": "Auroral kilometric radiation source cavities and electron cyclotron maser growth",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/auroral-kilometric-radiation-source-cavities-and-electron-cyclotron-maser-growth.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maleo-geothermal-egg-burial-communal-grounds-and-sulawesi-forest",
-      "title": "Maleo: Geothermal egg burial, communal grounds and Sulawesi forest",
+      "slug": "directed-evolution-yeast-display-enzyme-engineering",
+      "title": "Directed evolution and yeast display in enzyme engineering",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/maleo-geothermal-egg-burial-communal-grounds-and-sulawesi-forest.html",
+      "url": "https://d-fly.pages.dev/papers/directed-evolution-yeast-display-enzyme-engineering.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +38,40 @@
       "erros": []
     },
     {
-      "slug": "diplomatic-immunity-crimes-impunity",
-      "title": "Diplomatic Immunity: Functional Necessity Against Impunity",
+      "slug": "enteroendocrine-l-cell-glp1-secretion-nutrient-sensing-insulin",
+      "title": "Enteroendocrine L-cell GLP-1 secretion, nutrient sensing and postprandial insulin amplification",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/enteroendocrine-l-cell-glp1-secretion-nutrient-sensing-insulin.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "m6a-rna-methylation-mettl3-epitranscriptomics",
+      "title": "N6-Methyladenosine RNA Methylation: METTL3 Writers, Readers and Transcript Fate",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/m6a-rna-methylation-mettl3-epitranscriptomics.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "steyerl-poor-image-circulation-resolution-visual-value",
+      "title": "Steyerl in Defence of the Poor Image: Circulation, Resolution and Visual Value",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/diplomatic-immunity-crimes-impunity.html",
+      "url": "https://d-fly.pages.dev/papers/steyerl-poor-image-circulation-resolution-visual-value.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +83,310 @@
       "erros": []
     },
     {
-      "slug": "magnetar-giant-flare-quasiperiodic-oscillations-and-crustal-shear-modes",
-      "title": "Magnetar giant flare quasiperiodic oscillations and crustal shear modes",
+      "slug": "amanita-muscaria-fly-agaric-mycorrhiza-toxins",
+      "title": "Amanita muscaria fly agaric, mycorrhizal roots and mushroom toxins",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/amanita-muscaria-fly-agaric-mycorrhiza-toxins.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "yellow-bellied-sea-snake-ocean-drifting-paddle-tail-and-surface-slick-hunting",
+      "title": "Yellow-bellied sea snake: ocean drifting, paddle tail and surface-slick hunting",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/yellow-bellied-sea-snake-ocean-drifting-paddle-tail-and-surface-slick-hunting.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cps1-urea-cycle-hepatic-ammonia-detoxification-hyperammonemia",
+      "title": "CPS1 urea cycle entry, hepatic ammonia detoxification and hyperammonemia in inherited enzyme defects",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/cps1-urea-cycle-hepatic-ammonia-detoxification-hyperammonemia.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "serine-integrase-genome-landing-pad-recombination",
+      "title": "Serine integrases and genome landing pads for large DNA insertion",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/serine-integrase-genome-landing-pad-recombination.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "piezo1-mechanosensitive-channel-force-sensing",
+      "title": "Piezo1 Mechanosensitive Channels: Converting Membrane Tension into Calcium Signals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/piezo1-mechanosensitive-channel-force-sensing.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tuber-truffle-underground-fruiting-dog-scent",
+      "title": "Tuber truffles, underground fruiting bodies and scent-guided dispersal",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/tuber-truffle-underground-fruiting-dog-scent.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brahminy-blind-snake-parthenogenesis-soil-burrowing-and-plant-trade-spread",
+      "title": "Brahminy blind snake: parthenogenesis, soil burrowing and plant-trade spread",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/brahminy-blind-snake-parthenogenesis-soil-burrowing-and-plant-trade-spread.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "elegant-crested-tinamou-upcurved-crest-covey-running-and-male-ground-incubation",
+      "title": "Elegant crested tinamou: Upcurved crest, covey running and male ground incubation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/elegant-crested-tinamou-upcurved-crest-covey-running-and-male-ground-incubation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philanthropy-tax-deduction-democratic-control",
+      "title": "Charitable Tax Deductions: Subsidised Generosity or Private Government",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/philanthropy-tax-deduction-democratic-control.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kilonova-light-curve-heating-from-radioactive-r-process-decay-chains",
+      "title": "Kilonova light curve heating from radioactive r process decay chains",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/magnetar-giant-flare-quasiperiodic-oscillations-and-crustal-shear-modes.html",
+      "url": "https://d-fly.pages.dev/papers/kilonova-light-curve-heating-from-radioactive-r-process-decay-chains.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lactase-persistence-convergent-regulatory-evolution",
+      "title": "Lactase persistence and convergent regulatory evolution in human populations",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/lactase-persistence-convergent-regulatory-evolution.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "morchella-morel-spring-fruiting-disturbance",
+      "title": "Morchella morels, spring fruiting and disturbance-linked mushroom flushes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/morchella-morel-spring-fruiting-disturbance.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "iberian-worm-lizard-head-ramming-burrows-soil-prey-and-mediterranean-scrub",
+      "title": "Iberian worm lizard: head-ramming burrows, soil prey and Mediterranean scrub",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/iberian-worm-lizard-head-ramming-burrows-soil-prey-and-mediterranean-scrub.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "australian-brush-turkey-compost-mounds-bare-red-head-and-rainforest-litter-raking",
+      "title": "Australian brush-turkey: Compost mounds, bare red head and rainforest litter raking",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/australian-brush-turkey-compost-mounds-bare-red-head-and-rainforest-litter-raking.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "duality-gaps-quality-bounds-convex-optimisation",
+      "title": "Duality gaps as quality bounds in convex optimisation",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/duality-gaps-quality-bounds-convex-optimisation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gene-duplication-neofunctionalisation-ohno-model",
+      "title": "Gene duplication, neofunctionalisation and the Ohno model of innovation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/gene-duplication-neofunctionalisation-ohno-model.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ncc-thiazide-cotransporter-distal-tubule-gitelman-syndrome",
+      "title": "NCC thiazide sensitive cotransporter, distal convoluted tubule salt reabsorption and Gitelman syndrome",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/ncc-thiazide-cotransporter-distal-tubule-gitelman-syndrome.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lc3-lipidation-atg-conjugation-autophagosome-formation",
+      "title": "LC3 Lipidation and ATG Conjugation Systems in Autophagosome Membrane Formation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/lc3-lipidation-atg-conjugation-autophagosome-formation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "magpie-goose-partly-webbed-toes-tree-roosting-and-floodplain-flocks",
+      "title": "Magpie goose: Partly webbed toes, tree roosting and floodplain flocks",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/magpie-goose-partly-webbed-toes-tree-roosting-and-floodplain-flocks.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "black-hole-photon-ring-diameter-as-a-mass-and-distance-calibrator",
+      "title": "Black hole photon ring diameter as a mass and distance calibrator",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/black-hole-photon-ring-diameter-as-a-mass-and-distance-calibrator.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nhe3-proximal-tubule-sodium-hydrogen-bicarbonate-reclamation",
+      "title": "NHE3 proximal tubule sodium hydrogen exchange, bicarbonate reclamation and volume homeostasis in kidneys",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/nhe3-proximal-tubule-sodium-hydrogen-bicarbonate-reclamation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
