@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:21:57 -03",
+  "gerado_em": "2026-12-23 00:23:43 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 8266,
+    "catalogo_total": 8292,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,214 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4893
+    "restantes": 4894
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4893",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4894",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "coffee-brewing-hot-water-caffeine-chlorogenic-acids-extraction-yield",
-      "title": "Hot water, ground coffee and time: caffeine, chlorogenic acids and extraction yield in the cup",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/coffee-brewing-hot-water-caffeine-chlorogenic-acids-extraction-yield.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "slingshot-band-stretch-hysteresis-and-pouch-release-speed",
-      "title": "Slingshot band stretch hysteresis and pouch release speed",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/slingshot-band-stretch-hysteresis-and-pouch-release-speed.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "snow-cannon-droplet-nucleation-and-wet-bulb-temperature-limit",
-      "title": "Snow cannon droplet nucleation and wet bulb temperature limit",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/snow-cannon-droplet-nucleation-and-wet-bulb-temperature-limit.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "soccer-knuckleball-seam-wake-wobble-on-a-swerving-shot",
-      "title": "Soccer knuckleball seam wake wobble on a swerving shot",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/soccer-knuckleball-seam-wake-wobble-on-a-swerving-shot.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solar-still-basin-evaporation-and-cover-slope-condensate-drainage",
-      "title": "Solar still basin evaporation and cover slope condensate drainage",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/solar-still-basin-evaporation-and-cover-slope-condensate-drainage.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "squash-ball-warm-up-bounce-and-rubber-temperature-on-court",
-      "title": "Squash ball warm up bounce and rubber temperature on court",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/squash-ball-warm-up-bounce-and-rubber-temperature-on-court.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "surfboard-keel-cant-and-toe-angle-grip-on-a-wave-face",
-      "title": "Surfboard keel cant and toe angle grip on a wave face",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/surfboard-keel-cant-and-toe-angle-grip-on-a-wave-face.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tennis-topspin-bounce-kick-and-magnus-force-at-the-baseline",
-      "title": "Tennis topspin bounce kick and Magnus force at the baseline",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/tennis-topspin-bounce-kick-and-magnus-force-at-the-baseline.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "theremin-hand-capacitance-and-pitch-antenna-tuning-on-stage",
-      "title": "Theremin hand capacitance and pitch antenna tuning on stage",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/theremin-hand-capacitance-and-pitch-antenna-tuning-on-stage.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volleyball-jump-serve-seam-orientation-and-late-drift",
-      "title": "Volleyball jump serve seam orientation and late drift",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/volleyball-jump-serve-seam-orientation-and-late-drift.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "water-rocket-nozzle-thrust-and-air-water-charge-ratio",
-      "title": "Water rocket nozzle thrust and air water charge ratio",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/water-rocket-nozzle-thrust-and-air-water-charge-ratio.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wing-foil-hydrofoil-stall-and-ventilation-near-the-surface",
-      "title": "Wing foil hydrofoil stall and ventilation near the surface",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/wing-foil-hydrofoil-stall-and-ventilation-near-the-surface.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yagi-antenna-element-spacing-and-forward-gain-on-a-rooftop",
-      "title": "Yagi antenna element spacing and forward gain on a rooftop",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/yagi-antenna-element-spacing-and-forward-gain-on-a-rooftop.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "andean-cotton-nets-for-sea-catch-and-shell-bead-workshop-debris",
-      "title": "Andean cotton nets for sea catch and shell bead workshop debris",
+      "slug": "indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests",
+      "title": "Indian Ocean dhow sail repairs and clove cargo manifests",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/andean-cotton-nets-for-sea-catch-and-shell-bead-workshop-debris.html",
+      "url": "https://d-fly.pages.dev/papers/indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "aztec-feather-mosaic-shields-and-quetzal-plume-tribute-bundles",
-      "title": "Aztec feather mosaic shields and quetzal plume tribute bundles",
+      "slug": "janissary-soup-kitchens-and-daily-bread-ration-tokens",
+      "title": "Janissary soup kitchens and daily bread ration tokens",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/aztec-feather-mosaic-shields-and-quetzal-plume-tribute-bundles.html",
+      "url": "https://d-fly.pages.dev/papers/janissary-soup-kitchens-and-daily-bread-ration-tokens.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "byzantine-grain-convoys-and-constantinople-bread-ration-lists",
-      "title": "Byzantine grain convoys and Constantinople bread ration lists",
+      "slug": "joseon-metal-printing-type-and-royal-annals-scribes",
+      "title": "Joseon metal printing type and royal annals scribes",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/byzantine-grain-convoys-and-constantinople-bread-ration-lists.html",
+      "url": "https://d-fly.pages.dev/papers/joseon-metal-printing-type-and-royal-annals-scribes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "cairo-geniza-merchant-letters-and-dowry-inventory-lists",
-      "title": "Cairo Geniza merchant letters and dowry inventory lists",
+      "slug": "mali-gold-dust-weights-and-timbuktu-manuscript-copyists",
+      "title": "Mali gold dust weights and Timbuktu manuscript copyists",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/cairo-geniza-merchant-letters-and-dowry-inventory-lists.html",
+      "url": "https://d-fly.pages.dev/papers/mali-gold-dust-weights-and-timbuktu-manuscript-copyists.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "chan-chan-adobe-citadel-wells-and-coastal-fog-gardens",
-      "title": "Chan Chan adobe citadel wells and coastal fog gardens",
+      "slug": "maya-cacao-bean-currency-and-market-tribute-tallies",
+      "title": "Maya cacao bean currency and market tribute tallies",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/chan-chan-adobe-citadel-wells-and-coastal-fog-gardens.html",
+      "url": "https://d-fly.pages.dev/papers/maya-cacao-bean-currency-and-market-tribute-tallies.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "dunhuang-cave-mural-donors-and-silk-banner-gifts",
-      "title": "Dunhuang cave mural donors and silk banner gifts",
+      "slug": "mughal-miniature-painters-and-imperial-atelier-pigment-stores",
+      "title": "Mughal miniature painters and imperial atelier pigment stores",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/dunhuang-cave-mural-donors-and-silk-banner-gifts.html",
+      "url": "https://d-fly.pages.dev/papers/mughal-miniature-painters-and-imperial-atelier-pigment-stores.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "dutch-spice-auctions-and-nutmeg-warehouse-guard-rosters",
-      "title": "Dutch spice auctions and nutmeg warehouse guard rosters",
+      "slug": "ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers",
+      "title": "Ottoman storytellers in kahvehane rooms and guild tax registers",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/dutch-spice-auctions-and-nutmeg-warehouse-guard-rosters.html",
+      "url": "https://d-fly.pages.dev/papers/ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "edo-sankin-kotai-processions-and-post-station-horse-relays",
-      "title": "Edo sankin kotai processions and post station horse relays",
+      "slug": "persian-royal-road-relay-stations-and-courier-horse-fodder",
+      "title": "Persian royal road relay stations and courier horse fodder",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/edo-sankin-kotai-processions-and-post-station-horse-relays.html",
+      "url": "https://d-fly.pages.dev/papers/persian-royal-road-relay-stations-and-courier-horse-fodder.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "hanseatic-herring-barrels-stacked-in-bergen-wharf-warehouses",
-      "title": "Hanseatic herring barrels stacked in Bergen wharf warehouses",
+      "slug": "phoenician-purple-dye-vats-and-murex-shell-middens",
+      "title": "Phoenician purple dye vats and murex shell middens",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/hanseatic-herring-barrels-stacked-in-bergen-wharf-warehouses.html",
+      "url": "https://d-fly.pages.dev/papers/phoenician-purple-dye-vats-and-murex-shell-middens.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "heian-court-poetry-contests-and-incense-guessing-games",
-      "title": "Heian court poetry contests and incense guessing games",
+      "slug": "roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps",
+      "title": "Roman aqueduct channel inspectors and lead pipe workshop stamps",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/heian-court-poetry-contests-and-incense-guessing-games.html",
+      "url": "https://d-fly.pages.dev/papers/roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "icelandic-saga-manuscripts-and-vellum-calfskin-preparation",
-      "title": "Icelandic saga manuscripts and vellum calfskin preparation",
+      "slug": "tang-canal-grain-barges-and-lock-gate-timber-repairs",
+      "title": "Tang canal grain barges and lock gate timber repairs",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/icelandic-saga-manuscripts-and-vellum-calfskin-preparation.html",
+      "url": "https://d-fly.pages.dev/papers/tang-canal-grain-barges-and-lock-gate-timber-repairs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +188,205 @@
       "erros": []
     },
     {
-      "slug": "inca-quipu-knot-cords-and-storehouse-potato-counts",
-      "title": "Inca quipu knot cords and storehouse potato counts",
+      "slug": "viking-thing-assemblies-and-the-law-speaker-recited-code",
+      "title": "Viking thing assemblies and the law speaker recited code",
       "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/inca-quipu-knot-cords-and-storehouse-potato-counts.html",
+      "url": "https://d-fly.pages.dev/papers/viking-thing-assemblies-and-the-law-speaker-recited-code.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "welsh-castle-garrisons-and-longbow-levy-muster-rolls",
+      "title": "Welsh castle garrisons and longbow levy muster rolls",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/welsh-castle-garrisons-and-longbow-levy-muster-rolls.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zulu-cattle-kraals-and-regimental-shield-makers-workshops",
+      "title": "Zulu cattle kraals and regimental shield makers workshops",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/zulu-cattle-kraals-and-regimental-shield-makers-workshops.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies",
+      "title": "Atacama lithium evaporation ponds beside high lagoon bird colonies",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "australian-artesian-bore-drains-and-cattle-watering-points",
+      "title": "Australian artesian bore drains and cattle watering points",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/australian-artesian-bore-drains-and-cattle-watering-points.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls",
+      "title": "Banaue rice terrace irrigation turns and stone retaining walls",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bangladesh-char-island-ferry-landings-and-erosion-marker-stakes",
+      "title": "Bangladesh char island ferry landings and erosion marker stakes",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/bangladesh-char-island-ferry-landings-and-erosion-marker-stakes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "canadian-prairie-pothole-wetlands-and-duck-nesting-cover",
+      "title": "Canadian prairie pothole wetlands and duck nesting cover",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/canadian-prairie-pothole-wetlands-and-duck-nesting-cover.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies",
+      "title": "Cappadocia cave dwellings cut into volcanic rock erosion gullies",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows",
+      "title": "Danube Delta reed cutting channels and sturgeon spawning shallows",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dutch-polder-pumping-stations-and-peat-subsidence-gauges",
+      "title": "Dutch polder pumping stations and peat subsidence gauges",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/dutch-polder-pumping-stations-and-peat-subsidence-gauges.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ethiopian-rock-hewn-church-drainage-and-barley-terraces",
+      "title": "Ethiopian rock hewn church drainage and barley terraces",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/ethiopian-rock-hewn-church-drainage-and-barley-terraces.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons",
+      "title": "Faroe grass roofs drainage channels and sheep grazing commons",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines",
+      "title": "Iceland geothermal greenhouse tomato rows and hot water pipelines",
+      "discipline": "Dragonfly Geography",
+      "url": "https://d-fly.pages.dev/papers/iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

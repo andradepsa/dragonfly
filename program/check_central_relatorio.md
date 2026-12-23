@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:21:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:23:43 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 8266
+- catalogo_total: 8292
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:21:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4893
+- restantes: 4894
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4893
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4894
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS coffee-brewing-hot-water-caffeine-chlorogenic-acids-extraction-yield
-- titulo: Hot water, ground coffee and time: caffeine, chlorogenic acids and extraction yield in the cup
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/coffee-brewing-hot-water-caffeine-chlorogenic-acids-extraction-yield.html
-- erro: nenhum
-
-### PASS slingshot-band-stretch-hysteresis-and-pouch-release-speed
-- titulo: Slingshot band stretch hysteresis and pouch release speed
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/slingshot-band-stretch-hysteresis-and-pouch-release-speed.html
-- erro: nenhum
-
-### PASS snow-cannon-droplet-nucleation-and-wet-bulb-temperature-limit
-- titulo: Snow cannon droplet nucleation and wet bulb temperature limit
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/snow-cannon-droplet-nucleation-and-wet-bulb-temperature-limit.html
-- erro: nenhum
-
-### PASS soccer-knuckleball-seam-wake-wobble-on-a-swerving-shot
-- titulo: Soccer knuckleball seam wake wobble on a swerving shot
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/soccer-knuckleball-seam-wake-wobble-on-a-swerving-shot.html
-- erro: nenhum
-
-### PASS solar-still-basin-evaporation-and-cover-slope-condensate-drainage
-- titulo: Solar still basin evaporation and cover slope condensate drainage
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/solar-still-basin-evaporation-and-cover-slope-condensate-drainage.html
-- erro: nenhum
-
-### PASS squash-ball-warm-up-bounce-and-rubber-temperature-on-court
-- titulo: Squash ball warm up bounce and rubber temperature on court
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/squash-ball-warm-up-bounce-and-rubber-temperature-on-court.html
-- erro: nenhum
-
-### PASS surfboard-keel-cant-and-toe-angle-grip-on-a-wave-face
-- titulo: Surfboard keel cant and toe angle grip on a wave face
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/surfboard-keel-cant-and-toe-angle-grip-on-a-wave-face.html
-- erro: nenhum
-
-### PASS tennis-topspin-bounce-kick-and-magnus-force-at-the-baseline
-- titulo: Tennis topspin bounce kick and Magnus force at the baseline
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/tennis-topspin-bounce-kick-and-magnus-force-at-the-baseline.html
-- erro: nenhum
-
-### PASS theremin-hand-capacitance-and-pitch-antenna-tuning-on-stage
-- titulo: Theremin hand capacitance and pitch antenna tuning on stage
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/theremin-hand-capacitance-and-pitch-antenna-tuning-on-stage.html
-- erro: nenhum
-
-### PASS volleyball-jump-serve-seam-orientation-and-late-drift
-- titulo: Volleyball jump serve seam orientation and late drift
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/volleyball-jump-serve-seam-orientation-and-late-drift.html
-- erro: nenhum
-
-### PASS water-rocket-nozzle-thrust-and-air-water-charge-ratio
-- titulo: Water rocket nozzle thrust and air water charge ratio
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/water-rocket-nozzle-thrust-and-air-water-charge-ratio.html
-- erro: nenhum
-
-### PASS wing-foil-hydrofoil-stall-and-ventilation-near-the-surface
-- titulo: Wing foil hydrofoil stall and ventilation near the surface
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/wing-foil-hydrofoil-stall-and-ventilation-near-the-surface.html
-- erro: nenhum
-
-### PASS yagi-antenna-element-spacing-and-forward-gain-on-a-rooftop
-- titulo: Yagi antenna element spacing and forward gain on a rooftop
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/yagi-antenna-element-spacing-and-forward-gain-on-a-rooftop.html
-- erro: nenhum
-
-### PASS andean-cotton-nets-for-sea-catch-and-shell-bead-workshop-debris
-- titulo: Andean cotton nets for sea catch and shell bead workshop debris
+### PASS indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests
+- titulo: Indian Ocean dhow sail repairs and clove cargo manifests
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/andean-cotton-nets-for-sea-catch-and-shell-bead-workshop-debris.html
+- url: https://d-fly.pages.dev/papers/indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests.html
 - erro: nenhum
 
-### PASS aztec-feather-mosaic-shields-and-quetzal-plume-tribute-bundles
-- titulo: Aztec feather mosaic shields and quetzal plume tribute bundles
+### PASS janissary-soup-kitchens-and-daily-bread-ration-tokens
+- titulo: Janissary soup kitchens and daily bread ration tokens
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/aztec-feather-mosaic-shields-and-quetzal-plume-tribute-bundles.html
+- url: https://d-fly.pages.dev/papers/janissary-soup-kitchens-and-daily-bread-ration-tokens.html
 - erro: nenhum
 
-### PASS byzantine-grain-convoys-and-constantinople-bread-ration-lists
-- titulo: Byzantine grain convoys and Constantinople bread ration lists
+### PASS joseon-metal-printing-type-and-royal-annals-scribes
+- titulo: Joseon metal printing type and royal annals scribes
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/byzantine-grain-convoys-and-constantinople-bread-ration-lists.html
+- url: https://d-fly.pages.dev/papers/joseon-metal-printing-type-and-royal-annals-scribes.html
 - erro: nenhum
 
-### PASS cairo-geniza-merchant-letters-and-dowry-inventory-lists
-- titulo: Cairo Geniza merchant letters and dowry inventory lists
+### PASS mali-gold-dust-weights-and-timbuktu-manuscript-copyists
+- titulo: Mali gold dust weights and Timbuktu manuscript copyists
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/cairo-geniza-merchant-letters-and-dowry-inventory-lists.html
+- url: https://d-fly.pages.dev/papers/mali-gold-dust-weights-and-timbuktu-manuscript-copyists.html
 - erro: nenhum
 
-### PASS chan-chan-adobe-citadel-wells-and-coastal-fog-gardens
-- titulo: Chan Chan adobe citadel wells and coastal fog gardens
+### PASS maya-cacao-bean-currency-and-market-tribute-tallies
+- titulo: Maya cacao bean currency and market tribute tallies
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/chan-chan-adobe-citadel-wells-and-coastal-fog-gardens.html
+- url: https://d-fly.pages.dev/papers/maya-cacao-bean-currency-and-market-tribute-tallies.html
 - erro: nenhum
 
-### PASS dunhuang-cave-mural-donors-and-silk-banner-gifts
-- titulo: Dunhuang cave mural donors and silk banner gifts
+### PASS mughal-miniature-painters-and-imperial-atelier-pigment-stores
+- titulo: Mughal miniature painters and imperial atelier pigment stores
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/dunhuang-cave-mural-donors-and-silk-banner-gifts.html
+- url: https://d-fly.pages.dev/papers/mughal-miniature-painters-and-imperial-atelier-pigment-stores.html
 - erro: nenhum
 
-### PASS dutch-spice-auctions-and-nutmeg-warehouse-guard-rosters
-- titulo: Dutch spice auctions and nutmeg warehouse guard rosters
+### PASS ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers
+- titulo: Ottoman storytellers in kahvehane rooms and guild tax registers
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/dutch-spice-auctions-and-nutmeg-warehouse-guard-rosters.html
+- url: https://d-fly.pages.dev/papers/ottoman-storytellers-in-kahvehane-rooms-and-guild-tax-registers.html
 - erro: nenhum
 
-### PASS edo-sankin-kotai-processions-and-post-station-horse-relays
-- titulo: Edo sankin kotai processions and post station horse relays
+### PASS persian-royal-road-relay-stations-and-courier-horse-fodder
+- titulo: Persian royal road relay stations and courier horse fodder
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/edo-sankin-kotai-processions-and-post-station-horse-relays.html
+- url: https://d-fly.pages.dev/papers/persian-royal-road-relay-stations-and-courier-horse-fodder.html
 - erro: nenhum
 
-### PASS hanseatic-herring-barrels-stacked-in-bergen-wharf-warehouses
-- titulo: Hanseatic herring barrels stacked in Bergen wharf warehouses
+### PASS phoenician-purple-dye-vats-and-murex-shell-middens
+- titulo: Phoenician purple dye vats and murex shell middens
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/hanseatic-herring-barrels-stacked-in-bergen-wharf-warehouses.html
+- url: https://d-fly.pages.dev/papers/phoenician-purple-dye-vats-and-murex-shell-middens.html
 - erro: nenhum
 
-### PASS heian-court-poetry-contests-and-incense-guessing-games
-- titulo: Heian court poetry contests and incense guessing games
+### PASS roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps
+- titulo: Roman aqueduct channel inspectors and lead pipe workshop stamps
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/heian-court-poetry-contests-and-incense-guessing-games.html
+- url: https://d-fly.pages.dev/papers/roman-aqueduct-channel-inspectors-and-lead-pipe-workshop-stamps.html
 - erro: nenhum
 
-### PASS icelandic-saga-manuscripts-and-vellum-calfskin-preparation
-- titulo: Icelandic saga manuscripts and vellum calfskin preparation
+### PASS tang-canal-grain-barges-and-lock-gate-timber-repairs
+- titulo: Tang canal grain barges and lock gate timber repairs
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/icelandic-saga-manuscripts-and-vellum-calfskin-preparation.html
+- url: https://d-fly.pages.dev/papers/tang-canal-grain-barges-and-lock-gate-timber-repairs.html
 - erro: nenhum
 
-### PASS inca-quipu-knot-cords-and-storehouse-potato-counts
-- titulo: Inca quipu knot cords and storehouse potato counts
+### PASS viking-thing-assemblies-and-the-law-speaker-recited-code
+- titulo: Viking thing assemblies and the law speaker recited code
 - disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/inca-quipu-knot-cords-and-storehouse-potato-counts.html
+- url: https://d-fly.pages.dev/papers/viking-thing-assemblies-and-the-law-speaker-recited-code.html
+- erro: nenhum
+
+### PASS welsh-castle-garrisons-and-longbow-levy-muster-rolls
+- titulo: Welsh castle garrisons and longbow levy muster rolls
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/welsh-castle-garrisons-and-longbow-levy-muster-rolls.html
+- erro: nenhum
+
+### PASS zulu-cattle-kraals-and-regimental-shield-makers-workshops
+- titulo: Zulu cattle kraals and regimental shield makers workshops
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/zulu-cattle-kraals-and-regimental-shield-makers-workshops.html
+- erro: nenhum
+
+### PASS atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies
+- titulo: Atacama lithium evaporation ponds beside high lagoon bird colonies
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/atacama-lithium-evaporation-ponds-beside-high-lagoon-bird-colonies.html
+- erro: nenhum
+
+### PASS australian-artesian-bore-drains-and-cattle-watering-points
+- titulo: Australian artesian bore drains and cattle watering points
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/australian-artesian-bore-drains-and-cattle-watering-points.html
+- erro: nenhum
+
+### PASS banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls
+- titulo: Banaue rice terrace irrigation turns and stone retaining walls
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/banaue-rice-terrace-irrigation-turns-and-stone-retaining-walls.html
+- erro: nenhum
+
+### PASS bangladesh-char-island-ferry-landings-and-erosion-marker-stakes
+- titulo: Bangladesh char island ferry landings and erosion marker stakes
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/bangladesh-char-island-ferry-landings-and-erosion-marker-stakes.html
+- erro: nenhum
+
+### PASS canadian-prairie-pothole-wetlands-and-duck-nesting-cover
+- titulo: Canadian prairie pothole wetlands and duck nesting cover
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/canadian-prairie-pothole-wetlands-and-duck-nesting-cover.html
+- erro: nenhum
+
+### PASS cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies
+- titulo: Cappadocia cave dwellings cut into volcanic rock erosion gullies
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/cappadocia-cave-dwellings-cut-into-volcanic-rock-erosion-gullies.html
+- erro: nenhum
+
+### PASS danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows
+- titulo: Danube Delta reed cutting channels and sturgeon spawning shallows
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/danube-delta-reed-cutting-channels-and-sturgeon-spawning-shallows.html
+- erro: nenhum
+
+### PASS dutch-polder-pumping-stations-and-peat-subsidence-gauges
+- titulo: Dutch polder pumping stations and peat subsidence gauges
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/dutch-polder-pumping-stations-and-peat-subsidence-gauges.html
+- erro: nenhum
+
+### PASS ethiopian-rock-hewn-church-drainage-and-barley-terraces
+- titulo: Ethiopian rock hewn church drainage and barley terraces
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/ethiopian-rock-hewn-church-drainage-and-barley-terraces.html
+- erro: nenhum
+
+### PASS faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons
+- titulo: Faroe grass roofs drainage channels and sheep grazing commons
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/faroe-grass-roofs-drainage-channels-and-sheep-grazing-commons.html
+- erro: nenhum
+
+### PASS iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines
+- titulo: Iceland geothermal greenhouse tomato rows and hot water pipelines
+- disciplina: Dragonfly Geography
+- url: https://d-fly.pages.dev/papers/iceland-geothermal-greenhouse-tomato-rows-and-hot-water-pipelines.html
 - erro: nenhum
