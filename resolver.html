@@ -29,11 +29,12 @@ o.innerHTML="";var p=document.createElement("p");p.textContent=r[0]+" → ";
 var a=document.createElement("a");a.href=r[1];a.textContent=r[1];p.appendChild(a);o.appendChild(p);
 var b=document.createElement("button");b.type="button";b.textContent="Open article";
 b.onclick=function(){location.href=r[1]};o.appendChild(b);
-if(r[0]==="Dragonfly"){var code=r[1].split("/r/")[1];
-fetch("https://d-fly.pages.dev/api/resolve/"+code).then(function(res){
-if(res.status===404)dgSearch(o,code);
-else if(res.ok)return res.json().then(function(d){var t=document.createElement("p");
-t.textContent="Registered: "+(d.title||d.url)+" ("+d.discipline+")";o.appendChild(t)});
+if(r[0]==="Dragonfly"){var code=r[1].split("/r/")[1],bare=code.replace(/^Dragonfly-/i,"");
+fetch("/resolver-map.json",{cache:"force-cache"}).then(function(res){return res.ok?res.json():null}).then(function(map){
+var target=map&&(map[bare]||map[bare.slice(0,10)]);
+if(target){a.href=target;a.textContent=target;b.onclick=function(){location.href=target};
+var t=document.createElement("p");t.textContent="Registered: "+target;o.appendChild(t);
+if(new URLSearchParams(location.search).get("code"))location.replace(target)}
 else dgSearch(o,code)}).catch(function(){dgSearch(o,code)})}}
 document.getElementById("dg-go").onclick=dgShow;
 document.getElementById("dg-id").addEventListener("keydown",function(e){if(e.key==="Enter")dgShow()});
@@ -48,6 +49,8 @@ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeT
 else{var t=document.createElement("textarea");t.value=d.code;document.body.appendChild(t);t.select();
 try{document.execCommand("copy");done()}catch(e){}t.remove()}};o.appendChild(cp)}).catch(function(){o.textContent="Registration failed. Try again."})};
 document.getElementById("dg-url").addEventListener("keydown",function(e){if(e.key==="Enter")document.getElementById("dg-register").click()});
+var qcode=new URLSearchParams(location.search).get("code");
+if(qcode){document.getElementById("dg-id").value=qcode;dgShow()}
 document.querySelectorAll("[data-ex]").forEach(function(b){b.onclick=function(){
 var i=document.getElementById("dg-id"),s=b.getAttribute("data-ex");i.value="";var n=0;
 var t=setInterval(function(){i.value=s.slice(0,++n);if(n>=s.length){clearInterval(t);dgShow()}},45)}});
