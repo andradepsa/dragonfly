@@ -57,5 +57,9 @@ if(qcode){document.getElementById("dg-id").value=qcode;dgShow()}
 document.querySelectorAll("[data-ex]").forEach(function(b){b.onclick=function(){
 var i=document.getElementById("dg-id"),s=b.getAttribute("data-ex");i.value="";var n=0;
 var t=setInterval(function(){i.value=s.slice(0,++n);if(n>=s.length){clearInterval(t);dgShow()}},45)}});
-</script></body></html>
-<script>/*fix_links PDF/LaTeX*/(function(){var q=new URLSearchParams(location.search),f=q.get("file"),to=q.get("to")||"";if(!f)return;var ext=f==="tex"?"tex":"pdf";if(!new RegExp("^https://andradepsa\\.github\\.io/dragonfly-[a-z-]+/articles/[a-z0-9-]+/article\\."+ext+"$").test(to)){var d=(q.get("discipline")||"").toLowerCase(),s=q.get("slug")||"";if(d&&s)to="https://andradepsa.github.io/dragonfly-"+d+"/articles/"+s+"/article."+ext;else return}location.replace(to)})();</script>
+  
+
+
+var qf=new URLSearchParams(location.search),ff=qf.get("file"),fto=qf.get("to")||"";if(ff){var ext=ff==="tex"?"tex":"pdf";if(fto.indexOf("https://andradepsa.github.io/dragonfly-")===0&&fto.slice(-(ext.length+8))==="article."+ext)location.replace(fto);else{var fd=(qf.get("discipline")||"").toLowerCase(),fs=qf.get("slug")||"";if(fd&&fs)location.replace("https://andradepsa.github.io/dragonfly-"+fd+"/articles/"+fs+"/article."+ext)}}
+  </script>
+  
