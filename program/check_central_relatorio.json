@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 22:38:04 -03",
+  "gerado_em": "2026-12-22 23:13:47 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7626,
+    "catalogo_total": 7675,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4624
+    "restantes": 4648
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4624",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4648",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "narwhal-tusk-canals-sensing-salinity-changes-in-arctic-ice-channels",
-      "title": "Narwhal tusk canals sensing salinity changes in Arctic ice channels",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/narwhal-tusk-canals-sensing-salinity-changes-in-arctic-ice-channels.html",
+      "slug": "sodium-bicarbonate-releasing-carbon-dioxide-in-batter-with-buttermilk-acid",
+      "title": "Sodium bicarbonate releasing carbon dioxide in batter with buttermilk acid",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/sodium-bicarbonate-releasing-carbon-dioxide-in-batter-with-buttermilk-acid.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "nautilus-chambers-draining-liquid-through-siphuncle-cords-at-depth",
-      "title": "Nautilus chambers draining liquid through siphuncle cords at depth",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/nautilus-chambers-draining-liquid-through-siphuncle-cords-at-depth.html",
+      "slug": "methyl-orange-titration-endpoints-in-vinegar-acidity-testing-for-students",
+      "title": "Methyl orange titration endpoints in vinegar acidity testing for students",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/methyl-orange-titration-endpoints-in-vinegar-acidity-testing-for-students.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "orange-rust-pustules-erupting-beneath-shaded-plantation-leaves-in-rain",
-      "title": "Orange rust pustules erupting beneath shaded plantation leaves in rain",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/orange-rust-pustules-erupting-beneath-shaded-plantation-leaves-in-rain.html",
+      "slug": "spectrograph-echelle-order-overlap-blaze-angle-and-detector-wavelength-coverage",
+      "title": "Spectrograph echelle order overlap blaze angle and detector wavelength coverage",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/spectrograph-echelle-order-overlap-blaze-angle-and-detector-wavelength-coverage.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,325 +68,325 @@
       "erros": []
     },
     {
-      "slug": "pill-woodlice-rolling-shut-and-breathing-through-pleopodal-lungs",
-      "title": "Pill woodlice rolling shut and breathing through pleopodal lungs",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pill-woodlice-rolling-shut-and-breathing-through-pleopodal-lungs.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pneumatophore-lenticels-breathing-for-mangrove-roots-at-low-tide",
-      "title": "Pneumatophore lenticels breathing for mangrove roots at low tide",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pneumatophore-lenticels-breathing-for-mangrove-roots-at-low-tide.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "potato-late-blight-sporangia-spreading-through-wet-canopy-nights",
-      "title": "Potato late blight sporangia spreading through wet canopy nights",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/potato-late-blight-sporangia-spreading-through-wet-canopy-nights.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "praying-mantis-raptorial-arms-timing-strikes-with-binocular-vision",
-      "title": "Praying mantis raptorial arms timing strikes with binocular vision",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/praying-mantis-raptorial-arms-timing-strikes-with-binocular-vision.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rice-blast-appressoria-building-melanin-pressure-against-leaf-cuticles",
-      "title": "Rice blast appressoria building melanin pressure against leaf cuticles",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/rice-blast-appressoria-building-melanin-pressure-against-leaf-cuticles.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "schistosome-cercariae-penetrating-swimmer-skin-in-warm-lake-shallows",
-      "title": "Schistosome cercariae penetrating swimmer skin in warm lake shallows",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/schistosome-cercariae-penetrating-swimmer-skin-in-warm-lake-shallows.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sea-anemone-nematocysts-discharging-into-crab-legs-at-rock-pools",
-      "title": "Sea anemone nematocysts discharging into crab legs at rock pools",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sea-anemone-nematocysts-discharging-into-crab-legs-at-rock-pools.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sea-star-tube-feet-prising-mussel-shells-on-wave-beaten-shores",
-      "title": "Sea star tube feet prising mussel shells on wave beaten shores",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sea-star-tube-feet-prising-mussel-shells-on-wave-beaten-shores.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sponge-choanocyte-chambers-pumping-water-through-canal-networks",
-      "title": "Sponge choanocyte chambers pumping water through canal networks",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sponge-choanocyte-chambers-pumping-water-through-canal-networks.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "springtail-furcula-leaps-escaping-mite-predators-inside-soil-pores",
-      "title": "Springtail furcula leaps escaping mite predators inside soil pores",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/springtail-furcula-leaps-escaping-mite-predators-inside-soil-pores.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "titan-arum-heat-pulses-releasing-carrion-scent-after-dusk",
-      "title": "Titan arum heat pulses releasing carrion scent after dusk",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/titan-arum-heat-pulses-releasing-carrion-scent-after-dusk.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "toxoplasma-cysts-persisting-in-mouse-brains-under-cat-predation",
-      "title": "Toxoplasma cysts persisting in mouse brains under cat predation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/toxoplasma-cysts-persisting-in-mouse-brains-under-cat-predation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trapdoor-spider-burrow-lids-sensing-vibrations-from-passing-beetles",
-      "title": "Trapdoor spider burrow lids sensing vibrations from passing beetles",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/trapdoor-spider-burrow-lids-sensing-vibrations-from-passing-beetles.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trypanosoma-surface-coats-switching-antigens-ahead-of-antibody-attack",
-      "title": "Trypanosoma surface coats switching antigens ahead of antibody attack",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/trypanosoma-surface-coats-switching-antigens-ahead-of-antibody-attack.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tsetse-mothers-nourishing-one-larva-with-uterine-milk-glands",
-      "title": "Tsetse mothers nourishing one larva with uterine milk glands",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tsetse-mothers-nourishing-one-larva-with-uterine-milk-glands.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tuberculosis-granulomas-walling-bacilli-inside-caseous-lung-apex-lesions",
-      "title": "Tuberculosis granulomas walling bacilli inside caseous lung apex lesions",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tuberculosis-granulomas-walling-bacilli-inside-caseous-lung-apex-lesions.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "velvet-worm-slime-jets-trapping-crickets-among-damp-leaf-litter",
-      "title": "Velvet worm slime jets trapping crickets among damp leaf litter",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/velvet-worm-slime-jets-trapping-crickets-among-damp-leaf-litter.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "water-jets-from-toxotes-mouths-knocking-beetles-from-mangrove-leaves",
-      "title": "Water jets from Toxotes mouths knocking beetles from mangrove leaves",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/water-jets-from-toxotes-mouths-knocking-beetles-from-mangrove-leaves.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "weaver-ants-stitching-leaves-with-silk-from-held-larvae",
-      "title": "Weaver ants stitching leaves with silk from held larvae",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/weaver-ants-stitching-leaves-with-silk-from-held-larvae.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wheat-stem-rust-pustules-releasing-windborne-spores-over-ripening-crops",
-      "title": "Wheat stem rust pustules releasing windborne spores over ripening crops",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/wheat-stem-rust-pustules-releasing-windborne-spores-over-ripening-crops.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yucca-moths-pollinating-blooms-while-laying-eggs-in-ovaries",
-      "title": "Yucca moths pollinating blooms while laying eggs in ovaries",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/yucca-moths-pollinating-blooms-while-laying-eggs-in-ovaries.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "civil-service-neutrality-spoils-appointments-administration",
-      "title": "Civil service neutrality against the spoils system: expertise, loyalty and administration",
+      "slug": "legislative-term-limits-rotation-incumbency-experience",
+      "title": "Legislative term limits: rotation of office, incumbency advantage and lost experience",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/civil-service-neutrality-spoils-appointments-administration.html",
+      "url": "https://d-fly.pages.dev/papers/legislative-term-limits-rotation-incumbency-experience.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion",
+      "title": "Cerium oxide polishing glass through chemical mechanical abrasion",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lead-acid-battery-sulphation-after-months-stored-discharged-in-a-shed",
+      "title": "Lead acid battery sulphation after months stored discharged in a shed",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/lead-acid-battery-sulphation-after-months-stored-discharged-in-a-shed.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "recall-elections-representatives-accountability-mandates",
+      "title": "Recall elections: removing representatives between elections without plebiscitary rule",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/recall-elections-representatives-accountability-mandates.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chitosan-films-from-shrimp-shells-slowing-spoilage-on-fresh-fish-fillets",
+      "title": "Chitosan films from shrimp shells slowing spoilage on fresh fish fillets",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/chitosan-films-from-shrimp-shells-slowing-spoilage-on-fresh-fish-fillets.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "potassium-permanganate-oxidising-ethylene-to-extend-banana-storage-life",
+      "title": "Potassium permanganate oxidising ethylene to extend banana storage life",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/potassium-permanganate-oxidising-ethylene-to-extend-banana-storage-life.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "boron-doped-diamond-electrodes-oxidising-pharmaceutical-residues-in-wastewater",
+      "title": "Boron doped diamond electrodes oxidising pharmaceutical residues in wastewater",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/boron-doped-diamond-electrodes-oxidising-pharmaceutical-residues-in-wastewater.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "induction-motor-slip-rotor-heating-and-starting-current-on-a-weak-supply",
+      "title": "Induction motor slip rotor heating and starting current on a weak supply",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/induction-motor-slip-rotor-heating-and-starting-current-on-a-weak-supply.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "proportional-representation-thresholds-wasted-votes-fragmentation",
+      "title": "Electoral thresholds in proportional systems: wasted votes against fragmentation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/proportional-representation-thresholds-wasted-votes-fragmentation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calcium-alginate-beads-encapsulating-probiotic-cells-for-yoghurt-drinks",
+      "title": "Calcium alginate beads encapsulating probiotic cells for yoghurt drinks",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/calcium-alginate-beads-encapsulating-probiotic-cells-for-yoghurt-drinks.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ferric-chloride-etching-copper-circuit-boards-in-a-school-workshop",
+      "title": "Ferric chloride etching copper circuit boards in a school workshop",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/ferric-chloride-etching-copper-circuit-boards-in-a-school-workshop.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "algae-cell-counts-in-a-village-pond-after-warm-spring-rain",
+      "title": "Algae cell counts in a village pond after warm spring rain",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/algae-cell-counts-in-a-village-pond-after-warm-spring-rain.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "archery-arrow-drop-over-target-distances-on-an-outdoor-range",
+      "title": "Archery arrow drop over target distances on an outdoor range",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/archery-arrow-drop-over-target-distances-on-an-outdoor-range.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "archery-round-scores-and-fatigue-drift-across-a-club-afternoon",
+      "title": "Archery round scores and fatigue drift across a club afternoon",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/archery-round-scores-and-fatigue-drift-across-a-club-afternoon.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "astronomy-club-telescope-fund-with-matching-donations-each-term",
+      "title": "Astronomy club telescope fund with matching donations each term",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/astronomy-club-telescope-fund-with-matching-donations-each-term.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bacterial-culture-turbidity-in-a-school-laboratory-broth-tube",
+      "title": "Bacterial culture turbidity in a school laboratory broth tube",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/bacterial-culture-turbidity-in-a-school-laboratory-broth-tube.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "barrel-hoop-circumference-and-stave-width-around-a-bulging-cask",
+      "title": "Barrel hoop circumference and stave width around a bulging cask",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/barrel-hoop-circumference-and-stave-width-around-a-bulging-cask.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bead-necklace-colour-sequences-drawn-from-a-mixed-craft-box",
+      "title": "Bead necklace colour sequences drawn from a mixed craft box",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/bead-necklace-colour-sequences-drawn-from-a-mixed-craft-box.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bird-ringing-wing-lengths-at-a-reedbed-ringing-station",
+      "title": "Bird ringing wing lengths at a reedbed ringing station",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/bird-ringing-wing-lengths-at-a-reedbed-ringing-station.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bookbinding-workshop-press-replacement-fund-from-course-fees",
+      "title": "Bookbinding workshop press replacement fund from course fees",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/bookbinding-workshop-press-replacement-fund-from-course-fees.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bottled-juice-cap-seal-failures-on-a-small-bottling-line",
+      "title": "Bottled juice cap seal failures on a small bottling line",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/bottled-juice-cap-seal-failures-on-a-small-bottling-line.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "catapult-arm-release-angle-and-stone-range-on-a-school-range",
+      "title": "Catapult arm release angle and stone range on a school range",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/catapult-arm-release-angle-and-stone-range-on-a-school-range.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

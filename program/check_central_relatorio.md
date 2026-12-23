@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 22:38:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 23:13:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7626
+- catalogo_total: 7675
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 22:38:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4624
+- restantes: 4648
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4624
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4648
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS narwhal-tusk-canals-sensing-salinity-changes-in-arctic-ice-channels
-- titulo: Narwhal tusk canals sensing salinity changes in Arctic ice channels
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/narwhal-tusk-canals-sensing-salinity-changes-in-arctic-ice-channels.html
+### PASS sodium-bicarbonate-releasing-carbon-dioxide-in-batter-with-buttermilk-acid
+- titulo: Sodium bicarbonate releasing carbon dioxide in batter with buttermilk acid
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/sodium-bicarbonate-releasing-carbon-dioxide-in-batter-with-buttermilk-acid.html
 - erro: nenhum
 
-### PASS nautilus-chambers-draining-liquid-through-siphuncle-cords-at-depth
-- titulo: Nautilus chambers draining liquid through siphuncle cords at depth
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/nautilus-chambers-draining-liquid-through-siphuncle-cords-at-depth.html
+### PASS methyl-orange-titration-endpoints-in-vinegar-acidity-testing-for-students
+- titulo: Methyl orange titration endpoints in vinegar acidity testing for students
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/methyl-orange-titration-endpoints-in-vinegar-acidity-testing-for-students.html
 - erro: nenhum
 
-### PASS orange-rust-pustules-erupting-beneath-shaded-plantation-leaves-in-rain
-- titulo: Orange rust pustules erupting beneath shaded plantation leaves in rain
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/orange-rust-pustules-erupting-beneath-shaded-plantation-leaves-in-rain.html
+### PASS spectrograph-echelle-order-overlap-blaze-angle-and-detector-wavelength-coverage
+- titulo: Spectrograph echelle order overlap blaze angle and detector wavelength coverage
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/spectrograph-echelle-order-overlap-blaze-angle-and-detector-wavelength-coverage.html
 - erro: nenhum
 
-### PASS pill-woodlice-rolling-shut-and-breathing-through-pleopodal-lungs
-- titulo: Pill woodlice rolling shut and breathing through pleopodal lungs
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pill-woodlice-rolling-shut-and-breathing-through-pleopodal-lungs.html
-- erro: nenhum
-
-### PASS pneumatophore-lenticels-breathing-for-mangrove-roots-at-low-tide
-- titulo: Pneumatophore lenticels breathing for mangrove roots at low tide
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pneumatophore-lenticels-breathing-for-mangrove-roots-at-low-tide.html
-- erro: nenhum
-
-### PASS potato-late-blight-sporangia-spreading-through-wet-canopy-nights
-- titulo: Potato late blight sporangia spreading through wet canopy nights
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/potato-late-blight-sporangia-spreading-through-wet-canopy-nights.html
-- erro: nenhum
-
-### PASS praying-mantis-raptorial-arms-timing-strikes-with-binocular-vision
-- titulo: Praying mantis raptorial arms timing strikes with binocular vision
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/praying-mantis-raptorial-arms-timing-strikes-with-binocular-vision.html
-- erro: nenhum
-
-### PASS rice-blast-appressoria-building-melanin-pressure-against-leaf-cuticles
-- titulo: Rice blast appressoria building melanin pressure against leaf cuticles
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rice-blast-appressoria-building-melanin-pressure-against-leaf-cuticles.html
-- erro: nenhum
-
-### PASS schistosome-cercariae-penetrating-swimmer-skin-in-warm-lake-shallows
-- titulo: Schistosome cercariae penetrating swimmer skin in warm lake shallows
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/schistosome-cercariae-penetrating-swimmer-skin-in-warm-lake-shallows.html
-- erro: nenhum
-
-### PASS sea-anemone-nematocysts-discharging-into-crab-legs-at-rock-pools
-- titulo: Sea anemone nematocysts discharging into crab legs at rock pools
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sea-anemone-nematocysts-discharging-into-crab-legs-at-rock-pools.html
-- erro: nenhum
-
-### PASS sea-star-tube-feet-prising-mussel-shells-on-wave-beaten-shores
-- titulo: Sea star tube feet prising mussel shells on wave beaten shores
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sea-star-tube-feet-prising-mussel-shells-on-wave-beaten-shores.html
-- erro: nenhum
-
-### PASS sponge-choanocyte-chambers-pumping-water-through-canal-networks
-- titulo: Sponge choanocyte chambers pumping water through canal networks
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sponge-choanocyte-chambers-pumping-water-through-canal-networks.html
-- erro: nenhum
-
-### PASS springtail-furcula-leaps-escaping-mite-predators-inside-soil-pores
-- titulo: Springtail furcula leaps escaping mite predators inside soil pores
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/springtail-furcula-leaps-escaping-mite-predators-inside-soil-pores.html
-- erro: nenhum
-
-### PASS titan-arum-heat-pulses-releasing-carrion-scent-after-dusk
-- titulo: Titan arum heat pulses releasing carrion scent after dusk
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/titan-arum-heat-pulses-releasing-carrion-scent-after-dusk.html
-- erro: nenhum
-
-### PASS toxoplasma-cysts-persisting-in-mouse-brains-under-cat-predation
-- titulo: Toxoplasma cysts persisting in mouse brains under cat predation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/toxoplasma-cysts-persisting-in-mouse-brains-under-cat-predation.html
-- erro: nenhum
-
-### PASS trapdoor-spider-burrow-lids-sensing-vibrations-from-passing-beetles
-- titulo: Trapdoor spider burrow lids sensing vibrations from passing beetles
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/trapdoor-spider-burrow-lids-sensing-vibrations-from-passing-beetles.html
-- erro: nenhum
-
-### PASS trypanosoma-surface-coats-switching-antigens-ahead-of-antibody-attack
-- titulo: Trypanosoma surface coats switching antigens ahead of antibody attack
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/trypanosoma-surface-coats-switching-antigens-ahead-of-antibody-attack.html
-- erro: nenhum
-
-### PASS tsetse-mothers-nourishing-one-larva-with-uterine-milk-glands
-- titulo: Tsetse mothers nourishing one larva with uterine milk glands
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tsetse-mothers-nourishing-one-larva-with-uterine-milk-glands.html
-- erro: nenhum
-
-### PASS tuberculosis-granulomas-walling-bacilli-inside-caseous-lung-apex-lesions
-- titulo: Tuberculosis granulomas walling bacilli inside caseous lung apex lesions
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tuberculosis-granulomas-walling-bacilli-inside-caseous-lung-apex-lesions.html
-- erro: nenhum
-
-### PASS velvet-worm-slime-jets-trapping-crickets-among-damp-leaf-litter
-- titulo: Velvet worm slime jets trapping crickets among damp leaf litter
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/velvet-worm-slime-jets-trapping-crickets-among-damp-leaf-litter.html
-- erro: nenhum
-
-### PASS water-jets-from-toxotes-mouths-knocking-beetles-from-mangrove-leaves
-- titulo: Water jets from Toxotes mouths knocking beetles from mangrove leaves
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/water-jets-from-toxotes-mouths-knocking-beetles-from-mangrove-leaves.html
-- erro: nenhum
-
-### PASS weaver-ants-stitching-leaves-with-silk-from-held-larvae
-- titulo: Weaver ants stitching leaves with silk from held larvae
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/weaver-ants-stitching-leaves-with-silk-from-held-larvae.html
-- erro: nenhum
-
-### PASS wheat-stem-rust-pustules-releasing-windborne-spores-over-ripening-crops
-- titulo: Wheat stem rust pustules releasing windborne spores over ripening crops
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/wheat-stem-rust-pustules-releasing-windborne-spores-over-ripening-crops.html
-- erro: nenhum
-
-### PASS yucca-moths-pollinating-blooms-while-laying-eggs-in-ovaries
-- titulo: Yucca moths pollinating blooms while laying eggs in ovaries
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/yucca-moths-pollinating-blooms-while-laying-eggs-in-ovaries.html
-- erro: nenhum
-
-### PASS civil-service-neutrality-spoils-appointments-administration
-- titulo: Civil service neutrality against the spoils system: expertise, loyalty and administration
+### PASS legislative-term-limits-rotation-incumbency-experience
+- titulo: Legislative term limits: rotation of office, incumbency advantage and lost experience
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/civil-service-neutrality-spoils-appointments-administration.html
+- url: https://d-fly.pages.dev/papers/legislative-term-limits-rotation-incumbency-experience.html
+- erro: nenhum
+
+### PASS cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion
+- titulo: Cerium oxide polishing glass through chemical mechanical abrasion
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/cerium-oxide-polishing-glass-through-chemical-mechanical-abrasion.html
+- erro: nenhum
+
+### PASS lead-acid-battery-sulphation-after-months-stored-discharged-in-a-shed
+- titulo: Lead acid battery sulphation after months stored discharged in a shed
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/lead-acid-battery-sulphation-after-months-stored-discharged-in-a-shed.html
+- erro: nenhum
+
+### PASS recall-elections-representatives-accountability-mandates
+- titulo: Recall elections: removing representatives between elections without plebiscitary rule
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/recall-elections-representatives-accountability-mandates.html
+- erro: nenhum
+
+### PASS chitosan-films-from-shrimp-shells-slowing-spoilage-on-fresh-fish-fillets
+- titulo: Chitosan films from shrimp shells slowing spoilage on fresh fish fillets
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/chitosan-films-from-shrimp-shells-slowing-spoilage-on-fresh-fish-fillets.html
+- erro: nenhum
+
+### PASS potassium-permanganate-oxidising-ethylene-to-extend-banana-storage-life
+- titulo: Potassium permanganate oxidising ethylene to extend banana storage life
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/potassium-permanganate-oxidising-ethylene-to-extend-banana-storage-life.html
+- erro: nenhum
+
+### PASS boron-doped-diamond-electrodes-oxidising-pharmaceutical-residues-in-wastewater
+- titulo: Boron doped diamond electrodes oxidising pharmaceutical residues in wastewater
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/boron-doped-diamond-electrodes-oxidising-pharmaceutical-residues-in-wastewater.html
+- erro: nenhum
+
+### PASS induction-motor-slip-rotor-heating-and-starting-current-on-a-weak-supply
+- titulo: Induction motor slip rotor heating and starting current on a weak supply
+- disciplina: Dragonfly Physics
+- url: https://d-fly.pages.dev/papers/induction-motor-slip-rotor-heating-and-starting-current-on-a-weak-supply.html
+- erro: nenhum
+
+### PASS proportional-representation-thresholds-wasted-votes-fragmentation
+- titulo: Electoral thresholds in proportional systems: wasted votes against fragmentation
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/proportional-representation-thresholds-wasted-votes-fragmentation.html
+- erro: nenhum
+
+### PASS calcium-alginate-beads-encapsulating-probiotic-cells-for-yoghurt-drinks
+- titulo: Calcium alginate beads encapsulating probiotic cells for yoghurt drinks
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/calcium-alginate-beads-encapsulating-probiotic-cells-for-yoghurt-drinks.html
+- erro: nenhum
+
+### PASS ferric-chloride-etching-copper-circuit-boards-in-a-school-workshop
+- titulo: Ferric chloride etching copper circuit boards in a school workshop
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/ferric-chloride-etching-copper-circuit-boards-in-a-school-workshop.html
+- erro: nenhum
+
+### PASS algae-cell-counts-in-a-village-pond-after-warm-spring-rain
+- titulo: Algae cell counts in a village pond after warm spring rain
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/algae-cell-counts-in-a-village-pond-after-warm-spring-rain.html
+- erro: nenhum
+
+### PASS archery-arrow-drop-over-target-distances-on-an-outdoor-range
+- titulo: Archery arrow drop over target distances on an outdoor range
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/archery-arrow-drop-over-target-distances-on-an-outdoor-range.html
+- erro: nenhum
+
+### PASS archery-round-scores-and-fatigue-drift-across-a-club-afternoon
+- titulo: Archery round scores and fatigue drift across a club afternoon
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/archery-round-scores-and-fatigue-drift-across-a-club-afternoon.html
+- erro: nenhum
+
+### PASS astronomy-club-telescope-fund-with-matching-donations-each-term
+- titulo: Astronomy club telescope fund with matching donations each term
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/astronomy-club-telescope-fund-with-matching-donations-each-term.html
+- erro: nenhum
+
+### PASS bacterial-culture-turbidity-in-a-school-laboratory-broth-tube
+- titulo: Bacterial culture turbidity in a school laboratory broth tube
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/bacterial-culture-turbidity-in-a-school-laboratory-broth-tube.html
+- erro: nenhum
+
+### PASS barrel-hoop-circumference-and-stave-width-around-a-bulging-cask
+- titulo: Barrel hoop circumference and stave width around a bulging cask
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/barrel-hoop-circumference-and-stave-width-around-a-bulging-cask.html
+- erro: nenhum
+
+### PASS bead-necklace-colour-sequences-drawn-from-a-mixed-craft-box
+- titulo: Bead necklace colour sequences drawn from a mixed craft box
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/bead-necklace-colour-sequences-drawn-from-a-mixed-craft-box.html
+- erro: nenhum
+
+### PASS bird-ringing-wing-lengths-at-a-reedbed-ringing-station
+- titulo: Bird ringing wing lengths at a reedbed ringing station
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/bird-ringing-wing-lengths-at-a-reedbed-ringing-station.html
+- erro: nenhum
+
+### PASS bookbinding-workshop-press-replacement-fund-from-course-fees
+- titulo: Bookbinding workshop press replacement fund from course fees
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/bookbinding-workshop-press-replacement-fund-from-course-fees.html
+- erro: nenhum
+
+### PASS bottled-juice-cap-seal-failures-on-a-small-bottling-line
+- titulo: Bottled juice cap seal failures on a small bottling line
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/bottled-juice-cap-seal-failures-on-a-small-bottling-line.html
+- erro: nenhum
+
+### PASS catapult-arm-release-angle-and-stone-range-on-a-school-range
+- titulo: Catapult arm release angle and stone range on a school range
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/catapult-arm-release-angle-and-stone-range-on-a-school-range.html
 - erro: nenhum
