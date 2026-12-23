@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 05:42:16 -03",
+  "gerado_em": "2026-12-23 06:02:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10825,
+    "catalogo_total": 10847,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,139 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6427
+    "restantes": 6424
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6427",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6424",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "explaining-a-power-cut-to-guests-at-a-small-bed-and-breakfast",
-      "title": "Explaining a power cut to guests at a small bed and breakfast",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/explaining-a-power-cut-to-guests-at-a-small-bed-and-breakfast.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "howards-end-house-inheritance-and-margaret-schlegel-connecting-prose",
-      "title": "Howards End house inheritance and Margaret Schlegel connecting prose",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/howards-end-house-inheritance-and-margaret-schlegel-connecting-prose.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "silas-marner-gold-hoard-eppie-child-and-a-weaver-restored",
-      "title": "Silas Marner gold hoard Eppie child and a weaver restored",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/silas-marner-gold-hoard-eppie-child-and-a-weaver-restored.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jude-the-obscure-christminster-towers-and-a-stonemason-excluded",
-      "title": "Jude the Obscure Christminster towers and a stonemason excluded",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/jude-the-obscure-christminster-towers-and-a-stonemason-excluded.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "explaining-a-swelling-smartphone-battery-to-a-warranty-support-agent",
-      "title": "Explaining a swelling smartphone battery to a warranty support agent",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/explaining-a-swelling-smartphone-battery-to-a-warranty-support-agent.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tess-dairy-work-stonehenge-sleep-and-a-letter-under-a-carpet",
-      "title": "Tess dairy work Stonehenge sleep and a letter under a carpet",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/tess-dairy-work-stonehenge-sleep-and-a-letter-under-a-carpet.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "returning-a-hired-tuxedo-with-a-missing-stud-after-a-wedding",
-      "title": "Returning a hired tuxedo with a missing stud after a wedding",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/returning-a-hired-tuxedo-with-a-missing-stud-after-a-wedding.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "negotiating-a-house-sitting-arrangement-with-cats-plants-and-post",
-      "title": "Negotiating a house sitting arrangement with cats plants and post",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/negotiating-a-house-sitting-arrangement-with-cats-plants-and-post.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "greater-siren-eel-like-body-mud-aestivation-and-drought-tolerance",
-      "title": "Greater siren: eel-like body, mud aestivation and drought tolerance",
+      "slug": "southern-tree-hyrax-canopy-climbing-night-screams-and-hollow-tree-dens",
+      "title": "Southern tree hyrax: Canopy climbing, night screams and hollow-tree dens",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/greater-siren-eel-like-body-mud-aestivation-and-drought-tolerance.html",
+      "url": "https://d-fly.pages.dev/papers/southern-tree-hyrax-canopy-climbing-night-screams-and-hollow-tree-dens.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,40 +38,10 @@
       "erros": []
     },
     {
-      "slug": "lowland-streaked-tenrec-striped-spines-family-foraging-and-spine-stridulation",
-      "title": "Lowland streaked tenrec: Striped spines, family foraging and spine stridulation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lowland-streaked-tenrec-striped-spines-family-foraging-and-spine-stridulation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "linear-regression-leverage-dominant-observations",
-      "title": "Linear regression leverage and dominant observations in small samples",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/linear-regression-leverage-dominant-observations.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cosmic-microwave-background-b-mode-foreground-separation-from-polarized-dust",
-      "title": "Cosmic microwave background B mode foreground separation from polarized dust",
+      "slug": "deep-ice-neutrino-telescope-optical-module-timing-calibration-drift",
+      "title": "Deep ice neutrino telescope optical module timing calibration drift",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/cosmic-microwave-background-b-mode-foreground-separation-from-polarized-dust.html",
+      "url": "https://d-fly.pages.dev/papers/deep-ice-neutrino-telescope-optical-module-timing-calibration-drift.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "hcn-funny-current-sinoatrial-node-pacemaking-cyclic-nucleotides",
-      "title": "HCN funny current, sinoatrial node pacemaking and heart rate modulation by cyclic nucleotides",
+      "slug": "fmr1-cgg-repeat-silencing-fmrp-translation-fragile-x",
+      "title": "FMR1 CGG repeat silencing, FMRP loss and translational control in fragile X syndrome",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hcn-funny-current-sinoatrial-node-pacemaking-cyclic-nucleotides.html",
+      "url": "https://d-fly.pages.dev/papers/fmr1-cgg-repeat-silencing-fmrp-translation-fragile-x.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "whole-genome-duplication-polyploid-plant-evolution",
-      "title": "Whole genome duplication and polyploid evolution in flowering plants",
+      "slug": "persister-cells-toxin-antitoxin-antibiotic-tolerance",
+      "title": "Persister cells, toxin-antitoxin modules and antibiotic tolerance",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/whole-genome-duplication-polyploid-plant-evolution.html",
+      "url": "https://d-fly.pages.dev/papers/persister-cells-toxin-antitoxin-antibiotic-tolerance.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "lipid-droplets-perilipin-lipolysis-energy-storage",
-      "title": "Lipid Droplets: Perilipin Coats, Lipolysis Control and Cellular Energy Storage",
+      "slug": "usnea-beard-lichen-air-quality-forests",
+      "title": "Usnea beard lichens, hanging thalli and air quality in old forests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lipid-droplets-perilipin-lipolysis-energy-storage.html",
+      "url": "https://d-fly.pages.dev/papers/usnea-beard-lichen-air-quality-forests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "claviceps-ergot-grass-parasite-alkaloids",
-      "title": "Claviceps ergot, grass parasitism and alkaloid contamination of grain",
+      "slug": "painted-frog-tongue-disc-mediterranean-ponds-and-year-round-calling",
+      "title": "Painted frog: tongue disc, Mediterranean ponds and year-round calling",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/claviceps-ergot-grass-parasite-alkaloids.html",
+      "url": "https://d-fly.pages.dev/papers/painted-frog-tongue-disc-mediterranean-ponds-and-year-round-calling.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,55 +113,10 @@
       "erros": []
     },
     {
-      "slug": "two-toed-amphiuma-minute-limbs-mud-burrows-and-swamp-predation",
-      "title": "Two-toed amphiuma: minute limbs, mud burrows and swamp predation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/two-toed-amphiuma-minute-limbs-mud-burrows-and-swamp-predation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "golden-rumped-elephant-shrew-golden-rump-litter-trails-and-trunk-like-nose",
-      "title": "Golden-rumped elephant shrew: Golden rump, litter trails and trunk-like nose",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/golden-rumped-elephant-shrew-golden-rump-litter-trails-and-trunk-like-nose.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bankruptcy-discharge-fresh-start-creditors",
-      "title": "Bankruptcy Discharge: Fresh Starts and the Moral Limits of Debt",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/bankruptcy-discharge-fresh-start-creditors.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "graph-laplacian-spectral-clustering-community-structure",
-      "title": "Graph Laplacian eigenvalues and community structure in a network",
+      "slug": "element-assembly-truss-displacement-crown-load",
+      "title": "Element assembly and truss displacement under a crown load",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://d-fly.pages.dev/papers/graph-laplacian-spectral-clustering-community-structure.html",
+      "url": "https://d-fly.pages.dev/papers/element-assembly-truss-displacement-crown-load.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,25 +128,10 @@
       "erros": []
     },
     {
-      "slug": "booking-a-driving-test-retest-and-asking-about-parallel-parking-practice",
-      "title": "Booking a driving test retest and asking about parallel parking practice",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/booking-a-driving-test-retest-and-asking-about-parallel-parking-practice.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "carotid-sinus-baroreceptors-nucleus-tractus-solitarius-arterial-pressure",
-      "title": "Carotid sinus baroreceptors, nucleus tractus solitarius integration and reflex control of arterial pressure",
+      "slug": "dmpk-ctg-repeat-expansion-mbnl-splicing-myotonic-dystrophy",
+      "title": "DMPK CTG repeat expansion, MBNL sequestration and aberrant splicing in myotonic dystrophy",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/carotid-sinus-baroreceptors-nucleus-tractus-solitarius-arterial-pressure.html",
+      "url": "https://d-fly.pages.dev/papers/dmpk-ctg-repeat-expansion-mbnl-splicing-myotonic-dystrophy.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "plasmodesmata-plant-cell-communication-callose",
-      "title": "Plasmodesmata: Callose Regulation, Symplastic Transport and Plant Cell Communication",
+      "slug": "two-component-phop-magnesium-sensing-bacteria",
+      "title": "Two-component signalling: PhoP-PhoQ magnesium sensing in bacteria",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/plasmodesmata-plant-cell-communication-callose.html",
+      "url": "https://d-fly.pages.dev/papers/two-component-phop-magnesium-sensing-bacteria.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "ustilago-corn-smut-huitlacoche-galls",
-      "title": "Ustilago corn smut galls, huitlacoche food use and maize disease",
+      "slug": "srp-signal-peptide-translocation-endoplasmic-reticulum",
+      "title": "Signal Recognition Particle and Co-translational Translocation into the Endoplasmic Reticulum",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ustilago-corn-smut-huitlacoche-galls.html",
+      "url": "https://d-fly.pages.dev/papers/srp-signal-peptide-translocation-endoplasmic-reticulum.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +173,220 @@
       "erros": []
     },
     {
-      "slug": "mexican-burrowing-toad-ant-specialisation-rain-pool-breeding-and-fossorial-life",
-      "title": "Mexican burrowing toad: ant specialisation, rain-pool breeding and fossorial life",
+      "slug": "cladonia-reindeer-lichen-tundra-grazing",
+      "title": "Cladonia reindeer lichens, tundra mats and winter grazing ecology",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/mexican-burrowing-toad-ant-specialisation-rain-pool-breeding-and-fossorial-life.html",
+      "url": "https://d-fly.pages.dev/papers/cladonia-reindeer-lichen-tundra-grazing.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "yellow-bellied-toad-warning-belly-display-wheel-rut-pools-and-pioneer-breeding",
+      "title": "Yellow-bellied toad: warning belly display, wheel-rut pools and pioneer breeding",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/yellow-bellied-toad-warning-belly-display-wheel-rut-pools-and-pioneer-breeding.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "maned-sloth-dark-mane-canopy-slowness-and-atlantic-forest-endemism",
+      "title": "Maned sloth: Dark mane, canopy slowness and Atlantic Forest endemism",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/maned-sloth-dark-mane-canopy-slowness-and-atlantic-forest-endemism.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wavelet-scales-transient-spikes-signal-records",
+      "title": "Wavelet scales and transient spikes hidden in long signal records",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/wavelet-scales-transient-spikes-signal-records.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gadolinium-loaded-water-cherenkov-neutron-capture-tagging-efficiency",
+      "title": "Gadolinium loaded water Cherenkov neutron capture tagging efficiency",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/gadolinium-loaded-water-cherenkov-neutron-capture-tagging-efficiency.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bacterial-chemotaxis-methylation-adaptation-chey",
+      "title": "Bacterial chemotaxis: receptor methylation, adaptation and CheY control",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bacterial-chemotaxis-methylation-adaptation-chey.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tet-dioxygenase-methylcytosine-hydroxymethylcytosine-demethylation",
+      "title": "TET dioxygenase oxidation of methylcytosine, hydroxymethylcytosine turnover and active DNA demethylation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/tet-dioxygenase-methylcytosine-hydroxymethylcytosine-demethylation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "broussard-technochauvinism-artificial-unintelligence-glitches",
+      "title": "Broussard against Technochauvinism: Artificial Unintelligence and Its Glitches",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/broussard-technochauvinism-artificial-unintelligence-glitches.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lobaria-lungwort-old-forest-indicator",
+      "title": "Lobaria lungwort lichens, cyanobacterial partners and old forest continuity",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/lobaria-lungwort-old-forest-indicator.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silky-anteater-silky-fur-canopy-ants-and-prehensile-tail",
+      "title": "Silky anteater: Silky fur, canopy ants and prehensile tail",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/silky-anteater-silky-fur-canopy-ants-and-prehensile-tail.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fourier-transform-frequency-leakage-window-choice",
+      "title": "Fourier transforms and frequency leakage under window choice",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/fourier-transform-frequency-leakage-window-choice.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bacterial-flagellar-motor-proton-torque-switching",
+      "title": "The bacterial flagellar motor: proton torque and rotational switching",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bacterial-flagellar-motor-proton-torque-switching.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dnmt1-uhrf1-maintenance-methylation-hemimethylated-cpg-inheritance",
+      "title": "DNMT1 UHRF1 maintenance methylation, hemimethylated CpG recognition and epigenetic inheritance through division",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/dnmt1-uhrf1-maintenance-methylation-hemimethylated-cpg-inheritance.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "costanza-chock-design-justice-affordances-dismantling-liberatory",
+      "title": "Costanza-Chock on Design Justice: Affordances, Dismantling and Liberatory Design",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/costanza-chock-design-justice-affordances-dismantling-liberatory.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rhizocarpon-map-lichen-rock-dating",
+      "title": "Rhizocarpon map lichens, rock colonisation and lichenometric dating",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/rhizocarpon-map-lichen-rock-dating.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
