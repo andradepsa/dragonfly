@@ -1,11 +1,11 @@
 {
  "_summary": {
   "catalog_total": 8027,
-  "checked_total": 3204,
-  "failed": 1,
-  "passed": 3203,
-  "remaining_never_checked": 4823,
-  "updated_at": "2026-12-23T03:05:13Z"
+  "checked_total": 3228,
+  "failed": 0,
+  "passed": 3228,
+  "remaining_never_checked": 4799,
+  "updated_at": "2026-12-23T03:08:24Z"
  },
  "papers": {
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -18820,14 +18820,12 @@
   },
   "maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush": {
    "central_url": "https://d-fly.pages.dev/articles/maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush/",
-   "checked_at": "2026-12-23T03:05:13Z",
+   "checked_at": "2026-12-23T03:08:24Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON wrong content-type (text/html; charset=utf-8) at https://d-fly.pages.dev/data/maple-sap-runs-on-freeze-and-thaw-days-at-a-hillside-sugar-bush.json (central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)"
-   ],
+   "errors": [],
    "fingerprint": "a58dfc0911eafa82",
    "published_at": "2026-12-22T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maple sap runs on freeze and thaw days at a hillside sugar bush"
   },
   "marajoara-ceramics-material-culture-amazonian-cosmology-review": {
@@ -23460,6 +23458,16 @@
    "status": "pass",
    "title": "A Polished Stone Axe in a Sambaqui: Coastal Exchange, Craft and Memory in Pre-Colonial Brazil"
   },
+  "polishing-brass-door-handles-with-a-soft-cotton-rag": {
+   "central_url": "https://d-fly.pages.dev/articles/polishing-brass-door-handles-with-a-soft-cotton-rag/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [],
+   "fingerprint": "9a4710673003cae9",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Polishing brass door handles with a soft cotton rag"
+  },
   "politeness-face-saving-english": {
    "central_url": "https://d-fly.pages.dev/articles/politeness-face-saving-english/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -23789,6 +23797,16 @@
    "published_at": "2026-12-22T15:30:00Z",
    "status": "pass",
    "title": "Pottery studio kiln logs and the firing vocabulary written beside cooling shelves"
+  },
+  "potting-tomato-seedlings-into-larger-pots-on-a-potting-bench": {
+   "central_url": "https://d-fly.pages.dev/articles/potting-tomato-seedlings-into-larger-pots-on-a-potting-bench/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [],
+   "fingerprint": "7b528bac9ed3616d",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Potting tomato seedlings into larger pots on a potting bench"
   },
   "powdered-charcoal-surface-area-combustion-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/powdered-charcoal-surface-area-combustion-chemistry-review/",
@@ -24280,6 +24298,16 @@
    "status": "pass",
    "title": "Pruning grape vines in late winter before the sap begins to rise"
   },
+  "pruning-rose-canes-above-an-outward-bud-in-early-spring": {
+   "central_url": "https://d-fly.pages.dev/articles/pruning-rose-canes-above-an-outward-bud-in-early-spring/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [],
+   "fingerprint": "7e6daa93de94ae54",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Pruning rose canes above an outward bud in early spring"
+  },
   "przewalski-horse-reintroduction-steppe-and-genetics": {
    "central_url": "https://d-fly.pages.dev/articles/przewalski-horse-reintroduction-steppe-and-genetics/",
    "checked_at": "2026-12-23T00:02:50Z",
@@ -24710,6 +24738,16 @@
    "status": "pass",
    "title": "Rain chains guiding roof water into a gravel garden bed"
   },
+  "rain-gauge-funnel-area-and-the-depth-recorded-from-a-caught-volume": {
+   "central_url": "https://d-fly.pages.dev/articles/rain-gauge-funnel-area-and-the-depth-recorded-from-a-caught-volume/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "088112999f44abb3",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Rain gauge funnel area and the depth recorded from a caught volume"
+  },
   "rainbow-arc-sun-behind-observer-raindrop-refraction": {
    "central_url": "https://d-fly.pages.dev/articles/rainbow-arc-sun-behind-observer-raindrop-refraction/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -24849,6 +24887,16 @@
    "published_at": "2026-12-21T10:36:05Z",
    "status": "pass",
    "title": "Whose Voice Is Printed? A Reader Letter Edited for Publication and Its Voice Changes"
+  },
+  "reading-a-gas-meter-dial-under-the-stairs-with-a-torch": {
+   "central_url": "https://d-fly.pages.dev/articles/reading-a-gas-meter-dial-under-the-stairs-with-a-torch/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly General Knowledge",
+   "errors": [],
+   "fingerprint": "aaefc4d9d35212ab",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Reading a gas meter dial under the stairs with a torch"
   },
   "reading-comprehension-inference-english": {
    "central_url": "https://d-fly.pages.dev/articles/reading-comprehension-inference-english/",
@@ -25650,6 +25698,16 @@
    "status": "pass",
    "title": "A river water sample taken only at the bridge bank: representativeness, weighting and bias"
   },
+  "river-weir-discharge-as-water-depth-over-the-crest-increases": {
+   "central_url": "https://d-fly.pages.dev/articles/river-weir-discharge-as-water-depth-over-the-crest-increases/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "a7d67a9213e9caec",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "River weir discharge as water depth over the crest increases"
+  },
   "road-crossings-wildlife-connectivity-landscape-permeability": {
    "central_url": "https://d-fly.pages.dev/articles/road-crossings-wildlife-connectivity-landscape-permeability/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -25849,6 +25907,16 @@
    "published_at": "2026-12-22T15:30:00Z",
    "status": "pass",
    "title": "Rowing regatta commentary notes and the stroke rates called from the bank"
+  },
+  "rowing-split-time-as-stroke-rate-rises-on-a-calm-morning-river": {
+   "central_url": "https://d-fly.pages.dev/articles/rowing-split-time-as-stroke-rate-rises-on-a-calm-morning-river/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "9ae4fc43cf2489b2",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Rowing split time as stroke rate rises on a calm morning river"
   },
   "rubbed-balloon-hair-static-electricity-wall-physics-review": {
    "central_url": "https://d-fly.pages.dev/articles/rubbed-balloon-hair-static-electricity-wall-physics-review/",
@@ -26710,6 +26778,16 @@
    "status": "pass",
    "title": "Animal seed dispersal linking fruit, forest regeneration, carbon, and climate resilience"
   },
+  "seed-germination-counts-in-trays-sown-with-a-mixed-meadow-blend": {
+   "central_url": "https://d-fly.pages.dev/articles/seed-germination-counts-in-trays-sown-with-a-mixed-meadow-blend/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "971f82ce37b192c1",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Seed germination counts in trays sown with a mixed meadow blend"
+  },
   "seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust": {
    "central_url": "https://d-fly.pages.dev/articles/seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust/",
    "checked_at": "2026-12-23T00:16:29Z",
@@ -26919,6 +26997,16 @@
    "published_at": "2026-12-21T12:50:00Z",
    "status": "pass",
    "title": "Sexually transmitted infections: prevention, testing, treatment and the biology of stigma"
+  },
+  "shade-netting-layers-over-tomato-rows-and-the-noon-heat-they-spare": {
+   "central_url": "https://d-fly.pages.dev/articles/shade-netting-layers-over-tomato-rows-and-the-noon-heat-they-spare/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "6dbf03997b330df1",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Shade netting layers over tomato rows and the noon heat they spare"
   },
   "shade-trees-over-the-bus-stop-heat-waiting-and-the-unequal-geography-of-comfort": {
    "central_url": "https://d-fly.pages.dev/articles/shade-trees-over-the-bus-stop-heat-waiting-and-the-unequal-geography-of-comfort/",
@@ -27450,6 +27538,16 @@
    "status": "pass",
    "title": "Own Your Moment, If You Are Young: Sneaker Advertising, Success and Exclusion"
   },
+  "snow-fence-height-and-the-drift-that-forms-on-its-sheltered-side": {
+   "central_url": "https://d-fly.pages.dev/articles/snow-fence-height-and-the-drift-that-forms-on-its-sheltered-side/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "7ac88ff4a88c3871",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Snow fence height and the drift that forms on its sheltered side"
+  },
   "snow-leopard-mountains-prey-and-pastoral-conflict": {
    "central_url": "https://d-fly.pages.dev/articles/snow-leopard-mountains-prey-and-pastoral-conflict/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -27640,6 +27738,16 @@
    "status": "pass",
    "title": "Soil formation, erosion, nutrients, and the foundations of food production"
   },
+  "soil-lime-dose-and-the-ph-lift-in-an-acid-vegetable-bed": {
+   "central_url": "https://d-fly.pages.dev/articles/soil-lime-dose-and-the-ph-lift-in-an-acid-vegetable-bed/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "aadde292bfafaea6",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Soil lime dose and the pH lift in an acid vegetable bed"
+  },
   "soil-microbiome-nutrients-plants-and-climate": {
    "central_url": "https://d-fly.pages.dev/articles/soil-microbiome-nutrients-plants-and-climate/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -27689,6 +27797,16 @@
    "published_at": "2026-12-21T14:05:00Z",
    "status": "pass",
    "title": "Stored sunlight keeps lamps and laptops running at a remote school"
+  },
+  "solar-panel-tilt-angle-and-noon-output-on-a-level-workshop-roof": {
+   "central_url": "https://d-fly.pages.dev/articles/solar-panel-tilt-angle-and-noon-output-on-a-level-workshop-roof/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "00ea5afaf9c3686d",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Solar panel tilt angle and noon output on a level workshop roof"
   },
   "solar-traffic-light-battery-blackout-intersection-physics-review": {
    "central_url": "https://d-fly.pages.dev/articles/solar-traffic-light-battery-blackout-intersection-physics-review/",
@@ -27829,6 +27947,16 @@
    "published_at": "2026-12-21T16:00:00Z",
    "status": "pass",
    "title": "Scaling a soup recipe from six bowls to sixty and the limits of proportion"
+  },
+  "sourdough-starter-mass-after-repeated-feedings-in-a-home-kitchen-jar": {
+   "central_url": "https://d-fly.pages.dev/articles/sourdough-starter-mass-after-repeated-feedings-in-a-home-kitchen-jar/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "386b3d71be4e3b3d",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Sourdough starter mass after repeated feedings in a home kitchen jar"
   },
   "southern-cassowary-rainforest-fruit-seed-dispersal-and-casque": {
    "central_url": "https://d-fly.pages.dev/articles/southern-cassowary-rainforest-fruit-seed-dispersal-and-casque/",
@@ -28130,6 +28258,16 @@
    "status": "pass",
    "title": "Springtails in soil food webs: grazing fungi, moving microbes and seeding decomposition"
   },
+  "sprinkler-radius-as-water-pressure-rises-in-a-market-garden": {
+   "central_url": "https://d-fly.pages.dev/articles/sprinkler-radius-as-water-pressure-rises-in-a-market-garden/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "f5706ccb4fc7d742",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Sprinkler radius as water pressure rises in a market garden"
+  },
   "sprinter-first-steps-acceleration-hundred-metres-review": {
    "central_url": "https://d-fly.pages.dev/articles/sprinter-first-steps-acceleration-hundred-metres-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -28190,6 +28328,16 @@
    "status": "pass",
    "title": "Stag beetle (Lucanus cervus): oversized male mandibles and deadwood dependence"
   },
+  "stained-glass-leading-length-around-panes-of-a-rose-window": {
+   "central_url": "https://d-fly.pages.dev/articles/stained-glass-leading-length-around-panes-of-a-rose-window/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "343437159f442963",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Stained glass leading length around panes of a rose window"
+  },
   "stainless-steel-sink-salt-cleaner-passive-film-chemistry-review": {
    "central_url": "https://d-fly.pages.dev/articles/stainless-steel-sink-salt-cleaner-passive-film-chemistry-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -28209,6 +28357,16 @@
    "published_at": "2026-12-21T16:30:00Z",
    "status": "pass",
    "title": "Estimating the age of a star cluster from the colour of its brightest stars: main-sequence turnoff and isochrone fitting"
+  },
+  "star-magnitude-steps-and-the-brightness-ratio-seen-through-binoculars": {
+   "central_url": "https://d-fly.pages.dev/articles/star-magnitude-steps-and-the-brightness-ratio-seen-through-binoculars/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "487e0bc163f7e41e",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Star magnitude steps and the brightness ratio seen through binoculars"
   },
   "stars-twinkling-atmospheric-turbulence-night-sky": {
    "central_url": "https://d-fly.pages.dev/articles/stars-twinkling-atmospheric-turbulence-night-sky/",
@@ -29190,6 +29348,16 @@
    "status": "pass",
    "title": "The Brazilian Telenovela: Television Fiction and Domestic Ritual, 1951-1970"
   },
+  "telescope-mirror-diameter-and-the-faint-stars-within-reach": {
+   "central_url": "https://d-fly.pages.dev/articles/telescope-mirror-diameter-and-the-faint-stars-within-reach/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "265325ebe7e0e42c",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Telescope mirror diameter and the faint stars within reach"
+  },
   "telomere-shortening-captive-parrots-stress-biology-review": {
    "central_url": "https://d-fly.pages.dev/articles/telomere-shortening-captive-parrots-stress-biology-review/",
    "checked_at": "2026-12-22T10:17:02Z",
@@ -29269,6 +29437,16 @@
    "published_at": "2026-12-21T15:00:00Z",
    "status": "pass",
    "title": "Termite mounds as architecture: ventilation, fungus gardens and collective construction"
+  },
+  "terrarium-humidity-decay-after-the-glass-lid-is-vented-at-noon": {
+   "central_url": "https://d-fly.pages.dev/articles/terrarium-humidity-decay-after-the-glass-lid-is-vented-at-noon/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "4ff111c1cecc50ee",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Terrarium humidity decay after the glass lid is vented at noon"
   },
   "testing-a-rain-gauge-against-the-official-station-across-the-valley": {
    "central_url": "https://d-fly.pages.dev/articles/testing-a-rain-gauge-against-the-official-station-across-the-valley/",
@@ -29679,6 +29857,16 @@
    "published_at": "2026-12-21T12:20:00Z",
    "status": "pass",
    "title": "The River Takes the Stage: Adapting a Regional Myth in Theatre"
+  },
+  "theatre-spotlight-cone-radius-on-the-stage-boards-from-the-lighting-bar": {
+   "central_url": "https://d-fly.pages.dev/articles/theatre-spotlight-cone-radius-on-the-stage-boards-from-the-lighting-bar/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "3b53159b4c4f8add",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Theatre spotlight cone radius on the stage boards from the lighting bar"
   },
   "theatre-ticket-adult-child-linear-system-review": {
    "central_url": "https://d-fly.pages.dev/articles/theatre-ticket-adult-child-linear-system-review/",
@@ -31360,6 +31548,16 @@
    "status": "pass",
    "title": "Reading Weekend Rain Graphs in an English Weather Application: Chance, Icons and Decisions"
   },
+  "weather-balloon-ascent-rate-and-the-height-reached-before-burst": {
+   "central_url": "https://d-fly.pages.dev/articles/weather-balloon-ascent-rate-and-the-height-reached-before-burst/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "30f6d00668be8433",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Weather balloon ascent rate and the height reached before burst"
+  },
   "weaver-ants-stitching-leaves-with-silk-from-held-larvae": {
    "central_url": "https://d-fly.pages.dev/articles/weaver-ants-stitching-leaves-with-silk-from-held-larvae/",
    "checked_at": "2026-12-23T01:38:04Z",
@@ -31429,6 +31627,26 @@
    "published_at": "2026-12-21T18:20:00Z",
    "status": "pass",
    "title": "A weightlifter raising a loaded barbell overhead and the meaning of mechanical power"
+  },
+  "weightlifting-plate-loading-combinations-for-a-target-barbell-total": {
+   "central_url": "https://d-fly.pages.dev/articles/weightlifting-plate-loading-combinations-for-a-target-barbell-total/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "ceab060931daa1db",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Weightlifting plate loading combinations for a target barbell total"
+  },
+  "well-pump-drawdown-as-pumping-rate-rises-during-a-dry-summer-week": {
+   "central_url": "https://d-fly.pages.dev/articles/well-pump-drawdown-as-pumping-rate-rises-during-a-dry-summer-week/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "51a5fd3d0ff20007",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Well pump drawdown as pumping rate rises during a dry summer week"
   },
   "wet-beach-sand-firmer-walking-capillary-bridges-grains": {
    "central_url": "https://d-fly.pages.dev/articles/wet-beach-sand-firmer-walking-capillary-bridges-grains/",
@@ -31740,6 +31958,16 @@
    "status": "pass",
    "title": "Wind pollination in grasses: pollen release, flight and capture"
   },
+  "windmill-sail-area-and-the-grinding-rate-on-a-breezy-mill-day": {
+   "central_url": "https://d-fly.pages.dev/articles/windmill-sail-area-and-the-grinding-rate-on-a-breezy-mill-day/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "c4eedf7260335ec2",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Windmill sail area and the grinding rate on a breezy mill day"
+  },
   "windrush-generation-caribbean-migration-britain-1948-1971-citizenship": {
    "central_url": "https://d-fly.pages.dev/articles/windrush-generation-caribbean-migration-britain-1948-1971-citizenship/",
    "checked_at": "2026-12-22T21:05:54Z",
@@ -31949,6 +32177,16 @@
    "published_at": "2026-12-21T12:00:00Z",
    "status": "pass",
    "title": "One celled yeast and rising bread dough: fermentation, gas retention, and domestication"
+  },
+  "yogurt-acidity-growth-during-incubation-in-a-warm-kitchen-oven": {
+   "central_url": "https://d-fly.pages.dev/articles/yogurt-acidity-growth-during-incubation-in-a-warm-kitchen-oven/",
+   "checked_at": "2026-12-23T03:08:24Z",
+   "discipline": "Dragonfly Mathematics",
+   "errors": [],
+   "fingerprint": "b9ca3a417ea38f9a",
+   "published_at": "2026-12-22T15:00:00Z",
+   "status": "pass",
+   "title": "Yogurt acidity growth during incubation in a warm kitchen oven"
   },
   "young-first-job-remote-work-home-career-review": {
    "central_url": "https://d-fly.pages.dev/articles/young-first-job-remote-work-home-career-review/",
