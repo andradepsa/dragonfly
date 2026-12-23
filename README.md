@@ -242,3 +242,24 @@ Caminho fácil para os demais, quando autorizado: o mesmo aviso na saída de out
 - **Ordem Paulo 2026-12-22 20:50 -03:** tirar a pausa do verificador novo `check-central`, ligar ao indexador/identificador (`sync-central.yml` / "Sync central site with discipline papers") e deixar automático — indexador termina com sucesso, verificador roda sozinho (`workflow_run`), sem cron próprio e sem ativação manual.
 - **Incrementos:** nas execuções automáticas o verificador confere os 25 mais recentes (`recent=25`); a verificação geral (`recent=0`) fica só para disparo manual futuro, se o Paulo pedir. `auto_fix` só manual, para não criar loop indexador → verificador → indexador.
 - **Prova/estado:** workflow reativado (sem aviso "disabled manually") e ligado no commit `4a30233`; relatório em `program/check_central_relatorio.md`.
+
+
+## Rotinazinha sync → verificador (organograma)
+
+```mermaid
+flowchart TD
+    A["sync-central.yml<br/>cron 17,47 * * * * ou workflow_dispatch"] --> B["Checkout + setup Python"]
+    B --> C["Sync central papers<br/>program/sync_central.py"]
+    C --> D["Commit central sync se houver mudança"]
+    D --> E{"Tudo success?"}
+    E -- "sim, uma única vez" --> F["Chamar verificador<br/>gh workflow run check-central.yml --ref main"]
+    E -- "não" --> G["Não chama o verificador"]
+    F --> H["check-central.yml<br/>verificador standalone"]
+```
+
+### Relatório — 2026-12-22 21:15 (America/Sao_Paulo, UTC-3)
+
+- `sync-central.yml`: acrescentado só o passo final **Chamar verificador**, com `if: success()`, `GH_TOKEN: ${{ github.token }}` e `gh workflow run check-central.yml --ref main` (commit `ffb3821`, 21:14). É uma chamada única, só quando o indexador termina com sucesso.
+- Permissão mínima autorizada: `actions: write` somada a `contents: write` em `permissions`, para o `github.token` poder disparar o workflow (commit `b7d6a07`, 21:15).
+- `check-central.yml`: conferido nas Actions e **ativo** (o menu do workflow oferece “Disable workflow”; última run vista: #22, success, 21:04). Nenhuma reativação adicional foi necessária nesta subida.
+- Não foi disparada uma run manual do sync só para testar; a chamada acontece na próxima execução do `sync-central` que terminar em `success`.
