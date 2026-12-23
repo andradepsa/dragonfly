@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 04:50:21 -03",
+  "gerado_em": "2026-12-23 04:54:40 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 10616,
+    "catalogo_total": 10630,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6418
+    "restantes": 6407
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6418",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6407",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "nancy-listening-resonance-timbre-sonorous-body",
-      "title": "Nancy on Listening: Resonance, Timbre and the Sonorous Body",
+      "slug": "bad-company-abstraction-principles-logicism",
+      "title": "The Bad Company Objection to Abstraction Principles",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/nancy-listening-resonance-timbre-sonorous-body.html",
+      "url": "https://d-fly.pages.dev/papers/bad-company-abstraction-principles-logicism.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "lycopodium-clubmoss-strobili-spore-powder",
-      "title": "Lycopodium clubmoss strobili, spore powder and slow clonal spread",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/lycopodium-clubmoss-strobili-spore-powder.html",
+      "slug": "boolean-valued-models-forcing-truth",
+      "title": "Boolean-Valued Models, Forcing, and Truth",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/boolean-valued-models-forcing-truth.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "loggerhead-shrike-prey-impaling-hooked-bill-and-grassland-decline",
-      "title": "Loggerhead shrike: prey impaling, hooked bill and grassland decline",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/loggerhead-shrike-prey-impaling-hooked-bill-and-grassland-decline.html",
+      "slug": "blind-analysis-confirmation-bias-physics",
+      "title": "Blind Analysis against Confirmation Bias in Physics",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/blind-analysis-confirmation-bias-physics.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "amazonian-umbrellabird-crest-booming-calls-riverine-forest",
-      "title": "Amazonian umbrellabird crest displays, booming calls and riverine forest",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/amazonian-umbrellabird-crest-booming-calls-riverine-forest.html",
+      "slug": "ai-creativity-generative-models-artistic-authorship",
+      "title": "AI Creativity: Generative Models, Originality, and Artistic Authorship",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/ai-creativity-generative-models-artistic-authorship.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "eastern-glass-lizard-legless-body-tail-shedding-grasslands",
-      "title": "Eastern glass lizard legless form, tail shedding and grassland foraging",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eastern-glass-lizard-legless-body-tail-shedding-grasslands.html",
+      "slug": "anderson-democratic-equality-luck-egalitarianism-relations",
+      "title": "Anderson on Democratic Equality Against Luck Egalitarianism",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/anderson-democratic-equality-luck-egalitarianism-relations.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "eastern-spadefoot-explosive-breeding-burrowing-sandy-soils",
-      "title": "Eastern spadefoot explosive breeding, burrowing and sandy soil refuges",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eastern-spadefoot-explosive-breeding-burrowing-sandy-soils.html",
+      "slug": "anzaldua-borderlands-mestiza-consciousness-identity",
+      "title": "Anzaldua on Borderlands: Mestiza Consciousness and Identity",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/anzaldua-borderlands-mestiza-consciousness-identity.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "geoffroy-spider-monkey-prehensile-tail-canopy-fruit-routes",
-      "title": "Spider monkey prehensile tails, fission groups and canopy fruit routes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/geoffroy-spider-monkey-prehensile-tail-canopy-fruit-routes.html",
+      "slug": "bhabha-hybridity-mimicry-colonial-discourse-ambivalence",
+      "title": "Bhabha on Hybridity, Mimicry, and Colonial Ambivalence",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/bhabha-hybridity-mimicry-colonial-discourse-ambivalence.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "great-tinamou-forest-floor-calls-ground-nest-seed-dispersal",
-      "title": "Great tinamou forest floor calls, ground nests and seed dispersal",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/great-tinamou-forest-floor-calls-ground-nest-seed-dispersal.html",
+      "slug": "blockchain-trust-decentralization-institutional-design",
+      "title": "Blockchain: Trust, Decentralization, and Institutional Design",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/blockchain-trust-decentralization-institutional-design.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "tentacled-snake-snout-tentacles-predictive-strike-and-turbid-lake-life",
-      "title": "Tentacled snake: Snout tentacles, predictive strike and turbid lake life",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/tentacled-snake-snout-tentacles-predictive-strike-and-turbid-lake-life.html",
+      "slug": "care-robots-companionship-dependency-vulnerability",
+      "title": "Care Robots: Companionship, Dependency, and Vulnerability",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/care-robots-companionship-dependency-vulnerability.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "dynamin-clathrin-synaptic-vesicle-endocytosis-auxilin-uncoating",
-      "title": "Dynamin clathrin mediated synaptic vesicle endocytosis, auxilin uncoating and vesicle pool replenishment",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/dynamin-clathrin-synaptic-vesicle-endocytosis-auxilin-uncoating.html",
+      "slug": "astroturfing-fake-grassroots-deception",
+      "title": "Astroturfing: Fake Grassroots Campaigns and Democratic Deception",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/astroturfing-fake-grassroots-deception.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "cell-free-dna-prenatal-screening-fetal-fraction",
-      "title": "Cell-Free DNA Prenatal Screening: Fetal Fraction, Placental Origin and Test Limits",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cell-free-dna-prenatal-screening-fetal-fraction.html",
+      "slug": "child-influencers-earnings-protection",
+      "title": "Child Influencers: Earnings, Consent and a Childhood on Camera",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/child-influencers-earnings-protection.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "cycad-coralloid-roots-cyanobacterial-symbiosis",
-      "title": "Cycad coralloid roots and cyanobacterial symbiosis in nutrient-poor soils",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cycad-coralloid-roots-cyanobacterial-symbiosis.html",
+      "slug": "bullfighting-cultural-heritage-animal-suffering",
+      "title": "Bullfighting: Cultural Heritage Against Animal Suffering",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/bullfighting-cultural-heritage-animal-suffering.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "bohemian-waxwing-nomadic-berry-flocks-waxy-wing-tips-and-seed-dispersal",
-      "title": "Bohemian waxwing: nomadic berry flocks, waxy wing tips and seed dispersal",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bohemian-waxwing-nomadic-berry-flocks-waxy-wing-tips-and-seed-dispersal.html",
+      "slug": "asteroid-mining-property-extraterrestrial-resources",
+      "title": "Asteroid Mining: Property Claims Beyond Earth",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/asteroid-mining-property-extraterrestrial-resources.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "eastern-diamondback-rattlesnake-rattle-warning-ambush-pine-flatwoods",
-      "title": "Eastern diamondback rattlesnake rattle warnings, ambush hunting and pine flatwoods",
+      "slug": "collared-trogon-colour-bands-cavity-nests-montane-forests",
+      "title": "Collared trogon colour bands, cavity nests and montane forest fruit",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/eastern-diamondback-rattlesnake-rattle-warning-ambush-pine-flatwoods.html",
+      "url": "https://d-fly.pages.dev/papers/collared-trogon-colour-bands-cavity-nests-montane-forests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "northern-muriqui-woolly-coat-peaceful-groups-atlantic-forest",
-      "title": "Northern muriqui peaceful groups, leaf feeding and Atlantic forest survival",
+      "slug": "ensatina-ring-species-colour-variation-california-woodlands",
+      "title": "Ensatina ring variation, colour morphs and California woodland salamanders",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/northern-muriqui-woolly-coat-peaceful-groups-atlantic-forest.html",
+      "url": "https://d-fly.pages.dev/papers/ensatina-ring-species-colour-variation-california-woodlands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "oriental-fire-bellied-toad-unkenreflex-bright-belly-pond-breeding",
-      "title": "Oriental fire-bellied toad unkenreflex, bright bellies and pond breeding",
+      "slug": "turquoise-browed-motmot-tail-pendulum-burrow-nests-dry-forest",
+      "title": "Turquoise-browed motmot tail pendulums, burrow nests and dry forest hunting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/oriental-fire-bellied-toad-unkenreflex-bright-belly-pond-breeding.html",
+      "url": "https://d-fly.pages.dev/papers/turquoise-browed-motmot-tail-pendulum-burrow-nests-dry-forest.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "sand-cat-pale-desert-coat-hairy-paws-night-hunting",
-      "title": "Sand cat pale camouflage, hairy paws and night hunting in sandy deserts",
+      "slug": "malleefowl-compost-mound-incubation-bill-thermometry-and-mallee-litter",
+      "title": "Malleefowl: Compost mound incubation, bill thermometry and mallee litter",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/sand-cat-pale-desert-coat-hairy-paws-night-hunting.html",
+      "url": "https://d-fly.pages.dev/papers/malleefowl-compost-mound-incubation-bill-thermometry-and-mallee-litter.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "wattled-jacana-lily-trotting-toes-floating-vegetation-care",
-      "title": "Wattled jacana lily trotting, elongated toes and male chick care",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/wattled-jacana-lily-trotting-toes-floating-vegetation-care.html",
+      "slug": "mulvey-visual-pleasure-scopophilia-gaze-narrative-cinema",
+      "title": "Mulvey on Visual Pleasure: Scopophilia, the Gaze and Narrative Cinema",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/mulvey-visual-pleasure-scopophilia-gaze-narrative-cinema.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "bog-turtle-orange-blotches-sedge-mounds-and-spring-fed-bogs",
-      "title": "Bog turtle: Orange blotches, sedge mounds and spring-fed bogs",
+      "slug": "gnetum-vessels-seed-plant-evolution-tropics",
+      "title": "Gnetum vessels, broad leaves and seed plant evolution in tropical forests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bog-turtle-orange-blotches-sedge-mounds-and-spring-fed-bogs.html",
+      "url": "https://d-fly.pages.dev/papers/gnetum-vessels-seed-plant-evolution-tropics.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "orexin-hypocretin-neurons-sleep-wake-stability-narcolepsy",
-      "title": "Orexin hypocretin neurons, sleep wake stability and narcolepsy from selective neuronal loss",
+      "slug": "banded-krait-snake-eating-habits-banded-warning-and-nocturnal-hunting",
+      "title": "Banded krait: snake-eating habits, banded warning and nocturnal hunting",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/orexin-hypocretin-neurons-sleep-wake-stability-narcolepsy.html",
+      "url": "https://d-fly.pages.dev/papers/banded-krait-snake-eating-habits-banded-warning-and-nocturnal-hunting.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "pharmacogenomics-cyp2d6-drug-metabolism-variation",
-      "title": "Pharmacogenomics of CYP2D6: Inherited Variation in Drug Metabolism and Dosing",
+      "slug": "horned-screamer-horn-projection-spurred-wings-and-floating-marsh-grazing",
+      "title": "Horned screamer: Horn projection, spurred wings and floating marsh grazing",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pharmacogenomics-cyp2d6-drug-metabolism-variation.html",
+      "url": "https://d-fly.pages.dev/papers/horned-screamer-horn-projection-spurred-wings-and-floating-marsh-grazing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "welwitschia-desert-two-leaves-longevity",
-      "title": "Welwitschia mirabilis, two lifelong leaves and fog water in the Namib desert",
+      "slug": "ipsc-reprogramming-yamanaka-factor-pluripotency",
+      "title": "Induced pluripotent stem cells and Yamanaka factor reprogramming",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/welwitschia-desert-two-leaves-longevity.html",
+      "url": "https://d-fly.pages.dev/papers/ipsc-reprogramming-yamanaka-factor-pluripotency.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "kagu-flightless-forest-floor-life-duets-and-introduced-predators",
-      "title": "Kagu: flightless forest floor life, duets and introduced predators",
+      "slug": "piezo2-mechanotransduction-merkel-touch-proprioceptive-feedback",
+      "title": "Piezo2 mechanotransduction, Merkel cell touch encoding and proprioceptive feedback from muscle spindles",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/kagu-flightless-forest-floor-life-duets-and-introduced-predators.html",
+      "url": "https://d-fly.pages.dev/papers/piezo2-mechanotransduction-merkel-touch-proprioceptive-feedback.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "andean-cat-high-rocky-slopes-vizcacha-specialisation",
-      "title": "Andean cat rocky highlands, vizcacha hunting and scarce alpine prey",
+      "slug": "ephedra-desert-shrub-alkaloids-pollination",
+      "title": "Ephedra desert shrubs, alkaloids and pollination drops in arid lands",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/andean-cat-high-rocky-slopes-vizcacha-specialisation.html",
+      "url": "https://d-fly.pages.dev/papers/ephedra-desert-shrub-alkaloids-pollination.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "ball-python-defensive-curling-rodent-hunting-west-african-savanna",
-      "title": "Ball python defensive curling, rodent hunting and West African savanna life",
+      "slug": "eastern-coral-snake-ringed-warning-colours-litter-hunting-and-neurotoxic-venom",
+      "title": "Eastern coral snake: ringed warning colours, litter hunting and neurotoxic venom",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ball-python-defensive-curling-rodent-hunting-west-african-savanna.html",
+      "url": "https://d-fly.pages.dev/papers/eastern-coral-snake-ringed-warning-colours-litter-hunting-and-neurotoxic-venom.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

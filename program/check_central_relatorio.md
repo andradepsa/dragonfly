@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 04:50:21 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 04:54:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10616
+- catalogo_total: 10630
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 04:50:21 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6418
+- restantes: 6407
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6418
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6407
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS nancy-listening-resonance-timbre-sonorous-body
-- titulo: Nancy on Listening: Resonance, Timbre and the Sonorous Body
+### PASS bad-company-abstraction-principles-logicism
+- titulo: The Bad Company Objection to Abstraction Principles
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/nancy-listening-resonance-timbre-sonorous-body.html
+- url: https://d-fly.pages.dev/papers/bad-company-abstraction-principles-logicism.html
 - erro: nenhum
 
-### PASS lycopodium-clubmoss-strobili-spore-powder
-- titulo: Lycopodium clubmoss strobili, spore powder and slow clonal spread
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lycopodium-clubmoss-strobili-spore-powder.html
+### PASS boolean-valued-models-forcing-truth
+- titulo: Boolean-Valued Models, Forcing, and Truth
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/boolean-valued-models-forcing-truth.html
 - erro: nenhum
 
-### PASS loggerhead-shrike-prey-impaling-hooked-bill-and-grassland-decline
-- titulo: Loggerhead shrike: prey impaling, hooked bill and grassland decline
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/loggerhead-shrike-prey-impaling-hooked-bill-and-grassland-decline.html
+### PASS blind-analysis-confirmation-bias-physics
+- titulo: Blind Analysis against Confirmation Bias in Physics
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/blind-analysis-confirmation-bias-physics.html
 - erro: nenhum
 
-### PASS amazonian-umbrellabird-crest-booming-calls-riverine-forest
-- titulo: Amazonian umbrellabird crest displays, booming calls and riverine forest
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/amazonian-umbrellabird-crest-booming-calls-riverine-forest.html
+### PASS ai-creativity-generative-models-artistic-authorship
+- titulo: AI Creativity: Generative Models, Originality, and Artistic Authorship
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/ai-creativity-generative-models-artistic-authorship.html
 - erro: nenhum
 
-### PASS eastern-glass-lizard-legless-body-tail-shedding-grasslands
-- titulo: Eastern glass lizard legless form, tail shedding and grassland foraging
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eastern-glass-lizard-legless-body-tail-shedding-grasslands.html
+### PASS anderson-democratic-equality-luck-egalitarianism-relations
+- titulo: Anderson on Democratic Equality Against Luck Egalitarianism
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/anderson-democratic-equality-luck-egalitarianism-relations.html
 - erro: nenhum
 
-### PASS eastern-spadefoot-explosive-breeding-burrowing-sandy-soils
-- titulo: Eastern spadefoot explosive breeding, burrowing and sandy soil refuges
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eastern-spadefoot-explosive-breeding-burrowing-sandy-soils.html
+### PASS anzaldua-borderlands-mestiza-consciousness-identity
+- titulo: Anzaldua on Borderlands: Mestiza Consciousness and Identity
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/anzaldua-borderlands-mestiza-consciousness-identity.html
 - erro: nenhum
 
-### PASS geoffroy-spider-monkey-prehensile-tail-canopy-fruit-routes
-- titulo: Spider monkey prehensile tails, fission groups and canopy fruit routes
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/geoffroy-spider-monkey-prehensile-tail-canopy-fruit-routes.html
+### PASS bhabha-hybridity-mimicry-colonial-discourse-ambivalence
+- titulo: Bhabha on Hybridity, Mimicry, and Colonial Ambivalence
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/bhabha-hybridity-mimicry-colonial-discourse-ambivalence.html
 - erro: nenhum
 
-### PASS great-tinamou-forest-floor-calls-ground-nest-seed-dispersal
-- titulo: Great tinamou forest floor calls, ground nests and seed dispersal
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/great-tinamou-forest-floor-calls-ground-nest-seed-dispersal.html
+### PASS blockchain-trust-decentralization-institutional-design
+- titulo: Blockchain: Trust, Decentralization, and Institutional Design
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/blockchain-trust-decentralization-institutional-design.html
 - erro: nenhum
 
-### PASS tentacled-snake-snout-tentacles-predictive-strike-and-turbid-lake-life
-- titulo: Tentacled snake: Snout tentacles, predictive strike and turbid lake life
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tentacled-snake-snout-tentacles-predictive-strike-and-turbid-lake-life.html
+### PASS care-robots-companionship-dependency-vulnerability
+- titulo: Care Robots: Companionship, Dependency, and Vulnerability
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/care-robots-companionship-dependency-vulnerability.html
 - erro: nenhum
 
-### PASS dynamin-clathrin-synaptic-vesicle-endocytosis-auxilin-uncoating
-- titulo: Dynamin clathrin mediated synaptic vesicle endocytosis, auxilin uncoating and vesicle pool replenishment
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/dynamin-clathrin-synaptic-vesicle-endocytosis-auxilin-uncoating.html
+### PASS astroturfing-fake-grassroots-deception
+- titulo: Astroturfing: Fake Grassroots Campaigns and Democratic Deception
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/astroturfing-fake-grassroots-deception.html
 - erro: nenhum
 
-### PASS cell-free-dna-prenatal-screening-fetal-fraction
-- titulo: Cell-Free DNA Prenatal Screening: Fetal Fraction, Placental Origin and Test Limits
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cell-free-dna-prenatal-screening-fetal-fraction.html
+### PASS child-influencers-earnings-protection
+- titulo: Child Influencers: Earnings, Consent and a Childhood on Camera
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/child-influencers-earnings-protection.html
 - erro: nenhum
 
-### PASS cycad-coralloid-roots-cyanobacterial-symbiosis
-- titulo: Cycad coralloid roots and cyanobacterial symbiosis in nutrient-poor soils
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cycad-coralloid-roots-cyanobacterial-symbiosis.html
+### PASS bullfighting-cultural-heritage-animal-suffering
+- titulo: Bullfighting: Cultural Heritage Against Animal Suffering
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/bullfighting-cultural-heritage-animal-suffering.html
 - erro: nenhum
 
-### PASS bohemian-waxwing-nomadic-berry-flocks-waxy-wing-tips-and-seed-dispersal
-- titulo: Bohemian waxwing: nomadic berry flocks, waxy wing tips and seed dispersal
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bohemian-waxwing-nomadic-berry-flocks-waxy-wing-tips-and-seed-dispersal.html
+### PASS asteroid-mining-property-extraterrestrial-resources
+- titulo: Asteroid Mining: Property Claims Beyond Earth
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/asteroid-mining-property-extraterrestrial-resources.html
 - erro: nenhum
 
-### PASS eastern-diamondback-rattlesnake-rattle-warning-ambush-pine-flatwoods
-- titulo: Eastern diamondback rattlesnake rattle warnings, ambush hunting and pine flatwoods
+### PASS collared-trogon-colour-bands-cavity-nests-montane-forests
+- titulo: Collared trogon colour bands, cavity nests and montane forest fruit
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eastern-diamondback-rattlesnake-rattle-warning-ambush-pine-flatwoods.html
+- url: https://d-fly.pages.dev/papers/collared-trogon-colour-bands-cavity-nests-montane-forests.html
 - erro: nenhum
 
-### PASS northern-muriqui-woolly-coat-peaceful-groups-atlantic-forest
-- titulo: Northern muriqui peaceful groups, leaf feeding and Atlantic forest survival
+### PASS ensatina-ring-species-colour-variation-california-woodlands
+- titulo: Ensatina ring variation, colour morphs and California woodland salamanders
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/northern-muriqui-woolly-coat-peaceful-groups-atlantic-forest.html
+- url: https://d-fly.pages.dev/papers/ensatina-ring-species-colour-variation-california-woodlands.html
 - erro: nenhum
 
-### PASS oriental-fire-bellied-toad-unkenreflex-bright-belly-pond-breeding
-- titulo: Oriental fire-bellied toad unkenreflex, bright bellies and pond breeding
+### PASS turquoise-browed-motmot-tail-pendulum-burrow-nests-dry-forest
+- titulo: Turquoise-browed motmot tail pendulums, burrow nests and dry forest hunting
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/oriental-fire-bellied-toad-unkenreflex-bright-belly-pond-breeding.html
+- url: https://d-fly.pages.dev/papers/turquoise-browed-motmot-tail-pendulum-burrow-nests-dry-forest.html
 - erro: nenhum
 
-### PASS sand-cat-pale-desert-coat-hairy-paws-night-hunting
-- titulo: Sand cat pale camouflage, hairy paws and night hunting in sandy deserts
+### PASS malleefowl-compost-mound-incubation-bill-thermometry-and-mallee-litter
+- titulo: Malleefowl: Compost mound incubation, bill thermometry and mallee litter
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sand-cat-pale-desert-coat-hairy-paws-night-hunting.html
+- url: https://d-fly.pages.dev/papers/malleefowl-compost-mound-incubation-bill-thermometry-and-mallee-litter.html
 - erro: nenhum
 
-### PASS wattled-jacana-lily-trotting-toes-floating-vegetation-care
-- titulo: Wattled jacana lily trotting, elongated toes and male chick care
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/wattled-jacana-lily-trotting-toes-floating-vegetation-care.html
+### PASS mulvey-visual-pleasure-scopophilia-gaze-narrative-cinema
+- titulo: Mulvey on Visual Pleasure: Scopophilia, the Gaze and Narrative Cinema
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/mulvey-visual-pleasure-scopophilia-gaze-narrative-cinema.html
 - erro: nenhum
 
-### PASS bog-turtle-orange-blotches-sedge-mounds-and-spring-fed-bogs
-- titulo: Bog turtle: Orange blotches, sedge mounds and spring-fed bogs
+### PASS gnetum-vessels-seed-plant-evolution-tropics
+- titulo: Gnetum vessels, broad leaves and seed plant evolution in tropical forests
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bog-turtle-orange-blotches-sedge-mounds-and-spring-fed-bogs.html
+- url: https://d-fly.pages.dev/papers/gnetum-vessels-seed-plant-evolution-tropics.html
 - erro: nenhum
 
-### PASS orexin-hypocretin-neurons-sleep-wake-stability-narcolepsy
-- titulo: Orexin hypocretin neurons, sleep wake stability and narcolepsy from selective neuronal loss
+### PASS banded-krait-snake-eating-habits-banded-warning-and-nocturnal-hunting
+- titulo: Banded krait: snake-eating habits, banded warning and nocturnal hunting
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/orexin-hypocretin-neurons-sleep-wake-stability-narcolepsy.html
+- url: https://d-fly.pages.dev/papers/banded-krait-snake-eating-habits-banded-warning-and-nocturnal-hunting.html
 - erro: nenhum
 
-### PASS pharmacogenomics-cyp2d6-drug-metabolism-variation
-- titulo: Pharmacogenomics of CYP2D6: Inherited Variation in Drug Metabolism and Dosing
+### PASS horned-screamer-horn-projection-spurred-wings-and-floating-marsh-grazing
+- titulo: Horned screamer: Horn projection, spurred wings and floating marsh grazing
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pharmacogenomics-cyp2d6-drug-metabolism-variation.html
+- url: https://d-fly.pages.dev/papers/horned-screamer-horn-projection-spurred-wings-and-floating-marsh-grazing.html
 - erro: nenhum
 
-### PASS welwitschia-desert-two-leaves-longevity
-- titulo: Welwitschia mirabilis, two lifelong leaves and fog water in the Namib desert
+### PASS ipsc-reprogramming-yamanaka-factor-pluripotency
+- titulo: Induced pluripotent stem cells and Yamanaka factor reprogramming
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/welwitschia-desert-two-leaves-longevity.html
+- url: https://d-fly.pages.dev/papers/ipsc-reprogramming-yamanaka-factor-pluripotency.html
 - erro: nenhum
 
-### PASS kagu-flightless-forest-floor-life-duets-and-introduced-predators
-- titulo: Kagu: flightless forest floor life, duets and introduced predators
+### PASS piezo2-mechanotransduction-merkel-touch-proprioceptive-feedback
+- titulo: Piezo2 mechanotransduction, Merkel cell touch encoding and proprioceptive feedback from muscle spindles
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/kagu-flightless-forest-floor-life-duets-and-introduced-predators.html
+- url: https://d-fly.pages.dev/papers/piezo2-mechanotransduction-merkel-touch-proprioceptive-feedback.html
 - erro: nenhum
 
-### PASS andean-cat-high-rocky-slopes-vizcacha-specialisation
-- titulo: Andean cat rocky highlands, vizcacha hunting and scarce alpine prey
+### PASS ephedra-desert-shrub-alkaloids-pollination
+- titulo: Ephedra desert shrubs, alkaloids and pollination drops in arid lands
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/andean-cat-high-rocky-slopes-vizcacha-specialisation.html
+- url: https://d-fly.pages.dev/papers/ephedra-desert-shrub-alkaloids-pollination.html
 - erro: nenhum
 
-### PASS ball-python-defensive-curling-rodent-hunting-west-african-savanna
-- titulo: Ball python defensive curling, rodent hunting and West African savanna life
+### PASS eastern-coral-snake-ringed-warning-colours-litter-hunting-and-neurotoxic-venom
+- titulo: Eastern coral snake: ringed warning colours, litter hunting and neurotoxic venom
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ball-python-defensive-curling-rodent-hunting-west-african-savanna.html
+- url: https://d-fly.pages.dev/papers/eastern-coral-snake-ringed-warning-colours-litter-hunting-and-neurotoxic-venom.html
 - erro: nenhum
