@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 01:13:04 -03",
+  "gerado_em": "2026-12-23 01:24:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9680,
+    "catalogo_total": 9723,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6057
+    "restantes": 6075
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6057",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6075",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "fur-farming-bans-animal-cruelty",
-      "title": "Banning Fur Farming: Luxury Pelts and Caged Wild Animals",
+      "slug": "qualified-immunity-police-accountability",
+      "title": "Qualified Immunity: Shielding Officials or Blocking Accountability",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/fur-farming-bans-animal-cruelty.html",
+      "url": "https://d-fly.pages.dev/papers/qualified-immunity-police-accountability.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "insulin-price-rationing-access-justice",
-      "title": "Rationing Insulin by Price: Survival Medicine and Market Failure",
+      "slug": "salary-transparency-pay-equity-negotiation",
+      "title": "Salary Transparency: Publishing Pay Bands Against Hidden Inequality",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/insulin-price-rationing-access-justice.html",
+      "url": "https://d-fly.pages.dev/papers/salary-transparency-pay-equity-negotiation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "lead-pipe-replacement-neighborhood-priority",
-      "title": "Replacing Lead Pipes: Which Neighbourhoods Drink Safe Water First",
+      "slug": "supermajority-filibuster-minority-veto",
+      "title": "The Filibuster: Minority Veto or Deliberative Brake",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/lead-pipe-replacement-neighborhood-priority.html",
+      "url": "https://d-fly.pages.dev/papers/supermajority-filibuster-minority-veto.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "live-animal-export-ships-welfare",
-      "title": "Live Animal Exports by Sea: Long Voyages and Moral Distance",
+      "slug": "tobacco-generational-sales-ban-endgame",
+      "title": "A Smoke-Free Generation: Banning Tobacco Sales by Birth Year",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/live-animal-export-ships-welfare.html",
+      "url": "https://d-fly.pages.dev/papers/tobacco-generational-sales-ban-endgame.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "mandatory-minimum-sentences-judicial-discretion",
-      "title": "Mandatory Minimums: Sentencing Floors and the Vanishing Judge",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/mandatory-minimum-sentences-judicial-discretion.html",
+      "slug": "cuban-hutia-island-scrub-herbivory-family-groups-and-hunting-pressure",
+      "title": "Cuban hutia: island scrub herbivory, family groups and hunting pressure",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/cuban-hutia-island-scrub-herbivory-family-groups-and-hunting-pressure.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "octopus-farming-sentience-aquaculture",
-      "title": "Farming Octopuses: Sentience, Solitude and Industrial Aquaculture",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/octopus-farming-sentience-aquaculture.html",
+      "slug": "plains-viscacha-colonial-burrows-facial-stripes-and-grassland-engineering",
+      "title": "Plains viscacha: colonial burrows, facial stripes and grassland engineering",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/plains-viscacha-colonial-burrows-facial-stripes-and-grassland-engineering.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "open-adoption-records-birth-certificates",
-      "title": "Open Adoption Records: Identity, Secrecy and Original Birth Certificates",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/open-adoption-records-birth-certificates.html",
+      "slug": "argonaut-paper-shell-egg-cases-pelagic-life",
+      "title": "Argonaut paper shells, egg cases and life in the open ocean",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/argonaut-paper-shell-egg-cases-pelagic-life.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "paid-parental-leave-fathers-care",
-      "title": "Paid Leave for Fathers: Care Work and the Gender Pay Gap",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/paid-parental-leave-fathers-care.html",
+      "slug": "aureococcus-brown-tide-blooms-seagrass-shading",
+      "title": "Aureococcus brown tides, tiny algae and seagrass shading",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/aureococcus-brown-tide-blooms-seagrass-shading.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "pfas-pollution-polluter-pays-cleanup",
-      "title": "Forever Chemicals: PFAS Cleanup and the Polluter-Pays Principle",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/pfas-pollution-polluter-pays-cleanup.html",
+      "slug": "basket-star-branching-arms-plankton-capture",
+      "title": "Basket stars, branching arms and plankton capture in deep water",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/basket-star-branching-arms-plankton-capture.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "school-admissions-lotteries-oversubscribed-places",
-      "title": "Lotteries for School Places: Fair Chances at Oversubscribed Schools",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/school-admissions-lotteries-oversubscribed-places.html",
+      "slug": "bathymodiolus-cold-seep-mussels-methane-symbionts",
+      "title": "Bathymodiolus cold seep mussels and methane-oxidising symbionts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bathymodiolus-cold-seep-mussels-methane-symbionts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "sports-betting-advertising-gambling-harm",
-      "title": "Betting Ads Everywhere: Sports Gambling and Manufactured Addiction",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/sports-betting-advertising-gambling-harm.html",
+      "slug": "blanket-octopus-sexual-dimorphism-venomous-tentacles",
+      "title": "Blanket octopus extreme sexual dimorphism and borrowed venom",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/blanket-octopus-sexual-dimorphism-venomous-tentacles.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "sugar-tax-regressivity-health-inequality",
-      "title": "Taxing Sugar: Regressive Prices and Unequal Health",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/sugar-tax-regressivity-health-inequality.html",
+      "slug": "blue-ringed-octopus-tetrodotoxin-tide-pools",
+      "title": "Blue-ringed octopus tetrodotoxin, warning rings and tide pool hunting",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/blue-ringed-octopus-tetrodotoxin-tide-pools.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "union-recognition-card-check-employer-campaigns",
-      "title": "Recognizing Unions by Card Check: Worker Voice Without Intimidation",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/union-recognition-card-check-employer-campaigns.html",
+      "slug": "bobbit-worm-ambush-jaws-sediment-burrows",
+      "title": "Bobbit worms, ambush jaws and burrows in reef sediments",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bobbit-worm-ambush-jaws-sediment-burrows.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "urban-tree-canopy-heat-equity-neighbourhoods",
-      "title": "Shade as Justice: Tree Canopy and Heat in Poor Neighbourhoods",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/urban-tree-canopy-heat-equity-neighbourhoods.html",
+      "slug": "christmas-tree-worm-coral-burrows-feather-crowns",
+      "title": "Christmas tree worms, coral burrows and feather-like crowns",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/christmas-tree-worm-coral-burrows-feather-crowns.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "asylum-detention-alternatives-liberty",
-      "title": "Detaining Asylum Seekers: Liberty, Flight Risk and Alternatives",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/asylum-detention-alternatives-liberty.html",
+      "slug": "clione-sea-angel-pteropod-predation-arctic",
+      "title": "Clione sea angels, wing-like parapodia and pteropod predation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/clione-sea-angel-pteropod-predation-arctic.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "ballot-signature-matching-voter-cure",
-      "title": "Signature Matching on Mail Ballots: Fraud Prevention or Quiet Disenfranchisement",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/ballot-signature-matching-voter-cure.html",
+      "slug": "cymothoa-tongue-eating-isopod-fish-parasite",
+      "title": "Cymothoa tongue-eating isopods and fish mouth parasitism",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/cymothoa-tongue-eating-isopod-fish-parasite.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "birthright-citizenship-stateless-children",
-      "title": "Born Here, Belonging Nowhere: Birthright Citizenship and Stateless Children",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/birthright-citizenship-stateless-children.html",
+      "slug": "daphnia-water-flea-clonal-reproduction-ponds",
+      "title": "Daphnia water fleas, clonal reproduction and pond food webs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/daphnia-water-flea-clonal-reproduction-ponds.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "campaign-finance-disclosure-dark-money",
-      "title": "Dark Money in Elections: Disclosure, Speech and Political Equality",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/campaign-finance-disclosure-dark-money.html",
+      "slug": "decorator-crab-camouflage-sponges-algae-reefs",
+      "title": "Decorator crabs, living camouflage and sponge gardens on reefs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/decorator-crab-camouflage-sponges-algae-reefs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "civil-asset-forfeiture-property-due-process",
-      "title": "Civil Asset Forfeiture: Taking Property Without Convicting Its Owner",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/civil-asset-forfeiture-property-due-process.html",
+      "slug": "diadema-antillarum-long-spined-urchin-grazing",
+      "title": "Diadema long-spined urchins, grazing and Caribbean reef recovery",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/diadema-antillarum-long-spined-urchin-grazing.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "compulsory-national-service-civic-formation",
-      "title": "Compulsory National Service: Civic Formation or Forced Labour",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/compulsory-national-service-civic-formation.html",
+      "slug": "dobsonfly-hellgrammite-larvae-oxygenated-streams",
+      "title": "Dobsonfly hellgrammite larvae and oxygen-rich rocky streams",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/dobsonfly-hellgrammite-larvae-oxygenated-streams.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "emotion-recognition-schools-workplaces-ban",
-      "title": "Reading Faces by Machine: Emotion Recognition in Schools and Workplaces",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/emotion-recognition-schools-workplaces-ban.html",
+      "slug": "doliolid-jet-propulsion-alternating-generations-plankton",
+      "title": "Doliolids, jet propulsion and alternating generations in plankton",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/doliolid-jet-propulsion-alternating-generations-plankton.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "inheritance-tax-dynastic-wealth-opportunity",
-      "title": "Taxing Inheritance: Dynastic Wealth and Equal Starting Points",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/inheritance-tax-dynastic-wealth-opportunity.html",
+      "slug": "dumbo-octopus-ear-fins-abyssal-seafloor",
+      "title": "Dumbo octopus ear-like fins and life above abyssal seafloors",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/dumbo-octopus-ear-fins-abyssal-seafloor.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "liver-transplant-alcohol-abstinence-rules",
-      "title": "Six Months Sober: Alcohol Abstinence Rules in Liver Allocation",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/liver-transplant-alcohol-abstinence-rules.html",
+      "slug": "elysia-chlorotica-kleptoplasty-stolen-chloroplasts",
+      "title": "Elysia chlorotica kleptoplasty and stolen algal chloroplasts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/elysia-chlorotica-kleptoplasty-stolen-chloroplasts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "nonconsensual-intimate-images-deepfake-remedy",
-      "title": "Synthetic Intimate Images: Deepfake Abuse and the Right to Removal",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/nonconsensual-intimate-images-deepfake-remedy.html",
+      "slug": "fiddler-crab-major-claw-signalling-mudflats",
+      "title": "Fiddler crab major claws, waving displays and mudflat burrows",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/fiddler-crab-major-claw-signalling-mudflats.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "polygenic-embryo-screening-trait-selection",
-      "title": "Polygenic Embryo Screening: Choosing Children by Predicted Traits",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/polygenic-embryo-screening-trait-selection.html",
+      "slug": "fire-coral-millepora-hydrocoral-stinging-reefs",
+      "title": "Fire corals, hydrocoral skeletons and stinging reef surfaces",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/fire-coral-millepora-hydrocoral-stinging-reefs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

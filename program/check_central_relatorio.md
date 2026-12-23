@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 01:13:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 01:24:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9680
+- catalogo_total: 9723
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 01:13:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6057
+- restantes: 6075
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6057
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6075
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS fur-farming-bans-animal-cruelty
-- titulo: Banning Fur Farming: Luxury Pelts and Caged Wild Animals
+### PASS qualified-immunity-police-accountability
+- titulo: Qualified Immunity: Shielding Officials or Blocking Accountability
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/fur-farming-bans-animal-cruelty.html
+- url: https://d-fly.pages.dev/papers/qualified-immunity-police-accountability.html
 - erro: nenhum
 
-### PASS insulin-price-rationing-access-justice
-- titulo: Rationing Insulin by Price: Survival Medicine and Market Failure
+### PASS salary-transparency-pay-equity-negotiation
+- titulo: Salary Transparency: Publishing Pay Bands Against Hidden Inequality
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/insulin-price-rationing-access-justice.html
+- url: https://d-fly.pages.dev/papers/salary-transparency-pay-equity-negotiation.html
 - erro: nenhum
 
-### PASS lead-pipe-replacement-neighborhood-priority
-- titulo: Replacing Lead Pipes: Which Neighbourhoods Drink Safe Water First
+### PASS supermajority-filibuster-minority-veto
+- titulo: The Filibuster: Minority Veto or Deliberative Brake
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/lead-pipe-replacement-neighborhood-priority.html
+- url: https://d-fly.pages.dev/papers/supermajority-filibuster-minority-veto.html
 - erro: nenhum
 
-### PASS live-animal-export-ships-welfare
-- titulo: Live Animal Exports by Sea: Long Voyages and Moral Distance
+### PASS tobacco-generational-sales-ban-endgame
+- titulo: A Smoke-Free Generation: Banning Tobacco Sales by Birth Year
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/live-animal-export-ships-welfare.html
+- url: https://d-fly.pages.dev/papers/tobacco-generational-sales-ban-endgame.html
 - erro: nenhum
 
-### PASS mandatory-minimum-sentences-judicial-discretion
-- titulo: Mandatory Minimums: Sentencing Floors and the Vanishing Judge
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/mandatory-minimum-sentences-judicial-discretion.html
+### PASS cuban-hutia-island-scrub-herbivory-family-groups-and-hunting-pressure
+- titulo: Cuban hutia: island scrub herbivory, family groups and hunting pressure
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cuban-hutia-island-scrub-herbivory-family-groups-and-hunting-pressure.html
 - erro: nenhum
 
-### PASS octopus-farming-sentience-aquaculture
-- titulo: Farming Octopuses: Sentience, Solitude and Industrial Aquaculture
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/octopus-farming-sentience-aquaculture.html
+### PASS plains-viscacha-colonial-burrows-facial-stripes-and-grassland-engineering
+- titulo: Plains viscacha: colonial burrows, facial stripes and grassland engineering
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/plains-viscacha-colonial-burrows-facial-stripes-and-grassland-engineering.html
 - erro: nenhum
 
-### PASS open-adoption-records-birth-certificates
-- titulo: Open Adoption Records: Identity, Secrecy and Original Birth Certificates
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/open-adoption-records-birth-certificates.html
+### PASS argonaut-paper-shell-egg-cases-pelagic-life
+- titulo: Argonaut paper shells, egg cases and life in the open ocean
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/argonaut-paper-shell-egg-cases-pelagic-life.html
 - erro: nenhum
 
-### PASS paid-parental-leave-fathers-care
-- titulo: Paid Leave for Fathers: Care Work and the Gender Pay Gap
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/paid-parental-leave-fathers-care.html
+### PASS aureococcus-brown-tide-blooms-seagrass-shading
+- titulo: Aureococcus brown tides, tiny algae and seagrass shading
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/aureococcus-brown-tide-blooms-seagrass-shading.html
 - erro: nenhum
 
-### PASS pfas-pollution-polluter-pays-cleanup
-- titulo: Forever Chemicals: PFAS Cleanup and the Polluter-Pays Principle
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/pfas-pollution-polluter-pays-cleanup.html
+### PASS basket-star-branching-arms-plankton-capture
+- titulo: Basket stars, branching arms and plankton capture in deep water
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/basket-star-branching-arms-plankton-capture.html
 - erro: nenhum
 
-### PASS school-admissions-lotteries-oversubscribed-places
-- titulo: Lotteries for School Places: Fair Chances at Oversubscribed Schools
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/school-admissions-lotteries-oversubscribed-places.html
+### PASS bathymodiolus-cold-seep-mussels-methane-symbionts
+- titulo: Bathymodiolus cold seep mussels and methane-oxidising symbionts
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bathymodiolus-cold-seep-mussels-methane-symbionts.html
 - erro: nenhum
 
-### PASS sports-betting-advertising-gambling-harm
-- titulo: Betting Ads Everywhere: Sports Gambling and Manufactured Addiction
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/sports-betting-advertising-gambling-harm.html
+### PASS blanket-octopus-sexual-dimorphism-venomous-tentacles
+- titulo: Blanket octopus extreme sexual dimorphism and borrowed venom
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/blanket-octopus-sexual-dimorphism-venomous-tentacles.html
 - erro: nenhum
 
-### PASS sugar-tax-regressivity-health-inequality
-- titulo: Taxing Sugar: Regressive Prices and Unequal Health
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/sugar-tax-regressivity-health-inequality.html
+### PASS blue-ringed-octopus-tetrodotoxin-tide-pools
+- titulo: Blue-ringed octopus tetrodotoxin, warning rings and tide pool hunting
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/blue-ringed-octopus-tetrodotoxin-tide-pools.html
 - erro: nenhum
 
-### PASS union-recognition-card-check-employer-campaigns
-- titulo: Recognizing Unions by Card Check: Worker Voice Without Intimidation
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/union-recognition-card-check-employer-campaigns.html
+### PASS bobbit-worm-ambush-jaws-sediment-burrows
+- titulo: Bobbit worms, ambush jaws and burrows in reef sediments
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bobbit-worm-ambush-jaws-sediment-burrows.html
 - erro: nenhum
 
-### PASS urban-tree-canopy-heat-equity-neighbourhoods
-- titulo: Shade as Justice: Tree Canopy and Heat in Poor Neighbourhoods
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/urban-tree-canopy-heat-equity-neighbourhoods.html
+### PASS christmas-tree-worm-coral-burrows-feather-crowns
+- titulo: Christmas tree worms, coral burrows and feather-like crowns
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/christmas-tree-worm-coral-burrows-feather-crowns.html
 - erro: nenhum
 
-### PASS asylum-detention-alternatives-liberty
-- titulo: Detaining Asylum Seekers: Liberty, Flight Risk and Alternatives
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/asylum-detention-alternatives-liberty.html
+### PASS clione-sea-angel-pteropod-predation-arctic
+- titulo: Clione sea angels, wing-like parapodia and pteropod predation
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/clione-sea-angel-pteropod-predation-arctic.html
 - erro: nenhum
 
-### PASS ballot-signature-matching-voter-cure
-- titulo: Signature Matching on Mail Ballots: Fraud Prevention or Quiet Disenfranchisement
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/ballot-signature-matching-voter-cure.html
+### PASS cymothoa-tongue-eating-isopod-fish-parasite
+- titulo: Cymothoa tongue-eating isopods and fish mouth parasitism
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cymothoa-tongue-eating-isopod-fish-parasite.html
 - erro: nenhum
 
-### PASS birthright-citizenship-stateless-children
-- titulo: Born Here, Belonging Nowhere: Birthright Citizenship and Stateless Children
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/birthright-citizenship-stateless-children.html
+### PASS daphnia-water-flea-clonal-reproduction-ponds
+- titulo: Daphnia water fleas, clonal reproduction and pond food webs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/daphnia-water-flea-clonal-reproduction-ponds.html
 - erro: nenhum
 
-### PASS campaign-finance-disclosure-dark-money
-- titulo: Dark Money in Elections: Disclosure, Speech and Political Equality
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/campaign-finance-disclosure-dark-money.html
+### PASS decorator-crab-camouflage-sponges-algae-reefs
+- titulo: Decorator crabs, living camouflage and sponge gardens on reefs
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/decorator-crab-camouflage-sponges-algae-reefs.html
 - erro: nenhum
 
-### PASS civil-asset-forfeiture-property-due-process
-- titulo: Civil Asset Forfeiture: Taking Property Without Convicting Its Owner
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/civil-asset-forfeiture-property-due-process.html
+### PASS diadema-antillarum-long-spined-urchin-grazing
+- titulo: Diadema long-spined urchins, grazing and Caribbean reef recovery
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/diadema-antillarum-long-spined-urchin-grazing.html
 - erro: nenhum
 
-### PASS compulsory-national-service-civic-formation
-- titulo: Compulsory National Service: Civic Formation or Forced Labour
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/compulsory-national-service-civic-formation.html
+### PASS dobsonfly-hellgrammite-larvae-oxygenated-streams
+- titulo: Dobsonfly hellgrammite larvae and oxygen-rich rocky streams
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/dobsonfly-hellgrammite-larvae-oxygenated-streams.html
 - erro: nenhum
 
-### PASS emotion-recognition-schools-workplaces-ban
-- titulo: Reading Faces by Machine: Emotion Recognition in Schools and Workplaces
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/emotion-recognition-schools-workplaces-ban.html
+### PASS doliolid-jet-propulsion-alternating-generations-plankton
+- titulo: Doliolids, jet propulsion and alternating generations in plankton
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/doliolid-jet-propulsion-alternating-generations-plankton.html
 - erro: nenhum
 
-### PASS inheritance-tax-dynastic-wealth-opportunity
-- titulo: Taxing Inheritance: Dynastic Wealth and Equal Starting Points
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/inheritance-tax-dynastic-wealth-opportunity.html
+### PASS dumbo-octopus-ear-fins-abyssal-seafloor
+- titulo: Dumbo octopus ear-like fins and life above abyssal seafloors
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/dumbo-octopus-ear-fins-abyssal-seafloor.html
 - erro: nenhum
 
-### PASS liver-transplant-alcohol-abstinence-rules
-- titulo: Six Months Sober: Alcohol Abstinence Rules in Liver Allocation
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/liver-transplant-alcohol-abstinence-rules.html
+### PASS elysia-chlorotica-kleptoplasty-stolen-chloroplasts
+- titulo: Elysia chlorotica kleptoplasty and stolen algal chloroplasts
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/elysia-chlorotica-kleptoplasty-stolen-chloroplasts.html
 - erro: nenhum
 
-### PASS nonconsensual-intimate-images-deepfake-remedy
-- titulo: Synthetic Intimate Images: Deepfake Abuse and the Right to Removal
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/nonconsensual-intimate-images-deepfake-remedy.html
+### PASS fiddler-crab-major-claw-signalling-mudflats
+- titulo: Fiddler crab major claws, waving displays and mudflat burrows
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/fiddler-crab-major-claw-signalling-mudflats.html
 - erro: nenhum
 
-### PASS polygenic-embryo-screening-trait-selection
-- titulo: Polygenic Embryo Screening: Choosing Children by Predicted Traits
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/polygenic-embryo-screening-trait-selection.html
+### PASS fire-coral-millepora-hydrocoral-stinging-reefs
+- titulo: Fire corals, hydrocoral skeletons and stinging reef surfaces
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/fire-coral-millepora-hydrocoral-stinging-reefs.html
 - erro: nenhum
