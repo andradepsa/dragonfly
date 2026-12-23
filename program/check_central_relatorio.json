@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 00:41:33 -03",
+  "gerado_em": "2026-12-23 00:47:03 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9273,
+    "catalogo_total": 9397,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 5750
+    "restantes": 5849
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5750",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 5849",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "acetabularia-acetabulum-giant-cell-nucleus-morphogenesis",
-      "title": "Acetabularia acetabulum, a giant single cell that builds a cap",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/acetabularia-acetabulum-giant-cell-nucleus-morphogenesis.html",
+      "slug": "ambiguity-lexical-structural-meaning",
+      "title": "Ambiguity in Language: Lexical, Structural and Pragmatic Sources",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/ambiguity-lexical-structural-meaning.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "ascophyllum-nodosum-egg-wrack-harvest-longevity",
-      "title": "Ascophyllum nodosum, egg wrack longevity and seaweed harvest",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/ascophyllum-nodosum-egg-wrack-harvest-longevity.html",
+      "slug": "multiple-comparisons-false-discovery-control",
+      "title": "Multiple Comparisons: False Discovery and Error Control",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/multiple-comparisons-false-discovery-control.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "azotobacter-vinelandii-cysts-alginate-oxygen-protection",
-      "title": "Azotobacter vinelandii, cysts, alginate and oxygen protection",
+      "slug": "kalanchoe-daigremontiana-plantlets-leaf-margin-cloning",
+      "title": "Kalanchoe daigremontiana, plantlets cloned along leaf margins",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/azotobacter-vinelandii-cysts-alginate-oxygen-protection.html",
+      "url": "https://d-fly.pages.dev/papers/kalanchoe-daigremontiana-plantlets-leaf-margin-cloning.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "bacillus-thuringiensis-cry-toxins-insect-biocontrol",
-      "title": "Bacillus thuringiensis, crystal toxins and insect biocontrol",
+      "slug": "lemna-minor-duckweed-clonal-growth-nutrient-removal",
+      "title": "Lemna minor, duckweed fronds, clonal growth and nutrient removal",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bacillus-thuringiensis-cry-toxins-insect-biocontrol.html",
+      "url": "https://d-fly.pages.dev/papers/lemna-minor-duckweed-clonal-growth-nutrient-removal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "bdellovibrio-bacteriovorus-predatory-bacteria-prey-invasion",
-      "title": "Bdellovibrio bacteriovorus, a predatory bacterium that invades prey",
+      "slug": "massospora-cicadina-cicada-fungus-behaviour-manipulation",
+      "title": "Massospora cicadina, a fungus that turns cicadas into spore spreaders",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/bdellovibrio-bacteriovorus-predatory-bacteria-prey-invasion.html",
+      "url": "https://d-fly.pages.dev/papers/massospora-cicadina-cicada-fungus-behaviour-manipulation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "biological-soil-crusts-dryland-surface-stability-carbon",
-      "title": "Biological soil crusts, dryland stability, carbon and nitrogen inputs",
+      "slug": "mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam",
+      "title": "Mesembryanthemum crystallinum, salt bladders and a switch to CAM",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/biological-soil-crusts-dryland-surface-stability-carbon.html",
+      "url": "https://d-fly.pages.dev/papers/mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "caulerpa-taxifolia-invasive-siphonous-algae-mediterranean",
-      "title": "Caulerpa taxifolia, an invasive siphonous alga in the Mediterranean",
+      "slug": "metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils",
+      "title": "Metasequoia glyptostroboides, a fossil tree found alive in China",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/caulerpa-taxifolia-invasive-siphonous-algae-mediterranean.html",
+      "url": "https://d-fly.pages.dev/papers/metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "caulobacter-crescentus-stalked-cell-cycle-dimorphism",
-      "title": "Caulobacter crescentus, stalked cells and asymmetric division",
+      "slug": "mimosa-pudica-pulvini-touch-leaflet-folding",
+      "title": "Mimosa pudica, pulvini motors and touch-sensitive leaflet folding",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/caulobacter-crescentus-stalked-cell-cycle-dimorphism.html",
+      "url": "https://d-fly.pages.dev/papers/mimosa-pudica-pulvini-touch-leaflet-folding.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "chara-vulgaris-stonewort-calcified-meadows-ponds",
-      "title": "Chara vulgaris, stonewort meadows and calcified pond stems",
+      "slug": "penicillium-roqueforti-blue-cheese-cave-ripening",
+      "title": "Penicillium roqueforti, blue veins and cave ripening of cheese",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/chara-vulgaris-stonewort-calcified-meadows-ponds.html",
+      "url": "https://d-fly.pages.dev/papers/penicillium-roqueforti-blue-cheese-cave-ripening.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "cryphonectria-parasitica-chestnut-blight-hypovirus-control",
-      "title": "Cryphonectria parasitica, chestnut blight and virus-based control",
+      "slug": "pilobolus-crystallinus-dung-cannon-light-aimed-spores",
+      "title": "Pilobolus crystallinus, a dung fungus that aims its spore cannon at light",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cryphonectria-parasitica-chestnut-blight-hypovirus-control.html",
+      "url": "https://d-fly.pages.dev/papers/pilobolus-crystallinus-dung-cannon-light-aimed-spores.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "didymosphenia-geminata-rock-snot-stalk-mats-rivers",
-      "title": "Didymosphenia geminata, rock snot stalks and river mat outbreaks",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/didymosphenia-geminata-rock-snot-stalk-mats-rivers.html",
+      "slug": "manipulation-arguments-zygote-argument-history",
+      "title": "Manipulation Arguments, the Zygote Case and the History of the Will",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/manipulation-arguments-zygote-argument-history.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "euglena-gracilis-eyespot-paramylon-mixotrophy",
-      "title": "Euglena gracilis, eyespot navigation and paramylon storage",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/euglena-gracilis-eyespot-paramylon-mixotrophy.html",
+      "slug": "essence-modality-finean-distinction",
+      "title": "Essence Beyond Necessity: Finean Distinctions in Modal Metaphysics",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/essence-modality-finean-distinction.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "frankia-alni-actinorhizal-nodules-alder-roots",
-      "title": "Frankia alni, actinorhizal nodules and nitrogen for alder trees",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/frankia-alni-actinorhizal-nodules-alder-roots.html",
+      "slug": "universals-tropes-resemblance-classes",
+      "title": "Tropes, Resemblance Classes and the Grounds of Property Agreement",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/universals-tropes-resemblance-classes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "fucus-vesiculosus-bladder-wrack-shore-zonation",
-      "title": "Fucus vesiculosus, bladder wrack zonation on rocky shores",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/fucus-vesiculosus-bladder-wrack-shore-zonation.html",
+      "slug": "anaesthetic-depth-perturbational-complexity-index",
+      "title": "Perturbational Complexity and the Clinical Measurement of Anaesthetic Depth",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/anaesthetic-depth-perturbational-complexity-index.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "geobacter-sulfurreducens-electric-biofilms-iron-reduction",
-      "title": "Geobacter sulfurreducens, electric biofilms and iron reduction",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/geobacter-sulfurreducens-electric-biofilms-iron-reduction.html",
+      "slug": "blindsight-residual-vision-awareness-dissociation",
+      "title": "Blindsight and Residual Vision: Acting on What Is Not Seen",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/blindsight-residual-vision-awareness-dissociation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "gluconacetobacter-diazotrophicus-sugarcane-endophyte-nitrogen",
-      "title": "Gluconacetobacter diazotrophicus, a sugarcane endophyte fixing nitrogen",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gluconacetobacter-diazotrophicus-sugarcane-endophyte-nitrogen.html",
+      "slug": "causal-exclusion-mental-causation-closure",
+      "title": "Causal Closure, Exclusion and the Efficacy of Mental Properties",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/causal-exclusion-mental-causation-closure.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "myxococcus-xanthus-social-predation-fruiting-bodies",
-      "title": "Myxococcus xanthus, social predation and fruiting body formation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/myxococcus-xanthus-social-predation-fruiting-bodies.html",
+      "slug": "closed-timelike-curves-causal-loops-metaphysics",
+      "title": "Closed Timelike Curves and the Metaphysics of Causal Loops",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/closed-timelike-curves-causal-loops-metaphysics.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "phytophthora-ramorum-sudden-oak-death-spread",
-      "title": "Phytophthora ramorum, sudden oak death and nursery plant spread",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/phytophthora-ramorum-sudden-oak-death-spread.html",
+      "slug": "counterfactual-causation-preemption-backup",
+      "title": "Preemption, Backup Causes and Counterfactual Theories of Causation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/counterfactual-causation-preemption-backup.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "pseudomonas-fluorescens-root-siderophores-disease-suppression",
-      "title": "Pseudomonas fluorescens, root siderophores and disease suppression",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/pseudomonas-fluorescens-root-siderophores-disease-suppression.html",
+      "slug": "depersonalization-self-alienation-phenomenology",
+      "title": "Depersonalization and Self-Alienation: When Experience Feels Unreal",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/depersonalization-self-alienation-phenomenology.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "aldrovanda-vesiculosa-snap-trap-aquatic-carnivory",
-      "title": "Aldrovanda vesiculosa, snap traps and rootless aquatic carnivory",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/aldrovanda-vesiculosa-snap-trap-aquatic-carnivory.html",
+      "slug": "dreaming-phenomenology-absent-stimulus-worlds",
+      "title": "Dreaming as World Simulation: Phenomenology Without Present Stimuli",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/dreaming-phenomenology-absent-stimulus-worlds.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "aspergillus-fumigatus-compost-thermophile-spore-allergy",
-      "title": "Aspergillus fumigatus, compost heat, airborne spores and allergy",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/aspergillus-fumigatus-compost-thermophile-spore-allergy.html",
+      "slug": "frankfurt-cases-robust-alternatives",
+      "title": "Frankfurt Cases and the Robustness of Alternative Possibilities",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/frankfurt-cases-robust-alternatives.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "erodium-cicutarium-hygroscopic-awn-seed-burial",
-      "title": "Erodium cicutarium, hygroscopic awns that drill seeds into soil",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/erodium-cicutarium-hygroscopic-awn-seed-burial.html",
+      "slug": "free-will-neuroscience-readiness-potential-revisited",
+      "title": "Readiness Potentials and Volition: What Neuroscience Can and Cannot Show",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/free-will-neuroscience-readiness-potential-revisited.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "genlisea-repens-corkscrew-traps-soil-protozoa",
-      "title": "Genlisea repens, corkscrew traps that harvest soil protozoa",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/genlisea-repens-corkscrew-traps-soil-protozoa.html",
+      "slug": "grapheme-colour-synaesthesia-perceptual-contents",
+      "title": "Grapheme-Colour Synaesthesia and the Individuation of Perceptual Contents",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/grapheme-colour-synaesthesia-perceptual-contents.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "hydnophytum-formicarum-ant-chambers-caudex",
-      "title": "Hydnophytum formicarum, ant chambers inside a swollen caudex",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hydnophytum-formicarum-ant-chambers-caudex.html",
+      "slug": "grounding-priority-fundamentality-levels",
+      "title": "Grounding, Priority and the Search for a Fundamental Level",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/grounding-priority-fundamentality-levels.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "impatiens-capensis-explosive-pod-seed-scatter",
-      "title": "Impatiens capensis, explosive pods and ballistic seed scatter",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/impatiens-capensis-explosive-pod-seed-scatter.html",
+      "slug": "laws-of-nature-governing-humean-best-system",
+      "title": "Governing Laws Versus Humean Regularities in Nature",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/laws-of-nature-governing-humean-best-system.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 00:41:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 00:47:03 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9273
+- catalogo_total: 9397
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 00:41:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 5750
+- restantes: 5849
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5750
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 5849
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS acetabularia-acetabulum-giant-cell-nucleus-morphogenesis
-- titulo: Acetabularia acetabulum, a giant single cell that builds a cap
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/acetabularia-acetabulum-giant-cell-nucleus-morphogenesis.html
+### PASS ambiguity-lexical-structural-meaning
+- titulo: Ambiguity in Language: Lexical, Structural and Pragmatic Sources
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/ambiguity-lexical-structural-meaning.html
 - erro: nenhum
 
-### PASS ascophyllum-nodosum-egg-wrack-harvest-longevity
-- titulo: Ascophyllum nodosum, egg wrack longevity and seaweed harvest
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ascophyllum-nodosum-egg-wrack-harvest-longevity.html
+### PASS multiple-comparisons-false-discovery-control
+- titulo: Multiple Comparisons: False Discovery and Error Control
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/multiple-comparisons-false-discovery-control.html
 - erro: nenhum
 
-### PASS azotobacter-vinelandii-cysts-alginate-oxygen-protection
-- titulo: Azotobacter vinelandii, cysts, alginate and oxygen protection
+### PASS kalanchoe-daigremontiana-plantlets-leaf-margin-cloning
+- titulo: Kalanchoe daigremontiana, plantlets cloned along leaf margins
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/azotobacter-vinelandii-cysts-alginate-oxygen-protection.html
+- url: https://d-fly.pages.dev/papers/kalanchoe-daigremontiana-plantlets-leaf-margin-cloning.html
 - erro: nenhum
 
-### PASS bacillus-thuringiensis-cry-toxins-insect-biocontrol
-- titulo: Bacillus thuringiensis, crystal toxins and insect biocontrol
+### PASS lemna-minor-duckweed-clonal-growth-nutrient-removal
+- titulo: Lemna minor, duckweed fronds, clonal growth and nutrient removal
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bacillus-thuringiensis-cry-toxins-insect-biocontrol.html
+- url: https://d-fly.pages.dev/papers/lemna-minor-duckweed-clonal-growth-nutrient-removal.html
 - erro: nenhum
 
-### PASS bdellovibrio-bacteriovorus-predatory-bacteria-prey-invasion
-- titulo: Bdellovibrio bacteriovorus, a predatory bacterium that invades prey
+### PASS massospora-cicadina-cicada-fungus-behaviour-manipulation
+- titulo: Massospora cicadina, a fungus that turns cicadas into spore spreaders
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bdellovibrio-bacteriovorus-predatory-bacteria-prey-invasion.html
+- url: https://d-fly.pages.dev/papers/massospora-cicadina-cicada-fungus-behaviour-manipulation.html
 - erro: nenhum
 
-### PASS biological-soil-crusts-dryland-surface-stability-carbon
-- titulo: Biological soil crusts, dryland stability, carbon and nitrogen inputs
+### PASS mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam
+- titulo: Mesembryanthemum crystallinum, salt bladders and a switch to CAM
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/biological-soil-crusts-dryland-surface-stability-carbon.html
+- url: https://d-fly.pages.dev/papers/mesembryanthemum-crystallinum-ice-plant-salt-bladders-cam.html
 - erro: nenhum
 
-### PASS caulerpa-taxifolia-invasive-siphonous-algae-mediterranean
-- titulo: Caulerpa taxifolia, an invasive siphonous alga in the Mediterranean
+### PASS metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils
+- titulo: Metasequoia glyptostroboides, a fossil tree found alive in China
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/caulerpa-taxifolia-invasive-siphonous-algae-mediterranean.html
+- url: https://d-fly.pages.dev/papers/metasequoia-glyptostroboides-dawn-redwood-rediscovery-fossils.html
 - erro: nenhum
 
-### PASS caulobacter-crescentus-stalked-cell-cycle-dimorphism
-- titulo: Caulobacter crescentus, stalked cells and asymmetric division
+### PASS mimosa-pudica-pulvini-touch-leaflet-folding
+- titulo: Mimosa pudica, pulvini motors and touch-sensitive leaflet folding
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/caulobacter-crescentus-stalked-cell-cycle-dimorphism.html
+- url: https://d-fly.pages.dev/papers/mimosa-pudica-pulvini-touch-leaflet-folding.html
 - erro: nenhum
 
-### PASS chara-vulgaris-stonewort-calcified-meadows-ponds
-- titulo: Chara vulgaris, stonewort meadows and calcified pond stems
+### PASS penicillium-roqueforti-blue-cheese-cave-ripening
+- titulo: Penicillium roqueforti, blue veins and cave ripening of cheese
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/chara-vulgaris-stonewort-calcified-meadows-ponds.html
+- url: https://d-fly.pages.dev/papers/penicillium-roqueforti-blue-cheese-cave-ripening.html
 - erro: nenhum
 
-### PASS cryphonectria-parasitica-chestnut-blight-hypovirus-control
-- titulo: Cryphonectria parasitica, chestnut blight and virus-based control
+### PASS pilobolus-crystallinus-dung-cannon-light-aimed-spores
+- titulo: Pilobolus crystallinus, a dung fungus that aims its spore cannon at light
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cryphonectria-parasitica-chestnut-blight-hypovirus-control.html
+- url: https://d-fly.pages.dev/papers/pilobolus-crystallinus-dung-cannon-light-aimed-spores.html
 - erro: nenhum
 
-### PASS didymosphenia-geminata-rock-snot-stalk-mats-rivers
-- titulo: Didymosphenia geminata, rock snot stalks and river mat outbreaks
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/didymosphenia-geminata-rock-snot-stalk-mats-rivers.html
+### PASS manipulation-arguments-zygote-argument-history
+- titulo: Manipulation Arguments, the Zygote Case and the History of the Will
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/manipulation-arguments-zygote-argument-history.html
 - erro: nenhum
 
-### PASS euglena-gracilis-eyespot-paramylon-mixotrophy
-- titulo: Euglena gracilis, eyespot navigation and paramylon storage
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/euglena-gracilis-eyespot-paramylon-mixotrophy.html
+### PASS essence-modality-finean-distinction
+- titulo: Essence Beyond Necessity: Finean Distinctions in Modal Metaphysics
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/essence-modality-finean-distinction.html
 - erro: nenhum
 
-### PASS frankia-alni-actinorhizal-nodules-alder-roots
-- titulo: Frankia alni, actinorhizal nodules and nitrogen for alder trees
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/frankia-alni-actinorhizal-nodules-alder-roots.html
+### PASS universals-tropes-resemblance-classes
+- titulo: Tropes, Resemblance Classes and the Grounds of Property Agreement
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/universals-tropes-resemblance-classes.html
 - erro: nenhum
 
-### PASS fucus-vesiculosus-bladder-wrack-shore-zonation
-- titulo: Fucus vesiculosus, bladder wrack zonation on rocky shores
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/fucus-vesiculosus-bladder-wrack-shore-zonation.html
+### PASS anaesthetic-depth-perturbational-complexity-index
+- titulo: Perturbational Complexity and the Clinical Measurement of Anaesthetic Depth
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/anaesthetic-depth-perturbational-complexity-index.html
 - erro: nenhum
 
-### PASS geobacter-sulfurreducens-electric-biofilms-iron-reduction
-- titulo: Geobacter sulfurreducens, electric biofilms and iron reduction
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/geobacter-sulfurreducens-electric-biofilms-iron-reduction.html
+### PASS blindsight-residual-vision-awareness-dissociation
+- titulo: Blindsight and Residual Vision: Acting on What Is Not Seen
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/blindsight-residual-vision-awareness-dissociation.html
 - erro: nenhum
 
-### PASS gluconacetobacter-diazotrophicus-sugarcane-endophyte-nitrogen
-- titulo: Gluconacetobacter diazotrophicus, a sugarcane endophyte fixing nitrogen
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gluconacetobacter-diazotrophicus-sugarcane-endophyte-nitrogen.html
+### PASS causal-exclusion-mental-causation-closure
+- titulo: Causal Closure, Exclusion and the Efficacy of Mental Properties
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/causal-exclusion-mental-causation-closure.html
 - erro: nenhum
 
-### PASS myxococcus-xanthus-social-predation-fruiting-bodies
-- titulo: Myxococcus xanthus, social predation and fruiting body formation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/myxococcus-xanthus-social-predation-fruiting-bodies.html
+### PASS closed-timelike-curves-causal-loops-metaphysics
+- titulo: Closed Timelike Curves and the Metaphysics of Causal Loops
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/closed-timelike-curves-causal-loops-metaphysics.html
 - erro: nenhum
 
-### PASS phytophthora-ramorum-sudden-oak-death-spread
-- titulo: Phytophthora ramorum, sudden oak death and nursery plant spread
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/phytophthora-ramorum-sudden-oak-death-spread.html
+### PASS counterfactual-causation-preemption-backup
+- titulo: Preemption, Backup Causes and Counterfactual Theories of Causation
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/counterfactual-causation-preemption-backup.html
 - erro: nenhum
 
-### PASS pseudomonas-fluorescens-root-siderophores-disease-suppression
-- titulo: Pseudomonas fluorescens, root siderophores and disease suppression
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pseudomonas-fluorescens-root-siderophores-disease-suppression.html
+### PASS depersonalization-self-alienation-phenomenology
+- titulo: Depersonalization and Self-Alienation: When Experience Feels Unreal
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/depersonalization-self-alienation-phenomenology.html
 - erro: nenhum
 
-### PASS aldrovanda-vesiculosa-snap-trap-aquatic-carnivory
-- titulo: Aldrovanda vesiculosa, snap traps and rootless aquatic carnivory
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/aldrovanda-vesiculosa-snap-trap-aquatic-carnivory.html
+### PASS dreaming-phenomenology-absent-stimulus-worlds
+- titulo: Dreaming as World Simulation: Phenomenology Without Present Stimuli
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/dreaming-phenomenology-absent-stimulus-worlds.html
 - erro: nenhum
 
-### PASS aspergillus-fumigatus-compost-thermophile-spore-allergy
-- titulo: Aspergillus fumigatus, compost heat, airborne spores and allergy
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/aspergillus-fumigatus-compost-thermophile-spore-allergy.html
+### PASS frankfurt-cases-robust-alternatives
+- titulo: Frankfurt Cases and the Robustness of Alternative Possibilities
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/frankfurt-cases-robust-alternatives.html
 - erro: nenhum
 
-### PASS erodium-cicutarium-hygroscopic-awn-seed-burial
-- titulo: Erodium cicutarium, hygroscopic awns that drill seeds into soil
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/erodium-cicutarium-hygroscopic-awn-seed-burial.html
+### PASS free-will-neuroscience-readiness-potential-revisited
+- titulo: Readiness Potentials and Volition: What Neuroscience Can and Cannot Show
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/free-will-neuroscience-readiness-potential-revisited.html
 - erro: nenhum
 
-### PASS genlisea-repens-corkscrew-traps-soil-protozoa
-- titulo: Genlisea repens, corkscrew traps that harvest soil protozoa
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/genlisea-repens-corkscrew-traps-soil-protozoa.html
+### PASS grapheme-colour-synaesthesia-perceptual-contents
+- titulo: Grapheme-Colour Synaesthesia and the Individuation of Perceptual Contents
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/grapheme-colour-synaesthesia-perceptual-contents.html
 - erro: nenhum
 
-### PASS hydnophytum-formicarum-ant-chambers-caudex
-- titulo: Hydnophytum formicarum, ant chambers inside a swollen caudex
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/hydnophytum-formicarum-ant-chambers-caudex.html
+### PASS grounding-priority-fundamentality-levels
+- titulo: Grounding, Priority and the Search for a Fundamental Level
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/grounding-priority-fundamentality-levels.html
 - erro: nenhum
 
-### PASS impatiens-capensis-explosive-pod-seed-scatter
-- titulo: Impatiens capensis, explosive pods and ballistic seed scatter
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/impatiens-capensis-explosive-pod-seed-scatter.html
+### PASS laws-of-nature-governing-humean-best-system
+- titulo: Governing Laws Versus Humean Regularities in Nature
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/laws-of-nature-governing-humean-best-system.html
 - erro: nenhum
