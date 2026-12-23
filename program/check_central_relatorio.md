@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 21:40:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 21:53:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7267
+- catalogo_total: 7316
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 21:40:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4465
+- restantes: 4489
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4465
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4489
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS hot-air-balloon-burner-buoyancy-rise-and-descent
-- titulo: Why a hot-air balloon rises when its burner fires and sinks as the envelope cools
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/hot-air-balloon-burner-buoyancy-rise-and-descent.html
-- erro: nenhum
-
-### PASS magnetic-knife-strip-holding-blade-friction-kitchen-wall
-- titulo: How a magnetic knife strip holds a steel blade on the kitchen wall
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/magnetic-knife-strip-holding-blade-friction-kitchen-wall.html
-- erro: nenhum
-
-### PASS red-kite-forked-tail-scavenging-and-reintroduction-success
-- titulo: Red kite forked tail, scavenging flights and reintroduction success
+### PASS golden-eagle-mountain-hunting-rabbit-prey-and-wind-farms
+- titulo: Golden eagle mountain hunting, rabbit prey and wind-farm risk
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/red-kite-forked-tail-scavenging-and-reintroduction-success.html
+- url: https://d-fly.pages.dev/papers/golden-eagle-mountain-hunting-rabbit-prey-and-wind-farms.html
 - erro: nenhum
 
-### PASS ringtail-rock-dens-night-hunting-desert-canyons
-- titulo: Ringtail rock dens, night hunting and desert canyon survival
+### PASS eurasian-griffon-vulture-cliff-colonies-carrion-and-poisoning
+- titulo: Eurasian griffon vulture cliff colonies, carrion and poisoning risk
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ringtail-rock-dens-night-hunting-desert-canyons.html
+- url: https://d-fly.pages.dev/papers/eurasian-griffon-vulture-cliff-colonies-carrion-and-poisoning.html
 - erro: nenhum
 
-### PASS common-swift-aerial-life-screaming-parties-and-roof-nesting
-- titulo: Common swift aerial life, screaming parties and nesting under roofs
+### PASS muskox-arctic-herds-qiviut-insulation-defence-circles
+- titulo: Muskox Arctic herds, qiviut insulation and predator defence circles
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/common-swift-aerial-life-screaming-parties-and-roof-nesting.html
+- url: https://d-fly.pages.dev/papers/muskox-arctic-herds-qiviut-insulation-defence-circles.html
 - erro: nenhum
 
-### PASS barn-swallow-mud-nests-insect-flights-and-barn-dependence
-- titulo: Barn swallow mud nests, insect hunting and dependence on farm buildings
+### PASS brown-pelican-pouch-diving-coastal-colonies-and-oil-spills
+- titulo: Brown pelican plunge diving, throat pouch and coastal colony threats
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/barn-swallow-mud-nests-insect-flights-and-barn-dependence.html
+- url: https://d-fly.pages.dev/papers/brown-pelican-pouch-diving-coastal-colonies-and-oil-spills.html
 - erro: nenhum
 
-### PASS northern-raccoon-dexterous-foraging-urban-wetlands
-- titulo: Northern raccoon dexterous foraging, urban adaptation and wetland omnivory
+### PASS great-cormorant-underwater-pursuit-colonies-and-fishery-conflict
+- titulo: Great cormorant underwater pursuit, colonies and fishery conflict
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/northern-raccoon-dexterous-foraging-urban-wetlands.html
+- url: https://d-fly.pages.dev/papers/great-cormorant-underwater-pursuit-colonies-and-fishery-conflict.html
 - erro: nenhum
 
-### PASS eurasian-blackbird-dawn-song-leaf-litter-and-garden-territories
-- titulo: Eurasian blackbird dawn song, leaf-litter foraging and garden territories
+### PASS bighorn-sheep-cliff-climbing-ram-contests-alpine-forage
+- titulo: Bighorn sheep cliff climbing, ram contests and alpine forage ecology
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eurasian-blackbird-dawn-song-leaf-litter-and-garden-territories.html
+- url: https://d-fly.pages.dev/papers/bighorn-sheep-cliff-climbing-ram-contests-alpine-forage.html
 - erro: nenhum
 
-### PASS american-bison-grazing-herds-wallows-prairie-engineering
-- titulo: American bison grazing herds, wallows and prairie ecosystem engineering
+### PASS eurasian-spoonbill-sweeping-bill-shallow-wetlands-and-colonies
+- titulo: Eurasian spoonbill sweeping bill, shallow wetlands and colony recovery
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/american-bison-grazing-herds-wallows-prairie-engineering.html
+- url: https://d-fly.pages.dev/papers/eurasian-spoonbill-sweeping-bill-shallow-wetlands-and-colonies.html
 - erro: nenhum
 
-### PASS european-starling-murmurations-iridescence-and-invasive-spread
-- titulo: European starling murmurations, iridescent plumage and invasive spread
+### PASS mountain-goat-alpine-climbing-mineral-licks-cliff-refuges
+- titulo: Mountain goat alpine climbing, mineral licks and cliff refuge survival
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/european-starling-murmurations-iridescence-and-invasive-spread.html
+- url: https://d-fly.pages.dev/papers/mountain-goat-alpine-climbing-mineral-licks-cliff-refuges.html
 - erro: nenhum
 
-### PASS house-sparrow-colonial-nesting-seed-diets-and-city-declines
-- titulo: House sparrow colonial nesting, seed diets and puzzling city declines
+### PASS glossy-ibis-iridescent-plumage-marsh-probing-and-range-expansion
+- titulo: Glossy ibis iridescent plumage, marsh probing and range expansion
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/house-sparrow-colonial-nesting-seed-diets-and-city-declines.html
+- url: https://d-fly.pages.dev/papers/glossy-ibis-iridescent-plumage-marsh-probing-and-range-expansion.html
 - erro: nenhum
 
-### PASS moose-wetland-browsing-antler-cycles-northern-forests
-- titulo: Moose wetland browsing, antler cycles and northern forest survival
+### PASS grey-heron-still-hunting-heronries-and-fish-ponds
+- titulo: Grey heron still hunting, treetop heronries and fish-pond conflict
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/moose-wetland-browsing-antler-cycles-northern-forests.html
+- url: https://d-fly.pages.dev/papers/grey-heron-still-hunting-heronries-and-fish-ponds.html
 - erro: nenhum
 
-### PASS atlantic-canary-song-learning-island-origins-and-cage-history
-- titulo: Atlantic canary song learning, island origins and cage-bird history
+### PASS white-lipped-peccary-herd-movements-fruit-tracking-seeds
+- titulo: White-lipped peccary herd movements, fruit tracking and forest seed predation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/atlantic-canary-song-learning-island-origins-and-cage-history.html
+- url: https://d-fly.pages.dev/papers/white-lipped-peccary-herd-movements-fruit-tracking-seeds.html
 - erro: nenhum
 
-### PASS elk-bugling-herds-mountain-migration-grassland-browsing
-- titulo: Elk bugling herds, mountain migration and grassland browsing ecology
+### PASS little-egret-white-plumes-shallow-hunting-and-plume-trade-history
+- titulo: Little egret white plumes, shallow-water hunting and the plume trade
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/elk-bugling-herds-mountain-migration-grassland-browsing.html
+- url: https://d-fly.pages.dev/papers/little-egret-white-plumes-shallow-hunting-and-plume-trade-history.html
 - erro: nenhum
 
-### PASS zebra-finch-song-learning-pair-bonds-and-arid-grasslands
-- titulo: Zebra finch song learning, lifelong pair bonds and arid grassland life
+### PASS common-ostrich-flightless-running-savanna-eggs-and-communal-nests
+- titulo: Common ostrich flightless running, savanna eggs and communal nesting
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/zebra-finch-song-learning-pair-bonds-and-arid-grasslands.html
+- url: https://d-fly.pages.dev/papers/common-ostrich-flightless-running-savanna-eggs-and-communal-nests.html
 - erro: nenhum
 
-### PASS gouldian-finch-rainbow-plumage-hollow-nests-and-fire-regimes
-- titulo: Gouldian finch rainbow plumage, tree hollows and fire regime management
+### PASS collared-peccary-scent-marking-desert-foraging-herds
+- titulo: Collared peccary scent marking, desert foraging and social herd defence
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gouldian-finch-rainbow-plumage-hollow-nests-and-fire-regimes.html
+- url: https://d-fly.pages.dev/papers/collared-peccary-scent-marking-desert-foraging-herds.html
 - erro: nenhum
 
-### PASS caribou-tundra-migrations-lichen-feeding-calving-fidelity
-- titulo: Caribou tundra migrations, lichen feeding and calving ground fidelity
+### PASS emu-wandering-grazing-drum-calls-and-father-only-care
+- titulo: Emu wandering grazing, booming drum calls and father-only chick care
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/caribou-tundra-migrations-lichen-feeding-calving-fidelity.html
+- url: https://d-fly.pages.dev/papers/emu-wandering-grazing-drum-calls-and-father-only-care.html
 - erro: nenhum
 
-### PASS northern-cardinal-red-plumage-seed-bill-and-winter-song
-- titulo: Northern cardinal red plumage, seed-cracking bill and winter song
+### PASS guanaco-patagonian-grazing-social-herds-arid-steppe
+- titulo: Guanaco Patagonian grazing, social herds and arid steppe survival
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/northern-cardinal-red-plumage-seed-bill-and-winter-song.html
+- url: https://d-fly.pages.dev/papers/guanaco-patagonian-grazing-social-herds-arid-steppe.html
 - erro: nenhum
 
-### PASS blue-jay-acorn-caching-mimicry-and-forest-regeneration
-- titulo: Blue jay acorn caching, hawk mimicry and oak forest regeneration
+### PASS greater-rhea-grassland-grazing-male-incubation-and-farmland
+- titulo: Greater rhea grassland grazing, male incubation and farmland pressures
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/blue-jay-acorn-caching-mimicry-and-forest-regeneration.html
+- url: https://d-fly.pages.dev/papers/greater-rhea-grassland-grazing-male-incubation-and-farmland.html
 - erro: nenhum
 
-### PASS white-tailed-deer-edge-browsing-antlers-forest-regeneration
-- titulo: White-tailed deer edge browsing, antler growth and forest regeneration pressure
+### PASS indian-peafowl-train-display-eye-spots-and-forest-edge-life
+- titulo: Indian peafowl train display, eye-spots and forest-edge life
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/white-tailed-deer-edge-browsing-antlers-forest-regeneration.html
+- url: https://d-fly.pages.dev/papers/indian-peafowl-train-display-eye-spots-and-forest-edge-life.html
 - erro: nenhum
 
-### PASS eastern-bluebird-nest-boxes-insect-hunting-and-open-woodland
-- titulo: Eastern bluebird nest boxes, insect hunting and open woodland recovery
+### PASS giant-anteater-ant-feeding-claw-defence-cerrado
+- titulo: Giant anteater ant feeding, claw defence and Cerrado grassland survival
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/eastern-bluebird-nest-boxes-insect-hunting-and-open-woodland.html
+- url: https://d-fly.pages.dev/papers/giant-anteater-ant-feeding-claw-defence-cerrado.html
 - erro: nenhum
 
-### PASS marsh-deer-floodplain-grazing-splayed-hooves-refuges
-- titulo: Marsh deer floodplain grazing, splayed hooves and wetland refuge survival
+### PASS red-junglefowl-forest-ancestor-of-chickens-and-hybridisation
+- titulo: Red junglefowl forest life, chicken ancestry and hybridisation risk
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/marsh-deer-floodplain-grazing-splayed-hooves-refuges.html
+- url: https://d-fly.pages.dev/papers/red-junglefowl-forest-ancestor-of-chickens-and-hybridisation.html
 - erro: nenhum
 
-### PASS great-horned-owl-tufted-ears-powerful-talons-and-early-nesting
-- titulo: Great horned owl ear tufts, powerful talons and midwinter nesting
+### PASS rock-pigeon-cliff-ancestry-city-flocks-and-homing-ability
+- titulo: Rock pigeon cliff ancestry, city flocks and homing navigation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/great-horned-owl-tufted-ears-powerful-talons-and-early-nesting.html
+- url: https://d-fly.pages.dev/papers/rock-pigeon-cliff-ancestry-city-flocks-and-homing-ability.html
 - erro: nenhum
 
-### PASS bald-eagle-fish-piracy-nest-trees-and-ddt-recovery
-- titulo: Bald eagle fish piracy, giant nests and recovery after DDT
+### PASS nine-banded-armadillo-burrowing-insect-foraging-quadruplets
+- titulo: Nine-banded armadillo burrowing, insect foraging and quadruplet reproduction
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/bald-eagle-fish-piracy-nest-trees-and-ddt-recovery.html
+- url: https://d-fly.pages.dev/papers/nine-banded-armadillo-burrowing-insect-foraging-quadruplets.html
 - erro: nenhum
 
-### PASS huemul-andean-browsing-cliff-refuges-patagonian-recovery
-- titulo: Huemul Andean browsing, cliff refuges and Patagonian population recovery
+### PASS monarch-butterfly-danaus-plexippus-continental-migration-and
+- titulo: Monarch butterfly (Danaus plexippus): continental migration and sun-compass navigation
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/huemul-andean-browsing-cliff-refuges-patagonian-recovery.html
+- url: https://d-fly.pages.dev/papers/monarch-butterfly-danaus-plexippus-continental-migration-and.html
+- erro: nenhum
+
+### PASS pink-fairy-armadillo-sand-swimming-burrow-life-argentina
+- titulo: Pink fairy armadillo sand swimming, burrow life and arid Argentine survival
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/pink-fairy-armadillo-sand-swimming-burrow-life-argentina.html
+- erro: nenhum
+
+### PASS eurasian-hoopoe-crest-probing-bill-and-nest-odour-defence
+- titulo: Eurasian hoopoe crest, probing bill and nest odour defence
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/eurasian-hoopoe-crest-probing-bill-and-nest-odour-defence.html
 - erro: nenhum
