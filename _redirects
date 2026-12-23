@@ -1,14 +1,10 @@
 /api/submit-article https://d-fly-teste-envio.netlify.app/api/submit-article 200
-/r/Dragonfly-:code /resolver?code=Dragonfly-:code 200
-/r/:code /resolver?code=:code 200
-/urn/:code /resolver?code=:code 200
-/api/resolve/Dragonfly-:code /resolver?code=Dragonfly-:code 200
-/api/resolve/:code /resolver?code=:code 200
-/download /resolver 200
+/api/resolve/* /resolve-map.json 200
 /r/* /resolver 200
-/r/Dragonfly-:code /resolver.html?code=Dragonfly-:code 200
-/r/:code /resolver.html?code=:code 200
-/urn/:code /resolver.html?code=:code 200
-/api/resolve/Dragonfly-:code /resolver.html?code=Dragonfly-:code 200
-/api/resolve/:code /resolver.html?code=:code 200
-/download /resolver.html 200
+/urn/* /resolver 200
+/download /resolver 200
+
+
+
+
+
