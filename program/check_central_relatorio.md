@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 05:24:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 05:39:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 10743
+- catalogo_total: 10784
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 05:24:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6395
+- restantes: 6411
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6395
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6411
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS directed-evolution-yeast-display-enzyme-engineering
-- titulo: Directed evolution and yeast display in enzyme engineering
+### PASS npc1-lysosomal-cholesterol-trafficking-egress
+- titulo: NPC1 and Lysosomal Cholesterol Egress: Intracellular Trafficking and Storage Disease
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/directed-evolution-yeast-display-enzyme-engineering.html
+- url: https://d-fly.pages.dev/papers/npc1-lysosomal-cholesterol-trafficking-egress.html
 - erro: nenhum
 
-### PASS enteroendocrine-l-cell-glp1-secretion-nutrient-sensing-insulin
-- titulo: Enteroendocrine L-cell GLP-1 secretion, nutrient sensing and postprandial insulin amplification
+### PASS matsutake-pine-forest-mushroom-trade
+- titulo: Matsutake mushrooms, pine forest ecology and high-value fungal trade
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/enteroendocrine-l-cell-glp1-secretion-nutrient-sensing-insulin.html
+- url: https://d-fly.pages.dev/papers/matsutake-pine-forest-mushroom-trade.html
 - erro: nenhum
 
-### PASS m6a-rna-methylation-mettl3-epitranscriptomics
-- titulo: N6-Methyladenosine RNA Methylation: METTL3 Writers, Readers and Transcript Fate
+### PASS american-alligator-gator-holes-mound-nests-and-wetland-engineering
+- titulo: American alligator: gator holes, mound nests and wetland engineering
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/m6a-rna-methylation-mettl3-epitranscriptomics.html
+- url: https://d-fly.pages.dev/papers/american-alligator-gator-holes-mound-nests-and-wetland-engineering.html
 - erro: nenhum
 
-### PASS steyerl-poor-image-circulation-resolution-visual-value
-- titulo: Steyerl in Defence of the Poor Image: Circulation, Resolution and Visual Value
+### PASS harlequin-duck-rapids-diving-surf-feeding-and-stream-to-coast-migration
+- titulo: Harlequin duck: Rapids diving, surf feeding and stream-to-coast migration
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/harlequin-duck-rapids-diving-surf-feeding-and-stream-to-coast-migration.html
+- erro: nenhum
+
+### PASS compelled-pledge-allegiance-schools
+- titulo: Compelled Pledges in Schools: Patriotism, Speech and Conscience
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/steyerl-poor-image-circulation-resolution-visual-value.html
+- url: https://d-fly.pages.dev/papers/compelled-pledge-allegiance-schools.html
 - erro: nenhum
 
-### PASS amanita-muscaria-fly-agaric-mycorrhiza-toxins
-- titulo: Amanita muscaria fly agaric, mycorrhizal roots and mushroom toxins
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/amanita-muscaria-fly-agaric-mycorrhiza-toxins.html
-- erro: nenhum
-
-### PASS yellow-bellied-sea-snake-ocean-drifting-paddle-tail-and-surface-slick-hunting
-- titulo: Yellow-bellied sea snake: ocean drifting, paddle tail and surface-slick hunting
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/yellow-bellied-sea-snake-ocean-drifting-paddle-tail-and-surface-slick-hunting.html
-- erro: nenhum
-
-### PASS cps1-urea-cycle-hepatic-ammonia-detoxification-hyperammonemia
-- titulo: CPS1 urea cycle entry, hepatic ammonia detoxification and hyperammonemia in inherited enzyme defects
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/cps1-urea-cycle-hepatic-ammonia-detoxification-hyperammonemia.html
-- erro: nenhum
-
-### PASS serine-integrase-genome-landing-pad-recombination
-- titulo: Serine integrases and genome landing pads for large DNA insertion
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/serine-integrase-genome-landing-pad-recombination.html
-- erro: nenhum
-
-### PASS piezo1-mechanosensitive-channel-force-sensing
-- titulo: Piezo1 Mechanosensitive Channels: Converting Membrane Tension into Calcium Signals
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/piezo1-mechanosensitive-channel-force-sensing.html
-- erro: nenhum
-
-### PASS tuber-truffle-underground-fruiting-dog-scent
-- titulo: Tuber truffles, underground fruiting bodies and scent-guided dispersal
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tuber-truffle-underground-fruiting-dog-scent.html
-- erro: nenhum
-
-### PASS brahminy-blind-snake-parthenogenesis-soil-burrowing-and-plant-trade-spread
-- titulo: Brahminy blind snake: parthenogenesis, soil burrowing and plant-trade spread
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/brahminy-blind-snake-parthenogenesis-soil-burrowing-and-plant-trade-spread.html
-- erro: nenhum
-
-### PASS elegant-crested-tinamou-upcurved-crest-covey-running-and-male-ground-incubation
-- titulo: Elegant crested tinamou: Upcurved crest, covey running and male ground incubation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/elegant-crested-tinamou-upcurved-crest-covey-running-and-male-ground-incubation.html
-- erro: nenhum
-
-### PASS philanthropy-tax-deduction-democratic-control
-- titulo: Charitable Tax Deductions: Subsidised Generosity or Private Government
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/philanthropy-tax-deduction-democratic-control.html
-- erro: nenhum
-
-### PASS kilonova-light-curve-heating-from-radioactive-r-process-decay-chains
-- titulo: Kilonova light curve heating from radioactive r process decay chains
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/kilonova-light-curve-heating-from-radioactive-r-process-decay-chains.html
-- erro: nenhum
-
-### PASS lactase-persistence-convergent-regulatory-evolution
-- titulo: Lactase persistence and convergent regulatory evolution in human populations
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lactase-persistence-convergent-regulatory-evolution.html
-- erro: nenhum
-
-### PASS morchella-morel-spring-fruiting-disturbance
-- titulo: Morchella morels, spring fruiting and disturbance-linked mushroom flushes
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/morchella-morel-spring-fruiting-disturbance.html
-- erro: nenhum
-
-### PASS iberian-worm-lizard-head-ramming-burrows-soil-prey-and-mediterranean-scrub
-- titulo: Iberian worm lizard: head-ramming burrows, soil prey and Mediterranean scrub
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/iberian-worm-lizard-head-ramming-burrows-soil-prey-and-mediterranean-scrub.html
-- erro: nenhum
-
-### PASS australian-brush-turkey-compost-mounds-bare-red-head-and-rainforest-litter-raking
-- titulo: Australian brush-turkey: Compost mounds, bare red head and rainforest litter raking
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/australian-brush-turkey-compost-mounds-bare-red-head-and-rainforest-litter-raking.html
-- erro: nenhum
-
-### PASS duality-gaps-quality-bounds-convex-optimisation
-- titulo: Duality gaps as quality bounds in convex optimisation
+### PASS simulated-annealing-temperature-schedules-rough-landscapes
+- titulo: Simulated annealing temperature schedules on rough optimisation landscapes
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/duality-gaps-quality-bounds-convex-optimisation.html
+- url: https://d-fly.pages.dev/papers/simulated-annealing-temperature-schedules-rough-landscapes.html
 - erro: nenhum
 
-### PASS gene-duplication-neofunctionalisation-ohno-model
-- titulo: Gene duplication, neofunctionalisation and the Ohno model of innovation
+### PASS selective-sweep-hitchhiking-haplotype-signatures
+- titulo: Selective sweeps, genetic hitchhiking and haplotype signatures
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gene-duplication-neofunctionalisation-ohno-model.html
+- url: https://d-fly.pages.dev/papers/selective-sweep-hitchhiking-haplotype-signatures.html
 - erro: nenhum
 
-### PASS ncc-thiazide-cotransporter-distal-tubule-gitelman-syndrome
-- titulo: NCC thiazide sensitive cotransporter, distal convoluted tubule salt reabsorption and Gitelman syndrome
+### PASS gpi-anchor-biosynthesis-membrane-protein-attachment
+- titulo: GPI Anchor Biosynthesis and Attachment of Proteins to the Outer Membrane Leaflet
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ncc-thiazide-cotransporter-distal-tubule-gitelman-syndrome.html
+- url: https://d-fly.pages.dev/papers/gpi-anchor-biosynthesis-membrane-protein-attachment.html
 - erro: nenhum
 
-### PASS lc3-lipidation-atg-conjugation-autophagosome-formation
-- titulo: LC3 Lipidation and ATG Conjugation Systems in Autophagosome Membrane Formation
+### PASS williams-structures-feeling-culture-ordinary
+- titulo: Raymond Williams and Structures of Feeling: Culture Is Ordinary
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/williams-structures-feeling-culture-ordinary.html
+- erro: nenhum
+
+### PASS phallus-stinkhorn-spore-slime-flies
+- titulo: Phallus stinkhorns, spore slime and fly dispersal from forest litter
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lc3-lipidation-atg-conjugation-autophagosome-formation.html
+- url: https://d-fly.pages.dev/papers/phallus-stinkhorn-spore-slime-flies.html
 - erro: nenhum
 
-### PASS magpie-goose-partly-webbed-toes-tree-roosting-and-floodplain-flocks
-- titulo: Magpie goose: Partly webbed toes, tree roosting and floodplain flocks
+### PASS spectacled-caiman-spectacle-ridge-mound-nests-and-resilient-recovery
+- titulo: Spectacled caiman: spectacle ridge, mound nests and resilient recovery
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/magpie-goose-partly-webbed-toes-tree-roosting-and-floodplain-flocks.html
+- url: https://d-fly.pages.dev/papers/spectacled-caiman-spectacle-ridge-mound-nests-and-resilient-recovery.html
 - erro: nenhum
 
-### PASS black-hole-photon-ring-diameter-as-a-mass-and-distance-calibrator
-- titulo: Black hole photon ring diameter as a mass and distance calibrator
+### PASS southern-marsupial-mole-sand-swimming-blindness-and-desert-soil-life
+- titulo: Southern marsupial mole: Sand swimming, blindness and desert soil life
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/southern-marsupial-mole-sand-swimming-blindness-and-desert-soil-life.html
+- erro: nenhum
+
+### PASS parking-minimums-land-use-housing-costs
+- titulo: Parking Minimums: Mandated Asphalt and the Cost of Housing
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/parking-minimums-land-use-housing-costs.html
+- erro: nenhum
+
+### PASS pulsar-timing-array-correlations-and-the-nanohertz-gravitational-wave-background
+- titulo: Pulsar timing array correlations and the nanohertz gravitational wave background
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/black-hole-photon-ring-diameter-as-a-mass-and-distance-calibrator.html
+- url: https://d-fly.pages.dev/papers/pulsar-timing-array-correlations-and-the-nanohertz-gravitational-wave-background.html
 - erro: nenhum
 
-### PASS nhe3-proximal-tubule-sodium-hydrogen-bicarbonate-reclamation
-- titulo: NHE3 proximal tubule sodium hydrogen exchange, bicarbonate reclamation and volume homeostasis in kidneys
+### PASS dnds-codon-models-purifying-selection-genomes
+- titulo: dN/dS codon models and purifying selection across genomes
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/nhe3-proximal-tubule-sodium-hydrogen-bicarbonate-reclamation.html
+- url: https://d-fly.pages.dev/papers/dnds-codon-models-purifying-selection-genomes.html
+- erro: nenhum
+
+### PASS n-linked-glycosylation-oligosaccharyltransferase-endoplasmic
+- titulo: N-Linked Glycosylation: Oligosaccharyltransferase, Glycan Trimming and Protein Quality Control
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/n-linked-glycosylation-oligosaccharyltransferase-endoplasmic.html
+- erro: nenhum
+
+### PASS jenkins-convergence-culture-fandom-transmedia-participation
+- titulo: Jenkins on Convergence Culture: Fandom, Transmedia Storytelling and Participation
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/jenkins-convergence-culture-fandom-transmedia-participation.html
+- erro: nenhum
+
+### PASS lycoperdon-puffball-spore-clouds-meadows
+- titulo: Lycoperdon puffballs, spore clouds and saprotrophic growth in meadows
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/lycoperdon-puffball-spore-clouds-meadows.html
+- erro: nenhum
+
+### PASS common-mudpuppy-permanent-gills-rock-nurseries-and-clean-water-indication
+- titulo: Common mudpuppy: permanent gills, rock nurseries and clean-water indication
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/common-mudpuppy-permanent-gills-rock-nurseries-and-clean-water-indication.html
+- erro: nenhum
+
+### PASS greater-glider-gliding-membrane-hollow-dens-and-eucalyptus-leaf-diet
+- titulo: Greater glider: Gliding membrane, hollow dens and eucalyptus leaf diet
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/greater-glider-gliding-membrane-hollow-dens-and-eucalyptus-leaf-diet.html
+- erro: nenhum
+
+### PASS logistic-regression-odds-calibration-rare-events
+- titulo: Logistic regression odds and calibration when events are rare
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/logistic-regression-odds-calibration-rare-events.html
+- erro: nenhum
+
+### PASS septin-filament-diffusion-barrier-bud-neck
+- titulo: Septin filaments as diffusion barriers at the bud neck and cell cortex
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/septin-filament-diffusion-barrier-bud-neck.html
+- erro: nenhum
+
+### PASS titin-elastic-filaments-sarcomere-passive-tension-length-activation
+- titulo: Titin elastic filaments, sarcomere passive tension and length dependent activation in striated muscle
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/titin-elastic-filaments-sarcomere-passive-tension-length-activation.html
+- erro: nenhum
+
+### PASS didi-huberman-images-spite-all-montage-testimony-survival
+- titulo: Didi-Huberman on Images in Spite of All: Montage, Testimony and Survival
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/didi-huberman-images-spite-all-montage-testimony-survival.html
+- erro: nenhum
+
+### PASS geastrum-earthstar-spore-sac-rays
+- titulo: Geastrum earthstars, ray opening and spore sacs on dry ground
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/geastrum-earthstar-spore-sac-rays.html
 - erro: nenhum
