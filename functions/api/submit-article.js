@@ -1,0 +1,4 @@
+// Correção 23/12/2026 17:12 (-03): rota mesma-origem da página oficial repassando ao caminho Netlify provado, enquanto o CORS do Netlify não entra no ar. Erro 405 achado pelo Queen; causa na rota de produção /api/*. Trava na página: mil ou mais artigos na fila, menos não entra; liberação 50 a cada 5 minutos.
+const ALVO='https://d-fly-teste-envio.netlify.app/api/submit-article';
+export async function onRequestPost({request}){const body=await request.text();const r=await fetch(ALVO,{method:'POST',headers:{'content-type':'application/json'},body});return new Response(r.body,{status:r.status,headers:{'content-type':r.headers.get('content-type')||'application/json','cache-control':'no-store'}});}
+export async function onRequestOptions(){return new Response(null,{status:204,headers:{'access-control-allow-origin':'https://d-fly.pages.dev','access-control-allow-methods':'POST, OPTIONS','access-control-allow-headers':'content-type'}});}
