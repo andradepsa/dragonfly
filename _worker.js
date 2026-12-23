@@ -1,3 +1,4 @@
+import {serveSubmitArticle} from "./submit-server.js";
 // Dragonfly worker (Cloudflare Pages, free plan): statistics + identifier
 // resolver/registry. Routes (see _routes.json): /api/*, /download, /urn/*
 // and /r/* only; every other request stays a free unlimited static asset.
@@ -696,6 +697,7 @@ export default {
   async fetch(request, env) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/generate") return serveGenerateApi(request, env);
+    if (pathname === "/api/submit-article") return serveSubmitArticle(request, env);
     if (pathname === "/api/register" || pathname.startsWith("/api/register/"))
       return serveRegisterApi(request, env);
     if (pathname === "/api/search" || pathname.startsWith("/api/search/")) return serveSearchApi(request, env);
