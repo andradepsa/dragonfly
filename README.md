@@ -359,3 +359,44 @@ flowchart LR
 - Merge feito em 2026-12-23 16:17 America/Sao_Paulo: PR #2 "Linha envio 20261223" squash-merged na `main` (commit `70fbac2`), sem alterar código nesta sessão, sem mexer no publicador e sem parar papers já na fila.
 - Conferido ao vivo em 2026-12-23 16:18 America/Sao_Paulo em https://d-fly.pages.dev/submit.html : seção "Enviar direto pelo servidor (novo) — sem GitHub" com a travinha "FILA: envie no minimo 1000 papers por vez para a fila — nao e enviar para o GitHub. So aceita 1000 ou acima na fila." É fila, não GitHub; a liberação continua 50 a cada 5 minutos.
 - Próximo passo é do Paulo: ver a página ao vivo e só então mandar o Queen testar.
+
+## Registro — novo envio de papers Dragonfly pausado e cancelado (2026-12-23, horário de São Paulo)
+
+Atualização registrada em 2026-12-23, horário de São Paulo. Este projeto do novo envio de papers Dragonfly foi pausado e cancelado por Paulo em 2026-12-23 18:24 -03. Futuramente podemos voltar a olhar para ele, apesar de não ter ficado no padrão do sistema. Esta seção só acrescenta o registro; não apaga a especificação anterior.
+
+### Objetivo do projeto
+
+- Criar um envio novo atrás da página https://d-fly.pages.dev/submit.html .
+- Quem envia não usa GitHub: só Cloudflare e Netlify.
+- Fila local de até 10.000 papers.
+- Trava de mínimo de 1.000 papers para entrar na fila.
+- Liberação de 50 papers a cada 5 minutos pelo MMC.
+
+### O que foi feito
+
+- Teste Netlify provado seco.
+- Instalador com fila IndexedDB testado com 1.000 e com 10.000 itens secos.
+- PR #2 mergeado.
+- Página oficial chamando Netlify, com CORS.
+- Trava de mínimo colocada na página.
+- Correção de sintaxe no Netlify e retry publicado por Paulo.
+
+### Erros achados
+
+- Queen achou HTTP 405 no POST oficial.
+- GLM achou, no teste seco, HTTP 403 de origem não permitida na página oficial, e nada foi publicado nesse teste.
+- GLM achou desencontro de formato: `sections` com `text`/`body` e `author` como string/`author.name`.
+- GLM achou também timeout em artigo válido completo.
+
+### Motivo da pausa e do cancelamento
+
+- Paulo disse que alterou o formato do programa quando era só integrar, que trabalhou muito ruim, e mandou cancelar e dispensar o ajudante.
+- O ajudante confirmou que parou e não subiu mais nada.
+
+### Estado atual e como retomar um dia
+
+- Projeto pausado: não retomar sem ordem nova de Paulo.
+- O publicador ativo não mudou e segue publicando.
+- Esperar o limite voltar; temos tempo.
+- Futuramente podemos voltar a olhar, corrigindo só a integração, sem alterar o formato do paper nem o formato do programa.
+- Manter as duas páginas, Cloudflare e Netlify: trocar quando uma bater o limite e voltar quando renovar.
