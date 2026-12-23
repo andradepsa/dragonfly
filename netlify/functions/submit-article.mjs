@@ -1,5 +1,4 @@
 import { serveSubmitArticle } from "../../functions/api/submit-article-server.js";
-export default async (req, context) => {
-  try { return await serveSubmitArticle(req, process.env); }
-  catch (e) { return new Response(JSON.stringify({ok:false,error:"submit_route_error",message:String(e&&e.stack||e)}),{status:500,headers:{"content-type":"application/json"}}); }
-};
+const S=globalThis.__dg||(globalThis.__dg={rate:new Map(),log:new Map()});
+const DB={prepare(sql){let a=[];return{bind(...x){a=x;return this},async run(){if(sql.includes('INSERT INTO dg_submit_log'))S.log.set(a[0],{state:'processing',result:null});if(sql.includes('UPDATE dg_submit_log')){let r=S.log.get(a[2])||{};r.state=a[0];r.result=a[1];S.log.set(a[2],r)}return{}},async first(){if(sql.includes('SELECT state,result'))return S.log.get(a[0])||null;if(sql.includes('INSERT INTO dg_submit_rate')){let k=a[0]+'|'+a[1],n=(S.rate.get(k)||0)+a[2];if(n>50)return null;S.rate.set(k,n);return{n}}return null}}}};
+export default async(req)=>{try{return await serveSubmitArticle(req,{...process.env,DB})}catch(e){return new Response(JSON.stringify({ok:false,error:'submit_route_error',message:String(e&&e.stack||e)}),{status:500,headers:{'content-type':'application/json'}})}};
