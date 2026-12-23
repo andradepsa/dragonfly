@@ -263,3 +263,60 @@ flowchart TD
 - Permissão mínima autorizada: `actions: write` somada a `contents: write` em `permissions`, para o `github.token` poder disparar o workflow (commit `b7d6a07`, 21:15).
 - `check-central.yml`: conferido nas Actions e **ativo** (o menu do workflow oferece “Disable workflow”; última run vista: #22, success, 21:04). Nenhuma reativação adicional foi necessária nesta subida.
 - Não foi disparada uma run manual do sync só para testar; a chamada acontece na próxima execução do `sync-central` que terminar em `success`.
+
+
+## Relatório detalhado — cópias vazias do compilador encerradas (2026-12-22, 21:21–21:22, America/Sao_Paulo, UTC−03:00)
+
+### Organograma do fluxo corrigido (só no central)
+
+```mermaid
+flowchart TD
+    A[Disciplina chama publish-articles.yml central] --> B[Restaurar cópia ~/compilador<br/>actions/cache/restore]
+    B --> C{Marcador .pronto ou<br/>.pronto-tectonic presente?}
+    C -- Sim --> D[Usar compilador guardado<br/>~250 MB]
+    C -- Não --> E[Instalar TinyTeX/Tectonic]
+    E --> F{Instalação concluída?}
+    F -- Sim --> G[Criar marcador .pronto<br/>ou .pronto-tectonic]
+    F -- Não --> H[Sem marcador<br/>NÃO guardar cópia]
+    G --> I[Compilar e publicar]
+    D --> I
+    I --> J{cache-hit exato?}
+    J -- Sim --> K[Não guardar de novo]
+    J -- Não, com marcador --> L[Guardar cópia<br/>actions/cache/save ~250 MB]
+    H --> M[Nenhuma cópia vazia de ~195 bytes]
+```
+
+### Correção simples aplicada
+
+- Arquivo único alterado para a regra: `.github/workflows/publish-articles.yml` (central `dragonfly`), commit `1fb951f` — "Compilador: so guardar copia com marcador pronto (sem copia vazia ~195 bytes)".
+- Restaurar e guardar foram separados (`actions/cache/restore` + `actions/cache/save`); o salvamento automático no fim do job, que guardava a pasta quase vazia quando a instalação falhava antes do marcador, deixou de existir.
+- O passo final "Guardar copia do compilador (so com marcador pronto)" só roda se `!cancelled()`, se não houve `cache-hit` exato e se o passo de verificação encontrou `$HOME/compilador/.pronto` ou `$HOME/compilador/.pronto-tectonic` (`pronto=true`). Sem marcador, nada é guardado — nenhuma cópia vazia nova de ~195 bytes.
+- O arquivinho efêmero `copia.txt` é removido antes de guardar; ele nunca é o conteúdo da cópia.
+
+### Auditoria e limpeza em 2026-12-22 (21:18–21:22, America/Sao_Paulo)
+
+Foram conferidas as páginas Actions → Caches do central e das 14 disciplinas. Restavam só **2 cópias vazias de 195 bytes**, e só elas foram apagadas; **todas as cópias de 250 MB foram mantidas** (28 no total):
+
+| Repositório | Cópias de 250 MB mantidas | Cópia vazia de 195 bytes |
+|---|---:|---|
+| dragonfly (central) | 0 | nenhuma |
+| dragonfly-mathematics | 3 | nenhuma |
+| dragonfly-portuguese | 3 | nenhuma |
+| dragonfly-english | 3 | nenhuma |
+| dragonfly-chemistry | 2 | nenhuma |
+| dragonfly-physics | 1 | nenhuma |
+| dragonfly-history | 1 | nenhuma |
+| dragonfly-geography | 3 | nenhuma |
+| dragonfly-biology | 3 | nenhuma |
+| dragonfly-philosophy | 0 | **1 apagada** (era a única cópia; ficou 0) |
+| dragonfly-sociology | 4 | nenhuma |
+| dragonfly-literature | 1 | **1 apagada** (a de 250 MB ficou) |
+| dragonfly-general-knowledge | 2 | nenhuma |
+| dragonfly-computer-science | 2 | nenhuma |
+| dragonfly-game | 0 | nenhuma |
+
+### Verificação
+
+- Após apagar, a tela de caches de `dragonfly-philosophy` mostrou 0 caches e a de `dragonfly-literature` mostrou só a cópia de 250 MB; a mensagem de confirmação do GitHub registrou as duas exclusões.
+- O workflow central foi relido na íntegra após o commit `1fb951f`: restaurar → instalar só sem marcador → criar `.pronto`/`.pronto-tectonic` só com o compilador pronto → guardar só com marcador e sem `cache-hit` exato.
+- Teste local: nesta sessão pelo navegador não há terminal local; a validação foi estática (leitura completa do YAML e das condições) somada à conferência visual dos caches. Na próxima publicação de uma disciplina sem cópia (ex.: philosophy), o esperado é nascer uma cópia de ~250 MB — ou nenhuma, se a instalação falhar antes do marcador; nunca uma de ~195 bytes.
