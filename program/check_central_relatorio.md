@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 21:04:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 21:16:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 6977
+- catalogo_total: 7051
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 21:04:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4300
+- restantes: 4349
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4300
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4349
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS gray-fox-tree-climbing-omnivory-woodland-edges
-- titulo: Gray fox tree climbing, omnivory and woodland edge survival in the Americas
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/gray-fox-tree-climbing-omnivory-woodland-edges.html
-- erro: nenhum
-
-### PASS snowy-owl-arctic-lemmings-white-plumage-and-irruptive-winters
-- titulo: Snowy owl Arctic breeding, lemming cycles, white plumage and irruptive winters
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/snowy-owl-arctic-lemmings-white-plumage-and-irruptive-winters.html
-- erro: nenhum
-
-### PASS airport-bird-control-logs-and-the-flock-words-that-clear-a-runway
-- titulo: Airport bird control logs and the flock words that clear a runway
+### PASS gymnastics-score-slips-and-the-deduction-shorthand-judges-pass-to-runners
+- titulo: Gymnastics score slips and the deduction shorthand judges pass to runners
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/airport-bird-control-logs-and-the-flock-words-that-clear-a-runway.html
+- url: https://d-fly.pages.dev/papers/gymnastics-score-slips-and-the-deduction-shorthand-judges-pass-to-runners.html
 - erro: nenhum
 
-### PASS aquarium-shop-water-test-slips-and-the-colour-words-that-grade-invisible-chemistry
-- titulo: Aquarium shop water test slips and the colour words that grade invisible chemistry
+### PASS herbarium-sheet-annotations-and-the-determination-slips-layered-over-old-names
+- titulo: Herbarium sheet annotations and the determination slips layered over old names
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/aquarium-shop-water-test-slips-and-the-colour-words-that-grade-invisible-chemistry.html
+- url: https://d-fly.pages.dev/papers/herbarium-sheet-annotations-and-the-determination-slips-layered-over-old-names.html
 - erro: nenhum
 
-### PASS archery-range-scorecards-and-the-end-by-end-language-of-arrows-and-golds
-- titulo: Archery range scorecards and the end by end language of arrows and golds
+### PASS heritage-tram-conductor-tickets-and-the-stage-fares-called-along-a-route
+- titulo: Heritage tram conductor tickets and the stage fares called along a route
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/archery-range-scorecards-and-the-end-by-end-language-of-arrows-and-golds.html
+- url: https://d-fly.pages.dev/papers/heritage-tram-conductor-tickets-and-the-stage-fares-called-along-a-route.html
 - erro: nenhum
 
-### PASS beekeeping-inspection-cards-and-the-calm-shorthand-for-frames-queens-and-smoke
-- titulo: Beekeeping inspection cards and the calm shorthand for frames, queens and smoke
+### PASS horse-show-dressage-tests-and-the-letters-around-an-arena-that-organise-movement
+- titulo: Horse show dressage tests and the letters around an arena that organise movement
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/beekeeping-inspection-cards-and-the-calm-shorthand-for-frames-queens-and-smoke.html
+- url: https://d-fly.pages.dev/papers/horse-show-dressage-tests-and-the-letters-around-an-arena-that-organise-movement.html
 - erro: nenhum
 
-### PASS bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand
-- titulo: Bird ringing notebooks and the feather codes that age a bird in the hand
+### PASS ice-rink-skate-hire-tickets-and-the-size-words-exchanged-over-a-wet-counter
+- titulo: Ice rink skate hire tickets and the size words exchanged over a wet counter
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand.html
+- url: https://d-fly.pages.dev/papers/ice-rink-skate-hire-tickets-and-the-size-words-exchanged-over-a-wet-counter.html
 - erro: nenhum
 
-### PASS bowling-league-handicap-sheets-and-the-averages-recalculated-every-week
-- titulo: Bowling league handicap sheets and the averages recalculated every week
+### PASS kite-festival-ground-crew-calls-and-the-wind-window-words-that-launch-large-kites
+- titulo: Kite festival ground crew calls and the wind window words that launch large kites
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/bowling-league-handicap-sheets-and-the-averages-recalculated-every-week.html
+- url: https://d-fly.pages.dev/papers/kite-festival-ground-crew-calls-and-the-wind-window-words-that-launch-large-kites.html
 - erro: nenhum
 
-### PASS bridge-club-convention-cards-and-the-bidding-meanings-partners-disclose-to-opponents
-- titulo: Bridge club convention cards and the bidding meanings partners disclose to opponents
+### PASS lifeboat-station-exercise-briefs-and-the-sea-state-words-crews-check-before-launch
+- titulo: Lifeboat station exercise briefs and the sea state words crews check before launch
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/bridge-club-convention-cards-and-the-bidding-meanings-partners-disclose-to-opponents.html
+- url: https://d-fly.pages.dev/papers/lifeboat-station-exercise-briefs-and-the-sea-state-words-crews-check-before-launch.html
 - erro: nenhum
 
-### PASS cable-car-operator-announcements-and-the-wind-limits-that-pause-a-cabin
-- titulo: Cable car operator announcements and the wind limits that pause a cabin
+### PASS lighthouse-visitor-talk-scripts-and-the-lamp-vocabulary-guides-repeat-on-stairs
+- titulo: Lighthouse visitor talk scripts and the lamp vocabulary guides repeat on stairs
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/cable-car-operator-announcements-and-the-wind-limits-that-pause-a-cabin.html
+- url: https://d-fly.pages.dev/papers/lighthouse-visitor-talk-scripts-and-the-lamp-vocabulary-guides-repeat-on-stairs.html
 - erro: nenhum
 
-### PASS canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates
-- titulo: Canal lock keeper instructions and the rope words that move boats through gates
+### PASS marathon-aid-station-signs-and-the-shouted-words-runners-hear-before-they-see-water
+- titulo: Marathon aid station signs and the shouted words runners hear before they see water
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates.html
+- url: https://d-fly.pages.dev/papers/marathon-aid-station-signs-and-the-shouted-words-runners-hear-before-they-see-water.html
 - erro: nenhum
 
-### PASS cemetery-grave-tending-notes-and-the-seasonal-tasks-families-leave-for-caretakers
-- titulo: Cemetery grave tending notes and the seasonal tasks families leave for caretakers
+### PASS mountain-rescue-callout-logs-and-the-grid-references-repeated-over-radio
+- titulo: Mountain rescue callout logs and the grid references repeated over radio
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/cemetery-grave-tending-notes-and-the-seasonal-tasks-families-leave-for-caretakers.html
+- url: https://d-fly.pages.dev/papers/mountain-rescue-callout-logs-and-the-grid-references-repeated-over-radio.html
 - erro: nenhum
 
-### PASS charity-auction-lot-cards-and-the-provenance-phrases-that-raise-a-paddle
-- titulo: Charity auction lot cards and the provenance phrases that raise a paddle
+### PASS mushroom-foray-labels-and-the-cautionary-words-that-separate-dinner-from-danger
+- titulo: Mushroom foray labels and the cautionary words that separate dinner from danger
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/charity-auction-lot-cards-and-the-provenance-phrases-that-raise-a-paddle.html
+- url: https://d-fly.pages.dev/papers/mushroom-foray-labels-and-the-cautionary-words-that-separate-dinner-from-danger.html
 - erro: nenhum
 
-### PASS chess-club-pairing-sheets-and-the-abbreviations-that-announce-who-faces-whom
-- titulo: Chess club pairing sheets and the abbreviations that announce who faces whom
+### PASS observatory-open-night-rotas-and-the-dome-safety-words-repeated-to-queues
+- titulo: Observatory open night rotas and the dome safety words repeated to queues
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/chess-club-pairing-sheets-and-the-abbreviations-that-announce-who-faces-whom.html
+- url: https://d-fly.pages.dev/papers/observatory-open-night-rotas-and-the-dome-safety-words-repeated-to-queues.html
 - erro: nenhum
 
-### PASS climbing-wall-route-cards-and-the-colour-grades-climbers-argue-about-kindly
-- titulo: Climbing wall route cards and the colour grades climbers argue about kindly
+### PASS oral-history-consent-forms-and-the-choices-narrators-make-about-future-listeners
+- titulo: Oral history consent forms and the choices narrators make about future listeners
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/climbing-wall-route-cards-and-the-colour-grades-climbers-argue-about-kindly.html
+- url: https://d-fly.pages.dev/papers/oral-history-consent-forms-and-the-choices-narrators-make-about-future-listeners.html
 - erro: nenhum
 
-### PASS coastguard-lookout-logs-and-the-vessel-descriptions-written-through-binoculars
-- titulo: Coastguard lookout logs and the vessel descriptions written through binoculars
+### PASS orchestra-seating-plans-and-the-desk-numbers-that-settle-string-players
+- titulo: Orchestra seating plans and the desk numbers that settle string players
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/coastguard-lookout-logs-and-the-vessel-descriptions-written-through-binoculars.html
+- url: https://d-fly.pages.dev/papers/orchestra-seating-plans-and-the-desk-numbers-that-settle-string-players.html
 - erro: nenhum
 
-### PASS crossword-setter-clue-lists-and-the-definition-halves-solvers-test-against-wordplay
-- titulo: Crossword setter clue lists and the definition halves solvers test against wordplay
+### PASS planetarium-show-scripts-and-the-pause-points-where-audiences-look-up
+- titulo: Planetarium show scripts and the pause points where audiences look up
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/crossword-setter-clue-lists-and-the-definition-halves-solvers-test-against-wordplay.html
+- url: https://d-fly.pages.dev/papers/planetarium-show-scripts-and-the-pause-points-where-audiences-look-up.html
 - erro: nenhum
 
-### PASS cycling-time-trial-start-sheets-and-the-minute-gaps-that-separate-riders
-- titulo: Cycling time trial start sheets and the minute gaps that separate riders
+### PASS pottery-studio-kiln-logs-and-the-firing-vocabulary-written-beside-cooling-shelves
+- titulo: Pottery studio kiln logs and the firing vocabulary written beside cooling shelves
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/cycling-time-trial-start-sheets-and-the-minute-gaps-that-separate-riders.html
+- url: https://d-fly.pages.dev/papers/pottery-studio-kiln-logs-and-the-firing-vocabulary-written-beside-cooling-shelves.html
 - erro: nenhum
 
-### PASS dog-agility-course-maps-and-the-handling-words-shouted-between-obstacles
-- titulo: Dog agility course maps and the handling words shouted between obstacles
+### PASS puppet-theatre-cue-sheets-and-the-whispered-warnings-before-a-curtain-rises
+- titulo: Puppet theatre cue sheets and the whispered warnings before a curtain rises
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/dog-agility-course-maps-and-the-handling-words-shouted-between-obstacles.html
+- url: https://d-fly.pages.dev/papers/puppet-theatre-cue-sheets-and-the-whispered-warnings-before-a-curtain-rises.html
 - erro: nenhum
 
-### PASS farmers-market-stall-permits-and-the-pitch-rules-printed-behind-the-till
-- titulo: Farmers market stall permits and the pitch rules printed behind the till
+### PASS quiz-night-answer-sheets-and-the-disputed-spellings-teams-defend-at-the-bar
+- titulo: Quiz night answer sheets and the disputed spellings teams defend at the bar
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/farmers-market-stall-permits-and-the-pitch-rules-printed-behind-the-till.html
+- url: https://d-fly.pages.dev/papers/quiz-night-answer-sheets-and-the-disputed-spellings-teams-defend-at-the-bar.html
 - erro: nenhum
 
-### PASS fencing-bout-sheets-and-the-priority-words-referees-use-at-the-piste
-- titulo: Fencing bout sheets and the priority words referees use at the piste
+### PASS railway-signal-box-train-registers-and-the-bell-codes-exchanged-between-boxes
+- titulo: Railway signal box train registers and the bell codes exchanged between boxes
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/fencing-bout-sheets-and-the-priority-words-referees-use-at-the-piste.html
+- url: https://d-fly.pages.dev/papers/railway-signal-box-train-registers-and-the-bell-codes-exchanged-between-boxes.html
 - erro: nenhum
 
-### PASS fire-drill-muster-lists-and-the-names-called-twice-in-a-schoolyard
-- titulo: Fire drill muster lists and the names called twice in a schoolyard
+### PASS repair-cafe-intake-forms-and-the-fault-descriptions-owners-write-before-diagnosis
+- titulo: Repair cafe intake forms and the fault descriptions owners write before diagnosis
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/fire-drill-muster-lists-and-the-names-called-twice-in-a-schoolyard.html
+- url: https://d-fly.pages.dev/papers/repair-cafe-intake-forms-and-the-fault-descriptions-owners-write-before-diagnosis.html
 - erro: nenhum
 
-### PASS food-bank-parcel-labels-and-the-dietary-codes-volunteers-read-at-speed
-- titulo: Food bank parcel labels and the dietary codes volunteers read at speed
+### PASS rowing-regatta-commentary-notes-and-the-stroke-rates-called-from-the-bank
+- titulo: Rowing regatta commentary notes and the stroke rates called from the bank
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/food-bank-parcel-labels-and-the-dietary-codes-volunteers-read-at-speed.html
+- url: https://d-fly.pages.dev/papers/rowing-regatta-commentary-notes-and-the-stroke-rates-called-from-the-bank.html
 - erro: nenhum
 
-### PASS fossil-preparation-lab-notes-and-the-consolidant-words-written-beside-fragile-bone
-- titulo: Fossil preparation lab notes and the consolidant words written beside fragile bone
+### PASS sailing-club-tide-boards-and-the-arrows-that-tell-crews-when-channels-open
+- titulo: Sailing club tide boards and the arrows that tell crews when channels open
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/fossil-preparation-lab-notes-and-the-consolidant-words-written-beside-fragile-bone.html
+- url: https://d-fly.pages.dev/papers/sailing-club-tide-boards-and-the-arrows-that-tell-crews-when-channels-open.html
 - erro: nenhum
 
-### PASS guide-dog-training-logs-and-the-obstacle-words-handlers-record-after-routes
-- titulo: Guide dog training logs and the obstacle words handlers record after routes
+### PASS scout-camp-duty-rosters-and-the-washing-up-words-that-rotate-among-patrols
+- titulo: Scout camp duty rosters and the washing up words that rotate among patrols
 - disciplina: Dragonfly Portuguese
-- url: https://d-fly.pages.dev/papers/guide-dog-training-logs-and-the-obstacle-words-handlers-record-after-routes.html
+- url: https://d-fly.pages.dev/papers/scout-camp-duty-rosters-and-the-washing-up-words-that-rotate-among-patrols.html
+- erro: nenhum
+
+### PASS scrabble-club-tile-tracking-sheets-and-the-unseen-letters-players-count-silently
+- titulo: Scrabble club tile tracking sheets and the unseen letters players count silently
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/scrabble-club-tile-tracking-sheets-and-the-unseen-letters-players-count-silently.html
+- erro: nenhum
+
+### PASS seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust
+- titulo: Seed library exchange envelopes and the provenance notes gardeners trust
+- disciplina: Dragonfly Portuguese
+- url: https://d-fly.pages.dev/papers/seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust.html
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 21:04:47 -03",
+  "gerado_em": "2026-12-22 21:16:29 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 6977,
+    "catalogo_total": 7051,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,49 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4300
+    "restantes": 4349
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4300",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4349",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "gray-fox-tree-climbing-omnivory-woodland-edges",
-      "title": "Gray fox tree climbing, omnivory and woodland edge survival in the Americas",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/gray-fox-tree-climbing-omnivory-woodland-edges.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "snowy-owl-arctic-lemmings-white-plumage-and-irruptive-winters",
-      "title": "Snowy owl Arctic breeding, lemming cycles, white plumage and irruptive winters",
-      "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/snowy-owl-arctic-lemmings-white-plumage-and-irruptive-winters.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "airport-bird-control-logs-and-the-flock-words-that-clear-a-runway",
-      "title": "Airport bird control logs and the flock words that clear a runway",
+      "slug": "gymnastics-score-slips-and-the-deduction-shorthand-judges-pass-to-runners",
+      "title": "Gymnastics score slips and the deduction shorthand judges pass to runners",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/airport-bird-control-logs-and-the-flock-words-that-clear-a-runway.html",
+      "url": "https://d-fly.pages.dev/papers/gymnastics-score-slips-and-the-deduction-shorthand-judges-pass-to-runners.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "aquarium-shop-water-test-slips-and-the-colour-words-that-grade-invisible-chemistry",
-      "title": "Aquarium shop water test slips and the colour words that grade invisible chemistry",
+      "slug": "herbarium-sheet-annotations-and-the-determination-slips-layered-over-old-names",
+      "title": "Herbarium sheet annotations and the determination slips layered over old names",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/aquarium-shop-water-test-slips-and-the-colour-words-that-grade-invisible-chemistry.html",
+      "url": "https://d-fly.pages.dev/papers/herbarium-sheet-annotations-and-the-determination-slips-layered-over-old-names.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "archery-range-scorecards-and-the-end-by-end-language-of-arrows-and-golds",
-      "title": "Archery range scorecards and the end by end language of arrows and golds",
+      "slug": "heritage-tram-conductor-tickets-and-the-stage-fares-called-along-a-route",
+      "title": "Heritage tram conductor tickets and the stage fares called along a route",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/archery-range-scorecards-and-the-end-by-end-language-of-arrows-and-golds.html",
+      "url": "https://d-fly.pages.dev/papers/heritage-tram-conductor-tickets-and-the-stage-fares-called-along-a-route.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "beekeeping-inspection-cards-and-the-calm-shorthand-for-frames-queens-and-smoke",
-      "title": "Beekeeping inspection cards and the calm shorthand for frames, queens and smoke",
+      "slug": "horse-show-dressage-tests-and-the-letters-around-an-arena-that-organise-movement",
+      "title": "Horse show dressage tests and the letters around an arena that organise movement",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/beekeeping-inspection-cards-and-the-calm-shorthand-for-frames-queens-and-smoke.html",
+      "url": "https://d-fly.pages.dev/papers/horse-show-dressage-tests-and-the-letters-around-an-arena-that-organise-movement.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand",
-      "title": "Bird ringing notebooks and the feather codes that age a bird in the hand",
+      "slug": "ice-rink-skate-hire-tickets-and-the-size-words-exchanged-over-a-wet-counter",
+      "title": "Ice rink skate hire tickets and the size words exchanged over a wet counter",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/bird-ringing-notebooks-and-the-feather-codes-that-age-a-bird-in-the-hand.html",
+      "url": "https://d-fly.pages.dev/papers/ice-rink-skate-hire-tickets-and-the-size-words-exchanged-over-a-wet-counter.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "bowling-league-handicap-sheets-and-the-averages-recalculated-every-week",
-      "title": "Bowling league handicap sheets and the averages recalculated every week",
+      "slug": "kite-festival-ground-crew-calls-and-the-wind-window-words-that-launch-large-kites",
+      "title": "Kite festival ground crew calls and the wind window words that launch large kites",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/bowling-league-handicap-sheets-and-the-averages-recalculated-every-week.html",
+      "url": "https://d-fly.pages.dev/papers/kite-festival-ground-crew-calls-and-the-wind-window-words-that-launch-large-kites.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "bridge-club-convention-cards-and-the-bidding-meanings-partners-disclose-to-opponents",
-      "title": "Bridge club convention cards and the bidding meanings partners disclose to opponents",
+      "slug": "lifeboat-station-exercise-briefs-and-the-sea-state-words-crews-check-before-launch",
+      "title": "Lifeboat station exercise briefs and the sea state words crews check before launch",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/bridge-club-convention-cards-and-the-bidding-meanings-partners-disclose-to-opponents.html",
+      "url": "https://d-fly.pages.dev/papers/lifeboat-station-exercise-briefs-and-the-sea-state-words-crews-check-before-launch.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "cable-car-operator-announcements-and-the-wind-limits-that-pause-a-cabin",
-      "title": "Cable car operator announcements and the wind limits that pause a cabin",
+      "slug": "lighthouse-visitor-talk-scripts-and-the-lamp-vocabulary-guides-repeat-on-stairs",
+      "title": "Lighthouse visitor talk scripts and the lamp vocabulary guides repeat on stairs",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/cable-car-operator-announcements-and-the-wind-limits-that-pause-a-cabin.html",
+      "url": "https://d-fly.pages.dev/papers/lighthouse-visitor-talk-scripts-and-the-lamp-vocabulary-guides-repeat-on-stairs.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates",
-      "title": "Canal lock keeper instructions and the rope words that move boats through gates",
+      "slug": "marathon-aid-station-signs-and-the-shouted-words-runners-hear-before-they-see-water",
+      "title": "Marathon aid station signs and the shouted words runners hear before they see water",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/canal-lock-keeper-instructions-and-the-rope-words-that-move-boats-through-gates.html",
+      "url": "https://d-fly.pages.dev/papers/marathon-aid-station-signs-and-the-shouted-words-runners-hear-before-they-see-water.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "cemetery-grave-tending-notes-and-the-seasonal-tasks-families-leave-for-caretakers",
-      "title": "Cemetery grave tending notes and the seasonal tasks families leave for caretakers",
+      "slug": "mountain-rescue-callout-logs-and-the-grid-references-repeated-over-radio",
+      "title": "Mountain rescue callout logs and the grid references repeated over radio",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/cemetery-grave-tending-notes-and-the-seasonal-tasks-families-leave-for-caretakers.html",
+      "url": "https://d-fly.pages.dev/papers/mountain-rescue-callout-logs-and-the-grid-references-repeated-over-radio.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "charity-auction-lot-cards-and-the-provenance-phrases-that-raise-a-paddle",
-      "title": "Charity auction lot cards and the provenance phrases that raise a paddle",
+      "slug": "mushroom-foray-labels-and-the-cautionary-words-that-separate-dinner-from-danger",
+      "title": "Mushroom foray labels and the cautionary words that separate dinner from danger",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/charity-auction-lot-cards-and-the-provenance-phrases-that-raise-a-paddle.html",
+      "url": "https://d-fly.pages.dev/papers/mushroom-foray-labels-and-the-cautionary-words-that-separate-dinner-from-danger.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "chess-club-pairing-sheets-and-the-abbreviations-that-announce-who-faces-whom",
-      "title": "Chess club pairing sheets and the abbreviations that announce who faces whom",
+      "slug": "observatory-open-night-rotas-and-the-dome-safety-words-repeated-to-queues",
+      "title": "Observatory open night rotas and the dome safety words repeated to queues",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/chess-club-pairing-sheets-and-the-abbreviations-that-announce-who-faces-whom.html",
+      "url": "https://d-fly.pages.dev/papers/observatory-open-night-rotas-and-the-dome-safety-words-repeated-to-queues.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "climbing-wall-route-cards-and-the-colour-grades-climbers-argue-about-kindly",
-      "title": "Climbing wall route cards and the colour grades climbers argue about kindly",
+      "slug": "oral-history-consent-forms-and-the-choices-narrators-make-about-future-listeners",
+      "title": "Oral history consent forms and the choices narrators make about future listeners",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/climbing-wall-route-cards-and-the-colour-grades-climbers-argue-about-kindly.html",
+      "url": "https://d-fly.pages.dev/papers/oral-history-consent-forms-and-the-choices-narrators-make-about-future-listeners.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "coastguard-lookout-logs-and-the-vessel-descriptions-written-through-binoculars",
-      "title": "Coastguard lookout logs and the vessel descriptions written through binoculars",
+      "slug": "orchestra-seating-plans-and-the-desk-numbers-that-settle-string-players",
+      "title": "Orchestra seating plans and the desk numbers that settle string players",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/coastguard-lookout-logs-and-the-vessel-descriptions-written-through-binoculars.html",
+      "url": "https://d-fly.pages.dev/papers/orchestra-seating-plans-and-the-desk-numbers-that-settle-string-players.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "crossword-setter-clue-lists-and-the-definition-halves-solvers-test-against-wordplay",
-      "title": "Crossword setter clue lists and the definition halves solvers test against wordplay",
+      "slug": "planetarium-show-scripts-and-the-pause-points-where-audiences-look-up",
+      "title": "Planetarium show scripts and the pause points where audiences look up",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/crossword-setter-clue-lists-and-the-definition-halves-solvers-test-against-wordplay.html",
+      "url": "https://d-fly.pages.dev/papers/planetarium-show-scripts-and-the-pause-points-where-audiences-look-up.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "cycling-time-trial-start-sheets-and-the-minute-gaps-that-separate-riders",
-      "title": "Cycling time trial start sheets and the minute gaps that separate riders",
+      "slug": "pottery-studio-kiln-logs-and-the-firing-vocabulary-written-beside-cooling-shelves",
+      "title": "Pottery studio kiln logs and the firing vocabulary written beside cooling shelves",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/cycling-time-trial-start-sheets-and-the-minute-gaps-that-separate-riders.html",
+      "url": "https://d-fly.pages.dev/papers/pottery-studio-kiln-logs-and-the-firing-vocabulary-written-beside-cooling-shelves.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "dog-agility-course-maps-and-the-handling-words-shouted-between-obstacles",
-      "title": "Dog agility course maps and the handling words shouted between obstacles",
+      "slug": "puppet-theatre-cue-sheets-and-the-whispered-warnings-before-a-curtain-rises",
+      "title": "Puppet theatre cue sheets and the whispered warnings before a curtain rises",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/dog-agility-course-maps-and-the-handling-words-shouted-between-obstacles.html",
+      "url": "https://d-fly.pages.dev/papers/puppet-theatre-cue-sheets-and-the-whispered-warnings-before-a-curtain-rises.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "farmers-market-stall-permits-and-the-pitch-rules-printed-behind-the-till",
-      "title": "Farmers market stall permits and the pitch rules printed behind the till",
+      "slug": "quiz-night-answer-sheets-and-the-disputed-spellings-teams-defend-at-the-bar",
+      "title": "Quiz night answer sheets and the disputed spellings teams defend at the bar",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/farmers-market-stall-permits-and-the-pitch-rules-printed-behind-the-till.html",
+      "url": "https://d-fly.pages.dev/papers/quiz-night-answer-sheets-and-the-disputed-spellings-teams-defend-at-the-bar.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "fencing-bout-sheets-and-the-priority-words-referees-use-at-the-piste",
-      "title": "Fencing bout sheets and the priority words referees use at the piste",
+      "slug": "railway-signal-box-train-registers-and-the-bell-codes-exchanged-between-boxes",
+      "title": "Railway signal box train registers and the bell codes exchanged between boxes",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/fencing-bout-sheets-and-the-priority-words-referees-use-at-the-piste.html",
+      "url": "https://d-fly.pages.dev/papers/railway-signal-box-train-registers-and-the-bell-codes-exchanged-between-boxes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "fire-drill-muster-lists-and-the-names-called-twice-in-a-schoolyard",
-      "title": "Fire drill muster lists and the names called twice in a schoolyard",
+      "slug": "repair-cafe-intake-forms-and-the-fault-descriptions-owners-write-before-diagnosis",
+      "title": "Repair cafe intake forms and the fault descriptions owners write before diagnosis",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/fire-drill-muster-lists-and-the-names-called-twice-in-a-schoolyard.html",
+      "url": "https://d-fly.pages.dev/papers/repair-cafe-intake-forms-and-the-fault-descriptions-owners-write-before-diagnosis.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "food-bank-parcel-labels-and-the-dietary-codes-volunteers-read-at-speed",
-      "title": "Food bank parcel labels and the dietary codes volunteers read at speed",
+      "slug": "rowing-regatta-commentary-notes-and-the-stroke-rates-called-from-the-bank",
+      "title": "Rowing regatta commentary notes and the stroke rates called from the bank",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/food-bank-parcel-labels-and-the-dietary-codes-volunteers-read-at-speed.html",
+      "url": "https://d-fly.pages.dev/papers/rowing-regatta-commentary-notes-and-the-stroke-rates-called-from-the-bank.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "fossil-preparation-lab-notes-and-the-consolidant-words-written-beside-fragile-bone",
-      "title": "Fossil preparation lab notes and the consolidant words written beside fragile bone",
+      "slug": "sailing-club-tide-boards-and-the-arrows-that-tell-crews-when-channels-open",
+      "title": "Sailing club tide boards and the arrows that tell crews when channels open",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/fossil-preparation-lab-notes-and-the-consolidant-words-written-beside-fragile-bone.html",
+      "url": "https://d-fly.pages.dev/papers/sailing-club-tide-boards-and-the-arrows-that-tell-crews-when-channels-open.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +353,40 @@
       "erros": []
     },
     {
-      "slug": "guide-dog-training-logs-and-the-obstacle-words-handlers-record-after-routes",
-      "title": "Guide dog training logs and the obstacle words handlers record after routes",
+      "slug": "scout-camp-duty-rosters-and-the-washing-up-words-that-rotate-among-patrols",
+      "title": "Scout camp duty rosters and the washing up words that rotate among patrols",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://d-fly.pages.dev/papers/guide-dog-training-logs-and-the-obstacle-words-handlers-record-after-routes.html",
+      "url": "https://d-fly.pages.dev/papers/scout-camp-duty-rosters-and-the-washing-up-words-that-rotate-among-patrols.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "scrabble-club-tile-tracking-sheets-and-the-unseen-letters-players-count-silently",
+      "title": "Scrabble club tile tracking sheets and the unseen letters players count silently",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://d-fly.pages.dev/papers/scrabble-club-tile-tracking-sheets-and-the-unseen-letters-players-count-silently.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust",
+      "title": "Seed library exchange envelopes and the provenance notes gardeners trust",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://d-fly.pages.dev/papers/seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
