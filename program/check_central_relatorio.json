@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-22 22:26:45 -03",
+  "gerado_em": "2026-12-22 22:27:56 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 7488,
+    "catalogo_total": 7576,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,349 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 4536
+    "restantes": 4599
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4536",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 4599",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "jury-nullification-conscience-verdicts-acquittals",
-      "title": "Jury nullification and conscience verdicts: acquittal against the letter of law",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/jury-nullification-conscience-verdicts-acquittals.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "compulsory-schooling-exit-rights-children-autonomy",
-      "title": "Compulsory schooling and exit rights: children between parents and the state",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/compulsory-schooling-exit-rights-children-autonomy.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "police-body-cameras-discretion-accountability-privacy",
-      "title": "Police body cameras: recorded discretion, accountability and the privacy of the policed",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/police-body-cameras-discretion-accountability-privacy.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "exclusionary-zoning-housing-segregation-local-vetoes",
-      "title": "Exclusionary zoning and housing segregation: local vetoes against regional need",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/exclusionary-zoning-housing-segregation-local-vetoes.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "occupational-licensing-entry-barriers-consumer-safety",
-      "title": "Occupational licensing: entry barriers, consumer safety and the right to work",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/occupational-licensing-entry-barriers-consumer-safety.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "eminent-domain-takings-public-use-compensation",
-      "title": "Eminent domain and just compensation: public use, holdouts and displaced owners",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/eminent-domain-takings-public-use-compensation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "prisoner-voting-disenfranchisement-civic-death",
-      "title": "Prisoner voting and civic death: disenfranchisement during and after custody",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/prisoner-voting-disenfranchisement-civic-death.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "peremptory-challenges-jury-selection-racial-bias",
-      "title": "Peremptory challenges in jury selection: hunches, racial bias and equal protection",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/peremptory-challenges-jury-selection-racial-bias.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sovereign-wealth-funds-intergenerational-savings-resource-rents",
-      "title": "Sovereign wealth funds: resource rents, intergenerational savings and democratic control",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/sovereign-wealth-funds-intergenerational-savings-resource-rents.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "land-value-taxation-georgist-rent-speculation",
-      "title": "Land value taxation after Henry George: rent, speculation and the unearned increment",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/land-value-taxation-georgist-rent-speculation.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rent-stabilization-tenant-security-housing-supply",
-      "title": "Rent stabilization: tenant security, landlord exit and the supply of homes",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/rent-stabilization-tenant-security-housing-supply.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "codetermination-worker-representation-corporate-boards",
-      "title": "Codetermination: worker seats on corporate boards and the government of firms",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/codetermination-worker-representation-corporate-boards.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "secret-evidence-closed-material-procedures-fair-trials",
-      "title": "Secret evidence and closed material procedures: fair trials against national security",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/secret-evidence-closed-material-procedures-fair-trials.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "preventive-detention-dangerousness-risk-prediction-liberty",
-      "title": "Preventive detention and predicted dangerousness: liberty before any offence",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/preventive-detention-dangerousness-risk-prediction-liberty.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cash-bail-pretrial-detention-wealth-liberty",
-      "title": "Cash bail and pretrial detention: wealth as the price of liberty before trial",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/cash-bail-pretrial-detention-wealth-liberty.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "restorative-conferencing-victims-offenders-repair",
-      "title": "Restorative conferencing: victims, offenders and repair beyond retribution",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/restorative-conferencing-victims-offenders-repair.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "truth-commissions-amnesties-transitional-justice-memory",
-      "title": "Truth commissions and conditional amnesties: memory, accountability and transition",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/truth-commissions-amnesties-transitional-justice-memory.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lustration-vetting-officials-post-authoritarian-states",
-      "title": "Lustration and vetting of officials: collaboration files in post-authoritarian states",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/lustration-vetting-officials-post-authoritarian-states.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "indigenous-land-restitution-treaties-sovereignty-repair",
-      "title": "Indigenous land restitution: treaties, sovereignty and repair of dispossession",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/indigenous-land-restitution-treaties-sovereignty-repair.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "official-language-rights-multilingual-states-recognition",
-      "title": "Official language rights in multilingual states: recognition, services and secession risks",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/official-language-rights-multilingual-states-recognition.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "religious-exemptions-antidiscrimination-law-equal-citizenship",
-      "title": "Religious exemptions from anti-discrimination law: conscience against equal citizenship",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/religious-exemptions-antidiscrimination-law-equal-citizenship.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "military-conscientious-objection-alternative-service-conscription",
-      "title": "Conscientious objection to military service: conscience, fairness and alternative service",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/military-conscientious-objection-alternative-service-conscription.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shelled-slug-testacella-haliotidea-reduced-shell-and",
-      "title": "Shelled slug (Testacella haliotidea): reduced shell and subterranean hunting",
+      "slug": "abalone-nacre-tablets-resisting-cracks-in-layered-shell-armour",
+      "title": "Abalone nacre tablets resisting cracks in layered shell armour",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/shelled-slug-testacella-haliotidea-reduced-shell-and.html",
+      "url": "https://d-fly.pages.dev/papers/abalone-nacre-tablets-resisting-cracks-in-layered-shell-armour.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "giant-south-american-snail-megalobulimus-oblongus-large-shell-and",
-      "title": "Giant South American snail (Megalobulimus oblongus): large shell and seasonal aestivation",
+      "slug": "army-ant-living-bridges-spanning-gaps-over-forest-litter",
+      "title": "Army ant living bridges spanning gaps over forest litter",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/giant-south-american-snail-megalobulimus-oblongus-large-shell-and.html",
+      "url": "https://d-fly.pages.dev/papers/army-ant-living-bridges-spanning-gaps-over-forest-litter.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +53,340 @@
       "erros": []
     },
     {
-      "slug": "pellet-stove-auger-feed-rate-combustion-air-and-ash-clinker-formation",
-      "title": "Pellet stove auger feed rate combustion air and ash clinker formation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/pellet-stove-auger-feed-rate-combustion-air-and-ash-clinker-formation.html",
+      "slug": "ascaris-egg-shells-surviving-sewage-sludge-and-garden-soil",
+      "title": "Ascaris egg shells surviving sewage sludge and garden soil",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/ascaris-egg-shells-surviving-sewage-sludge-and-garden-soil.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ash-dieback-apothecia-fruiting-on-fallen-leaf-stalks-in-woods",
+      "title": "Ash dieback apothecia fruiting on fallen leaf stalks in woods",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/ash-dieback-apothecia-fruiting-on-fallen-leaf-stalks-in-woods.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bed-bug-resilin-pads-cushioning-traumatic-mating-wounds-in-harbourages",
+      "title": "Bed bug resilin pads cushioning traumatic mating wounds in harbourages",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bed-bug-resilin-pads-cushioning-traumatic-mating-wounds-in-harbourages.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brittle-star-arms-detaching-under-crab-grasp-on-rocky-ledges",
+      "title": "Brittle star arms detaching under crab grasp on rocky ledges",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/brittle-star-arms-detaching-under-crab-grasp-on-rocky-ledges.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "candida-hyphae-invading-oral-mucosa-beneath-loose-dentures",
+      "title": "Candida hyphae invading oral mucosa beneath loose dentures",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/candida-hyphae-invading-oral-mucosa-beneath-loose-dentures.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chestnut-blight-cankers-girdling-coppice-trunks-year-after-year",
+      "title": "Chestnut blight cankers girdling coppice trunks year after year",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/chestnut-blight-cankers-girdling-coppice-trunks-year-after-year.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cholera-toxin-driving-chloride-secretion-across-small-intestinal-epithelium",
+      "title": "Cholera toxin driving chloride secretion across small intestinal epithelium",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/cholera-toxin-driving-chloride-secretion-across-small-intestinal-epithelium.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coccolith-calcite-plates-altering-alkalinity-in-ocean-bloom-patches",
+      "title": "Coccolith calcite plates altering alkalinity in ocean bloom patches",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/coccolith-calcite-plates-altering-alkalinity-in-ocean-bloom-patches.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "corpse-blooms-swelling-on-tetrastigma-vines-in-shaded-rainforest",
+      "title": "Corpse blooms swelling on Tetrastigma vines in shaded rainforest",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/corpse-blooms-swelling-on-tetrastigma-vines-in-shaded-rainforest.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dengue-virus-crossing-mosquito-midguts-toward-salivary-glands-after-meals",
+      "title": "Dengue virus crossing mosquito midguts toward salivary glands after meals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/dengue-virus-crossing-mosquito-midguts-toward-salivary-glands-after-meals.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diatom-silica-shells-sinking-from-spring-bloom-surface-waters",
+      "title": "Diatom silica shells sinking from spring bloom surface waters",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/diatom-silica-shells-sinking-from-spring-bloom-surface-waters.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dutch-elm-beetles-tunnelling-galleries-beneath-bark-of-avenue-elms",
+      "title": "Dutch elm beetles tunnelling galleries beneath bark of avenue elms",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/dutch-elm-beetles-tunnelling-galleries-beneath-bark-of-avenue-elms.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ephyrae-budding-from-polyps-on-harbour-piles-in-spring",
+      "title": "Ephyrae budding from polyps on harbour piles in spring",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/ephyrae-budding-from-polyps-on-harbour-piles-in-spring.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "foraminifer-shells-recording-deep-ocean-warmth-in-layered-sediments",
+      "title": "Foraminifer shells recording deep ocean warmth in layered sediments",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/foraminifer-shells-recording-deep-ocean-warmth-in-layered-sediments.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "giardia-ventral-discs-gripping-intestinal-villi-in-contaminated-streams",
+      "title": "Giardia ventral discs gripping intestinal villi in contaminated streams",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/giardia-ventral-discs-gripping-intestinal-villi-in-contaminated-streams.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "helicobacter-urease-raising-ammonia-clouds-inside-gastric-mucus-layers",
+      "title": "Helicobacter urease raising ammonia clouds inside gastric mucus layers",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/helicobacter-urease-raising-ammonia-clouds-inside-gastric-mucus-layers.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "herpes-simplex-genomes-hiding-quietly-in-trigeminal-ganglion-neurons",
+      "title": "Herpes simplex genomes hiding quietly in trigeminal ganglion neurons",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/herpes-simplex-genomes-hiding-quietly-in-trigeminal-ganglion-neurons.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "horseshoe-crab-amoebocytes-clotting-around-bacterial-toxins-in-blood",
+      "title": "Horseshoe crab amoebocytes clotting around bacterial toxins in blood",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/horseshoe-crab-amoebocytes-clotting-around-bacterial-toxins-in-blood.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hydra-buds-renewing-stem-cells-along-pond-polyp-columns",
+      "title": "Hydra buds renewing stem cells along pond polyp columns",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/hydra-buds-renewing-stem-cells-along-pond-polyp-columns.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jumping-spider-retinas-scanning-prey-depth-before-pouncing-attacks",
+      "title": "Jumping spider retinas scanning prey depth before pouncing attacks",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/jumping-spider-retinas-scanning-prey-depth-before-pouncing-attacks.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "legionella-bacteria-multiplying-inside-amoebae-within-cooling-tower-water",
+      "title": "Legionella bacteria multiplying inside amoebae within cooling tower water",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/legionella-bacteria-multiplying-inside-amoebae-within-cooling-tower-water.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "listeria-actin-rockets-pushing-bacteria-between-neighbouring-intestinal-cells",
+      "title": "Listeria actin rockets pushing bacteria between neighbouring intestinal cells",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/listeria-actin-rockets-pushing-bacteria-between-neighbouring-intestinal-cells.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mosquito-saliva-anticoagulants-easing-blood-meals-from-host-skin",
+      "title": "Mosquito saliva anticoagulants easing blood meals from host skin",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mosquito-saliva-anticoagulants-easing-blood-meals-from-host-skin.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

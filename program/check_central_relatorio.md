@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-22 22:26:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-22 22:27:56 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 7488
+- catalogo_total: 7576
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-22 22:26:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 4536
+- restantes: 4599
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4536
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 4599
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS jury-nullification-conscience-verdicts-acquittals
-- titulo: Jury nullification and conscience verdicts: acquittal against the letter of law
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/jury-nullification-conscience-verdicts-acquittals.html
-- erro: nenhum
-
-### PASS compulsory-schooling-exit-rights-children-autonomy
-- titulo: Compulsory schooling and exit rights: children between parents and the state
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/compulsory-schooling-exit-rights-children-autonomy.html
-- erro: nenhum
-
-### PASS police-body-cameras-discretion-accountability-privacy
-- titulo: Police body cameras: recorded discretion, accountability and the privacy of the policed
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/police-body-cameras-discretion-accountability-privacy.html
-- erro: nenhum
-
-### PASS exclusionary-zoning-housing-segregation-local-vetoes
-- titulo: Exclusionary zoning and housing segregation: local vetoes against regional need
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/exclusionary-zoning-housing-segregation-local-vetoes.html
-- erro: nenhum
-
-### PASS occupational-licensing-entry-barriers-consumer-safety
-- titulo: Occupational licensing: entry barriers, consumer safety and the right to work
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/occupational-licensing-entry-barriers-consumer-safety.html
-- erro: nenhum
-
-### PASS eminent-domain-takings-public-use-compensation
-- titulo: Eminent domain and just compensation: public use, holdouts and displaced owners
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/eminent-domain-takings-public-use-compensation.html
-- erro: nenhum
-
-### PASS prisoner-voting-disenfranchisement-civic-death
-- titulo: Prisoner voting and civic death: disenfranchisement during and after custody
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/prisoner-voting-disenfranchisement-civic-death.html
-- erro: nenhum
-
-### PASS peremptory-challenges-jury-selection-racial-bias
-- titulo: Peremptory challenges in jury selection: hunches, racial bias and equal protection
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/peremptory-challenges-jury-selection-racial-bias.html
-- erro: nenhum
-
-### PASS sovereign-wealth-funds-intergenerational-savings-resource-rents
-- titulo: Sovereign wealth funds: resource rents, intergenerational savings and democratic control
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/sovereign-wealth-funds-intergenerational-savings-resource-rents.html
-- erro: nenhum
-
-### PASS land-value-taxation-georgist-rent-speculation
-- titulo: Land value taxation after Henry George: rent, speculation and the unearned increment
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/land-value-taxation-georgist-rent-speculation.html
-- erro: nenhum
-
-### PASS rent-stabilization-tenant-security-housing-supply
-- titulo: Rent stabilization: tenant security, landlord exit and the supply of homes
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/rent-stabilization-tenant-security-housing-supply.html
-- erro: nenhum
-
-### PASS codetermination-worker-representation-corporate-boards
-- titulo: Codetermination: worker seats on corporate boards and the government of firms
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/codetermination-worker-representation-corporate-boards.html
-- erro: nenhum
-
-### PASS secret-evidence-closed-material-procedures-fair-trials
-- titulo: Secret evidence and closed material procedures: fair trials against national security
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/secret-evidence-closed-material-procedures-fair-trials.html
-- erro: nenhum
-
-### PASS preventive-detention-dangerousness-risk-prediction-liberty
-- titulo: Preventive detention and predicted dangerousness: liberty before any offence
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/preventive-detention-dangerousness-risk-prediction-liberty.html
-- erro: nenhum
-
-### PASS cash-bail-pretrial-detention-wealth-liberty
-- titulo: Cash bail and pretrial detention: wealth as the price of liberty before trial
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/cash-bail-pretrial-detention-wealth-liberty.html
-- erro: nenhum
-
-### PASS restorative-conferencing-victims-offenders-repair
-- titulo: Restorative conferencing: victims, offenders and repair beyond retribution
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/restorative-conferencing-victims-offenders-repair.html
-- erro: nenhum
-
-### PASS truth-commissions-amnesties-transitional-justice-memory
-- titulo: Truth commissions and conditional amnesties: memory, accountability and transition
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/truth-commissions-amnesties-transitional-justice-memory.html
-- erro: nenhum
-
-### PASS lustration-vetting-officials-post-authoritarian-states
-- titulo: Lustration and vetting of officials: collaboration files in post-authoritarian states
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/lustration-vetting-officials-post-authoritarian-states.html
-- erro: nenhum
-
-### PASS indigenous-land-restitution-treaties-sovereignty-repair
-- titulo: Indigenous land restitution: treaties, sovereignty and repair of dispossession
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/indigenous-land-restitution-treaties-sovereignty-repair.html
-- erro: nenhum
-
-### PASS official-language-rights-multilingual-states-recognition
-- titulo: Official language rights in multilingual states: recognition, services and secession risks
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/official-language-rights-multilingual-states-recognition.html
-- erro: nenhum
-
-### PASS religious-exemptions-antidiscrimination-law-equal-citizenship
-- titulo: Religious exemptions from anti-discrimination law: conscience against equal citizenship
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/religious-exemptions-antidiscrimination-law-equal-citizenship.html
-- erro: nenhum
-
-### PASS military-conscientious-objection-alternative-service-conscription
-- titulo: Conscientious objection to military service: conscience, fairness and alternative service
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/military-conscientious-objection-alternative-service-conscription.html
-- erro: nenhum
-
-### PASS shelled-slug-testacella-haliotidea-reduced-shell-and
-- titulo: Shelled slug (Testacella haliotidea): reduced shell and subterranean hunting
+### PASS abalone-nacre-tablets-resisting-cracks-in-layered-shell-armour
+- titulo: Abalone nacre tablets resisting cracks in layered shell armour
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/shelled-slug-testacella-haliotidea-reduced-shell-and.html
+- url: https://d-fly.pages.dev/papers/abalone-nacre-tablets-resisting-cracks-in-layered-shell-armour.html
 - erro: nenhum
 
-### PASS giant-south-american-snail-megalobulimus-oblongus-large-shell-and
-- titulo: Giant South American snail (Megalobulimus oblongus): large shell and seasonal aestivation
+### PASS army-ant-living-bridges-spanning-gaps-over-forest-litter
+- titulo: Army ant living bridges spanning gaps over forest litter
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/giant-south-american-snail-megalobulimus-oblongus-large-shell-and.html
+- url: https://d-fly.pages.dev/papers/army-ant-living-bridges-spanning-gaps-over-forest-litter.html
 - erro: nenhum
 
-### PASS pellet-stove-auger-feed-rate-combustion-air-and-ash-clinker-formation
-- titulo: Pellet stove auger feed rate combustion air and ash clinker formation
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/pellet-stove-auger-feed-rate-combustion-air-and-ash-clinker-formation.html
+### PASS ascaris-egg-shells-surviving-sewage-sludge-and-garden-soil
+- titulo: Ascaris egg shells surviving sewage sludge and garden soil
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ascaris-egg-shells-surviving-sewage-sludge-and-garden-soil.html
+- erro: nenhum
+
+### PASS ash-dieback-apothecia-fruiting-on-fallen-leaf-stalks-in-woods
+- titulo: Ash dieback apothecia fruiting on fallen leaf stalks in woods
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ash-dieback-apothecia-fruiting-on-fallen-leaf-stalks-in-woods.html
+- erro: nenhum
+
+### PASS bed-bug-resilin-pads-cushioning-traumatic-mating-wounds-in-harbourages
+- titulo: Bed bug resilin pads cushioning traumatic mating wounds in harbourages
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bed-bug-resilin-pads-cushioning-traumatic-mating-wounds-in-harbourages.html
+- erro: nenhum
+
+### PASS brittle-star-arms-detaching-under-crab-grasp-on-rocky-ledges
+- titulo: Brittle star arms detaching under crab grasp on rocky ledges
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/brittle-star-arms-detaching-under-crab-grasp-on-rocky-ledges.html
+- erro: nenhum
+
+### PASS candida-hyphae-invading-oral-mucosa-beneath-loose-dentures
+- titulo: Candida hyphae invading oral mucosa beneath loose dentures
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/candida-hyphae-invading-oral-mucosa-beneath-loose-dentures.html
+- erro: nenhum
+
+### PASS chestnut-blight-cankers-girdling-coppice-trunks-year-after-year
+- titulo: Chestnut blight cankers girdling coppice trunks year after year
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/chestnut-blight-cankers-girdling-coppice-trunks-year-after-year.html
+- erro: nenhum
+
+### PASS cholera-toxin-driving-chloride-secretion-across-small-intestinal-epithelium
+- titulo: Cholera toxin driving chloride secretion across small intestinal epithelium
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cholera-toxin-driving-chloride-secretion-across-small-intestinal-epithelium.html
+- erro: nenhum
+
+### PASS coccolith-calcite-plates-altering-alkalinity-in-ocean-bloom-patches
+- titulo: Coccolith calcite plates altering alkalinity in ocean bloom patches
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/coccolith-calcite-plates-altering-alkalinity-in-ocean-bloom-patches.html
+- erro: nenhum
+
+### PASS corpse-blooms-swelling-on-tetrastigma-vines-in-shaded-rainforest
+- titulo: Corpse blooms swelling on Tetrastigma vines in shaded rainforest
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/corpse-blooms-swelling-on-tetrastigma-vines-in-shaded-rainforest.html
+- erro: nenhum
+
+### PASS dengue-virus-crossing-mosquito-midguts-toward-salivary-glands-after-meals
+- titulo: Dengue virus crossing mosquito midguts toward salivary glands after meals
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/dengue-virus-crossing-mosquito-midguts-toward-salivary-glands-after-meals.html
+- erro: nenhum
+
+### PASS diatom-silica-shells-sinking-from-spring-bloom-surface-waters
+- titulo: Diatom silica shells sinking from spring bloom surface waters
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/diatom-silica-shells-sinking-from-spring-bloom-surface-waters.html
+- erro: nenhum
+
+### PASS dutch-elm-beetles-tunnelling-galleries-beneath-bark-of-avenue-elms
+- titulo: Dutch elm beetles tunnelling galleries beneath bark of avenue elms
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/dutch-elm-beetles-tunnelling-galleries-beneath-bark-of-avenue-elms.html
+- erro: nenhum
+
+### PASS ephyrae-budding-from-polyps-on-harbour-piles-in-spring
+- titulo: Ephyrae budding from polyps on harbour piles in spring
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/ephyrae-budding-from-polyps-on-harbour-piles-in-spring.html
+- erro: nenhum
+
+### PASS foraminifer-shells-recording-deep-ocean-warmth-in-layered-sediments
+- titulo: Foraminifer shells recording deep ocean warmth in layered sediments
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/foraminifer-shells-recording-deep-ocean-warmth-in-layered-sediments.html
+- erro: nenhum
+
+### PASS giardia-ventral-discs-gripping-intestinal-villi-in-contaminated-streams
+- titulo: Giardia ventral discs gripping intestinal villi in contaminated streams
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/giardia-ventral-discs-gripping-intestinal-villi-in-contaminated-streams.html
+- erro: nenhum
+
+### PASS helicobacter-urease-raising-ammonia-clouds-inside-gastric-mucus-layers
+- titulo: Helicobacter urease raising ammonia clouds inside gastric mucus layers
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/helicobacter-urease-raising-ammonia-clouds-inside-gastric-mucus-layers.html
+- erro: nenhum
+
+### PASS herpes-simplex-genomes-hiding-quietly-in-trigeminal-ganglion-neurons
+- titulo: Herpes simplex genomes hiding quietly in trigeminal ganglion neurons
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/herpes-simplex-genomes-hiding-quietly-in-trigeminal-ganglion-neurons.html
+- erro: nenhum
+
+### PASS horseshoe-crab-amoebocytes-clotting-around-bacterial-toxins-in-blood
+- titulo: Horseshoe crab amoebocytes clotting around bacterial toxins in blood
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/horseshoe-crab-amoebocytes-clotting-around-bacterial-toxins-in-blood.html
+- erro: nenhum
+
+### PASS hydra-buds-renewing-stem-cells-along-pond-polyp-columns
+- titulo: Hydra buds renewing stem cells along pond polyp columns
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/hydra-buds-renewing-stem-cells-along-pond-polyp-columns.html
+- erro: nenhum
+
+### PASS jumping-spider-retinas-scanning-prey-depth-before-pouncing-attacks
+- titulo: Jumping spider retinas scanning prey depth before pouncing attacks
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/jumping-spider-retinas-scanning-prey-depth-before-pouncing-attacks.html
+- erro: nenhum
+
+### PASS legionella-bacteria-multiplying-inside-amoebae-within-cooling-tower-water
+- titulo: Legionella bacteria multiplying inside amoebae within cooling tower water
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/legionella-bacteria-multiplying-inside-amoebae-within-cooling-tower-water.html
+- erro: nenhum
+
+### PASS listeria-actin-rockets-pushing-bacteria-between-neighbouring-intestinal-cells
+- titulo: Listeria actin rockets pushing bacteria between neighbouring intestinal cells
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/listeria-actin-rockets-pushing-bacteria-between-neighbouring-intestinal-cells.html
+- erro: nenhum
+
+### PASS mosquito-saliva-anticoagulants-easing-blood-meals-from-host-skin
+- titulo: Mosquito saliva anticoagulants easing blood meals from host skin
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mosquito-saliva-anticoagulants-easing-blood-meals-from-host-skin.html
 - erro: nenhum
