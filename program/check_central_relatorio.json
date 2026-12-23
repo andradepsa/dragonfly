@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 02:55:33 -03",
+  "gerado_em": "2026-12-23 02:59:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 9997,
+    "catalogo_total": 10040,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 6149
+    "restantes": 6167
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6149",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 6167",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission",
-      "title": "Why aurora curtains glow green and red near the poles: solar wind, magnetosphere and oxygen emission",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission.html",
+      "slug": "bloch-principle-hope-anticipatory-consciousness-not-yet",
+      "title": "Bloch and the Principle of Hope: Anticipatory Consciousness and the Not-Yet",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://d-fly.pages.dev/papers/bloch-principle-hope-anticipatory-consciousness-not-yet.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "license-plate-readers-innocent-driver-retention",
-      "title": "License Plate Readers: Retaining the Movements of Innocent Drivers",
+      "slug": "bultmann-demythologizing-existential-interpretation-kerygma",
+      "title": "Bultmann on Demythologizing: Existential Interpretation and the Kerygma",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/license-plate-readers-innocent-driver-retention.html",
+      "url": "https://d-fly.pages.dev/papers/bultmann-demythologizing-existential-interpretation-kerygma.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "loot-boxes-minors-randomized-rewards-design",
-      "title": "Loot Boxes and Minors: Randomized Rewards Designed to Encourage Spending",
+      "slug": "lugones-world-travelling-playfulness-loving-perception",
+      "title": "Lugones on World-Travelling: Playfulness and Loving Perception across Worlds",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/loot-boxes-minors-randomized-rewards-design.html",
+      "url": "https://d-fly.pages.dev/papers/lugones-world-travelling-playfulness-loving-perception.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "medical-debt-credit-reporting-illness-punishment",
-      "title": "Medical Debt and Credit Reporting: Illness Converted into Financial Punishment",
+      "slug": "lorde-erotic-anger-poetry-illumination",
+      "title": "Audre Lorde on the Erotic, Anger and Poetry as Illumination",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/medical-debt-credit-reporting-illness-punishment.html",
+      "url": "https://d-fly.pages.dev/papers/lorde-erotic-anger-poetry-illumination.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "noncompete-clauses-low-wage-worker-mobility",
-      "title": "Noncompete Clauses for Low-Wage Workers: Mobility Held Hostage by Contract",
+      "slug": "jonas-imperative-responsibility-heuristics-fear-technology",
+      "title": "Jonas and the Imperative of Responsibility: Heuristics of Fear for Technological Power",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/noncompete-clauses-low-wage-worker-mobility.html",
+      "url": "https://d-fly.pages.dev/papers/jonas-imperative-responsibility-heuristics-fear-technology.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "online-puppy-sales-breeder-traceability-welfare",
-      "title": "Online Puppy Sales: Traceability Against Puppy Farming and Impulse Buying",
+      "slug": "evidentials-epistemic-modality-language",
+      "title": "Evidentials: Grammar for Sources of Information and Degrees of Commitment",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/online-puppy-sales-breeder-traceability-welfare.html",
+      "url": "https://d-fly.pages.dev/papers/evidentials-epistemic-modality-language.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "organ-procurement-opt-out-family-veto",
-      "title": "Opt-Out Organ Procurement: Presumed Consent and the Family Veto",
+      "slug": "gradable-adjectives-degree-semantics",
+      "title": "Gradable Adjectives and Degree Semantics: Scales, Standards, and Vagueness",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/organ-procurement-opt-out-family-veto.html",
+      "url": "https://d-fly.pages.dev/papers/gradable-adjectives-degree-semantics.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "paid-plasma-donation-poverty-bodily-commodification",
-      "title": "Paid Plasma Donation: Poverty, Frequency Limits and Bodily Commodification",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/paid-plasma-donation-poverty-bodily-commodification.html",
+      "slug": "soap-removing-grease-micelles-amphiphilic-molecules",
+      "title": "How soap removes grease: amphiphilic molecules, micelles and emulsification",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/soap-removing-grease-micelles-amphiphilic-molecules.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "payday-lending-rate-caps-credit-access",
-      "title": "Payday Lending Rate Caps: Protection from Debt Traps or Exclusion from Credit",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/payday-lending-rate-caps-credit-access.html",
+      "slug": "zap70-lat-signalosome-calcium-nfat-t-cell-receptor-amplification",
+      "title": "ZAP-70 LAT signalosome assembly, calcium NFAT activation and T cell receptor signal amplification",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/zap70-lat-signalosome-calcium-nfat-t-cell-receptor-amplification.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "polling-place-closures-waiting-time-equality",
-      "title": "Polling Place Closures: Waiting Time as a Poll Tax in Hours",
+      "slug": "mass-count-nouns-individuation",
+      "title": "Mass and Count Nouns: Individuation, Measurement, and the Grammar of Stuff",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/polling-place-closures-waiting-time-equality.html",
+      "url": "https://d-fly.pages.dev/papers/mass-count-nouns-individuation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "pregnancy-drug-testing-hospital-reporting-consent",
-      "title": "Pregnancy Drug Testing in Hospitals: Consent, Reporting and Deterrence from Care",
+      "slug": "anders-obsolescence-humankind-promethean-shame-gap",
+      "title": "Anders on the Obsolescence of Humankind: Promethean Shame and the Gap",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/pregnancy-drug-testing-hospital-reporting-consent.html",
+      "url": "https://d-fly.pages.dev/papers/anders-obsolescence-humankind-promethean-shame-gap.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "pretrial-ankle-monitoring-fees-liberty",
-      "title": "Pretrial Ankle Monitoring: Fees, Liberty and Surveillance Before Conviction",
+      "slug": "slurs-pejoratives-expressivism",
+      "title": "Slurs and Pejoratives: Expressive Meaning, Offense, and Social Hierarchy",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/pretrial-ankle-monitoring-fees-liberty.html",
+      "url": "https://d-fly.pages.dev/papers/slurs-pejoratives-expressivism.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "price-gouging-disaster-necessities-fair-pricing",
-      "title": "Price Gouging After Disasters: Fair Pricing for Water, Fuel and Shelter",
+      "slug": "aboriginal-songlines-country-law-australia",
+      "title": "Aboriginal songlines: Country, law and sung maps of Australia",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/price-gouging-disaster-necessities-fair-pricing.html",
+      "url": "https://d-fly.pages.dev/papers/aboriginal-songlines-country-law-australia.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "psychedelic-therapy-touch-consent-suggestibility",
-      "title": "Touch in Psychedelic Therapy: Consent Under Heightened Suggestibility",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/psychedelic-therapy-touch-consent-suggestibility.html",
+      "slug": "equisetum-silica-stems-horsetail-wetlands",
+      "title": "Equisetum horsetail silica stems, jointed growth and wetland persistence",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/equisetum-silica-stems-horsetail-wetlands.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "public-toilets-municipal-provision-human-dignity",
-      "title": "Public Toilets as Civic Infrastructure: Dignity, Homelessness and Municipal Duty",
+      "slug": "temporal-logic-model-checking",
+      "title": "Temporal Logic and Model Checking: Verifying Systems That Unfold in Time",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/public-toilets-municipal-provision-human-dignity.html",
+      "url": "https://d-fly.pages.dev/papers/temporal-logic-model-checking.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "right-to-disconnect-after-hours-messages",
-      "title": "The Right to Disconnect: After-Hours Messages and the Colonised Evening",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/right-to-disconnect-after-hours-messages.html",
+      "slug": "oilbird-cave-echolocation-oil-rich-fruit-and-seed-dispersal",
+      "title": "Oilbird: cave echolocation, oil-rich fruit and seed dispersal",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/oilbird-cave-echolocation-oil-rich-fruit-and-seed-dispersal.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "smart-doorbell-cameras-neighbor-surveillance-consent",
-      "title": "Smart Doorbell Cameras: Neighbors Recorded Without Ever Consenting",
+      "slug": "description-logics-ontology-reasoning",
+      "title": "Description Logics and Ontology Reasoning: Concepts, Roles, and Decidable Inference",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/smart-doorbell-cameras-neighbor-surveillance-consent.html",
+      "url": "https://d-fly.pages.dev/papers/description-logics-ontology-reasoning.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "smart-locks-landlord-entry-tenant-privacy",
-      "title": "Smart Locks in Rental Housing: Landlord Access Logs and Tenant Privacy",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/smart-locks-landlord-entry-tenant-privacy.html",
+      "slug": "american-lobster-claws-moulting-cold",
+      "title": "American lobsters, crusher claws and moulting growth in cold rocky seas",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/american-lobster-claws-moulting-cold.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "sperm-donor-anonymity-offspring-identity-claims",
-      "title": "Sperm Donor Anonymity: Offspring Identity Claims Against Promised Secrecy",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/sperm-donor-anonymity-offspring-identity-claims.html",
+      "slug": "bat-eared-fox-huge-ears-termite-hearing-kalahari-nights",
+      "title": "Bat-eared fox hearing, termite harvesting and Kalahari night foraging",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/bat-eared-fox-huge-ears-termite-hearing-kalahari-nights.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "sterilization-supported-decision-intellectual-disability",
-      "title": "Sterilization and Intellectual Disability: Supported Decisions or Substitute Control",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/sterilization-supported-decision-intellectual-disability.html",
+      "slug": "chimpanzee-tool-traditions-social-learning-forest-communities",
+      "title": "Chimpanzee tool traditions, social learning and forest community politics",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/chimpanzee-tool-traditions-social-learning-forest-communities.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "student-debt-cancellation-generational-fairness",
-      "title": "Student Debt Cancellation: Generational Fairness and Broken Promises",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/student-debt-cancellation-generational-fairness.html",
+      "slug": "gelada-highland-grass-grazing-chest-patch-multilevel-society",
+      "title": "Gelada grass grazing, chest signals and multilevel society in Ethiopian highlands",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/gelada-highland-grass-grazing-chest-patch-multilevel-society.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "subscription-cancellation-dark-patterns-consumer-autonomy",
-      "title": "Subscription Cancellation Maze: Dark Patterns Against Consumer Autonomy",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/subscription-cancellation-dark-patterns-consumer-autonomy.html",
+      "slug": "mexican-beaded-lizard-venom-glands-slow-foraging-dry-forests",
+      "title": "Mexican beaded lizard venom, bead scales and slow dry-forest foraging",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/mexican-beaded-lizard-venom-glands-slow-foraging-dry-forests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "tenant-screening-records-algorithmic-housing-access",
-      "title": "Tenant Screening Scores: Old Records and Algorithmic Exclusion from Housing",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/tenant-screening-records-algorithmic-housing-access.html",
+      "slug": "northern-leopard-frog-spotted-coat-wetland-migrations-wintering",
+      "title": "Northern leopard frog spotted coats, wetland migrations and winter refuges",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/northern-leopard-frog-spotted-coat-wetland-migrations-wintering.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "trophy-hunting-conservation-revenue-communities",
-      "title": "Trophy Hunting Revenue: Conservation Funding or Commodified Killing",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/trophy-hunting-conservation-revenue-communities.html",
+      "slug": "paradise-jacamar-iridescent-plumage-perch-hunting-amazon-streams",
+      "title": "Paradise jacamar iridescence, perch hunting and Amazon stream edges",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/paradise-jacamar-iridescent-plumage-perch-hunting-amazon-streams.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "universal-free-school-meals-stigma-targeting",
-      "title": "Universal Free School Meals: Stigma, Targeting and the Case for Everyone",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://d-fly.pages.dev/papers/universal-free-school-meals-stigma-targeting.html",
+      "slug": "south-american-bushmaster-large-viper-ambush-rainforest-floor",
+      "title": "South American bushmaster ambush hunting, large vipers and rainforest floors",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/south-american-bushmaster-large-viper-ambush-rainforest-floor.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

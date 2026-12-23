@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 02:55:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 02:59:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 9997
+- catalogo_total: 10040
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 02:55:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6149
+- restantes: 6167
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6149
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6167
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission
-- titulo: Why aurora curtains glow green and red near the poles: solar wind, magnetosphere and oxygen emission
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission.html
+### PASS bloch-principle-hope-anticipatory-consciousness-not-yet
+- titulo: Bloch and the Principle of Hope: Anticipatory Consciousness and the Not-Yet
+- disciplina: Dragonfly Philosophy
+- url: https://d-fly.pages.dev/papers/bloch-principle-hope-anticipatory-consciousness-not-yet.html
 - erro: nenhum
 
-### PASS license-plate-readers-innocent-driver-retention
-- titulo: License Plate Readers: Retaining the Movements of Innocent Drivers
+### PASS bultmann-demythologizing-existential-interpretation-kerygma
+- titulo: Bultmann on Demythologizing: Existential Interpretation and the Kerygma
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/license-plate-readers-innocent-driver-retention.html
+- url: https://d-fly.pages.dev/papers/bultmann-demythologizing-existential-interpretation-kerygma.html
 - erro: nenhum
 
-### PASS loot-boxes-minors-randomized-rewards-design
-- titulo: Loot Boxes and Minors: Randomized Rewards Designed to Encourage Spending
+### PASS lugones-world-travelling-playfulness-loving-perception
+- titulo: Lugones on World-Travelling: Playfulness and Loving Perception across Worlds
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/loot-boxes-minors-randomized-rewards-design.html
+- url: https://d-fly.pages.dev/papers/lugones-world-travelling-playfulness-loving-perception.html
 - erro: nenhum
 
-### PASS medical-debt-credit-reporting-illness-punishment
-- titulo: Medical Debt and Credit Reporting: Illness Converted into Financial Punishment
+### PASS lorde-erotic-anger-poetry-illumination
+- titulo: Audre Lorde on the Erotic, Anger and Poetry as Illumination
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/medical-debt-credit-reporting-illness-punishment.html
+- url: https://d-fly.pages.dev/papers/lorde-erotic-anger-poetry-illumination.html
 - erro: nenhum
 
-### PASS noncompete-clauses-low-wage-worker-mobility
-- titulo: Noncompete Clauses for Low-Wage Workers: Mobility Held Hostage by Contract
+### PASS jonas-imperative-responsibility-heuristics-fear-technology
+- titulo: Jonas and the Imperative of Responsibility: Heuristics of Fear for Technological Power
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/noncompete-clauses-low-wage-worker-mobility.html
+- url: https://d-fly.pages.dev/papers/jonas-imperative-responsibility-heuristics-fear-technology.html
 - erro: nenhum
 
-### PASS online-puppy-sales-breeder-traceability-welfare
-- titulo: Online Puppy Sales: Traceability Against Puppy Farming and Impulse Buying
+### PASS evidentials-epistemic-modality-language
+- titulo: Evidentials: Grammar for Sources of Information and Degrees of Commitment
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/online-puppy-sales-breeder-traceability-welfare.html
+- url: https://d-fly.pages.dev/papers/evidentials-epistemic-modality-language.html
 - erro: nenhum
 
-### PASS organ-procurement-opt-out-family-veto
-- titulo: Opt-Out Organ Procurement: Presumed Consent and the Family Veto
+### PASS gradable-adjectives-degree-semantics
+- titulo: Gradable Adjectives and Degree Semantics: Scales, Standards, and Vagueness
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/organ-procurement-opt-out-family-veto.html
+- url: https://d-fly.pages.dev/papers/gradable-adjectives-degree-semantics.html
 - erro: nenhum
 
-### PASS paid-plasma-donation-poverty-bodily-commodification
-- titulo: Paid Plasma Donation: Poverty, Frequency Limits and Bodily Commodification
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/paid-plasma-donation-poverty-bodily-commodification.html
+### PASS soap-removing-grease-micelles-amphiphilic-molecules
+- titulo: How soap removes grease: amphiphilic molecules, micelles and emulsification
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/soap-removing-grease-micelles-amphiphilic-molecules.html
 - erro: nenhum
 
-### PASS payday-lending-rate-caps-credit-access
-- titulo: Payday Lending Rate Caps: Protection from Debt Traps or Exclusion from Credit
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/payday-lending-rate-caps-credit-access.html
+### PASS zap70-lat-signalosome-calcium-nfat-t-cell-receptor-amplification
+- titulo: ZAP-70 LAT signalosome assembly, calcium NFAT activation and T cell receptor signal amplification
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/zap70-lat-signalosome-calcium-nfat-t-cell-receptor-amplification.html
 - erro: nenhum
 
-### PASS polling-place-closures-waiting-time-equality
-- titulo: Polling Place Closures: Waiting Time as a Poll Tax in Hours
+### PASS mass-count-nouns-individuation
+- titulo: Mass and Count Nouns: Individuation, Measurement, and the Grammar of Stuff
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/polling-place-closures-waiting-time-equality.html
+- url: https://d-fly.pages.dev/papers/mass-count-nouns-individuation.html
 - erro: nenhum
 
-### PASS pregnancy-drug-testing-hospital-reporting-consent
-- titulo: Pregnancy Drug Testing in Hospitals: Consent, Reporting and Deterrence from Care
+### PASS anders-obsolescence-humankind-promethean-shame-gap
+- titulo: Anders on the Obsolescence of Humankind: Promethean Shame and the Gap
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/pregnancy-drug-testing-hospital-reporting-consent.html
+- url: https://d-fly.pages.dev/papers/anders-obsolescence-humankind-promethean-shame-gap.html
 - erro: nenhum
 
-### PASS pretrial-ankle-monitoring-fees-liberty
-- titulo: Pretrial Ankle Monitoring: Fees, Liberty and Surveillance Before Conviction
+### PASS slurs-pejoratives-expressivism
+- titulo: Slurs and Pejoratives: Expressive Meaning, Offense, and Social Hierarchy
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/pretrial-ankle-monitoring-fees-liberty.html
+- url: https://d-fly.pages.dev/papers/slurs-pejoratives-expressivism.html
 - erro: nenhum
 
-### PASS price-gouging-disaster-necessities-fair-pricing
-- titulo: Price Gouging After Disasters: Fair Pricing for Water, Fuel and Shelter
+### PASS aboriginal-songlines-country-law-australia
+- titulo: Aboriginal songlines: Country, law and sung maps of Australia
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/price-gouging-disaster-necessities-fair-pricing.html
+- url: https://d-fly.pages.dev/papers/aboriginal-songlines-country-law-australia.html
 - erro: nenhum
 
-### PASS psychedelic-therapy-touch-consent-suggestibility
-- titulo: Touch in Psychedelic Therapy: Consent Under Heightened Suggestibility
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/psychedelic-therapy-touch-consent-suggestibility.html
+### PASS equisetum-silica-stems-horsetail-wetlands
+- titulo: Equisetum horsetail silica stems, jointed growth and wetland persistence
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/equisetum-silica-stems-horsetail-wetlands.html
 - erro: nenhum
 
-### PASS public-toilets-municipal-provision-human-dignity
-- titulo: Public Toilets as Civic Infrastructure: Dignity, Homelessness and Municipal Duty
+### PASS temporal-logic-model-checking
+- titulo: Temporal Logic and Model Checking: Verifying Systems That Unfold in Time
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/public-toilets-municipal-provision-human-dignity.html
+- url: https://d-fly.pages.dev/papers/temporal-logic-model-checking.html
 - erro: nenhum
 
-### PASS right-to-disconnect-after-hours-messages
-- titulo: The Right to Disconnect: After-Hours Messages and the Colonised Evening
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/right-to-disconnect-after-hours-messages.html
+### PASS oilbird-cave-echolocation-oil-rich-fruit-and-seed-dispersal
+- titulo: Oilbird: cave echolocation, oil-rich fruit and seed dispersal
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/oilbird-cave-echolocation-oil-rich-fruit-and-seed-dispersal.html
 - erro: nenhum
 
-### PASS smart-doorbell-cameras-neighbor-surveillance-consent
-- titulo: Smart Doorbell Cameras: Neighbors Recorded Without Ever Consenting
+### PASS description-logics-ontology-reasoning
+- titulo: Description Logics and Ontology Reasoning: Concepts, Roles, and Decidable Inference
 - disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/smart-doorbell-cameras-neighbor-surveillance-consent.html
+- url: https://d-fly.pages.dev/papers/description-logics-ontology-reasoning.html
 - erro: nenhum
 
-### PASS smart-locks-landlord-entry-tenant-privacy
-- titulo: Smart Locks in Rental Housing: Landlord Access Logs and Tenant Privacy
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/smart-locks-landlord-entry-tenant-privacy.html
+### PASS american-lobster-claws-moulting-cold
+- titulo: American lobsters, crusher claws and moulting growth in cold rocky seas
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/american-lobster-claws-moulting-cold.html
 - erro: nenhum
 
-### PASS sperm-donor-anonymity-offspring-identity-claims
-- titulo: Sperm Donor Anonymity: Offspring Identity Claims Against Promised Secrecy
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/sperm-donor-anonymity-offspring-identity-claims.html
+### PASS bat-eared-fox-huge-ears-termite-hearing-kalahari-nights
+- titulo: Bat-eared fox hearing, termite harvesting and Kalahari night foraging
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/bat-eared-fox-huge-ears-termite-hearing-kalahari-nights.html
 - erro: nenhum
 
-### PASS sterilization-supported-decision-intellectual-disability
-- titulo: Sterilization and Intellectual Disability: Supported Decisions or Substitute Control
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/sterilization-supported-decision-intellectual-disability.html
+### PASS chimpanzee-tool-traditions-social-learning-forest-communities
+- titulo: Chimpanzee tool traditions, social learning and forest community politics
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/chimpanzee-tool-traditions-social-learning-forest-communities.html
 - erro: nenhum
 
-### PASS student-debt-cancellation-generational-fairness
-- titulo: Student Debt Cancellation: Generational Fairness and Broken Promises
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/student-debt-cancellation-generational-fairness.html
+### PASS gelada-highland-grass-grazing-chest-patch-multilevel-society
+- titulo: Gelada grass grazing, chest signals and multilevel society in Ethiopian highlands
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/gelada-highland-grass-grazing-chest-patch-multilevel-society.html
 - erro: nenhum
 
-### PASS subscription-cancellation-dark-patterns-consumer-autonomy
-- titulo: Subscription Cancellation Maze: Dark Patterns Against Consumer Autonomy
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/subscription-cancellation-dark-patterns-consumer-autonomy.html
+### PASS mexican-beaded-lizard-venom-glands-slow-foraging-dry-forests
+- titulo: Mexican beaded lizard venom, bead scales and slow dry-forest foraging
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/mexican-beaded-lizard-venom-glands-slow-foraging-dry-forests.html
 - erro: nenhum
 
-### PASS tenant-screening-records-algorithmic-housing-access
-- titulo: Tenant Screening Scores: Old Records and Algorithmic Exclusion from Housing
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/tenant-screening-records-algorithmic-housing-access.html
+### PASS northern-leopard-frog-spotted-coat-wetland-migrations-wintering
+- titulo: Northern leopard frog spotted coats, wetland migrations and winter refuges
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/northern-leopard-frog-spotted-coat-wetland-migrations-wintering.html
 - erro: nenhum
 
-### PASS trophy-hunting-conservation-revenue-communities
-- titulo: Trophy Hunting Revenue: Conservation Funding or Commodified Killing
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/trophy-hunting-conservation-revenue-communities.html
+### PASS paradise-jacamar-iridescent-plumage-perch-hunting-amazon-streams
+- titulo: Paradise jacamar iridescence, perch hunting and Amazon stream edges
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/paradise-jacamar-iridescent-plumage-perch-hunting-amazon-streams.html
 - erro: nenhum
 
-### PASS universal-free-school-meals-stigma-targeting
-- titulo: Universal Free School Meals: Stigma, Targeting and the Case for Everyone
-- disciplina: Dragonfly Philosophy
-- url: https://d-fly.pages.dev/papers/universal-free-school-meals-stigma-targeting.html
+### PASS south-american-bushmaster-large-viper-ambush-rainforest-floor
+- titulo: South American bushmaster ambush hunting, large vipers and rainforest floors
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/south-american-bushmaster-large-viper-ambush-rainforest-floor.html
 - erro: nenhum
