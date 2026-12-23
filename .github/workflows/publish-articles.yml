@@ -41,7 +41,7 @@ jobs:
           repository: andradepsa/dragonfly
           ref: ${{ github.repository == 'andradepsa/dragonfly' && github.sha || 'main' }}
           path: .dragonfly-pattern
-      - {name: 'Chamar a pasta compilador (cache do compilador LaTeX)', id: cache-compilador, uses: actions/cache@v4, with: {path: '~/compilador', key: "compilador-${{ runner.os }}-v1-${{ hashFiles('.dragonfly-pattern/.github/workflows/publish-articles.yml') }}"}}
+      - {name: 'Chamar a pasta compilador (cache do compilador LaTeX)', id: cache-compilador, uses: actions/cache/restore@v4, with: {path: '~/compilador', key: "compilador-${{ runner.os }}-v1-${{ hashFiles('.dragonfly-pattern/.github/workflows/publish-articles.yml') }}"}}
       - {uses: actions/setup-python@v5, with: {python-version: '3.12'}}
       - name: Install LaTeX (three paths - apt, TinyTeX, tectonic) - the PDF is compiled from article.tex
         run: |
@@ -153,3 +153,15 @@ jobs:
           echo "[resolver-sync] CHAMOU workflow_dispatch sync-data.yml ref=main http=$code resposta=$(cat /tmp/resolver-sync-response.txt)"
           if [ "$code" = "204" ]; then echo "[resolver-sync] OK: Sync data do Resolver ativado"; else echo "::error::[resolver-sync] FALHOU http=$code"; fi
           exit 0
+
+      # Copia vazia (~195 bytes): pasta sem marcador pronto, so copia.txt
+      # efemero (ja removido acima). Simples: so guardar com marcador pronto
+      # (.pronto ou .pronto-tectonic); sem marcador, nao guarda nada.
+      - name: Conferir marcador pronto do compilador
+        id: marcador-compilador
+        if: ${{ !cancelled() }}
+        run: echo "pronto=$([ -e "$HOME/compilador/.pronto" ] || [ -e "$HOME/compilador/.pronto-tectonic" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+      - name: Guardar copia do compilador (so com marcador pronto)
+        if: ${{ !cancelled() && steps.cache-compilador.outputs.cache-hit != 'true' && steps.marcador-compilador.outputs.pronto == 'true' }}
+        uses: actions/cache/save@v4
+        with: {path: '~/compilador', key: "${{ steps.cache-compilador.outputs.cache-primary-key }}"}
