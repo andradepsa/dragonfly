@@ -166,22 +166,16 @@ for _, a, code in done:
     print(f"  + {a.get('discipline','')} {a['slug']} Dragonfly-{code}")
 if errors:
     print("SYNC FAILED:\n" + "\n".join(errors)); raise SystemExit(1)
-# 7. Programinha a parte (sem alterar o indexador): corrige PDF, LaTeX e
-# identificador. Regras genericas em _redirects: 1a vez vale p/ todo o
-# site; depois, artigo novo ja nasce coberto. So acrescenta o que falta.
+
+# 7. Programinha a parte (sem alterar o indexador): PDF, LaTeX e codigo.
 def fix_links():
     rules = [
-        "/r/Dragonfly-:code /resolver.html?code=Dragonfly-:code 200",
-        "/r/:code /resolver.html?code=:code 200",
-        "/urn/:code /resolver.html?code=:code 200",
-        "/api/resolve/Dragonfly-:code /resolver.html?code=Dragonfly-:code 200",
-        "/api/resolve/:code /resolver.html?code=:code 200",
-        "/download /resolver.html 200",
+        "/api/submit-article https://d-fly-teste-envio.netlify.app/api/submit-article 200",
+        "/api/resolve/* /resolve-map.json 200",
+        "/r/* /resolver 200",
+        "/urn/* /resolver 200",
+        "/download /resolver 200",
     ]
-    p = R / "_redirects"
-    old = p.read_text(encoding="utf-8") if p.exists() else ""
-    add = [r for r in rules if r not in old]
-    if add:
-        write(p, old.rstrip("\n") + "\n" + "\n".join(add) + "\n")
-    log(f"etapa=fix_links regras_adicionadas={len(add)}")
+    write(R / "_redirects", "\n".join(rules) + "\n")
+    log("etapa=fix_links regras=5")
 fix_links()
