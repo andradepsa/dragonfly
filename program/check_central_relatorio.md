@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 04:20:28 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 04:30:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
@@ -14,160 +14,160 @@ Data/hora: 2026-12-23 04:20:28 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 6381
+- restantes: 6356
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6381
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 6356
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS sawfly-symphyta-larval-herbivory-defence
-- titulo: Sawflies: plant-feeding larvae, saw ovipositors and chemical defence
+### PASS roridula-gorgonias-dewstick-assassin-bug-mutualism-fynbos
+- titulo: Roridula gorgonias dewstick gains nitrogen through assassin bugs in fynbos
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sawfly-symphyta-larval-herbivory-defence.html
+- url: https://d-fly.pages.dev/papers/roridula-gorgonias-dewstick-assassin-bug-mutualism-fynbos.html
 - erro: nenhum
 
-### PASS scorpionfly-mecoptera-nuptial-gifts
-- titulo: Scorpionflies: nuptial gifts, hangingflies and beaked heads
+### PASS sonneratia-alba-mangrove-apple-pneumatophores-mudflats
+- titulo: Sonneratia alba mangrove apple breathes through pneumatophores on tropical mudflats
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/scorpionfly-mecoptera-nuptial-gifts.html
+- url: https://d-fly.pages.dev/papers/sonneratia-alba-mangrove-apple-pneumatophores-mudflats.html
 - erro: nenhum
 
-### PASS sipunculan-peanut-worm-introvert-burrows
-- titulo: Sipunculans: peanut worms, retractable introverts and sediment burrows
+### PASS sparassis-crispa-cauliflower-fungus-pine-root-rot
+- titulo: Sparassis crispa cauliflower fungus fruits at pine bases while rotting roots
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/sipunculan-peanut-worm-introvert-burrows.html
+- url: https://d-fly.pages.dev/papers/sparassis-crispa-cauliflower-fungus-pine-root-rot.html
 - erro: nenhum
 
-### PASS snakefly-raphidioptera-bark-predators
-- titulo: Snakeflies: elongated prothoraxes and bark-hunting larvae
+### PASS suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils
+- titulo: Suillus luteus slippery jack partners pines on poor sandy soils
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/snakefly-raphidioptera-bark-predators.html
+- url: https://d-fly.pages.dev/papers/suillus-luteus-slippery-jack-pine-mycorrhiza-sandy-soils.html
 - erro: nenhum
 
-### PASS solifuge-camel-spider-jaws-desert
-- titulo: Solifuges: camel spiders, giant chelicerae and desert night hunting
+### PASS thalassia-testudinum-turtle-grass-caribbean-meadows-carbon
+- titulo: Thalassia testudinum turtle grass meadows store carbon across Caribbean shallows
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/solifuge-camel-spider-jaws-desert.html
+- url: https://d-fly.pages.dev/papers/thalassia-testudinum-turtle-grass-caribbean-meadows-carbon.html
 - erro: nenhum
 
-### PASS stalked-jellyfish-staurozoan-kelp-attachment
-- titulo: Stalked jellyfishes: staurozoans anchored to kelp in cold shallows
+### PASS trametes-versicolor-turkey-tail-lignin-decay-deadwood
+- titulo: Trametes versicolor turkey tail dismantles lignin in deadwood across temperate forests
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/stalked-jellyfish-staurozoan-kelp-attachment.html
+- url: https://d-fly.pages.dev/papers/trametes-versicolor-turkey-tail-lignin-decay-deadwood.html
 - erro: nenhum
 
-### PASS strepsipteran-twisted-wing-endoparasites
-- titulo: Strepsipterans: twisted-wing parasites feminising their insect hosts
+### PASS valonia-ventricosa-bubble-alga-giant-single-cell-reefs
+- titulo: Valonia ventricosa bubble alga grows as a giant single cell on reefs
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/strepsipteran-twisted-wing-endoparasites.html
+- url: https://d-fly.pages.dev/papers/valonia-ventricosa-bubble-alga-giant-single-cell-reefs.html
 - erro: nenhum
 
-### PASS tadpole-shrimp-triops-ephemeral-pools
-- titulo: Tadpole shrimps: Triops racing through ephemeral desert pools
+### PASS wollemia-nobilis-wollemi-pine-gorge-refuge-conservation
+- titulo: Wollemia nobilis survives in Wollemi gorges as a cultivated conservation insurance
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tadpole-shrimp-triops-ephemeral-pools.html
+- url: https://d-fly.pages.dev/papers/wollemia-nobilis-wollemi-pine-gorge-refuge-conservation.html
 - erro: nenhum
 
-### PASS talitrid-sandhopper-beach-wrack-navigation
-- titulo: Talitrid sandhoppers: beach wrack, sun compasses and night foraging
+### PASS speed-breeding-led-light-crop-generations
+- titulo: Speed Breeding with Extended Photoperiods: Accelerating Crop Generations under LED Light
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/talitrid-sandhopper-beach-wrack-navigation.html
+- url: https://d-fly.pages.dev/papers/speed-breeding-led-light-crop-generations.html
 - erro: nenhum
 
-### PASS tanaidacean-tube-dwelling-peracarids
-- titulo: Tanaidaceans: tube-dwelling peracarids grazing detritus in sediment
+### PASS nanopore-sequencing-single-molecule-pores
+- titulo: Nanopore Sequencing: Reading Single DNA Molecules through Protein Pores in Real Time
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/tanaidacean-tube-dwelling-peracarids.html
+- url: https://d-fly.pages.dev/papers/nanopore-sequencing-single-molecule-pores.html
 - erro: nenhum
 
-### PASS webspinner-silk-galleries-bark
-- titulo: Webspinners: silk galleries spun from front feet on bark and stone
+### PASS mangrove-rivulus-self-fertilisation-land-excursions-and-hypersaline-mangrove-pools
+- titulo: Mangrove rivulus: Self-fertilisation, land excursions and hypersaline mangrove pools
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/webspinner-silk-galleries-bark.html
+- url: https://d-fly.pages.dev/papers/mangrove-rivulus-self-fertilisation-land-excursions-and-hypersaline-mangrove-pools.html
 - erro: nenhum
 
-### PASS zoanthid-colonial-anemone-toxins
-- titulo: Zoanthids: colonial anemones, palytoxin and reef surface carpets
+### PASS petase-enzymes-plastic-depolymerisation-recycling
+- titulo: PETase Enzymes and Enzymatic Depolymerisation of Polyethylene Terephthalate Plastic
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/zoanthid-colonial-anemone-toxins.html
+- url: https://d-fly.pages.dev/papers/petase-enzymes-plastic-depolymerisation-recycling.html
 - erro: nenhum
 
-### PASS zorapteran-angel-insect-rotting-wood
-- titulo: Zorapterans: angel insects shedding wings inside rotting wood
+### PASS pha-bioplastics-bacterial-polyhydroxyalkanoates-packaging
+- titulo: Polyhydroxyalkanoate Bioplastics: Bacterial Carbon Storage Polymers for Packaging
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/zorapteran-angel-insect-rotting-wood.html
+- url: https://d-fly.pages.dev/papers/pha-bioplastics-bacterial-polyhydroxyalkanoates-packaging.html
 - erro: nenhum
 
-### PASS lepraria-incana-dust-lichen-shaded-walls-bark
-- titulo: Lepraria incana dust lichen coats shaded walls and bark with grey granules
+### PASS weedy-seadragon-kelp-mimicry-male-brood-patches-and-temperate-reef-drift
+- titulo: Weedy seadragon: Kelp mimicry, male brood patches and temperate reef drift
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/lepraria-incana-dust-lichen-shaded-walls-bark.html
+- url: https://d-fly.pages.dev/papers/weedy-seadragon-kelp-mimicry-male-brood-patches-and-temperate-reef-drift.html
 - erro: nenhum
 
-### PASS micrasterias-rotata-desmid-semicell-symmetry-peat-pools
-- titulo: Micrasterias rotata desmid builds ornate semicells in acid peat pools
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/micrasterias-rotata-desmid-semicell-symmetry-peat-pools.html
+### PASS sulphide-solid-electrolyte-moisture-exposure-and-hydrogen-sulphide-release
+- titulo: Sulphide solid electrolyte moisture exposure and hydrogen sulphide release
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/sulphide-solid-electrolyte-moisture-exposure-and-hydrogen-sulphide-release.html
 - erro: nenhum
 
-### PASS microcystis-aeruginosa-cyanobacterial-blooms-lake-toxins
-- titulo: Microcystis aeruginosa cyanobacterial scums release microcystins in warm lakes
+### PASS precision-fermentation-dairy-proteins-yeast
+- titulo: Precision Fermentation: Yeast Production of Dairy Proteins without Animals
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/microcystis-aeruginosa-cyanobacterial-blooms-lake-toxins.html
+- url: https://d-fly.pages.dev/papers/precision-fermentation-dairy-proteins-yeast.html
 - erro: nenhum
 
-### PASS nypa-fruticans-nipa-palm-tidal-rivers-southeast-asia
-- titulo: Nypa fruticans nipa palm lines tidal rivers of Southeast Asia
+### PASS spotted-handfish-hand-like-fins-ascidian-egg-stalks-and-estuary-rarity
+- titulo: Spotted handfish: Hand-like fins, ascidian egg stalks and estuary rarity
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/nypa-fruticans-nipa-palm-tidal-rivers-southeast-asia.html
+- url: https://d-fly.pages.dev/papers/spotted-handfish-hand-like-fins-ascidian-egg-stalks-and-estuary-rarity.html
 - erro: nenhum
 
-### PASS parmelia-sulcata-shield-lichen-bark-air-quality
-- titulo: Parmelia sulcata shield lichen maps air quality on tree bark
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/parmelia-sulcata-shield-lichen-bark-air-quality.html
+### PASS nickel-manganese-cobalt-cathode-calcination-and-lithium-loss
+- titulo: Nickel manganese cobalt cathode calcination and lithium loss
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/nickel-manganese-cobalt-cathode-calcination-and-lithium-loss.html
 - erro: nenhum
 
-### PASS peltigera-canina-dog-lichen-nitrogen-fixing-cyanobacteria
-- titulo: Peltigera canina dog lichen fixes nitrogen through cyanobacterial partners
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/peltigera-canina-dog-lichen-nitrogen-fixing-cyanobacteria.html
+### PASS lithium-carbonate-crystallisation-from-sodium-sulphate-mother-liquor
+- titulo: Lithium carbonate crystallisation from sodium sulphate mother liquor
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/lithium-carbonate-crystallisation-from-sodium-sulphate-mother-liquor.html
 - erro: nenhum
 
-### PASS pereskia-aculeata-leafy-cactus-ancestral-traits-brazil
-- titulo: Pereskia aculeata leafy cactus retains ancestral leaves in Brazilian forests
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pereskia-aculeata-leafy-cactus-ancestral-traits-brazil.html
+### PASS copper-solvent-extraction-crud-growth-and-organic-entrainment
+- titulo: Copper solvent extraction crud growth and organic entrainment
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/copper-solvent-extraction-crud-growth-and-organic-entrainment.html
 - erro: nenhum
 
-### PASS phyllospadix-torreyi-surfgrass-rocky-shores-pacific
-- titulo: Phyllospadix torreyi surfgrass clings to wave beaten rocky Pacific shores
+### PASS splash-tetra-aerial-leaf-spawning-male-splashing-and-forest-stream-shade
+- titulo: Splash tetra: Aerial leaf spawning, male splashing and forest stream shade
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/phyllospadix-torreyi-surfgrass-rocky-shores-pacific.html
+- url: https://d-fly.pages.dev/papers/splash-tetra-aerial-leaf-spawning-male-splashing-and-forest-stream-shade.html
 - erro: nenhum
 
-### PASS physarum-polycephalum-slime-mould-network-optimisation
-- titulo: Physarum polycephalum slime mould builds efficient networks without a brain
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/physarum-polycephalum-slime-mould-network-optimisation.html
+### PASS thiosulphate-gold-leaching-with-copper-ammonia-catalysis
+- titulo: Thiosulphate gold leaching with copper ammonia catalysis
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/thiosulphate-gold-leaching-with-copper-ammonia-catalysis.html
 - erro: nenhum
 
-### PASS pyrocystis-fusiformis-bioluminescent-dinoflagellate-night-seas
-- titulo: Pyrocystis fusiformis flashes blue light when disturbed in night seas
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pyrocystis-fusiformis-bioluminescent-dinoflagellate-night-seas.html
+### PASS amine-collector-potash-separation-from-saturated-brine
+- titulo: Amine collector potash separation from saturated brine
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/amine-collector-potash-separation-from-saturated-brine.html
 - erro: nenhum
 
-### PASS ramalina-farinacea-shrubby-lichen-coastal-rocks-bark
-- titulo: Ramalina farinacea shrubby lichen colonises coastal rocks and wayside trees
+### PASS giant-oarfish-ribbon-body-crimson-crest-and-deep-midwater-drift
+- titulo: Giant oarfish: Ribbon body, crimson crest and deep midwater drift
 - disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/ramalina-farinacea-shrubby-lichen-coastal-rocks-bark.html
+- url: https://d-fly.pages.dev/papers/giant-oarfish-ribbon-body-crimson-crest-and-deep-midwater-drift.html
 - erro: nenhum
 
-### PASS rhipsalis-baccifera-mistletoe-cactus-old-world-dispersal
-- titulo: Rhipsalis baccifera mistletoe cactus reached the Old World by bird dispersal
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/rhipsalis-baccifera-mistletoe-cactus-old-world-dispersal.html
+### PASS wet-process-phosphoric-acid-gypsum-impurity-incorporation
+- titulo: Wet process phosphoric acid gypsum impurity incorporation
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/wet-process-phosphoric-acid-gypsum-impurity-incorporation.html
 - erro: nenhum
