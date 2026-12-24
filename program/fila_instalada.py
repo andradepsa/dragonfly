@@ -42,6 +42,15 @@ AUTHOR = "Paulo Sérgio de Andrade"
 ORCID = "0009-0007-6299-2008"
 SECTION_TITLES = ["Introduction","Theoretical Background","Approach",
                   "Development and Discussion","Conclusion"]
+# Padrao real (program/common.py MIDDLE_SECTIONS): research, case-study e
+# game-design usam "Method" (e research/case-study "Results and
+# Discussion"); os demais usam "Approach"/"Development and Discussion".
+# Validador aceita o equivalente SEM renomear o paper guardado, porque o
+# publicador exige o titulo exato por article_type. Correcao 2026-12-24:
+# paper real com Method era barrado na fila.
+SECTION_EQUIVALENTS = {"Method": "Approach",
+                       "Discussion": "Development and Discussion",
+                       "Results and Discussion": "Development and Discussion"}
 ARTICLE_TYPES = {"research","review","theoretical","case-study","educational",
                  "science-communication","game-design"}
 
@@ -91,9 +100,10 @@ def validate_article(it):
         errs.append(f"keywords com {len(kw)}, exigido 3-6")
     secs = it.get("sections") or []
     titles = [x.get("title") for x in secs if isinstance(x, dict)]
-    titles = ["Development and Discussion" if t=="Discussion" else t for t in titles]
-    if titles != SECTION_TITLES:
-        errs.append(f"sections titulos {titles}, exigido {SECTION_TITLES}")
+    canon = [SECTION_EQUIVALENTS.get(t, t) for t in titles]
+    if canon != SECTION_TITLES:
+        errs.append(f"sections titulos {titles}, exigido {SECTION_TITLES} "
+                    f"(Method vale como Approach)")
     total = 0
     for x in secs:
         if isinstance(x, dict):
@@ -200,18 +210,18 @@ RELAY_TYPES = {"research","review","theoretical","case-study","game-design"}
 
 def to_relay_format(it):
     """Correcao 2026-12-24: relay ao vivo espera author {name,orcid},
-    sections[].body, titulo Discussion e tipos antigos; schema/pagina
-    usam author texto, sections[].text e Development and Discussion.
-    Essa diferenca dava 422 para paper certo. Converter so na chamada,
-    em lote, sem mudar o paper guardado na fila."""
+    sections[].body e tipos antigos; schema/pagina usam author texto e
+    sections[].text. Essa diferenca dava 422 para paper certo. Converter
+    so na chamada, em lote, sem mudar o paper guardado na fila.
+    Titulos de secao vao como estao (Method ou Approach, Development and
+    Discussion ou Results and Discussion): relay aceita os equivalentes
+    e o publicador exige o titulo exato por article_type."""
     a = normalize_article(it)
     a["author"] = {"name": a["author"], "orcid": a.get("orcid", ORCID)}
     a["discipline"] = DISPLAY[norm_discipline(a["discipline"])]
     if a.get("article_type") not in RELAY_TYPES:
         a["article_type"] = "review"
-    a["sections"] = [{"title": ("Discussion" if x.get("title") in
-                                 ("Development and Discussion", "Discussion")
-                                 else x.get("title")),
+    a["sections"] = [{"title": x.get("title"),
                       "body": x.get("text") or x.get("body") or ""}
                      for x in a.get("sections", [])]
     a.pop("bncc", None); a.pop("bncc_codes", None)
