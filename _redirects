@@ -1,9 +1,9 @@
 /api/submit-article https://d-fly-teste-envio.netlify.app/api/submit-article 200
 /api/resolve/* /resolve-map.json 200
-/articles/:slug /reader.html 200
-/articles/:slug/ /reader.html 200
-/r/:code /reader.html 200
-/r/:code/ /reader.html 200
-/urn/:code /reader.html 200
-/urn/:code/ /reader.html 200
+/articles/:slug /reader?slug=:slug 200
+/articles/:slug/ /reader?slug=:slug 200
+/r/:code /reader?code=:code 200
+/r/:code/ /reader?code=:code 200
+/urn/:code /reader?code=:code 200
+/urn/:code/ /reader?code=:code 200
 /download /resolver 200
