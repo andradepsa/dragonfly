@@ -1,0 +1,20 @@
+name: tmp-audit-article-json
+on: workflow_dispatch
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, os
+          repos = ['dragonfly-physics','dragonfly-history','dragonfly-geography','dragonfly-biology','dragonfly-philosophy','dragonfly-sociology','dragonfly-literature','dragonfly-general-knowledge','dragonfly-computer-science','dragonfly-game']
+          for r in repos:
+              req = urllib.request.Request(f'https://api.github.com/repos/andradepsa/{r}/git/trees/main?recursive=1', headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'})
+              d = json.load(urllib.request.urlopen(req))
+              paths = [x['path'] for x in d['tree']]
+              folders = sorted({p.split('/')[1] for p in paths if p.startswith('articles/') and len(p.split('/')) > 2})
+              have = {p.split('/')[1] for p in paths if p.startswith('articles/') and p.endswith('/article.json')}
+              print('RESULT', r, 'truncated', d.get('truncated'), 'folders', len(folders), 'missing', [f for f in folders if f not in have], flush=True)
+          PY
