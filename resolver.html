@@ -4,7 +4,7 @@
 function dgResolve(v){v=String(v||"").trim();if(!v)return null;
 v=v.replace(/^https?:\/\/n2t\.net\//i,"").replace(/^https?:\/\/doi\.org\//i,"doi:");
 if(/^https?:\/\//i.test(v))return["URL",v];
-var dm=v.match(/^(?:dragonfly-)?([A-Za-z0-9]{10}(?:[A-Za-z0-9]{2})?)$/i);if(dm)return["Dragonfly","https://d-fly.pages.dev/r/Dragonfly-"+dm[1]];
+var dm=v.match(/^(?:dragonfly-)?([A-Za-z0-9]{10}(?:[A-Za-z0-9]{2})?)$/i);if(dm)return["Dragonfly","https://andradepsa.github.io/fly/r/Dragonfly-"+dm[1]];
 if(/^ark:\//i.test(v))return["ARK","https://n2t.net/"+v];
 if(/^10\.\d{4,9}\//.test(v))return["DOI","https://n2t.net/doi:"+v];
 if(/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/i.test(v))return["ORCID","https://n2t.net/orcid:"+v];
