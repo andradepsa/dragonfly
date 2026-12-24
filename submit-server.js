@@ -65,6 +65,24 @@ function validate(a){
  if(!e.length&&q.score<80)err('quality','qualidade '+q.score+'/100 abaixo de 80: '+q.notes.join('; '));
  return {errors:e,quality:q};
 }
+// Grava na inbox no padrao ORIGINAL do publicador, sem mudar o paper:
+// author texto, orcid no topo, sections[].text, titulos exatos por tipo
+// (Method/Results and Discussion: research, case-study; Method/Development
+// and Discussion: game-design; Approach/Development: demais). Entrada pode
+// vir author {name,orcid}, sections[].body, Discussion: forma, nao conteudo.
+function normalizeForInbox(a){
+ const x=JSON.parse(JSON.stringify(a));
+ const type=String(x.article_type||'').replace(/-article$/,'');
+ if(type)x.article_type=type;
+ if(x.author&&typeof x.author==='object'){if(!x.orcid&&x.author.orcid)x.orcid=x.author.orcid;x.author=x.author.name;}
+ const mid=(type==='research'||type==='case-study'||type==='game-design')?'Method':'Approach';
+ const disc=(type==='research'||type==='case-study')?'Results and Discussion':'Development and Discussion';
+ const titles=['Introduction','Theoretical Background',mid,disc,'Conclusion'];
+ x.sections=(x.sections||[]).map((sec,i)=>({title:titles[i],text:sectionText(sec)}));
+ if(!x.bncc&&x.bncc_codes)x.bncc=x.bncc_codes;
+ delete x.bncc_codes;
+ return x;
+}
 async function graphql(env,query,variables,fetchFn){
  const r=await fetchFn('https://api.github.com/graphql',{method:'POST',
   headers:{authorization:'Bearer '+env.GITHUB_TOKEN,accept:'application/vnd.github+json','content-type':'application/json','user-agent':'dragonfly-relay-sem-aprovacao'},
@@ -105,7 +123,7 @@ async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
 }
 export async function serveSubmitArticle(request,env,fetchFn=fetch){
  const url=new URL(request.url);
- if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-24 18:18 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:50,window_seconds:300,disciplines:Object.keys(DISC)});
+ if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-24 19:14 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:50,window_seconds:300,disciplines:Object.keys(DISC)});
  if(request.method!=='POST')return jr({ok:false,error:'metodo nao permitido'},405);
  const origin=request.headers.get('origin');
  const allowed=new Set([url.origin,'https://andradepsa.github.io','https://d-fly.pages.dev']);
@@ -134,7 +152,7 @@ export async function serveSubmitArticle(request,env,fetchFn=fetch){
  const fresh=[];const already=[];
  for(const x of checked){const repo='dragonfly-'+DISC[x.a.discipline];
   if(heads[repo].existing.has(x.a.slug+'.json'))already.push({slug:x.a.slug,discipline:x.a.discipline,repo,path:'article-inbox/'+x.a.slug+'.json',already_in_inbox:true});
-  else fresh.push({...x,repo,content:JSON.stringify(x.a,null,2)+'\n'});}
+  else fresh.push({...x,repo,content:JSON.stringify(normalizeForInbox(x.a),null,2)+'\n'});}
  if(dry)return jr({ok:true,dry_run:true,relay_calls:1,github_calls:1,message:'teste seco aprovado',articles:checked.map(x=>({slug:x.a.slug,discipline:x.a.discipline,already_in_inbox:already.some(y=>y.slug===x.a.slug),quality:x.quality.score}))});
  if(!fresh.length)return jr({ok:true,relay_calls:1,github_calls:1,delivered:already,failed:[],message:'ja estava na fila; nada duplicado'});
  if(!env.DB)return jr({ok:false,relay_calls:1,github_calls:1,error:'banco do limite indisponivel'},503);
