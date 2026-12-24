@@ -114,7 +114,7 @@ const url=new URL(request.url);
 if(request.method==='GET')return jr({ok:true,service:'dragonfly-submit-article',configured:!!env.GITHUB_TOKEN,limit:50,window_seconds:300,disciplines:Object.keys(DISC)});
 if(request.method!=='POST')return jr({ok:false,error:'método não permitido'},405);
 const origin=request.headers.get('origin');
-if(origin&&new URL(origin).host!==url.host&&new URL(origin).host!=='d-fly-envio.netlify.app')return jr({ok:false,error:'origem não permitida; envie pela página Dragonfly ['+origin+' -> '+url.host+']'},403);
+if(origin&&new URL(origin).host!==url.host&&new URL(origin).host!=='d-fly-envio.netlify.app')return jr({ok:false,error:'origem não permitida; envie pela página Dragonfly'},403);
 const raw=await request.text();
 if(raw.length>2097152)return jr({ok:false,error:'lote grande demais (máx. 2 MB)'},413);
 let body;try{body=JSON.parse(raw);}catch(_){return jr({ok:false,errors:[{field:'body',message:'JSON inválido'}]},400);}
