@@ -48,7 +48,7 @@ function validate(a){
  if(orcid&&!/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(orcid))err('orcid','ORCID fora do formato');
  const aw=wc(a.abstract);if(aw<150||aw>250)err('abstract','resumo 150-250 palavras; tem '+aw);
  if(!Array.isArray(a.keywords)||a.keywords.length<3||a.keywords.length>6)err('keywords','3 a 6 palavras-chave');
- const expected=[['Introduction'],['Theoretical Background'],['Approach'],['Discussion','Development and Discussion'],['Conclusion']];
+ const expected=[['Introduction'],['Theoretical Background'],['Approach','Method'],['Discussion','Development and Discussion','Results and Discussion'],['Conclusion']];
  if(!Array.isArray(a.sections)||a.sections.length!==5)err('sections','exatamente 5 secoes');
  else a.sections.forEach((s,i)=>{
   if(!s||!expected[i].includes(s.title))err('sections['+i+'].title','esperado '+expected[i].join(' ou '));
