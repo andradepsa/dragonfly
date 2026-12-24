@@ -1,0 +1,20 @@
+{
+  "limit_bytes": 1000000000,
+  "central": {"volumes": ["dragonfly"], "active": "dragonfly"},
+  "disciplines": {
+    "mathematics": {"volumes": ["dragonfly-mathematics"], "active": "dragonfly-mathematics"},
+    "portuguese": {"volumes": ["dragonfly-portuguese"], "active": "dragonfly-portuguese"},
+    "english": {"volumes": ["dragonfly-english"], "active": "dragonfly-english"},
+    "chemistry": {"volumes": ["dragonfly-chemistry"], "active": "dragonfly-chemistry"},
+    "physics": {"volumes": ["dragonfly-physics"], "active": "dragonfly-physics"},
+    "history": {"volumes": ["dragonfly-history"], "active": "dragonfly-history"},
+    "geography": {"volumes": ["dragonfly-geography"], "active": "dragonfly-geography"},
+    "biology": {"volumes": ["dragonfly-biology"], "active": "dragonfly-biology"},
+    "philosophy": {"volumes": ["dragonfly-philosophy"], "active": "dragonfly-philosophy"},
+    "sociology": {"volumes": ["dragonfly-sociology"], "active": "dragonfly-sociology"},
+    "literature": {"volumes": ["dragonfly-literature"], "active": "dragonfly-literature"},
+    "general-knowledge": {"volumes": ["dragonfly-general-knowledge"], "active": "dragonfly-general-knowledge"},
+    "computer-science": {"volumes": ["dragonfly-computer-science"], "active": "dragonfly-computer-science"},
+    "game": {"volumes": ["dragonfly-game"], "active": "dragonfly-game"}
+  }
+}
