@@ -416,3 +416,24 @@ Programa automático criado para a IA usar (a IA cria, roda, confere se funciona
 
 ## Remoção dos 10 papers sem article.json — 23/12/2026 21:48 (-03)
 Concluída a remoção das 10 pastas restantes sem `article.json` (pasta inteira `articles/<slug>/`, um commit por disciplina, nenhum outro paper removido; somadas às 2 já removidas e confirmadas antes: mathematics/open-identifiers-for-science-communication e chemistry/green-chemistry-principles-atom-economy-and-sustainable-transformation-of-chemical-practice). Por disciplina: physics/oscillators-from-harmonic-motion-to-nonlinear-and-quantum-dynamics (b931c8d); history/oral-history-testimony-memory-ethics-archives-digital (59aa03d); geography/urban-heat-islands-and-heatwaves-geography-of-warming-cities (239d611); biology/crispr-genome-editing-mechanisms-systems-editing-applications-and-ethics (5f7a29a); philosophy/ethics-of-artificial-intelligence-moral-status-responsibility-bias-alignment-governance (8553846); sociology/platformization-and-algorithmic-governance-a-sociological-review (4e3632f); literature/narration-and-narrative-voice-in-literature (86981d1); general-knowledge/literacy-background-knowledge-and-lifelong-learning-a-review (3172309); computer-science/sorting-algorithms-comparative-survey (67ce465); game/feedback-in-game-design-loops-juice-flow (7fce34f). As 5 últimas foram identificadas por auditoria da árvore de cada repositório (única pasta de paper sem `article.json` em cada uma; a pasta `articles/page/` é paginação, não paper, e foi mantida). Conferência: pastas removidas não existem mais nos repositórios (ex.: game retorna 404) e a auditoria pós-remoção foi disparada. Indexador central: sincronização disparada em 23/12/2026 às 21:29 (-03) (Sync central #259), aguardando a fila do GitHub Actions no momento deste registro.
+
+
+## Página Dragonfly no GitHub Pages — pronta e provada ao vivo — 23/12/2026 23:34 (-03)
+
+- **Endereço novo (só o endereço é fly; nome visível e identificadores continuam Dragonfly, sem trocar código nenhum):** https://andradepsa.github.io/fly/ — repositório https://github.com/andradepsa/fly (GitHub Pages, branch `main`, raiz).
+- **Endereço com o nome atual, mantido:** https://andradepsa.github.io/d-fly/ — repositório https://github.com/andradepsa/d-fly.
+- **Motivo:** o Cloudflare estourou o limite diário de Functions (123.818/100.000) e paper em `d-fly.pages.dev` abria a home; esta página não depende de Functions.
+- **Prova ao vivo (23/12/2026, 23:27–23:34 -03):** home abrindo com nome Dragonfly; disciplinas sem “Dragonfly” repetido na frente (lista e cards); catálogo completo chamado do central — manifesto `articles-index.json` com **13.653 papers** às 23:30 (-03), home em “Page 1 of 1366” (10 por página), paginação funcionando e links dos cards ficando no endereço fly.
+- **Papers testados ao vivo** (título, autor, Abstract, Keywords, PDF, LaTeX source e Code): Mathematics — https://andradepsa.github.io/fly/articles/ferris-wheel-cabin-height-through-one-slow-turn-above-the-fairground/ (código original `Dragonfly-rOmcYTA96XT9`, sem mudar); Sociology — https://andradepsa.github.io/fly/articles/children-incarcerated-parents-visiting-sociology-review/ ; Physics — https://andradepsa.github.io/fly/articles/dilution-refrigerator-mixing-chamber-cooling-power-and-heat-exchanger-area/ ; Economics — https://andradepsa.github.io/fly/articles/prediction-markets-information-aggregation/ .
+- **Enxuta e com código reaproveitado, sem duplicar:** `fly` tem só 2 arquivos, 909 bytes no total (`index.html` 627 B + `404.html` 282 B); `d-fly` tem só 2 arquivos, cerca de 6,5 KB no total. Nada de papers, dados ou templates copiados: reaproveita ao vivo deste repo central `index.html` (16.774 B), `paper.html` (3.983 B), `articles-index.json` + shards e `data/<slug>.json`; PDF/LaTeX continuam nos endereços já publicados. Paper novo publicado no central aparece sem novo deploy na página.
+- **Organograma:**
+
+```mermaid
+flowchart LR
+  A[andradepsa/dragonfly - central] --> B[andradepsa/d-fly - carregador enxuto]
+  B --> C[andradepsa/fly - 909 B]
+  C --> D[andradepsa.github.io/fly - home e papers]
+  B --> E[andradepsa.github.io/d-fly]
+```
+
+- **Produção atual não mexida** para criar a página (Cloudflare e repo central intactos; só este registro no README/organograma depois da prova completa).
