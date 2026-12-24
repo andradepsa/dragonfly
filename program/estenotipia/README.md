@@ -1,6 +1,6 @@
 # Estenotipia Dragonfly (programa de escrita em acordes)
 
-Versao detalhada: 2026-12-24 13:22 America/Sao_Paulo.
+Versao detalhada: 2026-12-24 13:35 America/Sao_Paulo.
 Feito por andradepsageral2@gmail.com, por ordem de Paulo em 2026-12-24.
 Casa oficial do programa:
 https://github.com/andradepsa/dragonfly/tree/main/program/estenotipia
@@ -16,9 +16,8 @@ inteira. Aqui e a mesma coisa, sem mudar o que o aparelho faz:
   que esta no dicionario.
 - O texto final sai inteiro, igual ao que a IA escreveria sem acorde.
 
-Serve para todo tipo de escrita da equipe: paper Dragonfly, texto,
-relatorio, mensagem longa, pagina de questao e qualquer outra
-atividade escrita. O ganho e gastar menos tokens na hora de escrever,
+Serve so para escrita de codigos e escrita dos papers Dragonfly.
+Nao e para mensagem, relatorio nem outra escrita da equipe. O ganho e gastar menos tokens na hora de escrever,
 porque acorde curto tem muito menos letras que a frase inteira.
 
 Nao muda padrao nenhum: padrao do paper, formato do texto e interface
@@ -26,12 +25,12 @@ continuam os mesmos. So muda o jeito de escrever antes de expandir.
 
 ## 2. Regra (vale para todas as IAs da equipe)
 
-**Antes de fazer qualquer atividade escrita, a IA usa este programa.**
+**So para escrita de codigos e escrita dos papers: nessas duas, a IA usa este programa antes de escrever.**
 
 1. Primeiro escreve em acordes curtos.
 2. Depois roda o programa e expande para o texto inteiro.
 3. So o texto expandido entra no fluxo normal (fila, envio,
-   publicacao, pagina, mensagem).
+   publicacao do paper ou arquivo de codigo).
 4. Nao parar os papers guardados nem a producao para usar: o programa
    entra no comeco da escrita, o resto do fluxo segue igual.
 5. Aprende o dicionario uma vez. Nao reler o dicionario inteiro a
@@ -209,3 +208,6 @@ so para comparar os dois jeitos de escrever o mesmo texto.
 - Este README detalhado: andradepsageral2@gmail.com,
   2026-12-24 13:22 America/Sao_Paulo, por ordem de Paulo de detalhar
   tudo.
+- Escopo so codigos e papers neste README:
+  andradepsageral2@gmail.com, 2026-12-24 13:35 America/Sao_Paulo,
+  por ordem de Paulo.
