@@ -11,7 +11,7 @@ Uso, de dentro do repo dragonfly:
 - Envio pelo relay: chave escondida so no servidor do relay,
   nunca neste aplicativo. 1 chamada em lote por janela de ate 50.
 """
-import argparse, os, platform, shutil, stat, subprocess, sys
+import argparse, os, platform, shutil, stat, subprocess, sys, urllib.request
 from pathlib import Path
 
 def ligar_servico(dest, cmd):
@@ -68,7 +68,25 @@ def main():
     dest = Path(a.destino)
     dest.mkdir(parents=True, exist_ok=True)
     src = Path(__file__).parent
-    shutil.copy(src / "fila_instalada.py", dest / "fila_instalada.py")
+    # Correcao 2026-12-24: copia velha na maquina pedia token/login.
+    # Instalador baixa a versao atual publica (sem login) e so usa a
+    # local se a rede falhar. Assim atualizar = rodar o instalador.
+    atual = None
+    try:
+        with urllib.request.urlopen(
+            "https://raw.githubusercontent.com/andradepsa/dragonfly/main/program/fila_instalada.py",
+            timeout=30) as r:
+            atual = r.read()
+        if b"validate_article" not in atual:
+            atual = None
+    except Exception:
+        atual = None
+    if atual:
+        (dest / "fila_instalada.py").write_bytes(atual)
+        print("Versao atual baixada do GitHub publico, sem login.")
+    else:
+        shutil.copy(src / "fila_instalada.py", dest / "fila_instalada.py")
+        print("Sem rede: instalada a copia local junto do instalador.")
     cmd = dest / "dragonfly-fila"
     cmd.write_text('#!/bin/sh\nexec python3 "%s/fila_instalada.py" '
                    '--home "%s/dados" "$@"\n' % (dest, dest))
