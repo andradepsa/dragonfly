@@ -1,10 +1,9 @@
 name: Volume check 1GB
 
 # Regra: verificar tamanho a cada publicacao.
-# - Publicacao de disciplina -> notify-central -> Sync central index
-#   -> este workflow (workflow_run).
-# - Publicacao na central (push main) -> este workflow.
-# Ao atingir 1 GB cria volume novo e registra em config.json/volumes.json.
+# Disciplina -> notify-central -> Sync central index -> workflow_run aqui.
+# Central (push main) -> aqui. PR -> so teste dry-run fora de producao.
+# Ao atingir 1 GB cria volume novo e registra config.json/volumes.json.
 # Criacao real exige segredo DRAGONFLY_VOLUME_TOKEN (PAT repo+workflow);
 # sem ele, mede e avisa sem parar a producao.
 on:
@@ -14,6 +13,7 @@ on:
   push:
     branches: [main]
     paths-ignore: ["volumes.json"]
+  pull_request:
   workflow_dispatch:
     inputs:
       dry_run:
@@ -21,7 +21,7 @@ on:
         type: boolean
         default: true
       simulate:
-        description: "Teste controlado: repo=bytes (ex.: dragonfly-mathematics=1200000000)"
+        description: "Teste controlado: repo=bytes"
         type: string
         default: ""
 
@@ -30,7 +30,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: volume-check
+  group: volume-check-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -40,7 +40,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'main' }}
+          ref: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request') && github.ref || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -50,7 +50,7 @@ jobs:
         id: expand
         env:
           DRAGONFLY_VOLUME_TOKEN: ${{ secrets.DRAGONFLY_VOLUME_TOKEN }}
-          DRY_RUN: ${{ inputs.dry_run }}
+          DRY_RUN: ${{ inputs.dry_run || github.event_name == 'pull_request' }}
           SIMULATE: ${{ inputs.simulate }}
         run: |
           args=""
@@ -59,7 +59,7 @@ jobs:
           python3 program/volume_expand.py $args | tee volume-report.txt
           cat volume-report.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Registrar volumes (config.json + volumes.json)
-        if: inputs.dry_run != true
+        if: inputs.dry_run != true && github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
