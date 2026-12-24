@@ -483,7 +483,7 @@ function show(m){{
   var today=new Date().toISOString().slice(0,10);
   document.getElementById("today").textContent=fmt((m.by_day||{{}})[today]||0);
   document.getElementById("total").textContent=fmt(m.total||0);
-  var order=["Mathematics","Portuguese","English","Chemistry","Physics","History","Geography","Biology","Philosophy","Sociology","Literature","General Knowledge","Computer Science","Game"];document.getElementById("disc").innerHTML=order.filter(function(d){return d in (m.by_discipline||{})}).map(function(d){{return "<tr><td>"+d+"</td><td>"+fmt((m.by_discipline||{{}})[d]||0)+"</td></tr>"}}).join("");document.getElementById("updated").textContent="Updated "+new Date().toLocaleTimeString("en-GB")+" · "+today+" UTC";
+  var order=["Mathematics","Portuguese","English","Chemistry","Physics","History","Geography","Biology","Philosophy","Sociology","Literature","General Knowledge","Computer Science","Game"];document.getElementById("disc").innerHTML=order.filter(function(d){{return d in (m.by_discipline||{{}})}}).map(function(d){{return "<tr><td>"+d+"</td><td>"+fmt((m.by_discipline||{{}})[d]||0)+"</td></tr>"}}).join("");document.getElementById("updated").textContent="Updated "+new Date().toLocaleTimeString("en-GB")+" · "+today+" UTC";
 }}
 function load(){{
   fetch("articles-index.json?t="+Date.now(),{{cache:"no-store"}}).then(function(r){{if(!r.ok)throw 0;return r.json()}}).then(show)
