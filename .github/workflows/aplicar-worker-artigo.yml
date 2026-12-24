@@ -13,13 +13,12 @@ jobs:
           import pathlib, re
           p=pathlib.Path('_worker.js'); s=p.read_text(encoding='utf-8')
           if 'caches.default' not in s:
-              s,n=re.subn(r'(async function servePaper\([^)]*\) \{)', r'\1\n  const cache = caches.default; const cached = await cache.match(request); if (cached) return cached;', s, count=1)
-              assert n==1, 'servePaper nao encontrado'
-              s,n=re.subn(r'return new Response\(html, \{ headers: \{ "content-type": "text/html; charset=utf-8"[^}]*\} \}\);', 'const res = new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=86400, s-maxage=86400" } }); await cache.put(request, res.clone()); return res;', s, count=1)
+              alvo='async function servePaper(request,env){'
+              assert alvo in s, 'servePaper nao encontrado'
+              s=s.replace(alvo, alvo+'\n  const cache=caches.default; const cached=await cache.match(request); if(cached) return cached;',1)
+              s,n=re.subn(r'return new Response\(html,[^;]+;', 'const res=new Response(html,{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=86400, s-maxage=86400"}}); await cache.put(request,res.clone()); return res;', s, count=1)
               assert n==1, 'retorno html nao encontrado'
               p.write_text(s,encoding='utf-8'); print('cache aplicado')
-          else:
-              print('cache ja existia')
           PY
           cat > teste.mjs <<'JS'
           import fs from 'node:fs';
