@@ -6,12 +6,13 @@ da IA, a fila fica no disco da IA e guarda ate 20000 papers aguardando.
 Liberacao: 50 papers NO TOTAL a cada 5 minutos por IA, somando as 14
 disciplinas, escalonamento justo tipo MMC. Nunca 50 por disciplina.
 
-Saida ligada ao envio atual: cada paper liberado e enviado pelo
-program/github_direct.py submit <artigo.json> --write (article-inbox da
-disciplina no GitHub, sem Cloudflare). Sem --write e teste seco: nada
-e enviado e nada sai da fila. O publicador atual nao muda.
+Saida pelo relay sem aprovacao/login (ordem de Paulo 2026-12-24 18:16):
+chave escondida so no servidor do relay, nunca neste aplicativo.
+1 chamada em lote por janela de ate 50, nada paper por paper.
+Sem --write e teste seco local: nenhuma chamada ao relay.
+O publicador atual nao muda.
 """
-import argparse, hashlib, json, sqlite3, subprocess, sys, tempfile, time
+import argparse, hashlib, json, os, sqlite3, sys, time, urllib.error, urllib.request, uuid
 from pathlib import Path
 
 DISCIPLINES = ["mathematics","portuguese","english","chemistry","physics","history",
@@ -27,6 +28,8 @@ ALIASES = {"general":"general-knowledge","computer":"computer-science",
 LIMIT_PER_WINDOW = 50
 WINDOW_SECONDS = 300
 MAX_WAITING_INSTALLED = 20000
+RELAY_URL = os.environ.get("DRAGONFLY_RELAY_URL",
+    "https://d-fly-teste-envio.netlify.app/api/submit-article")
 
 def norm_discipline(d):
     d = ALIASES.get(d, d)
@@ -88,43 +91,93 @@ def status(home):
     out["limit_per_window"] = LIMIT_PER_WINDOW
     con.close(); return out
 
-def send_window(home, write=False, github_direct=None, now=None):
-    """Libera uma janela de 50 e envia pelo github_direct (so com --write).
-    Teste seco nao marca nada. Falha de envio devolve o paper para waiting."""
+def submitter_id(home):
+    """Identidade da IA para o limite de 50/5min. Nao e segredo."""
+    env = os.environ.get("DRAGONFLY_SUBMITTER", "").strip()
+    if env:
+        return env[:120]
+    f = Path(home) / "submitter.txt"
+    if f.exists():
+        v = f.read_text(encoding="utf-8").strip()
+        if v:
+            return v[:120]
+    v = "dragonfly-fila-" + uuid.uuid4().hex[:16]
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(v + "\n", encoding="utf-8")
+    return v
+
+def relay_post(home, articles, relay_url=None, opener=None):
+    """UMA chamada ao relay com o lote inteiro da janela (ate 50)."""
+    body = json.dumps({"submitter": submitter_id(home),
+                       "articles": articles}).encode("utf-8")
+    req = urllib.request.Request(
+        relay_url or RELAY_URL, data=body, method="POST",
+        headers={"content-type": "application/json",
+                 "user-agent": "dragonfly-fila-instalada"})
+    open_fn = opener or urllib.request.urlopen
+    try:
+        with open_fn(req, timeout=120) as r:
+            return r.status, json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raw = e.read().decode("utf-8", "replace")
+        try:
+            return e.code, json.loads(raw)
+        except Exception:
+            return e.code, {"ok": False, "error": raw[:500]}
+
+def send_window(home, write=False, relay_url=None, opener=None, now=None):
+    """Libera uma janela de 50 em 1 chamada ao relay (so com --write).
+    Teste seco nao chama o relay e nao marca nada.
+    Falha devolve o paper para waiting. Sem login, sem aprovacao."""
     now = time.time() if now is None else now
     con = connect(home)
     last = con.execute("SELECT MAX(at) FROM releases").fetchone()[0]
     if last is not None and now - last < WINDOW_SECONDS:
         con.close()
         return {"released": 0, "wait_seconds": round(WINDOW_SECONDS-(now-last), 1),
-                "reason": "janela de 5 minutos", "write": write}
+                "reason": "janela de 5 minutos", "write": write,
+                "relay_calls": 0}
     chosen = choose(con)
     if not write:
         con.close()
         return {"released": 0, "would_release": len(chosen), "write": False,
+                "relay_calls": 0,
                 "per_discipline": {d: sum(1 for r in chosen if r[2]==d) for d in {r[2] for r in chosen}},
                 "slugs": [r[1] for r in chosen]}
-    gd = github_direct or str(Path(__file__).parent / "github_direct.py")
+    if not chosen:
+        con.close()
+        return {"released": 0, "sent": [], "failed": [], "write": True,
+                "relay_calls": 0, "status": status(home)}
+    articles = [json.loads(r[3]) for r in chosen]
+    try:
+        code, out = relay_post(home, articles, relay_url=relay_url, opener=opener)
+    except Exception as ex:
+        con.close()
+        return {"released": 0, "sent": [], "write": True, "relay_calls": 1,
+                "failed": [{"slug": r[1], "discipline": r[2],
+                            "error": str(ex)[:500]} for r in chosen],
+                "status": status(home)}
+    delivered = {d.get("slug") for d in out.get("delivered", [])}
+    failed_map = {f.get("slug"): f.get("error", "falha no relay")
+                  for f in out.get("failed", [])}
     sent, failed = [], []
     for rid, slug, disc, payload in chosen:
-        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
-            f.write(payload); tmp = f.name
-        try:
-            r = subprocess.run([sys.executable, gd, "submit", tmp, "--write"],
-                               capture_output=True, text=True, timeout=300)
-            if r.returncode == 0:
-                con.execute("UPDATE queue SET status='sent', released_at=? WHERE id=?", (now, rid))
-                sent.append(slug)
-            else:
-                failed.append({"slug": slug, "discipline": disc,
-                               "error": (r.stderr or r.stdout)[-500:]})
-        finally:
-            Path(tmp).unlink(missing_ok=True)
+        if slug in delivered:
+            con.execute("UPDATE queue SET status='sent', released_at=? WHERE id=?",
+                        (now, rid)); sent.append(slug)
+        else:
+            failed.append({"slug": slug, "discipline": disc,
+                           "error": str(failed_map.get(slug) or
+                                        out.get("error") or
+                                        out.get("errors") or
+                                        f"relay HTTP {code}")[:500]})
     if sent:
         con.execute("INSERT INTO releases(at,count) VALUES(?,?)", (now, len(sent)))
     con.commit(); con.close()
-    return {"released": len(sent), "sent": sent, "failed": failed, "write": True,
-            "status": status(home)}
+    return {"released": len(sent), "sent": sent, "failed": failed,
+            "write": True, "relay_calls": 1,
+            "github_calls": out.get("github_calls"),
+            "relay_http": code, "status": status(home)}
 
 def load_items(path):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -142,12 +195,12 @@ if __name__ == "__main__":
     sub.add_parser("status")
     e = sub.add_parser("enqueue-file"); e.add_argument("file")
     s = sub.add_parser("send-window"); s.add_argument("--write", action="store_true")
-    s.add_argument("--github-direct", default=None)
+    s.add_argument("--relay-url", default=None)
     a = ap.parse_args()
     try:
         if a.cmd == "status": print(json.dumps(status(a.home)))
         elif a.cmd == "enqueue-file": print(json.dumps(enqueue(a.home, load_items(a.file))))
         elif a.cmd == "send-window":
-            print(json.dumps(send_window(a.home, write=a.write, github_direct=a.github_direct)))
+            print(json.dumps(send_window(a.home, write=a.write, relay_url=a.relay_url)))
     except Exception as ex:
         print(json.dumps({"error": str(ex)})); sys.exit(1)
