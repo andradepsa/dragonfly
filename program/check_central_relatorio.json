@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-24 01:31:42 -03",
+  "gerado_em": "2026-12-24 01:54:00 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 13998,
+    "catalogo_total": 14043,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 0,
     "falharam": 25,
-    "restantes": 2829
+    "restantes": 2874
   },
   "prova": {
-    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 2829",
+    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 2874",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
