@@ -370,7 +370,7 @@ sources_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Theoretical Base Sources</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
 {nav}<main id="main">
 {sources_html}
-<p><a href="./">← Home</a></p>
+<h2>Total by discipline</h2><table><thead><tr><th>Discipline</th><th>Total papers</th></tr></thead><tbody id="disc"></tbody></table><p><a href="./">← Home</a></p>
 </main>
 {footer}</body></html>"""
 (R / "sources.html").write_text(minify_html(sources_page), encoding="utf-8")
@@ -386,7 +386,7 @@ resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><
 <link rel="canonical" href="{base}resolver.html">
 <meta name="theme-color" content="#0b0e17">
 {head_extra_for(base + "resolver.html", name + " — Identifier Resolver", "Paste a Dragonfly code, DOI, ARK, Handle, URN, ORCID or any identifier and open the article it points to.")}
-<style>{CSS}input,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px}}#dg-id{{width:min(520px,100%);font-family:ui-monospace,monospace}}.ex button{{margin:4px 4px 0 0;padding:6px 10px;cursor:pointer}}#dg-out{{margin-top:14px;word-break:break-all}}</style></head>
+<style>{CSS}input,table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid var(--border);padding:6px 8px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px}}#dg-id{{width:min(520px,100%);font-family:ui-monospace,monospace}}.ex button{{margin:4px 4px 0 0;padding:6px 10px;cursor:pointer}}#dg-out{{margin-top:14px;word-break:break-all}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Identifier Resolver</h1><p>Paste any identifier code and open the article it points to. Nothing to install.</p></header>
 {nav}<main id="main">
 <p><label>Identifier <input id="dg-id" type="text" placeholder="Dragonfly-SzPM65PEGhQE, doi:10.15488/4316, ark:/13960/t21c9gb80" autocomplete="off"></label> <button id="dg-go" type="button">Resolve</button></p>
@@ -483,7 +483,7 @@ function show(m){{
   var today=new Date().toISOString().slice(0,10);
   document.getElementById("today").textContent=fmt((m.by_day||{{}})[today]||0);
   document.getElementById("total").textContent=fmt(m.total||0);
-  document.getElementById("updated").textContent="Updated "+new Date().toLocaleTimeString("en-GB")+" · "+today+" UTC";
+  var order=["Mathematics","Portuguese","English","Chemistry","Physics","History","Geography","Biology","Philosophy","Sociology","Literature","General Knowledge","Computer Science","Game"];document.getElementById("disc").innerHTML=order.filter(function(d){return d in (m.by_discipline||{})}).map(function(d){{return "<tr><td>"+d+"</td><td>"+fmt((m.by_discipline||{{}})[d]||0)+"</td></tr>"}}).join("");document.getElementById("updated").textContent="Updated "+new Date().toLocaleTimeString("en-GB")+" · "+today+" UTC";
 }}
 function load(){{
   fetch("articles-index.json?t="+Date.now(),{{cache:"no-store"}}).then(function(r){{if(!r.ok)throw 0;return r.json()}}).then(show)
