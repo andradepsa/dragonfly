@@ -10,14 +10,13 @@ jobs:
       - name: Guardar pagina pronta em cache e testar
         run: |
           python3 - <<'PY'
-          import pathlib, re
+          import pathlib
           p=pathlib.Path('_worker.js'); s=p.read_text(encoding='utf-8')
           if 'caches.default' not in s:
               alvo='async function servePaper(request,env){'
               assert alvo in s, 'servePaper nao encontrado'
-              s=s.replace(alvo, alvo+'\n  const cache=caches.default; const cached=await cache.match(request); if(cached) return cached;',1)
-              s,n=re.subn(r'return new Response\(html,[^;]+;', 'const res=new Response(html,{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=86400, s-maxage=86400"}}); await cache.put(request,res.clone()); return res;', s, count=1)
-              assert n==1, 'retorno html nao encontrado'
+              wrapper='async function servePaper(request,env){ const cache=caches.default; const cached=await cache.match(request); if(cached) return cached; const res=await servePaperMontar(request,env); if(res.status===200){ const headers=new Headers(res.headers); headers.set("cache-control","public, max-age=86400, s-maxage=86400"); const pronta=new Response(res.body,{status:res.status,headers}); await cache.put(request,pronta.clone()); return pronta; } return res; }\n'
+              s=s.replace(alvo, wrapper+'async function servePaperMontar(request,env){',1)
               p.write_text(s,encoding='utf-8'); print('cache aplicado')
           PY
           cat > teste.mjs <<'JS'
