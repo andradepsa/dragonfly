@@ -12,12 +12,15 @@ automatically, in two gates:
    overwrites a different URL for the same code) and verify format,
    registration, exact URL, no duplicate code, code printed on the page.
    Failure blocks the commit (fail closed, like the showcase gate).
-2. LIVE, after push (publish workflow): for every approved paper, test
-   the generated code and URL for real: GET /api/resolve/Dragonfly-<code>
-   must return this paper's URL, and GET /r/Dragonfly-<code> must open
-   the paper page (200, code visible). Retries while Pages deploys;
-   still failing = workflow red, exact error per paper. Never announce
-   a paper whose code does not resolve.
+2. AFTER PUSH (publish workflow, Paulo 2026-12-24): read the code map
+   files straight from GitHub (resolver-map.json + resolve-map.json of
+   the discipline repo, one fetch each) and verify every approved
+   paper's code -> URL pair is registered there. Calling the site code
+   by code (/api/resolve + /r on d-fly) burned the free Cloudflare
+   daily limit and closed red even when publishing passed; the map on
+   GitHub is the same registration, read once. --live keeps the old
+   site test for manual use only. Retries while GitHub propagates;
+   still failing = workflow red, exact error per paper.
 
 Usage:
   python3 program/verify_code.py --report latest-report.json --register
@@ -180,6 +183,33 @@ def check_live_one(e,fetch=_get):
     except Exception as ex:
         errors.append(f"{slug}: /r/Dragonfly-{code} failed ({type(ex).__name__}: {str(ex)[:200]}); code not resolving")
     return errors
+def check_github_map(entries,repo,retries=1,delay=30,fetch=_get,sleep=time.sleep):
+    """After-push gate (Paulo 2026-12-24): read resolver-map.json and
+    resolve-map.json straight from GitHub, once each per attempt, and
+    verify every approved code -> URL pair. No site call per code, so
+    the Cloudflare daily limit is never burned by verification."""
+    errors=[]
+    for attempt in range(max(1,retries)):
+        errors=[]; maps={}
+        for name in ("resolver-map.json","resolve-map.json"):
+            url=f"https://raw.githubusercontent.com/{repo}/main/{name}?v={int(time.time())}"
+            try:
+                st,_,body=fetch(url,timeout=60); maps[name]=json.loads(body)
+                if st!=200 or not isinstance(maps[name],dict): raise ValueError(f"HTTP {st}")
+            except Exception as ex:
+                errors.append(f"github map {repo}/{name} unreadable ({type(ex).__name__}: {str(ex)[:160]}); cannot verify codes")
+        if not errors:
+            rmap,amap=maps["resolver-map.json"],maps["resolve-map.json"]
+            for e in entries:
+                slug,code,url=e["slug"],e["code"],e["url"]
+                if rmap.get(code)!=url:
+                    errors.append(f"{slug}: code Dragonfly-{code} not registered to {url!r} in GitHub {repo}/resolver-map.json (found {rmap.get(code)!r})")
+                a=amap.get(code) or {}
+                if a.get("url")!=url or bare(a.get("code"))!=code:
+                    errors.append(f"{slug}: GitHub {repo}/resolve-map.json entry for Dragonfly-{code} is {a!r}, expected url {url!r}")
+        if not errors: return []
+        if attempt+1<retries: sleep(delay)
+    return errors
 def check_live(entries,retries=1,delay=30,fetch=_get,sleep=time.sleep):
     pending=list(entries); errors=[]
     for attempt in range(max(1,retries)):
@@ -205,7 +235,11 @@ def main(argv=None):
                         "by name for the next sync instead of blocking the commit of every "
                         "correct paper; a paper IN the central listing without its code "
                         "registered to the central URL still blocks")
-    p.add_argument("--live",action="store_true",help="also test code+URL resolving live")
+    p.add_argument("--live",action="store_true",help="also test code+URL resolving live (manual only)")
+    p.add_argument("--github-map",nargs="?",const="",default=None,metavar="OWNER/REPO",
+                   help="after push: verify code->URL in resolver-map.json/resolve-map.json "
+                        "read straight from GitHub (default repo: $GITHUB_REPOSITORY); "
+                        "no site call per code")
     p.add_argument("--retries",type=int,default=1); p.add_argument("--delay",type=int,default=30)
     a=p.parse_args(argv); root=pathlib.Path(a.root).resolve()
     cross_errors=[]
@@ -251,11 +285,18 @@ def main(argv=None):
         _,errors=register(root,entries)
     if entries and (a.report or a.all or a.register):
         errors+=check_offline(root,entries)
+    if not errors and a.github_map is not None and entries:
+        repo=a.github_map or os.environ.get("GITHUB_REPOSITORY","")
+        if "/" not in repo:
+            errors=[f"github-map: repo {repo!r} unknown (pass OWNER/REPO or set GITHUB_REPOSITORY); cannot verify codes"]
+        else:
+            errors=check_github_map(entries,repo,retries=a.retries,delay=a.delay)
     if not errors and a.live and entries:
         errors=check_live(entries,retries=a.retries,delay=a.delay)
     report={"checked":[f"Dragonfly-{e['code']}" for e in entries],"errors":errors,
             "quarantined":quarantined,"warnings":warnings,
-            "live":bool(a.live),"registered":bool(a.register or (a.sync_gate and a.all))}
+            "live":bool(a.live),"github_map":a.github_map is not None,
+            "registered":bool(a.register or (a.sync_gate and a.all))}
     print(json.dumps(report,ensure_ascii=False,indent=2))
     if quarantined:
         print(f"SYNC-GATE QUARANTINE (next sync includes/registers them, commit of correct papers proceeds): {', '.join(quarantined)}",file=sys.stderr)

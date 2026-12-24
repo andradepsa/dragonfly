@@ -162,8 +162,13 @@ jobs:
       # VERIFICACAO DEPOIS DO CADASTRO (Paulo 2026-12-22 22:01 America/Sao_Paulo):
       # verificar antes de avisar o Resolver dava 503/code not found e o aviso
       # era pulado por success(). Agora avisa indexador e Resolver primeiro,
-      # depois verifica o codigo resolvendo, com retries.
-      - name: Verify Dragonfly codes resolve live (code + URL, after push)
+      # depois verifica o codigo, com retries.
+      # AJUSTE MINIMO (Paulo 2026-12-24 11:24 America/Sao_Paulo): ler o mapa
+      # de codigos direto no GitHub (resolver-map.json/resolve-map.json desta
+      # disciplina, uma leitura cada), sem chamar o site codigo por codigo,
+      # que estourava o limite diario gratuito da Cloudflare e fechava
+      # vermelho com publicacao e compilador passando. So este passo muda.
+      - name: Verify Dragonfly codes in GitHub map (code + URL, after push)
         env:
           DRAGONFLY_ROOT: ${{ github.workspace }}
-        run: python3 .dragonfly-pattern/program/verify_code.py --report latest-report.json --live --retries 10 --delay 30
+        run: python3 .dragonfly-pattern/program/verify_code.py --report latest-report.json --github-map --retries 10 --delay 30

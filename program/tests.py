@@ -599,7 +599,7 @@ check("v57 controlled republish same slug/code, no duplicate, restore on failure
 # v64 code checker (Paulo 2026-12-21): register + verify code/URL in the
 # production line, offline before commit and live after push.
 import tempfile as _tf
-from verify_code import register as _vc_reg, check_offline as _vc_off, check_live as _vc_live, cross_entries as _vc_cross, main as _vc_main
+from verify_code import register as _vc_reg, check_offline as _vc_off, check_live as _vc_live, check_github_map as _vc_ghmap, cross_entries as _vc_cross, main as _vc_main
 with _tf.TemporaryDirectory() as _td:
     _root=pathlib.Path(_td)
     (_root/"articles/alpha-paper").mkdir(parents=True)
@@ -616,6 +616,13 @@ with _tf.TemporaryDirectory() as _td:
         if "/api/resolve/" in url: return 404,url,json.dumps({"error":"code not found"})
         return 404,url,"code not found"
     _live_ok=_vc_live(_e,fetch=_fetch_ok); _live_bad=_vc_live(_e,fetch=_fetch_bad)
+    # Paulo 2026-12-24: after-push gate reads the map straight from GitHub,
+    # once per file, never the site code by code (Cloudflare daily limit).
+    def _fetch_map(url,timeout=20):
+        if "resolver-map.json" in url: return 200,url,json.dumps({"AbCdEfGh1234":_e[0]["url"]})
+        return 200,url,json.dumps({"AbCdEfGh1234":{"code":"AbCdEfGh1234","url":_e[0]["url"]}})
+    _gh_ok=_vc_ghmap(_e,"andradepsa/dragonfly-mathematics",fetch=_fetch_map)
+    _gh_bad=_vc_ghmap([dict(_e[0],code="ZZZZZZZZZZZZ")],"andradepsa/dragonfly-mathematics",fetch=_fetch_map)
     _empty=_vc_cross(_root/"nowhere",fetch=lambda u: [])
     (_root/"articles-index.json").write_text(json.dumps({"total":0,"shards":[]}))
     (_root/"config.json").write_text(json.dumps({"site_base":"https://d-fly.pages.dev","projects":[{"discipline":"Portuguese","repository":"dragonfly-portuguese","articles_json":"https://x.example/articles.json"}]}))
@@ -645,7 +652,8 @@ with _tf.TemporaryDirectory() as _td:
     check("v64 code checker: register idempotent, conflict barred, offline+live gates",
           bool(_missing) and _done and not _errs and not _errs2 and bool(_conflict)
           and not _vc_off(_root,_e) and not _live_ok and len(_live_bad)==2
-          and "verify_code.py --report latest-report.json --live" in (R/".github/workflows/publish-articles.yml").read_text()
+          and not _gh_ok and len(_gh_bad)==2
+          and "verify_code.py --report latest-report.json --github-map" in (R/".github/workflows/publish-articles.yml").read_text()
           and "verify_code.py --all" in (R/".github/workflows/sync-central.yml").read_text()
           and "_register_codes" in _pub and "code_error" in _pub
           and "code checker" in (R/"START-HERE.md").read_text()
