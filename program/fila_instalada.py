@@ -12,7 +12,7 @@ chave escondida so no servidor do relay, nunca neste aplicativo.
 Sem --write e teste seco local: nenhuma chamada ao relay.
 O publicador atual nao muda.
 """
-import argparse, hashlib, json, os, re, sqlite3, sys, time, urllib.error, urllib.request, uuid
+import argparse, gzip, hashlib, http.client, json, os, re, sqlite3, sys, time, urllib.error, urllib.request, uuid
 from pathlib import Path
 
 DISCIPLINES = ["mathematics","portuguese","english","chemistry","physics","history",
@@ -227,24 +227,42 @@ def to_relay_format(it):
     a.pop("bncc", None); a.pop("bncc_codes", None)
     return a
 
-def relay_post(home, articles, relay_url=None, opener=None):
-    """UMA chamada ao relay com o lote inteiro da janela (ate 40)."""
+def relay_post(home, articles, relay_url=None, opener=None, sleep=time.sleep):
+    """UMA chamada ao relay com o lote inteiro da janela (ate 40).
+
+    Correcao 2026-12-24 21:00 America/Sao_Paulo, so sem login:
+    lote grande vai compactado (gzip) para nao estourar os 2 MB do
+    relay (erro 413); leitura incompleta da resposta (IncompleteRead)
+    tenta de novo 1 vez o MESMO lote, o relay reconhece repeticao e
+    nao duplica. Padrao do paper nao muda: compacta o transporte.
+    """
     body = json.dumps({"submitter": submitter_id(home),
                        "articles": [to_relay_format(a) for a in articles]}).encode("utf-8")
-    req = urllib.request.Request(
-        relay_url or RELAY_URL, data=body, method="POST",
-        headers={"content-type": "application/json",
-                 "user-agent": "dragonfly-fila-instalada"})
+    headers = {"content-type": "application/json",
+               "user-agent": "dragonfly-fila-instalada"}
+    if len(body) > 1500000:
+        body = gzip.compress(body, compresslevel=9)
+        headers["content-encoding"] = "gzip"
     open_fn = opener or urllib.request.urlopen
-    try:
-        with open_fn(req, timeout=120) as r:
-            return r.status, json.loads(r.read() or b"{}")
-    except urllib.error.HTTPError as e:
-        raw = e.read().decode("utf-8", "replace")
+    last = None
+    for attempt in (1, 2):
+        req = urllib.request.Request(relay_url or RELAY_URL, data=body,
+                                     method="POST", headers=headers)
         try:
-            return e.code, json.loads(raw)
-        except Exception:
-            return e.code, {"ok": False, "error": raw[:500]}
+            with open_fn(req, timeout=120) as r:
+                return r.status, json.loads(r.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            raw = e.read().decode("utf-8", "replace")
+            try:
+                return e.code, json.loads(raw)
+            except Exception:
+                return e.code, {"ok": False, "error": raw[:500]}
+        except (http.client.IncompleteRead, urllib.error.URLError,
+                ConnectionError, TimeoutError) as e:
+            last = e
+            if attempt == 1:
+                sleep(5)
+    return 0, {"ok": False, "error": f"relay sem resposta completa: {last}"[:500]}
 
 def send_window(home, write=False, relay_url=None, opener=None, now=None, window_seconds=WINDOW_SECONDS):
     """Libera uma janela de 40 em 1 chamada ao relay (so com --write).
