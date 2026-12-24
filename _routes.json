@@ -1,1 +1,5 @@
-{"exclude":[],"include":["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"],"version":1}
+{
+  "version": 1,
+  "include": ["/api/*", "/download", "/urn", "/urn/*", "/r", "/r/*", "/articles/*"],
+  "exclude": ["/articles/page/*"]
+}
