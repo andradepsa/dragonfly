@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 21:12:07 -03",
+  "gerado_em": "2026-12-23 21:18:43 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 13367,
+    "catalogo_total": 13411,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 2270
+    "restantes": 2290
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 2270",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 2290",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -40,10 +40,10 @@
       ]
     },
     {
-      "slug": "belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves",
-      "title": "The Belousov-Zhabotinsky Reaction: Bromate, Malonic Acid, the Oregonator and Spiral Waves",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves.html",
+      "slug": "tropicalia-electric-guitars-festival-stage-brazil-1967-1969",
+      "title": "Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/tropicalia-electric-guitars-festival-stage-brazil-1967-1969.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -55,10 +55,10 @@
       "erros": []
     },
     {
-      "slug": "footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel",
-      "title": "The Footnote as Second Voice: Scholarly Apparatus and Narrative Authority in the Modern Novel",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel.html",
+      "slug": "bossa-nova-apartment-records-rio-youth-culture-1958-1964",
+      "title": "Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/bossa-nova-apartment-records-rio-youth-culture-1958-1964.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -70,10 +70,10 @@
       "erros": []
     },
     {
-      "slug": "speedrunning-archival-practice-glitches-routes-preservation",
-      "title": "Speedrunning as Archival Practice: Glitches, Routes, and the Preservation of Unintended Play",
-      "discipline": "Dragonfly Game",
-      "url": "https://d-fly.pages.dev/papers/speedrunning-archival-practice-glitches-routes-preservation.html",
+      "slug": "train-conductors-ticket-checks-discretion-toward-fare-evaders",
+      "title": "Train Conductors: Ticket Checks, Discretion toward Fare Evaders",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/train-conductors-ticket-checks-discretion-toward-fare-evaders.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -85,10 +85,10 @@
       "erros": []
     },
     {
-      "slug": "error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure",
-      "title": "Error Messages as Interface Literature: Diagnostics, Trust, and the Rhetoric of Failure in Software",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure.html",
+      "slug": "umayyad-coinage-reform-abd-al-malik-dinar-dirham",
+      "title": "Umayyad Coinage Reform, Abd al-Malik and Imperial Monetary Imagery",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/umayyad-coinage-reform-abd-al-malik-dinar-dirham.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -100,10 +100,10 @@
       "erros": []
     },
     {
-      "slug": "marginalia-as-co-authorship-readers-annotations-and-the-second-life",
-      "title": "Marginalia as Co-authorship and the Second Life of Printed Poems",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/marginalia-as-co-authorship-readers-annotations-and-the-second-life.html",
+      "slug": "tripitaka-koreana-woodblocks-goryeo-printing-mongol-war",
+      "title": "Tripitaka Koreana Woodblocks, Goryeo Buddhism and Wartime Printing",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/tripitaka-koreana-woodblocks-goryeo-printing-mongol-war.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -115,10 +115,10 @@
       "erros": []
     },
     {
-      "slug": "deprecation-as-design-how-apis-age-break-and-teach-their-users-to",
-      "title": "Deprecation as Design: How APIs Age, Break, and Teach Their Users to Migrate",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/deprecation-as-design-how-apis-age-break-and-teach-their-users-to.html",
+      "slug": "bimaristan-waqf-hospitals-islamic-medicine-cities",
+      "title": "Bimaristan Hospitals, Waqf Endowments and Islamic Urban Medicine",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/bimaristan-waqf-hospitals-islamic-medicine-cities.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -130,10 +130,10 @@
       "erros": []
     },
     {
-      "slug": "the-save-file-as-autobiography-player-traces-memory-cards-and-the",
-      "title": "The Save File as Autobiography: Player Traces, Memory Cards, and the Ethics of Reading Play Data",
-      "discipline": "Dragonfly Game",
-      "url": "https://d-fly.pages.dev/papers/the-save-file-as-autobiography-player-traces-memory-cards-and-the.html",
+      "slug": "roman-aqueducts-water-distribution-castella-urban-life",
+      "title": "Roman Aqueducts, Distribution Tanks and Urban Water Access",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/roman-aqueducts-water-distribution-castella-urban-life.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -145,10 +145,70 @@
       "erros": []
     },
     {
-      "slug": "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes",
-      "title": "Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern",
+      "slug": "athenian-trireme-liturgies-navy-democracy-finance",
+      "title": "Athenian Trireme Liturgies, Naval Finance and Democratic Obligation",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/athenian-trireme-liturgies-navy-democracy-finance.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deir-el-medina-tomb-artisans-strikes-ramesside-egypt",
+      "title": "Deir el-Medina Tomb Artisans, Strikes and Rations in Ramesside Egypt",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/deir-el-medina-tomb-artisans-strikes-ramesside-egypt.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822",
+      "title": "Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "town-councils-camaras-municipal-government-colonial-brazil-1549-1828",
+      "title": "Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/town-councils-camaras-municipal-government-colonial-brazil-1549-1828.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection",
+      "title": "The Mpemba effect: supercooling, evaporation and convection in the race to freeze",
       "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes.html",
+      "url": "https://d-fly.pages.dev/papers/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -160,10 +220,10 @@
       "erros": []
     },
     {
-      "slug": "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute",
-      "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute.html",
+      "slug": "synagogue-guards-security-rituals-jewish-belonging-threat",
+      "title": "Synagogue Guards: Security Rituals, Jewish Belonging, Threat",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/synagogue-guards-security-rituals-jewish-belonging-threat.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -175,10 +235,10 @@
       "erros": []
     },
     {
-      "slug": "circular-hydraulic-jump-kitchen-sink-surface-tension-gravity",
-      "title": "The ring in the kitchen sink: circular hydraulic jump, surface tension and the limits of gravity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/circular-hydraulic-jump-kitchen-sink-surface-tension-gravity.html",
+      "slug": "sunday-lunches-recipe-inheritance-authority-women-cooks",
+      "title": "Sunday Lunches: Recipe Inheritance, Authority, Women Cooks",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/sunday-lunches-recipe-inheritance-authority-women-cooks.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -190,10 +250,10 @@
       "erros": []
     },
     {
-      "slug": "transcribing-breath-punctuation-pause-and-the-remaking-of-oral",
-      "title": "Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page",
-      "discipline": "Dragonfly Literature",
-      "url": "https://d-fly.pages.dev/papers/transcribing-breath-punctuation-pause-and-the-remaking-of-oral.html",
+      "slug": "street-party-organisers-road-closures-neighbours-meeting-last",
+      "title": "Street Party Organisers: Road Closures, Neighbours meeting, Last",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/street-party-organisers-road-closures-neighbours-meeting-last.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -205,10 +265,10 @@
       "erros": []
     },
     {
-      "slug": "silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and",
-      "title": "Silent Failures in Executable Heritage: Emulation Fidelity, Bit Rot, and Evidentiary Standards for Software Preservation",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://d-fly.pages.dev/papers/silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and.html",
+      "slug": "street-money-changers-exchange-rates-trust-without-written-receipts",
+      "title": "Street Money Changers: Exchange Rates, Trust without Written Receipts",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://d-fly.pages.dev/papers/street-money-changers-exchange-rates-trust-without-written-receipts.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -220,10 +280,10 @@
       "erros": []
     },
     {
-      "slug": "reading-the-patch-notes-version-histories-as-primary-sources-for-the",
-      "title": "Reading the Patch Notes: Version Histories as Primary Sources for the Historiography of Digital Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://d-fly.pages.dev/papers/reading-the-patch-notes-version-histories-as-primary-sources-for-the.html",
+      "slug": "adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus",
+      "title": "Adipose leptin messages tuning hunger circuits in the hypothalamus",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -235,10 +295,10 @@
       "erros": []
     },
     {
-      "slug": "mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining",
-      "title": "Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining.html",
+      "slug": "autoinducer-threshold-switching-in-luminous-vibrio-populations",
+      "title": "Autoinducer threshold switching in luminous Vibrio populations",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/autoinducer-threshold-switching-in-luminous-vibrio-populations.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -250,10 +310,10 @@
       "erros": []
     },
     {
-      "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
-      "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue.html",
+      "slug": "barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces",
+      "title": "Barnacle cement curing and adhesion on submerged hull surfaces",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -265,10 +325,10 @@
       "erros": []
     },
     {
-      "slug": "thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug",
-      "title": "Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://d-fly.pages.dev/papers/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug.html",
+      "slug": "caspase-cascade-activation-after-mitochondrial-membrane-permeabilization",
+      "title": "Caspase cascade activation after mitochondrial membrane permeabilization",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -280,10 +340,10 @@
       "erros": []
     },
     {
-      "slug": "triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge",
-      "title": "Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge.html",
+      "slug": "cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics",
+      "title": "Cnidarian nematocyst capsule discharge and prey capture mechanics",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -295,10 +355,10 @@
       "erros": []
     },
     {
-      "slug": "landless-workers-movement-encampments-brazil-1984-1999",
-      "title": "Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/landless-workers-movement-encampments-brazil-1984-1999.html",
+      "slug": "crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes",
+      "title": "CRISPR spacer acquisition by Cas1 Cas2 integrase complexes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -310,10 +370,10 @@
       "erros": []
     },
     {
-      "slug": "constituent-assembly-popular-amendments-brazil-1987-1988",
-      "title": "Writing Rights in Public: Constituent Assembly Amendments, 1987-1988",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/constituent-assembly-popular-amendments-brazil-1987-1988.html",
+      "slug": "hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids",
+      "title": "Hematopoietic stem cell niche signals in bone marrow sinusoids",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -325,70 +385,10 @@
       "erros": []
     },
     {
-      "slug": "collor-impeachment-street-protests-brazil-1992",
-      "title": "Painted Faces in the Streets: Collor Impeachment and Protest, 1992",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/collor-impeachment-street-protests-brazil-1992.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "plano-real-stabilisation-inflation-brazil-1994-1999",
-      "title": "Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/plano-real-stabilisation-inflation-brazil-1994-1999.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "getulio-vargas-suicide-letter-crisis-brazil-1954",
-      "title": "The Letter Read after Death: Getulio Vargas and the Crisis of 1954",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/getulio-vargas-suicide-letter-crisis-brazil-1954.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963",
-      "title": "A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "institutional-act-five-ai5-repression-brazil-1968-1978",
-      "title": "Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/institutional-act-five-ai5-repression-brazil-1968-1978.html",
+      "slug": "honeybee-dance-calibration-through-optic-motion-and-odour-samples",
+      "title": "Honeybee dance calibration through optic motion and odour samples",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/honeybee-dance-calibration-through-optic-motion-and-odour-samples.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

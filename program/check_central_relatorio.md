@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 21:12:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 21:18:43 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 13367
+- catalogo_total: 13411
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-23 21:12:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 2270
+- restantes: 2290
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 2270
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 2290
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -28,146 +28,146 @@ Data/hora: 2026-12-23 21:12:07 -03 (America/Sao_Paulo)
 - url: https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html
 - erro: JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']
 
-### PASS belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves
-- titulo: The Belousov-Zhabotinsky Reaction: Bromate, Malonic Acid, the Oregonator and Spiral Waves
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves.html
+### PASS tropicalia-electric-guitars-festival-stage-brazil-1967-1969
+- titulo: Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/tropicalia-electric-guitars-festival-stage-brazil-1967-1969.html
 - erro: nenhum
 
-### PASS footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel
-- titulo: The Footnote as Second Voice: Scholarly Apparatus and Narrative Authority in the Modern Novel
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel.html
+### PASS bossa-nova-apartment-records-rio-youth-culture-1958-1964
+- titulo: Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/bossa-nova-apartment-records-rio-youth-culture-1958-1964.html
 - erro: nenhum
 
-### PASS speedrunning-archival-practice-glitches-routes-preservation
-- titulo: Speedrunning as Archival Practice: Glitches, Routes, and the Preservation of Unintended Play
-- disciplina: Dragonfly Game
-- url: https://d-fly.pages.dev/papers/speedrunning-archival-practice-glitches-routes-preservation.html
+### PASS train-conductors-ticket-checks-discretion-toward-fare-evaders
+- titulo: Train Conductors: Ticket Checks, Discretion toward Fare Evaders
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/train-conductors-ticket-checks-discretion-toward-fare-evaders.html
 - erro: nenhum
 
-### PASS error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure
-- titulo: Error Messages as Interface Literature: Diagnostics, Trust, and the Rhetoric of Failure in Software
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure.html
+### PASS umayyad-coinage-reform-abd-al-malik-dinar-dirham
+- titulo: Umayyad Coinage Reform, Abd al-Malik and Imperial Monetary Imagery
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/umayyad-coinage-reform-abd-al-malik-dinar-dirham.html
 - erro: nenhum
 
-### PASS marginalia-as-co-authorship-readers-annotations-and-the-second-life
-- titulo: Marginalia as Co-authorship and the Second Life of Printed Poems
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/marginalia-as-co-authorship-readers-annotations-and-the-second-life.html
+### PASS tripitaka-koreana-woodblocks-goryeo-printing-mongol-war
+- titulo: Tripitaka Koreana Woodblocks, Goryeo Buddhism and Wartime Printing
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/tripitaka-koreana-woodblocks-goryeo-printing-mongol-war.html
 - erro: nenhum
 
-### PASS deprecation-as-design-how-apis-age-break-and-teach-their-users-to
-- titulo: Deprecation as Design: How APIs Age, Break, and Teach Their Users to Migrate
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/deprecation-as-design-how-apis-age-break-and-teach-their-users-to.html
+### PASS bimaristan-waqf-hospitals-islamic-medicine-cities
+- titulo: Bimaristan Hospitals, Waqf Endowments and Islamic Urban Medicine
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/bimaristan-waqf-hospitals-islamic-medicine-cities.html
 - erro: nenhum
 
-### PASS the-save-file-as-autobiography-player-traces-memory-cards-and-the
-- titulo: The Save File as Autobiography: Player Traces, Memory Cards, and the Ethics of Reading Play Data
-- disciplina: Dragonfly Game
-- url: https://d-fly.pages.dev/papers/the-save-file-as-autobiography-player-traces-memory-cards-and-the.html
+### PASS roman-aqueducts-water-distribution-castella-urban-life
+- titulo: Roman Aqueducts, Distribution Tanks and Urban Water Access
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/roman-aqueducts-water-distribution-castella-urban-life.html
 - erro: nenhum
 
-### PASS chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes
-- titulo: Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern
+### PASS athenian-trireme-liturgies-navy-democracy-finance
+- titulo: Athenian Trireme Liturgies, Naval Finance and Democratic Obligation
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/athenian-trireme-liturgies-navy-democracy-finance.html
+- erro: nenhum
+
+### PASS deir-el-medina-tomb-artisans-strikes-ramesside-egypt
+- titulo: Deir el-Medina Tomb Artisans, Strikes and Rations in Ramesside Egypt
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/deir-el-medina-tomb-artisans-strikes-ramesside-egypt.html
+- erro: nenhum
+
+### PASS church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822
+- titulo: Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822.html
+- erro: nenhum
+
+### PASS town-councils-camaras-municipal-government-colonial-brazil-1549-1828
+- titulo: Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/town-councils-camaras-municipal-government-colonial-brazil-1549-1828.html
+- erro: nenhum
+
+### PASS mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection
+- titulo: The Mpemba effect: supercooling, evaporation and convection in the race to freeze
 - disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes.html
+- url: https://d-fly.pages.dev/papers/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection.html
 - erro: nenhum
 
-### PASS aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute
-- titulo: Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute.html
+### PASS synagogue-guards-security-rituals-jewish-belonging-threat
+- titulo: Synagogue Guards: Security Rituals, Jewish Belonging, Threat
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/synagogue-guards-security-rituals-jewish-belonging-threat.html
 - erro: nenhum
 
-### PASS circular-hydraulic-jump-kitchen-sink-surface-tension-gravity
-- titulo: The ring in the kitchen sink: circular hydraulic jump, surface tension and the limits of gravity
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/circular-hydraulic-jump-kitchen-sink-surface-tension-gravity.html
+### PASS sunday-lunches-recipe-inheritance-authority-women-cooks
+- titulo: Sunday Lunches: Recipe Inheritance, Authority, Women Cooks
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/sunday-lunches-recipe-inheritance-authority-women-cooks.html
 - erro: nenhum
 
-### PASS transcribing-breath-punctuation-pause-and-the-remaking-of-oral
-- titulo: Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page
-- disciplina: Dragonfly Literature
-- url: https://d-fly.pages.dev/papers/transcribing-breath-punctuation-pause-and-the-remaking-of-oral.html
+### PASS street-party-organisers-road-closures-neighbours-meeting-last
+- titulo: Street Party Organisers: Road Closures, Neighbours meeting, Last
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/street-party-organisers-road-closures-neighbours-meeting-last.html
 - erro: nenhum
 
-### PASS silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and
-- titulo: Silent Failures in Executable Heritage: Emulation Fidelity, Bit Rot, and Evidentiary Standards for Software Preservation
-- disciplina: Dragonfly Computer Science
-- url: https://d-fly.pages.dev/papers/silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and.html
+### PASS street-money-changers-exchange-rates-trust-without-written-receipts
+- titulo: Street Money Changers: Exchange Rates, Trust without Written Receipts
+- disciplina: Dragonfly Sociology
+- url: https://d-fly.pages.dev/papers/street-money-changers-exchange-rates-trust-without-written-receipts.html
 - erro: nenhum
 
-### PASS reading-the-patch-notes-version-histories-as-primary-sources-for-the
-- titulo: Reading the Patch Notes: Version Histories as Primary Sources for the Historiography of Digital Games
-- disciplina: Dragonfly Game
-- url: https://d-fly.pages.dev/papers/reading-the-patch-notes-version-histories-as-primary-sources-for-the.html
+### PASS adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus
+- titulo: Adipose leptin messages tuning hunger circuits in the hypothalamus
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus.html
 - erro: nenhum
 
-### PASS mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining
-- titulo: Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining.html
+### PASS autoinducer-threshold-switching-in-luminous-vibrio-populations
+- titulo: Autoinducer threshold switching in luminous Vibrio populations
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/autoinducer-threshold-switching-in-luminous-vibrio-populations.html
 - erro: nenhum
 
-### PASS dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue
-- titulo: Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue.html
+### PASS barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces
+- titulo: Barnacle cement curing and adhesion on submerged hull surfaces
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces.html
 - erro: nenhum
 
-### PASS thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug
-- titulo: Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting
-- disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug.html
+### PASS caspase-cascade-activation-after-mitochondrial-membrane-permeabilization
+- titulo: Caspase cascade activation after mitochondrial membrane permeabilization
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization.html
 - erro: nenhum
 
-### PASS triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge
-- titulo: Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge
-- disciplina: Dragonfly Physics
-- url: https://d-fly.pages.dev/papers/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge.html
+### PASS cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics
+- titulo: Cnidarian nematocyst capsule discharge and prey capture mechanics
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics.html
 - erro: nenhum
 
-### PASS landless-workers-movement-encampments-brazil-1984-1999
-- titulo: Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/landless-workers-movement-encampments-brazil-1984-1999.html
+### PASS crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes
+- titulo: CRISPR spacer acquisition by Cas1 Cas2 integrase complexes
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes.html
 - erro: nenhum
 
-### PASS constituent-assembly-popular-amendments-brazil-1987-1988
-- titulo: Writing Rights in Public: Constituent Assembly Amendments, 1987-1988
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/constituent-assembly-popular-amendments-brazil-1987-1988.html
+### PASS hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids
+- titulo: Hematopoietic stem cell niche signals in bone marrow sinusoids
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids.html
 - erro: nenhum
 
-### PASS collor-impeachment-street-protests-brazil-1992
-- titulo: Painted Faces in the Streets: Collor Impeachment and Protest, 1992
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/collor-impeachment-street-protests-brazil-1992.html
-- erro: nenhum
-
-### PASS plano-real-stabilisation-inflation-brazil-1994-1999
-- titulo: Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/plano-real-stabilisation-inflation-brazil-1994-1999.html
-- erro: nenhum
-
-### PASS getulio-vargas-suicide-letter-crisis-brazil-1954
-- titulo: The Letter Read after Death: Getulio Vargas and the Crisis of 1954
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/getulio-vargas-suicide-letter-crisis-brazil-1954.html
-- erro: nenhum
-
-### PASS janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963
-- titulo: A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963.html
-- erro: nenhum
-
-### PASS institutional-act-five-ai5-repression-brazil-1968-1978
-- titulo: Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978
-- disciplina: Dragonfly History
-- url: https://d-fly.pages.dev/papers/institutional-act-five-ai5-repression-brazil-1968-1978.html
+### PASS honeybee-dance-calibration-through-optic-motion-and-odour-samples
+- titulo: Honeybee dance calibration through optic motion and odour samples
+- disciplina: Dragonfly Biology
+- url: https://d-fly.pages.dev/papers/honeybee-dance-calibration-through-optic-motion-and-odour-samples.html
 - erro: nenhum
