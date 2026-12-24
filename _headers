@@ -18,3 +18,5 @@
   Cache-Control: public, max-age=60, stale-while-revalidate=300
 /robots.txt
   Cache-Control: public, max-age=3600
+/submit.html
+  Cache-Control: no-cache
