@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 21:03:39 -03",
+  "gerado_em": "2026-12-23 21:12:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
@@ -14,374 +14,14 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 2294
+    "restantes": 2270
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 2294",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 2270",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
-    {
-      "slug": "learning-basic-sign-language-greetings-for-a-deaf-colleague",
-      "title": "Learning basic sign language greetings for a deaf colleague",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/learning-basic-sign-language-greetings-for-a-deaf-colleague.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "upholstering-a-dining-chair-seat-with-foam-batting-and-fabric",
-      "title": "Upholstering a dining chair seat with foam batting and fabric",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/upholstering-a-dining-chair-seat-with-foam-batting-and-fabric.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "protecting-brassicas-with-fine-mesh-netting-against-cabbage-white-butterflies",
-      "title": "Protecting brassicas with fine mesh netting against cabbage white butterflies",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/protecting-brassicas-with-fine-mesh-netting-against-cabbage-white-butterflies.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "training-a-fig-tree-as-an-espalier-against-a-sunny-brick-wall",
-      "title": "Training a fig tree as an espalier against a sunny brick wall",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/training-a-fig-tree-as-an-espalier-against-a-sunny-brick-wall.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stretching-hand-pulled-noodles-from-rested-wheat-dough",
-      "title": "Stretching hand pulled noodles from rested wheat dough",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/stretching-hand-pulled-noodles-from-rested-wheat-dough.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cleaning-a-washing-machine-filter-and-detergent-drawer-to-stop-musty-smells",
-      "title": "Cleaning a washing machine filter and detergent drawer to stop musty smells",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/cleaning-a-washing-machine-filter-and-detergent-drawer-to-stop-musty-smells.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "archiving-family-letters-with-acid-free-folders-and-an-index",
-      "title": "Archiving family letters with acid free folders and an index",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/archiving-family-letters-with-acid-free-folders-and-an-index.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "learning-a-king-and-pawn-endgame-with-opposition-in-chess",
-      "title": "Learning a king and pawn endgame with opposition in chess",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/learning-a-king-and-pawn-endgame-with-opposition-in-chess.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reading-a-payslip-to-check-tax-pension-and-overtime-deductions",
-      "title": "Reading a payslip to check tax pension and overtime deductions",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/reading-a-payslip-to-check-tax-pension-and-overtime-deductions.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "making-beeswax-wraps-for-covering-bowls-instead-of-plastic-film",
-      "title": "Making beeswax wraps for covering bowls instead of plastic film",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/making-beeswax-wraps-for-covering-bowls-instead-of-plastic-film.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "propagating-rosemary-cuttings-in-gritty-compost-on-a-windowsill",
-      "title": "Propagating rosemary cuttings in gritty compost on a windowsill",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/propagating-rosemary-cuttings-in-gritty-compost-on-a-windowsill.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roasting-coffee-beans-in-a-heavy-pan-until-first-crack",
-      "title": "Roasting coffee beans in a heavy pan until first crack",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/roasting-coffee-beans-in-a-heavy-pan-until-first-crack.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spotting-phishing-messages-that-imitate-bank-alerts",
-      "title": "Spotting phishing messages that imitate bank alerts",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/spotting-phishing-messages-that-imitate-bank-alerts.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crocheting-a-granny-square-blanket-from-leftover-yarn-balls",
-      "title": "Crocheting a granny square blanket from leftover yarn balls",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/crocheting-a-granny-square-blanket-from-leftover-yarn-balls.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "building-a-compost-bay-from-pallets-for-grass-and-leaf-layers",
-      "title": "Building a compost bay from pallets for grass and leaf layers",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/building-a-compost-bay-from-pallets-for-grass-and-leaf-layers.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "building-a-rain-garden-swale-to-slow-runoff-from-a-driveway",
-      "title": "Building a rain garden swale to slow runoff from a driveway",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/building-a-rain-garden-swale-to-slow-runoff-from-a-driveway.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta",
-      "title": "Curing egg yolks in salt and sugar for grating over pasta",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "insulating-hot-water-pipes-under-floorboards-with-foam-sleeves",
-      "title": "Insulating hot water pipes under floorboards with foam sleeves",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/insulating-hot-water-pipes-under-floorboards-with-foam-sleeves.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cleaning-aquarium-filter-media-without-killing-beneficial-bacteria",
-      "title": "Cleaning aquarium filter media without killing beneficial bacteria",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/cleaning-aquarium-filter-media-without-killing-beneficial-bacteria.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "creating-strong-passphrases-and-storing-them-in-a-password-manager",
-      "title": "Creating strong passphrases and storing them in a password manager",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/creating-strong-passphrases-and-storing-them-in-a-password-manager.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "knitting-socks-on-double-pointed-needles-and-turning-the-heel",
-      "title": "Knitting socks on double pointed needles and turning the heel",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/knitting-socks-on-double-pointed-needles-and-turning-the-heel.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "identifying-garden-birds-by-song-at-dawn-with-a-field-notebook",
-      "title": "Identifying garden birds by song at dawn with a field notebook",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/identifying-garden-birds-by-song-at-dawn-with-a-field-notebook.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "making-tofu-from-soy-milk-with-nigari-as-the-curdling-agent",
-      "title": "Making tofu from soy milk with nigari as the curdling agent",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/making-tofu-from-soy-milk-with-nigari-as-the-curdling-agent.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "making-paneer-by-curdling-hot-milk-with-lemon-juice",
-      "title": "Making paneer by curdling hot milk with lemon juice",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://d-fly.pages.dev/papers/making-paneer-by-curdling-hot-milk-with-lemon-juice.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
     {
       "slug": "citation-functions-beyond-support-contrast-method-borrowing-positioning",
       "title": "Citation Functions beyond Support: Contrast, Method Borrowing and Positioning",
@@ -398,6 +38,366 @@
       "erros": [
         "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']"
       ]
+    },
+    {
+      "slug": "belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves",
+      "title": "The Belousov-Zhabotinsky Reaction: Bromate, Malonic Acid, the Oregonator and Spiral Waves",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel",
+      "title": "The Footnote as Second Voice: Scholarly Apparatus and Narrative Authority in the Modern Novel",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "speedrunning-archival-practice-glitches-routes-preservation",
+      "title": "Speedrunning as Archival Practice: Glitches, Routes, and the Preservation of Unintended Play",
+      "discipline": "Dragonfly Game",
+      "url": "https://d-fly.pages.dev/papers/speedrunning-archival-practice-glitches-routes-preservation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure",
+      "title": "Error Messages as Interface Literature: Diagnostics, Trust, and the Rhetoric of Failure in Software",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marginalia-as-co-authorship-readers-annotations-and-the-second-life",
+      "title": "Marginalia as Co-authorship and the Second Life of Printed Poems",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/marginalia-as-co-authorship-readers-annotations-and-the-second-life.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deprecation-as-design-how-apis-age-break-and-teach-their-users-to",
+      "title": "Deprecation as Design: How APIs Age, Break, and Teach Their Users to Migrate",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/deprecation-as-design-how-apis-age-break-and-teach-their-users-to.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-save-file-as-autobiography-player-traces-memory-cards-and-the",
+      "title": "The Save File as Autobiography: Player Traces, Memory Cards, and the Ethics of Reading Play Data",
+      "discipline": "Dragonfly Game",
+      "url": "https://d-fly.pages.dev/papers/the-save-file-as-autobiography-player-traces-memory-cards-and-the.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes",
+      "title": "Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute",
+      "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "circular-hydraulic-jump-kitchen-sink-surface-tension-gravity",
+      "title": "The ring in the kitchen sink: circular hydraulic jump, surface tension and the limits of gravity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/circular-hydraulic-jump-kitchen-sink-surface-tension-gravity.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "transcribing-breath-punctuation-pause-and-the-remaking-of-oral",
+      "title": "Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page",
+      "discipline": "Dragonfly Literature",
+      "url": "https://d-fly.pages.dev/papers/transcribing-breath-punctuation-pause-and-the-remaking-of-oral.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and",
+      "title": "Silent Failures in Executable Heritage: Emulation Fidelity, Bit Rot, and Evidentiary Standards for Software Preservation",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://d-fly.pages.dev/papers/silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reading-the-patch-notes-version-histories-as-primary-sources-for-the",
+      "title": "Reading the Patch Notes: Version Histories as Primary Sources for the Historiography of Digital Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://d-fly.pages.dev/papers/reading-the-patch-notes-version-histories-as-primary-sources-for-the.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining",
+      "title": "Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
+      "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug",
+      "title": "Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge",
+      "title": "Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge",
+      "discipline": "Dragonfly Physics",
+      "url": "https://d-fly.pages.dev/papers/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "landless-workers-movement-encampments-brazil-1984-1999",
+      "title": "Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/landless-workers-movement-encampments-brazil-1984-1999.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "constituent-assembly-popular-amendments-brazil-1987-1988",
+      "title": "Writing Rights in Public: Constituent Assembly Amendments, 1987-1988",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/constituent-assembly-popular-amendments-brazil-1987-1988.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "collor-impeachment-street-protests-brazil-1992",
+      "title": "Painted Faces in the Streets: Collor Impeachment and Protest, 1992",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/collor-impeachment-street-protests-brazil-1992.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plano-real-stabilisation-inflation-brazil-1994-1999",
+      "title": "Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/plano-real-stabilisation-inflation-brazil-1994-1999.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "getulio-vargas-suicide-letter-crisis-brazil-1954",
+      "title": "The Letter Read after Death: Getulio Vargas and the Crisis of 1954",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/getulio-vargas-suicide-letter-crisis-brazil-1954.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963",
+      "title": "A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "institutional-act-five-ai5-repression-brazil-1968-1978",
+      "title": "Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978",
+      "discipline": "Dragonfly History",
+      "url": "https://d-fly.pages.dev/papers/institutional-act-five-ai5-repression-brazil-1968-1978.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
     }
   ]
 }
