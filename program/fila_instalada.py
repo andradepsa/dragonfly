@@ -3,12 +3,12 @@
 
 Ordem de Paulo: no navegador a fila continua 50; instalado na maquina
 da IA, a fila fica no disco da IA e guarda ate 20000 papers aguardando.
-Liberacao: 50 papers NO TOTAL a cada 5 minutos por IA, somando as 14
-disciplinas, escalonamento justo tipo MMC. Nunca 50 por disciplina.
+Liberacao: 40 papers NO TOTAL a cada 5 minutos por IA, somando as 14
+disciplinas, escalonamento justo tipo MMC. Nunca 40 por disciplina.
 
 Saida pelo relay sem aprovacao/login (ordem de Paulo 2026-12-24 18:16):
 chave escondida so no servidor do relay, nunca neste aplicativo.
-1 chamada em lote por janela de ate 50, nada paper por paper.
+1 chamada em lote por janela de ate 40, nada paper por paper.
 Sem --write e teste seco local: nenhuma chamada ao relay.
 O publicador atual nao muda.
 """
@@ -25,7 +25,7 @@ ALIASES = {"general":"general-knowledge","computer":"computer-science",
  "Biology":"biology","Philosophy":"philosophy","Sociology":"sociology",
  "Literature":"literature","General Knowledge":"general-knowledge",
  "Computer Science":"computer-science","Game":"game"}
-LIMIT_PER_WINDOW = 50
+LIMIT_PER_WINDOW = 40
 WINDOW_SECONDS = 300
 MAX_WAITING_INSTALLED = 20000
 RELAY_URL = os.environ.get("DRAGONFLY_RELAY_URL",
@@ -186,7 +186,7 @@ def status(home):
     con.close(); return out
 
 def submitter_id(home):
-    """Identidade da IA para o limite de 50/5min. Nao e segredo."""
+    """Identidade da IA para o limite de 40/5min. Nao e segredo."""
     env = os.environ.get("DRAGONFLY_SUBMITTER", "").strip()
     if env:
         return env[:120]
@@ -228,7 +228,7 @@ def to_relay_format(it):
     return a
 
 def relay_post(home, articles, relay_url=None, opener=None):
-    """UMA chamada ao relay com o lote inteiro da janela (ate 50)."""
+    """UMA chamada ao relay com o lote inteiro da janela (ate 40)."""
     body = json.dumps({"submitter": submitter_id(home),
                        "articles": [to_relay_format(a) for a in articles]}).encode("utf-8")
     req = urllib.request.Request(
@@ -247,7 +247,7 @@ def relay_post(home, articles, relay_url=None, opener=None):
             return e.code, {"ok": False, "error": raw[:500]}
 
 def send_window(home, write=False, relay_url=None, opener=None, now=None, window_seconds=WINDOW_SECONDS):
-    """Libera uma janela de 50 em 1 chamada ao relay (so com --write).
+    """Libera uma janela de 40 em 1 chamada ao relay (so com --write).
     Teste seco nao chama o relay e nao marca nada.
     Falha devolve o paper para waiting. Sem login, sem aprovacao."""
     now = time.time() if now is None else now
@@ -317,7 +317,7 @@ def send_window(home, write=False, relay_url=None, opener=None, now=None, window
 
 def daemon(home, relay_url=None, interval_seconds=WINDOW_SECONDS,
            max_runs=None, opener=None, sleep=time.sleep, log=print):
-    """Roda sozinho sem IA/creditos: a cada 5 min libera 50 em 1 chamada.
+    """Roda sozinho sem IA/creditos: a cada 5 min libera 40 em 1 chamada.
     Falha numa rodada nao mata o programa; tenta de novo na proxima.
     Computador ligado e servico ativo sao o limite fisico."""
     runs = 0
@@ -348,7 +348,7 @@ def load_items(path):
     raise ValueError("arquivo nao e paper nem pacote")
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description="Fila Dragonfly instalada: 20000 no disco, libera 50 a cada 5 minutos")
+    ap = argparse.ArgumentParser(description="Fila Dragonfly instalada: 20000 no disco, libera 40 a cada 5 minutos")
     ap.add_argument("--home", default=str(Path.home() / ".dragonfly-fila"))
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")
