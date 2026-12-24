@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 21:18:43 -03",
+  "gerado_em": "2026-12-23 21:32:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 2290
+    "restantes": 2266
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 2290",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 2266",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -40,250 +40,10 @@
       ]
     },
     {
-      "slug": "tropicalia-electric-guitars-festival-stage-brazil-1967-1969",
-      "title": "Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/tropicalia-electric-guitars-festival-stage-brazil-1967-1969.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bossa-nova-apartment-records-rio-youth-culture-1958-1964",
-      "title": "Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/bossa-nova-apartment-records-rio-youth-culture-1958-1964.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "train-conductors-ticket-checks-discretion-toward-fare-evaders",
-      "title": "Train Conductors: Ticket Checks, Discretion toward Fare Evaders",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/train-conductors-ticket-checks-discretion-toward-fare-evaders.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "umayyad-coinage-reform-abd-al-malik-dinar-dirham",
-      "title": "Umayyad Coinage Reform, Abd al-Malik and Imperial Monetary Imagery",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/umayyad-coinage-reform-abd-al-malik-dinar-dirham.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tripitaka-koreana-woodblocks-goryeo-printing-mongol-war",
-      "title": "Tripitaka Koreana Woodblocks, Goryeo Buddhism and Wartime Printing",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/tripitaka-koreana-woodblocks-goryeo-printing-mongol-war.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bimaristan-waqf-hospitals-islamic-medicine-cities",
-      "title": "Bimaristan Hospitals, Waqf Endowments and Islamic Urban Medicine",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/bimaristan-waqf-hospitals-islamic-medicine-cities.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roman-aqueducts-water-distribution-castella-urban-life",
-      "title": "Roman Aqueducts, Distribution Tanks and Urban Water Access",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/roman-aqueducts-water-distribution-castella-urban-life.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "athenian-trireme-liturgies-navy-democracy-finance",
-      "title": "Athenian Trireme Liturgies, Naval Finance and Democratic Obligation",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/athenian-trireme-liturgies-navy-democracy-finance.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "deir-el-medina-tomb-artisans-strikes-ramesside-egypt",
-      "title": "Deir el-Medina Tomb Artisans, Strikes and Rations in Ramesside Egypt",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/deir-el-medina-tomb-artisans-strikes-ramesside-egypt.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822",
-      "title": "Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "town-councils-camaras-municipal-government-colonial-brazil-1549-1828",
-      "title": "Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828",
-      "discipline": "Dragonfly History",
-      "url": "https://d-fly.pages.dev/papers/town-councils-camaras-municipal-government-colonial-brazil-1549-1828.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection",
-      "title": "The Mpemba effect: supercooling, evaporation and convection in the race to freeze",
-      "discipline": "Dragonfly Physics",
-      "url": "https://d-fly.pages.dev/papers/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "synagogue-guards-security-rituals-jewish-belonging-threat",
-      "title": "Synagogue Guards: Security Rituals, Jewish Belonging, Threat",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/synagogue-guards-security-rituals-jewish-belonging-threat.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sunday-lunches-recipe-inheritance-authority-women-cooks",
-      "title": "Sunday Lunches: Recipe Inheritance, Authority, Women Cooks",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/sunday-lunches-recipe-inheritance-authority-women-cooks.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-party-organisers-road-closures-neighbours-meeting-last",
-      "title": "Street Party Organisers: Road Closures, Neighbours meeting, Last",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/street-party-organisers-road-closures-neighbours-meeting-last.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-money-changers-exchange-rates-trust-without-written-receipts",
-      "title": "Street Money Changers: Exchange Rates, Trust without Written Receipts",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://d-fly.pages.dev/papers/street-money-changers-exchange-rates-trust-without-written-receipts.html",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus",
-      "title": "Adipose leptin messages tuning hunger circuits in the hypothalamus",
+      "slug": "honeypot-ant-replete-workers-storing-nectar-in-arid-nests",
+      "title": "Honeypot ant replete workers storing nectar in arid nests",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus.html",
+      "url": "https://d-fly.pages.dev/papers/honeypot-ant-replete-workers-storing-nectar-in-arid-nests.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -295,10 +55,10 @@
       "erros": []
     },
     {
-      "slug": "autoinducer-threshold-switching-in-luminous-vibrio-populations",
-      "title": "Autoinducer threshold switching in luminous Vibrio populations",
+      "slug": "horseshoe-bat-doppler-compensation-during-echolocation-pursuit",
+      "title": "Horseshoe bat Doppler compensation during echolocation pursuit",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/autoinducer-threshold-switching-in-luminous-vibrio-populations.html",
+      "url": "https://d-fly.pages.dev/papers/horseshoe-bat-doppler-compensation-during-echolocation-pursuit.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -310,10 +70,10 @@
       "erros": []
     },
     {
-      "slug": "barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces",
-      "title": "Barnacle cement curing and adhesion on submerged hull surfaces",
+      "slug": "legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection",
+      "title": "Legume root nodule leghemoglobin and nitrogenase oxygen protection",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces.html",
+      "url": "https://d-fly.pages.dev/papers/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -325,10 +85,10 @@
       "erros": []
     },
     {
-      "slug": "caspase-cascade-activation-after-mitochondrial-membrane-permeabilization",
-      "title": "Caspase cascade activation after mitochondrial membrane permeabilization",
+      "slug": "mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes",
+      "title": "Mimosa pudica leaf folding through pulvinus turgor changes",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization.html",
+      "url": "https://d-fly.pages.dev/papers/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -340,10 +100,10 @@
       "erros": []
     },
     {
-      "slug": "cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics",
-      "title": "Cnidarian nematocyst capsule discharge and prey capture mechanics",
+      "slug": "mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation",
+      "title": "Mitochondrial heteroplasmy bottleneck during oocyte maturation",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics.html",
+      "url": "https://d-fly.pages.dev/papers/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -355,10 +115,10 @@
       "erros": []
     },
     {
-      "slug": "crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes",
-      "title": "CRISPR spacer acquisition by Cas1 Cas2 integrase complexes",
+      "slug": "mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge",
+      "title": "Mussel byssus thread adhesion on wet rock in wave surge",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes.html",
+      "url": "https://d-fly.pages.dev/papers/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -370,10 +130,10 @@
       "erros": []
     },
     {
-      "slug": "hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids",
-      "title": "Hematopoietic stem cell niche signals in bone marrow sinusoids",
+      "slug": "natal-stream-odour-memory-guiding-adult-salmon-spawning-returns",
+      "title": "Natal stream odour memory guiding adult salmon spawning returns",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids.html",
+      "url": "https://d-fly.pages.dev/papers/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -385,10 +145,250 @@
       "erros": []
     },
     {
-      "slug": "honeybee-dance-calibration-through-optic-motion-and-odour-samples",
-      "title": "Honeybee dance calibration through optic motion and odour samples",
+      "slug": "noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater",
+      "title": "Noctiluca bioluminescence triggered by shear stress in seawater",
       "discipline": "Dragonfly Biology",
-      "url": "https://d-fly.pages.dev/papers/honeybee-dance-calibration-through-optic-motion-and-odour-samples.html",
+      "url": "https://d-fly.pages.dev/papers/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling",
+      "title": "Octopus sucker chemotactile sensing and arm autonomy in prey handling",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parent-marked-methylation-dosage-control-at-imprinted-loci",
+      "title": "Parent marked methylation dosage control at imprinted loci",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/parent-marked-methylation-dosage-control-at-imprinted-loci.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation",
+      "title": "Peacock mantis dactyl club mineral armour and impact cavitation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physarum-plasmodium-network-growth-toward-oat-nutrient-sources",
+      "title": "Physarum plasmodium network growth toward oat nutrient sources",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/physarum-plasmodium-network-growth-toward-oat-nutrient-sources.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal",
+      "title": "PINK1 Parkin mitophagy tagging depolarized mitochondria for removal",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture",
+      "title": "Pitcher plant digestive enzyme secretion and insect nutrient capture",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "restriction-endonuclease-defence-systems-guarding-bacterial-genomes",
+      "title": "Restriction endonuclease defence systems guarding bacterial genomes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/restriction-endonuclease-defence-systems-guarding-bacterial-genomes.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spider-dragline-silk-toughness-from-aligned-protein-nanocrystals",
+      "title": "Spider dragline silk toughness from aligned protein nanocrystals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity",
+      "title": "Synaptic vesicle recycling at presynaptic boutons during sustained activity",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "termite-mound-chimney-convection-and-nest-temperature-regulation",
+      "title": "Termite mound chimney convection and nest temperature regulation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/termite-mound-chimney-convection-and-nest-temperature-regulation.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thymic-selection-shaping-the-t-cell-receptor-repertoire",
+      "title": "Thymic selection shaping the T cell receptor repertoire",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/thymic-selection-shaping-the-t-cell-receptor-repertoire.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption",
+      "title": "Woodpecker hyoid tongue wrapping and skull shock absorption",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "yeast-sup35-prion-inheritance-and-protein-conformation-memory",
+      "title": "Yeast Sup35 prion inheritance and protein conformation memory",
+      "discipline": "Dragonfly Biology",
+      "url": "https://d-fly.pages.dev/papers/yeast-sup35-prion-inheritance-and-protein-conformation-memory.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "central-limit-theorem-berry-esseen-rates-and-third-moment-corrections",
+      "title": "Central limit theorem Berry Esseen rates and third moment corrections",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://d-fly.pages.dev/papers/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps",
+      "title": "Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://d-fly.pages.dev/papers/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps.html",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anticoagulant-clinic-english-warfarin-inr-bleeding-advice",
+      "title": "Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/anticoagulant-clinic-english-warfarin-inr-bleeding-advice.html",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
