@@ -1,0 +1,49 @@
+name: registrar-verificador
+on: [push]
+permissions:
+  contents: write
+jobs:
+  registrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Registrar verificador no organograma e README
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          quando = "2026-12-23 às 21:38 (America/Sao_Paulo)"
+          detalhe = (
+            "Programa automático criado para a IA usar (a IA cria, roda, confere se funciona e faz a verificação final; "
+            "não troca nem mexe no verificador atual). Enumera todas as páginas pelo sitemap e, em cada paper, confere "
+            "a formação comum completa da página padrão: página acessível, título (title e h1), texto/conteúdo, Abstract, "
+            "autor, data de publicação, Keywords, link de PDF do próprio paper, link de LaTeX e código identificador "
+            "Dragonfly-.../DF-... (link /r/...), testando se os três links respondem; acusa título/código duplicados e "
+            "gera relatório detalhado somente dos erros, com resumo por tipo. Uso: python3 verificador.py "
+            "https://d-fly.pages.dev --sitemap --dragonfly --padrao '/articles/[^/]+' --paralelo 48 --saida relatorio.txt. "
+            "Verificação real em 2026-12-23 21:28-21:31: 13.718 papers, erros em 1.012 páginas (2.281 erros): 614 código "
+            "duplicado, 308 sem link PDF, 307 sem LaTeX, 307 sem Keywords, 307 sem Abstract, 300 sem autor, 64 link de "
+            "identificador quebrado, 9 LaTeX quebrado, 3 sem data, 1 título duplicado; título/texto corretos em todas. "
+            "Às 21:35-21:36 o site passou a servir a home nas URLs dos papers (fallback): corrigir site/deploy e rodar de novo."
+          )
+          org = pathlib.Path("organograma.html")
+          html = org.read_text(encoding="utf-8")
+          if "verificador-de-pagina" not in html:
+              bloco = (f'<section id="verificador-de-pagina" style="border:2px solid #2563eb;border-radius:12px;padding:16px;margin:24px;font-family:sans-serif">'
+                       f'<h2>🔎 verificador-de-pagina — verificador de página padrão dos papers</h2>'
+                       f'<p><strong>Registrado em {quando}, pelo criador do programa (a IA), a pedido de Paulo.</strong></p>'
+                       f'<p>Repositório: <a href="https://github.com/andradepsa/verificador-de-pagina">andradepsa/verificador-de-pagina</a> (privado), arquivo <code>verificador.py</code>.</p>'
+                       f'<p>{detalhe}</p></section>')
+              html = html.replace("</body>", bloco + "</body>") if "</body>" in html else html + bloco
+              org.write_text(html, encoding="utf-8")
+          readme = pathlib.Path("README.md")
+          texto = readme.read_text(encoding="utf-8") if readme.exists() else ""
+          if "verificador-de-pagina" not in texto:
+              readme.write_text(texto.rstrip() + f"\n\n## 🔎 verificador-de-pagina — verificador de página padrão dos papers\n\nRegistrado em {quando}, pelo criador do programa (a IA), a pedido de Paulo. Repositório privado `andradepsa/verificador-de-pagina`, arquivo `verificador.py`.\n\n{detalhe}\n", encoding="utf-8")
+          print("registro feito")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add organograma.html README.md
+          git rm -q .github/workflows/registrar-verificador.yml
+          git commit -m "Registra verificador-de-pagina no organograma e README (2026-12-23 21:38)"
+          git push
