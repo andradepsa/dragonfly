@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Teste/auditoria da fila instalada, fora de producao (2026-12-24)."""
-import io, json, sys, tempfile
+import gzip, http.client, io, json, sys, tempfile
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import fila_instalada as F
@@ -50,7 +50,8 @@ with tempfile.TemporaryDirectory() as td:
     assert r["would_release"] == 40 and r["relay_calls"] == 0, r
     calls = []
     def opener(req, timeout=0):
-        calls.append(json.loads(req.data))
+        raw = gzip.decompress(req.data) if req.headers.get("Content-encoding") == "gzip" else req.data
+        calls.append(json.loads(raw))
         arts = calls[-1]["articles"]
         assert arts[0]["author"]["name"] == F.AUTHOR
         assert arts[0]["sections"][3]["title"] == "Development and Discussion"
@@ -63,4 +64,16 @@ with tempfile.TemporaryDirectory() as td:
     r = F.send_window(home, write=True, opener=opener, now=1060.0)
     assert r["released"] == 0 and r["wait_seconds"] == 240.0, r
     assert F.MAX_WAITING_INSTALLED == 20000 and F.LIMIT_PER_WINDOW == 40
+    # IncompleteRead na resposta: tenta de novo o mesmo lote e entrega.
+    tries = []
+    def flaky(req, timeout=0):
+        tries.append(1)
+        if len(tries) == 1:
+            raise http.client.IncompleteRead(b"parcial")
+        raw = gzip.decompress(req.data) if req.headers.get("Content-encoding") == "gzip" else req.data
+        arts = json.loads(raw)["articles"]
+        return Resp(json.dumps({"ok": True, "delivered":
+            [{"slug": a["slug"]} for a in arts], "failed": []}).encode())
+    code, out = F.relay_post(home, items[:2], opener=flaky, sleep=lambda x: None)
+    assert code == 200 and len(tries) == 2 and len(out["delivered"]) == 2, (code, out)
 print("OK fila: valido entra, invalido barrado local, seco 40, lote 1 chamada formato relay, trava 240s, teto 20000")
