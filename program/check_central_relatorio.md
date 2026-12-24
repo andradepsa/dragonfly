@@ -1,23 +1,23 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 21:32:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 21:53:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 13411
+- catalogo_total: 13454
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 24
-- falharam: 1
-- restantes: 2266
+- passaram: 0
+- falharam: 25
+- restantes: 2285
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 2266
+- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 2285
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -27,147 +27,298 @@ Data/hora: 2026-12-23 21:32:08 -03 (America/Sao_Paulo)
 - disciplina: Dragonfly English
 - url: https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html
 - erro: JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']
+- erro: title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
 
-### PASS honeypot-ant-replete-workers-storing-nectar-in-arid-nests
-- titulo: Honeypot ant replete workers storing nectar in arid nests
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/honeypot-ant-replete-workers-storing-nectar-in-arid-nests.html
-- erro: nenhum
-
-### PASS horseshoe-bat-doppler-compensation-during-echolocation-pursuit
-- titulo: Horseshoe bat Doppler compensation during echolocation pursuit
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/horseshoe-bat-doppler-compensation-during-echolocation-pursuit.html
-- erro: nenhum
-
-### PASS legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection
-- titulo: Legume root nodule leghemoglobin and nitrogenase oxygen protection
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection.html
-- erro: nenhum
-
-### PASS mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes
-- titulo: Mimosa pudica leaf folding through pulvinus turgor changes
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes.html
-- erro: nenhum
-
-### PASS mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation
-- titulo: Mitochondrial heteroplasmy bottleneck during oocyte maturation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation.html
-- erro: nenhum
-
-### PASS mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge
-- titulo: Mussel byssus thread adhesion on wet rock in wave surge
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge.html
-- erro: nenhum
-
-### PASS natal-stream-odour-memory-guiding-adult-salmon-spawning-returns
-- titulo: Natal stream odour memory guiding adult salmon spawning returns
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns.html
-- erro: nenhum
-
-### PASS noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater
-- titulo: Noctiluca bioluminescence triggered by shear stress in seawater
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater.html
-- erro: nenhum
-
-### PASS octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling
-- titulo: Octopus sucker chemotactile sensing and arm autonomy in prey handling
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling.html
-- erro: nenhum
-
-### PASS parent-marked-methylation-dosage-control-at-imprinted-loci
-- titulo: Parent marked methylation dosage control at imprinted loci
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/parent-marked-methylation-dosage-control-at-imprinted-loci.html
-- erro: nenhum
-
-### PASS peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation
-- titulo: Peacock mantis dactyl club mineral armour and impact cavitation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation.html
-- erro: nenhum
-
-### PASS physarum-plasmodium-network-growth-toward-oat-nutrient-sources
-- titulo: Physarum plasmodium network growth toward oat nutrient sources
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/physarum-plasmodium-network-growth-toward-oat-nutrient-sources.html
-- erro: nenhum
-
-### PASS pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal
-- titulo: PINK1 Parkin mitophagy tagging depolarized mitochondria for removal
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal.html
-- erro: nenhum
-
-### PASS pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture
-- titulo: Pitcher plant digestive enzyme secretion and insect nutrient capture
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture.html
-- erro: nenhum
-
-### PASS restriction-endonuclease-defence-systems-guarding-bacterial-genomes
-- titulo: Restriction endonuclease defence systems guarding bacterial genomes
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/restriction-endonuclease-defence-systems-guarding-bacterial-genomes.html
-- erro: nenhum
-
-### PASS spider-dragline-silk-toughness-from-aligned-protein-nanocrystals
-- titulo: Spider dragline silk toughness from aligned protein nanocrystals
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals.html
-- erro: nenhum
-
-### PASS synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity
-- titulo: Synaptic vesicle recycling at presynaptic boutons during sustained activity
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity.html
-- erro: nenhum
-
-### PASS termite-mound-chimney-convection-and-nest-temperature-regulation
-- titulo: Termite mound chimney convection and nest temperature regulation
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/termite-mound-chimney-convection-and-nest-temperature-regulation.html
-- erro: nenhum
-
-### PASS thymic-selection-shaping-the-t-cell-receptor-repertoire
-- titulo: Thymic selection shaping the T cell receptor repertoire
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/thymic-selection-shaping-the-t-cell-receptor-repertoire.html
-- erro: nenhum
-
-### PASS woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption
-- titulo: Woodpecker hyoid tongue wrapping and skull shock absorption
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption.html
-- erro: nenhum
-
-### PASS yeast-sup35-prion-inheritance-and-protein-conformation-memory
-- titulo: Yeast Sup35 prion inheritance and protein conformation memory
-- disciplina: Dragonfly Biology
-- url: https://d-fly.pages.dev/papers/yeast-sup35-prion-inheritance-and-protein-conformation-memory.html
-- erro: nenhum
-
-### PASS central-limit-theorem-berry-esseen-rates-and-third-moment-corrections
-- titulo: Central limit theorem Berry Esseen rates and third moment corrections
+### FAIL azuma-martingale-concentration-and-bounded-increment-tail-estimates
+- titulo: Azuma martingale concentration and bounded increment tail estimates
 - disciplina: Dragonfly Mathematics
-- url: https://d-fly.pages.dev/papers/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/azuma-martingale-concentration-and-bounded-increment-tail-estimates.html
+- erro: title mismatch: discipline='Azuma martingale concentration and bounded increment tail estimates' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
 
-### PASS methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps
-- titulo: Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps
+### FAIL lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion
+- titulo: Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion
 - disciplina: Dragonfly Chemistry
-- url: https://d-fly.pages.dev/papers/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion.html
+- erro: title mismatch: discipline='Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
 
-### PASS anticoagulant-clinic-english-warfarin-inr-bleeding-advice
-- titulo: Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice
+### FAIL in-game-purchases-english-virtual-currency-parental-controls-refunds
+- titulo: In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds
 - disciplina: Dragonfly English
-- url: https://d-fly.pages.dev/papers/anticoagulant-clinic-english-warfarin-inr-bleeding-advice.html
-- erro: nenhum
+- url: https://d-fly.pages.dev/papers/in-game-purchases-english-virtual-currency-parental-controls-refunds.html
+- erro: title mismatch: discipline='In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs
+- titulo: McDiarmid bounded changes concentration for functions of independent inputs
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs.html
+- erro: title mismatch: discipline='McDiarmid bounded changes concentration for functions of independent inputs' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds
+- titulo: Maillard browning in baked bread crusts from reducing sugars and amino compounds
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds.html
+- erro: title mismatch: discipline='Maillard browning in baked bread crusts from reducing sugars and amino compounds' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables
+- titulo: Exponential tilting bounds and rate functions for sums of bounded variables
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables.html
+- erro: title mismatch: discipline='Exponential tilting bounds and rate functions for sums of bounded variables' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases
+- titulo: Composting of green waste and ammonia emission losses during thermophilic decomposition phases
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases.html
+- erro: title mismatch: discipline='Composting of green waste and ammonia emission losses during thermophilic decomposition phases' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL benjamini-hochberg-false-discovery-control-under-dependent-test-statistics
+- titulo: Benjamini Hochberg false discovery control under dependent test statistics
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics.html
+- erro: title mismatch: discipline='Benjamini Hochberg false discovery control under dependent test statistics' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery
+- titulo: Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery.html
+- erro: title mismatch: discipline='Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation
+- titulo: Studentised bootstrap pivots and coverage order improvements for interval estimation
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation.html
+- erro: title mismatch: discipline='Studentised bootstrap pivots and coverage order improvements for interval estimation' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics
+- titulo: Importance sampling weight degeneracy and proposal tail heaviness diagnostics
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics.html
+- erro: title mismatch: discipline='Importance sampling weight degeneracy and proposal tail heaviness diagnostics' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management
+- titulo: Cadmium transfer into rice grain under alternate wetting drying paddy management
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management.html
+- erro: title mismatch: discipline='Cadmium transfer into rice grain under alternate wetting drying paddy management' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions
+- titulo: Methylmercury production in anoxic wetland pore waters under sulfate rich conditions
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions.html
+- erro: title mismatch: discipline='Methylmercury production in anoxic wetland pore waters under sulfate rich conditions' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains
+- titulo: Gibbs sampling mixing times and conductance bottlenecks in Markov chains
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains.html
+- erro: title mismatch: discipline='Gibbs sampling mixing times and conductance bottlenecks in Markov chains' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL expectation-maximization-monotonicity-and-latent-variable-lower-bounds
+- titulo: Expectation maximization monotonicity and latent variable lower bounds
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/expectation-maximization-monotonicity-and-latent-variable-lower-bounds.html
+- erro: title mismatch: discipline='Expectation maximization monotonicity and latent variable lower bounds' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800
+- titulo: Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800.html
+- erro: title mismatch: discipline='Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820
+- titulo: Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820.html
+- erro: title mismatch: discipline='Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance
+- titulo: Logistic regression Newton steps and Hessian conditioning under class imbalance
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance.html
+- erro: title mismatch: discipline='Logistic regression Newton steps and Hessian conditioning under class imbalance' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter
+- titulo: Chlorination of drinking water and trihalomethane formation from natural organic matter
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter.html
+- erro: title mismatch: discipline='Chlorination of drinking water and trihalomethane formation from natural organic matter' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820
+- titulo: Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820.html
+- erro: title mismatch: discipline='Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534
+- titulo: Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534.html
+- erro: title mismatch: discipline='Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL support-vector-margins-and-hinge-loss-geometry-for-separable-data
+- titulo: Support vector margins and hinge loss geometry for separable data
+- disciplina: Dragonfly Mathematics
+- url: https://d-fly.pages.dev/papers/support-vector-margins-and-hinge-loss-geometry-for-separable-data.html
+- erro: title mismatch: discipline='Support vector margins and hinge loss geometry for separable data' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers
+- titulo: Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers
+- disciplina: Dragonfly Chemistry
+- url: https://d-fly.pages.dev/papers/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers.html
+- erro: title mismatch: discipline='Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL dutch-polders-water-boards-windmill-drainage-1500-1700
+- titulo: Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700
+- disciplina: Dragonfly History
+- url: https://d-fly.pages.dev/papers/dutch-polders-water-boards-windmill-drainage-1500-1700.html
+- erro: title mismatch: discipline='Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
