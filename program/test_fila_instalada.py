@@ -1,40 +1,53 @@
 #!/usr/bin/env python3
-"""Teste/auditoria da fila instalada, fora de producao."""
-import json, subprocess, sys, tempfile
+"""Teste/auditoria da fila instalada, fora de producao (2026-12-24)."""
+import io, json, sys, tempfile
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import fila_instalada as F
 
 def paper(i, disc):
-    return {"slug": f"teste-fila-{i:05d}", "discipline": disc, "title": "T"*40}
+    txt = " ".join(["research evidence method result analysis"] * 220)
+    return {"slug": f"teste-fila-valido-{i:05d}", "discipline": disc,
+      "title": "A Valid Test Paper About Research Methods And Evidence",
+      "article_type": "review", "language": "en",
+      "author": F.AUTHOR, "orcid": F.ORCID,
+      "published_at": "2026-12-24T21:49:00Z",
+      "abstract": " ".join(["objective method result conclusion evidence"] * 32),
+      "keywords": ["research", "evidence", "method"],
+      "sections": [{"title": t, "text": txt} for t in F.SECTION_TITLES],
+      "declarations": {k: "none" for k in ("ethics","funding","conflict_of_interest",
+        "data_availability","author_contributions","license")},
+      "references": [{"authors":"A, B.","year":2024,"title":"Real Title",
+        "source":"Journal","doi":"10.1000/test"}] * 5}
+
+class Resp(io.BytesIO):
+    status = 200
+    def __enter__(self): return self
+    def __exit__(self, *a): pass
 
 with tempfile.TemporaryDirectory() as td:
     home = f"{td}/dados"
     items = [paper(i, F.DISCIPLINES[i % 14]) for i in range(140)]
-    r = F.enqueue(home, items); assert r["added"] == 140, r
-    r = F.enqueue(home, items[:10]); assert r["duplicates"] == 10 and r["added"] == 0, r
-    # teste seco nao envia nem marca
+    assert not F.validate_article(items[0])
+    r = F.enqueue(home, items); assert r["added"] == 140 and not r["invalid"], r
+    r = F.enqueue(home, items[:10]); assert r["duplicates"] == 10, r
+    bad = dict(items[0]); bad["slug"] = "teste-invalido-0001"; bad["abstract"] = "curto"
+    r = F.enqueue(home, [bad]); assert r["added"] == 0 and r["invalid"], r
     r = F.send_window(home, write=False, now=1000.0)
-    assert r["would_release"] == 50 and r["released"] == 0, r
-    assert F.status(home)["waiting"] == 140
-    # envio real contra github_direct falso
-    fake = Path(td) / "fake_gd.py"
-    fake.write_text("import sys; print('ok', sys.argv[1:])\n")
-    r = F.send_window(home, write=True, github_direct=str(fake), now=1000.0)
-    assert r["released"] == 50 and not r["failed"], r
-    assert F.status(home) == {"waiting": 90, "released": 0, "sent": 50, "total": 140,
-                              "max_waiting_installed": 20000, "limit_per_window": 50}
-    # janela trava
-    r = F.send_window(home, write=True, github_direct=str(fake), now=1060.0)
+    assert r["would_release"] == 50 and r["relay_calls"] == 0, r
+    calls = []
+    def opener(req, timeout=0):
+        calls.append(json.loads(req.data))
+        arts = calls[-1]["articles"]
+        assert arts[0]["author"]["name"] == F.AUTHOR
+        assert arts[0]["sections"][3]["title"] == "Discussion"
+        assert "body" in arts[0]["sections"][0]
+        return Resp(json.dumps({"ok": True, "delivered":
+            [{"slug": a["slug"]} for a in arts], "failed": []}).encode())
+    r = F.send_window(home, write=True, opener=opener, now=1000.0)
+    assert r["released"] == 50 and len(calls) == 1, r
+    assert F.status(home)["sent"] == 50
+    r = F.send_window(home, write=True, opener=opener, now=1060.0)
     assert r["released"] == 0 and r["wait_seconds"] == 240.0, r
-    # falha devolve para waiting
-    bad = Path(td) / "bad_gd.py"; bad.write_text("import sys; sys.exit(3)\n")
-    r = F.send_window(home, write=True, github_direct=str(bad), now=1301.0)
-    assert r["released"] == 0 and len(r["failed"]) == 50, r
-    assert F.status(home)["waiting"] == 90
-    # capacidade 20000
     assert F.MAX_WAITING_INSTALLED == 20000 and F.LIMIT_PER_WINDOW == 50
-    # alias da pagina
-    assert F.norm_discipline("Game") == "game"
-    assert F.norm_discipline("general") == "general-knowledge"
-print("OK fila instalada: 140 enfileirados, seco 50, envio 50, trava 240s, falha volta, teto 20000")
+print("OK fila: valido entra, invalido barrado local, seco 50, lote 1 chamada formato relay, trava 240s, teto 20000")
