@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 21:53:14 -03",
+  "gerado_em": "2026-12-23 22:04:48 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 13454,
+    "catalogo_total": 13530,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,38 +14,14 @@
     "conferidas": 25,
     "passaram": 0,
     "falharam": 25,
-    "restantes": 2285
+    "restantes": 2361
   },
   "prova": {
-    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 2285",
+    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 2361",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
-    {
-      "slug": "citation-functions-beyond-support-contrast-method-borrowing-positioning",
-      "title": "Citation Functions beyond Support: Contrast, Method Borrowing and Positioning",
-      "discipline": "Dragonfly English",
-      "url": "https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']",
-        "title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
-    },
     {
       "slug": "azuma-martingale-concentration-and-bounded-increment-tail-estimates",
       "title": "Azuma martingale concentration and bounded increment tail estimates",
@@ -590,6 +566,30 @@
       },
       "erros": [
         "title mismatch: discipline='Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700' central='Dragonfly — Science Communication and Scientific Articles'",
+        "canonical does not contain slug: https://d-fly.pages.dev/",
+        "missing section: Abstract",
+        "missing section: References",
+        "empty href/src attribute",
+        "no PDF download link on central page",
+        "broken link/asset HTTP 404: https://andradepsa.github.io"
+      ]
+    },
+    {
+      "slug": "citation-functions-beyond-support-contrast-method-borrowing-positioning",
+      "title": "Citation Functions beyond Support: Contrast, Method Borrowing and Positioning",
+      "discipline": "Dragonfly English",
+      "url": "https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "FAIL",
+        "pdf": "FAIL",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']",
+        "title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'",
         "canonical does not contain slug: https://d-fly.pages.dev/",
         "missing section: Abstract",
         "missing section: References",

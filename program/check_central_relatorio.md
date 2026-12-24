@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-23 21:53:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-23 22:04:48 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 13454
+- catalogo_total: 13530
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,27 +14,14 @@ Data/hora: 2026-12-23 21:53:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 0
 - falharam: 25
-- restantes: 2285
+- restantes: 2361
 
 ## Prova
-- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 2285
+- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 2361
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### FAIL citation-functions-beyond-support-contrast-method-borrowing-positioning
-- titulo: Citation Functions beyond Support: Contrast, Method Borrowing and Positioning
-- disciplina: Dragonfly English
-- url: https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html
-- erro: JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']
-- erro: title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'
-- erro: canonical does not contain slug: https://d-fly.pages.dev/
-- erro: missing section: Abstract
-- erro: missing section: References
-- erro: empty href/src attribute
-- erro: no PDF download link on central page
-- erro: broken link/asset HTTP 404: https://andradepsa.github.io
-
 ### FAIL azuma-martingale-concentration-and-bounded-increment-tail-estimates
 - titulo: Azuma martingale concentration and bounded increment tail estimates
 - disciplina: Dragonfly Mathematics
@@ -316,6 +303,19 @@ Data/hora: 2026-12-23 21:53:14 -03 (America/Sao_Paulo)
 - disciplina: Dragonfly History
 - url: https://d-fly.pages.dev/papers/dutch-polders-water-boards-windmill-drainage-1500-1700.html
 - erro: title mismatch: discipline='Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700' central='Dragonfly — Science Communication and Scientific Articles'
+- erro: canonical does not contain slug: https://d-fly.pages.dev/
+- erro: missing section: Abstract
+- erro: missing section: References
+- erro: empty href/src attribute
+- erro: no PDF download link on central page
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+
+### FAIL citation-functions-beyond-support-contrast-method-borrowing-positioning
+- titulo: Citation Functions beyond Support: Contrast, Method Borrowing and Positioning
+- disciplina: Dragonfly English
+- url: https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html
+- erro: JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']
+- erro: title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'
 - erro: canonical does not contain slug: https://d-fly.pages.dev/
 - erro: missing section: Abstract
 - erro: missing section: References
