@@ -1,32 +1,22 @@
 name: Volume check 1GB
-
-# Ativacao automatica do programa EXISTENTE program/generate_projects.py.
-# Nenhum programa novo: este workflow so mede, sobe o config e roda ele.
-# A cada publicacao: disciplina -> Sync central index -> workflow_run;
-# central (push main) -> aqui. PR -> teste controlado fora de producao.
-# >=1 GB: projects_per_discipline[disciplina]+=1 ou central_volumes+=1,
-# roda generate_projects.py, cria o repo novo e envia a pasta gerada.
-# Antigo continua chamado/usado; nada movido/apagado; repete infinito.
-# Criar repo exige segredo DRAGONFLY_VOLUME_TOKEN (PAT repo+workflow);
-# sem ele mede e avisa, sem parar producao e sem registrar volume falso.
+# Paulo 2026-12-24: segundas pastas ja criadas e ligadas. Este workflow
+# mede o volume ATIVO (central + 14 disciplinas, site fora) a cada
+# publicacao/sync e, so ao chegar a 1 GB, vira o active para a segunda
+# pasta ja criada (program/volume_flip.py). Antiga continua chamada,
+# nada movido/apagado, producao nao para. Abaixo de 1 GB nada muda.
 on:
   workflow_run:
-    workflows: ["Sync central index"]
+    workflows: ["Sync central site with discipline papers"]
     types: [completed]
   push:
     branches: [main]
-    paths-ignore: ["volumes.json", "projects.json"]
-  pull_request:
+    paths-ignore: ["volumes.json", "projects.json", "config.json"]
   workflow_dispatch:
-
 permissions:
   contents: write
-  actions: write
-
 concurrency:
-  group: volume-check-${{ github.ref }}
+  group: volume-check
   cancel-in-progress: false
-
 jobs:
   volume-check:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
@@ -34,85 +24,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request') && github.ref || 'main' }}
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Medir tamanhos e preparar config (1 GB = 976563 KB)
-        id: measure
+      - name: Teste da virada (simulado, fora de producao)
+        run: python3 program/volume_flip.py --test
+      - name: Medir volumes ativos e virar active se chegar a 1 GB
         env:
-          GH_TOKEN: ${{ github.token }}
-          EVENT: ${{ github.event_name }}
+          GH_TOKEN: ${{ secrets.DRAGONFLY_VOLUME_TOKEN || github.token }}
         run: |
-          : > /tmp/new_repos.txt
-          if [ "$EVENT" = "pull_request" ]; then
-            echo "TESTE CONTROLADO fora de producao: simula 1 GB em Mathematics + central"
-            jq '.projects_per_discipline={"Mathematics":2} | .central_volumes=2' config.json > /tmp/c.json && mv /tmp/c.json config.json
-            printf 'dragonfly-mathematics-2\ndragonfly-2\n' > /tmp/new_repos.txt
-          else
-            jq -r '.projects | group_by(.discipline) | map(max_by(.volume)) | .[] | [.repository,.discipline,(.volume|tostring)] | @tsv' config.json > /tmp/active.tsv
-            while IFS=$'\t' read -r repo slug vol; do
-              size=$(gh api "repos/andradepsa/$repo" --jq .size)
-              echo "$repo: $((size*1024)) bytes (limite 1000000000)" | tee -a "$GITHUB_STEP_SUMMARY"
-              if [ "$size" -ge 976563 ]; then
-                name=$(jq -r --arg s "$slug" '.disciplines|keys[]|select((ascii_downcase|gsub(" ";"-"))==$s)' config.json)
-                newvol=$((vol+1)); base="$repo"
-                if [ "$vol" -gt 1 ]; then base=$(echo "$repo" | sed -E 's/-[0-9]+$//'); fi
-                echo "$base-$newvol" >> /tmp/new_repos.txt
-                jq --arg n "$name" --argjson v "$newvol" 'if (.projects_per_discipline|type)=="number" then .projects_per_discipline={} else . end | .projects_per_discipline[$n]=$v' config.json > /tmp/c.json && mv /tmp/c.json config.json
-              fi
-            done < /tmp/active.tsv
-            central=$(jq -r '.central_folder.active_volume // .central_folder.repository // "dragonfly"' config.json)
-            cvol=$(jq -r '.central_volumes // 1' config.json)
-            size=$(gh api "repos/andradepsa/$central" --jq .size)
-            echo "$central (central): $((size*1024)) bytes (limite 1000000000)" | tee -a "$GITHUB_STEP_SUMMARY"
-            if [ "$size" -ge 976563 ]; then
-              newvol=$((cvol+1))
-              echo "dragonfly-$newvol" >> /tmp/new_repos.txt
-              jq --argjson v "$newvol" '.central_volumes=$v' config.json > /tmp/c.json && mv /tmp/c.json config.json
-            fi
-          fi
-          echo "novos volumes: $(paste -sd, /tmp/new_repos.txt)" | tee -a "$GITHUB_STEP_SUMMARY"
-          echo "new_repos=$(paste -sd, /tmp/new_repos.txt)" >> "$GITHUB_OUTPUT"
-      - name: Rodar programa existente generate_projects.py
-        if: steps.measure.outputs.new_repos != ''
+          python3 program/volume_flip.py --apply | tee /tmp/volume-flip.log
+          cat /tmp/volume-flip.log >> "$GITHUB_STEP_SUMMARY"
+      - name: Registrar virada se houve
         run: |
-          python3 program/generate_projects.py
-          while read -r repo; do
-            test -f "projects/$repo/config.json"
-            echo "gerado projects/$repo" | tee -a "$GITHUB_STEP_SUMMARY"
-          done < /tmp/new_repos.txt
-      - name: Criar repo novo e enviar pasta gerada
-        id: publish
-        if: steps.measure.outputs.new_repos != '' && github.event_name != 'pull_request'
-        env:
-          GH_TOKEN: ${{ secrets.DRAGONFLY_VOLUME_TOKEN }}
-        run: |
-          if [ -z "$GH_TOKEN" ]; then
-            echo "::warning::>=1 GB mas sem DRAGONFLY_VOLUME_TOKEN: nao cria repo nem registra volume"
-            git checkout -- config.json
-            echo "published=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          while read -r repo; do
-            gh repo create "andradepsa/$repo" --public --description "Dragonfly volume novo (1 GB)" || true
-            if ! gh api "repos/andradepsa/$repo/contents" >/dev/null 2>&1; then
-              (cd "projects/$repo" && git init -q -b main && git add -A && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "volume novo Dragonfly (generate_projects)" && git push -q "https://x-access-token:$GH_TOKEN@github.com/andradepsa/$repo.git" main)
-            fi
-            gh api -X POST "repos/andradepsa/$repo/pages" -f 'source[branch]=main' -f 'source[path]=/' >/dev/null 2>&1 || true
-          done < /tmp/new_repos.txt
-          echo "published=true" >> "$GITHUB_OUTPUT"
-      - name: Registrar no config central
-        if: steps.publish.outputs.published == 'true'
-        run: |
-          jq '{limit_bytes:1000000000,central:{volumes:.central_folder.volumes,active:.central_folder.active_volume},disciplines:(.projects|group_by(.discipline)|map({key:.[0].discipline,value:{volumes:map(.repository),active:(max_by(.volume).repository)}})|from_entries)}' config.json > volumes.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add config.json projects.json volumes.json
-          git diff --cached --quiet || git commit -m "volume 1GB: registrar volumes [skip ci]"
-          git push origin "HEAD:${{ github.ref_name }}"
-      - name: Republicar central apos expansao
-        if: steps.publish.outputs.published == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run sync-central.yml --ref main
+          git add volumes.json
+          if git diff --cached --quiet; then echo "sem virada: nenhum volume chegou a 1 GB"; exit 0; fi
+          git commit -m "volume 1GB: virada do active para a segunda pasta [skip ci]"
+          git pull --rebase origin main && git push origin HEAD:main
