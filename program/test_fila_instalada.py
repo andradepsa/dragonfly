@@ -47,7 +47,7 @@ with tempfile.TemporaryDirectory() as td:
     bad = dict(items[0]); bad["slug"] = "teste-invalido-0001"; bad["abstract"] = "curto"
     r = F.enqueue(home, [bad]); assert r["added"] == 0 and r["invalid"], r
     r = F.send_window(home, write=False, now=1000.0)
-    assert r["would_release"] == 50 and r["relay_calls"] == 0, r
+    assert r["would_release"] == 40 and r["relay_calls"] == 0, r
     calls = []
     def opener(req, timeout=0):
         calls.append(json.loads(req.data))
@@ -58,9 +58,9 @@ with tempfile.TemporaryDirectory() as td:
         return Resp(json.dumps({"ok": True, "delivered":
             [{"slug": a["slug"]} for a in arts], "failed": []}).encode())
     r = F.send_window(home, write=True, opener=opener, now=1000.0)
-    assert r["released"] == 50 and len(calls) == 1, r
-    assert F.status(home)["sent"] == 50
+    assert r["released"] == 40 and len(calls) == 1, r
+    assert F.status(home)["sent"] == 40
     r = F.send_window(home, write=True, opener=opener, now=1060.0)
     assert r["released"] == 0 and r["wait_seconds"] == 240.0, r
-    assert F.MAX_WAITING_INSTALLED == 20000 and F.LIMIT_PER_WINDOW == 50
-print("OK fila: valido entra, invalido barrado local, seco 50, lote 1 chamada formato relay, trava 240s, teto 20000")
+    assert F.MAX_WAITING_INSTALLED == 20000 and F.LIMIT_PER_WINDOW == 40
+print("OK fila: valido entra, invalido barrado local, seco 40, lote 1 chamada formato relay, trava 240s, teto 20000")
