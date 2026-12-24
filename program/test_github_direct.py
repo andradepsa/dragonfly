@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/home/hatch/workspace/migracao-fly-github')
+import sys; import os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from github_direct import resolve,register,submit,validate_article
 maps={"SzPM65PEGhQE":{"code":"SzPM65PEGhQE","url":"https://exemplo.org/paper","title":"Paper"}}
 assert resolve("Dragonfly-SzPM65PEGhQE",maps)["found"]
