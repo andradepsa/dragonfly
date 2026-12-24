@@ -6,10 +6,10 @@ Uso, de dentro do repo dragonfly:
 
 - Instala fila_instalada.py em ~/.dragonfly-fila-app
 - Cria o comando dragonfly-fila e a pasta de dados no disco da IA
-  (fila instalada guarda ate 20000; libera 50 no total a cada 5 min)
+  (fila instalada guarda ate 20000; libera 40 no total a cada 5 min)
 - NAO pede login, NAO pede aprovacao do GitHub, NAO usa gh.
 - Envio pelo relay: chave escondida so no servidor do relay,
-  nunca neste aplicativo. 1 chamada em lote por janela de ate 50.
+  nunca neste aplicativo. 1 chamada em lote por janela de ate 40.
 """
 import argparse, os, platform, shutil, stat, subprocess, sys, urllib.request
 from pathlib import Path
@@ -37,7 +37,7 @@ def ligar_servico(dest, cmd):
     unit_dir.mkdir(parents=True, exist_ok=True)
     unit = unit_dir / "dragonfly-fila.service"
     unit.write_text("[Unit]\nDescription=Dragonfly fila instalada "
-                    "(50 a cada 5 min, sem IA)\nAfter=network-online.target\n"
+                    "(40 a cada 5 min, sem IA)\nAfter=network-online.target\n"
                     "\n[Service]\nExecStart=%s\nRestart=always\n"
                     "RestartSec=5\n\n[Install]\nWantedBy=default.target\n"
                     % wrapper)
@@ -99,7 +99,7 @@ def main():
     print("Status:", (r.stdout or r.stderr).strip()[:300])
     print(f"Comando: {cmd} status")
     print("Enfileirar: dragonfly-fila enqueue-file pacote.json")
-    print("Enviar janela de 50 em 1 chamada ao relay: "
+    print("Enviar janela de 40 em 1 chamada ao relay: "
           "dragonfly-fila send-window --write")
     if a.sem_servico:
         print("Servico em segundo plano: nao ligado (teste)")
