@@ -1,8 +1,8 @@
 // Dragonfly: novo envio pelo servidor (2026-12-23). Caminho antigo intacto.
 // A chave do GitHub vive SO no segredo GITHUB_TOKEN do Pages d-fly.
 const DISC={Mathematics:'mathematics',Portuguese:'portuguese',English:'english',Chemistry:'chemistry',Physics:'physics',History:'history',Geography:'geography',Biology:'biology',Philosophy:'philosophy',Sociology:'sociology',Literature:'literature','General Knowledge':'general-knowledge','Computer Science':'computer-science',Game:'game'};
-const TYPES=['research','review','theoretical','empirical','case-study','opinion','tutorial'];
-const SECTIONS=['Introduction','Theoretical Background','Approach','Discussion','Conclusion'];
+const TYPES=['research','review','theoretical','empirical','case-study','opinion','tutorial','educational','science-communication','game-design'];
+const SECTIONS=[['Introduction'],['Theoretical Background'],['Approach','Method'],['Discussion','Development and Discussion','Results and Discussion'],['Conclusion']]; // Method vale como Approach (padrao real, correcao 2026-12-24)
 const SECRET_RE=/(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}|BEGIN [A-Z ]*PRIVATE KEY)/;
 const jr=(o,s=200)=>new Response(JSON.stringify(o),{status:s,headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'}});
 const words=t=>String(t||'').trim().split(/\s+/).filter(Boolean);
@@ -50,10 +50,10 @@ if(orcid&&!/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(orcid))err('author.orcid','ORCI
 const aw=wc(a.abstract);
 if(aw<150||aw>250)err('abstract','resumo deve ter 150-250 palavras; tem '+aw);
 if(!Array.isArray(a.keywords)||a.keywords.length<3||a.keywords.length>6)err('keywords','palavras-chave: informe de 3 a 6');
-if(!Array.isArray(a.sections)||a.sections.length!==5)err('sections','são exigidas exatamente 5 seções: '+SECTIONS.join(', '));
+if(!Array.isArray(a.sections)||a.sections.length!==5)err('sections','são exigidas exatamente 5 seções: '+SECTIONS.map(x=>x.join(' ou ')).join(', '));
 else a.sections.forEach((s,i)=>{
-if(!s||s.title!==SECTIONS[i])err('sections['+i+'].title','esperado '+SECTIONS[i]+', recebido '+String(s&&s.title||''));
-const n=wc(s&&s.body);if(n<120)err('sections['+i+'].body','seção '+SECTIONS[i]+' deve ter pelo menos 120 palavras; tem '+n);
+if(!s||!SECTIONS[i].includes(s.title))err('sections['+i+'].title','esperado '+SECTIONS[i].join(' ou ')+', recebido '+String(s&&s.title||''));
+const n=wc(s&&s.body);if(n<120)err('sections['+i+'].body','seção '+SECTIONS[i][0]+' deve ter pelo menos 120 palavras; tem '+n);
 });
 if(!Array.isArray(a.references)||a.references.length<5)err('references','referências: informe pelo menos 5');
 else a.references.forEach((r,i)=>{
