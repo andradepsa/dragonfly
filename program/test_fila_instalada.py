@@ -29,6 +29,19 @@ with tempfile.TemporaryDirectory() as td:
     home = f"{td}/dados"
     items = [paper(i, F.DISCIPLINES[i % 14]) for i in range(140)]
     assert not F.validate_article(items[0])
+    # Method vale como Approach (padrao real research/case-study/game-design),
+    # sem renomear o paper guardado. Correcao 2026-12-24.
+    mp = paper(999, "game"); mp["article_type"] = "game-design"
+    mp["sections"][2]["title"] = "Method"
+    assert not F.validate_article(mp), F.validate_article(mp)
+    rp = paper(998, "mathematics"); rp["article_type"] = "research"
+    rp["sections"][2]["title"] = "Method"
+    rp["sections"][3]["title"] = "Results and Discussion"
+    assert not F.validate_article(rp), F.validate_article(rp)
+    rel = F.to_relay_format(mp)
+    assert [x["title"] for x in rel["sections"]] == [x["title"] for x in mp["sections"]]
+    bad_t = paper(997, "english"); bad_t["sections"][2]["title"] = "Whatever"
+    assert F.validate_article(bad_t)
     r = F.enqueue(home, items); assert r["added"] == 140 and not r["invalid"], r
     r = F.enqueue(home, items[:10]); assert r["duplicates"] == 10, r
     bad = dict(items[0]); bad["slug"] = "teste-invalido-0001"; bad["abstract"] = "curto"
@@ -40,7 +53,7 @@ with tempfile.TemporaryDirectory() as td:
         calls.append(json.loads(req.data))
         arts = calls[-1]["articles"]
         assert arts[0]["author"]["name"] == F.AUTHOR
-        assert arts[0]["sections"][3]["title"] == "Discussion"
+        assert arts[0]["sections"][3]["title"] == "Development and Discussion"
         assert "body" in arts[0]["sections"][0]
         return Resp(json.dumps({"ok": True, "delivered":
             [{"slug": a["slug"]} for a in arts], "failed": []}).encode())
