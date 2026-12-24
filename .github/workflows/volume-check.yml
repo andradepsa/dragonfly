@@ -1,0 +1,77 @@
+name: Volume check 1GB
+
+# Regra: verificar tamanho a cada publicacao.
+# - Publicacao de disciplina -> notify-central -> Sync central index
+#   -> este workflow (workflow_run).
+# - Publicacao na central (push main) -> este workflow.
+# Ao atingir 1 GB cria volume novo e registra em config.json/volumes.json.
+# Criacao real exige segredo DRAGONFLY_VOLUME_TOKEN (PAT repo+workflow);
+# sem ele, mede e avisa sem parar a producao.
+on:
+  workflow_run:
+    workflows: ["Sync central index"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths-ignore: ["volumes.json"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "So medir/simular, sem criar nem commitar"
+        type: boolean
+        default: true
+      simulate:
+        description: "Teste controlado: repo=bytes (ex.: dragonfly-mathematics=1200000000)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: volume-check
+  cancel-in-progress: false
+
+jobs:
+  volume-check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'main' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Teste controlado fora de producao (API falsa)
+        run: python3 program/test_volume_expand.py
+      - name: Medir tamanhos e expandir se >= 1 GB
+        id: expand
+        env:
+          DRAGONFLY_VOLUME_TOKEN: ${{ secrets.DRAGONFLY_VOLUME_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          SIMULATE: ${{ inputs.simulate }}
+        run: |
+          args=""
+          if [ "$DRY_RUN" = "true" ]; then args="$args --dry-run"; fi
+          if [ -n "$SIMULATE" ]; then args="$args --simulate $SIMULATE"; fi
+          python3 program/volume_expand.py $args | tee volume-report.txt
+          cat volume-report.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Registrar volumes (config.json + volumes.json)
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config.json volumes.json
+          if git diff --cached --quiet; then
+            echo "sem mudanca de volume"
+          else
+            git commit -m "volume 1GB: registrar volumes [skip ci]"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
+      - name: Republicar central apos expansao
+        if: steps.expand.outputs.expanded == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run sync-central.yml --ref main
