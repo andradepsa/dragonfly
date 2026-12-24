@@ -29,7 +29,7 @@ LIMIT_PER_WINDOW = 50
 WINDOW_SECONDS = 300
 MAX_WAITING_INSTALLED = 20000
 RELAY_URL = os.environ.get("DRAGONFLY_RELAY_URL",
-    "https://d-fly.pages.dev/api/submit-article")
+    "https://d-fly-teste-envio.netlify.app/api/submit-article")
 
 def norm_discipline(d):
     d = ALIASES.get(d, d)
