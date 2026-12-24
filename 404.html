@@ -20,7 +20,7 @@ function fail(msg){document.body.innerHTML='<main style="font-family:system-ui,s
 var path=location.pathname;
 var m=path.match(/^\/articles\/([^\/]+)\/?$/);
 var slug=m?decodeURIComponent(m[1]):(new URLSearchParams(location.search).get('slug')||'');
-var rm=path.match(/^\/r\/(?:Dragonfly-)?([^\/]+)\/?$/)||path.match(/^\/resolver\/?$/);var rcode=rm?(rm[1]||(new URLSearchParams(location.search).get('code')||'').replace(/^Dragonfly-/,'')):'';if(rcode){fetch(RAW+'resolver-map.json').then(function(r){return r.json();}).then(function(map){var t=map[rcode];if(!t){fail('Identifier not found: Dragonfly-'+rcode);return;}var am=String(t).match(/\/articles\/([^\/]+)/);location.replace(am?BASE+'articles/'+am[1]+'/':t);}).catch(function(e){fail('Could not resolve identifier ('+e.message+').');});return;}if(!slug){
+var rm=path.match(/^\/r\/(?:Dragonfly-)?([^\/]+)\/?$/)||path.match(/^\/resolver\/?$/);var rcode=(rm&&rm[1])||(new URLSearchParams(location.search).get('code')||'').replace(/^Dragonfly-/,'');if(rcode){fetch(RAW+'resolver-map.json').then(function(r){return r.json();}).then(function(map){var t=map[rcode];if(!t){fail('Identifier not found: Dragonfly-'+rcode);return;}var am=String(t).match(/\/articles\/([^\/]+)/);location.replace(am?BASE+'articles/'+am[1]+'/':t);}).catch(function(e){fail('Could not resolve identifier ('+e.message+').');});return;}if(!slug){
 var page=(path==='/'||path==='')?'index.html':path.replace(/^\//,'');
 if(page.slice(-1)==='/')page+='index.html';
 else if(page.indexOf('.')===-1)page+='/index.html';
