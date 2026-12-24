@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-24 09:22:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-24 09:42:22 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://d-fly.pages.dev
 - lote_conferido: 25
-- catalogo_total: 15018
+- catalogo_total: 15061
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-24 09:22:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 0
 - falharam: 25
-- restantes: 3849
+- restantes: 3892
 
 ## Prova
-- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 3849
+- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 3892
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
