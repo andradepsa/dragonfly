@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-23 20:49:08 -03",
+  "gerado_em": "2026-12-23 21:03:39 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 13330,
+    "catalogo_total": 13367,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 0,
-    "falharam": 25,
-    "restantes": 2257
+    "passaram": 24,
+    "falharam": 1,
+    "restantes": 2294
   },
   "prova": {
-    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 2257",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 2294",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -27,552 +27,360 @@
       "title": "Learning basic sign language greetings for a deaf colleague",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/learning-basic-sign-language-greetings-for-a-deaf-colleague.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Learning basic sign language greetings for a deaf colleague' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "upholstering-a-dining-chair-seat-with-foam-batting-and-fabric",
       "title": "Upholstering a dining chair seat with foam batting and fabric",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/upholstering-a-dining-chair-seat-with-foam-batting-and-fabric.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Upholstering a dining chair seat with foam batting and fabric' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "protecting-brassicas-with-fine-mesh-netting-against-cabbage-white-butterflies",
       "title": "Protecting brassicas with fine mesh netting against cabbage white butterflies",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/protecting-brassicas-with-fine-mesh-netting-against-cabbage-white-butterflies.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Protecting brassicas with fine mesh netting against cabbage white butterflies' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "training-a-fig-tree-as-an-espalier-against-a-sunny-brick-wall",
       "title": "Training a fig tree as an espalier against a sunny brick wall",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/training-a-fig-tree-as-an-espalier-against-a-sunny-brick-wall.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Training a fig tree as an espalier against a sunny brick wall' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "stretching-hand-pulled-noodles-from-rested-wheat-dough",
       "title": "Stretching hand pulled noodles from rested wheat dough",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/stretching-hand-pulled-noodles-from-rested-wheat-dough.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Stretching hand pulled noodles from rested wheat dough' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "cleaning-a-washing-machine-filter-and-detergent-drawer-to-stop-musty-smells",
       "title": "Cleaning a washing machine filter and detergent drawer to stop musty smells",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/cleaning-a-washing-machine-filter-and-detergent-drawer-to-stop-musty-smells.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Cleaning a washing machine filter and detergent drawer to stop musty smells' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "archiving-family-letters-with-acid-free-folders-and-an-index",
       "title": "Archiving family letters with acid free folders and an index",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/archiving-family-letters-with-acid-free-folders-and-an-index.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Archiving family letters with acid free folders and an index' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "learning-a-king-and-pawn-endgame-with-opposition-in-chess",
       "title": "Learning a king and pawn endgame with opposition in chess",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/learning-a-king-and-pawn-endgame-with-opposition-in-chess.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Learning a king and pawn endgame with opposition in chess' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "reading-a-payslip-to-check-tax-pension-and-overtime-deductions",
       "title": "Reading a payslip to check tax pension and overtime deductions",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/reading-a-payslip-to-check-tax-pension-and-overtime-deductions.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Reading a payslip to check tax pension and overtime deductions' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "making-beeswax-wraps-for-covering-bowls-instead-of-plastic-film",
       "title": "Making beeswax wraps for covering bowls instead of plastic film",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/making-beeswax-wraps-for-covering-bowls-instead-of-plastic-film.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Making beeswax wraps for covering bowls instead of plastic film' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "propagating-rosemary-cuttings-in-gritty-compost-on-a-windowsill",
       "title": "Propagating rosemary cuttings in gritty compost on a windowsill",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/propagating-rosemary-cuttings-in-gritty-compost-on-a-windowsill.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Propagating rosemary cuttings in gritty compost on a windowsill' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "roasting-coffee-beans-in-a-heavy-pan-until-first-crack",
       "title": "Roasting coffee beans in a heavy pan until first crack",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/roasting-coffee-beans-in-a-heavy-pan-until-first-crack.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Roasting coffee beans in a heavy pan until first crack' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "spotting-phishing-messages-that-imitate-bank-alerts",
       "title": "Spotting phishing messages that imitate bank alerts",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/spotting-phishing-messages-that-imitate-bank-alerts.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Spotting phishing messages that imitate bank alerts' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "crocheting-a-granny-square-blanket-from-leftover-yarn-balls",
       "title": "Crocheting a granny square blanket from leftover yarn balls",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/crocheting-a-granny-square-blanket-from-leftover-yarn-balls.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Crocheting a granny square blanket from leftover yarn balls' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "building-a-compost-bay-from-pallets-for-grass-and-leaf-layers",
       "title": "Building a compost bay from pallets for grass and leaf layers",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/building-a-compost-bay-from-pallets-for-grass-and-leaf-layers.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Building a compost bay from pallets for grass and leaf layers' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "building-a-rain-garden-swale-to-slow-runoff-from-a-driveway",
       "title": "Building a rain garden swale to slow runoff from a driveway",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/building-a-rain-garden-swale-to-slow-runoff-from-a-driveway.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Building a rain garden swale to slow runoff from a driveway' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta",
       "title": "Curing egg yolks in salt and sugar for grating over pasta",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Curing egg yolks in salt and sugar for grating over pasta' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "insulating-hot-water-pipes-under-floorboards-with-foam-sleeves",
       "title": "Insulating hot water pipes under floorboards with foam sleeves",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/insulating-hot-water-pipes-under-floorboards-with-foam-sleeves.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Insulating hot water pipes under floorboards with foam sleeves' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "cleaning-aquarium-filter-media-without-killing-beneficial-bacteria",
       "title": "Cleaning aquarium filter media without killing beneficial bacteria",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/cleaning-aquarium-filter-media-without-killing-beneficial-bacteria.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Cleaning aquarium filter media without killing beneficial bacteria' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "creating-strong-passphrases-and-storing-them-in-a-password-manager",
       "title": "Creating strong passphrases and storing them in a password manager",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/creating-strong-passphrases-and-storing-them-in-a-password-manager.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Creating strong passphrases and storing them in a password manager' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "knitting-socks-on-double-pointed-needles-and-turning-the-heel",
       "title": "Knitting socks on double pointed needles and turning the heel",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/knitting-socks-on-double-pointed-needles-and-turning-the-heel.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Knitting socks on double pointed needles and turning the heel' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "identifying-garden-birds-by-song-at-dawn-with-a-field-notebook",
       "title": "Identifying garden birds by song at dawn with a field notebook",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/identifying-garden-birds-by-song-at-dawn-with-a-field-notebook.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Identifying garden birds by song at dawn with a field notebook' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "making-tofu-from-soy-milk-with-nigari-as-the-curdling-agent",
       "title": "Making tofu from soy milk with nigari as the curdling agent",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/making-tofu-from-soy-milk-with-nigari-as-the-curdling-agent.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Making tofu from soy milk with nigari as the curdling agent' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "making-paneer-by-curdling-hot-milk-with-lemon-juice",
       "title": "Making paneer by curdling hot milk with lemon juice",
       "discipline": "Dragonfly General Knowledge",
       "url": "https://d-fly.pages.dev/papers/making-paneer-by-curdling-hot-milk-with-lemon-juice.html",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "title mismatch: discipline='Making paneer by curdling hot milk with lemon juice' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
-      ]
+      "erros": []
     },
     {
       "slug": "citation-functions-beyond-support-contrast-method-borrowing-positioning",
@@ -581,21 +389,14 @@
       "url": "https://d-fly.pages.dev/papers/citation-functions-beyond-support-contrast-method-borrowing-positioning.html",
       "status": "FAIL",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "FAIL",
-        "pdf": "FAIL",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
-        "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']",
-        "title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']"
       ]
     }
   ]
