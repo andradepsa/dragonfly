@@ -1,5 +1,16 @@
 # Estenotipia Dragonfly (programa de escrita em acordes)
 
+## PAUSADO (2026-12-24 13:44 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Por ordem de Paulo, a estenotipia saiu do uso: nao usar em texto,
+codigo nem paper. O projeto fica guardado nesta pasta, sem apagar
+arquivo nenhum, para olhar de novo no futuro se Paulo mandar.
+O modo de usar saiu da tela de envio
+https://andradepsa.github.io/fly/submit.html , voltando a versao
+anterior a essa parte. Producao sem parar, padrao sem mudanca.
+Motivo registrado: em texto novo e codigo real gastou igual ou mais
+tokens; so economizou em frase repetida. Feito por andradepsageral2@gmail.com.
+
 Versao detalhada: 2026-12-24 13:35 America/Sao_Paulo.
 Feito por andradepsageral2@gmail.com, por ordem de Paulo em 2026-12-24.
 Casa oficial do programa:
@@ -23,7 +34,9 @@ porque acorde curto tem muito menos letras que a frase inteira.
 Nao muda padrao nenhum: padrao do paper, formato do texto e interface
 continuam os mesmos. So muda o jeito de escrever antes de expandir.
 
-## 2. Regra (vale para todas as IAs da equipe)
+## 2. Regra antiga (PAUSADA, nao vale mais)
+
+Regra abaixo e historico do projeto guardado. Nao usar.
 
 **So para escrita de codigos e escrita dos papers: nessas duas, a IA usa este programa antes de escrever.**
 
