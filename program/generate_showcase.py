@@ -462,18 +462,22 @@ var t=setInterval(function(){{i.value=s.slice(0,++n);if(n>=s.length){{clearInter
 </script></body></html>"""
 (R / "resolver.html").write_text(minify_html(resolver_page), encoding="utf-8")
 
-# Statistics page: light, only papers today and total papers (Paulo, 2026-12-24).
+# Statistics page: papers today, total papers and total by discipline
+# (Paulo, 2026-12-24). Numbers come from the central articles index, which
+# carries by_discipline for all 14 disciplines on every site.
 stats_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name}: Paper Statistics</title>
 <meta name="description" content="Papers published today and total papers published on {name}.">
 <link rel="canonical" href="{base}stats.html">
 <meta name="theme-color" content="#0b0e17">
 {head_extra_for(base + "stats.html", name + ": Paper Statistics", "Papers published today and total papers published on " + name + ".")}
-<style>{CSS}.cards{{display:flex;flex-wrap:wrap;gap:12px}}.card{{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px;min-width:180px}}.card b{{font-size:1.8em;color:var(--gold);display:block}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}</style></head>
+<style>{CSS}.cards{{display:flex;flex-wrap:wrap;gap:12px}}.card{{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px;min-width:180px}}.card b{{font-size:1.8em;color:var(--gold);display:block}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}table{{border-collapse:collapse;width:100%;margin:8px 0 16px}}th,td{{border:1px solid var(--border);padding:6px 8px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{color:var(--gold);font-weight:700}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name}: Paper Statistics</h1><p>Papers published today and total papers on the site, updated automatically.</p></header>
 {nav}<main id="main">
 <p><button id="refresh" type="button">Refresh</button> <span id="updated" aria-live="polite"></span></p>
 <div class="cards"><div class="card"><b id="today">...</b>Papers today (UTC)</div><div class="card"><b id="total">...</b>Total papers</div></div>
+<h2>Total by discipline</h2>
+<table><thead><tr><th>Discipline</th><th>Total papers</th></tr></thead><tbody id="disc"></tbody><tfoot><tr><td>Total</td><td id="disc-total">...</td></tr></tfoot></table>
 <p><a href="./">← Home</a></p>
 </main>
 {footer}
@@ -483,11 +487,15 @@ function show(m){{
   var today=new Date().toISOString().slice(0,10);
   document.getElementById("today").textContent=fmt((m.by_day||{{}})[today]||0);
   document.getElementById("total").textContent=fmt(m.total||0);
-  var order=["Mathematics","Portuguese","English","Chemistry","Physics","History","Geography","Biology","Philosophy","Sociology","Literature","General Knowledge","Computer Science","Game"];document.getElementById("disc").innerHTML=order.filter(function(d){{return d in (m.by_discipline||{{}})}}).map(function(d){{return "<tr><td>"+d+"</td><td>"+fmt((m.by_discipline||{{}})[d]||0)+"</td></tr>"}}).join("");document.getElementById("updated").textContent="Updated "+new Date().toLocaleTimeString("en-GB")+" · "+today+" UTC";
+  var order=["Mathematics","Portuguese","English","Chemistry","Physics","History","Geography","Biology","Philosophy","Sociology","Literature","General Knowledge","Computer Science","Game"];
+  var by=m.by_discipline||{{}}, sum=0;
+  document.getElementById("disc").innerHTML=order.map(function(d){{sum+=Number(by[d]||0);return "<tr><td>"+d+"</td><td>"+fmt(by[d]||0)+"</td></tr>"}}).join("");
+  document.getElementById("disc-total").textContent=fmt(m.total||sum);
+  document.getElementById("updated").textContent="Updated "+new Date().toLocaleTimeString("en-GB")+" · "+today+" UTC";
 }}
 function load(){{
-  fetch("articles-index.json?t="+Date.now(),{{cache:"no-store"}}).then(function(r){{if(!r.ok)throw 0;return r.json()}}).then(show)
-  .catch(function(){{fetch("https://d-fly.pages.dev/articles-index.json?t="+Date.now(),{{cache:"no-store"}}).then(function(r){{return r.json()}}).then(show)
+  fetch("https://d-fly.pages.dev/articles-index.json?t="+Date.now(),{{cache:"no-store"}}).then(function(r){{if(!r.ok)throw 0;return r.json()}}).then(show)
+  .catch(function(){{fetch("articles-index.json?t="+Date.now(),{{cache:"no-store"}}).then(function(r){{if(!r.ok)throw 0;return r.json()}}).then(show)
   .catch(function(){{document.getElementById("updated").textContent="Could not load the numbers now."}})}});
 }}
 document.getElementById("refresh").onclick=load;
@@ -875,7 +883,7 @@ for _n in range(1, _listing_pages + 1):
 <meta name="twitter:image:alt" content="Dragonfly — scientific articles">
 {_rel}
 <script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False, separators=(",",":"))}</script>
-<style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}</style></head>
+<style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}table{{border-collapse:collapse;width:100%;margin:8px 0 16px}}th,td{{border:1px solid var(--border);padding:6px 8px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{color:var(--gold);font-weight:700}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1 id="list-title">🪰 {_listing_title}</h1><p id="list-summary">{_listing_total} article(s) published, newest first. Page {_n} of {_listing_pages} ({LIST_PAGE_SIZE} per page).</p></header>
 {_nav}<main id="main">
 {_search if (_n == 1 or _is_central) else ""}
