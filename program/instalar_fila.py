@@ -11,14 +11,59 @@ Uso, de dentro do repo dragonfly:
 - Envio pelo relay: chave escondida so no servidor do relay,
   nunca neste aplicativo. 1 chamada em lote por janela de ate 50.
 """
-import argparse, shutil, stat, subprocess, sys
+import argparse, os, platform, shutil, stat, subprocess, sys
 from pathlib import Path
+
+def ligar_servico(dest, cmd):
+    """Fila roda sozinha sem IA/creditos, computador ligado.
+    Linux: servico do usuario com reinicio automatico.
+    Windows: tarefa a cada 5 minutos. Falha: arquivo pronto e aviso."""
+    sistema = platform.system()
+    if sistema == "Windows":
+        bat = dest / "dragonfly-fila-5min.bat"
+        bat.write_text('@echo off\r\npython "%s\\fila_instalada.py" '
+                       '--home "%s\\dados" send-window --write\r\n'
+                       % (dest, dest))
+        r = subprocess.run(["schtasks", "/Create", "/TN", "DragonflyFila",
+                            "/TR", str(bat), "/SC", "MINUTE", "/MO", "5",
+                            "/F"], capture_output=True, text=True)
+        return ("tarefa Windows a cada 5 min: " +
+                ("SIM" if r.returncode == 0 else "NAO, rode " + str(bat)))
+    wrapper = dest / "dragonfly-fila-servico.sh"
+    wrapper.write_text('#!/bin/sh\nwhile true; do\n  "%s" daemon\n'
+                       '  sleep 5\ndone\n' % cmd)
+    wrapper.chmod(wrapper.stat().st_mode | stat.S_IEXEC)
+    unit_dir = Path.home() / ".config" / "systemd" / "user"
+    unit_dir.mkdir(parents=True, exist_ok=True)
+    unit = unit_dir / "dragonfly-fila.service"
+    unit.write_text("[Unit]\nDescription=Dragonfly fila instalada "
+                    "(50 a cada 5 min, sem IA)\nAfter=network-online.target\n"
+                    "\n[Service]\nExecStart=%s\nRestart=always\n"
+                    "RestartSec=5\n\n[Install]\nWantedBy=default.target\n"
+                    % wrapper)
+    if shutil.which("systemctl"):
+        subprocess.run(["systemctl", "--user", "daemon-reload"],
+                       capture_output=True, text=True)
+        r = subprocess.run(["systemctl", "--user", "enable", "--now",
+                            "dragonfly-fila.service"],
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            return "servico Linux ligado, reinicia sozinho: SIM"
+    # Sem systemd do usuario: segundo plano com reinicio pelo wrapper.
+    log = open(dest / "daemon.log", "ab")
+    proc = subprocess.Popen(["/bin/sh", str(wrapper)], stdout=log,
+                            stderr=log, start_new_session=True)
+    (dest / "daemon.pid").write_text(str(proc.pid) + "\n")
+    return "segundo plano ligado, reinicia sozinho: SIM (pid %d)" % proc.pid
+
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--destino", default=str(Path.home() / ".dragonfly-fila-app"))
     ap.add_argument("--sem-aprovar", action="store_true",
                     help="aceito por compatibilidade; nunca aprova nada")
+    ap.add_argument("--sem-servico", action="store_true",
+                    help="nao ligar servico em segundo plano (teste)")
     a = ap.parse_args()
     dest = Path(a.destino)
     dest.mkdir(parents=True, exist_ok=True)
@@ -38,6 +83,12 @@ def main():
     print("Enfileirar: dragonfly-fila enqueue-file pacote.json")
     print("Enviar janela de 50 em 1 chamada ao relay: "
           "dragonfly-fila send-window --write")
+    if a.sem_servico:
+        print("Servico em segundo plano: nao ligado (teste)")
+    else:
+        print(ligar_servico(dest, cmd))
+        print("Creditos da IA acabarem nao para a fila: programa roda "
+              "sozinho a cada 5 minutos, computador ligado.")
     return 0 if r.returncode == 0 else 1
 
 if __name__ == "__main__":
