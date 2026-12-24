@@ -7,61 +7,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Aplicar trecho do worker e testar com 1 paper real
+      - name: Testar pagina com 1 paper real
         run: |
-          python3 - <<'PY'
-          import pathlib, re
-          p = pathlib.Path('_worker.js'); s = p.read_text(encoding='utf-8')
-          if 'serveArticle' not in s:
-              trecho = '''
-          const dgEsc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;","'":"&#39;"}[c]));
-          async function serveArticle(request, env, slug) {
-            const [tplRes, dataRes] = await Promise.all([
-              env.ASSETS.fetch(new URL("/paper.html", request.url)),
-              env.ASSETS.fetch(new URL(`/data/${slug}.json`, request.url)),
-            ]);
-            if (!dataRes.ok) return new Response("Paper nao encontrado", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
-            const d = await dataRes.json();
-            const tpl = await tplRes.text();
-            const kw = Array.isArray(d.keywords) ? d.keywords.join(", ") : String(d.keywords || "");
-            const head = `<title>${dgEsc(d.title)} | Dragonfly</title><meta name="description" content="${dgEsc(String(d.abstract || "").slice(0, 300))}"><meta name="keywords" content="${dgEsc(kw)}"><link rel="canonical" href="https://d-fly.pages.dev/articles/${dgEsc(d.slug || slug)}/">`;
-            const secs = (d.sections || []).map(sec => `<section><h2>${dgEsc(sec.heading || "")}</h2>${(sec.paragraphs || []).map(t => `<p>${dgEsc(t)}</p>`).join("")}</section>`).join("");
-            const refs = (d.references || []).map(r => `<li>${dgEsc(typeof r === "string" ? r : (r.text || r.title || JSON.stringify(r)))}</li>`).join("");
-            const body = `<article><h1>${dgEsc(d.title)}</h1><p>${dgEsc(d.author || "")}</p><p>Published: ${dgEsc(d.published || "")}</p><p><a href="/r/${dgEsc(d.identifier || "")}">${dgEsc(d.identifier || "")}</a></p><p><a href="${dgEsc(d.pdf_url || "")}">Download PDF</a> <a href="${dgEsc(d.latex_url || "")}">Download LaTeX</a></p><h2>Abstract</h2><p>${dgEsc(d.abstract || "")}</p><p>Keywords: ${dgEsc(kw)}</p>${secs}<h2>References</h2><ol>${refs}</ol></article>`;
-            const html = tpl.replace("%%DG_HEAD%%", head).replace("%%DG_BODY%%", body);
-            return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300, s-maxage=86400" } });
-          }
-          '''
-              s = s.replace('export default', trecho + '\nexport default', 1)
-              s, n = re.subn(r'(async fetch\(request, env\) \{)', r'\1\n    const __u = new URL(request.url); const __m = __u.pathname.match(/^\\/articles\\/([a-z0-9][a-z0-9-]{1,119})\\/?$/); if (__m && __m[1] !== "page") return serveArticle(request, env, __m[1]);', s, count=1)
-              assert n == 1, 'handler fetch nao encontrado'
-              p.write_text(s, encoding='utf-8')
-              print('trecho aplicado')
-          else:
-              print('trecho ja existia')
-          PY
+          grep -n "articles" _worker.js | head -20
+          ls data/copper-roof-turning-green-patina-weathering.json paper.html
           cat > teste.mjs <<'JS'
           import fs from 'node:fs';
           import worker from './_worker.js';
-          const env = { ASSETS: { fetch: async (u) => { const path = new URL(u).pathname; const file = '.' + path; if (!fs.existsSync(file)) return new Response('nf', {status:404}); return new Response(fs.readFileSync(file)); } } };
+          const env = { ASSETS: { fetch: async (u) => { const path = new URL(u).pathname; const file = '.' + path; console.log('ASSETS', path, fs.existsSync(file)); if (!fs.existsSync(file)) return new Response('nf', {status:404}); const tipo = path.endsWith('.json') ? 'application/json' : 'text/html'; return new Response(fs.readFileSync(file), {headers:{'content-type':tipo}}); } } };
           const slug = 'copper-roof-turning-green-patina-weathering';
           const t0 = performance.now();
-          let html = '';
-          for (let i = 0; i < 50; i++) { const r = await worker.fetch(new Request(`https://d-fly.pages.dev/articles/${slug}/`), env); html = await r.text(); if (r.status !== 200) throw new Error('status ' + r.status); }
-          const ms = (performance.now() - t0) / 50;
-          for (const trecho of ['Why a Copper Roof Turns Green','Abstract','Keywords','Download PDF','Download LaTeX','Dragonfly-','Paulo Sérgio de Andrade','Published']) if (!html.includes(trecho)) throw new Error('faltou ' + trecho);
-          if (html.includes('%%DG_')) throw new Error('placeholder sobrou');
-          const r404 = await worker.fetch(new Request('https://d-fly.pages.dev/articles/nao-existe-xyz/'), env);
-          if (r404.status !== 404) throw new Error('404 esperado, veio ' + r404.status);
-          console.log(`TESTE OK tempo medio ${ms.toFixed(2)}ms html ${html.length} bytes`);
+          const r = await worker.fetch(new Request(`https://d-fly.pages.dev/articles/${slug}/`), env);
+          const html = await r.text();
+          console.log('status', r.status, 'ms', (performance.now()-t0).toFixed(2), 'bytes', html.length);
+          console.log(html.slice(0, 1200));
+          for (const trecho of ['copper roof','Abstract','Keywords','Download PDF','LaTeX','Dragonfly-','Paulo']) console.log(trecho, html.includes(trecho));
           JS
           node teste.mjs
-      - name: Commitar correcao na origem
-        run: |
-          rm -f teste.mjs
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _worker.js
-          git rm -q .github/workflows/aplicar-worker-artigo.yml
-          git commit -m "Worker forma pagina do paper buscando data/<slug>.json (2026-12-23)"
-          git push
