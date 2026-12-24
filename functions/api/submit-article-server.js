@@ -1,5 +1,5 @@
 // Dragonfly relay sem aprovacao/login em cada maquina (2026-12-24 18:18 -03).
-// Chave so no servidor. 1 chamada em lote por janela de ate 50.
+// Chave so no servidor. 1 chamada em lote por janela de ate 40.
 // GitHub: 1 consulta em lote + 1 mutacao em lote. Formato real aceito.
 const DISC={Mathematics:'mathematics',Portuguese:'portuguese',English:'english',Chemistry:'chemistry',Physics:'physics',History:'history',Geography:'geography',Biology:'biology',Philosophy:'philosophy',Sociology:'sociology',Literature:'literature','General Knowledge':'general-knowledge','Computer Science':'computer-science',Game:'game'};
 const TYPES=['research','review','theoretical','empirical','case-study','opinion','tutorial','educational','science-communication','game-design'];
@@ -123,18 +123,27 @@ async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
 }
 export async function serveSubmitArticle(request,env,fetchFn=fetch){
  const url=new URL(request.url);
- if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-24 19:14 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:50,window_seconds:300,disciplines:Object.keys(DISC)});
+ if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-24 21:00 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:40,window_seconds:300,disciplines:Object.keys(DISC)});
  if(request.method!=='POST')return jr({ok:false,error:'metodo nao permitido'},405);
  const origin=request.headers.get('origin');
  const allowed=new Set([url.origin,'https://andradepsa.github.io','https://d-fly.pages.dev']);
  if(origin&&!allowed.has(origin))return jr({ok:false,error:'origem nao permitida'},403);
- const raw=await request.text();
- if(raw.length>2097152)return jr({ok:false,error:'lote grande demais (max. 2 MB)'},413);
+ let raw;
+ if((request.headers.get('content-encoding')||'').includes('gzip')){
+  const buf=await request.arrayBuffer();
+  if(buf.byteLength>2097152)return jr({ok:false,error:'lote grande demais (max. 2 MB)'},413);
+  try{raw=await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();}
+  catch(_){return jr({ok:false,error:'gzip invalido'},400);}
+  if(raw.length>16777216)return jr({ok:false,error:'lote descompactado grande demais'},413);
+ }else{
+  raw=await request.text();
+  if(raw.length>2097152)return jr({ok:false,error:'lote grande demais (max. 2 MB)'},413);
+ }
  let body;try{body=JSON.parse(raw);}catch(_){return jr({ok:false,errors:[{field:'body',message:'JSON invalido'}]},400);}
  const submitter=String(body.submitter||'').trim();const articles=body.articles;const dry=!!body.dry_run;
  const headErr=[];
  if(submitter.length<3||submitter.length>120)headErr.push({field:'submitter',message:'identifique a IA/remetente'});
- if(!Array.isArray(articles)||!articles.length||articles.length>50)headErr.push({field:'articles',message:'1 a 50 papers, 1 chamada por janela'});
+ if(!Array.isArray(articles)||!articles.length||articles.length>40)headErr.push({field:'articles',message:'1 a 40 papers, 1 chamada por janela'});
  if(headErr.length)return jr({ok:false,relay_calls:1,github_calls:0,errors:headErr},400);
  const seen=new Set();
  const checked=articles.map((a,i)=>{const v=validate(a);
@@ -164,9 +173,9 @@ export async function serveSubmitArticle(request,env,fetchFn=fetch){
  if(!prev){
   const w=Math.floor(Date.now()/300000);const n=fresh.length;
   const ip=request.headers.get('x-nf-client-connection-ip')||request.headers.get('cf-connecting-ip')||'sem-ip';
-  for(const [k,limit] of [['sub:'+await sha(submitter.toLowerCase()),50],['ip:'+await sha(ip),250]]){
+  for(const [k,limit] of [['sub:'+await sha(submitter.toLowerCase()),40],['ip:'+await sha(ip),250]]){
    const row=await env.DB.prepare('INSERT INTO dg_submit_rate(k,w,n) VALUES(?,?,?) ON CONFLICT(k,w) DO UPDATE SET n=n+excluded.n WHERE dg_submit_rate.n+excluded.n<=? RETURNING n').bind(k,w,n,limit).first();
-   if(!row)return jr({ok:false,relay_calls:1,github_calls:1,error:'limite: 50 no total a cada 5 minutos por IA',retry_after_seconds:300-Math.floor(Date.now()/1000)%300},429);
+   if(!row)return jr({ok:false,relay_calls:1,github_calls:1,error:'limite: 40 no total a cada 5 minutos por IA',retry_after_seconds:300-Math.floor(Date.now()/1000)%300},429);
   }
   await env.DB.prepare('INSERT OR IGNORE INTO dg_submit_log(id,state,result,created) VALUES(?,?,?,?)').bind(batchId,'reserved',null,Date.now()).run();
  }
