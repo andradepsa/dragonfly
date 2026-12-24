@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-24 12:21:07 -03",
+  "gerado_em": "2026-12-24 12:40:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://d-fly.pages.dev",
     "lote_conferido": 25,
-    "catalogo_total": 16180,
+    "catalogo_total": 16181,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 0,
     "falharam": 25,
-    "restantes": 5023
+    "restantes": 5024
   },
   "prova": {
-    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 5023",
+    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 5024",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -30,19 +30,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Azuma martingale concentration and bounded increment tail estimates' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -53,19 +50,13 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
-        "title mismatch: discipline='Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/"
       ]
     },
     {
@@ -76,19 +67,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -99,19 +87,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='McDiarmid bounded changes concentration for functions of independent inputs' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -122,19 +107,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Maillard browning in baked bread crusts from reducing sugars and amino compounds' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -145,19 +127,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Exponential tilting bounds and rate functions for sums of bounded variables' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -168,19 +147,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Composting of green waste and ammonia emission losses during thermophilic decomposition phases' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -191,19 +167,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Benjamini Hochberg false discovery control under dependent test statistics' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -214,19 +187,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -237,19 +207,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Studentised bootstrap pivots and coverage order improvements for interval estimation' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -260,19 +227,13 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
-        "title mismatch: discipline='Importance sampling weight degeneracy and proposal tail heaviness diagnostics' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/"
       ]
     },
     {
@@ -283,19 +244,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Cadmium transfer into rice grain under alternate wetting drying paddy management' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -306,19 +264,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Methylmercury production in anoxic wetland pore waters under sulfate rich conditions' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -329,19 +284,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Gibbs sampling mixing times and conductance bottlenecks in Markov chains' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -352,19 +304,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Expectation maximization monotonicity and latent variable lower bounds' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -375,19 +324,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -398,19 +344,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -421,19 +364,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Logistic regression Newton steps and Hessian conditioning under class imbalance' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -444,19 +384,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Chlorination of drinking water and trihalomethane formation from natural organic matter' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -467,19 +404,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -490,19 +424,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -513,19 +444,13 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
-        "pdf": "FAIL",
+        "json": "PASS",
+        "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
-        "title mismatch: discipline='Support vector margins and hinge loss geometry for separable data' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
-        "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "central page HTTP 404  at https://d-fly.pages.dev/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/"
       ]
     },
     {
@@ -536,19 +461,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -559,19 +481,16 @@
       "status": "FAIL",
       "categorias": {
         "pagina": "FAIL",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "title mismatch: discipline='Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     },
     {
@@ -590,12 +509,9 @@
       "erros": [
         "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']",
         "title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'",
-        "canonical does not contain slug: https://d-fly.pages.dev/",
-        "missing section: Abstract",
-        "missing section: References",
+        "canonical does not contain slug: https://d-fly.pages.dev/articles/",
         "empty href/src attribute",
-        "no PDF download link on central page",
-        "broken link/asset HTTP 404: https://andradepsa.github.io"
+        "no PDF download link on central page"
       ]
     }
   ]
