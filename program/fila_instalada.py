@@ -29,7 +29,7 @@ LIMIT_PER_WINDOW = 50
 WINDOW_SECONDS = 300
 MAX_WAITING_INSTALLED = 20000
 RELAY_URL = os.environ.get("DRAGONFLY_RELAY_URL",
-    "https://d-fly-teste-envio.netlify.app/api/submit-article")
+    "https://d-fly.pages.dev/api/submit-article")
 
 def norm_discipline(d):
     d = ALIASES.get(d, d)
@@ -125,16 +125,16 @@ def relay_post(home, articles, relay_url=None, opener=None):
         except Exception:
             return e.code, {"ok": False, "error": raw[:500]}
 
-def send_window(home, write=False, relay_url=None, opener=None, now=None):
+def send_window(home, write=False, relay_url=None, opener=None, now=None, window_seconds=WINDOW_SECONDS):
     """Libera uma janela de 50 em 1 chamada ao relay (so com --write).
     Teste seco nao chama o relay e nao marca nada.
     Falha devolve o paper para waiting. Sem login, sem aprovacao."""
     now = time.time() if now is None else now
     con = connect(home)
     last = con.execute("SELECT MAX(at) FROM releases").fetchone()[0]
-    if last is not None and now - last < WINDOW_SECONDS:
+    if last is not None and now - last < window_seconds:
         con.close()
-        return {"released": 0, "wait_seconds": round(WINDOW_SECONDS-(now-last), 1),
+        return {"released": 0, "wait_seconds": round(window_seconds-(now-last), 1),
                 "reason": "janela de 5 minutos", "write": write,
                 "relay_calls": 0}
     chosen = choose(con)
@@ -179,6 +179,29 @@ def send_window(home, write=False, relay_url=None, opener=None, now=None):
             "github_calls": out.get("github_calls"),
             "relay_http": code, "status": status(home)}
 
+def daemon(home, relay_url=None, interval_seconds=WINDOW_SECONDS,
+           max_runs=None, opener=None, sleep=time.sleep, log=print):
+    """Roda sozinho sem IA/creditos: a cada 5 min libera 50 em 1 chamada.
+    Falha numa rodada nao mata o programa; tenta de novo na proxima.
+    Computador ligado e servico ativo sao o limite fisico."""
+    runs = 0
+    while max_runs is None or runs < max_runs:
+        runs += 1
+        try:
+            out = send_window(home, write=True, relay_url=relay_url,
+                              opener=opener,
+                              window_seconds=interval_seconds)
+            log(json.dumps({"daemon_run": runs, **out}, ensure_ascii=False),
+                flush=True)
+        except Exception as ex:
+            log(json.dumps({"daemon_run": runs, "error": str(ex)[:500]},
+                           ensure_ascii=False), flush=True)
+        if max_runs is not None and runs >= max_runs:
+            break
+        sleep(interval_seconds)
+    return {"daemon_runs": runs}
+
+
 def load_items(path):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     if isinstance(data, list): return data
@@ -196,11 +219,18 @@ if __name__ == "__main__":
     e = sub.add_parser("enqueue-file"); e.add_argument("file")
     s = sub.add_parser("send-window"); s.add_argument("--write", action="store_true")
     s.add_argument("--relay-url", default=None)
+    d = sub.add_parser("daemon"); d.add_argument("--relay-url", default=None)
+    d.add_argument("--interval-seconds", type=float, default=WINDOW_SECONDS)
+    d.add_argument("--max-runs", type=int, default=None)
     a = ap.parse_args()
     try:
         if a.cmd == "status": print(json.dumps(status(a.home)))
         elif a.cmd == "enqueue-file": print(json.dumps(enqueue(a.home, load_items(a.file))))
         elif a.cmd == "send-window":
             print(json.dumps(send_window(a.home, write=a.write, relay_url=a.relay_url)))
+        elif a.cmd == "daemon":
+            print(json.dumps(daemon(a.home, relay_url=a.relay_url,
+                                    interval_seconds=a.interval_seconds,
+                                    max_runs=a.max_runs)))
     except Exception as ex:
         print(json.dumps({"error": str(ex)})); sys.exit(1)
