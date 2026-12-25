@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 14:23:07 -03",
+  "gerado_em": "2026-12-25 14:26:24 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19241
+    "restantes": 19216
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19241",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19216",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "compass-strip-wayfinding-exploration-design",
-      "title": "North at a Glance: Compass Strips, Cardinal Wayfinding and the Budget of Exploration",
+      "slug": "cover-systems-sticky-cover-flanking-destructible-cover-design",
+      "title": "Sticky Cover, Blind Fire and Flanking: Designing Readable Cover Systems in Third-Person Shooters",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/compass-strip-wayfinding-exploration-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cover-systems-sticky-cover-flanking-destructible-cover-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "hitbox-hurtbox-collision-fairness-design",
-      "title": "Invisible Promises: Hitboxes, Hurtboxes, Disjoint Attacks and Collision Fairness",
+      "slug": "fishing-minigames-timing-tension-rarity-collection-design",
+      "title": "Timing, Tension, and the Rare Catch: Fishing Minigames Between Relaxation and Grind",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/hitbox-hurtbox-collision-fairness-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fishing-minigames-timing-tension-rarity-collection-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "revive-downed-teammates-rescue-design",
-      "title": "Down but Not Out: Revive Mechanics, Rescue Risk and the Price of Loyalty in Co-op Games",
+      "slug": "boss-rush-modes-resource-carryover-mastery-accessibility",
+      "title": "Boss rush modes: resource carryover, mastery loops, and accessible endurance",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/revive-downed-teammates-rescue-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/boss-rush-modes-resource-carryover-mastery-accessibility/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "health-bars-segmented-pools-damage-preview-readability-design",
-      "title": "The Honest Wound: Health Bars, Segmented Pools, Damage Preview and Readable Risk",
+      "slug": "cooking-systems-food-buffs-recipes-ingredient-economies-stacking",
+      "title": "The price of lunch: cooking systems, food buffs, ingredient economies, and the stacking rules that decide whether preparation is a choice",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/health-bars-segmented-pools-damage-preview-readability-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cooking-systems-food-buffs-recipes-ingredient-economies-stacking/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "in-game-codex-lore-archives-discovery-reading-design",
-      "title": "The Library Inside the Dungeon: Codex Entries, Lore Archives and Reading as Discovery",
+      "slug": "transmogrification-wardrobe-systems-stats-silhouette-identity",
+      "title": "Wearing the wrong armour on purpose: transmogrification, wardrobe systems, and the split between stats and silhouette",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/in-game-codex-lore-archives-discovery-reading-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/transmogrification-wardrobe-systems-stats-silhouette-identity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "multiplayer-lobbies-waiting-readiness-social-design",
-      "title": "The Room Before the Match: Lobbies, Readiness Checks and the Social Design of Waiting",
+      "slug": "inventory-grid-management-tetris-spatial-packing-decisions",
+      "title": "The backpack is a board: inventory grid management, item shapes, and the price of sorting friction",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/multiplayer-lobbies-waiting-readiness-social-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/inventory-grid-management-tetris-spatial-packing-decisions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "quest-logs-objective-tracking-memory-rpg-design",
-      "title": "The Second Memory: Quest Logs, Objective Tracking and Returning to an Unfinished Story",
+      "slug": "lockpicking-minigames-sweet-spot-tension-feedback-skill",
+      "title": "Feeling for the sweet spot: lockpicking minigames, tension feedback, and whose skill is being tested",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/quest-logs-objective-tracking-memory-rpg-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/lockpicking-minigames-sweet-spot-tension-feedback-skill/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "damage-numbers-floating-combat-text-readability-build-feedback-design",
-      "title": "Edited Evidence: Damage Numbers, Floating Combat Text, Readability and Build Feedback",
+      "slug": "reading-the-board-backwards-reverse-planning-cooperative-puzzle-games",
+      "title": "Reading the Board Backwards: Reverse Planning in Cooperative Puzzle Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/damage-numbers-floating-combat-text-readability-build-feedback-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "dialogue-wheels-paraphrased-choices-intent-tone-rpg-design",
-      "title": "Say What I Meant: Dialogue Wheels, Paraphrased Choices, Intent and Tone in RPG Design",
+      "slug": "ghost-racing-asynchronous-rivals-time-trial-design",
+      "title": "Racing a recording: ghost rivals, stored laps, and honest time trials",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/dialogue-wheels-paraphrased-choices-intent-tone-rpg-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ghost-racing-asynchronous-rivals-time-trial-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "crosshair-design-aim-feedback-visibility-accessibility-shooter",
-      "title": "The Honest Reticle: Crosshair Design, Aim Feedback, Visibility and Accessibility in Shooters",
+      "slug": "grappling-hook-traversal-swing-physics-anchor-momentum-readability",
+      "title": "Swinging on a readable line: grappling hooks, anchors, and momentum",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/crosshair-design-aim-feedback-visibility-accessibility-shooter/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-swing-physics-anchor-momentum-readability/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "haptic-feedback-rumble-patterns-controller-information-design",
-      "title": "The Hands Are Listening: Haptic Feedback, Rumble Patterns and Controller Information Design",
+      "slug": "vehicle-drifting-handling-design-slip-angle-counter-steer",
+      "title": "Sideways on purpose: drifting and vehicle handling design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/haptic-feedback-rumble-patterns-controller-information-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/vehicle-drifting-handling-design-slip-angle-counter-steer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "adaptive-music-layered-stems-game-state-design",
-      "title": "Music That Listens: Adaptive Music, Layered Stems and Game-State Scoring",
+      "slug": "pet-companion-ai-care-autonomy-trust-game-design",
+      "title": "A creature that needs you: pet companion artificial intelligence, care, autonomy, and trust",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/adaptive-music-layered-stems-game-state-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/pet-companion-ai-care-autonomy-trust-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "gyro-aiming-motion-controls-shooter-accessibility-design",
-      "title": "Tilting to Aim: Gyro Aiming, Motion Controls and Shooter Accessibility",
+      "slug": "destructible-terrain-digging-tunnels-collapse-readability",
+      "title": "Digging through the level: destructible terrain, tunnels and collapse that stay readable",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/gyro-aiming-motion-controls-shooter-accessibility-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/destructible-terrain-digging-tunnels-collapse-readability/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "ragdoll-physics-death-animation-comedy-readability-design",
-      "title": "Bodies That Bounce: Ragdoll Physics, Death Animation, Comedy and Readability",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/ragdoll-physics-death-animation-comedy-readability-design/",
+      "slug": "grading-apologies-from-desculpa-to-sinto-muito",
+      "title": "Grading Apologies from Desculpa to Sinto Muito",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/grading-apologies-from-desculpa-to-sinto-muito/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "rollback-netcode-fighting-games-prediction-resimulation-design",
-      "title": "Rewinding the Fight: Rollback Netcode, Prediction and Resimulation in Fighting Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/rollback-netcode-fighting-games-prediction-resimulation-design/",
+      "slug": "andar-plus-gerund-and-dispersed-activity",
+      "title": "Andar plus Gerund and Dispersed Activity",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/andar-plus-gerund-and-dispersed-activity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "wall-jump-movement-mastery-vertical-level-design",
-      "title": "Kicking Off the Wall: Wall Jump, Movement Mastery and Vertical Level Design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/wall-jump-movement-mastery-vertical-level-design/",
+      "slug": "arabic-loanwords-and-the-al-prefix-fossil",
+      "title": "Arabic Loanwords and the Al- Prefix Fossil",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/arabic-loanwords-and-the-al-prefix-fossil/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "weather-systems-dynamic-atmosphere-gameplay-readability-design",
-      "title": "Rain That Teaches: Weather Systems, Dynamic Atmosphere, Gameplay and Readability in Game Design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/weather-systems-dynamic-atmosphere-gameplay-readability-design/",
+      "slug": "mesoclisis-as-a-surviving-formal-register-marker",
+      "title": "Mesoclisis as a Surviving Formal Register Marker",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/mesoclisis-as-a-surviving-formal-register-marker/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "metroidvania-ability-gating-backtracking-map-knowledge-design",
-      "title": "Locked Doors as Promises: Ability Gating, Backtracking and Map Knowledge in Metroidvanias",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/metroidvania-ability-gating-backtracking-map-knowledge-design/",
+      "slug": "narrow-focus-and-pitch-accents-on-constituents",
+      "title": "Narrow Focus and Pitch Accents on Constituents",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/narrow-focus-and-pitch-accents-on-constituents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "skill-trees-build-identity-respec-choice-paralysis-design",
-      "title": "Portraits in Points: Skill Trees, Build Identity, Respec and Choice Paralysis",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/skill-trees-build-identity-respec-choice-paralysis-design/",
+      "slug": "portunhol-at-the-brazilian-uruguayan-border",
+      "title": "Portunhol at the Brazilian-Uruguayan Border",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portunhol-at-the-brazilian-uruguayan-border/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "permadeath-legacy-run-length-accessibility-game-design",
-      "title": "What Death Deletes: Permadeath, Legacy, Run Length and Accessibility in Game Design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/permadeath-legacy-run-length-accessibility-game-design/",
+      "slug": "proclisis-and-enclisis-as-atlantic-syntax-dividers",
+      "title": "Proclisis and Enclisis as Atlantic Syntax Dividers",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/proclisis-and-enclisis-as-atlantic-syntax-dividers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "control-remapping-rebinding-accessibility-input-design",
-      "title": "Moving the Verbs: Control Remapping, Rebinding, and Accessible Input Design in Video Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/control-remapping-rebinding-accessibility-input-design/",
+      "slug": "voltar-a-plus-infinitive-and-presupposed-repetition",
+      "title": "Voltar A plus Infinitive and Presupposed Repetition",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-a-plus-infinitive-and-presupposed-repetition/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "spectator-camera-design-legibility-fairness-delay-accessibility",
-      "title": "Watching Without Leaking: Spectator Camera Design, Legibility, Fairness, Delay and Access",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/spectator-camera-design-legibility-fairness-delay-accessibility/",
+      "slug": "mobile-flashcards-notifications-and-microlearning-on-commutes",
+      "title": "Mobile Flashcards, Notifications and Microlearning on Commutes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mobile-flashcards-notifications-and-microlearning-on-commutes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "gliding-paraglider-traversal-altitude-wind-landing-design",
-      "title": "Altitude as Currency: Gliding, Paraglider Traversal, Wind and Landing in Open-World Game Design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/gliding-paraglider-traversal-altitude-wind-landing-design/",
+      "slug": "book-reviews-plot-summary-and-evaluative-adjectives",
+      "title": "Book Reviews, Plot Summary and Evaluative Adjectives",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/book-reviews-plot-summary-and-evaluative-adjectives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "killcam-replay-systems-death-review-learning-fairness-design",
-      "title": "Watching the Death Again: Killcams, Replays, Learning, and Fairness in Competitive Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/killcam-replay-systems-death-review-learning-fairness-design/",
+      "slug": "colour-terms-metaphor-and-evaluation-in-fashion-journalism",
+      "title": "Colour Terms, Metaphor and Evaluation in Fashion Journalism",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/colour-terms-metaphor-and-evaluation-in-fashion-journalism/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "emote-wheels-nonverbal-communication-multiplayer-expression-design",
-      "title": "Emote Wheels and Nonverbal Communication in Multiplayer Games: Expression, Coordination, Toxicity, and Access",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/emote-wheels-nonverbal-communication-multiplayer-expression-design/",
+      "slug": "cover-letters-achievement-verbs-and-the-selling-of-experience",
+      "title": "Cover Letters, Achievement Verbs and the Selling of Experience",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cover-letters-achievement-verbs-and-the-selling-of-experience/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
