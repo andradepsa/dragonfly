@@ -568,7 +568,7 @@ async function servePaperMontar(request,env){
      image:"https://d-fly.pages.dev/og-image.png",thumbnailUrl:"https://d-fly.pages.dev/og-image.png",
      datePublished:a.published_iso||a.published_at,dateModified:a.published_iso||a.published_at,
      identifier:{"@type":"PropertyValue",propertyID:"Dragonfly code",value:code,
-       url:"https://d-fly.pages.dev/r/"+code},
+       url:(a.pdf_url||"").replace(/article\.pdf$/,"")},
      encoding:[{"@type":"MediaObject",encodingFormat:"application/pdf",contentUrl:a.pdf_url},
                {"@type":"MediaObject",encodingFormat:"application/x-tex",contentUrl:a.tex_url}]},
     {"@type":"BreadcrumbList",itemListElement:[
@@ -622,8 +622,9 @@ ${(a.keywords||[]).map(k=>`<meta property="article:tag" content="${esc(k)}">`).j
 <meta name="citation_pdf_url" content="${esc(a.pdf_url)}">
 ${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`).join("")}
 <script type="application/ld+json">${ld}</script>`;
-  const dl=f=>`https://d-fly.pages.dev/download?slug=${encodeURIComponent(slug)}&discipline=${encodeURIComponent(a.discipline)}&file=${f}&to=${encodeURIComponent(f==="pdf"?a.pdf_url:a.tex_url)}`;
-  const citeText=`${a.title}. ${journal}. Published ${a.published_long||""}. ${code} https://d-fly.pages.dev/r/${code}`;
+  const paperUrl=(a.pdf_url||"").replace(/article\.pdf$/,"");
+  const dl=f=>f==="pdf"?a.pdf_url:a.tex_url;
+  const citeText=`${a.title}. ${journal}. Published ${a.published_long||""}. ${code} ${paperUrl}`;
   const jsAttr=v=>esc(JSON.stringify(v));
   const toc=(a.sections||[]).map((s,i)=>`<li><a href="#sec-${i+1}">${esc(s.title)}</a></li>`).join("")
     +'<li><a href="#declarations">Declarations</a></li><li><a href="#references">References</a></li>';
@@ -654,8 +655,8 @@ ${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`)
 <span>Published <time datetime="${esc(a.published_iso||a.published_at)}">${esc(a.published_long||"")}</time></span>
 <span>${words.toLocaleString("en-US")} words · about ${minutes} min read</span></p>
 <div class="actions">
-<a class="btn primary" href="${esc(dl("pdf"))}" aria-label="Download PDF (10 to 15 pages)">⬇ Download PDF</a>
-<a class="btn" href="${esc(dl("tex"))}" aria-label="Download LaTeX source">⬇ LaTeX source</a>
+<a class="btn primary" href="${esc(dl("pdf"))}" download aria-label="Download PDF (10 to 15 pages)">⬇ Download PDF</a>
+<a class="btn" href="${esc(dl("tex"))}" download aria-label="Download LaTeX source">⬇ LaTeX source</a>
 <button class="btn" type="button" onclick="dgCopyCitation(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(citeText)})">Copy citation</button>
 <button class="btn" type="button" onclick="dgShare(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(a.title)})">Share</button>
 </div></div>
@@ -672,7 +673,7 @@ ${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`)
 <nav class="panel" aria-label="Contents"><h2>Contents</h2><ol>${toc}</ol></nav>
 <section class="panel" aria-label="Article information"><h2>Article information</h2><dl>
 <div><dt>Journal</dt><dd>${esc(journal)}</dd></div>
-<div><dt>Identifier</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/${esc(code)}">${esc(code)}</a></dd></div>
+<div><dt>Identifier</dt><dd class="mono"><a href="${esc(paperUrl)}">${esc(code)}</a></dd></div>
 <div><dt>Published</dt><dd><time datetime="${esc(a.published_iso||a.published_at)}">${esc(a.published_long||"")}</time></dd></div>
 <div><dt>Author ORCID</dt><dd><a href="https://orcid.org/0009-0007-6299-2008">https://orcid.org/0009-0007-6299-2008</a></dd></div>
 <div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — open access</dd></div>
