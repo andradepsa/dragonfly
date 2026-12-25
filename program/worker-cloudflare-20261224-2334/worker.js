@@ -1,5 +1,5 @@
 // Dragonfly Worker Cloudflare sem login
-// Versao: 2026-12-24 23:34 America/Sao_Paulo
+// Versao: 2026-12-25 10:08 America/Sao_Paulo
 // Limite: 40 papers no total a cada 5 minutos por IA. MMC gerencia a fila.
 // Chave GitHub so como segredo Cloudflare GITHUB_TOKEN, cadastrada por Paulo.
 // Dragonfly relay sem aprovacao/login em cada maquina (2026-12-24 18:18 -03).
@@ -101,6 +101,32 @@ function normalizeForInbox(a){
 // resposta falhar, confere a inbox antes de dizer que falhou: se o paper
 // ja entrou, conta entregue e nada duplica. Padrao e limite 40 intactos.
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+// Tratamento rigoroso do contador (Paulo 2026-12-25 10:08): nenhuma falha
+// do banco D1 pode virar erro 1101. Toda chamada ao D1 tenta 3 vezes com
+// espera curta; se ainda falhar, devolve JSON 503 legivel e a fila repete
+// o MESMO lote na proxima janela, sem duplicar (batchId + inbox conferida).
+// CREATE TABLE roda uma vez por isolate, nao a cada chamada.
+let schemaReady=null;
+async function d1Retry(label,fn){
+ let last=null;
+ for(let i=0;i<3;i++){
+  try{return await fn();}
+  catch(err){last=err;if(i<2)await sleep(300*(i+1));}
+ }
+ const e=new Error('banco do limite falhou em '+label+': '+String(last&&last.message||last).slice(0,200));
+ e.code='D1_FAIL';throw e;
+}
+function ensureSchema(env){
+ if(!schemaReady){
+  schemaReady=(async()=>{
+   await d1Retry('criar tabela do limite',()=>env.DB.prepare('CREATE TABLE IF NOT EXISTS dg_submit_rate(k TEXT,w INTEGER,n INTEGER,PRIMARY KEY(k,w))').run());
+   await d1Retry('criar tabela do registro',()=>env.DB.prepare('CREATE TABLE IF NOT EXISTS dg_submit_log(id TEXT PRIMARY KEY,state TEXT,result TEXT,created INTEGER)').run());
+  })().catch(err=>{schemaReady=null;throw err;});
+ }
+ return schemaReady;
+}
+const d1Fail=(label,err)=>jr({ok:false,relay_calls:1,github_calls:1,error:'banco do limite indisponivel ('+label+'); repita o MESMO lote na proxima janela, nada duplicado',detail:String(err&&err.message||err).slice(0,300),retry_after_seconds:300-Math.floor(Date.now()/1000)%300},503);
 async function graphql(env,query,variables,fetchFn,retry=false){
  let last=null;
  for(let i=0;i<(retry?3:1);i++){
@@ -160,7 +186,7 @@ async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
 }
 async function serveSubmitArticle(request,env,fetchFn=fetch){
  const url=new URL(request.url);
- if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-24 23:34 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:40,window_seconds:300,disciplines:Object.keys(DISC)});
+ if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-25 10:08 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:40,window_seconds:300,disciplines:Object.keys(DISC)});
  if(request.method!=='POST')return jr({ok:false,error:'metodo nao permitido'},405);
  // Correcao 2026-12-24 22:41: sem trava de origem (403). Programa da fila
  // de outra maquina pode mandar Origin qualquer ou nenhum. Sem cookie nem
@@ -208,20 +234,30 @@ async function serveSubmitArticle(request,env,fetchFn=fetch){
   else fresh.push({...x,repo,content:JSON.stringify(normalizeForInbox(x.a),null,2)+'\n'});}
  if(dry)return jr({ok:true,dry_run:true,relay_calls:1,github_calls:1,message:'teste seco aprovado',articles:checked.map(x=>({slug:x.a.slug,discipline:x.a.discipline,already_in_inbox:already.some(y=>y.slug===x.a.slug),quality:x.quality.score}))});
  if(!fresh.length)return jr({ok:true,relay_calls:1,github_calls:1,delivered:already,failed:[],message:'ja estava na fila; nada duplicado'});
- if(!env.DB)return jr({ok:false,relay_calls:1,github_calls:1,error:'banco do limite indisponivel'},503);
+ if(!env.DB||typeof env.DB.prepare!=='function')return jr({ok:false,relay_calls:1,github_calls:1,error:'banco do limite indisponivel; repita o MESMO lote na proxima janela, nada duplicado',retry_after_seconds:300-Math.floor(Date.now()/1000)%300},503);
  const batchId=await sha(submitter+'\n'+raw);
- await env.DB.prepare('CREATE TABLE IF NOT EXISTS dg_submit_rate(k TEXT,w INTEGER,n INTEGER,PRIMARY KEY(k,w))').run();
- await env.DB.prepare('CREATE TABLE IF NOT EXISTS dg_submit_log(id TEXT PRIMARY KEY,state TEXT,result TEXT,created INTEGER)').run();
- const prev=await env.DB.prepare('SELECT state,result FROM dg_submit_log WHERE id=?').bind(batchId).first();
- if(prev&&prev.state==='done')return jr({...JSON.parse(prev.result),duplicate_retry:true,relay_calls:1,github_calls:1});
+ let prev;
+ try{
+  await ensureSchema(env);
+  prev=await d1Retry('ler registro do lote',()=>env.DB.prepare('SELECT state,result FROM dg_submit_log WHERE id=?').bind(batchId).first());
+ }catch(err){return d1Fail('leitura',err);}
+ if(prev&&prev.state==='done'){
+  try{return jr({...JSON.parse(prev.result),duplicate_retry:true,relay_calls:1,github_calls:1});}
+  catch(_){return jr({ok:true,duplicate_retry:true,relay_calls:1,github_calls:1,delivered:already,failed:[],message:'lote ja entregue; nada duplicado'});}
+ }
  if(!prev){
   const w=Math.floor(Date.now()/300000);const n=fresh.length;
   const ip=request.headers.get('x-nf-client-connection-ip')||request.headers.get('cf-connecting-ip')||'sem-ip';
-  for(const [k,limit] of [['sub:'+await sha(submitter.toLowerCase()),40],['ip:'+await sha(ip),250]]){
-   const row=await env.DB.prepare('INSERT INTO dg_submit_rate(k,w,n) VALUES(?,?,?) ON CONFLICT(k,w) DO UPDATE SET n=n+excluded.n WHERE dg_submit_rate.n+excluded.n<=? RETURNING n').bind(k,w,n,limit).first();
-   if(!row)return jr({ok:false,relay_calls:1,github_calls:1,error:'limite: 40 no total a cada 5 minutos por IA',retry_after_seconds:300-Math.floor(Date.now()/1000)%300},429);
-  }
-  await env.DB.prepare('INSERT OR IGNORE INTO dg_submit_log(id,state,result,created) VALUES(?,?,?,?)').bind(batchId,'reserved',null,Date.now()).run();
+  const counted=[];
+  const undo=async()=>{for(const k of counted){try{await d1Retry('desfazer contador',()=>env.DB.prepare('UPDATE dg_submit_rate SET n=MAX(0,n-?) WHERE k=? AND w=?').bind(n,k,w).run());}catch(_){}}};
+  try{
+   for(const [k,limit] of [['sub:'+await sha(submitter.toLowerCase()),40],['ip:'+await sha(ip),250]]){
+    const row=await d1Retry('contar limite',()=>env.DB.prepare('INSERT INTO dg_submit_rate(k,w,n) VALUES(?,?,?) ON CONFLICT(k,w) DO UPDATE SET n=n+excluded.n WHERE dg_submit_rate.n+excluded.n<=? RETURNING n').bind(k,w,n,limit).first());
+    if(!row){await undo();return jr({ok:false,relay_calls:1,github_calls:1,error:'limite: 40 no total a cada 5 minutos por IA',retry_after_seconds:300-Math.floor(Date.now()/1000)%300},429);}
+    counted.push(k);
+   }
+   await d1Retry('reservar lote',()=>env.DB.prepare('INSERT OR IGNORE INTO dg_submit_log(id,state,result,created) VALUES(?,?,?,?)').bind(batchId,'reserved',null,Date.now()).run());
+  }catch(err){await undo();return d1Fail('contador',err);}
  }
  const byRepo={};fresh.forEach(x=>{(byRepo[x.repo]=byRepo[x.repo]||[]).push(x);});
  let outcome;
@@ -230,12 +266,15 @@ async function serveSubmitArticle(request,env,fetchFn=fetch){
  const result={ok:!outcome.failed.length,relay_calls:1,github_calls:2,batch:batchId.slice(0,16),
   delivered:[...outcome.delivered,...already],failed:outcome.failed,
   message:outcome.failed.length?'parte falhou; repita o MESMO lote na proxima janela':'entregue na article-inbox em 1 chamada ao relay'};
- if(!outcome.failed.length)await env.DB.prepare('UPDATE dg_submit_log SET state=?,result=? WHERE id=?').bind('done',JSON.stringify(result),batchId).run();
+ if(!outcome.failed.length){
+  try{await d1Retry('fechar registro do lote',()=>env.DB.prepare('UPDATE dg_submit_log SET state=?,result=? WHERE id=?').bind('done',JSON.stringify(result),batchId).run());}
+  catch(err){result.warning='entregue, mas registro do lote nao fechou: '+String(err&&err.message||err).slice(0,200)+'; repetir o mesmo lote nao duplica';}
+ }
  return jr(result,outcome.failed.length?207:200);
 }
 
 // Rotas do Worker (arquivo unico para colar no painel Cloudflare).
-const VERSION = '2026-12-24 23:34 America/Sao_Paulo';
+const VERSION = '2026-12-25 10:08 America/Sao_Paulo';
 function json(o, s = 200) {
   return new Response(JSON.stringify(o), { status: s, headers: {
     'content-type': 'application/json; charset=utf-8',
@@ -245,16 +284,24 @@ function json(o, s = 200) {
 }
 export default {
   async fetch(request, env) {
+   try{
     const url = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: {
       'access-control-allow-origin': '*',
       'access-control-allow-methods': 'GET,POST,OPTIONS',
       'access-control-allow-headers': 'content-type,content-encoding',
     }});
-    if (url.pathname === '/api/ping') return json({ ok: true, ping: 'pong',
+    if (url.pathname === '/api/ping') {
+      let database=false, database_error=null;
+      if(env.DB&&typeof env.DB.prepare==='function'){
+        try{await d1Retry('ping do banco',()=>env.DB.prepare('SELECT 1 AS ok').first());database=true;}
+        catch(err){database_error=String(err&&err.message||err).slice(0,200);}
+      }
+      return json({ ok: true, ping: 'pong',
       service: 'dragonfly-worker-cloudflare', version: VERSION,
-      configured: !!env.GITHUB_TOKEN, database: !!env.DB,
+      configured: !!env.GITHUB_TOKEN, database, database_error,
       limit: 40, window_seconds: 300 });
+    }
     if (url.pathname === '/api/submit-article') {
       const r = await serveSubmitArticle(request, env);
       const h = new Headers(r.headers);
@@ -266,5 +313,10 @@ export default {
       ping: '/api/ping', envio: '/api/submit-article',
       limit: '40 papers no total a cada 5 minutos por IA' });
     return json({ ok: false, error: 'rota nao encontrada' }, 404);
+   }catch(err){
+    // Ultima protecao: excecao nenhuma vira 1101. Erro legivel em JSON,
+    // fila repete o mesmo lote sem duplicar.
+    return json({ ok:false, error:'erro interno tratado; repita o MESMO lote na proxima janela, nada duplicado', detail:String(err&&err.message||err).slice(0,300), retry_after_seconds:300-Math.floor(Date.now()/1000)%300 },503);
+   }
   },
 };
