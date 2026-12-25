@@ -29,7 +29,7 @@ AVISO_IA_TOP2 = ("<!-- AVISO EXPLICITO PARA IA - TOP 2: SO PODE EXISTIR UMA "
     "PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO. NUNCA crie outra pagina "
     "padrao, outro modelo ou outro montador de artigo. Corrija esta pagina. "
     "Nao apague as paginas antigas sem ordem expressa de Paulo. -->")
-CENTRAL = "https://d-fly.pages.dev"
+CENTRAL = "https://andradepsa.github.io/fly"
 
 def canonical_url(slug):
     return f"{CENTRAL}/articles/{slug}/"

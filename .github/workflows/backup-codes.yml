@@ -1,0 +1,29 @@
+name: Backup identifier registry
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: backup-codes
+  cancel-in-progress: false
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Export public resolve map to url-registry.json
+        run: python3 program/export_codes.py
+      - name: Commit backup only if changed
+        run: |
+          if git diff --quiet -- url-registry.json; then echo 'unchanged'; exit 0; fi
+          git config user.name '10matematico10@gmail.com'
+          git config user.email '10matematico10@gmail.com'
+          git add url-registry.json
+          git commit -m 'backup: url-registry from public resolve map (TOP8)'
+          git push

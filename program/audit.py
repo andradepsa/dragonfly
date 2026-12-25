@@ -171,7 +171,7 @@ check("v52 NOID-adapted minter/binder/resolver, credit+licence, no hidden-place 
       and "bound" in worker)
 pcheck("v55+v59 single page: JSON per paper, code only, Worker SSR, no URN shown",
       (lambda: all("urn:m10" not in f.read_text(encoding="utf-8")
-          and json.loads(f.read_text(encoding="utf-8"))["canonical"].startswith("https://d-fly.pages.dev/articles/")
+          and json.loads(f.read_text(encoding="utf-8"))["canonical"].startswith("https://andradepsa.github.io/fly/articles/")
           for x in projects for f in (R/"projects"/x["repository"]/"articles").glob("*/article.json"))
       and len(list((R/"data").glob("*.json")))<=_central_total
       and "<dt>Identifier</dt>" in worker and "servePaper" in worker

@@ -329,7 +329,7 @@ check("batch 500 GitHub-safe: central config+publish+bridge one push/batch, 10mi
       and all(x in (R/"program/glm_bridge.py").read_text() for x in ["publish_roots","_push_allowed","min_minutes_between_pushes","1 commit/push"]))
 pcheck("scoreboard trophy/today/start-end no-Total/latest10/auto+refresh thin 14, static home/scoreboard current (no false none, no 'up to 10 to 15')",(lambda: 'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and all(x in (R/"scoreboard.html").read_text() for x in ["Today (UTC)","Start–end (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in (R/"scoreboard.html").read_text() and "up to 10 to 15" not in idx and all("up to 10 to 15" not in (R/f).read_text() for f in ["index.html","sources.html","policies.html","stats.html","scoreboard.html"]) and all((R/"projects"/x["repository"]/"scoreboard.html").exists() for x in ps)))
 lcheck("SEO max + visibility: central single-page canonical, OG/Twitter/DC/citation, breadcrumb, feed/sitemap discovery, no share buttons, defer, 1 h1, desc<=160",
-      (lambda: all(x in h for x in ['https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/',
+      (lambda: all(x in h for x in ['https://andradepsa.github.io/fly/articles/open-identifiers-for-science-communication/',
         'https://andradepsa.github.io/dragonfly-mathematics/articles/open-identifiers-for-science-communication/article.pdf',
         'og:type','name="twitter:card"','name="DC.title"','name="citation_abstract_html_url"',
         "BreadcrumbList",'type="application/atom+xml"','rel="sitemap"','<script defer src="/stats.js">',
@@ -342,7 +342,7 @@ lcheck("SEO max + visibility: central single-page canonical, OG/Twitter/DC/citat
         'name="citation_keywords"','thumbnailUrl','citation:','about:',
         'href="/articles/">All articles</a>'])
       and all(x not in h for x in ["sharelinks","Share on X","linkedin.com/sharing","wa.me/?text=","twitter.com/intent"])
-      and "https://d-fly.pages.dev/articles/open-identifiers-for-science-communication/" in h))
+      and "https://andradepsa.github.io/fly/articles/open-identifiers-for-science-communication/" in h))
 
 # GitHub API integrated, no key exposed
 wf=(R/".github/workflows/publish-articles.yml").read_text()
@@ -407,7 +407,7 @@ def _seo_ok(t):
     return all(x in t for x in ['<title>','name="description"','rel="canonical"',
       'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1',
       'property="og:title"','property="og:description"','property="og:url"','property="og:type"',
-      'property="og:image" content="https://d-fly.pages.dev/og-image.png"',
+      'property="og:image" content="https://andradepsa.github.io/fly/og-image.png"',
       'name="twitter:card" content="summary_large_image"','name="twitter:image"',
       'hreflang="en"','hreflang="x-default"','application/ld+json','<html lang="en">']) and t.count("<h1")==1
 check("SEO max all pages central+14 (title/desc/canonical/robots/OG+image/Twitter/hreflang/JSON-LD/1H1) + central feed/OAI/sitemap aggregate = catalogue total",
@@ -564,9 +564,9 @@ _arts=[f for x in ps for f in (R/"projects"/x["repository"]/"articles").glob("*/
 _wk2=(R/"_worker.js").read_text(); _tpl=(R/"paper.html").read_text()
 check("v55+v59 single page: JSON, code only, template+Worker SSR, no urn:m10",
       (len(_arts)>=12 if HAS_PROJECTS else True) and len(list((R/"data").glob("*.json")))>=12
-      and all("urn:m10" not in f.read_text() and json.loads(f.read_text())["canonical"].startswith("https://d-fly.pages.dev/articles/")
+      and all("urn:m10" not in f.read_text() and json.loads(f.read_text())["canonical"].startswith("https://andradepsa.github.io/fly/articles/")
           and json.loads(f.read_text())["code"].startswith("Dragonfly-") for f in _arts)
-      and "Dragonfly code:" in _wk2 and "https://d-fly.pages.dev/r/" in _wk2
+      and "Dragonfly code:" in _wk2 and "https://andradepsa.github.io/fly/resolver.html?code=" in _wk2
       and "%%DG_HEAD%%" in _tpl and "%%DG_BODY%%" in _tpl and 'class="topmenu"' in _tpl and '>Home</a>' in _tpl
       and "servePaper" in _wk2 and "/articles/*" in (R/"_routes.json").read_text()
       and "urn:m10" not in _res and "urn:m10" not in _idx)
@@ -646,7 +646,7 @@ with _tf.TemporaryDirectory() as _td:
         _map2=json.loads((_r2/"resolver-map.json").read_text())
         check("sync-gate: pending paper quarantined, correct commit proceeds, strict still bars",
               _strict==1 and _gate==0
-              and _map2.get("AbCdEfGh1234")=="https://d-fly.pages.dev/articles/good-paper/"
+              and _map2.get("AbCdEfGh1234")=="https://andradepsa.github.io/fly/articles/good-paper/"
               and "OWRBTGSP30pa" not in _map2
               and "--sync-gate" in (R/".github/workflows/sync-central.yml").read_text())
     check("v64 code checker: register idempotent, conflict barred, offline+live gates",

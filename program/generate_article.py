@@ -64,6 +64,15 @@ def _ref_html(r):
     t=re.sub(r"(https://doi\.org/[^\s<]+)",_link,t)
     t=re.sub(r'(?<!href=")(https://(?!doi\.org/)[^\s<]+)',_link,t)
     return t
+def clean_doi(v):
+    d=str(v or "").strip()
+    for pre in ("https://doi.org/","http://doi.org/","https://dx.doi.org/","doi:"):
+        if d.lower().startswith(pre): d=d[len(pre):]
+    return d.strip().strip("<>")
+def doi_tex_url(v):
+    # LaTeX \href URL arg: escape % # _ so DOI is not cut/broken (TOP3)
+    return "https://doi.org/"+clean_doi(v).replace("%",r"\%").replace("#",r"\#").replace("_",r"\_")
+
 def tex_esc(s):
     s=str(s)
     s=s.replace("\\","\x00").replace("&",r"\&").replace("%",r"\%").replace("$",r"\$")
@@ -135,7 +144,7 @@ def build_tex(a,ids):
         if isinstance(r,dict):
             t=r"%s (%s). %s. \textit{%s}."%(tex_esc(r.get("authors","")),tex_esc(r.get("year","")),
                                              tex_esc(r.get("title","")),tex_esc(r.get("source","")))
-            if r.get("doi"): t+=r" \href{https://doi.org/%s}{https://doi.org/%s}"%(r["doi"],tex_esc(r["doi"]))
+            if r.get("doi"): t+=r" \href{%s}{https://doi.org/%s}"%(doi_tex_url(r["doi"]),tex_esc(clean_doi(r["doi"])))
             elif r.get("url"): t+=r" \url{%s}"%r["url"]
         else:
             t=tex_esc(ref_text(r))

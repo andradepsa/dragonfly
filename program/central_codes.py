@@ -20,7 +20,7 @@ from pathlib import Path
 A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 BASE = "https://www.matematico10.com.br/projetos/B/"
 SITEMAP = "https://www.matematico10.com.br/sitemap.xml"
-CENTRAL = "https://d-fly.pages.dev/articles/"
+CENTRAL = "https://andradepsa.github.io/fly/articles/"
 ROOT = Path(__file__).resolve().parent.parent
 
 def codigo(url):

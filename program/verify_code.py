@@ -29,7 +29,7 @@ Usage:
   python3 program/verify_code.py Dragonfly-<code> --live
 Root: $DRAGONFLY_ROOT or cwd (discipline repo or central)."""
 import argparse,concurrent.futures,json,os,pathlib,re,sys,time,urllib.request,urllib.error
-RESOLVER="https://d-fly.pages.dev"
+RESOLVER="https://andradepsa.github.io/fly"
 CODE_RE=re.compile(r"^[A-Za-z0-9]{12}$")
 def bare(v):
     v=str(v or "").strip()
@@ -164,24 +164,18 @@ def _get(url,timeout=20):
 def _same_paper(url,slug):
     return str(url or "").rstrip("/").endswith(f"/articles/{slug}")
 def check_live_one(e,fetch=_get):
-    """Test the generated code + URL resolving, for real. Central canonical
-    and discipline URL are both this paper (path must end /articles/<slug>/)."""
+    """Live: code must resolve in the public central map (fly/resolve-map.json,
+    read once) to exactly the canonical fly article URL. The old
+    d-fly /api/resolve + /r endpoints are retired (TOP17)."""
     slug,code=e["slug"],e["code"]; errors=[]
+    want=f"{RESOLVER}/articles/{slug}/"
     try:
-        st,_,body=fetch(f"{RESOLVER}/api/resolve/Dragonfly-{code}")
-        got=json.loads(body)
-        if st!=200 or not _same_paper(got.get("url"),slug):
-            errors.append(f"{slug}: /api/resolve/Dragonfly-{code} returned {st} {body[:200]!r}, expected this paper's URL")
+        st,_,body=fetch(f"{RESOLVER}/resolve-map.json")
+        got=(json.loads(body).get(code) or {}).get("url")
+        if st!=200 or got!=want:
+            errors.append(f"{slug}: resolve-map Dragonfly-{code} -> {got!r}, expected {want!r}")
     except Exception as ex:
-        errors.append(f"{slug}: /api/resolve/Dragonfly-{code} failed ({type(ex).__name__}: {str(ex)[:200]}); code not resolving")
-    try:
-        st,final,body=fetch(f"{RESOLVER}/r/Dragonfly-{code}")
-        if st!=200 or not _same_paper(final,slug):
-            errors.append(f"{slug}: /r/Dragonfly-{code} opened {st} {final!r}, expected the paper page")
-        elif f"Dragonfly-{code}" not in body:
-            errors.append(f"{slug}: resolved page {final} does not print Dragonfly-{code}")
-    except Exception as ex:
-        errors.append(f"{slug}: /r/Dragonfly-{code} failed ({type(ex).__name__}: {str(ex)[:200]}); code not resolving")
+        errors.append(f"{slug}: resolve-map fetch failed ({type(ex).__name__}: {str(ex)[:200]}); code not resolving")
     return errors
 def check_github_map(entries,repo,retries=1,delay=30,fetch=_get,sleep=time.sleep):
     """After-push gate (Paulo 2026-12-24): read resolver-map.json and
@@ -273,7 +267,7 @@ def main(argv=None):
         warnings=[e for e in errors if e.split(":",1)[0] in pending
                   or "cannot read discipline listing" in e]
         warnings += [f"{e['slug']}: quarantined for next sync; register existing "
-                     f"Dragonfly-{e['code']} to https://d-fly.pages.dev/articles/{e['slug']}/"
+                     f"Dragonfly-{e['code']} to https://andradepsa.github.io/fly/articles/{e['slug']}/"
                      for e in entries if e["slug"] in pending]
         errors=[e for e in errors if e not in warnings]
         entries=[e for e in entries if e["slug"] not in pending]

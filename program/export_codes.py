@@ -4,8 +4,7 @@
 The live code<->URL registry runs in the site's D1 database, because writing
 to GitHub from the public page would need a secret token in the browser,
 which must never happen. This program downloads the public export
-(GET https://d-fly.pages.dev/api/register/export: code, URL, title,
-created_at; no personal data) and writes url-registry.json next to the
+(public resolve-map.json: code, URL, title, discipline; no personal data) and writes url-registry.json next to the
 other registries, ready to commit to andradepsa/dragonfly as the backup.
 
 Usage: python3 program/export_codes.py [--from-file export.json]
@@ -16,7 +15,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPORT_URL = "https://d-fly.pages.dev/api/register/export"
+EXPORT_URL = "https://andradepsa.github.io/fly/resolve-map.json"
 
 
 def load(source: str | None) -> dict:
@@ -24,7 +23,10 @@ def load(source: str | None) -> dict:
         return json.loads(Path(source).read_text(encoding="utf-8"))
     req = urllib.request.Request(EXPORT_URL, headers={"user-agent": "Dragonfly registry backup"})
     with urllib.request.urlopen(req, timeout=30) as res:  # noqa: S310 - fixed https URL
-        return json.loads(res.read().decode("utf-8"))
+        data=json.loads(res.read().decode("utf-8"))
+    if isinstance(data,dict) and "codes" not in data:
+        data={"codes":[{"code":"Dragonfly-"+k,"url":v.get("url",""),"title":v.get("title",""),"discipline":v.get("discipline","")} for k,v in data.items() if isinstance(v,dict)]}
+    return data
 
 
 def main() -> int:

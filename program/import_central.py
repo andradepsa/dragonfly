@@ -9,7 +9,7 @@ def get(u):
     except Exception:
         return None
 def main():
-    projects = get("https://d-fly.pages.dev/projects.json") or []
+    projects = get("https://andradepsa.github.io/fly/projects.json") or []
     data = R / "data"; data.mkdir(exist_ok=True)
     imported, quarantine = [], []
     for p in projects:
@@ -26,7 +26,7 @@ def main():
             if obj is None:
                 quarantine.append({"slug": slug, "discipline": p.get("discipline",""), "reason": "no article.json source in discipline"}); continue
             obj.setdefault("code", a.get("code",""))
-            obj["canonical"] = f"https://d-fly.pages.dev/articles/{slug}/"
+            obj["canonical"] = f"https://andradepsa.github.io/fly/articles/{slug}/"
             obj["pdf_url"] = f"{base}/articles/{slug}/article.pdf"
             obj["tex_url"] = f"{base}/articles/{slug}/article.tex"
             (data / f"{slug}.json").write_text(json.dumps(obj, ensure_ascii=False, separators=(",",":")), encoding="utf-8")

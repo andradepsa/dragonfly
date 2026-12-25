@@ -8,7 +8,11 @@ from quality_check import quality_report,MIN_SCORE as QUALITY_MIN
 def ref_text(r):
     if isinstance(r,dict):
         s=f"{r.get('authors','')} ({r.get('year','')}). {r.get('title','')}. {r.get('source','')}."
-        if r.get("doi"): s+=f" https://doi.org/{r['doi']}"
+        if r.get("doi"):
+            d=str(r['doi']).strip()
+            for pre in ("https://doi.org/","http://doi.org/","doi:"):
+                if d.lower().startswith(pre): d=d[len(pre):]
+            s+=f" https://doi.org/{d}"
         elif r.get("url"): s+=f" {r['url']}"
         return s
     return str(r)

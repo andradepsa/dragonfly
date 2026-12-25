@@ -26,7 +26,7 @@
   "identifiers": {
     "dragonfly_code": "Dragonfly-<12>"
   },
-  "site_base": "https://d-fly.pages.dev",
+  "site_base": "https://andradepsa.github.io/fly",
   "game": {
     "points_per_article": 100,
     "complete_discipline_bonus": 500,
@@ -529,7 +529,7 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "central_folder": {
     "repository": "dragonfly",
-    "url": "https://d-fly.pages.dev/",
+    "url": "https://andradepsa.github.io/fly/",
     "repository_url": "https://github.com/andradepsa/dragonfly",
     "edit_only_here": true,
     "sync_command": "python3 program/generate_projects.py",
@@ -545,7 +545,7 @@
   },
   "statistics": {
     "endpoint": "https://d-fly.pages.dev/api/stats",
-    "dashboard": "https://d-fly.pages.dev/stats.html",
+    "dashboard": "https://andradepsa.github.io/fly/stats.html",
     "download_endpoint": "https://d-fly.pages.dev/download",
     "storage": "Cloudflare D1 bound as DB (free plan)",
     "metrics": [
