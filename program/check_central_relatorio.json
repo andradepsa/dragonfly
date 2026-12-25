@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 16:06:03 -03",
+  "gerado_em": "2026-12-25 16:26:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19014
+    "restantes": 18990
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19014",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18990",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,235 +43,10 @@
       ]
     },
     {
-      "slug": "reproofing-a-tent-flysheet-with-a-spray-on-coating",
-      "title": "Reproofing a tent flysheet with a spray on coating",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/reproofing-a-tent-flysheet-with-a-spray-on-coating/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table",
-      "title": "Rewaxing a waxed cotton rain jacket on a kitchen table",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "servicing-a-cup-and-cone-hub-with-fresh-ball-bearings",
-      "title": "Servicing a cup and cone hub with fresh ball bearings",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-cup-and-cone-hub-with-fresh-ball-bearings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "setting-a-plane-blade-and-cap-iron-for-fine-shavings",
-      "title": "Setting a plane blade and cap iron for fine shavings",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/setting-a-plane-blade-and-cap-iron-for-fine-shavings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sewing-a-shank-button-with-a-thread-wrap-stem",
-      "title": "Sewing a shank button with a thread wrap stem",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-shank-button-with-a-thread-wrap-stem/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shaping-baguettes-and-proofing-them-in-a-linen-couche",
-      "title": "Shaping baguettes and proofing them in a linen couche",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/shaping-baguettes-and-proofing-them-in-a-linen-couche/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "soldering-a-stained-glass-panel-with-copper-foil-seams",
-      "title": "Soldering a stained glass panel with copper foil seams",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soldering-a-stained-glass-panel-with-copper-foil-seams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sowing-carrot-seed-mixed-with-sand-in-shallow-furrows",
-      "title": "Sowing carrot seed mixed with sand in shallow furrows",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-carrot-seed-mixed-with-sand-in-shallow-furrows/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spinning-yarn-on-a-drop-spindle-with-park-and-draft",
-      "title": "Spinning yarn on a drop spindle with park and draft",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/spinning-yarn-on-a-drop-spindle-with-park-and-draft/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "steam-bending-a-thin-ash-strip-around-a-former",
-      "title": "Steam bending a thin ash strip around a former",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/steam-bending-a-thin-ash-strip-around-a-former/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stretching-new-upholstery-webbing-across-a-chair-frame",
-      "title": "Stretching new upholstery webbing across a chair frame",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-new-upholstery-webbing-across-a-chair-frame/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thinning-clustered-apple-fruitlets-to-single-fruits",
-      "title": "Thinning clustered apple fruitlets to single fruits",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/thinning-clustered-apple-fruitlets-to-single-fruits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trimming-a-leather-hard-pot-foot-with-a-loop-tool",
-      "title": "Trimming a leather hard pot foot with a loop tool",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-a-leather-hard-pot-foot-with-a-loop-tool/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "warping-a-rigid-heddle-loom-for-a-plain-weave-scarf",
-      "title": "Warping a rigid heddle loom for a plain weave scarf",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/warping-a-rigid-heddle-loom-for-a-plain-weave-scarf/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wrapping-drop-handlebar-tape-from-the-ends-upward",
-      "title": "Wrapping drop handlebar tape from the ends upward",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/wrapping-drop-handlebar-tape-from-the-ends-upward/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links",
-      "title": "Adaptive Huffman coding for deep sea buoy message compression over acoustic links",
+      "slug": "cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates",
+      "title": "Cuckoo filter screening for duplicate container declarations at harbour customs gates",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms",
-      "title": "B tree page split thresholds for land registry parcel index maintenance during housing booms",
+      "slug": "dns-response-validation-caching-for-school-network-resolvers-during-examination-periods",
+      "title": "DNS response validation caching for school network resolvers during examination periods",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dns-response-validation-caching-for-school-network-resolvers-during-examination-periods/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts",
-      "title": "Banded edit distance alignment for OCR correction of parish register transcripts",
+      "slug": "dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland",
+      "title": "Dynamic minimum spanning tree maintenance for rural fibre duct planning across farmland",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "bgp-route-flap-damping-for-regional-internet-exchange-route-servers",
-      "title": "BGP route flap damping for regional internet exchange route servers",
+      "slug": "earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs",
+      "title": "Earliest deadline first scheduling for drone delivery corridor slot allocation over suburbs",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-flap-damping-for-regional-internet-exchange-route-servers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats",
-      "title": "Bidirectional Dijkstra search for canal lock passage planning for narrowboats",
+      "slug": "exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics",
+      "title": "Exponential backoff with jitter for vaccine cold box tracker uploads from rural clinics",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "certificate-pinning-fallback-for-home-dialysis-monitor-update-channels",
-      "title": "Certificate pinning fallback for home dialysis monitor update channels",
+      "slug": "fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district",
+      "title": "Fountain codes for firmware broadcast to street lighting controllers across a city district",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-pinning-fallback-for-home-dialysis-monitor-update-channels/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways",
-      "title": "Circuit breaker half open probing for mountain refuge reservation payment gateways",
+      "slug": "gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms",
+      "title": "Gossip failure detection for glacier crevasse sensor relays during winter storms",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges",
-      "title": "Count min sketch estimation for turnstile passenger flows in metro interchanges",
+      "slug": "graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers",
+      "title": "Graph colouring register allocation for weather balloon payload firmware compilers",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +163,235 @@
       "erros": []
     },
     {
-      "slug": "crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams",
-      "title": "CRDT counter merging for community orchard harvest tallies shared by volunteer teams",
+      "slug": "greedy-interval-scheduling-for-observatory-telescope-time-allocation-queues",
+      "title": "Greedy interval scheduling for observatory telescope time allocation queues",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/greedy-interval-scheduling-for-observatory-telescope-time-allocation-queues/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hash-banding-for-duplicate-melody-detection-in-folk-song-archives",
+      "title": "Hash banding for duplicate melody detection in folk song archives",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hash-banding-for-duplicate-melody-detection-in-folk-song-archives/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "homomorphic-encryption-aggregation-for-smart-meter-neighbourhood-load-totals",
+      "title": "Homomorphic encryption aggregation for smart meter neighbourhood load totals",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-encryption-aggregation-for-smart-meter-neighbourhood-load-totals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hyperloglog-cardinality-estimation-for-pollinator-sightings-in-citizen-science-applications",
+      "title": "HyperLogLog cardinality estimation for pollinator sightings in citizen science applications",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hyperloglog-cardinality-estimation-for-pollinator-sightings-in-citizen-science-applications/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "idempotency-key-retention-for-toll-gantry-charge-submissions-on-motorway-corridors",
+      "title": "Idempotency key retention for toll gantry charge submissions on motorway corridors",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-key-retention-for-toll-gantry-charge-submissions-on-motorway-corridors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "knapsack-dynamic-programming-for-food-bank-parcel-packing-under-van-capacity-limits",
+      "title": "Knapsack dynamic programming for food bank parcel packing under van capacity limits",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/knapsack-dynamic-programming-for-food-bank-parcel-packing-under-van-capacity-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lease-fencing-tokens-for-irrigation-pump-controller-ownership-across-shared-boreholes",
+      "title": "Lease fencing tokens for irrigation pump controller ownership across shared boreholes",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lease-fencing-tokens-for-irrigation-pump-controller-ownership-across-shared-boreholes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lock-free-ring-buffers-for-seismic-station-digitiser-sample-queues-in-volcanic-observatories",
+      "title": "Lock free ring buffers for seismic station digitiser sample queues in volcanic observatories",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lock-free-ring-buffers-for-seismic-station-digitiser-sample-queues-in-volcanic-observatories/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "memory-hard-password-hashing-for-library-member-account-credential-stores",
+      "title": "Memory hard password hashing for library member account credential stores",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/memory-hard-password-hashing-for-library-member-account-credential-stores/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "merkle-tree-reconciliation-for-seed-vault-accession-inventories-after-harvest-intake",
+      "title": "Merkle tree reconciliation for seed vault accession inventories after harvest intake",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-reconciliation-for-seed-vault-accession-inventories-after-harvest-intake/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "multicast-tree-pruning-for-stadium-replay-distribution-networks-on-match-days",
+      "title": "Multicast tree pruning for stadium replay distribution networks on match days",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multicast-tree-pruning-for-stadium-replay-distribution-networks-on-match-days/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nat-traversal-hole-punching-for-peer-video-calls-used-by-sign-language-interpreters",
+      "title": "NAT traversal hole punching for peer video calls used by sign language interpreters",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/nat-traversal-hole-punching-for-peer-video-calls-used-by-sign-language-interpreters/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "operational-transformation-for-collaborative-tide-table-editing-by-harbour-pilots",
+      "title": "Operational transformation for collaborative tide table editing by harbour pilots",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/operational-transformation-for-collaborative-tide-table-editing-by-harbour-pilots/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "optimistic-concurrency-control-for-theatre-seat-reservation-holds-on-opening-nights",
+      "title": "Optimistic concurrency control for theatre seat reservation holds on opening nights",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/optimistic-concurrency-control-for-theatre-seat-reservation-holds-on-opening-nights/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "outbox-relay-ordering-for-pharmacy-prescription-dispensing-queues-in-hospital-wards",
+      "title": "Outbox relay ordering for pharmacy prescription dispensing queues in hospital wards",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/outbox-relay-ordering-for-pharmacy-prescription-dispensing-queues-in-hospital-wards/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "paxos-ballot-contention-for-airport-baggage-sorter-controller-elections-during-peak-departures",
+      "title": "Paxos ballot contention for airport baggage sorter controller elections during peak departures",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-for-airport-baggage-sorter-controller-elections-during-peak-departures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
