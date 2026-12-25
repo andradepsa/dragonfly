@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 18:31:38 -03",
+  "gerado_em": "2026-12-25 18:38:26 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20103,
+    "catalogo_total": 20108,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18705
+    "restantes": 18686
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18705",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18686",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,85 +43,10 @@
       ]
     },
     {
-      "slug": "stengers-and-cosmopolitics-beside-marsh-wardens-debating-reed-cutting-dates",
-      "title": "Stengers and cosmopolitics beside marsh wardens debating reed cutting dates",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/stengers-and-cosmopolitics-beside-marsh-wardens-debating-reed-cutting-dates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tocqueville-and-associations-beside-a-rowing-club-electing-a-treasurer-after-regatta-day",
-      "title": "Tocqueville and associations beside a rowing club electing a treasurer after regatta day",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/tocqueville-and-associations-beside-a-rowing-club-electing-a-treasurer-after-regatta-day/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voltaire-and-tolerance-beside-a-printer-hiding-pamphlets-under-loose-boards-in-a-cellar",
-      "title": "Voltaire and tolerance beside a printer hiding pamphlets under loose boards in a cellar",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/voltaire-and-tolerance-beside-a-printer-hiding-pamphlets-under-loose-boards-in-a-cellar/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "whitehead-and-process-beside-a-river-engineer-watching-eddies-around-bridge-piers",
-      "title": "Whitehead and process beside a river engineer watching eddies around bridge piers",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/whitehead-and-process-beside-a-river-engineer-watching-eddies-around-bridge-piers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "xunzi-and-ritual-beside-a-tea-master-teaching-pupils-to-bow",
-      "title": "Xunzi and ritual beside a tea master teaching pupils to bow",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/xunzi-and-ritual-beside-a-tea-master-teaching-pupils-to-bow/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "archivists-boxing-parish-registers-in-a-county-record-repository",
-      "title": "Archivists boxing parish registers in a county record repository",
+      "slug": "pearl-divers-descending-on-weighted-ropes-at-dawn",
+      "title": "Pearl divers descending on weighted ropes at dawn",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/archivists-boxing-parish-registers-in-a-county-record-repository/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/pearl-divers-descending-on-weighted-ropes-at-dawn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "baristas-steaming-milk-during-a-morning-rush-at-a-station-kiosk",
-      "title": "Baristas steaming milk during a morning rush at a station kiosk",
+      "slug": "puppeteers-mending-marionettes-behind-a-booth-curtain",
+      "title": "Puppeteers mending marionettes behind a booth curtain",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/baristas-steaming-milk-during-a-morning-rush-at-a-station-kiosk/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/puppeteers-mending-marionettes-behind-a-booth-curtain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "cheesemakers-turning-wheels-in-a-cool-maturing-cave",
-      "title": "Cheesemakers turning wheels in a cool maturing cave",
+      "slug": "scout-leaders-pitching-tents-with-teenagers-on-a-wet-campsite",
+      "title": "Scout leaders pitching tents with teenagers on a wet campsite",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-wheels-in-a-cool-maturing-cave/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/scout-leaders-pitching-tents-with-teenagers-on-a-wet-campsite/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "childminders-settling-toddlers-for-naps-in-a-front-room",
-      "title": "Childminders settling toddlers for naps in a front room",
+      "slug": "seed-savers-sorting-bean-varieties-into-labelled-envelopes",
+      "title": "Seed savers sorting bean varieties into labelled envelopes",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/childminders-settling-toddlers-for-naps-in-a-front-room/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/seed-savers-sorting-bean-varieties-into-labelled-envelopes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "coastguards-watching-radar-screens-through-a-stormy-night",
-      "title": "Coastguards watching radar screens through a stormy night",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/coastguards-watching-radar-screens-through-a-stormy-night/",
+      "slug": "beatrice-overhearing-a-staged-garden-talk-and-vowing-to-tame-her-heart",
+      "title": "Beatrice overhearing a staged garden talk and vowing to tame her heart",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/beatrice-overhearing-a-staged-garden-talk-and-vowing-to-tame-her-heart/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "coopers-raising-barrels-in-a-brewery-yard",
-      "title": "Coopers raising barrels in a brewery yard",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/coopers-raising-barrels-in-a-brewery-yard/",
+      "slug": "billy-budd-striking-a-master-at-arms-before-a-drumhead-court",
+      "title": "Billy Budd striking a master at arms before a drumhead court",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/billy-budd-striking-a-master-at-arms-before-a-drumhead-court/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "crane-operators-signalling-loads-over-a-harbour-construction-site",
-      "title": "Crane operators signalling loads over a harbour construction site",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/crane-operators-signalling-loads-over-a-harbour-construction-site/",
+      "slug": "brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn",
+      "title": "Brutus weighing tyranny against loyalty in an orchard before dawn",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "district-nurses-dressing-leg-ulcers-in-homes-across-a-housing-estate",
-      "title": "District nurses dressing leg ulcers in homes across a housing estate",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/district-nurses-dressing-leg-ulcers-in-homes-across-a-housing-estate/",
+      "slug": "cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria",
+      "title": "Cleopatra dressing as a queen to meet death in a monument at Alexandria",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "drovers-moving-cattle-along-an-ancient-drove-road",
-      "title": "Drovers moving cattle along an ancient drove road",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/drovers-moving-cattle-along-an-ancient-drove-road/",
+      "slug": "cordelia-answering-nothing-in-a-throne-room-divided-by-a-map",
+      "title": "Cordelia answering nothing in a throne room divided by a map",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/cordelia-answering-nothing-in-a-throne-room-divided-by-a-map/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "foragers-gathering-nettles-along-a-hedgerow-in-early-spring",
-      "title": "Foragers gathering nettles along a hedgerow in early spring",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/foragers-gathering-nettles-along-a-hedgerow-in-early-spring/",
+      "slug": "desdemona-singing-of-a-willow-tree-on-the-night-before-murder",
+      "title": "Desdemona singing of a willow tree on the night before murder",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/desdemona-singing-of-a-willow-tree-on-the-night-before-murder/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "gamekeepers-rearing-pheasants-in-woodland-pens",
-      "title": "Gamekeepers rearing pheasants in woodland pens",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/gamekeepers-rearing-pheasants-in-woodland-pens/",
+      "slug": "fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma",
+      "title": "Fabrizio watching lamp signals from a prison tower in Parma",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "glaziers-cutting-panes-for-a-greenhouse-under-repair",
-      "title": "Glaziers cutting panes for a greenhouse under repair",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/glaziers-cutting-panes-for-a-greenhouse-under-repair/",
+      "slug": "hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying",
+      "title": "Hector removing a plumed helmet so his baby son stops crying",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "goatherds-milking-goats-on-a-terraced-hillside",
-      "title": "Goatherds milking goats on a terraced hillside",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/goatherds-milking-goats-on-a-terraced-hillside/",
+      "slug": "jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets",
+      "title": "Jake Barnes and Brett Ashley parting in a taxi through Madrid streets",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "goldsmiths-soldering-chains-at-a-bench-under-bright-lamps",
-      "title": "Goldsmiths soldering chains at a bench under bright lamps",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/goldsmiths-soldering-chains-at-a-bench-under-bright-lamps/",
+      "slug": "janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville",
+      "title": "Janie telling Phoebe a life story on a porch at dusk in Eatonville",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "gravediggers-opening-a-grave-in-frozen-churchyard-soil",
-      "title": "Gravediggers opening a grave in frozen churchyard soil",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/gravediggers-opening-a-grave-in-frozen-churchyard-soil/",
+      "slug": "julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres",
+      "title": "Julien Sorel grasping a hand in a dark garden at Verrieres",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "hedge-layers-bending-stems-along-a-lane-in-winter",
-      "title": "Hedge layers bending stems along a lane in winter",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/hedge-layers-bending-stems-along-a-lane-in-winter/",
+      "slug": "kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it",
+      "title": "Kino hiding a great pearl from buyers who pretend to scorn it",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "jockeys-weighing-in-after-a-race-on-heavy-ground",
-      "title": "Jockeys weighing in after a race on heavy ground",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/jockeys-weighing-in-after-a-race-on-heavy-ground/",
+      "slug": "levin-swinging-a-scythe-among-peasants-in-a-summer-meadow",
+      "title": "Levin swinging a scythe among peasants in a summer meadow",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/levin-swinging-a-scythe-among-peasants-in-a-summer-meadow/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "lamplighters-tending-gas-lamps-in-a-historic-quarter",
-      "title": "Lamplighters tending gas lamps in a historic quarter",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lamplighters-tending-gas-lamps-in-a-historic-quarter/",
+      "slug": "medea-weighing-revenge-against-her-children-in-a-corinth-courtyard",
+      "title": "Medea weighing revenge against her children in a Corinth courtyard",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/medea-weighing-revenge-against-her-children-in-a-corinth-courtyard/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +313,85 @@
       "erros": []
     },
     {
-      "slug": "paramedics-restocking-an-ambulance-between-emergency-calls",
-      "title": "Paramedics restocking an ambulance between emergency calls",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/paramedics-restocking-an-ambulance-between-emergency-calls/",
+      "slug": "molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house",
+      "title": "Molly Bloom saying yes again in bed as dawn nears a Dublin house",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river",
+      "title": "Nick Adams pitching a tent beside a burned town and a cold river",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey",
+      "title": "Oblomov sinking deeper into a sofa while Stolz urges a journey",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates",
+      "title": "Oedipus demanding the truth from a shepherd outside the palace gates",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ophelia-handing-out-herbs-while-singing-in-a-danish-court",
+      "title": "Ophelia handing out herbs while singing in a Danish court",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ophelia-handing-out-herbs-while-singing-in-a-danish-court/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer",
+      "title": "Portia pleading mercy in a Venetian court while dressed as a lawyer",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
