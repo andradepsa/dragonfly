@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 15:09:08 -03",
+  "gerado_em": "2026-12-25 15:13:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19486,
+    "catalogo_total": 19496,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19144
+    "restantes": 19130
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19144",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19130",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "slug": "gabriel-phthalimide-route-toward-primary-amine-through-alkylation-and-hydrazinolysis",
-      "title": "Gabriel phthalimide route toward primary amine through alkylation and hydrazinolysis",
+      "slug": "simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper",
+      "title": "Simmons Smith cyclopropanation of alkene with diiodomethane and zinc copper",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gabriel-phthalimide-route-toward-primary-amine-through-alkylation-and-hydrazinolysis/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -58,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "gattermann-koch-formylation-of-toluene-toward-tolualdehyde-under-carbon-monoxide",
-      "title": "Gattermann Koch formylation of toluene toward tolualdehyde under carbon monoxide",
+      "slug": "skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant",
+      "title": "Skraup quinoline synthesis from aniline glycerol and nitrobenzene oxidant",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gattermann-koch-formylation-of-toluene-toward-tolualdehyde-under-carbon-monoxide/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -73,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "gewald-aminothiophene-synthesis-ketone-nitrile-sulfur-morpholine-system",
-      "title": "Gewald aminothiophene synthesis ketone nitrile sulfur morpholine system",
+      "slug": "sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell",
+      "title": "Sodium chlorate electrolysis chloride solution hypochlorite disproportionation cell",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gewald-aminothiophene-synthesis-ketone-nitrile-sulfur-morpholine-system/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -88,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "glaser-oxidative-coupling-of-terminal-alkyne-toward-conjugated-diyne-product",
-      "title": "Glaser oxidative coupling of terminal alkyne toward conjugated diyne product",
+      "slug": "sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network",
+      "title": "Sol gel silica aerogel drying from tetraethyl orthosilicate gel network",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glaser-oxidative-coupling-of-terminal-alkyne-toward-conjugated-diyne-product/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -103,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "haloform-cleavage-of-acetophenone-with-bromine-toward-benzoate-and-bromoform",
-      "title": "Haloform cleavage of acetophenone with bromine toward benzoate and bromoform",
+      "slug": "soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement",
+      "title": "Soxhlet extraction of seed lipids with hexane toward crude oil measurement",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/haloform-cleavage-of-acetophenone-with-bromine-toward-benzoate-and-bromoform/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -118,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets",
-      "title": "Headspace gas chromatography residual solvent measurement pharmaceutical tablets",
+      "slug": "staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine",
+      "title": "Staudinger reduction of organic azide with triphenylphosphine toward primary amine",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath",
-      "title": "Hot dip galvanizing of steel strip through zinc aluminium bath",
+      "slug": "tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent",
+      "title": "Tebbe methylenation of ester carbonyl toward enol ether titanium reagent",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product",
-      "title": "Hunsdiecker bromination of silver carboxylate toward alkyl bromide product",
+      "slug": "template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal",
+      "title": "Template synthesis mesoporous silica surfactant pores calcination removal",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid",
-      "title": "Kolbe Schmitt carboxylation of phenol with carbon dioxide toward salicylic acid",
+      "slug": "titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation",
+      "title": "Titanium sponge Kroll reduction titanium tetrachloride magnesium vacuum distillation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation",
-      "title": "Lactic acid fermentation of glucose by lactobacillus with calcium carbonate neutralisation",
+      "slug": "ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product",
+      "title": "Ugi four component condensation amine aldehyde acid isocyanide product",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation",
-      "title": "Larock indole synthesis ortho iodoaniline alkyne palladium annulation",
+      "slug": "vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product",
+      "title": "Vilsmeier Haack formylation of pyrrole toward pyrrole carbaldehyde product",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent",
-      "title": "Mitsunobu inversion of secondary alcohol with phthalimide azodicarboxylate reagent",
+      "slug": "wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid",
+      "title": "Wet phosphoric acid production from phosphate rock and sulfuric acid",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts",
-      "title": "Nickel sulfamate electroplating toward low stress deposits on steel parts",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts/",
+      "slug": "active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns",
+      "title": "Active galactic nucleus jet knot proper motion acceleration patterns",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone",
-      "title": "Pauson Khand cycloaddition of enyne with carbon monoxide toward cyclopentenone",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone/",
+      "slug": "axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans",
+      "title": "Axion haloscope resonant cavity tuning noise during dark matter scans",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue",
-      "title": "Pictet Spengler cyclisation of tryptamine with aldehyde toward tetrahydroisoquinoline analogue",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue/",
+      "slug": "bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles",
+      "title": "Bell inequality violation loophole closure with entangled atom ensembles",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend",
-      "title": "Polyurethane foam formation from toluene diisocyanate and polyol blend",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend/",
+      "slug": "binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients",
+      "title": "Binary merger gravitational memory displacement extraction amid detector noise transients",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment",
-      "title": "Propylene oxide production through chlorohydrin route with lime treatment",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment/",
+      "slug": "bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning",
+      "title": "Bismuth antimony thermoelectric drag peak movement with carrier density tuning",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester",
-      "title": "Reformatsky reaction of ethyl bromoacetate with benzaldehyde toward hydroxy ester",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester/",
+      "slug": "bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps",
+      "title": "Bismuth selenide surface Dirac cone warping anisotropy from spin photoemission maps",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +313,10 @@
       "erros": []
     },
     {
-      "slug": "reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde",
-      "title": "Reimer Tiemann formylation of phenol with chloroform toward salicylaldehyde",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde/",
+      "slug": "chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients",
+      "title": "Chalcogenide waveguide acoustic gain bandwidth narrowing under strain gradients",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +328,10 @@
       "erros": []
     },
     {
-      "slug": "ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product",
-      "title": "Ritter reaction of tert butyl alcohol with acetonitrile toward acetamide product",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product/",
+      "slug": "charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics",
+      "title": "Charm baryon lifetime ratios probing spectator quark decay dynamics",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +343,10 @@
       "erros": []
     },
     {
-      "slug": "robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone",
-      "title": "Robinson annulation of cyclohexanone with methyl vinyl ketone toward octalone",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone/",
+      "slug": "cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover",
+      "title": "Cold atom Fermi gas pairing gap spectroscopy across unitarity crossover",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +358,10 @@
       "erros": []
     },
     {
-      "slug": "rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone",
-      "title": "Rubottom oxidation of silyl enol ether toward alpha hydroxy ketone",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone/",
+      "slug": "cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays",
+      "title": "Cosmic ray dipole orientation wander between northern and southern observatory arrays",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +373,10 @@
       "erros": []
     },
     {
-      "slug": "sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol",
-      "title": "Sharpless dihydroxylation of alkene osmium tetroxide chiral ligand diol",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol/",
+      "slug": "diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra",
+      "title": "Diverted tokamak edge pedestal collapse onset under resonant perturbation spectra",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +388,10 @@
       "erros": []
     },
     {
-      "slug": "silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes",
-      "title": "Silicon carbide production Acheson furnace silica coke graphite electrodes",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes/",
+      "slug": "exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene",
+      "title": "Exciton condensation momentum resolved signatures in double layer graphene",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
