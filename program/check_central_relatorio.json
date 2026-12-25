@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 17:08:56 -03",
+  "gerado_em": "2026-12-25 17:15:33 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19831,
+    "catalogo_total": 19841,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18913
+    "restantes": 18899
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18913",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18899",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "slug": "lamprey-oral-disc-suction-rasping-host-tissue-for-blood",
-      "title": "Lamprey oral disc suction rasping host tissue for blood",
+      "slug": "squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly",
+      "title": "Squid chromatophore radial muscles expanding pigment sacs rapidly",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lamprey-oral-disc-suction-rasping-host-tissue-for-blood/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -58,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "lancelet-notochord-swimming-burrowing-in-coarse-sand-beds",
-      "title": "Lancelet notochord swimming burrowing in coarse sand beds",
+      "slug": "synanceia-venom-spines-injecting-toxins-through-dorsal-grooves",
+      "title": "Synanceia venom spines injecting toxins through dorsal grooves",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lancelet-notochord-swimming-burrowing-in-coarse-sand-beds/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/synanceia-venom-spines-injecting-toxins-through-dorsal-grooves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -73,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "lantern-photophore-countershading-erasing-silhouettes-viewed-from-below",
-      "title": "Lantern photophore countershading erasing silhouettes viewed from below",
+      "slug": "syngnathus-male-brood-pouch-nutrient-transfer-to-embryos",
+      "title": "Syngnathus male brood pouch nutrient transfer to embryos",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lantern-photophore-countershading-erasing-silhouettes-viewed-from-below/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/syngnathus-male-brood-pouch-nutrient-transfer-to-embryos/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -88,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "mantis-raptorial-forelegs-folding-spines-around-captured-prey",
-      "title": "Mantis raptorial forelegs folding spines around captured prey",
+      "slug": "tunicate-siphon-currents-and-cellulose-tunic-construction",
+      "title": "Tunicate siphon currents and cellulose tunic construction",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mantis-raptorial-forelegs-folding-spines-around-captured-prey/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tunicate-siphon-currents-and-cellulose-tunic-construction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -103,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks",
-      "title": "Monarch cardenolide sequestration deterring vertebrate predator attacks",
+      "slug": "wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport",
+      "title": "Wolf spider maternal egg sac carrying and spiderling transport",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -118,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "moss-protonema-threads-colonising-bare-damp-soil-surfaces",
-      "title": "Moss protonema threads colonising bare damp soil surfaces",
+      "slug": "wollemi-pine-coppice-shoots-resprouting-after-blaze-damage",
+      "title": "Wollemi pine coppice shoots resprouting after blaze damage",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/moss-protonema-threads-colonising-bare-damp-soil-surfaces/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-coppice-shoots-resprouting-after-blaze-damage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "moth-ear-ultrasound-evasion-triggering-diving-escape-responses",
-      "title": "Moth ear ultrasound evasion triggering diving escape responses",
+      "slug": "yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress",
+      "title": "Yeast cell aggregation settling protecting cells from ethanol stress",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/moth-ear-ultrasound-evasion-triggering-diving-escape-responses/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud",
-      "title": "Mudskipper pelvic appendage crutching across exposed tidal mud",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud/",
+      "slug": "anselm-argues-being-beside-a-painter-sketching-an-unseen-tower",
+      "title": "Anselm argues being beside a painter sketching an unseen tower",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-argues-being-beside-a-painter-sketching-an-unseen-tower/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "odonate-nymph-rectal-gills-pumping-water-for-respiration",
-      "title": "Odonate nymph rectal gills pumping water for respiration",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/odonate-nymph-rectal-gills-pumping-water-for-respiration/",
+      "slug": "aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam",
+      "title": "Aquinas and natural law beside a miller judging a broken dam",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "orb-weaver-web-tension-tuning-prey-vibration-signal-transmission",
-      "title": "Orb weaver web tension tuning prey vibration signal transmission",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/orb-weaver-web-tension-tuning-prey-vibration-signal-transmission/",
+      "slug": "arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square",
+      "title": "Arendt and action beside neighbours debating a new well in a town square",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "oyster-reef-beds-clearing-estuarine-water-column-turbidity",
-      "title": "Oyster reef beds clearing estuarine water column turbidity",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/oyster-reef-beds-clearing-estuarine-water-column-turbidity/",
+      "slug": "beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road",
+      "title": "Beauvoir and freedom beside a cyclist repairing a puncture on a country road",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "portuguese-man-o-war-gas-sac-sailing-across-surface-currents",
-      "title": "Portuguese man o war gas sac sailing across surface currents",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/portuguese-man-o-war-gas-sac-sailing-across-surface-currents/",
+      "slug": "dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream",
+      "title": "Dewey and experience beside children building a dam in a schoolyard stream",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "powdery-mildew-conidia-chains-spreading-across-leaf-surfaces",
-      "title": "Powdery mildew conidia chains spreading across leaf surfaces",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/powdery-mildew-conidia-chains-spreading-across-leaf-surfaces/",
+      "slug": "epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden",
+      "title": "Epicurus sharing bread and olives with neighbours in a walled garden",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "pterois-venomous-dorsal-rays-deterring-reef-predator-attacks",
-      "title": "Pterois venomous dorsal rays deterring reef predator attacks",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pterois-venomous-dorsal-rays-deterring-reef-predator-attacks/",
+      "slug": "foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons",
+      "title": "Foucault and discipline beside a school porter ringing bells between lessons",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells",
-      "title": "Rust fungus haustoria siphoning nutrients from living host cells",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells/",
+      "slug": "heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks",
+      "title": "Heidegger and care beside a signalman watching fog cover the tracks",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues",
-      "title": "Saltmarsh cordgrass aerenchyma oxygenating buried rhizome tissues",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues/",
+      "slug": "heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river",
+      "title": "Heraclitus and becoming beside a ferryman poling across a brown river",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "sargassum-air-bladders-buoying-mats-across-atlantic-gyres",
-      "title": "Sargassum air bladders buoying mats across Atlantic gyres",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sargassum-air-bladders-buoying-mats-across-atlantic-gyres/",
+      "slug": "husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them",
+      "title": "Husserl and bracketing beside a botanist sketching leaves without naming them",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "seadragon-concealment-appendages-swaying-among-kelp-canopy-growth",
-      "title": "Seadragon concealment appendages swaying among kelp canopy growth",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seadragon-concealment-appendages-swaying-among-kelp-canopy-growth/",
+      "slug": "james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse",
+      "title": "James and the will to believe beside a mountaineer crossing a crevasse",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +313,10 @@
       "erros": []
     },
     {
-      "slug": "seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats",
-      "title": "Seagrass meadow carbon burial beneath dense rhizome mats",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats/",
+      "slug": "kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock",
+      "title": "Kant and autonomy beside a clockmaker regulating a tower clock",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +328,10 @@
       "erros": []
     },
     {
-      "slug": "shipworm-gut-symbionts-digesting-cellulose-from-bored-timber",
-      "title": "Shipworm gut symbionts digesting cellulose from bored timber",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shipworm-gut-symbionts-digesting-cellulose-from-bored-timber/",
+      "slug": "kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours",
+      "title": "Kierkegaard and despair beside a clerk copying ledgers after hours",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +343,10 @@
       "erros": []
     },
     {
-      "slug": "silkworm-silk-protein-spinning-through-spinneret-duct-alignment",
-      "title": "Silkworm silk protein spinning through spinneret duct alignment",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/silkworm-silk-protein-spinning-through-spinneret-duct-alignment/",
+      "slug": "levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak",
+      "title": "Levinas and the face beside a nurse washing a patient who cannot speak",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +358,10 @@
       "erros": []
     },
     {
-      "slug": "slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths",
-      "title": "Slime mould plasmodium network optimisation seeking shortest food paths",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths/",
+      "slug": "locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges",
+      "title": "Locke and property beside a gardener enclosing a common plot with hedges",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +373,10 @@
       "erros": []
     },
     {
-      "slug": "smut-fungus-galls-replacing-cereal-grains-with-spore-masses",
-      "title": "Smut fungus galls replacing cereal grains with spore masses",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/smut-fungus-galls-replacing-cereal-grains-with-spore-masses/",
+      "slug": "marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds",
+      "title": "Marcus Aurelius and mortality beside a camp surgeon dressing wounds",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +388,10 @@
       "erros": []
     },
     {
-      "slug": "snowshoe-hare-winter-whitening-under-photoperiod-control-signals",
-      "title": "Snowshoe hare winter whitening under photoperiod control signals",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snowshoe-hare-winter-whitening-under-photoperiod-control-signals/",
+      "slug": "marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy",
+      "title": "Marx and alienation beside a seamstress sewing coats she cannot buy",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

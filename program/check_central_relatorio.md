@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 17:08:56 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 17:15:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19831
+- catalogo_total: 19841
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 17:08:56 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18913
+- restantes: 18899
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18913
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18899
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 17:08:56 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS lamprey-oral-disc-suction-rasping-host-tissue-for-blood
-- titulo: Lamprey oral disc suction rasping host tissue for blood
+### PASS squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly
+- titulo: Squid chromatophore radial muscles expanding pigment sacs rapidly
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lamprey-oral-disc-suction-rasping-host-tissue-for-blood/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly/
 - erro: nenhum
 
-### PASS lancelet-notochord-swimming-burrowing-in-coarse-sand-beds
-- titulo: Lancelet notochord swimming burrowing in coarse sand beds
+### PASS synanceia-venom-spines-injecting-toxins-through-dorsal-grooves
+- titulo: Synanceia venom spines injecting toxins through dorsal grooves
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lancelet-notochord-swimming-burrowing-in-coarse-sand-beds/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/synanceia-venom-spines-injecting-toxins-through-dorsal-grooves/
 - erro: nenhum
 
-### PASS lantern-photophore-countershading-erasing-silhouettes-viewed-from-below
-- titulo: Lantern photophore countershading erasing silhouettes viewed from below
+### PASS syngnathus-male-brood-pouch-nutrient-transfer-to-embryos
+- titulo: Syngnathus male brood pouch nutrient transfer to embryos
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lantern-photophore-countershading-erasing-silhouettes-viewed-from-below/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/syngnathus-male-brood-pouch-nutrient-transfer-to-embryos/
 - erro: nenhum
 
-### PASS mantis-raptorial-forelegs-folding-spines-around-captured-prey
-- titulo: Mantis raptorial forelegs folding spines around captured prey
+### PASS tunicate-siphon-currents-and-cellulose-tunic-construction
+- titulo: Tunicate siphon currents and cellulose tunic construction
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mantis-raptorial-forelegs-folding-spines-around-captured-prey/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tunicate-siphon-currents-and-cellulose-tunic-construction/
 - erro: nenhum
 
-### PASS monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks
-- titulo: Monarch cardenolide sequestration deterring vertebrate predator attacks
+### PASS wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport
+- titulo: Wolf spider maternal egg sac carrying and spiderling transport
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport/
 - erro: nenhum
 
-### PASS moss-protonema-threads-colonising-bare-damp-soil-surfaces
-- titulo: Moss protonema threads colonising bare damp soil surfaces
+### PASS wollemi-pine-coppice-shoots-resprouting-after-blaze-damage
+- titulo: Wollemi pine coppice shoots resprouting after blaze damage
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/moss-protonema-threads-colonising-bare-damp-soil-surfaces/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-coppice-shoots-resprouting-after-blaze-damage/
 - erro: nenhum
 
-### PASS moth-ear-ultrasound-evasion-triggering-diving-escape-responses
-- titulo: Moth ear ultrasound evasion triggering diving escape responses
+### PASS yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress
+- titulo: Yeast cell aggregation settling protecting cells from ethanol stress
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/moth-ear-ultrasound-evasion-triggering-diving-escape-responses/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress/
 - erro: nenhum
 
-### PASS mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud
-- titulo: Mudskipper pelvic appendage crutching across exposed tidal mud
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud/
+### PASS anselm-argues-being-beside-a-painter-sketching-an-unseen-tower
+- titulo: Anselm argues being beside a painter sketching an unseen tower
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-argues-being-beside-a-painter-sketching-an-unseen-tower/
 - erro: nenhum
 
-### PASS odonate-nymph-rectal-gills-pumping-water-for-respiration
-- titulo: Odonate nymph rectal gills pumping water for respiration
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/odonate-nymph-rectal-gills-pumping-water-for-respiration/
+### PASS aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam
+- titulo: Aquinas and natural law beside a miller judging a broken dam
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam/
 - erro: nenhum
 
-### PASS orb-weaver-web-tension-tuning-prey-vibration-signal-transmission
-- titulo: Orb weaver web tension tuning prey vibration signal transmission
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/orb-weaver-web-tension-tuning-prey-vibration-signal-transmission/
+### PASS arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square
+- titulo: Arendt and action beside neighbours debating a new well in a town square
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square/
 - erro: nenhum
 
-### PASS oyster-reef-beds-clearing-estuarine-water-column-turbidity
-- titulo: Oyster reef beds clearing estuarine water column turbidity
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/oyster-reef-beds-clearing-estuarine-water-column-turbidity/
+### PASS beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road
+- titulo: Beauvoir and freedom beside a cyclist repairing a puncture on a country road
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road/
 - erro: nenhum
 
-### PASS portuguese-man-o-war-gas-sac-sailing-across-surface-currents
-- titulo: Portuguese man o war gas sac sailing across surface currents
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/portuguese-man-o-war-gas-sac-sailing-across-surface-currents/
+### PASS dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream
+- titulo: Dewey and experience beside children building a dam in a schoolyard stream
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream/
 - erro: nenhum
 
-### PASS powdery-mildew-conidia-chains-spreading-across-leaf-surfaces
-- titulo: Powdery mildew conidia chains spreading across leaf surfaces
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/powdery-mildew-conidia-chains-spreading-across-leaf-surfaces/
+### PASS epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden
+- titulo: Epicurus sharing bread and olives with neighbours in a walled garden
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden/
 - erro: nenhum
 
-### PASS pterois-venomous-dorsal-rays-deterring-reef-predator-attacks
-- titulo: Pterois venomous dorsal rays deterring reef predator attacks
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pterois-venomous-dorsal-rays-deterring-reef-predator-attacks/
+### PASS foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons
+- titulo: Foucault and discipline beside a school porter ringing bells between lessons
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons/
 - erro: nenhum
 
-### PASS rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells
-- titulo: Rust fungus haustoria siphoning nutrients from living host cells
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells/
+### PASS heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks
+- titulo: Heidegger and care beside a signalman watching fog cover the tracks
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks/
 - erro: nenhum
 
-### PASS saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues
-- titulo: Saltmarsh cordgrass aerenchyma oxygenating buried rhizome tissues
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues/
+### PASS heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river
+- titulo: Heraclitus and becoming beside a ferryman poling across a brown river
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river/
 - erro: nenhum
 
-### PASS sargassum-air-bladders-buoying-mats-across-atlantic-gyres
-- titulo: Sargassum air bladders buoying mats across Atlantic gyres
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sargassum-air-bladders-buoying-mats-across-atlantic-gyres/
+### PASS husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them
+- titulo: Husserl and bracketing beside a botanist sketching leaves without naming them
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them/
 - erro: nenhum
 
-### PASS seadragon-concealment-appendages-swaying-among-kelp-canopy-growth
-- titulo: Seadragon concealment appendages swaying among kelp canopy growth
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/seadragon-concealment-appendages-swaying-among-kelp-canopy-growth/
+### PASS james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse
+- titulo: James and the will to believe beside a mountaineer crossing a crevasse
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse/
 - erro: nenhum
 
-### PASS seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats
-- titulo: Seagrass meadow carbon burial beneath dense rhizome mats
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats/
+### PASS kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock
+- titulo: Kant and autonomy beside a clockmaker regulating a tower clock
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock/
 - erro: nenhum
 
-### PASS shipworm-gut-symbionts-digesting-cellulose-from-bored-timber
-- titulo: Shipworm gut symbionts digesting cellulose from bored timber
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/shipworm-gut-symbionts-digesting-cellulose-from-bored-timber/
+### PASS kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours
+- titulo: Kierkegaard and despair beside a clerk copying ledgers after hours
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours/
 - erro: nenhum
 
-### PASS silkworm-silk-protein-spinning-through-spinneret-duct-alignment
-- titulo: Silkworm silk protein spinning through spinneret duct alignment
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/silkworm-silk-protein-spinning-through-spinneret-duct-alignment/
+### PASS levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak
+- titulo: Levinas and the face beside a nurse washing a patient who cannot speak
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak/
 - erro: nenhum
 
-### PASS slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths
-- titulo: Slime mould plasmodium network optimisation seeking shortest food paths
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths/
+### PASS locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges
+- titulo: Locke and property beside a gardener enclosing a common plot with hedges
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges/
 - erro: nenhum
 
-### PASS smut-fungus-galls-replacing-cereal-grains-with-spore-masses
-- titulo: Smut fungus galls replacing cereal grains with spore masses
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/smut-fungus-galls-replacing-cereal-grains-with-spore-masses/
+### PASS marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds
+- titulo: Marcus Aurelius and mortality beside a camp surgeon dressing wounds
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds/
 - erro: nenhum
 
-### PASS snowshoe-hare-winter-whitening-under-photoperiod-control-signals
-- titulo: Snowshoe hare winter whitening under photoperiod control signals
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/snowshoe-hare-winter-whitening-under-photoperiod-control-signals/
+### PASS marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy
+- titulo: Marx and alienation beside a seamstress sewing coats she cannot buy
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy/
 - erro: nenhum
