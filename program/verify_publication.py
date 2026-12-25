@@ -92,7 +92,7 @@ def verify(a,ids,base):
             if sec["title"] not in flat: e.append(f"PDF missing section: {sec['title']}")
         if a["author"] in flat: e.append("author name must not appear in the paper (journal name + ORCID only)")
     from generate_article import article_base
-    _canon=f"https://d-fly.pages.dev/articles/{a['slug']}/"
+    _canon=f"https://andradepsa.github.io/fly/articles/{a['slug']}/"
     _pdf=f"{article_base(a)}/articles/{a['slug']}/article.pdf"
     for label,needle in [("title",a["title"]),("author",a["author"]),("ORCID",CFG["author_orcid"]),
         ("abstract",a["abstract"][:80]),("Dragonfly code visible",display_code(ids.get("code",""))),
