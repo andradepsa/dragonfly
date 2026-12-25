@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 17:39:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 17:43:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19984
+- catalogo_total: 20004
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 17:39:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18874
+- restantes: 18870
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18874
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18870
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 17:39:34 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS clark-ocone-formula-and-martingale-representation-in-brownian-markets
-- titulo: Clark Ocone formula and martingale representation in Brownian markets
+### PASS ray-knight-theorems-and-local-times-of-bessel-processes
+- titulo: Ray Knight theorems and local times of Bessel processes
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/clark-ocone-formula-and-martingale-representation-in-brownian-markets/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ray-knight-theorems-and-local-times-of-bessel-processes/
 - erro: nenhum
 
-### PASS coifman-inequality-and-sharp-maximal-function-estimates
-- titulo: Coifman inequality and sharp maximal function estimates
+### PASS rost-barrier-embedding-and-reversed-time-martingale-constructions
+- titulo: Rost barrier embedding and reversed time martingale constructions
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/coifman-inequality-and-sharp-maximal-function-estimates/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rost-barrier-embedding-and-reversed-time-martingale-constructions/
 - erro: nenhum
 
-### PASS corona-theorem-and-bezout-equations-in-bounded-analytic-functions
-- titulo: Corona theorem and Bezout equations in bounded analytic functions
+### PASS rubio-de-francia-square-function-estimates-for-disjoint-intervals
+- titulo: Rubio de Francia square function estimates for disjoint intervals
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/corona-theorem-and-bezout-equations-in-bounded-analytic-functions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rubio-de-francia-square-function-estimates-for-disjoint-intervals/
 - erro: nenhum
 
-### PASS cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis
-- titulo: Cotlar Stein lemma and almost orthogonality in harmonic analysis
+### PASS sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces
+- titulo: Sarason compactness criterion and vanishing mean oscillation spaces
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces/
 - erro: nenhum
 
-### PASS davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions
-- titulo: Davey Stewartson system and lump solutions in two spatial dimensions
+### PASS schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane
+- titulo: Schlag local smoothing estimates and circular maximal operators in the plane
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane/
 - erro: nenhum
 
-### PASS david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals
-- titulo: David Journe T one theorem and weak boundedness for singular integrals
+### PASS skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space
+- titulo: Skorokhod integral and anticipative stochastic calculus on Wiener space
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space/
 - erro: nenhum
 
-### PASS frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs
-- titulo: Frieze Kannan weak regularity and cut norm approximations for dense graphs
+### PASS stein-wainger-oscillatory-integrals-and-maximal-operators-along-curves
+- titulo: Stein Wainger oscillatory integrals and maximal operators along curves
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stein-wainger-oscillatory-integrals-and-maximal-operators-along-curves/
 - erro: nenhum
 
-### PASS furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations
-- titulo: Furstenberg Katznelson theorem and multidimensional Szemeredi generalizations
+### PASS vervaat-transformation-and-brownian-excursion-decomposition-at-the-minimum
+- titulo: Vervaat transformation and Brownian excursion decomposition at the minimum
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/vervaat-transformation-and-brownian-excursion-decomposition-at-the-minimum/
 - erro: nenhum
 
-### PASS guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space
-- titulo: Guth Katz polynomial partitioning and incidence bounds for lines in space
+### PASS whitham-modulation-theory-and-dispersive-shock-waves-in-integrable-pdes
+- titulo: Whitham modulation theory and dispersive shock waves in integrable PDEs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/whitham-modulation-theory-and-dispersive-shock-waves-in-integrable-pdes/
 - erro: nenhum
 
-### PASS hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces
-- titulo: Hardy Littlewood maximal theorem and covering lemmas in doubling spaces
+### PASS williams-decomposition-and-bessel-bridges-at-last-exit-times
+- titulo: Williams decomposition and Bessel bridges at last exit times
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/williams-decomposition-and-bessel-bridges-at-last-exit-times/
 - erro: nenhum
 
-### PASS host-kra-seminorms-and-characteristic-factors-in-ergodic-averages
-- titulo: Host Kra seminorms and characteristic factors in ergodic averages
+### PASS ziegler-inverse-theorem-and-polynomial-nilsequence-correlations
+- titulo: Ziegler inverse theorem and polynomial nilsequence correlations
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/host-kra-seminorms-and-characteristic-factors-in-ergodic-averages/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ziegler-inverse-theorem-and-polynomial-nilsequence-correlations/
 - erro: nenhum
 
-### PASS hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals
-- titulo: Hunter Saxton equation and energy concentration in nematic liquid crystals
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals/
+### PASS ainda-assim-and-the-walker-who-keeps-going-through-the-rain
+- titulo: Ainda assim and the walker who keeps going through the rain
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-assim-and-the-walker-who-keeps-going-through-the-rain/
 - erro: nenhum
 
-### PASS inverse-scattering-transform-and-miura-map-for-kdv-type-equations
-- titulo: Inverse scattering transform and Miura map for KdV type equations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/inverse-scattering-transform-and-miura-map-for-kdv-type-equations/
+### PASS antes-de-tudo-and-the-breath-taken-before-the-hard-news
+- titulo: Antes de tudo and the breath taken before the hard news
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/antes-de-tudo-and-the-breath-taken-before-the-hard-news/
 - erro: nenhum
 
-### PASS jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses
-- titulo: Jacod Shiryaev criteria and absolute continuity under enlargement hypotheses
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses/
+### PASS ao-pe-da-letra-and-the-recipe-read-without-a-single-change
+- titulo: Ao pe da letra and the recipe read without a single change
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-pe-da-letra-and-the-recipe-read-without-a-single-change/
 - erro: nenhum
 
-### PASS jeulin-lemma-and-initial-enlargement-of-stochastic-bases
-- titulo: Jeulin lemma and initial enlargement of stochastic bases
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/jeulin-lemma-and-initial-enlargement-of-stochastic-bases/
+### PASS bem-feito-and-the-lesson-cheered-after-a-careless-fall
+- titulo: Bem feito and the lesson cheered after a careless fall
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bem-feito-and-the-lesson-cheered-after-a-careless-fall/
 - erro: nenhum
 
-### PASS john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions
-- titulo: John Nirenberg inequality and exponential integrability of BMO functions
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions/
+### PASS boca-a-boca-and-the-news-that-travelled-faster-than-the-bus
+- titulo: Boca a boca and the news that travelled faster than the bus
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/boca-a-boca-and-the-news-that-travelled-faster-than-the-bus/
 - erro: nenhum
 
-### PASS kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons
-- titulo: Kadomtsev Petviashvili equation and transverse instability of line solitons
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons/
+### PASS cara-a-cara-and-the-talk-held-without-a-screen-between-chairs
+- titulo: Cara a cara and the talk held without a screen between chairs
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cara-a-cara-and-the-talk-held-without-a-screen-between-chairs/
 - erro: nenhum
 
-### PASS kato-square-root-problem-and-riesz-transforms-on-sectorial-operators
-- titulo: Kato square root problem and Riesz transforms on sectorial operators
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kato-square-root-problem-and-riesz-transforms-on-sectorial-operators/
+### PASS cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season
+- titulo: Cedo ou tarde and the seed that answers after the dry season
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season/
 - erro: nenhum
 
-### PASS knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions
-- titulo: Knight theorem and orthogonal continuous local martingales in several dimensions
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions/
+### PASS chega-de-and-the-hand-raised-to-end-the-noise
+- titulo: Chega de and the hand raised to end the noise
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chega-de-and-the-hand-raised-to-end-the-noise/
 - erro: nenhum
 
-### PASS krein-strings-and-inverse-spectral-theory-for-krein-feller-operators
-- titulo: Krein strings and inverse spectral theory for Krein Feller operators
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/krein-strings-and-inverse-spectral-theory-for-krein-feller-operators/
+### PASS daqui-a-pouco-and-the-soup-promised-while-the-table-is-set
+- titulo: Daqui a pouco and the soup promised while the table is set
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/daqui-a-pouco-and-the-soup-promised-while-the-table-is-set/
 - erro: nenhum
 
-### PASS lax-pairs-and-zero-curvature-representations-of-integrable-systems
-- titulo: Lax pairs and zero curvature representations of integrable systems
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-pairs-and-zero-curvature-representations-of-integrable-systems/
+### PASS dar-atencao-and-the-ear-lent-to-a-quiet-student
+- titulo: Dar atencao and the ear lent to a quiet student
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-atencao-and-the-ear-lent-to-a-quiet-student/
 - erro: nenhum
 
-### PASS marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation
-- titulo: Marchenko equation and soliton solutions of Korteweg de Vries equation
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation/
+### PASS dar-errado-and-the-cake-that-sank-in-the-middle
+- titulo: Dar errado and the cake that sank in the middle
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-errado-and-the-cake-that-sank-in-the-middle/
 - erro: nenhum
 
-### PASS novikov-criterion-and-uniform-integrability-of-exponential-local-martingales
-- titulo: Novikov criterion and uniform integrability of exponential local martingales
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-criterion-and-uniform-integrability-of-exponential-local-martingales/
+### PASS dar-trabalho-and-the-old-gate-that-needs-two-hands
+- titulo: Dar trabalho and the old gate that needs two hands
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-trabalho-and-the-old-gate-that-needs-two-hands/
 - erro: nenhum
 
-### PASS pitman-theorem-and-path-transformations-of-brownian-motion-with-drift
-- titulo: Pitman theorem and path transformations of Brownian motion with drift
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pitman-theorem-and-path-transformations-of-brownian-motion-with-drift/
+### PASS dar-uma-mao-and-the-ladder-held-while-a-neighbour-climbs
+- titulo: Dar uma mao and the ladder held while a neighbour climbs
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-uma-mao-and-the-ladder-held-while-a-neighbour-climbs/
 - erro: nenhum

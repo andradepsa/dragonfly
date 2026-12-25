@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 17:39:34 -03",
+  "gerado_em": "2026-12-25 17:43:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19984,
+    "catalogo_total": 20004,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18874
+    "restantes": 18870
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18874",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18870",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "slug": "clark-ocone-formula-and-martingale-representation-in-brownian-markets",
-      "title": "Clark Ocone formula and martingale representation in Brownian markets",
+      "slug": "ray-knight-theorems-and-local-times-of-bessel-processes",
+      "title": "Ray Knight theorems and local times of Bessel processes",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/clark-ocone-formula-and-martingale-representation-in-brownian-markets/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ray-knight-theorems-and-local-times-of-bessel-processes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -58,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "coifman-inequality-and-sharp-maximal-function-estimates",
-      "title": "Coifman inequality and sharp maximal function estimates",
+      "slug": "rost-barrier-embedding-and-reversed-time-martingale-constructions",
+      "title": "Rost barrier embedding and reversed time martingale constructions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coifman-inequality-and-sharp-maximal-function-estimates/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rost-barrier-embedding-and-reversed-time-martingale-constructions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -73,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "corona-theorem-and-bezout-equations-in-bounded-analytic-functions",
-      "title": "Corona theorem and Bezout equations in bounded analytic functions",
+      "slug": "rubio-de-francia-square-function-estimates-for-disjoint-intervals",
+      "title": "Rubio de Francia square function estimates for disjoint intervals",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/corona-theorem-and-bezout-equations-in-bounded-analytic-functions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rubio-de-francia-square-function-estimates-for-disjoint-intervals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -88,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis",
-      "title": "Cotlar Stein lemma and almost orthogonality in harmonic analysis",
+      "slug": "sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces",
+      "title": "Sarason compactness criterion and vanishing mean oscillation spaces",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -103,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions",
-      "title": "Davey Stewartson system and lump solutions in two spatial dimensions",
+      "slug": "schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane",
+      "title": "Schlag local smoothing estimates and circular maximal operators in the plane",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -118,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals",
-      "title": "David Journe T one theorem and weak boundedness for singular integrals",
+      "slug": "skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space",
+      "title": "Skorokhod integral and anticipative stochastic calculus on Wiener space",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs",
-      "title": "Frieze Kannan weak regularity and cut norm approximations for dense graphs",
+      "slug": "stein-wainger-oscillatory-integrals-and-maximal-operators-along-curves",
+      "title": "Stein Wainger oscillatory integrals and maximal operators along curves",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stein-wainger-oscillatory-integrals-and-maximal-operators-along-curves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations",
-      "title": "Furstenberg Katznelson theorem and multidimensional Szemeredi generalizations",
+      "slug": "vervaat-transformation-and-brownian-excursion-decomposition-at-the-minimum",
+      "title": "Vervaat transformation and Brownian excursion decomposition at the minimum",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/vervaat-transformation-and-brownian-excursion-decomposition-at-the-minimum/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space",
-      "title": "Guth Katz polynomial partitioning and incidence bounds for lines in space",
+      "slug": "whitham-modulation-theory-and-dispersive-shock-waves-in-integrable-pdes",
+      "title": "Whitham modulation theory and dispersive shock waves in integrable PDEs",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/whitham-modulation-theory-and-dispersive-shock-waves-in-integrable-pdes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces",
-      "title": "Hardy Littlewood maximal theorem and covering lemmas in doubling spaces",
+      "slug": "williams-decomposition-and-bessel-bridges-at-last-exit-times",
+      "title": "Williams decomposition and Bessel bridges at last exit times",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/williams-decomposition-and-bessel-bridges-at-last-exit-times/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "host-kra-seminorms-and-characteristic-factors-in-ergodic-averages",
-      "title": "Host Kra seminorms and characteristic factors in ergodic averages",
+      "slug": "ziegler-inverse-theorem-and-polynomial-nilsequence-correlations",
+      "title": "Ziegler inverse theorem and polynomial nilsequence correlations",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/host-kra-seminorms-and-characteristic-factors-in-ergodic-averages/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ziegler-inverse-theorem-and-polynomial-nilsequence-correlations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals",
-      "title": "Hunter Saxton equation and energy concentration in nematic liquid crystals",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals/",
+      "slug": "ainda-assim-and-the-walker-who-keeps-going-through-the-rain",
+      "title": "Ainda assim and the walker who keeps going through the rain",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-assim-and-the-walker-who-keeps-going-through-the-rain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "inverse-scattering-transform-and-miura-map-for-kdv-type-equations",
-      "title": "Inverse scattering transform and Miura map for KdV type equations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/inverse-scattering-transform-and-miura-map-for-kdv-type-equations/",
+      "slug": "antes-de-tudo-and-the-breath-taken-before-the-hard-news",
+      "title": "Antes de tudo and the breath taken before the hard news",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/antes-de-tudo-and-the-breath-taken-before-the-hard-news/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses",
-      "title": "Jacod Shiryaev criteria and absolute continuity under enlargement hypotheses",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses/",
+      "slug": "ao-pe-da-letra-and-the-recipe-read-without-a-single-change",
+      "title": "Ao pe da letra and the recipe read without a single change",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-pe-da-letra-and-the-recipe-read-without-a-single-change/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "jeulin-lemma-and-initial-enlargement-of-stochastic-bases",
-      "title": "Jeulin lemma and initial enlargement of stochastic bases",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jeulin-lemma-and-initial-enlargement-of-stochastic-bases/",
+      "slug": "bem-feito-and-the-lesson-cheered-after-a-careless-fall",
+      "title": "Bem feito and the lesson cheered after a careless fall",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bem-feito-and-the-lesson-cheered-after-a-careless-fall/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions",
-      "title": "John Nirenberg inequality and exponential integrability of BMO functions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions/",
+      "slug": "boca-a-boca-and-the-news-that-travelled-faster-than-the-bus",
+      "title": "Boca a boca and the news that travelled faster than the bus",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/boca-a-boca-and-the-news-that-travelled-faster-than-the-bus/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons",
-      "title": "Kadomtsev Petviashvili equation and transverse instability of line solitons",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons/",
+      "slug": "cara-a-cara-and-the-talk-held-without-a-screen-between-chairs",
+      "title": "Cara a cara and the talk held without a screen between chairs",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cara-a-cara-and-the-talk-held-without-a-screen-between-chairs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "kato-square-root-problem-and-riesz-transforms-on-sectorial-operators",
-      "title": "Kato square root problem and Riesz transforms on sectorial operators",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kato-square-root-problem-and-riesz-transforms-on-sectorial-operators/",
+      "slug": "cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season",
+      "title": "Cedo ou tarde and the seed that answers after the dry season",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +313,10 @@
       "erros": []
     },
     {
-      "slug": "knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions",
-      "title": "Knight theorem and orthogonal continuous local martingales in several dimensions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions/",
+      "slug": "chega-de-and-the-hand-raised-to-end-the-noise",
+      "title": "Chega de and the hand raised to end the noise",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/chega-de-and-the-hand-raised-to-end-the-noise/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +328,10 @@
       "erros": []
     },
     {
-      "slug": "krein-strings-and-inverse-spectral-theory-for-krein-feller-operators",
-      "title": "Krein strings and inverse spectral theory for Krein Feller operators",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/krein-strings-and-inverse-spectral-theory-for-krein-feller-operators/",
+      "slug": "daqui-a-pouco-and-the-soup-promised-while-the-table-is-set",
+      "title": "Daqui a pouco and the soup promised while the table is set",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/daqui-a-pouco-and-the-soup-promised-while-the-table-is-set/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +343,10 @@
       "erros": []
     },
     {
-      "slug": "lax-pairs-and-zero-curvature-representations-of-integrable-systems",
-      "title": "Lax pairs and zero curvature representations of integrable systems",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-pairs-and-zero-curvature-representations-of-integrable-systems/",
+      "slug": "dar-atencao-and-the-ear-lent-to-a-quiet-student",
+      "title": "Dar atencao and the ear lent to a quiet student",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-atencao-and-the-ear-lent-to-a-quiet-student/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +358,10 @@
       "erros": []
     },
     {
-      "slug": "marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation",
-      "title": "Marchenko equation and soliton solutions of Korteweg de Vries equation",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation/",
+      "slug": "dar-errado-and-the-cake-that-sank-in-the-middle",
+      "title": "Dar errado and the cake that sank in the middle",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-errado-and-the-cake-that-sank-in-the-middle/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +373,10 @@
       "erros": []
     },
     {
-      "slug": "novikov-criterion-and-uniform-integrability-of-exponential-local-martingales",
-      "title": "Novikov criterion and uniform integrability of exponential local martingales",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-criterion-and-uniform-integrability-of-exponential-local-martingales/",
+      "slug": "dar-trabalho-and-the-old-gate-that-needs-two-hands",
+      "title": "Dar trabalho and the old gate that needs two hands",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-trabalho-and-the-old-gate-that-needs-two-hands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +388,10 @@
       "erros": []
     },
     {
-      "slug": "pitman-theorem-and-path-transformations-of-brownian-motion-with-drift",
-      "title": "Pitman theorem and path transformations of Brownian motion with drift",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pitman-theorem-and-path-transformations-of-brownian-motion-with-drift/",
+      "slug": "dar-uma-mao-and-the-ladder-held-while-a-neighbour-climbs",
+      "title": "Dar uma mao and the ladder held while a neighbour climbs",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-uma-mao-and-the-ladder-held-while-a-neighbour-climbs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
