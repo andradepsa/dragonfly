@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 16:48:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 16:53:21 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19783
+- catalogo_total: 19788
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 16:48:08 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18961
+- restantes: 18942
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18961
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18942
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 16:48:08 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder
-- titulo: Zinc oxide calcination of carbonate ore toward pigment grade powder
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder/
+### PASS quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses
+- titulo: Quantum annealing freeze out dynamics in transverse Ising spin glasses
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses/
 - erro: nenhum
 
-### PASS accretion-column-luminosity-oscillation-in-x-ray-pulsars
-- titulo: Accretion column luminosity oscillation in X ray pulsars
+### PASS quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals
+- titulo: Quantum dot blinking intermittency in cadmium selenide nanocrystals
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/accretion-column-luminosity-oscillation-in-x-ray-pulsars/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals/
 - erro: nenhum
 
-### PASS atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes
-- titulo: Atmospheric neutrino mass ordering sensitivity in ice based telescopes
+### PASS quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators
+- titulo: Quantum noise squeezing spectrum in optomechanical membrane resonators
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators/
 - erro: nenhum
 
-### PASS atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles
-- titulo: Atom interferometer phase sensitivity in cold rubidium ensembles
+### PASS random-laser-mode-competition-in-disordered-zinc-oxide-powders
+- titulo: Random laser mode competition in disordered zinc oxide powders
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/random-laser-mode-competition-in-disordered-zinc-oxide-powders/
 - erro: nenhum
 
-### PASS bell-correlation-visibility-in-entangled-photon-pair-sources
-- titulo: Bell correlation visibility in entangled photon pair sources
+### PASS solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures
+- titulo: Solar prominence eruption onset in sheared arcade magnetic structures
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bell-correlation-visibility-in-entangled-photon-pair-sources/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures/
 - erro: nenhum
 
-### PASS charm-meson-mixing-parameter-constraints-from-decay-time-analyses
-- titulo: Charm meson mixing parameter constraints from decay time analyses
+### PASS sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces
+- titulo: Sum frequency upconversion yield in gallium arsenide metasurfaces
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/charm-meson-mixing-parameter-constraints-from-decay-time-analyses/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces/
 - erro: nenhum
 
-### PASS coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging
-- titulo: Coherent anti Stokes Raman contrast in lipid droplet imaging
+### PASS terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals
+- titulo: Terahertz emission amplitude in zinc telluride electro optic crystals
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals/
 - erro: nenhum
 
-### PASS dark-photon-resonance-search-in-electron-positron-annihilation-scans
-- titulo: Dark photon resonance search in electron positron annihilation scans
+### PASS topological-insulator-surface-state-spin-texture-in-bismuth-selenide
+- titulo: Topological insulator surface state spin texture in bismuth selenide
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/topological-insulator-surface-state-spin-texture-in-bismuth-selenide/
 - erro: nenhum
 
-### PASS domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets
-- titulo: Domain wall creep exponent in cobalt platinum multilayer magnets
+### PASS trapped-ion-gate-error-scaling-in-calcium-ion-chains
+- titulo: Trapped ion gate error scaling in calcium ion chains
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/trapped-ion-gate-error-scaling-in-calcium-ion-chains/
 - erro: nenhum
 
-### PASS dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas
-- titulo: Dust acoustic wave dispersion in strongly coupled complex plasmas
+### PASS w-boson-mass-measurement-tension-in-hadron-collider-datasets
+- titulo: W boson mass measurement tension in hadron collider datasets
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/w-boson-mass-measurement-tension-in-hadron-collider-datasets/
 - erro: nenhum
 
-### PASS heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals
-- titulo: Heavy fermion mass enhancement in ytterbium rhodium disilicide crystals
+### PASS white-dwarf-crystallisation-onset-in-old-stellar-populations
+- titulo: White dwarf crystallisation onset in old stellar populations
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallisation-onset-in-old-stellar-populations/
 - erro: nenhum
 
-### PASS helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources
-- titulo: Helicon wave antenna coupling resistance in argon plasma sources
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources/
+### PASS acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh
+- titulo: Acehnese pepper customs and port captain fees near Banda Aceh
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh/
 - erro: nenhum
 
-### PASS infrared-spectral-blanketing-by-heavy-r-process-ejecta
-- titulo: Infrared spectral blanketing by heavy r process ejecta
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/infrared-spectral-blanketing-by-heavy-r-process-ejecta/
+### PASS albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder
+- titulo: Albanian clan kanun compensation and blood feud mediation near Shkoder
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder/
 - erro: nenhum
 
-### PASS interstellar-dust-extinction-curve-toward-hot-subdwarf-stars
-- titulo: Interstellar dust extinction curve toward hot subdwarf stars
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-extinction-curve-toward-hot-subdwarf-stars/
+### PASS apache-ration-tickets-and-scout-pay-rolls-near-san-carlos
+- titulo: Apache ration tickets and scout pay rolls near San Carlos
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/apache-ration-tickets-and-scout-pay-rolls-near-san-carlos/
 - erro: nenhum
 
-### PASS ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas
-- titulo: Ion temperature gradient turbulence saturation in stellarator plasmas
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas/
+### PASS boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom
+- titulo: Boer republic landdrost court records and commando levies near Potchefstroom
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom/
 - erro: nenhum
 
-### PASS laser-induced-breakdown-threshold-in-transparent-dielectric-solids
-- titulo: Laser induced breakdown threshold in transparent dielectric solids
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/laser-induced-breakdown-threshold-in-transparent-dielectric-solids/
+### PASS burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava
+- titulo: Burmese ahmudan service groups and royal granary issues near Ava
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava/
 - erro: nenhum
 
-### PASS near-infrared-absorption-band-shape-in-water-vapour-spectroscopy
-- titulo: Near infrared absorption band shape in water vapour spectroscopy
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/near-infrared-absorption-band-shape-in-water-vapour-spectroscopy/
+### PASS cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer
+- titulo: Cheyenne dog soldier society camp police rosters near Lame Deer
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer/
 - erro: nenhum
 
-### PASS nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals
-- titulo: Nematic susceptibility anisotropy in barium iron arsenide pnictide crystals
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals/
+### PASS choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville
+- titulo: Choctaw annuity goods distributions and district chief accounts near Doaksville
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville/
 - erro: nenhum
 
-### PASS nuclear-spin-coherence-in-silicon-carbide-colour-centres
-- titulo: Nuclear spin coherence in silicon carbide colour centres
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/nuclear-spin-coherence-in-silicon-carbide-colour-centres/
+### PASS guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua
+- titulo: Guatemalan cochineal growers and indigo vat accounts near Antigua
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua/
 - erro: nenhum
 
-### PASS photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms
-- titulo: Photon bunching statistics in resonant emission from single trapped atoms
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms/
+### PASS iroquois-wampum-belt-records-and-council-protocols-near-onondaga
+- titulo: Iroquois wampum belt records and council protocols near Onondaga
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/iroquois-wampum-belt-records-and-council-protocols-near-onondaga/
 - erro: nenhum
 
-### PASS photonic-qubit-loss-tolerance-in-measurement-based-computing
-- titulo: Photonic qubit loss tolerance in measurement based computing
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-qubit-loss-tolerance-in-measurement-based-computing/
+### PASS kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg
+- titulo: Kazakh zhuz tribute herds and fort trade permits near Orenburg
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg/
 - erro: nenhum
 
-### PASS planetary-nebula-expansion-velocity-in-evolved-low-mass-stars
-- titulo: Planetary nebula expansion velocity in evolved low mass stars
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/planetary-nebula-expansion-velocity-in-evolved-low-mass-stars/
+### PASS kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz
+- titulo: Kurdish emirate fortress stores and tribal tribute near Rawandiz
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz/
 - erro: nenhum
 
-### PASS primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps
-- titulo: Primordial gravitational wave curl pattern search in polarised sky maps
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps/
+### PASS makassarese-prau-trade-licences-and-debt-pledges-near-gowa
+- titulo: Makassarese prau trade licences and debt pledges near Gowa
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/makassarese-prau-trade-licences-and-debt-pledges-near-gowa/
 - erro: nenhum
 
-### PASS proton-decay-lifetime-search-in-water-cherenkov-detectors
-- titulo: Proton decay lifetime search in water Cherenkov detectors
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/proton-decay-lifetime-search-in-water-cherenkov-detectors/
+### PASS malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca
+- titulo: Malay sultanate shahbandar customs and tin pledges near Malacca
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca/
 - erro: nenhum

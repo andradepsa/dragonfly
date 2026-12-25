@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 16:48:08 -03",
+  "gerado_em": "2026-12-25 16:53:21 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19783,
+    "catalogo_total": 19788,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18961
+    "restantes": 18942
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18961",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18942",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "slug": "zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder",
-      "title": "Zinc oxide calcination of carbonate ore toward pigment grade powder",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder/",
+      "slug": "quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses",
+      "title": "Quantum annealing freeze out dynamics in transverse Ising spin glasses",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -58,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "accretion-column-luminosity-oscillation-in-x-ray-pulsars",
-      "title": "Accretion column luminosity oscillation in X ray pulsars",
+      "slug": "quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals",
+      "title": "Quantum dot blinking intermittency in cadmium selenide nanocrystals",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/accretion-column-luminosity-oscillation-in-x-ray-pulsars/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -73,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes",
-      "title": "Atmospheric neutrino mass ordering sensitivity in ice based telescopes",
+      "slug": "quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators",
+      "title": "Quantum noise squeezing spectrum in optomechanical membrane resonators",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -88,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles",
-      "title": "Atom interferometer phase sensitivity in cold rubidium ensembles",
+      "slug": "random-laser-mode-competition-in-disordered-zinc-oxide-powders",
+      "title": "Random laser mode competition in disordered zinc oxide powders",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/random-laser-mode-competition-in-disordered-zinc-oxide-powders/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -103,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "bell-correlation-visibility-in-entangled-photon-pair-sources",
-      "title": "Bell correlation visibility in entangled photon pair sources",
+      "slug": "solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures",
+      "title": "Solar prominence eruption onset in sheared arcade magnetic structures",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bell-correlation-visibility-in-entangled-photon-pair-sources/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -118,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "charm-meson-mixing-parameter-constraints-from-decay-time-analyses",
-      "title": "Charm meson mixing parameter constraints from decay time analyses",
+      "slug": "sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces",
+      "title": "Sum frequency upconversion yield in gallium arsenide metasurfaces",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/charm-meson-mixing-parameter-constraints-from-decay-time-analyses/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging",
-      "title": "Coherent anti Stokes Raman contrast in lipid droplet imaging",
+      "slug": "terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals",
+      "title": "Terahertz emission amplitude in zinc telluride electro optic crystals",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "dark-photon-resonance-search-in-electron-positron-annihilation-scans",
-      "title": "Dark photon resonance search in electron positron annihilation scans",
+      "slug": "topological-insulator-surface-state-spin-texture-in-bismuth-selenide",
+      "title": "Topological insulator surface state spin texture in bismuth selenide",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/topological-insulator-surface-state-spin-texture-in-bismuth-selenide/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets",
-      "title": "Domain wall creep exponent in cobalt platinum multilayer magnets",
+      "slug": "trapped-ion-gate-error-scaling-in-calcium-ion-chains",
+      "title": "Trapped ion gate error scaling in calcium ion chains",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/trapped-ion-gate-error-scaling-in-calcium-ion-chains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas",
-      "title": "Dust acoustic wave dispersion in strongly coupled complex plasmas",
+      "slug": "w-boson-mass-measurement-tension-in-hadron-collider-datasets",
+      "title": "W boson mass measurement tension in hadron collider datasets",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/w-boson-mass-measurement-tension-in-hadron-collider-datasets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals",
-      "title": "Heavy fermion mass enhancement in ytterbium rhodium disilicide crystals",
+      "slug": "white-dwarf-crystallisation-onset-in-old-stellar-populations",
+      "title": "White dwarf crystallisation onset in old stellar populations",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallisation-onset-in-old-stellar-populations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources",
-      "title": "Helicon wave antenna coupling resistance in argon plasma sources",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources/",
+      "slug": "acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh",
+      "title": "Acehnese pepper customs and port captain fees near Banda Aceh",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "infrared-spectral-blanketing-by-heavy-r-process-ejecta",
-      "title": "Infrared spectral blanketing by heavy r process ejecta",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/infrared-spectral-blanketing-by-heavy-r-process-ejecta/",
+      "slug": "albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder",
+      "title": "Albanian clan kanun compensation and blood feud mediation near Shkoder",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "interstellar-dust-extinction-curve-toward-hot-subdwarf-stars",
-      "title": "Interstellar dust extinction curve toward hot subdwarf stars",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-extinction-curve-toward-hot-subdwarf-stars/",
+      "slug": "apache-ration-tickets-and-scout-pay-rolls-near-san-carlos",
+      "title": "Apache ration tickets and scout pay rolls near San Carlos",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/apache-ration-tickets-and-scout-pay-rolls-near-san-carlos/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas",
-      "title": "Ion temperature gradient turbulence saturation in stellarator plasmas",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas/",
+      "slug": "boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom",
+      "title": "Boer republic landdrost court records and commando levies near Potchefstroom",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "laser-induced-breakdown-threshold-in-transparent-dielectric-solids",
-      "title": "Laser induced breakdown threshold in transparent dielectric solids",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-induced-breakdown-threshold-in-transparent-dielectric-solids/",
+      "slug": "burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava",
+      "title": "Burmese ahmudan service groups and royal granary issues near Ava",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "near-infrared-absorption-band-shape-in-water-vapour-spectroscopy",
-      "title": "Near infrared absorption band shape in water vapour spectroscopy",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/near-infrared-absorption-band-shape-in-water-vapour-spectroscopy/",
+      "slug": "cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer",
+      "title": "Cheyenne dog soldier society camp police rosters near Lame Deer",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals",
-      "title": "Nematic susceptibility anisotropy in barium iron arsenide pnictide crystals",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals/",
+      "slug": "choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville",
+      "title": "Choctaw annuity goods distributions and district chief accounts near Doaksville",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +313,10 @@
       "erros": []
     },
     {
-      "slug": "nuclear-spin-coherence-in-silicon-carbide-colour-centres",
-      "title": "Nuclear spin coherence in silicon carbide colour centres",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nuclear-spin-coherence-in-silicon-carbide-colour-centres/",
+      "slug": "guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua",
+      "title": "Guatemalan cochineal growers and indigo vat accounts near Antigua",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +328,10 @@
       "erros": []
     },
     {
-      "slug": "photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms",
-      "title": "Photon bunching statistics in resonant emission from single trapped atoms",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms/",
+      "slug": "iroquois-wampum-belt-records-and-council-protocols-near-onondaga",
+      "title": "Iroquois wampum belt records and council protocols near Onondaga",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/iroquois-wampum-belt-records-and-council-protocols-near-onondaga/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +343,10 @@
       "erros": []
     },
     {
-      "slug": "photonic-qubit-loss-tolerance-in-measurement-based-computing",
-      "title": "Photonic qubit loss tolerance in measurement based computing",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-qubit-loss-tolerance-in-measurement-based-computing/",
+      "slug": "kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg",
+      "title": "Kazakh zhuz tribute herds and fort trade permits near Orenburg",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +358,10 @@
       "erros": []
     },
     {
-      "slug": "planetary-nebula-expansion-velocity-in-evolved-low-mass-stars",
-      "title": "Planetary nebula expansion velocity in evolved low mass stars",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/planetary-nebula-expansion-velocity-in-evolved-low-mass-stars/",
+      "slug": "kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz",
+      "title": "Kurdish emirate fortress stores and tribal tribute near Rawandiz",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +373,10 @@
       "erros": []
     },
     {
-      "slug": "primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps",
-      "title": "Primordial gravitational wave curl pattern search in polarised sky maps",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps/",
+      "slug": "makassarese-prau-trade-licences-and-debt-pledges-near-gowa",
+      "title": "Makassarese prau trade licences and debt pledges near Gowa",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/makassarese-prau-trade-licences-and-debt-pledges-near-gowa/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +388,10 @@
       "erros": []
     },
     {
-      "slug": "proton-decay-lifetime-search-in-water-cherenkov-detectors",
-      "title": "Proton decay lifetime search in water Cherenkov detectors",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/proton-decay-lifetime-search-in-water-cherenkov-detectors/",
+      "slug": "malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca",
+      "title": "Malay sultanate shahbandar customs and tin pledges near Malacca",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
