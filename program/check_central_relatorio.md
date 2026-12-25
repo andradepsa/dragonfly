@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 20:43:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 20:48:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20522
+- catalogo_total: 20532
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 20:43:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 23
 - falharam: 2
-- restantes: 18595
+- restantes: 18582
 
 ## Prova
-- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 18595
+- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 18582
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -36,140 +36,140 @@ Data/hora: 2026-12-25 20:43:33 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1075/i
 - erro: malformed DOI: 10.1075/i
 
-### PASS genre-based-english-writing-modelling-joint-construction
-- titulo: Genre-Based English Writing Instruction: Modelling, Joint Construction and Independent Texts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/genre-based-english-writing-modelling-joint-construction/
-- erro: nenhum
-
-### PASS written-corrective-feedback-english-focused-correction-use
-- titulo: Written Corrective Feedback in English: Focused Correction Learners Actually Use
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/written-corrective-feedback-english-focused-correction-use/
-- erro: nenhum
-
-### PASS goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings
-- titulo: Goss zeta values and Bernoulli Carlitz numbers over rational rings
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings/
-- erro: nenhum
-
-### PASS image-caption-grounding-for-museum-photographs-described-to-blind-visitors
-- titulo: Image caption grounding for museum photographs described to blind visitors
+### PASS speech-diarisation-errors-in-council-meeting-transcripts-with-overlapping-speakers
+- titulo: Speech diarisation errors in council meeting transcripts with overlapping speakers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/image-caption-grounding-for-museum-photographs-described-to-blind-visitors/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-errors-in-council-meeting-transcripts-with-overlapping-speakers/
 - erro: nenhum
 
-### PASS wait-time-english-classroom-questioning-silence-thinking
-- titulo: Wait Time in English Classroom Questioning: Silence, Thinking and Wider Participation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/wait-time-english-classroom-questioning-silence-thinking/
+### PASS bovespa-stock-exchange-trading-floor-brazil-1968-2008
+- titulo: Bovespa Stock Exchange: Trading Floors, Privatisation Shares and Electronic Markets in Brazil, 1968-2008
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bovespa-stock-exchange-trading-floor-brazil-1968-2008/
 - erro: nenhum
 
-### PASS exit-tickets-hinge-questions-english-formative-decisions
-- titulo: Exit Tickets and Hinge Questions in English: Minute-by-Minute Formative Decisions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/exit-tickets-hinge-questions-english-formative-decisions/
-- erro: nenhum
-
-### PASS flipped-english-lessons-explanation-home-practice-class
-- titulo: Flipped English Lessons: Moving Explanation Home and Practice into Class
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/flipped-english-lessons-explanation-home-practice-class/
-- erro: nenhum
-
-### PASS virtual-exchange-english-learners-structured-online-dialogue
-- titulo: Virtual Exchange for English Learners: Structured Online Dialogue Across Borders
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/virtual-exchange-english-learners-structured-online-dialogue/
-- erro: nenhum
-
-### PASS anderson-motives-and-transcendence-of-special-values-in-positive-characteristic
-- titulo: Anderson motives and transcendence of special values in positive characteristic
+### PASS kolyvagin-euler-systems-and-rank-bounds-for-elliptic-curves
+- titulo: Kolyvagin Euler systems and rank bounds for elliptic curves
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/anderson-motives-and-transcendence-of-special-values-in-positive-characteristic/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kolyvagin-euler-systems-and-rank-bounds-for-elliptic-curves/
 - erro: nenhum
 
-### PASS k-means-seeding-stability-for-customer-segmentation-in-a-credit-union
-- titulo: K means seeding stability for customer segmentation in a credit union
+### PASS voronoi-diagram-updates-for-ambulance-station-placement-as-suburbs-grow
+- titulo: Voronoi diagram updates for ambulance station placement as suburbs grow
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/k-means-seeding-stability-for-customer-segmentation-in-a-credit-union/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/voronoi-diagram-updates-for-ambulance-station-placement-as-suburbs-grow/
 - erro: nenhum
 
-### PASS peer-feedback-english-writing-training-reviewers-usable-comments
-- titulo: Peer Feedback in English Writing Classes: Training Reviewers to Give Usable Comments
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/peer-feedback-english-writing-training-reviewers-usable-comments/
+### PASS anvisa-sanitary-surveillance-medicines-food-brazil-1999-2015
+- titulo: ANVISA and Sanitary Surveillance: Medicines, Food and Health Regulation in Brazil, 1999-2015
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/anvisa-sanitary-surveillance-medicines-food-brazil-1999-2015/
 - erro: nenhum
 
-### PASS transplant-coordinators-english-organ-offer-waiting-list-calls
-- titulo: English for Transplant Coordinators: Organ Offers, Waiting Lists and Midnight Calls
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/transplant-coordinators-english-organ-offer-waiting-list-calls/
-- erro: nenhum
-
-### PASS spinal-cord-rehabilitation-english-bladder-bowel-wheelchair-transfers
-- titulo: English for Spinal Cord Rehabilitation: Bladder, Bowel, Skin and Wheelchair Transfers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/spinal-cord-rehabilitation-english-bladder-bowel-wheelchair-transfers/
-- erro: nenhum
-
-### PASS sepsis-recognition-english-ward-nurses-escalation-antibiotics
-- titulo: English for Sepsis Recognition: Ward Nurses, Escalation Calls and Antibiotic Timing
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sepsis-recognition-english-ward-nurses-escalation-antibiotics/
-- erro: nenhum
-
-### PASS neonatal-unit-english-parents-incubator-feeding-updates
-- titulo: English in the Neonatal Unit: Parents, Incubators, Feeding Plans and Daily Updates
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/neonatal-unit-english-parents-incubator-feeding-updates/
-- erro: nenhum
-
-### PASS drinfeld-modules-and-shtuka-cohomology-over-curves-in-characteristic-p
-- titulo: Drinfeld modules and shtuka cohomology over curves in characteristic p
+### PASS gross-zagier-formula-and-heights-of-heegner-points
+- titulo: Gross Zagier formula and heights of Heegner points
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/drinfeld-modules-and-shtuka-cohomology-over-curves-in-characteristic-p/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gross-zagier-formula-and-heights-of-heegner-points/
 - erro: nenhum
 
-### PASS hospice-nurses-english-comfort-goals-family-meetings
-- titulo: English for Hospice Nurses: Comfort Goals, Family Meetings and Gentle Prognosis Talk
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hospice-nurses-english-comfort-goals-family-meetings/
+### PASS treaty-saint-germain-1919-austria-habsburg-succession-borders
+- titulo: The Treaty of Saint-Germain 1919: Austria, Habsburg Succession and New Borders
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-saint-germain-1919-austria-habsburg-succession-borders/
 - erro: nenhum
 
-### PASS fertility-clinic-english-ivf-cycle-embryo-transfer-instructions
-- titulo: English in the Fertility Clinic: IVF Cycles, Embryo Transfer and Honest Chances
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fertility-clinic-english-ivf-cycle-embryo-transfer-instructions/
+### PASS treaty-jassy-1792-russia-ottoman-dniester-frontier-moldavia
+- titulo: The Treaty of Jassy 1792: Russia, the Ottoman Empire and the Dniester Frontier
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-jassy-1792-russia-ottoman-dniester-frontier-moldavia/
 - erro: nenhum
 
-### PASS endoscopy-nurses-english-sedation-consent-bowel-preparation
-- titulo: English for Endoscopy Nurses: Sedation, Consent and Bowel Preparation Instructions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/endoscopy-nurses-english-sedation-consent-bowel-preparation/
-- erro: nenhum
-
-### PASS lubin-tate-groups-and-local-class-theory-via-formal-modules
-- titulo: Lubin Tate groups and local class theory via formal modules
+### PASS borcherds-products-and-heegner-divisors-on-orthogonal-modular-varieties
+- titulo: Borcherds products and Heegner divisors on orthogonal modular varieties
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lubin-tate-groups-and-local-class-theory-via-formal-modules/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/borcherds-products-and-heegner-divisors-on-orthogonal-modular-varieties/
 - erro: nenhum
 
-### PASS swap-thrashing-detection-in-virtual-desktops-for-remote-examination-sessions
-- titulo: Swap thrashing detection in virtual desktops for remote examination sessions
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/swap-thrashing-detection-in-virtual-desktops-for-remote-examination-sessions/
+### PASS treaty-karlowitz-1699-ottoman-habsburg-hungary-border-settlement
+- titulo: The Treaty of Karlowitz 1699: Ottoman Retreat, Habsburg Hungary and Border Settlement
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-karlowitz-1699-ottoman-habsburg-hungary-border-settlement/
 - erro: nenhum
 
-### PASS perrin-riou-regulators-and-big-exponential-maps-in-iwasawa-modules
-- titulo: Perrin Riou regulators and big exponential maps in Iwasawa modules
+### PASS treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement
+- titulo: The Treaties of Nijmegen 1678: France, the Dutch Republic and the Spanish Netherlands
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement/
+- erro: nenhum
+
+### PASS treaty-campo-formio-1797-france-austria-venice-partition-italy
+- titulo: The Treaty of Campo Formio 1797: France, Austria and the Partition of Venice
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-campo-formio-1797-france-austria-venice-partition-italy/
+- erro: nenhum
+
+### PASS peace-amiens-1802-britain-france-colonial-restitution-naval-truce
+- titulo: The Peace of Amiens 1802: Britain, France, Colonial Restitution and Naval Truce
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/peace-amiens-1802-britain-france-colonial-restitution-naval-truce/
+- erro: nenhum
+
+### PASS telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000
+- titulo: Telecurso Distance Education: Television Classrooms and Adult Learners in Brazil, 1978-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000/
+- erro: nenhum
+
+### PASS cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000
+- titulo: Cursinhos and Vestibular Preparation: Private Courses and Student Mobility in Brazil, 1950-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000/
+- erro: nenhum
+
+### PASS pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900
+- titulo: Pasquin Lampoons, Satirical Sheets and Political Scandal in Brazil, 1820-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900/
+- erro: nenhum
+
+### PASS folhetim-serial-novels-newspapers-readers-brazil-1840-1910
+- titulo: Folhetim Serial Novels, Newspaper Readers and Urban Imagination in Brazil, 1840-1910
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/folhetim-serial-novels-newspapers-readers-brazil-1840-1910/
+- erro: nenhum
+
+### PASS theta-correspondence-and-howe-duality-for-dual-pairs
+- titulo: Theta correspondence and Howe duality for dual pairs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/perrin-riou-regulators-and-big-exponential-maps-in-iwasawa-modules/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/theta-correspondence-and-howe-duality-for-dual-pairs/
 - erro: nenhum
 
-### PASS mazur-control-theorem-and-selmer-corank-growth-in-towers
-- titulo: Mazur control theorem and Selmer corank growth in towers
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mazur-control-theorem-and-selmer-corank-growth-in-towers/
+### PASS almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950
+- titulo: Almanacs in Brazilian Print: Calendars, Astrology and Household Advice, 1800-1950
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950/
+- erro: nenhum
+
+### PASS carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980
+- titulo: Carimbo Dance in Amazonian Coastal Communities: Drums, Festivals and Migration, 1900-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980/
+- erro: nenhum
+
+### PASS jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970
+- titulo: Jongo Circles, Afro-Brazilian Drums and Ancestral Memory in Southeast Brazil, 1800-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970/
+- erro: nenhum
+
+### PASS repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980
+- titulo: Repente Cantadores in Northeastern Brazil: Improvised Verses, Fairs and Radio, 1900-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980/
+- erro: nenhum
+
+### PASS congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950
+- titulo: Congada Festivals, Afro-Brazilian Catholic Brotherhoods and Crowned Kings in Brazil, 1700-1950
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950/
 - erro: nenhum
