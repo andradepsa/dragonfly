@@ -538,7 +538,7 @@ scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"
 <link rel="preconnect" href="https://andradepsa.github.io" crossorigin>
 {head_extra_for(base + "scoreboard.html", name + " — Scoreboard", "Articles published today, by discipline, with the 10 latest articles.")}
 <style>{CSS}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid var(--border);padding:8px 10px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{font-weight:700;color:var(--gold)}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 14px;cursor:pointer}}button:hover{{border-color:var(--gold)}}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🏆 {name} — Scoreboard</h1><p>Articles published today (UTC), by discipline. Updates automatically.</p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>{name} — Scoreboard</h1><p>Articles published today (UTC), by discipline. Updates automatically.</p></header>
 {nav}<main id="main">
 <p><button id="refresh" type="button">Refresh</button> <span id="updated" aria-live="polite"></span></p>
 <table><thead><tr><th>Discipline</th><th>Today (UTC)</th><th>Start–end (UTC)</th></tr></thead>

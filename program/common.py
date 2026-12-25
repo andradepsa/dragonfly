@@ -149,12 +149,12 @@ def resolve_code(bindings,code):
     return bindings.get(bare_code(code))
 
 # Site menu (Paulo 2026-12-21): whole site, two rows of five.
-# Row 1: Home + trophy, Start here, Sources, Statistics, Policies.
+# Row 1: Home, Start here, Sources, Statistics, Policies.
 # Row 2: Organization chart, Atom feed, OAI-PMH, Sitemap, Identifier resolver.
 SITE_NAV_CSS=("nav.sitenav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px 14px;margin:16px 0}"
  "nav.sitenav a{margin:0}nav.sitenav .home{white-space:nowrap}"
  "@media(max-width:680px){nav.sitenav{display:flex;flex-wrap:wrap;gap:6px 14px}}")
-def site_nav(prefix="",trophy=True):
+def site_nav(prefix="",trophy=False):
     home=prefix or "./"
     cup=f'<a class="trophy"  href="{prefix}scoreboard.html" aria-label="Scoreboard" title="Scoreboard">\U0001f3c6</a>' if trophy else ''
     return ('<nav class="sitenav" aria-label="Site">'

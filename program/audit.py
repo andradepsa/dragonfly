@@ -92,8 +92,8 @@ check("statistics worker: all vectors, bots separated, discipline-scoped paper",
           "DISCIPLINES"]) and json.loads((R/"_routes.json").read_text())["include"] == ["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and "serveUrn" in worker)
 idx = (R/"index.html").read_text(encoding="utf-8")
 sb=(R/"scoreboard.html").read_text(encoding="utf-8") if (R/"scoreboard.html").exists() else ""
-pcheck("scoreboard: trophy menu, today/start-end no-Total by discipline, latest 10, auto+button, thin 14",
-      (lambda: 'class="trophy" href="scoreboard.html" aria-label="Scoreboard" title="Scoreboard">🏆</a>' in idx and
+pcheck("scoreboard: no trophy menu, today/start-end no-Total by discipline, latest 10, auto+button, thin 14",
+      (lambda: 'class="trophy"' not in idx and 'scoreboard.html" aria-label="Scoreboard"' not in idx and
       all(x in sb for x in ["Scoreboard","Today (UTC)","Start–end (UTC)","Latest 10 articles","setInterval(load,60000)",'id="refresh"']) and
       "<li>No articles published yet" not in idx and '<ol id="latest"><li>No articles' not in sb and
       "up to 10 to 15" not in idx and "Falta" not in (R/"organograma.html").read_text(encoding="utf-8") and
