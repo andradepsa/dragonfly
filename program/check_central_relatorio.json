@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 14:26:24 -03",
+  "gerado_em": "2026-12-25 14:30:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19316,
+    "catalogo_total": 19327,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,334 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19216
+    "restantes": 19202
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19216",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19202",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "cover-systems-sticky-cover-flanking-destructible-cover-design",
-      "title": "Sticky Cover, Blind Fire and Flanking: Designing Readable Cover Systems in Third-Person Shooters",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cover-systems-sticky-cover-flanking-destructible-cover-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fishing-minigames-timing-tension-rarity-collection-design",
-      "title": "Timing, Tension, and the Rare Catch: Fishing Minigames Between Relaxation and Grind",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fishing-minigames-timing-tension-rarity-collection-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "boss-rush-modes-resource-carryover-mastery-accessibility",
-      "title": "Boss rush modes: resource carryover, mastery loops, and accessible endurance",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/boss-rush-modes-resource-carryover-mastery-accessibility/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cooking-systems-food-buffs-recipes-ingredient-economies-stacking",
-      "title": "The price of lunch: cooking systems, food buffs, ingredient economies, and the stacking rules that decide whether preparation is a choice",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cooking-systems-food-buffs-recipes-ingredient-economies-stacking/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "transmogrification-wardrobe-systems-stats-silhouette-identity",
-      "title": "Wearing the wrong armour on purpose: transmogrification, wardrobe systems, and the split between stats and silhouette",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/transmogrification-wardrobe-systems-stats-silhouette-identity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "inventory-grid-management-tetris-spatial-packing-decisions",
-      "title": "The backpack is a board: inventory grid management, item shapes, and the price of sorting friction",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/inventory-grid-management-tetris-spatial-packing-decisions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lockpicking-minigames-sweet-spot-tension-feedback-skill",
-      "title": "Feeling for the sweet spot: lockpicking minigames, tension feedback, and whose skill is being tested",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/lockpicking-minigames-sweet-spot-tension-feedback-skill/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reading-the-board-backwards-reverse-planning-cooperative-puzzle-games",
-      "title": "Reading the Board Backwards: Reverse Planning in Cooperative Puzzle Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ghost-racing-asynchronous-rivals-time-trial-design",
-      "title": "Racing a recording: ghost rivals, stored laps, and honest time trials",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/ghost-racing-asynchronous-rivals-time-trial-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grappling-hook-traversal-swing-physics-anchor-momentum-readability",
-      "title": "Swinging on a readable line: grappling hooks, anchors, and momentum",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-swing-physics-anchor-momentum-readability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vehicle-drifting-handling-design-slip-angle-counter-steer",
-      "title": "Sideways on purpose: drifting and vehicle handling design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/vehicle-drifting-handling-design-slip-angle-counter-steer/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pet-companion-ai-care-autonomy-trust-game-design",
-      "title": "A creature that needs you: pet companion artificial intelligence, care, autonomy, and trust",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/pet-companion-ai-care-autonomy-trust-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "destructible-terrain-digging-tunnels-collapse-readability",
-      "title": "Digging through the level: destructible terrain, tunnels and collapse that stay readable",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/destructible-terrain-digging-tunnels-collapse-readability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grading-apologies-from-desculpa-to-sinto-muito",
-      "title": "Grading Apologies from Desculpa to Sinto Muito",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/grading-apologies-from-desculpa-to-sinto-muito/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "andar-plus-gerund-and-dispersed-activity",
-      "title": "Andar plus Gerund and Dispersed Activity",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/andar-plus-gerund-and-dispersed-activity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arabic-loanwords-and-the-al-prefix-fossil",
-      "title": "Arabic Loanwords and the Al- Prefix Fossil",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/arabic-loanwords-and-the-al-prefix-fossil/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mesoclisis-as-a-surviving-formal-register-marker",
-      "title": "Mesoclisis as a Surviving Formal Register Marker",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/mesoclisis-as-a-surviving-formal-register-marker/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "narrow-focus-and-pitch-accents-on-constituents",
-      "title": "Narrow Focus and Pitch Accents on Constituents",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/narrow-focus-and-pitch-accents-on-constituents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portunhol-at-the-brazilian-uruguayan-border",
-      "title": "Portunhol at the Brazilian-Uruguayan Border",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portunhol-at-the-brazilian-uruguayan-border/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "proclisis-and-enclisis-as-atlantic-syntax-dividers",
-      "title": "Proclisis and Enclisis as Atlantic Syntax Dividers",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/proclisis-and-enclisis-as-atlantic-syntax-dividers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voltar-a-plus-infinitive-and-presupposed-repetition",
-      "title": "Voltar A plus Infinitive and Presupposed Repetition",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-a-plus-infinitive-and-presupposed-repetition/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mobile-flashcards-notifications-and-microlearning-on-commutes",
-      "title": "Mobile Flashcards, Notifications and Microlearning on Commutes",
+      "slug": "refusals-postponement-and-softeners-in-invitations-between-friends",
+      "title": "Refusals, Postponement and Softeners in Invitations Between Friends",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/mobile-flashcards-notifications-and-microlearning-on-commutes/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/refusals-postponement-and-softeners-in-invitations-between-friends/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "book-reviews-plot-summary-and-evaluative-adjectives",
-      "title": "Book Reviews, Plot Summary and Evaluative Adjectives",
+      "slug": "accent-intelligibility-and-comprehensibility-in-international-classrooms",
+      "title": "Accent, Intelligibility and Comprehensibility in International Classrooms",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/book-reviews-plot-summary-and-evaluative-adjectives/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/accent-intelligibility-and-comprehensibility-in-international-classrooms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "colour-terms-metaphor-and-evaluation-in-fashion-journalism",
-      "title": "Colour Terms, Metaphor and Evaluation in Fashion Journalism",
+      "slug": "comparative-constructions-and-the-rhetoric-of-product-reviews",
+      "title": "Comparative Constructions and the Rhetoric of Product Reviews",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/colour-terms-metaphor-and-evaluation-in-fashion-journalism/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/comparative-constructions-and-the-rhetoric-of-product-reviews/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +68,325 @@
       "erros": []
     },
     {
-      "slug": "cover-letters-achievement-verbs-and-the-selling-of-experience",
-      "title": "Cover Letters, Achievement Verbs and the Selling of Experience",
+      "slug": "final-consonants-plural-endings-and-the-grammar-listeners-hear",
+      "title": "Final Consonants, Plural Endings and the Grammar Listeners Hear",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cover-letters-achievement-verbs-and-the-selling-of-experience/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/final-consonants-plural-endings-and-the-grammar-listeners-hear/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory",
+      "title": "Fronted Negative Phrases, Auxiliary Reversal and Rhetorical Emphasis in Oratory",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "podcast-introductions-signposting-and-listener-loyalty",
+      "title": "Podcast Introductions, Signposting and Listener Loyalty",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/podcast-introductions-signposting-and-listener-loyalty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "world-englishes-local-norms-and-the-ownership-of-correctness",
+      "title": "World Englishes, Local Norms and the Ownership of Correctness",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/world-englishes-local-norms-and-the-ownership-of-correctness/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene",
+      "title": "2-Bromobutane elimination with potassium tert-butoxide favouring the less substituted alkene",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers",
+      "title": "HKUST-1 copper trimesate framework porosity from paddlewheel nodes and carboxylate linkers",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "freelance-translators-and-reputation-scores-on-digital-marketplaces",
+      "title": "Freelance Translators and Reputation Scores on Digital Marketplaces",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/freelance-translators-and-reputation-scores-on-digital-marketplaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks",
+      "title": "Rubber Erasers and Pencil Marks: Abrasion, Smearing and School Desks",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "invincibility-frames-recovery-windows-action-game-design",
+      "title": "Brief immunity after harm: recovery windows that keep action readable",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/invincibility-frames-recovery-windows-action-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "circle-theorems-inscribed-angles-subtending-the-same-chord",
+      "title": "Circle Theorems: Inscribed Angles Subtending the Same Chord",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr",
+      "title": "Dune Slack Wetlands Between Parabolic Dunes at Merthyr Mawr",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands",
+      "title": "Snowpatch Vegetation and Late Lying Snowbeds in the Scottish Highlands",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cycling-superhighways-and-commuter-catchments-in-copenhagen",
+      "title": "Cycling Superhighways and Commuter Catchments in Copenhagen",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cycling-superhighways-and-commuter-catchments-in-copenhagen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway",
+      "title": "Turlough Flooding Rhythms in the Limestone Lowlands of Galway",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "groundwater-sapping-alcoves-in-the-colorado-plateau",
+      "title": "Groundwater Sapping Alcoves in the Colorado Plateau",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/groundwater-sapping-alcoves-in-the-colorado-plateau/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quarry-restoration-and-calcareous-grassland-creation-in-the-mendips",
+      "title": "Quarry Restoration and Calcareous Grassland Creation in the Mendips",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/quarry-restoration-and-calcareous-grassland-creation-in-the-mendips/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heritage-shophouse-conservation-and-rent-pressure-in-george-town",
+      "title": "Heritage Shophouse Conservation and Rent Pressure in George Town",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/heritage-shophouse-conservation-and-rent-pressure-in-george-town/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "suburban-retrofit-and-cul-de-sac-connectivity-in-canberra",
+      "title": "Suburban Retrofit and Cul-de-Sac Connectivity in Canberra",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/suburban-retrofit-and-cul-de-sac-connectivity-in-canberra/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes",
+      "title": "Wind-Excavated Hollows and Natterjack Pools Behind Formby Foredunes",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "artificial-snow-release-keeping-high-alpine-roads-open",
+      "title": "Artificial Snow Release Keeping High Alpine Roads Open",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/artificial-snow-release-keeping-high-alpine-roads-open/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "raised-beach-notches-recording-former-shorelines-on-islay",
+      "title": "Raised Beach Notches Recording Former Shorelines on Islay",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/raised-beach-notches-recording-former-shorelines-on-islay/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam",
+      "title": "Sluice Calendars Balancing Shrimp Ponds Against Paddy in Coastal Vietnam",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

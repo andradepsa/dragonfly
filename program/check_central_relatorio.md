@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 14:26:24 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 14:30:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19316
+- catalogo_total: 19327
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-25 14:26:24 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19216
+- restantes: 19202
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19216
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19202
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS cover-systems-sticky-cover-flanking-destructible-cover-design
-- titulo: Sticky Cover, Blind Fire and Flanking: Designing Readable Cover Systems in Third-Person Shooters
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cover-systems-sticky-cover-flanking-destructible-cover-design/
-- erro: nenhum
-
-### PASS fishing-minigames-timing-tension-rarity-collection-design
-- titulo: Timing, Tension, and the Rare Catch: Fishing Minigames Between Relaxation and Grind
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fishing-minigames-timing-tension-rarity-collection-design/
-- erro: nenhum
-
-### PASS boss-rush-modes-resource-carryover-mastery-accessibility
-- titulo: Boss rush modes: resource carryover, mastery loops, and accessible endurance
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/boss-rush-modes-resource-carryover-mastery-accessibility/
-- erro: nenhum
-
-### PASS cooking-systems-food-buffs-recipes-ingredient-economies-stacking
-- titulo: The price of lunch: cooking systems, food buffs, ingredient economies, and the stacking rules that decide whether preparation is a choice
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cooking-systems-food-buffs-recipes-ingredient-economies-stacking/
-- erro: nenhum
-
-### PASS transmogrification-wardrobe-systems-stats-silhouette-identity
-- titulo: Wearing the wrong armour on purpose: transmogrification, wardrobe systems, and the split between stats and silhouette
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/transmogrification-wardrobe-systems-stats-silhouette-identity/
-- erro: nenhum
-
-### PASS inventory-grid-management-tetris-spatial-packing-decisions
-- titulo: The backpack is a board: inventory grid management, item shapes, and the price of sorting friction
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/inventory-grid-management-tetris-spatial-packing-decisions/
-- erro: nenhum
-
-### PASS lockpicking-minigames-sweet-spot-tension-feedback-skill
-- titulo: Feeling for the sweet spot: lockpicking minigames, tension feedback, and whose skill is being tested
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/lockpicking-minigames-sweet-spot-tension-feedback-skill/
-- erro: nenhum
-
-### PASS reading-the-board-backwards-reverse-planning-cooperative-puzzle-games
-- titulo: Reading the Board Backwards: Reverse Planning in Cooperative Puzzle Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/
-- erro: nenhum
-
-### PASS ghost-racing-asynchronous-rivals-time-trial-design
-- titulo: Racing a recording: ghost rivals, stored laps, and honest time trials
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/ghost-racing-asynchronous-rivals-time-trial-design/
-- erro: nenhum
-
-### PASS grappling-hook-traversal-swing-physics-anchor-momentum-readability
-- titulo: Swinging on a readable line: grappling hooks, anchors, and momentum
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-swing-physics-anchor-momentum-readability/
-- erro: nenhum
-
-### PASS vehicle-drifting-handling-design-slip-angle-counter-steer
-- titulo: Sideways on purpose: drifting and vehicle handling design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/vehicle-drifting-handling-design-slip-angle-counter-steer/
-- erro: nenhum
-
-### PASS pet-companion-ai-care-autonomy-trust-game-design
-- titulo: A creature that needs you: pet companion artificial intelligence, care, autonomy, and trust
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/pet-companion-ai-care-autonomy-trust-game-design/
-- erro: nenhum
-
-### PASS destructible-terrain-digging-tunnels-collapse-readability
-- titulo: Digging through the level: destructible terrain, tunnels and collapse that stay readable
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/destructible-terrain-digging-tunnels-collapse-readability/
-- erro: nenhum
-
-### PASS grading-apologies-from-desculpa-to-sinto-muito
-- titulo: Grading Apologies from Desculpa to Sinto Muito
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/grading-apologies-from-desculpa-to-sinto-muito/
-- erro: nenhum
-
-### PASS andar-plus-gerund-and-dispersed-activity
-- titulo: Andar plus Gerund and Dispersed Activity
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/andar-plus-gerund-and-dispersed-activity/
-- erro: nenhum
-
-### PASS arabic-loanwords-and-the-al-prefix-fossil
-- titulo: Arabic Loanwords and the Al- Prefix Fossil
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/arabic-loanwords-and-the-al-prefix-fossil/
-- erro: nenhum
-
-### PASS mesoclisis-as-a-surviving-formal-register-marker
-- titulo: Mesoclisis as a Surviving Formal Register Marker
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/mesoclisis-as-a-surviving-formal-register-marker/
-- erro: nenhum
-
-### PASS narrow-focus-and-pitch-accents-on-constituents
-- titulo: Narrow Focus and Pitch Accents on Constituents
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/narrow-focus-and-pitch-accents-on-constituents/
-- erro: nenhum
-
-### PASS portunhol-at-the-brazilian-uruguayan-border
-- titulo: Portunhol at the Brazilian-Uruguayan Border
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portunhol-at-the-brazilian-uruguayan-border/
-- erro: nenhum
-
-### PASS proclisis-and-enclisis-as-atlantic-syntax-dividers
-- titulo: Proclisis and Enclisis as Atlantic Syntax Dividers
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/proclisis-and-enclisis-as-atlantic-syntax-dividers/
-- erro: nenhum
-
-### PASS voltar-a-plus-infinitive-and-presupposed-repetition
-- titulo: Voltar A plus Infinitive and Presupposed Repetition
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-a-plus-infinitive-and-presupposed-repetition/
-- erro: nenhum
-
-### PASS mobile-flashcards-notifications-and-microlearning-on-commutes
-- titulo: Mobile Flashcards, Notifications and Microlearning on Commutes
+### PASS refusals-postponement-and-softeners-in-invitations-between-friends
+- titulo: Refusals, Postponement and Softeners in Invitations Between Friends
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/mobile-flashcards-notifications-and-microlearning-on-commutes/
+- url: https://andradepsa.github.io/dragonfly-english/articles/refusals-postponement-and-softeners-in-invitations-between-friends/
 - erro: nenhum
 
-### PASS book-reviews-plot-summary-and-evaluative-adjectives
-- titulo: Book Reviews, Plot Summary and Evaluative Adjectives
+### PASS accent-intelligibility-and-comprehensibility-in-international-classrooms
+- titulo: Accent, Intelligibility and Comprehensibility in International Classrooms
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/book-reviews-plot-summary-and-evaluative-adjectives/
+- url: https://andradepsa.github.io/dragonfly-english/articles/accent-intelligibility-and-comprehensibility-in-international-classrooms/
 - erro: nenhum
 
-### PASS colour-terms-metaphor-and-evaluation-in-fashion-journalism
-- titulo: Colour Terms, Metaphor and Evaluation in Fashion Journalism
+### PASS comparative-constructions-and-the-rhetoric-of-product-reviews
+- titulo: Comparative Constructions and the Rhetoric of Product Reviews
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/colour-terms-metaphor-and-evaluation-in-fashion-journalism/
+- url: https://andradepsa.github.io/dragonfly-english/articles/comparative-constructions-and-the-rhetoric-of-product-reviews/
 - erro: nenhum
 
-### PASS cover-letters-achievement-verbs-and-the-selling-of-experience
-- titulo: Cover Letters, Achievement Verbs and the Selling of Experience
+### PASS final-consonants-plural-endings-and-the-grammar-listeners-hear
+- titulo: Final Consonants, Plural Endings and the Grammar Listeners Hear
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cover-letters-achievement-verbs-and-the-selling-of-experience/
+- url: https://andradepsa.github.io/dragonfly-english/articles/final-consonants-plural-endings-and-the-grammar-listeners-hear/
+- erro: nenhum
+
+### PASS fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory
+- titulo: Fronted Negative Phrases, Auxiliary Reversal and Rhetorical Emphasis in Oratory
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory/
+- erro: nenhum
+
+### PASS podcast-introductions-signposting-and-listener-loyalty
+- titulo: Podcast Introductions, Signposting and Listener Loyalty
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/podcast-introductions-signposting-and-listener-loyalty/
+- erro: nenhum
+
+### PASS world-englishes-local-norms-and-the-ownership-of-correctness
+- titulo: World Englishes, Local Norms and the Ownership of Correctness
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/world-englishes-local-norms-and-the-ownership-of-correctness/
+- erro: nenhum
+
+### PASS 2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene
+- titulo: 2-Bromobutane elimination with potassium tert-butoxide favouring the less substituted alkene
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene/
+- erro: nenhum
+
+### PASS hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers
+- titulo: HKUST-1 copper trimesate framework porosity from paddlewheel nodes and carboxylate linkers
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers/
+- erro: nenhum
+
+### PASS freelance-translators-and-reputation-scores-on-digital-marketplaces
+- titulo: Freelance Translators and Reputation Scores on Digital Marketplaces
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/freelance-translators-and-reputation-scores-on-digital-marketplaces/
+- erro: nenhum
+
+### PASS rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks
+- titulo: Rubber Erasers and Pencil Marks: Abrasion, Smearing and School Desks
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks/
+- erro: nenhum
+
+### PASS invincibility-frames-recovery-windows-action-game-design
+- titulo: Brief immunity after harm: recovery windows that keep action readable
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/invincibility-frames-recovery-windows-action-game-design/
+- erro: nenhum
+
+### PASS circle-theorems-inscribed-angles-subtending-the-same-chord
+- titulo: Circle Theorems: Inscribed Angles Subtending the Same Chord
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/
+- erro: nenhum
+
+### PASS dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr
+- titulo: Dune Slack Wetlands Between Parabolic Dunes at Merthyr Mawr
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr/
+- erro: nenhum
+
+### PASS snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands
+- titulo: Snowpatch Vegetation and Late Lying Snowbeds in the Scottish Highlands
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands/
+- erro: nenhum
+
+### PASS cycling-superhighways-and-commuter-catchments-in-copenhagen
+- titulo: Cycling Superhighways and Commuter Catchments in Copenhagen
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cycling-superhighways-and-commuter-catchments-in-copenhagen/
+- erro: nenhum
+
+### PASS turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway
+- titulo: Turlough Flooding Rhythms in the Limestone Lowlands of Galway
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway/
+- erro: nenhum
+
+### PASS groundwater-sapping-alcoves-in-the-colorado-plateau
+- titulo: Groundwater Sapping Alcoves in the Colorado Plateau
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/groundwater-sapping-alcoves-in-the-colorado-plateau/
+- erro: nenhum
+
+### PASS quarry-restoration-and-calcareous-grassland-creation-in-the-mendips
+- titulo: Quarry Restoration and Calcareous Grassland Creation in the Mendips
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/quarry-restoration-and-calcareous-grassland-creation-in-the-mendips/
+- erro: nenhum
+
+### PASS heritage-shophouse-conservation-and-rent-pressure-in-george-town
+- titulo: Heritage Shophouse Conservation and Rent Pressure in George Town
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/heritage-shophouse-conservation-and-rent-pressure-in-george-town/
+- erro: nenhum
+
+### PASS suburban-retrofit-and-cul-de-sac-connectivity-in-canberra
+- titulo: Suburban Retrofit and Cul-de-Sac Connectivity in Canberra
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/suburban-retrofit-and-cul-de-sac-connectivity-in-canberra/
+- erro: nenhum
+
+### PASS wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes
+- titulo: Wind-Excavated Hollows and Natterjack Pools Behind Formby Foredunes
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes/
+- erro: nenhum
+
+### PASS artificial-snow-release-keeping-high-alpine-roads-open
+- titulo: Artificial Snow Release Keeping High Alpine Roads Open
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/artificial-snow-release-keeping-high-alpine-roads-open/
+- erro: nenhum
+
+### PASS raised-beach-notches-recording-former-shorelines-on-islay
+- titulo: Raised Beach Notches Recording Former Shorelines on Islay
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/raised-beach-notches-recording-former-shorelines-on-islay/
+- erro: nenhum
+
+### PASS sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam
+- titulo: Sluice Calendars Balancing Shrimp Ponds Against Paddy in Coastal Vietnam
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam/
 - erro: nenhum
