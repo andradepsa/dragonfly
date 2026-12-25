@@ -1,185 +1,215 @@
 {
   "limit_bytes": 1000000000,
-  "rule": "Old volume stays called. When active fills 1 GB, next volume becomes active. Open to volume 3, 4 and onward, create next before needed. Automatic old program not used.",
+  "rule": "Old volumes stay called. Active volume 1 fills 1 GB -> volume 2 becomes active; volume 2 fills 1 GB -> volume 3 (already created 2026-12-25) becomes active. Open to volume 4, 5 and onward, create next before needed. Automatic old program not used.",
   "central": {
     "volumes": [
       "dragonfly",
-      "dragonfly-2"
+      "dragonfly-2",
+      "dragonfly-3"
     ],
     "active": "dragonfly",
     "next": "dragonfly-2",
+    "after_next": "dragonfly-3",
     "open_to": [
-      3,
-      4
+      4,
+      5
     ]
   },
   "disciplines": {
     "Mathematics": {
       "volumes": [
         "dragonfly-mathematics",
-        "dragonfly-mathematics-2"
+        "dragonfly-mathematics-2",
+        "dragonfly-mathematics-3"
       ],
       "active": "dragonfly-mathematics",
       "next": "dragonfly-mathematics-2",
+      "after_next": "dragonfly-mathematics-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Portuguese": {
       "volumes": [
         "dragonfly-portuguese",
-        "dragonfly-portuguese-2"
+        "dragonfly-portuguese-2",
+        "dragonfly-portuguese-3"
       ],
       "active": "dragonfly-portuguese",
       "next": "dragonfly-portuguese-2",
+      "after_next": "dragonfly-portuguese-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "English": {
       "volumes": [
         "dragonfly-english",
-        "dragonfly-english-2"
+        "dragonfly-english-2",
+        "dragonfly-english-3"
       ],
       "active": "dragonfly-english",
       "next": "dragonfly-english-2",
+      "after_next": "dragonfly-english-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Chemistry": {
       "volumes": [
         "dragonfly-chemistry",
-        "dragonfly-chemistry-2"
+        "dragonfly-chemistry-2",
+        "dragonfly-chemistry-3"
       ],
       "active": "dragonfly-chemistry",
       "next": "dragonfly-chemistry-2",
+      "after_next": "dragonfly-chemistry-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Physics": {
       "volumes": [
         "dragonfly-physics",
-        "dragonfly-physics-2"
+        "dragonfly-physics-2",
+        "dragonfly-physics-3"
       ],
       "active": "dragonfly-physics",
       "next": "dragonfly-physics-2",
+      "after_next": "dragonfly-physics-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "History": {
       "volumes": [
         "dragonfly-history",
-        "dragonfly-history-2"
+        "dragonfly-history-2",
+        "dragonfly-history-3"
       ],
       "active": "dragonfly-history",
       "next": "dragonfly-history-2",
+      "after_next": "dragonfly-history-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Geography": {
       "volumes": [
         "dragonfly-geography",
-        "dragonfly-geography-2"
+        "dragonfly-geography-2",
+        "dragonfly-geography-3"
       ],
       "active": "dragonfly-geography",
       "next": "dragonfly-geography-2",
+      "after_next": "dragonfly-geography-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Biology": {
       "volumes": [
         "dragonfly-biology",
-        "dragonfly-biology-2"
+        "dragonfly-biology-2",
+        "dragonfly-biology-3"
       ],
       "active": "dragonfly-biology",
       "next": "dragonfly-biology-2",
+      "after_next": "dragonfly-biology-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Philosophy": {
       "volumes": [
         "dragonfly-philosophy",
-        "dragonfly-philosophy-2"
+        "dragonfly-philosophy-2",
+        "dragonfly-philosophy-3"
       ],
       "active": "dragonfly-philosophy",
       "next": "dragonfly-philosophy-2",
+      "after_next": "dragonfly-philosophy-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Sociology": {
       "volumes": [
         "dragonfly-sociology",
-        "dragonfly-sociology-2"
+        "dragonfly-sociology-2",
+        "dragonfly-sociology-3"
       ],
       "active": "dragonfly-sociology",
       "next": "dragonfly-sociology-2",
+      "after_next": "dragonfly-sociology-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Literature": {
       "volumes": [
         "dragonfly-literature",
-        "dragonfly-literature-2"
+        "dragonfly-literature-2",
+        "dragonfly-literature-3"
       ],
       "active": "dragonfly-literature",
       "next": "dragonfly-literature-2",
+      "after_next": "dragonfly-literature-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "General Knowledge": {
       "volumes": [
         "dragonfly-general-knowledge",
-        "dragonfly-general-knowledge-2"
+        "dragonfly-general-knowledge-2",
+        "dragonfly-general-knowledge-3"
       ],
       "active": "dragonfly-general-knowledge",
       "next": "dragonfly-general-knowledge-2",
+      "after_next": "dragonfly-general-knowledge-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Computer Science": {
       "volumes": [
         "dragonfly-computer-science",
-        "dragonfly-computer-science-2"
+        "dragonfly-computer-science-2",
+        "dragonfly-computer-science-3"
       ],
       "active": "dragonfly-computer-science",
       "next": "dragonfly-computer-science-2",
+      "after_next": "dragonfly-computer-science-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     },
     "Game": {
       "volumes": [
         "dragonfly-game",
-        "dragonfly-game-2"
+        "dragonfly-game-2",
+        "dragonfly-game-3"
       ],
       "active": "dragonfly-game",
       "next": "dragonfly-game-2",
+      "after_next": "dragonfly-game-3",
       "open_to": [
-        3,
-        4
+        4,
+        5
       ]
     }
   }
