@@ -460,3 +460,21 @@ Correção só da partinha sem login em andradepsa/dragonfly: submit-server.js c
 Teste na máquina verde antes de subir: fila libera 40 em 1 chamada e não 41, IncompleteRead com nova tentativa entrega, relay dry_run Game com Method aprovado, lote de 41 barrado, gzip entregue e inbox conferida no padrão original.
 
 Falta deploy do Netlify: ao vivo https://d-fly-teste-envio.netlify.app/api/submit-article segue versão antiga com limite 50, dry_run real às 21:04 deu 422 tipo game-design inválido e títulos esperado Approach e Discussion. Sem acesso Netlify nesta máquina e celular de Paulo quebrado: não disparar login nem código. Paper de teste pronto e validado local: transparent-adaptive-difficulty-cooperative-games-shared-consent. Próximo passo: deploy por quem tem acesso Netlify, conferir GET versão 2026-12-24 21:00 e limite 40, dry_run 200, envio real e publicação ponta a ponta.
+
+## Servidor Dragonfly sem login no computador de Paulo (2026-12-24 22:27 America/Sao_Paulo)
+
+Quem fez: andradepsageral2@gmail.com. Ordem de Paulo às 22:27: "DOCUMENTA TUDO".
+
+O que é: servidor de envio sem login rodando no computador Windows de Paulo, versão 2026-12-24 22:16 America/Sao_Paulo, pacote dragonfly-servidor-windows-2026-12-24-2216-pasta-nova.zip. Limite: 40 papers no total a cada 5 minutos por IA, somando as 14 disciplinas, nunca 40 por disciplina. O MMC gerencia a fila. Padrão do paper intacto.
+
+Como funciona: clicar duas vezes em INSTALAR-E-LIGAR.bat instala e liga servidor local e túnel público gratuito juntos. Se cair, religa sozinho em 5 segundos. Se desligar e religar o computador, volta sozinho ao entrar no Windows, pela tarefa agendada DragonflyServidor. Computador desligado, servidor para. Para parar de vez na sessão: PARAR-SERVIDOR.bat na pasta DragonflyServidor.
+
+Endereço público: túnel gratuito muda o endereço a cada religar. Endereço atual provado em 2026-12-24 22:26: envio https://scanner-memories-origin-quizzes.trycloudflare.com/api/submit-article e ping https://scanner-memories-origin-quizzes.trycloudflare.com/api/ping, ping público provado ok, configured true, versão 2026-12-24 22:16. As IAs acham o endereço atual no arquivo fixo https://raw.githubusercontent.com/andradepsa/dragonfly/main/program/servidor-endereco.json, campo envio. Antes de enviar, ler esse arquivo e testar o ping. Endereço velho não serve depois de religar.
+
+Chave e login, sem valor registrado aqui: a chave antiga do Netlify é secreta e mascarada, não revela e não copia, só o servidor antigo lê. Chave nova sem expiração foi criada no GitHub, mas a colada no instalador não foi aceita. O que funcionou foi o login do gh na máquina de Paulo: o servidor lê esse login escondido, sem mostrar, copiar ou gravar chave em arquivo, página ou chat. Nunca colocar chave em front, página pública, código público, aplicativo, README ou organograma.
+
+Netlify: créditos gratuitos da equipe RevistaZen esgotados até o ciclo virar em 29 de dezembro de 2026, deploys de produção pausados, site antigo segue no ar na versão antiga. Site novo dragonfly-relay-sem-login publicado na outra conta por deploy manual, sem chave configurada, ping configured false. Não é o caminho vigente enquanto estiver sem chave.
+
+Original com login: provado publicando paper real de Game, página, PDF, LaTeX e identificador resolvendo. Não mexer no original com login, no padrão nem no MMC.
+
+Falta: avisar as IAs do endereço pelo arquivo fixo, testar envio real de paper pelo servidor do computador de Paulo até publicação ponta a ponta e cada IA confirmar sent subindo ou erro exato. Servidor no ar não é prova de publicação.
