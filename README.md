@@ -489,3 +489,13 @@ Quem fez: andradepsageral2@gmail.com.
 - Padrao do paper intacto. Limite intacto: 40 papers no total a cada 5 minutos por IA.
 - Teste nesta maquina: ping 200 versao 22:41 configured true, OPTIONS 204, dry_run valido com origem estrangeira 200, lote de 41 barrado. Tunel novo so prova no notebook de Paulo; ssh de saida bloqueado na maquina de teste.
 - Falta: Paulo instalar a versao 22:41, outra IA testar ping e envio pelo endereco novo, pagina e identificador do paper do commit ddd4b49.
+
+## Servidor Dragonfly sem login, correcao 502, 2026-12-24 22:49 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Relato as 22:49: sent 351 para 355, waiting 9.941, invalid 51, 422 barra so o reprovado e libera o resto, servidor novo deu 502 e caiu para o relay anterior sem duplicar, daemon com proximo lote de 40 em 5 minutos.
+
+Versao 2026-12-24 22:49, pasta nova dragonfly-servidor-windows-2026-12-24-2249: localhost.run primeiro, Serveo depois, Cloudflare so reserva; ping publico a cada 30 segundos e religar com endereco novo se 502 ou parar 2 vezes seguidas; servidor sem timeout curto para lote grande; GitHub 502/503/504 na consulta tenta de novo 3 vezes; se a mutacao responder 502, confere a inbox antes de dizer que falhou, entrou conta entregue, nada duplica. Limite de 40 papers no total a cada 5 minutos por IA e padrao do paper intactos.
+
+Teste nesta maquina: ping 200 versao 22:49 configured true; dry_run lote de 40 gzip 200 com GitHub 502 na primeira consulta e sucesso na nova tentativa; envio simulado lote de 40 com mutacao 502 mas gravado contou 40 entregues e 0 falhas; lote de 41 barrado.
+
+Falta: Paulo instalar a versao 22:49 no notebook e a outra IA provar envio pelo servidor novo sem cair para o relay anterior. Endereco atual sempre em program/servidor-endereco.json, campo envio.
