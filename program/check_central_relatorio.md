@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 18:16:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 18:23:06 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20069
+- catalogo_total: 20083
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 18:16:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18743
+- restantes: 18733
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18743
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18733
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 18:16:30 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS mono-lake-tufa-towers-and-brine-shrimp-shores-near-lee-vining
-- titulo: Mono Lake tufa towers and brine shrimp shores near Lee Vining
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mono-lake-tufa-towers-and-brine-shrimp-shores-near-lee-vining/
-- erro: nenhum
-
-### PASS okavango-channel-avulsion-and-reed-island-growth-near-mohembo
-- titulo: Okavango channel avulsion and reed island growth near Mohembo
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/okavango-channel-avulsion-and-reed-island-growth-near-mohembo/
-- erro: nenhum
-
-### PASS purnululu-beehive-domes-and-sandstone-band-weathering
-- titulo: Purnululu beehive domes and sandstone band weathering
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/purnululu-beehive-domes-and-sandstone-band-weathering/
-- erro: nenhum
-
-### PASS sarez-landslide-dam-lake-and-seepage-springs-near-murghab
-- titulo: Sarez landslide dam lake and seepage springs near Murghab
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/sarez-landslide-dam-lake-and-seepage-springs-near-murghab/
-- erro: nenhum
-
-### PASS shark-bay-stromatolite-mats-and-hypersaline-lagoon-edges-near-hamelin-pool
-- titulo: Shark Bay stromatolite mats and hypersaline lagoon edges near Hamelin Pool
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/shark-bay-stromatolite-mats-and-hypersaline-lagoon-edges-near-hamelin-pool/
-- erro: nenhum
-
-### PASS simien-escarpment-gelada-grazing-and-lobelia-stands-near-sankaber
-- titulo: Simien escarpment gelada grazing and lobelia stands near Sankaber
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/simien-escarpment-gelada-grazing-and-lobelia-stands-near-sankaber/
-- erro: nenhum
-
-### PASS tari-karst-dolines-and-sweet-potato-mounds-in-papua
-- titulo: Tari karst dolines and sweet potato mounds in Papua
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tari-karst-dolines-and-sweet-potato-mounds-in-papua/
-- erro: nenhum
-
-### PASS thar-dune-encroachment-and-khejri-tree-lines-near-jaisalmer
-- titulo: Thar dune encroachment and khejri tree lines near Jaisalmer
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/thar-dune-encroachment-and-khejri-tree-lines-near-jaisalmer/
-- erro: nenhum
-
-### PASS wadi-rum-sandstone-arches-and-desert-varnish-panels
-- titulo: Wadi Rum sandstone arches and desert varnish panels
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/wadi-rum-sandstone-arches-and-desert-varnish-panels/
-- erro: nenhum
-
-### PASS zhangjiajie-sandstone-pillars-and-mist-canyon-drainage
-- titulo: Zhangjiajie sandstone pillars and mist canyon drainage
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/zhangjiajie-sandstone-pillars-and-mist-canyon-drainage/
-- erro: nenhum
-
-### PASS antlion-larval-pit-traps-avalanching-sand-under-prey
-- titulo: Antlion larval pit traps avalanching sand under prey
+### PASS dandelion-pappus-vortex-rings-stabilising-seed-descent
+- titulo: Dandelion pappus vortex rings stabilising seed descent
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/antlion-larval-pit-traps-avalanching-sand-under-prey/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/dandelion-pappus-vortex-rings-stabilising-seed-descent/
 - erro: nenhum
 
-### PASS assassin-bug-corpse-backpacks-masking-scent-from-spiders
-- titulo: Assassin bug corpse backpacks masking scent from spiders
+### PASS darwin-frog-vocal-sac-brooding-of-developing-tadpoles
+- titulo: Darwin frog vocal sac brooding of developing tadpoles
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/assassin-bug-corpse-backpacks-masking-scent-from-spiders/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/darwin-frog-vocal-sac-brooding-of-developing-tadpoles/
 - erro: nenhum
 
-### PASS auxin-pin-polarity-directing-root-gravitropic-bending-growth
-- titulo: Auxin PIN polarity directing root gravitropic bending growth
+### PASS dinocampus-parasitoid-cocoon-guarded-by-zombie-ladybird-hosts
+- titulo: Dinocampus parasitoid cocoon guarded by zombie ladybird hosts
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/auxin-pin-polarity-directing-root-gravitropic-bending-growth/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/dinocampus-parasitoid-cocoon-guarded-by-zombie-ladybird-hosts/
 - erro: nenhum
 
-### PASS barn-owl-ear-asymmetry-pinpointing-rustling-prey-sounds
-- titulo: Barn owl ear asymmetry pinpointing rustling prey sounds
+### PASS elephantnose-weakly-electric-sensing-with-chin-appendage-probes
+- titulo: Elephantnose weakly electric sensing with chin appendage probes
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/barn-owl-ear-asymmetry-pinpointing-rustling-prey-sounds/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/elephantnose-weakly-electric-sensing-with-chin-appendage-probes/
 - erro: nenhum
 
-### PASS bed-bug-traumatic-insemination-and-sperm-migration-routes
-- titulo: Bed bug traumatic insemination and sperm migration routes
+### PASS enamel-ameloblast-prism-formation-without-later-repair-capacity
+- titulo: Enamel ameloblast prism formation without later repair capacity
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bed-bug-traumatic-insemination-and-sperm-migration-routes/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/enamel-ameloblast-prism-formation-without-later-repair-capacity/
 - erro: nenhum
 
-### PASS bee-orchid-labellum-mimicking-female-bee-mating-signals
-- titulo: Bee orchid labellum mimicking female bee mating signals
+### PASS epichloe-grass-endophyte-alkaloids-deterring-grazing-livestock
+- titulo: Epichloe grass endophyte alkaloids deterring grazing livestock
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bee-orchid-labellum-mimicking-female-bee-mating-signals/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/epichloe-grass-endophyte-alkaloids-deterring-grazing-livestock/
 - erro: nenhum
 
-### PASS biological-soil-crusts-stabilising-desert-surfaces-after-rain
-- titulo: Biological soil crusts stabilising desert surfaces after rain
+### PASS garlic-allicin-formation-when-crushed-tissues-mix-enzymes
+- titulo: Garlic allicin formation when crushed tissues mix enzymes
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/biological-soil-crusts-stabilising-desert-surfaces-after-rain/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/garlic-allicin-formation-when-crushed-tissues-mix-enzymes/
 - erro: nenhum
 
-### PASS bucket-orchid-slippery-walls-guiding-bees-past-pollinia
-- titulo: Bucket orchid slippery walls guiding bees past pollinia
+### PASS gourami-labyrinth-organ-breathing-air-above-stagnant-water
+- titulo: Gourami labyrinth organ breathing air above stagnant water
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bucket-orchid-slippery-walls-guiding-bees-past-pollinia/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/gourami-labyrinth-organ-breathing-air-above-stagnant-water/
 - erro: nenhum
 
-### PASS burdock-burr-hooks-catching-animal-fur-for-dispersal
-- titulo: Burdock burr hooks catching animal fur for dispersal
+### PASS gympie-stinging-trichomes-injecting-persistent-neurotoxic-peptides
+- titulo: Gympie stinging trichomes injecting persistent neurotoxic peptides
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/burdock-burr-hooks-catching-animal-fur-for-dispersal/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/gympie-stinging-trichomes-injecting-persistent-neurotoxic-peptides/
 - erro: nenhum
 
-### PASS butterwort-greasy-leaf-surfaces-digesting-trapped-gnats
-- titulo: Butterwort greasy leaf surfaces digesting trapped gnats
+### PASS high-endothelial-venules-recruiting-lymphocytes-into-lymph-nodes
+- titulo: High endothelial venules recruiting lymphocytes into lymph nodes
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/butterwort-greasy-leaf-surfaces-digesting-trapped-gnats/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/high-endothelial-venules-recruiting-lymphocytes-into-lymph-nodes/
 - erro: nenhum
 
-### PASS candida-hyphal-switching-during-mucosal-colonisation-growth
-- titulo: Candida hyphal switching during mucosal colonisation growth
+### PASS hornbill-sealed-nest-chambers-and-male-food-delivery
+- titulo: Hornbill sealed nest chambers and male food delivery
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/candida-hyphal-switching-during-mucosal-colonisation-growth/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hornbill-sealed-nest-chambers-and-male-food-delivery/
 - erro: nenhum
 
-### PASS chili-capsaicin-deterring-mammals-while-birds-disperse-seeds
-- titulo: Chili capsaicin deterring mammals while birds disperse seeds
+### PASS horsehair-worm-manipulation-driving-crickets-toward-water-bodies
+- titulo: Horsehair worm manipulation driving crickets toward water bodies
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/chili-capsaicin-deterring-mammals-while-birds-disperse-seeds/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/horsehair-worm-manipulation-driving-crickets-toward-water-bodies/
 - erro: nenhum
 
-### PASS chloroplast-grana-stacking-and-state-transition-light-balancing
-- titulo: Chloroplast grana stacking and state transition light balancing
+### PASS jabuticaba-trunk-fruiting-within-reach-of-dispersing-mammals
+- titulo: Jabuticaba trunk fruiting within reach of dispersing mammals
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/chloroplast-grana-stacking-and-state-transition-light-balancing/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/jabuticaba-trunk-fruiting-within-reach-of-dispersing-mammals/
 - erro: nenhum
 
-### PASS cleaner-wrasse-stations-removing-parasites-from-client-skin
-- titulo: Cleaner wrasse stations removing parasites from client skin
+### PASS leucochloridium-broodsacs-pulsing-inside-snail-eyestalks
+- titulo: Leucochloridium broodsacs pulsing inside snail eyestalks
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/cleaner-wrasse-stations-removing-parasites-from-client-skin/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/leucochloridium-broodsacs-pulsing-inside-snail-eyestalks/
+- erro: nenhum
+
+### PASS lithops-window-leaves-admitting-light-to-buried-tissues
+- titulo: Lithops window leaves admitting light to buried tissues
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lithops-window-leaves-admitting-light-to-buried-tissues/
+- erro: nenhum
+
+### PASS loriciferan-survival-without-oxygen-inside-deep-sediments
+- titulo: Loriciferan survival without oxygen inside deep sediments
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-survival-without-oxygen-inside-deep-sediments/
+- erro: nenhum
+
+### PASS melanopsin-retinal-ganglion-cells-entraining-circadian-clock-timing
+- titulo: Melanopsin retinal ganglion cells entraining circadian clock timing
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/melanopsin-retinal-ganglion-cells-entraining-circadian-clock-timing/
+- erro: nenhum
+
+### PASS muscle-spindle-length-feedback-stabilising-limb-position-sense
+- titulo: Muscle spindle length feedback stabilising limb position sense
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/muscle-spindle-length-feedback-stabilising-limb-position-sense/
+- erro: nenhum
+
+### PASS mustard-oil-bomb-mixing-glucosinolates-with-myrosinase-enzyme
+- titulo: Mustard oil bomb mixing glucosinolates with myrosinase enzyme
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mustard-oil-bomb-mixing-glucosinolates-with-myrosinase-enzyme/
+- erro: nenhum
+
+### PASS naked-mole-rat-fructose-metabolism-during-oxygen-shortage
+- titulo: Naked mole rat fructose metabolism during oxygen shortage
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/naked-mole-rat-fructose-metabolism-during-oxygen-shortage/
+- erro: nenhum
+
+### PASS new-caledonian-crow-hooked-tool-manufacture-from-pandanus-leaves
+- titulo: New Caledonian crow hooked tool manufacture from pandanus leaves
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/new-caledonian-crow-hooked-tool-manufacture-from-pandanus-leaves/
+- erro: nenhum
+
+### PASS plasmodium-merozoite-invasion-motors-entering-red-blood-cells
+- titulo: Plasmodium merozoite invasion motors entering red blood cells
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/plasmodium-merozoite-invasion-motors-entering-red-blood-cells/
+- erro: nenhum
+
+### PASS salp-chain-jet-propulsion-and-rapid-open-ocean-blooms
+- titulo: Salp chain jet propulsion and rapid open ocean blooms
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/salp-chain-jet-propulsion-and-rapid-open-ocean-blooms/
+- erro: nenhum
+
+### PASS sandbox-tree-explosive-capsules-scattering-seeds-at-speed
+- titulo: Sandbox tree explosive capsules scattering seeds at speed
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sandbox-tree-explosive-capsules-scattering-seeds-at-speed/
 - erro: nenhum
