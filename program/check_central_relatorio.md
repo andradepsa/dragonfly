@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 17:46:54 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 17:49:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 17:46:54 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18862
+- restantes: 18838
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18862
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18838
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 17:46:54 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS de-modo-que-and-the-knot-tied-so-the-boat-stays-put
-- titulo: De modo que and the knot tied so the boat stays put
+### PASS puxa-vida-and-the-whistle-let-out-at-the-steep-hill
+- titulo: Puxa vida and the whistle let out at the steep hill
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-modo-que-and-the-knot-tied-so-the-boat-stays-put/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/puxa-vida-and-the-whistle-let-out-at-the-steep-hill/
 - erro: nenhum
 
-### PASS de-uma-vez-por-todas-and-the-fence-mended-beyond-another-patch
-- titulo: De uma vez por todas and the fence mended beyond another patch
+### PASS seguir-em-frente-and-the-road-resumed-after-the-fallen-tree
+- titulo: Seguir em frente and the road resumed after the fallen tree
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-uma-vez-por-todas-and-the-fence-mended-beyond-another-patch/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/seguir-em-frente-and-the-road-resumed-after-the-fallen-tree/
 - erro: nenhum
 
-### PASS desculpe-and-the-step-back-after-a-bumped-shoulder
-- titulo: Desculpe and the step back after a bumped shoulder
+### PASS seja-como-for-and-the-picnic-kept-under-a-doubtful-sky
+- titulo: Seja como for and the picnic kept under a doubtful sky
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/desculpe-and-the-step-back-after-a-bumped-shoulder/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/seja-como-for-and-the-picnic-kept-under-a-doubtful-sky/
 - erro: nenhum
 
-### PASS desde-entao-and-the-chair-kept-empty-beside-the-window
-- titulo: Desde entao and the chair kept empty beside the window
+### PASS ser-capaz-de-and-the-small-boat-trusted-against-the-current
+- titulo: Ser capaz de and the small boat trusted against the current
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/desde-entao-and-the-chair-kept-empty-beside-the-window/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ser-capaz-de-and-the-small-boat-trusted-against-the-current/
 - erro: nenhum
 
-### PASS e-olhe-la-and-the-ten-coins-counted-with-luck
-- titulo: E olhe la and the ten coins counted with luck
+### PASS ter-a-ver-com-and-the-smell-of-rain-inside-a-memory
+- titulo: Ter a ver com and the smell of rain inside a memory
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/e-olhe-la-and-the-ten-coins-counted-with-luck/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-a-ver-com-and-the-smell-of-rain-inside-a-memory/
 - erro: nenhum
 
-### PASS em-breve-and-the-letter-expected-before-the-month-turns
-- titulo: Em breve and the letter expected before the month turns
+### PASS ter-vontade-de-and-the-swim-imagined-during-a-hot-afternoon
+- titulo: Ter vontade de and the swim imagined during a hot afternoon
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-breve-and-the-letter-expected-before-the-month-turns/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-vontade-de-and-the-swim-imagined-during-a-hot-afternoon/
 - erro: nenhum
 
-### PASS em-compensacao-and-the-lighter-load-carried-on-the-return-road
-- titulo: Em compensacao and the lighter load carried on the return road
+### PASS voltar-atras-and-the-step-retraced-to-the-lost-key
+- titulo: Voltar atras and the step retraced to the lost key
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-compensacao-and-the-lighter-load-carried-on-the-return-road/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-atras-and-the-step-retraced-to-the-lost-key/
 - erro: nenhum
 
-### PASS em-primeiro-lugar-and-the-name-called-at-the-head-of-the-queue
-- titulo: Em primeiro lugar and the name called at the head of the queue
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-primeiro-lugar-and-the-name-called-at-the-head-of-the-queue/
+### PASS a-little-sugar-and-little-patience-in-a-cafe-queue-during-a-power-cut
+- titulo: A little sugar and little patience in a cafe queue during a power cut
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/a-little-sugar-and-little-patience-in-a-cafe-queue-during-a-power-cut/
 - erro: nenhum
 
-### PASS em-seguida-and-the-next-step-taken-once-the-gate-closes
-- titulo: Em seguida and the next step taken once the gate closes
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-seguida-and-the-next-step-taken-once-the-gate-closes/
+### PASS a-number-of-bees-and-the-number-of-hives-in-an-apiary-census
+- titulo: A number of bees and the number of hives in an apiary census
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/a-number-of-bees-and-the-number-of-hives-in-an-apiary-census/
 - erro: nenhum
 
-### PASS estar-disposto-a-and-the-hand-raised-before-the-task-is-named
-- titulo: Estar disposto a and the hand raised before the task is named
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estar-disposto-a-and-the-hand-raised-before-the-task-is-named/
+### PASS about-to-ring-the-bell-in-a-chapel-porch-before-a-wedding
+- titulo: About to ring the bell in a chapel porch before a wedding
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/about-to-ring-the-bell-in-a-chapel-porch-before-a-wedding/
 - erro: nenhum
 
-### PASS falar-serio-and-the-joke-set-aside-when-money-is-counted
-- titulo: Falar serio and the joke set aside when money is counted
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/falar-serio-and-the-joke-set-aside-when-money-is-counted/
+### PASS accustomed-to-early-starts-in-a-dairy-farm-diary-through-winter
+- titulo: Accustomed to early starts in a dairy farm diary through winter
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/accustomed-to-early-starts-in-a-dairy-farm-diary-through-winter/
 - erro: nenhum
 
-### PASS fazer-as-pazes-and-the-handshake-after-the-garden-quarrel
-- titulo: Fazer as pazes and the handshake after the garden quarrel
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-as-pazes-and-the-handshake-after-the-garden-quarrel/
+### PASS bound-to-rain-by-evening-in-forecasts-chalked-on-a-harbour-board
+- titulo: Bound to rain by evening in forecasts chalked on a harbour board
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bound-to-rain-by-evening-in-forecasts-chalked-on-a-harbour-board/
 - erro: nenhum
 
-### PASS fazer-compras-and-the-basket-carried-through-the-morning-market
-- titulo: Fazer compras and the basket carried through the morning market
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-compras-and-the-basket-carried-through-the-morning-market/
+### PASS cannot-help-humming-along-in-a-choir-rehearsal-behind-a-piano
+- titulo: Cannot help humming along in a choir rehearsal behind a piano
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cannot-help-humming-along-in-a-choir-rehearsal-behind-a-piano/
 - erro: nenhum
 
-### PASS fazer-de-conta-and-the-cardboard-boat-sailing-the-hallway
-- titulo: Fazer de conta and the cardboard boat sailing the hallway
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-de-conta-and-the-cardboard-boat-sailing-the-hallway/
+### PASS either-the-soup-or-the-salad-in-a-canteen-queue-at-noon
+- titulo: Either the soup or the salad in a canteen queue at noon
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/either-the-soup-or-the-salad-in-a-canteen-queue-at-noon/
 - erro: nenhum
 
-### PASS fora-isso-and-the-one-cloud-in-an-otherwise-clear-report
-- titulo: Fora isso and the one cloud in an otherwise clear report
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fora-isso-and-the-one-cloud-in-an-otherwise-clear-report/
+### PASS had-been-waiting-since-dawn-in-a-queue-outside-a-passport-annex
+- titulo: Had been waiting since dawn in a queue outside a passport annex
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/had-been-waiting-since-dawn-in-a-queue-outside-a-passport-annex/
 - erro: nenhum
 
-### PASS ir-embora-and-the-coat-taken-from-the-hook-at-midnight
-- titulo: Ir embora and the coat taken from the hook at midnight
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ir-embora-and-the-coat-taken-from-the-hook-at-midnight/
+### PASS had-better-check-the-rope-in-warnings-at-a-climbing-wall
+- titulo: Had better check the rope in warnings at a climbing wall
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/had-better-check-the-rope-in-warnings-at-a-climbing-wall/
 - erro: nenhum
 
-### PASS levantar-se-and-the-chairs-pushed-back-at-the-end-of-class
-- titulo: Levantar se and the chairs pushed back at the end of class
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/levantar-se-and-the-chairs-pushed-back-at-the-end-of-class/
+### PASS hardly-had-the-soup-arrived-when-the-phone-rang-in-a-bistro-corner
+- titulo: Hardly had the soup arrived when the phone rang in a bistro corner
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hardly-had-the-soup-arrived-when-the-phone-rang-in-a-bistro-corner/
 - erro: nenhum
 
-### PASS mao-na-massa-and-the-sleeves-rolled-before-the-dough-rises
-- titulo: Mao na massa and the sleeves rolled before the dough rises
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/mao-na-massa-and-the-sleeves-rolled-before-the-dough-rises/
+### PASS if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue
+- titulo: If only the bridge were open in laments from a stranded bus queue
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue/
 - erro: nenhum
 
-### PASS nem-tanto-and-the-praise-trimmed-back-to-a-fair-size
-- titulo: Nem tanto and the praise trimmed back to a fair size
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/nem-tanto-and-the-praise-trimmed-back-to-a-fair-size/
+### PASS if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor
+- titulo: If you had saved more you would be calm now in advice from a debt counsellor
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor/
 - erro: nenhum
 
-### PASS ouvir-dizer-and-the-rumour-carried-home-from-the-station
-- titulo: Ouvir dizer and the rumour carried home from the station
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ouvir-dizer-and-the-rumour-carried-home-from-the-station/
+### PASS in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk
+- titulo: In order to catch the dawn bus in notes pinned above a hostel bunk
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk/
 - erro: nenhum
 
-### PASS pelo-contrario-and-the-window-opened-when-everyone-expected-it-shut
-- titulo: Pelo contrario and the window opened when everyone expected it shut
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pelo-contrario-and-the-window-opened-when-everyone-expected-it-shut/
+### PASS looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse
+- titulo: Looking forward to seeing you in postcards from a seaside guesthouse
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse/
 - erro: nenhum
 
-### PASS pensar-em-voz-alta-and-the-sums-murmured-over-the-shopping-list
-- titulo: Pensar em voz alta and the sums murmured over the shopping list
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pensar-em-voz-alta-and-the-sums-murmured-over-the-shopping-list/
+### PASS no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium
+- titulo: No sooner had the gates opened than the crowd surged at a stadium
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium/
 - erro: nenhum
 
-### PASS por-ultimo-and-the-lamp-switched-on-after-the-doors-are-locked
-- titulo: Por ultimo and the lamp switched on after the doors are locked
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-ultimo-and-the-lamp-switched-on-after-the-doors-are-locked/
+### PASS not-only-did-the-choir-sing-but-it-also-marched-through-the-market
+- titulo: Not only did the choir sing but it also marched through the market
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/not-only-did-the-choir-sing-but-it-also-marched-through-the-market/
 - erro: nenhum
 
-### PASS por-via-das-duvidas-and-the-umbrella-carried-under-a-clear-sky
-- titulo: Por via das duvidas and the umbrella carried under a clear sky
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-via-das-duvidas-and-the-umbrella-carried-under-a-clear-sky/
+### PASS not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary
+- titulo: Not until the tide turned did the boats leave a muddy estuary
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary/
 - erro: nenhum
