@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 14:34:26 -03",
+  "gerado_em": "2026-12-25 14:37:36 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19327,
+    "catalogo_total": 19337,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,344 +14,14 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19177
+    "restantes": 19163
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19177",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19163",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
-    {
-      "slug": "solifluction-lobes-creeping-across-cairngorm-plateau-margins",
-      "title": "Solifluction Lobes Creeping Across Cairngorm Plateau Margins",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/solifluction-lobes-creeping-across-cairngorm-plateau-margins/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "winter-vacancy-and-school-rolls-in-cornish-holiday-towns",
-      "title": "Winter Vacancy and School Rolls in Cornish Holiday Towns",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/winter-vacancy-and-school-rolls-in-cornish-holiday-towns/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro",
-      "title": "Banana-Coffee Agroforestry on the Southern Ash Mantle of Kilimanjaro",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere",
-      "title": "Girl Woman Other: Twelve Women, Fusion Fiction and a Theatre Premiere",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion",
-      "title": "Michael Kohlhaas: Two Horses and a Just Claim Turned to Rebellion",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reservoir-13-thirteen-years-of-seasons-around-a-missing-girl",
-      "title": "Reservoir 13: Thirteen Years of Seasons Around a Missing Girl",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/reservoir-13-thirteen-years-of-seasons-around-a-missing-girl/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire",
-      "title": "Arrow of God: A Moon Calendar and a Priest Caught by Empire",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "buddenbrooks-a-grain-firm-music-and-four-generations-of-decline",
-      "title": "Buddenbrooks: A Grain Firm, Music and Four Generations of Decline",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/buddenbrooks-a-grain-firm-music-and-four-generations-of-decline/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "faust-a-pact-gretchen-and-the-restlessness-of-striving",
-      "title": "Faust: A Pact, Gretchen and the Restlessness of Striving",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/faust-a-pact-gretchen-and-the-restlessness-of-striving/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction",
-      "title": "Infinite Jest: A Lethal Film, Endnotes and Entertainment as Addiction",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin",
-      "title": "Berlin Alexanderplatz: Trams, Slaughterhouses and a Prisoner Against Berlin",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays",
-      "title": "Hamlet: The Ghost, the Mousetrap and a Prince Who Delays",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna",
-      "title": "Malina: A Telephone, a Wall and a Woman Swallowed by Vienna",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sentimental-education-paris-1848-and-a-life-spent-almost-arriving",
-      "title": "Sentimental Education: Paris, 1848 and a Life Spent Almost Arriving",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sentimental-education-paris-1848-and-a-life-spent-almost-arriving/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "disgrace-unwanted-dogs-and-a-professor-learning-disgrace",
-      "title": "Disgrace: Unwanted Dogs and a Professor Learning Disgrace",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/disgrace-unwanted-dogs-and-a-professor-learning-disgrace/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "klara-and-the-sun-an-artificial-friend-praying-to-the-sun",
-      "title": "Klara and the Sun: An Artificial Friend Praying to the Sun",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/klara-and-the-sun-an-artificial-friend-praying-to-the-sun/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts",
-      "title": "Pedro Paramo: A Town of Murmurs Where the Dead Still Owe Debts",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "persepolis-bread-swans-a-veil-and-revolution-in-panels",
-      "title": "Persepolis: Bread Swans, a Veil and Revolution in Panels",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/persepolis-bread-swans-a-veil-and-revolution-in-panels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware",
-      "title": "Kernel Bypass Packet Processing for Software Routers on Commodity Hardware",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "belt-throughput-inserter-stack-sizes-and-lane-balancing",
-      "title": "Belt Throughput Inserter Stack Sizes and Lane Balancing",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/belt-throughput-inserter-stack-sizes-and-lane-balancing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "input-buffering-remembered-presses-action-game-controls",
-      "title": "The remembered press: how games forgive early inputs",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "daily-quest-reset-clocks-streaks-appointment-design",
-      "title": "The midnight appointment: reset clocks, streaks and the design of daily quests",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/daily-quest-reset-clocks-streaks-appointment-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
     {
       "slug": "gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design",
       "title": "The ninety-pull promise: how pity counters turn gacha luck into a budget",
@@ -373,10 +43,10 @@
       ]
     },
     {
-      "slug": "balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values",
-      "title": "Balatro joker ordering: Left-to-right trigger sequences multiplying chip and mult values",
+      "slug": "animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms",
+      "title": "Animal Well bubble wand traversal: Riding a fragile bubble across hazard rooms",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +58,340 @@
       "erros": []
     },
     {
-      "slug": "helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire",
-      "title": "Helldivers 2 stratagem codes: Directional input sequences calling support under fire",
+      "slug": "blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man",
+      "title": "Blue Prince drafting rooms: Choosing which chamber appears behind each door of a shifting manor",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aim-assist-magnetism-friction-thumbstick-shooter-design",
+      "title": "The helpful thumbstick: magnetism, friction and the ethics of assisted aim",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/aim-assist-magnetism-friction-thumbstick-shooter-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles",
+      "title": "Clair Obscur parry timing: Real-time dodges and parries inside turn-based battles",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu",
+      "title": "Vampire Survivors weapon evolution: Pairing maxed weapons with passive items to trigger evolutions",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders",
+      "title": "RimWorld storyteller pacing: Event directors spacing raids, diseases and traders",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels",
+      "title": "Outer Wilds knowledge gating: Progress through information rather than items or levels",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria",
+      "title": "Tunic instruction manual pages: Collecting fictional manual spreads that teach rules pictorially",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations",
+      "title": "Arkham Horror LCG chaos bag: Drawing tokens that modify skill tests during investigations",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "telegraphing-enemy-attacks-windup-animation-audio-cues-fairness",
+      "title": "The honest wind-up: how telegraphed attacks turn reaction into reading in action games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader",
+      "title": "Spirit Island fear and blight: Asymmetric spirits defending an island from colonising invaders",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map",
+      "title": "Root woodland asymmetry: Four factions playing different games on one shared map",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars",
+      "title": "Twilight Imperium agenda phase: Voting laws that reshape a galactic empire between wars",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea",
+      "title": "Wyrmspan dragon sanctuary building: Excavating caves and enticing dragons into a guild tableau",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table",
+      "title": "Ark Nova conservation projects: Supporting species cards and association tasks in a zoo tableau",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed",
+      "title": "Heat pedal to the metal drafting: Hand management of heat cards through corners at speed",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan",
+      "title": "Dune Imperium deck and worker placement: Agent placement gated by card icons on a desert planet",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems",
+      "title": "Cascadia habitat corridors: Drafting tiles and wildlife tokens into connected ecosystems",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards",
+      "title": "The Crew trick taking missions: Silent cooperative trick play with ordered task cards",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cooldown-refund-design-abilities-returning-early-when-conditions-are-met",
+      "title": "Cooldown refund design: Abilities returning early when conditions are met",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool",
+      "title": "Stamina as defensive currency: Blocking, dodging and sprinting drawing one shared pool",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold",
+      "title": "Mercy rules and surrender votes: Ending lopsided matches early by consent or threshold",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost",
+      "title": "Fog of war memory decay: Maps showing stale enemy positions after vision is lost",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters",
+      "title": "Permadeath inheritance systems: Heirs receiving traits, gear or grudges from fallen characters",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

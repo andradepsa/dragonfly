@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 14:34:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 14:37:36 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19327
+- catalogo_total: 19337
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,146 +14,14 @@ Data/hora: 2026-12-25 14:34:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19177
+- restantes: 19163
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19177
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19163
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS solifluction-lobes-creeping-across-cairngorm-plateau-margins
-- titulo: Solifluction Lobes Creeping Across Cairngorm Plateau Margins
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/solifluction-lobes-creeping-across-cairngorm-plateau-margins/
-- erro: nenhum
-
-### PASS winter-vacancy-and-school-rolls-in-cornish-holiday-towns
-- titulo: Winter Vacancy and School Rolls in Cornish Holiday Towns
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/winter-vacancy-and-school-rolls-in-cornish-holiday-towns/
-- erro: nenhum
-
-### PASS banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro
-- titulo: Banana-Coffee Agroforestry on the Southern Ash Mantle of Kilimanjaro
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro/
-- erro: nenhum
-
-### PASS girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere
-- titulo: Girl Woman Other: Twelve Women, Fusion Fiction and a Theatre Premiere
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere/
-- erro: nenhum
-
-### PASS michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion
-- titulo: Michael Kohlhaas: Two Horses and a Just Claim Turned to Rebellion
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion/
-- erro: nenhum
-
-### PASS reservoir-13-thirteen-years-of-seasons-around-a-missing-girl
-- titulo: Reservoir 13: Thirteen Years of Seasons Around a Missing Girl
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/reservoir-13-thirteen-years-of-seasons-around-a-missing-girl/
-- erro: nenhum
-
-### PASS arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire
-- titulo: Arrow of God: A Moon Calendar and a Priest Caught by Empire
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire/
-- erro: nenhum
-
-### PASS buddenbrooks-a-grain-firm-music-and-four-generations-of-decline
-- titulo: Buddenbrooks: A Grain Firm, Music and Four Generations of Decline
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/buddenbrooks-a-grain-firm-music-and-four-generations-of-decline/
-- erro: nenhum
-
-### PASS faust-a-pact-gretchen-and-the-restlessness-of-striving
-- titulo: Faust: A Pact, Gretchen and the Restlessness of Striving
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/faust-a-pact-gretchen-and-the-restlessness-of-striving/
-- erro: nenhum
-
-### PASS infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction
-- titulo: Infinite Jest: A Lethal Film, Endnotes and Entertainment as Addiction
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction/
-- erro: nenhum
-
-### PASS berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin
-- titulo: Berlin Alexanderplatz: Trams, Slaughterhouses and a Prisoner Against Berlin
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin/
-- erro: nenhum
-
-### PASS hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays
-- titulo: Hamlet: The Ghost, the Mousetrap and a Prince Who Delays
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays/
-- erro: nenhum
-
-### PASS malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna
-- titulo: Malina: A Telephone, a Wall and a Woman Swallowed by Vienna
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna/
-- erro: nenhum
-
-### PASS sentimental-education-paris-1848-and-a-life-spent-almost-arriving
-- titulo: Sentimental Education: Paris, 1848 and a Life Spent Almost Arriving
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sentimental-education-paris-1848-and-a-life-spent-almost-arriving/
-- erro: nenhum
-
-### PASS disgrace-unwanted-dogs-and-a-professor-learning-disgrace
-- titulo: Disgrace: Unwanted Dogs and a Professor Learning Disgrace
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/disgrace-unwanted-dogs-and-a-professor-learning-disgrace/
-- erro: nenhum
-
-### PASS klara-and-the-sun-an-artificial-friend-praying-to-the-sun
-- titulo: Klara and the Sun: An Artificial Friend Praying to the Sun
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/klara-and-the-sun-an-artificial-friend-praying-to-the-sun/
-- erro: nenhum
-
-### PASS pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts
-- titulo: Pedro Paramo: A Town of Murmurs Where the Dead Still Owe Debts
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts/
-- erro: nenhum
-
-### PASS persepolis-bread-swans-a-veil-and-revolution-in-panels
-- titulo: Persepolis: Bread Swans, a Veil and Revolution in Panels
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/persepolis-bread-swans-a-veil-and-revolution-in-panels/
-- erro: nenhum
-
-### PASS kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware
-- titulo: Kernel Bypass Packet Processing for Software Routers on Commodity Hardware
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware/
-- erro: nenhum
-
-### PASS belt-throughput-inserter-stack-sizes-and-lane-balancing
-- titulo: Belt Throughput Inserter Stack Sizes and Lane Balancing
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/belt-throughput-inserter-stack-sizes-and-lane-balancing/
-- erro: nenhum
-
-### PASS input-buffering-remembered-presses-action-game-controls
-- titulo: The remembered press: how games forgive early inputs
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/
-- erro: nenhum
-
-### PASS daily-quest-reset-clocks-streaks-appointment-design
-- titulo: The midnight appointment: reset clocks, streaks and the design of daily quests
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/daily-quest-reset-clocks-streaks-appointment-design/
-- erro: nenhum
-
 ### FAIL gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design
 - titulo: The ninety-pull promise: how pity counters turn gacha luck into a budget
 - disciplina: Dragonfly Game
@@ -163,14 +31,146 @@ Data/hora: 2026-12-25 14:34:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values
-- titulo: Balatro joker ordering: Left-to-right trigger sequences multiplying chip and mult values
+### PASS animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms
+- titulo: Animal Well bubble wand traversal: Riding a fragile bubble across hazard rooms
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values/
+- url: https://andradepsa.github.io/dragonfly-game/articles/animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms/
 - erro: nenhum
 
-### PASS helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire
-- titulo: Helldivers 2 stratagem codes: Directional input sequences calling support under fire
+### PASS blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man
+- titulo: Blue Prince drafting rooms: Choosing which chamber appears behind each door of a shifting manor
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire/
+- url: https://andradepsa.github.io/dragonfly-game/articles/blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man/
+- erro: nenhum
+
+### PASS aim-assist-magnetism-friction-thumbstick-shooter-design
+- titulo: The helpful thumbstick: magnetism, friction and the ethics of assisted aim
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/aim-assist-magnetism-friction-thumbstick-shooter-design/
+- erro: nenhum
+
+### PASS clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles
+- titulo: Clair Obscur parry timing: Real-time dodges and parries inside turn-based battles
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles/
+- erro: nenhum
+
+### PASS vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu
+- titulo: Vampire Survivors weapon evolution: Pairing maxed weapons with passive items to trigger evolutions
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu/
+- erro: nenhum
+
+### PASS rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders
+- titulo: RimWorld storyteller pacing: Event directors spacing raids, diseases and traders
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders/
+- erro: nenhum
+
+### PASS outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels
+- titulo: Outer Wilds knowledge gating: Progress through information rather than items or levels
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels/
+- erro: nenhum
+
+### PASS tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria
+- titulo: Tunic instruction manual pages: Collecting fictional manual spreads that teach rules pictorially
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/
+- erro: nenhum
+
+### PASS arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations
+- titulo: Arkham Horror LCG chaos bag: Drawing tokens that modify skill tests during investigations
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/
+- erro: nenhum
+
+### PASS telegraphing-enemy-attacks-windup-animation-audio-cues-fairness
+- titulo: The honest wind-up: how telegraphed attacks turn reaction into reading in action games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/
+- erro: nenhum
+
+### PASS spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader
+- titulo: Spirit Island fear and blight: Asymmetric spirits defending an island from colonising invaders
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/
+- erro: nenhum
+
+### PASS root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map
+- titulo: Root woodland asymmetry: Four factions playing different games on one shared map
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/
+- erro: nenhum
+
+### PASS twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars
+- titulo: Twilight Imperium agenda phase: Voting laws that reshape a galactic empire between wars
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/
+- erro: nenhum
+
+### PASS wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea
+- titulo: Wyrmspan dragon sanctuary building: Excavating caves and enticing dragons into a guild tableau
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/
+- erro: nenhum
+
+### PASS ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table
+- titulo: Ark Nova conservation projects: Supporting species cards and association tasks in a zoo tableau
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/
+- erro: nenhum
+
+### PASS heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed
+- titulo: Heat pedal to the metal drafting: Hand management of heat cards through corners at speed
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/
+- erro: nenhum
+
+### PASS dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan
+- titulo: Dune Imperium deck and worker placement: Agent placement gated by card icons on a desert planet
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/
+- erro: nenhum
+
+### PASS cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems
+- titulo: Cascadia habitat corridors: Drafting tiles and wildlife tokens into connected ecosystems
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/
+- erro: nenhum
+
+### PASS the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards
+- titulo: The Crew trick taking missions: Silent cooperative trick play with ordered task cards
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/
+- erro: nenhum
+
+### PASS cooldown-refund-design-abilities-returning-early-when-conditions-are-met
+- titulo: Cooldown refund design: Abilities returning early when conditions are met
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/
+- erro: nenhum
+
+### PASS stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool
+- titulo: Stamina as defensive currency: Blocking, dodging and sprinting drawing one shared pool
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/
+- erro: nenhum
+
+### PASS mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold
+- titulo: Mercy rules and surrender votes: Ending lopsided matches early by consent or threshold
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/
+- erro: nenhum
+
+### PASS fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost
+- titulo: Fog of war memory decay: Maps showing stale enemy positions after vision is lost
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/
+- erro: nenhum
+
+### PASS permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters
+- titulo: Permadeath inheritance systems: Heirs receiving traits, gear or grudges from fallen characters
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/
 - erro: nenhum
