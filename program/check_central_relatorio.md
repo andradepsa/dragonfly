@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 19:52:43 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 19:59:19 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20276
+- catalogo_total: 20290
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 19:52:43 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18590
+- restantes: 18580
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18590
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18580
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 19:52:43 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS vorticella-stalk-contraction-coiling-within-milliseconds-under-touch
-- titulo: Vorticella stalk contraction coiling within milliseconds under touch
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/vorticella-stalk-contraction-coiling-within-milliseconds-under-touch/
-- erro: nenhum
-
-### PASS diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling
-- titulo: Diamond spin echo coherence in isotopically enriched carbon hosts under dynamical decoupling
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling/
-- erro: nenhum
-
-### PASS stentor-cortical-stripes-regenerating-pattern-after-cell-cutting
-- titulo: Stentor cortical stripes regenerating pattern after cell cutting
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/stentor-cortical-stripes-regenerating-pattern-after-cell-cutting/
-- erro: nenhum
-
-### PASS paramecium-trichocyst-discharge-repelling-attacking-predators-nearby
-- titulo: Paramecium trichocyst discharge repelling attacking predators nearby
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/paramecium-trichocyst-discharge-repelling-attacking-predators-nearby/
-- erro: nenhum
-
-### PASS gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes
-- titulo: Gottesman Kitaev Preskill state preparation success in trapped ion motional modes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes/
-- erro: nenhum
-
-### PASS foraminifera-chambered-tests-housing-algal-symbionts-inside
-- titulo: Foraminifera chambered tests housing algal symbionts inside
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/foraminifera-chambered-tests-housing-algal-symbionts-inside/
-- erro: nenhum
-
-### PASS cat-qubit-bit-error-suppression-in-driven-superconducting-resonators-with-engineered-dissipation
-- titulo: Cat qubit bit error suppression in driven superconducting resonators with engineered dissipation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cat-qubit-bit-error-suppression-in-driven-superconducting-resonators-with-engineered-dissipation/
-- erro: nenhum
-
-### PASS radiolarian-silica-skeletons-sinking-carbon-toward-ocean-depths
-- titulo: Radiolarian silica skeletons sinking carbon toward ocean depths
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/radiolarian-silica-skeletons-sinking-carbon-toward-ocean-depths/
-- erro: nenhum
-
-### PASS transmon-qubit-charge-dispersion-suppression-in-tantalum-capacitor-pads-with-surface-treatment
-- titulo: Transmon qubit charge dispersion suppression in tantalum capacitor pads with surface treatment
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/transmon-qubit-charge-dispersion-suppression-in-tantalum-capacitor-pads-with-surface-treatment/
-- erro: nenhum
-
-### PASS box-jelly-rhopalia-lens-eyes-guiding-swims-around-roots
-- titulo: Box jelly rhopalia lens eyes guiding swims around roots
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/box-jelly-rhopalia-lens-eyes-guiding-swims-around-roots/
-- erro: nenhum
-
-### PASS excitonic-pairing-gap-scale-in-titanium-diselenide-crystals-under-copper-intercalation
-- titulo: Excitonic pairing gap scale in titanium diselenide crystals under copper intercalation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/excitonic-pairing-gap-scale-in-titanium-diselenide-crystals-under-copper-intercalation/
-- erro: nenhum
-
-### PASS turritopsis-medusa-reverting-toward-polyp-stage-after-injury
-- titulo: Turritopsis medusa reverting toward polyp stage after injury
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-medusa-reverting-toward-polyp-stage-after-injury/
-- erro: nenhum
-
-### PASS phonon-angular-momentum-splitting-in-chiral-tellurium-crystals-under-circular-raman-excitation
-- titulo: Phonon angular momentum splitting in chiral tellurium crystals under circular Raman excitation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/phonon-angular-momentum-splitting-in-chiral-tellurium-crystals-under-circular-raman-excitation/
-- erro: nenhum
-
-### PASS wood-frog-glucose-loading-tissues-ahead-of-winter-ice
-- titulo: Wood frog glucose loading tissues ahead of winter ice
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/wood-frog-glucose-loading-tissues-ahead-of-winter-ice/
-- erro: nenhum
-
-### PASS charge-order-wavevector-selection-in-nickelate-layers-under-compressive-epitaxial-strain
-- titulo: Charge order wavevector selection in nickelate layers under compressive epitaxial strain
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/charge-order-wavevector-selection-in-nickelate-layers-under-compressive-epitaxial-strain/
-- erro: nenhum
-
-### PASS barreleye-transparent-dome-housing-tubular-upward-eyes
-- titulo: Barreleye transparent dome housing tubular upward eyes
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/barreleye-transparent-dome-housing-tubular-upward-eyes/
-- erro: nenhum
-
-### PASS quantum-spin-hall-edge-conductance-in-tungsten-ditelluride-monolayers-at-charge-neutrality
-- titulo: Quantum spin Hall edge conductance in tungsten ditelluride monolayers at charge neutrality
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-spin-hall-edge-conductance-in-tungsten-ditelluride-monolayers-at-charge-neutrality/
-- erro: nenhum
-
-### PASS myctophid-lantern-organs-matching-downwelling-ocean-light
-- titulo: Myctophid lantern organs matching downwelling ocean light
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/myctophid-lantern-organs-matching-downwelling-ocean-light/
-- erro: nenhum
-
-### PASS magnon-decay-linewidth-in-chromium-triiodide-monolayers-under-gate-controlled-doping
-- titulo: Magnon decay linewidth in chromium triiodide monolayers under gate controlled doping
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnon-decay-linewidth-in-chromium-triiodide-monolayers-under-gate-controlled-doping/
-- erro: nenhum
-
-### PASS arachnocampa-glowworm-snares-glowing-inside-cave-ceilings
-- titulo: Arachnocampa glowworm snares glowing inside cave ceilings
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/arachnocampa-glowworm-snares-glowing-inside-cave-ceilings/
-- erro: nenhum
-
-### PASS orbital-selective-mott-crossover-in-strained-ruthenium-oxide-layers-on-titanate-substrates
-- titulo: Orbital selective Mott crossover in strained ruthenium oxide layers on titanate substrates
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/orbital-selective-mott-crossover-in-strained-ruthenium-oxide-layers-on-titanate-substrates/
-- erro: nenhum
-
-### PASS star-nosed-mole-eimer-organs-mapping-touch-at-speed
-- titulo: Star nosed mole Eimer organs mapping touch at speed
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/star-nosed-mole-eimer-organs-mapping-touch-at-speed/
-- erro: nenhum
-
-### PASS mudskipper-skin-breathing-and-raised-eyes-on-tidal-mud
-- titulo: Mudskipper skin breathing and raised eyes on tidal mud
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-skin-breathing-and-raised-eyes-on-tidal-mud/
-- erro: nenhum
-
-### PASS brussels-sugar-convention-1902-bounties-international-commission
-- titulo: Sweetening Free Trade by Treaty: The Brussels Sugar Convention of 1902
+### PASS phylloxera-convention-berne-1881-vineyard-plant-protection
+- titulo: A Louse Crosses Borders: The Berne Phylloxera Convention and Plant Protection
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brussels-sugar-convention-1902-bounties-international-commission/
+- url: https://andradepsa.github.io/dragonfly-history/articles/phylloxera-convention-berne-1881-vineyard-plant-protection/
+- erro: nenhum
+
+### PASS bering-sea-fur-seal-arbitration-paris-1893-conservation
+- titulo: Seals, Sovereignty and Science: The Bering Sea Fur Seal Arbitration, 1893
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bering-sea-fur-seal-arbitration-paris-1893-conservation/
+- erro: nenhum
+
+### PASS north-sea-fisheries-convention-1882-hague-policing-trawlers
+- titulo: Policing Trawlers Beyond the Shore: The North Sea Fisheries Convention, 1882
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/north-sea-fisheries-convention-1882-hague-policing-trawlers/
+- erro: nenhum
+
+### PASS clayton-bulwer-treaty-1850-central-america-canal-rivalry
+- titulo: Neither Empire Alone: The Clayton-Bulwer Treaty and Canal Rivalry, 1850-1901
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/clayton-bulwer-treaty-1850-central-america-canal-rivalry/
+- erro: nenhum
+
+### PASS oregon-treaty-1846-forty-ninth-parallel-pacific-northwest
+- titulo: Fifty-Four Forty or Fight, Then Compromise: The Oregon Treaty of 1846
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/oregon-treaty-1846-forty-ninth-parallel-pacific-northwest/
+- erro: nenhum
+
+### PASS webster-ashburton-treaty-1842-maine-new-brunswick-boundary
+- titulo: A Line Through Timber Country: The Webster-Ashburton Treaty of 1842
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/webster-ashburton-treaty-1842-maine-new-brunswick-boundary/
+- erro: nenhum
+
+### PASS rush-bagot-agreement-1817-great-lakes-naval-disarmament
+- titulo: Disarming the Lakes: The Rush-Bagot Agreement and Naval Restraint, 1817-1871
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rush-bagot-agreement-1817-great-lakes-naval-disarmament/
+- erro: nenhum
+
+### PASS latin-monetary-union-franc-coinage-convention-1865-1927
+- titulo: One Franc, Many Treasuries: The Latin Monetary Union and Coinage Diplomacy, 1865-1927
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/latin-monetary-union-franc-coinage-convention-1865-1927/
+- erro: nenhum
+
+### PASS water-soaked-manioc-meal-river-markets-para-1900-2000
+- titulo: Water-Soaked Meal and River Markets: Manioc Foodways and Trade in Para, 1900-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/water-soaked-manioc-meal-river-markets-para-1900-2000/
+- erro: nenhum
+
+### PASS lobster-diving-jangada-fishers-ceara-export-trade-1955-2000
+- titulo: Diving for Export: Lobster Boats, Jangada Fishers and Risk on the Ceara Coast, 1955-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lobster-diving-jangada-fishers-ceara-export-trade-1955-2000/
+- erro: nenhum
+
+### PASS charqueadas-river-trade-corumba-pantanal-cattle-1880-1960
+- titulo: Salt Meat and River Steamers: Charqueadas, Cattle Trade and Corumba in the Pantanal, 1880-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/charqueadas-river-trade-corumba-pantanal-cattle-1880-1960/
+- erro: nenhum
+
+### PASS conilon-coffee-smallholders-cooperatives-espirito-santo-1960-2005
+- titulo: Robusta on Small Farms: Conilon Coffee, Cooperatives and Family Labour in Espirito Santo, 1960-2005
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/conilon-coffee-smallholders-cooperatives-espirito-santo-1960-2005/
+- erro: nenhum
+
+### PASS sugar-quotas-cane-suppliers-usina-consolidation-pernambuco-1933-1975
+- titulo: Quotas and Cane Suppliers: Mill Consolidation under Sugar Regulation in Pernambuco, 1933-1975
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sugar-quotas-cane-suppliers-usina-consolidation-pernambuco-1933-1975/
+- erro: nenhum
+
+### PASS brazil-nut-processing-factories-belem-export-standards-1940-2000
+- titulo: Shelling the Forest Harvest: Brazil Nut Factories and Export Standards in Belem, 1940-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/brazil-nut-processing-factories-belem-export-standards-1940-2000/
+- erro: nenhum
+
+### PASS mate-institute-milling-standards-parana-argentina-trade-1938-1970
+- titulo: The Mate Institute, Milling Standards and Argentine Trade in Parana, 1938-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/mate-institute-milling-standards-parana-argentina-trade-1938-1970/
+- erro: nenhum
+
+### PASS joseph-banks-naturalist-correspondents-seeds-letters-1768-1820
+- titulo: Joseph Banks and the Paper Empire: Naturalist Correspondents, Seeds and Letters, 1768-1820
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/joseph-banks-naturalist-correspondents-seeds-letters-1768-1820/
+- erro: nenhum
+
+### PASS layard-nineveh-assyrian-excavations-british-museum-1845-1851
+- titulo: Digging Nineveh: Austen Henry Layard, Assyrian Excavations and the British Museum, 1845-1851
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/layard-nineveh-assyrian-excavations-british-museum-1845-1851/
+- erro: nenhum
+
+### PASS imperial-academy-sciences-st-petersburg-siberian-expeditions-1724-1800
+- titulo: The Imperial Academy of Sciences in St Petersburg and Siberian Expeditions, 1724-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/imperial-academy-sciences-st-petersburg-siberian-expeditions-1724-1800/
+- erro: nenhum
+
+### PASS niger-river-mapping-lander-baikie-steam-navigation-1830-1857
+- titulo: Mapping the Niger River: Lander, Baikie, Steam Navigation and African Knowledge, 1830-1857
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/niger-river-mapping-lander-baikie-steam-navigation-1830-1857/
+- erro: nenhum
+
+### PASS james-clark-ross-erebus-antarctic-magnetic-exploration-1839-1843
+- titulo: Sailing to the Magnetic South: James Clark Ross, HMS Erebus and Antarctic Exploration, 1839-1843
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/james-clark-ross-erebus-antarctic-magnetic-exploration-1839-1843/
+- erro: nenhum
+
+### PASS author-contribution-statements-english-credit-roles-teams
+- titulo: Author Contribution Statements in English: Credit Roles Without Inflated Claims
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/author-contribution-statements-english-credit-roles-teams/
+- erro: nenhum
+
+### PASS shelf-edge-price-disputes-english-till-overrides-date-checks-queue-care
+- titulo: Shelf-Edge Price Disputes in English: Till Overrides, Date Checks and Queue Care
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/shelf-edge-price-disputes-english-till-overrides-date-checks-queue-care/
+- erro: nenhum
+
+### PASS sensory-friendly-shopping-hours-english-dimmed-lights-quiet-tills-calm-queues
+- titulo: Sensory-Friendly Shopping Hours in English: Dimmed Lights, Quiet Tills and Calm Queues
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/sensory-friendly-shopping-hours-english-dimmed-lights-quiet-tills-calm-queues/
+- erro: nenhum
+
+### PASS large-print-audio-menus-english-reading-dishes-aloud-without-taking-over
+- titulo: Large-Print and Audio Menus in English: Reading Dishes Aloud Without Taking Over
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/large-print-audio-menus-english-reading-dishes-aloud-without-taking-over/
 - erro: nenhum
