@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 15:41:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 15:44:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19583
+- catalogo_total: 19589
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 15:41:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19073
+- restantes: 19055
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19073
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19055
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 15:41:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS scorpion-metasoma-venom-metering-adjusting-sting-dose
-- titulo: Scorpion metasoma venom metering adjusting sting dose
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/scorpion-metasoma-venom-metering-adjusting-sting-dose/
-- erro: nenhum
-
-### PASS sea-otter-kelp-wrapping-anchoring-pups-in-currents
-- titulo: Sea otter kelp wrapping anchoring pups in currents
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-otter-kelp-wrapping-anchoring-pups-in-currents/
-- erro: nenhum
-
-### PASS sea-turtle-magnetic-map-navigation-returning-to-natal-beaches
-- titulo: Sea turtle magnetic map navigation returning to natal beaches
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-turtle-magnetic-map-navigation-returning-to-natal-beaches/
-- erro: nenhum
-
-### PASS seahorse-tail-grasping-seagrass-blades-in-surge-zones
-- titulo: Seahorse tail grasping seagrass blades in surge zones
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/seahorse-tail-grasping-seagrass-blades-in-surge-zones/
-- erro: nenhum
-
-### PASS secretary-bird-stomping-strikes-crushing-snake-vertebrae
-- titulo: Secretary bird stomping strikes crushing snake vertebrae
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/secretary-bird-stomping-strikes-crushing-snake-vertebrae/
-- erro: nenhum
-
-### PASS sugar-glider-patagium-gliding-between-eucalypt-crowns
-- titulo: Sugar glider patagium gliding between eucalypt crowns
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sugar-glider-patagium-gliding-between-eucalypt-crowns/
-- erro: nenhum
-
-### PASS surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets
-- titulo: Surinam toad dorsal skin pockets incubating eggs to froglets
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets/
-- erro: nenhum
-
-### PASS swiftlet-saliva-nests-cemented-onto-vertical-cave-walls
-- titulo: Swiftlet saliva nests cemented onto vertical cave walls
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/swiftlet-saliva-nests-cemented-onto-vertical-cave-walls/
-- erro: nenhum
-
-### PASS tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy
-- titulo: Tank bromeliad rosettes housing frog nurseries in canopy
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy/
-- erro: nenhum
-
-### PASS tarsier-enormous-eyes-and-ultrasonic-communication-calls
-- titulo: Tarsier enormous eyes and ultrasonic communication calls
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tarsier-enormous-eyes-and-ultrasonic-communication-calls/
-- erro: nenhum
-
-### PASS thresher-shark-tail-slap-stunning-sardine-schools
-- titulo: Thresher shark tail slap stunning sardine schools
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/thresher-shark-tail-slap-stunning-sardine-schools/
-- erro: nenhum
-
-### PASS tuatara-parietal-eye-sensing-seasonal-day-length-changes
-- titulo: Tuatara parietal eye sensing seasonal day length changes
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tuatara-parietal-eye-sensing-seasonal-day-length-changes/
-- erro: nenhum
-
-### PASS anaximander-drawing-a-coastline-around-the-boundless-apeiron
-- titulo: Anaximander drawing a coastline around the boundless apeiron
+### PASS maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity
+- titulo: Maimonides erasing epithets from a scroll to guard divine unity
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anaximander-drawing-a-coastline-around-the-boundless-apeiron/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity/
 - erro: nenhum
 
-### PASS augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time
-- titulo: Augustine counting psalm verses while a church bell marks passing time
+### PASS nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl
+- titulo: Nagarjuna questioning a monk who clings to a begging bowl
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl/
 - erro: nenhum
 
-### PASS averroes-reconciling-star-tables-with-scripture-in-a-court-observatory
-- titulo: Averroes reconciling star tables with scripture in a court observatory
+### PASS ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities
+- titulo: Ockham trimming glosses from a manuscript crowded with needless entities
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-reconciling-star-tables-with-scripture-in-a-court-observatory/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities/
 - erro: nenhum
 
-### PASS berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees
-- titulo: Berkeley listening for a courtyard tree that nobody currently sees
+### PASS pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn
+- titulo: Pascal weighing a wager across a dice table in a roadside inn
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn/
 - erro: nenhum
 
-### PASS camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat
-- titulo: Camus pushing a boulder up a quarry slope under noon heat
+### PASS rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision
+- titulo: Rousseau hearing a village vote turn private hunger toward common provision
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision/
 - erro: nenhum
 
-### PASS cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition
-- titulo: Cicero weighing duty toward a republic that rewards loud ambition
+### PASS russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere
+- titulo: Russell searching a catalogue for a king who never reigned anywhere
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere/
 - erro: nenhum
 
-### PASS confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table
-- titulo: Confucius seating guests so courtesy becomes visible around a banquet table
+### PASS schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain
+- titulo: Schopenhauer pulling puppet strings behind a travelling theatre curtain
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain/
 - erro: nenhum
 
-### PASS democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room
-- titulo: Democritus watching dust motes turn inside a sunlit mill room
+### PASS simone-weil-attending-to-a-factory-press-through-a-long-night-shift
+- titulo: Simone Weil attending to a factory press through a long night shift
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-attending-to-a-factory-press-through-a-long-night-shift/
 - erro: nenhum
 
-### PASS fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue
-- titulo: Fanon meeting a border guard gaze inside a crowded clinic queue
+### PASS socrates-pressing-a-sandal-maker-to-name-courage-under-questioning
+- titulo: Socrates pressing a sandal maker to name courage under questioning
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/socrates-pressing-a-sandal-maker-to-name-courage-under-questioning/
 - erro: nenhum
 
-### PASS gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century
-- titulo: Gadamer translating an old harbour chart for sailors from another century
+### PASS thales-tracing-harbour-shadows-toward-a-hidden-source-of-water
+- titulo: Thales tracing harbour shadows toward a hidden source of water
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/thales-tracing-harbour-shadows-toward-a-hidden-source-of-water/
 - erro: nenhum
 
-### PASS habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room
-- titulo: Habermas hearing newspapers read aloud in a smoky London tavern room
+### PASS wollstonecraft-teaching-geography-to-girls-denied-a-serious-education
+- titulo: Wollstonecraft teaching geography to girls denied a serious education
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-teaching-geography-to-girls-denied-a-serious-education/
 - erro: nenhum
 
-### PASS lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town
-- titulo: Lucretius hearing rain swerve across roof tiles above a sleeping town
+### PASS zeno-halving-a-stadium-track-until-motion-loses-its-footing
+- titulo: Zeno halving a stadium track until motion loses its footing
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/zeno-halving-a-stadium-track-until-motion-loses-its-footing/
+- erro: nenhum
+
+### PASS zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him
+- titulo: Zhuangzi waking as a watchman unsure whether wings had carried him
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him/
+- erro: nenhum
+
+### PASS auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard
+- titulo: Auctioneers selling farm implements to neighbours gathered in a muddy yard
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard/
+- erro: nenhum
+
+### PASS cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop
+- titulo: Cabinetmakers veneering drawer fronts with walnut in a shared workshop
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop/
+- erro: nenhum
+
+### PASS charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post
+- titulo: Charwomen scrubbing stone steps before clerks arrive with morning post
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post/
+- erro: nenhum
+
+### PASS cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning
+- titulo: Cheesemakers turning heavy wheels along damp cellar shelves each morning
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning/
+- erro: nenhum
+
+### PASS constables-walking-a-market-beat-as-traders-shutter-their-stalls
+- titulo: Constables walking a market beat as traders shutter their stalls
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/constables-walking-a-market-beat-as-traders-shutter-their-stalls/
+- erro: nenhum
+
+### PASS coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt
+- titulo: Coopers driving iron hoops down staves that still smell of malt
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt/
+- erro: nenhum
+
+### PASS doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain
+- titulo: Doormen hailing cabs beneath a hotel canopy during sudden rain
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain/
+- erro: nenhum
+
+### PASS farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn
+- titulo: Farriers trimming hooves while carters hold restless horses at dawn
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn/
+- erro: nenhum
+
+### PASS glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing
+- titulo: Glaziers replacing broken panes above a tenement stairwell landing
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing/
+- erro: nenhum
+
+### PASS goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring
+- titulo: Goatherds following bell sounds across terraced mountain pasture in spring
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring/
+- erro: nenhum
+
+### PASS hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier
+- titulo: Hedgers pleaching hawthorn whips into a living stock proof barrier
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier/
 - erro: nenhum

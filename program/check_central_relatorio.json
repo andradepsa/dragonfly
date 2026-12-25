@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 15:41:26 -03",
+  "gerado_em": "2026-12-25 15:44:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19583,
+    "catalogo_total": 19589,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19073
+    "restantes": 19055
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19073",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19055",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,190 +43,10 @@
       ]
     },
     {
-      "slug": "scorpion-metasoma-venom-metering-adjusting-sting-dose",
-      "title": "Scorpion metasoma venom metering adjusting sting dose",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scorpion-metasoma-venom-metering-adjusting-sting-dose/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sea-otter-kelp-wrapping-anchoring-pups-in-currents",
-      "title": "Sea otter kelp wrapping anchoring pups in currents",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-otter-kelp-wrapping-anchoring-pups-in-currents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sea-turtle-magnetic-map-navigation-returning-to-natal-beaches",
-      "title": "Sea turtle magnetic map navigation returning to natal beaches",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-turtle-magnetic-map-navigation-returning-to-natal-beaches/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seahorse-tail-grasping-seagrass-blades-in-surge-zones",
-      "title": "Seahorse tail grasping seagrass blades in surge zones",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seahorse-tail-grasping-seagrass-blades-in-surge-zones/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "secretary-bird-stomping-strikes-crushing-snake-vertebrae",
-      "title": "Secretary bird stomping strikes crushing snake vertebrae",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/secretary-bird-stomping-strikes-crushing-snake-vertebrae/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sugar-glider-patagium-gliding-between-eucalypt-crowns",
-      "title": "Sugar glider patagium gliding between eucalypt crowns",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sugar-glider-patagium-gliding-between-eucalypt-crowns/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets",
-      "title": "Surinam toad dorsal skin pockets incubating eggs to froglets",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "swiftlet-saliva-nests-cemented-onto-vertical-cave-walls",
-      "title": "Swiftlet saliva nests cemented onto vertical cave walls",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/swiftlet-saliva-nests-cemented-onto-vertical-cave-walls/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy",
-      "title": "Tank bromeliad rosettes housing frog nurseries in canopy",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tarsier-enormous-eyes-and-ultrasonic-communication-calls",
-      "title": "Tarsier enormous eyes and ultrasonic communication calls",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tarsier-enormous-eyes-and-ultrasonic-communication-calls/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thresher-shark-tail-slap-stunning-sardine-schools",
-      "title": "Thresher shark tail slap stunning sardine schools",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thresher-shark-tail-slap-stunning-sardine-schools/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tuatara-parietal-eye-sensing-seasonal-day-length-changes",
-      "title": "Tuatara parietal eye sensing seasonal day length changes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tuatara-parietal-eye-sensing-seasonal-day-length-changes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anaximander-drawing-a-coastline-around-the-boundless-apeiron",
-      "title": "Anaximander drawing a coastline around the boundless apeiron",
+      "slug": "maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity",
+      "title": "Maimonides erasing epithets from a scroll to guard divine unity",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/anaximander-drawing-a-coastline-around-the-boundless-apeiron/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time",
-      "title": "Augustine counting psalm verses while a church bell marks passing time",
+      "slug": "nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl",
+      "title": "Nagarjuna questioning a monk who clings to a begging bowl",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "averroes-reconciling-star-tables-with-scripture-in-a-court-observatory",
-      "title": "Averroes reconciling star tables with scripture in a court observatory",
+      "slug": "ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities",
+      "title": "Ockham trimming glosses from a manuscript crowded with needless entities",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-reconciling-star-tables-with-scripture-in-a-court-observatory/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees",
-      "title": "Berkeley listening for a courtyard tree that nobody currently sees",
+      "slug": "pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn",
+      "title": "Pascal weighing a wager across a dice table in a roadside inn",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat",
-      "title": "Camus pushing a boulder up a quarry slope under noon heat",
+      "slug": "rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision",
+      "title": "Rousseau hearing a village vote turn private hunger toward common provision",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition",
-      "title": "Cicero weighing duty toward a republic that rewards loud ambition",
+      "slug": "russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere",
+      "title": "Russell searching a catalogue for a king who never reigned anywhere",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table",
-      "title": "Confucius seating guests so courtesy becomes visible around a banquet table",
+      "slug": "schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain",
+      "title": "Schopenhauer pulling puppet strings behind a travelling theatre curtain",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room",
-      "title": "Democritus watching dust motes turn inside a sunlit mill room",
+      "slug": "simone-weil-attending-to-a-factory-press-through-a-long-night-shift",
+      "title": "Simone Weil attending to a factory press through a long night shift",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-attending-to-a-factory-press-through-a-long-night-shift/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue",
-      "title": "Fanon meeting a border guard gaze inside a crowded clinic queue",
+      "slug": "socrates-pressing-a-sandal-maker-to-name-courage-under-questioning",
+      "title": "Socrates pressing a sandal maker to name courage under questioning",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/socrates-pressing-a-sandal-maker-to-name-courage-under-questioning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century",
-      "title": "Gadamer translating an old harbour chart for sailors from another century",
+      "slug": "thales-tracing-harbour-shadows-toward-a-hidden-source-of-water",
+      "title": "Thales tracing harbour shadows toward a hidden source of water",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/thales-tracing-harbour-shadows-toward-a-hidden-source-of-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room",
-      "title": "Habermas hearing newspapers read aloud in a smoky London tavern room",
+      "slug": "wollstonecraft-teaching-geography-to-girls-denied-a-serious-education",
+      "title": "Wollstonecraft teaching geography to girls denied a serious education",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-teaching-geography-to-girls-denied-a-serious-education/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +208,190 @@
       "erros": []
     },
     {
-      "slug": "lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town",
-      "title": "Lucretius hearing rain swerve across roof tiles above a sleeping town",
+      "slug": "zeno-halving-a-stadium-track-until-motion-loses-its-footing",
+      "title": "Zeno halving a stadium track until motion loses its footing",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/zeno-halving-a-stadium-track-until-motion-loses-its-footing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him",
+      "title": "Zhuangzi waking as a watchman unsure whether wings had carried him",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard",
+      "title": "Auctioneers selling farm implements to neighbours gathered in a muddy yard",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop",
+      "title": "Cabinetmakers veneering drawer fronts with walnut in a shared workshop",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post",
+      "title": "Charwomen scrubbing stone steps before clerks arrive with morning post",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning",
+      "title": "Cheesemakers turning heavy wheels along damp cellar shelves each morning",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "constables-walking-a-market-beat-as-traders-shutter-their-stalls",
+      "title": "Constables walking a market beat as traders shutter their stalls",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/constables-walking-a-market-beat-as-traders-shutter-their-stalls/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt",
+      "title": "Coopers driving iron hoops down staves that still smell of malt",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain",
+      "title": "Doormen hailing cabs beneath a hotel canopy during sudden rain",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn",
+      "title": "Farriers trimming hooves while carters hold restless horses at dawn",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing",
+      "title": "Glaziers replacing broken panes above a tenement stairwell landing",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring",
+      "title": "Goatherds following bell sounds across terraced mountain pasture in spring",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier",
+      "title": "Hedgers pleaching hawthorn whips into a living stock proof barrier",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
