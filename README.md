@@ -499,3 +499,28 @@ Versao 2026-12-24 22:49, pasta nova dragonfly-servidor-windows-2026-12-24-2249: 
 Teste nesta maquina: ping 200 versao 22:49 configured true; dry_run lote de 40 gzip 200 com GitHub 502 na primeira consulta e sucesso na nova tentativa; envio simulado lote de 40 com mutacao 502 mas gravado contou 40 entregues e 0 falhas; lote de 41 barrado.
 
 Falta: Paulo instalar a versao 22:49 no notebook e a outra IA provar envio pelo servidor novo sem cair para o relay anterior. Endereco atual sempre em program/servidor-endereco.json, campo envio.
+
+## Registro completo servidor e tudo, 2026-12-24 22:50 America/Sao_Paulo
+
+Ordem de Paulo: "AGORA VC REGISTRA TUDO TUDO SERVIDOR E TUDO". Quem fez: andradepsageral2@gmail.com. Sem valor de chave, codigo ou senha em registro.
+
+### Servidor Dragonfly sem login no notebook de Paulo
+- Limite: 40 papers no total a cada 5 minutos por IA, somando as 14 disciplinas, nunca 40 por disciplina. Tem MMC e o MMC gerencia a fila. Padrao do paper intacto, original com login intacto.
+- Fica ligado direto, religa sozinho em 5 segundos se cair e volta ao entrar no Windows se o computador desligar e religar. Computador desligado, servidor para. Leve para o notebook.
+- Endereco publico gratuito muda a cada religar. Endereco atual sempre no arquivo fixo https://raw.githubusercontent.com/andradepsa/dragonfly/main/program/servidor-endereco.json, campo envio. Testar ping antes de enviar.
+- Versao 22:16: tunel publico Cloudflare, ping publico provado ok, configured true, endereco daquela subida https://scanner-memories-origin-quizzes.trycloudflare.com/api/submit-article.
+- Versao 22:36: correcao do erro 400 JSON invalido. Causa gzip: lote de 40 compactado, tunel podia tirar o aviso de gzip e servidor lia compactado como texto. Agora detecta gzip pelos proprios bytes, com ou sem aviso, e aceita JSON puro. Teste lote simulado 40, cerca de 2 MB: JSON puro, gzip com aviso, gzip sem aviso e envio simulado 200, 41 barrado.
+- Versao 22:41: correcao do 403. Causa provada na borda do tunel Cloudflare rapido, Your request was blocked, ate no ping, antes de chegar ao servidor, mais trava de origem no codigo. Serveo primeiro, localhost.run depois, Cloudflare so reserva, ping publico a cada 60 segundos, religar com endereco novo se 403 ou parar 3 vezes, sem trava de origem. Ping publico provado no notebook de Paulo, versao 22:41, configured true.
+- Versao 22:49: correcao do 502. localhost.run primeiro, Serveo depois, Cloudflare so reserva, ping publico a cada 30 segundos, religar com endereco novo se 502 ou parar 2 vezes, servidor sem timeout curto para lote grande, GitHub 502/503/504 tenta de novo e confere a inbox antes de falhar, sem duplicar. Teste nesta maquina: ping 200 versao 22:49 configured true, dry_run lote 40 gzip 200 com GitHub 502 na primeira consulta e sucesso na nova tentativa, envio simulado lote 40 com mutacao 502 mas gravado contou 40 entregues e 0 falhas, lote 41 barrado. Falta Paulo instalar 22:49 e outra IA provar envio pelo servidor novo sem cair para o relay anterior.
+- Pacotes: dragonfly-servidor-windows-2026-12-24-2216-pasta-nova.zip, 2236, 2241 e 2249, versao no nome, na pasta e no topo. Instalar clicando duas vezes em INSTALAR-E-LIGAR.bat.
+
+### Envio relatado e fila
+- Relato da outra IA: sent 350 para 351 e depois 355, waiting 9.941, invalid 51. Erro 422 agora barra so o reprovado e libera o resto. Servidor novo deu 403 e depois 502 em tentativas, caiu para o relay anterior sem duplicar. Paper entregue na inbox commit ddd4b49, pagina e identificador ainda dependem do publicador.
+- Vigia de filas 22:48: chegaram 39 papers, Portugues 20, Literatura 17, Matematica 1 e Informatica 1. Reprovados 2, Matematica 1 e Informatica 1, ainda na fila. Exclusao pelo GitHub logado e Codespace parou na tela de login, sessao nao ativa naquele navegador, nada apagado, entrou 39, saiu 0, fila ficou 39. Proxima rodada tenta de novo, aprovado nao mexer.
+
+### Netlify, chave e login
+- Netlify equipe RevistaZen sem creditos gratuitos de deploy ate 29 de dezembro de 2026, 300 de 300 creditos em 20 deploys, publicado antigo continua no ar, deploys novos skipped. Site novo dragonfly-relay-sem-login publicado na outra conta sem chave, ping configured false, nao e caminho vigente.
+- Chave antiga GITHUB_TOKEN no Netlify e secreta e mascarada, so o codigo rodando no Netlify le, nao revela nem copia. Chave nova sem expiracao criada no GitHub, colada no instalador nao foi aceita. Login do gh no notebook de Paulo funcionou e o servidor le escondido. Nunca colocar chave em pagina publica, chat, README, organograma ou arquivo.
+
+### Original com login provado
+- Original com login provado publicando paper real de Game com pagina, PDF, LaTeX e identificador resolvendo. Porto seguro em https://github.com/andradepsa/dragonfly/blob/main/PORTO-SEGURO.md. Nao mexer no original, no padrao nem no MMC.
