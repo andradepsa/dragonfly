@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 20:04:28 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 20:07:16 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -12,165 +12,162 @@ Data/hora: 2026-12-25 20:04:28 -03 (America/Sao_Paulo)
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 24
-- falharam: 1
-- restantes: 18556
+- passaram: 25
+- falharam: 0
+- restantes: 18532
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18556
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 18532
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### FAIL gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design
+### PASS gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design
 - titulo: The ninety-pull promise: how pity counters turn gacha luck into a budget
 - disciplina: Dragonfly Game
 - url: https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/
-- erro: malformed DOI: 10.1089/g
-- erro: malformed DOI: 10.1089/g
-- erro: malformed DOI: 10.1089/g
-- erro: malformed DOI: 10.1089/g
+- erro: nenhum
 
-### PASS hotel-minibar-disputes-english-sealed-stock-billing-evidence-fair-refunds
-- titulo: Hotel Minibar Disputes in English: Sealed Stock, Billing Evidence and Fair Refunds
+### PASS treaty-nerchinsk-1689-qing-russia-amur-frontier
+- titulo: A River Frontier at Nerchinsk: Qing China, Muscovite Russia and the Amur Border, 1685-1727
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-nerchinsk-1689-qing-russia-amur-frontier/
+- erro: nenhum
+
+### PASS treaty-breda-1667-anglo-dutch-war-new-netherland-surinam
+- titulo: Trading Colonies at Breda: Anglo-Dutch War, New Netherland, Surinam and Maritime Borders, 1665-1674
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-breda-1667-anglo-dutch-war-new-netherland-surinam/
+- erro: nenhum
+
+### PASS beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks
+- titulo: Beaver Reintroduction Meetings in English: Dams, Flooding Fears and Monitoring Walks
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hotel-minibar-disputes-english-sealed-stock-billing-evidence-fair-refunds/
+- url: https://andradepsa.github.io/dragonfly-english/articles/beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks/
 - erro: nenhum
 
-### PASS hotel-laundry-desks-english-turnaround-times-stain-reports-lost-garments
-- titulo: Hotel Laundry Desks in English: Turnaround Times, Stain Reports and Lost Garments
+### PASS pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars
+- titulo: Pollinator Corridors in English: Flower Strips, Hedgerow Gaps and Mowing Calendars
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hotel-laundry-desks-english-turnaround-times-stain-reports-lost-garments/
+- url: https://andradepsa.github.io/dragonfly-english/articles/pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars/
 - erro: nenhum
 
-### PASS gift-card-enquiries-english-balances-expiry-dates-lost-card-fraud-checks
-- titulo: Gift-Card Enquiries in English: Balances, Expiry Dates and Lost-Card Fraud Checks
+### PASS sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases
+- titulo: Sea Turtle Nest Patrols in English: Night Beaches, Tracks and Hatchling Releases
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/gift-card-enquiries-english-balances-expiry-dates-lost-card-fraud-checks/
+- url: https://andradepsa.github.io/dragonfly-english/articles/sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases/
 - erro: nenhum
 
-### PASS fitting-room-attendants-english-garment-counts-privacy-accessible-cubicles
-- titulo: Fitting-Room Attendants in English: Garment Counts, Privacy and Accessible Cubicles
+### PASS citizen-particulate-sensors-english-placement-calibration-checks-public-maps
+- titulo: Citizen Particulate Sensors in English: Placement, Calibration Checks and Public Maps
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fitting-room-attendants-english-garment-counts-privacy-accessible-cubicles/
+- url: https://andradepsa.github.io/dragonfly-english/articles/citizen-particulate-sensors-english-placement-calibration-checks-public-maps/
 - erro: nenhum
 
-### PASS click-and-collect-handovers-english-substitutions-chilled-bags-identity-checks
-- titulo: Click-and-Collect Handovers in English: Substitutions, Chilled Bags and Identity Checks
+### PASS neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing
+- titulo: Neighbourhood Food-Scrap Drop-Offs in English: Buckets, Odour Control and Compost Sharing
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/click-and-collect-handovers-english-substitutions-chilled-bags-identity-checks/
+- url: https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing/
 - erro: nenhum
 
-### PASS assistance-dogs-cafes-english-seating-water-bowls-allergy-conflicts
-- titulo: Assistance Dogs in Cafes in English: Seating, Water Bowls and Allergy Conflicts
+### PASS rooftop-vegetable-gardens-english-soil-depth-wind-shelter-shared-harvests
+- titulo: Rooftop Vegetable Gardens in English: Soil Depth, Wind Shelter and Shared Harvests
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/assistance-dogs-cafes-english-seating-water-bowls-allergy-conflicts/
+- url: https://andradepsa.github.io/dragonfly-english/articles/rooftop-vegetable-gardens-english-soil-depth-wind-shelter-shared-harvests/
 - erro: nenhum
 
-### PASS concrete-pump-operators-english-hose-couplings-blockages-washout-areas
-- titulo: Concrete Pump Operators in English: Hose Couplings, Blockages and Washout Areas
+### PASS volunteer-forest-fire-brigades-english-early-warnings-water-points-village-drills
+- titulo: Volunteer Forest Fire Brigades in English: Early Warnings, Water Points and Village Drills
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/concrete-pump-operators-english-hose-couplings-blockages-washout-areas/
+- url: https://andradepsa.github.io/dragonfly-english/articles/volunteer-forest-fire-brigades-english-early-warnings-water-points-village-drills/
 - erro: nenhum
 
-### PASS kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885
-- titulo: Kew Gardens under the Hookers: Botanical Empire, Plant Transfer and Colonial Gardens, 1841-1885
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885/
+### PASS mangrove-nursery-cooperatives-english-seedling-care-tidal-calendars-fisher-knowledge
+- titulo: Mangrove Nursery Cooperatives in English: Seedling Care, Tidal Calendars and Fisher Knowledge
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/mangrove-nursery-cooperatives-english-seedling-care-tidal-calendars-fisher-knowledge/
 - erro: nenhum
 
-### PASS paris-museum-natural-history-collections-revolution-empire-1793-1850
-- titulo: A Republic of Specimens: The Paris Museum of Natural History from Revolution to Empire, 1793-1850
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/paris-museum-natural-history-collections-revolution-empire-1793-1850/
+### PASS volunteer-owl-listening-surveys-english-night-routes-calls-quiet-reporting
+- titulo: Volunteer Owl Listening Surveys in English: Night Routes, Calls and Quiet Reporting
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/volunteer-owl-listening-surveys-english-night-routes-calls-quiet-reporting/
 - erro: nenhum
 
-### PASS admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855
-- titulo: Charting Dangerous Coasts: The Admiralty Hydrographic Office, Francis Beaufort and Naval Surveys, 1829-1855
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855/
+### PASS discharge-coordinators-english-expected-dates-transport-booking-follow-up-arrangements
+- titulo: Discharge Coordinators and English in Planned Discharge: Expected Dates, Transport Booking and Follow-Up Arrangements
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/discharge-coordinators-english-expected-dates-transport-booking-follow-up-arrangements/
 - erro: nenhum
 
-### PASS struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855
-- titulo: Measuring a Meridian across Empires: The Struve Geodetic Arc and Triangulation in Northern Europe, 1816-1855
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855/
+### PASS patient-transport-teams-english-identity-checks-oxygen-lines-scanner-handovers
+- titulo: Patient Transport Teams and English Between Wards: Identity Checks, Oxygen Lines and Scanner Handovers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/patient-transport-teams-english-identity-checks-oxygen-lines-scanner-handovers/
 - erro: nenhum
 
-### PASS royal-geographical-society-london-expedition-sponsorship-maps-1830-1870
-- titulo: The Royal Geographical Society in London: Expedition Sponsorship, Map Rooms and Imperial Knowledge, 1830-1870
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/royal-geographical-society-london-expedition-sponsorship-maps-1830-1870/
+### PASS hospital-social-workers-english-psychosocial-assessment-housing-safeguarding-benefits
+- titulo: Hospital Social Workers and English in Discharge Barriers: Psychosocial Assessment, Housing and Safeguarding
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hospital-social-workers-english-psychosocial-assessment-housing-safeguarding-benefits/
 - erro: nenhum
 
-### PASS municipal-stables-manure-depots-stable-waste-brazil-1870-1950
-- titulo: Municipal Stables, Manure Depots and Stable Waste Removal in Brazil, 1870-1950
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/municipal-stables-manure-depots-stable-waste-brazil-1870-1950/
+### PASS hospital-psychologists-english-adjustment-coping-procedural-anxiety-families
+- titulo: Hospital Psychologists and English at the Bedside: Adjustment, Coping and Procedural Anxiety with Families
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hospital-psychologists-english-adjustment-coping-procedural-anxiety-families/
 - erro: nenhum
 
-### PASS cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950
-- titulo: Cellular Prisons and Workshop Labour in Brazilian Houses of Correction, 1830-1950
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950/
+### PASS clinical-dietitians-english-malnutrition-screening-supplements-tube-feeding
+- titulo: Clinical Dietitians and English on the Ward: Malnutrition Screening, Oral Supplements and Tube Feeding
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/clinical-dietitians-english-malnutrition-screening-supplements-tube-feeding/
 - erro: nenhum
 
-### PASS sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960
-- titulo: Sisterhoods, Lay Boards and Ward Finance in Brazilian Charity Hospitals, 1850-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960/
+### PASS respiratory-physiotherapists-english-airway-clearance-breathing-coaching-escalation
+- titulo: Respiratory Physiotherapists and English at the Bedside: Airway Clearance, Breathing Coaching and Escalation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/respiratory-physiotherapists-english-airway-clearance-breathing-coaching-escalation/
 - erro: nenhum
 
-### PASS iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950
-- titulo: Iron-and-Glass Covered Markets and Municipal Food Retail in Brazil, 1860-1950
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950/
+### PASS hospital-pharmacists-english-ward-rounds-prescription-queries-allergy-checks
+- titulo: Hospital Pharmacists and English on Ward Rounds: Prescription Queries, Dose Advice and Allergy Checks
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hospital-pharmacists-english-ward-rounds-prescription-queries-allergy-checks/
 - erro: nenhum
 
-### PASS fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960
-- titulo: Fire Insurance Surveys and Warehouse Fire Prevention in Brazilian Ports, 1880-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960/
+### PASS banquet-event-order-coordinators-english-floor-plans-timings-guaranteed-numbers
+- titulo: Banquet Event Order Coordinators in English: Floor Plans, Timings and Guaranteed Numbers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/banquet-event-order-coordinators-english-floor-plans-timings-guaranteed-numbers/
 - erro: nenhum
 
-### PASS veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960
-- titulo: Veterinary Inspection and Cold Storage at Brazilian Municipal Abattoirs, 1900-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960/
+### PASS tasting-menu-hosts-english-course-pacing-substitutions-dietary-sequencing
+- titulo: Tasting Menu Hosts in English: Course Pacing, Substitutions and Dietary Sequencing
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/tasting-menu-hosts-english-course-pacing-substitutions-dietary-sequencing/
 - erro: nenhum
 
-### PASS beagle-channel-mediation-1984-argentina-chile-maritime-border
-- titulo: Papal Mediation in the Beagle Channel: Argentina, Chile and Southern Maritime Borders, 1977-1984
+### PASS inmetro-metrology-standards-consumer-protection-brazil-1973-2010
+- titulo: INMETRO, Metrology and Standards in Brazilian Consumer Protection, 1973-2010
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/beagle-channel-mediation-1984-argentina-chile-maritime-border/
+- url: https://andradepsa.github.io/dragonfly-history/articles/inmetro-metrology-standards-consumer-protection-brazil-1973-2010/
 - erro: nenhum
 
-### PASS torrijos-carter-treaties-1977-panama-canal-sovereignty
-- titulo: Returning a Canal Zone: Torrijos-Carter Treaties, Panama Sovereignty and Hemispheric Borders, 1977-1999
+### PASS ferrovia-norte-sul-railway-freight-corridor-brazil-1987-2021
+- titulo: The North-South Railway and Freight Corridors in Central Brazil, 1987-2021
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/torrijos-carter-treaties-1977-panama-canal-sovereignty/
+- url: https://andradepsa.github.io/dragonfly-history/articles/ferrovia-norte-sul-railway-freight-corridor-brazil-1987-2021/
 - erro: nenhum
 
-### PASS simla-agreement-1972-kashmir-line-of-control-india-pakistan
-- titulo: From Ceasefire Line to Line of Control: Simla Agreement, Kashmir and India-Pakistan Borders, 1971-1999
+### PASS suape-port-industrial-complex-pernambuco-coast-brazil-1973-2010
+- titulo: The Suape Port and Industrial Complex on the Pernambuco Coast, 1973-2010
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/simla-agreement-1972-kashmir-line-of-control-india-pakistan/
+- url: https://andradepsa.github.io/dragonfly-history/articles/suape-port-industrial-complex-pernambuco-coast-brazil-1973-2010/
 - erro: nenhum
 
-### PASS treaty-kars-1921-turkey-soviet-caucasus-border
-- titulo: Mountains Divided at Kars: Turkey, Soviet Republics and the Caucasus Border, 1921-1991
+### PASS capes-graduate-training-research-evaluation-brazil-1951-2000
+- titulo: CAPES, Graduate Training and Research Evaluation in Brazil, 1951-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-kars-1921-turkey-soviet-caucasus-border/
-- erro: nenhum
-
-### PASS durand-line-1893-afghanistan-british-india-tribal-frontier
-- titulo: Drawing the Durand Line: Afghanistan, British India and a Tribal Frontier, 1893-1947
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/durand-line-1893-afghanistan-british-india-tribal-frontier/
-- erro: nenhum
-
-### PASS gadsden-purchase-1853-united-states-mexico-desert-border
-- titulo: Railroads and a Desert Line: The Gadsden Purchase and the United States-Mexico Border, 1853-1854
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gadsden-purchase-1853-united-states-mexico-desert-border/
+- url: https://andradepsa.github.io/dragonfly-history/articles/capes-graduate-training-research-evaluation-brazil-1951-2000/
 - erro: nenhum
