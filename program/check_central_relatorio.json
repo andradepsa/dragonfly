@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 14:13:11 -03",
+  "gerado_em": "2026-12-25 14:18:09 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19250,
+    "catalogo_total": 19255,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19225
+    "restantes": 19205
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19225",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19205",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "crowd-control-diminishing-returns-pvp-design",
-      "title": "Budgeting helplessness: crowd control diminishing returns, category sharing, trinket cooldowns, and counterplay windows in PvP",
+      "slug": "posture-stagger-meters-boss-weak-points-action-design",
+      "title": "Posture and stagger meters in action games: poise, boss weak points and break states",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/crowd-control-diminishing-returns-pvp-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/posture-stagger-meters-boss-weak-points-action-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "interrupt-dispel-rotation-coordination-design",
-      "title": "Whose interrupt is it: cast bars, cooldown ladders, dispel priority, and backup discipline in group PvE design",
+      "slug": "proximity-voice-chat-spatial-audio-multiplayer-design",
+      "title": "Proximity voice chat and spatial audio communication design in multiplayer games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/interrupt-dispel-rotation-coordination-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/proximity-voice-chat-spatial-audio-multiplayer-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "threat-table-taunt-swap-tank-design",
-      "title": "Holding the line by numbers: threat tables, taunt fixates, and tank-swap windows in MMORPG encounter design",
+      "slug": "railway-network-route-building-ticket-contracts-design",
+      "title": "Railway network route-building games: ticket contracts, connectivity, blocking and endgame scoring",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/threat-table-taunt-swap-tank-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/railway-network-route-building-ticket-contracts-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "world-sharding-phasing-population-layer-design",
-      "title": "One zone, many worlds: sharding, phasing, population layers, and social visibility in MMORPG design",
+      "slug": "weapon-wheel-radial-menu-selection-time-accessibility-design",
+      "title": "Weapon wheel and radial menu design: selection time, muscle memory, slow-motion and accessibility",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/world-sharding-phasing-population-layer-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-wheel-radial-menu-selection-time-accessibility-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "heirloom-scaling-account-bound-gear-design",
-      "title": "Heirloom Scaling and Account-Bound Leveling Gear in MMORPGs: Experience Bonuses, Upgrade Tiers, and Quest-Reward Value",
+      "slug": "zipline-traversal-speed-height-network-open-world-design",
+      "title": "Zipline traversal in open-world games: speed, height advantage, network placement and vulnerability",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/heirloom-scaling-account-bound-gear-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/zipline-traversal-speed-height-network-open-world-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "world-quest-emissary-rotation-design",
-      "title": "Rotating without obligating: world quest emissary bundles, expiration timers, map density, and anti-burnout caps in MMORPGs",
+      "slug": "card-game-mulligan-opening-hand-design",
+      "title": "Card game mulligan rules and opening hand design: variance, agency, redraw costs and playable starts",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/world-quest-emissary-rotation-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/card-game-mulligan-opening-hand-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "battleground-objective-scoring-team-pvp-design",
-      "title": "Battleground Objective Scoring in Team PvP: Capture-the-Flag, Node Control, Comebacks, Premades, and Anti-AFK Design",
+      "slug": "pinball-table-layout-flipper-physics-design",
+      "title": "Pinball table layout and flipper physics: shot geometry, drain fairness and the design of legible risk",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/battleground-objective-scoring-team-pvp-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/pinball-table-layout-flipper-physics-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "faction-renown-reputation-progression-design",
-      "title": "Faction Renown and Reputation Progression Design in MMORPGs: Unlock Pacing, Account-Wide Trust, Paragon Caches, Catch-Up Mechanics, and Alt Friendliness",
+      "slug": "rhythm-game-note-charts-timing-windows-design",
+      "title": "Rhythm game note charts and timing windows: latency calibration, readable patterns and fair difficulty",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/faction-renown-reputation-progression-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rhythm-game-note-charts-timing-windows-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "mythic-keystone-timed-dungeon-scaling-design",
-      "title": "Mythic Keystone Timed Dungeon Scaling Design in MMORPGs: Key Levels, Weekly Affixes, Timers, Death Penalties, Loot Scaling, Routes, Rating, and Leavers",
+      "slug": "flight-simulator-stall-spin-recovery-design",
+      "title": "Stall, Spin and Recovery Modelling in Flight Simulator Game Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/mythic-keystone-timed-dungeon-scaling-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/flight-simulator-stall-spin-recovery-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "world-boss-spawn-tagging-loot-design",
-      "title": "World Boss Design in MMORPGs: Spawn Windows, Tagging and Faction Credit, Scaling, Griefing, Loot, and Weekly Lockouts",
+      "slug": "turn-based-initiative-order-action-economy-design",
+      "title": "Initiative Order and Action Economy in Turn-Based Game Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/world-boss-spawn-tagging-loot-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-initiative-order-action-economy-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "crafting-orders-commission-market-design",
-      "title": "Crafting Orders and Commission Markets in MMORPGs: Public, Personal, and Guild Orders, Quality Tiers, Recrafting, and Crafter Reputation",
+      "slug": "city-builder-zoning-land-value-services-design",
+      "title": "Zoning, Land Value and Municipal Services in City-Builder Game Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/crafting-orders-commission-market-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/city-builder-zoning-land-value-services-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "level-scaling-open-world-progression-design",
-      "title": "Level Scaling in Open-World RPG/MMORPG Progression: Bands, Downscaling, Upscaling, Gear, Zones, Parties, Rewards, Power Fantasy, Legacy Mode",
+      "slug": "factory-automation-belts-throughput-logistics-design",
+      "title": "Conveyor Belts, Throughput and Bottlenecks: Logistics Network Design in Factory Automation Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/level-scaling-open-world-progression-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/factory-automation-belts-throughput-logistics-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "personal-loot-allocation-raid-design",
-      "title": "Personal Loot MMORPG Raid: Master/Group Loot, Independent/Bonus Roll, Trade Window, Council, Bad-Luck/Duplicate Protection, Off-Spec, Split Runs, Trust Fairness",
+      "slug": "farming-simulation-seasons-crops-soil-community-design",
+      "title": "Seasons, Soil, and Neighbors: Designing Crop Cycles and Village Community in Farming Simulation Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/personal-loot-allocation-raid-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crops-soil-community-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "war-mode-opt-in-open-world-pvp-design",
-      "title": "War Mode Opt-In Open-World PvP in MMORPGs: Bonuses, Faction Imbalance, Sharding, Bounties, Griefing, and Toggling",
+      "slug": "player-housing-decoration-neighborhood-social-design",
+      "title": "Player Housing, Decoration, and Neighborhoods: Designing Social Expression in Online Worlds",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/war-mode-opt-in-open-world-pvp-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/player-housing-decoration-neighborhood-social-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "guild-bank-permissions-withdrawal-limits-design",
-      "title": "Guild Bank Permissions and Withdrawal Limits: Tabs, Audit Logs, Repairs, and Trust in MMORPGs",
+      "slug": "fog-of-war-vision-control-information-design",
+      "title": "Seeing Without Knowing: Fog of War, Vision Control and Information Design in RTS and MOBA Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/guild-bank-permissions-withdrawal-limits-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-vision-control-information-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "raid-lockout-weekly-reset-progression-design",
-      "title": "Raid Lockouts and Weekly Resets: Loot Eligibility, Split Runs, and Schedule Pressure in MMORPGs",
+      "slug": "mmorpg-gold-sinks-inflation-economy-design",
+      "title": "Draining the Hoard: Gold Sinks, Inflation and Economy Design in MMORPGs",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/raid-lockout-weekly-reset-progression-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mmorpg-gold-sinks-inflation-economy-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "weekly-reward-vault-choice-architecture-design",
-      "title": "Weekly Reward Vaults as Choice Architecture: Slots, Bad-Luck Protection, and the Calendar of Play",
+      "slug": "npc-daily-schedules-routine-simulation-open-world-design",
+      "title": "Living Hours: Daily Schedules, NPC Routines and Believable Towns in Open-World Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/weekly-reward-vault-choice-architecture-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/npc-daily-schedules-routine-simulation-open-world-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "dungeon-finder-automated-group-formation-design",
-      "title": "The Queue as Social Infrastructure: Dungeon Finder Design, Role Scarcity, and Automated Group Formation",
+      "slug": "technology-tree-research-branching-strategy-game-design",
+      "title": "Branching Futures: Technology Trees, Research Prerequisites and Era Pacing in Strategy Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-finder-automated-group-formation-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/technology-tree-research-branching-strategy-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "in-game-mail-cash-on-delivery-trade-design",
-      "title": "Trust in the Mailbox: Cash-on-Delivery Trade and Asynchronous Transfer Design in MMORPGs",
+      "slug": "loot-rarity-tiers-affixes-drop-rates-action-rpg-design",
+      "title": "The Orange Beam Problem: Loot Rarity Tiers, Affixes and Drop-Rate Psychology in Action RPG Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/in-game-mail-cash-on-delivery-trade-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-tiers-affixes-drop-rates-action-rpg-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "critical-hit-chance-damage-variance-design",
-      "title": "Critical hits by design: chance, multiplier and damage variance without surrendering agency",
+      "slug": "parry-riposte-timing-windows-action-combat-design",
+      "title": "Standing in Front of the Blade: Parry and Riposte Timing Windows in Action Combat Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/critical-hit-chance-damage-variance-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/parry-riposte-timing-windows-action-combat-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "elemental-reactions-combination-systems-design",
-      "title": "Elemental reaction and combination systems: priming, triggering, cooldowns, readability and balance",
+      "slug": "input-buffering-action-games-timing-design",
+      "title": "Remembering the Press: Input Buffering and the Timing Contract in Action, Fighting and Platform Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/elemental-reactions-combination-systems-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/input-buffering-action-games-timing-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "vendor-dynamic-pricing-stock-economy-design",
-      "title": "Vendor dynamic pricing and stock in game economies: supply, demand, memory, and fair regional markets",
+      "slug": "skill-based-matchmaking-rating-queue-design",
+      "title": "The Honest Lobby: Skill-Based Matchmaking, MMR Estimation and Queue Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/vendor-dynamic-pricing-stock-economy-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/skill-based-matchmaking-rating-queue-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "controller-deadzone-stick-drift-calibration-design",
-      "title": "Controller stick deadzones and stick drift: axial and radial calibration for precise, accessible play",
+      "slug": "stamina-systems-action-games-pacing-design",
+      "title": "The Green Bar Decides: Stamina Systems, Combat Pacing and the Price of One More Swing",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/controller-deadzone-stick-drift-calibration-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/stamina-systems-action-games-pacing-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "image-upscaling-frame-generation-latency-artifacts-design",
-      "title": "Image upscaling and frame generation in games: latency, artifacts and reconstruction design",
+      "slug": "fall-damage-height-risk-traversal-design",
+      "title": "How Far Is Too Far: Fall Damage, Height Thresholds and the Price of Vertical Traversal",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/image-upscaling-frame-generation-latency-artifacts-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fall-damage-height-risk-traversal-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "respawn-timers-wave-respawn-team-shooter-design",
-      "title": "Respawn timers and wave respawning in team shooters: regrouping, asymmetry and comeback design",
+      "slug": "guild-clan-social-structures-roles-banks-design",
+      "title": "The Clubhouse With a Bank Vault: Guilds, Clans, Ranks and Social Structure in Online Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/respawn-timers-wave-respawn-team-shooter-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/guild-clan-social-structures-roles-banks-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

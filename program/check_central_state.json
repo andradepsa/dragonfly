@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 19250,
+  "catalog_total": 19255,
   "checked_total": 18621,
-  "failed": 18584,
-  "passed": 37,
-  "remaining_never_checked": 629,
-  "updated_at": "2026-12-25T17:13:11Z"
+  "failed": 18559,
+  "passed": 62,
+  "remaining_never_checked": 634,
+  "updated_at": "2026-12-25T17:18:09Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -39823,15 +39823,13 @@
    "title": "Carcassonne tile placement and meeple timing: Claiming cities, roads, cloisters and farms"
   },
   "card-game-mulligan-opening-hand-design": {
-   "central_url": "https://d-fly.pages.dev/articles/card-game-mulligan-opening-hand-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/card-game-mulligan-opening-hand-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/card-game-mulligan-opening-hand-design/"
-   ],
+   "errors": [],
    "fingerprint": "287dfdbca6ea6ff7",
    "published_at": "2026-12-25T09:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Card game mulligan rules and opening hand design: variance, agency, redraw costs and playable starts"
   },
   "cardboard-newspaper-vaccine-cooler-long-road-physics-review": {
@@ -47684,15 +47682,13 @@
    "title": "Frozen Concentrate from Bebedouro: Orange Groves, Juice Plants and Export Tankers, 1962-2005"
   },
   "city-builder-zoning-land-value-services-design": {
-   "central_url": "https://d-fly.pages.dev/articles/city-builder-zoning-land-value-services-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/city-builder-zoning-land-value-services-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/city-builder-zoning-land-value-services-design/"
-   ],
+   "errors": [],
    "fingerprint": "113680ca93ff8c8e",
    "published_at": "2026-12-25T09:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zoning, Land Value and Municipal Services in City-Builder Game Design"
   },
   "city-bus-braking-velocity-graph": {
@@ -80978,15 +80974,13 @@
    "title": "Factor H complement regulation, alternative pathway amplification and protection of host cell surfaces"
   },
   "factory-automation-belts-throughput-logistics-design": {
-   "central_url": "https://d-fly.pages.dev/articles/factory-automation-belts-throughput-logistics-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/factory-automation-belts-throughput-logistics-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/factory-automation-belts-throughput-logistics-design/"
-   ],
+   "errors": [],
    "fingerprint": "dce68c3c861352fa",
    "published_at": "2026-12-25T09:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conveyor Belts, Throughput and Bottlenecks: Logistics Network Design in Factory Automation Games"
   },
   "factory-discipline-time-marx-alienation-loom": {
@@ -81242,15 +81236,13 @@
    "title": "The Falklands War of 1982: Argentina, Britain and South Atlantic Sovereignty"
   },
   "fall-damage-height-risk-traversal-design": {
-   "central_url": "https://d-fly.pages.dev/articles/fall-damage-height-risk-traversal-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fall-damage-height-risk-traversal-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/fall-damage-height-risk-traversal-design/"
-   ],
+   "errors": [],
    "fingerprint": "f383443a968cec52",
    "published_at": "2026-12-25T08:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How Far Is Too Far: Fall Damage, Height Thresholds and the Price of Vertical Traversal"
   },
   "fall-guys-sixty-bean-shaped-contestants-racing-through-obstacle-courses": {
@@ -81986,15 +81978,13 @@
    "title": "Myths and evidence in farmers markets: direct sale of farm, stall occupancy, growers selling seasonal"
   },
   "farming-simulation-seasons-crops-soil-community-design": {
-   "central_url": "https://d-fly.pages.dev/articles/farming-simulation-seasons-crops-soil-community-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crops-soil-community-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/farming-simulation-seasons-crops-soil-community-design/"
-   ],
+   "errors": [],
    "fingerprint": "f5c8e8b3940dd13d",
    "published_at": "2026-12-25T09:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seasons, Soil, and Neighbors: Designing Crop Cycles and Village Community in Farming Simulation Games"
   },
   "farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims": {
@@ -85308,15 +85298,13 @@
    "title": "Flight Disruption in English: Rebooking, Meals and Overnight Hotels"
   },
   "flight-simulator-stall-spin-recovery-design": {
-   "central_url": "https://d-fly.pages.dev/articles/flight-simulator-stall-spin-recovery-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/flight-simulator-stall-spin-recovery-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/flight-simulator-stall-spin-recovery-design/"
-   ],
+   "errors": [],
    "fingerprint": "539022d5d6174165",
    "published_at": "2026-12-25T09:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stall, Spin and Recovery Modelling in Flight Simulator Game Design"
   },
   "flint-sit-down-strike-1936-1937-general-motors-uaw": {
@@ -85968,15 +85956,13 @@
    "title": "Fog of war memory decay: Maps showing stale enemy positions after vision is lost"
   },
   "fog-of-war-vision-control-information-design": {
-   "central_url": "https://d-fly.pages.dev/articles/fog-of-war-vision-control-information-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-vision-control-information-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/fog-of-war-vision-control-information-design/"
-   ],
+   "errors": [],
    "fingerprint": "b9101da21f57c095",
    "published_at": "2026-12-25T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seeing Without Knowing: Fog of War, Vision Control and Information Design in RTS and MOBA Games"
   },
   "fog-water-harvesting-on-loma-slopes-near-paposo": {
@@ -97712,15 +97698,13 @@
    "title": "Guild Bank Permissions and Withdrawal Limits: Tabs, Audit Logs, Repairs, and Trust in MMORPGs"
   },
   "guild-clan-social-structures-roles-banks-design": {
-   "central_url": "https://d-fly.pages.dev/articles/guild-clan-social-structures-roles-banks-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/guild-clan-social-structures-roles-banks-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/guild-clan-social-structures-roles-banks-design/"
-   ],
+   "errors": [],
    "fingerprint": "1da7dfba27065d68",
    "published_at": "2026-12-25T08:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Clubhouse With a Bank Vault: Guilds, Clans, Ranks and Social Structure in Online Games"
   },
   "guilty-gear-strive-roman-cancels-wall-breaks-and-anime-styled-heavy-metal-presentation": {
@@ -109394,15 +109378,13 @@
    "title": "Social Security Unification and Benefit Administration under INPS, 1966-1990"
   },
   "input-buffering-action-games-timing-design": {
-   "central_url": "https://d-fly.pages.dev/articles/input-buffering-action-games-timing-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/input-buffering-action-games-timing-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/input-buffering-action-games-timing-design/"
-   ],
+   "errors": [],
    "fingerprint": "6fcf63c9f794650d",
    "published_at": "2026-12-25T08:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Remembering the Press: Input Buffering and the Timing Contract in Action, Fighting and Platform Games"
   },
   "input-buffering-remembered-presses-action-game-controls": {
@@ -124235,15 +124217,13 @@
    "title": "Opening the glowing box: loot boxes, chance, and the socialisation of young players"
   },
   "loot-rarity-tiers-affixes-drop-rates-action-rpg-design": {
-   "central_url": "https://d-fly.pages.dev/articles/loot-rarity-tiers-affixes-drop-rates-action-rpg-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-tiers-affixes-drop-rates-action-rpg-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/loot-rarity-tiers-affixes-drop-rates-action-rpg-design/"
-   ],
+   "errors": [],
    "fingerprint": "1c5149e3514b5089",
    "published_at": "2026-12-25T08:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Orange Beam Problem: Loot Rarity Tiers, Affixes and Drop-Rate Psychology in Action RPG Design"
   },
   "lora-adapters-specialising-a-language-model-for-legal-clause-extraction": {
@@ -134603,15 +134583,13 @@
    "title": "MLH1 MSH2 mismatch repair, microsatellite stability and Lynch syndrome cancer predisposition mechanisms"
   },
   "mmorpg-gold-sinks-inflation-economy-design": {
-   "central_url": "https://d-fly.pages.dev/articles/mmorpg-gold-sinks-inflation-economy-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mmorpg-gold-sinks-inflation-economy-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/mmorpg-gold-sinks-inflation-economy-design/"
-   ],
+   "errors": [],
    "fingerprint": "18c5cb0585cbcddb",
    "published_at": "2026-12-25T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Draining the Hoard: Gold Sinks, Inflation and Economy Design in MMORPGs"
   },
   "mobile-antenna-neighbouring-building-received-power-apartment-review": {
@@ -143167,15 +143145,13 @@
    "title": "Nozick entitlement theory tested at a village well dug by one household"
   },
   "npc-daily-schedules-routine-simulation-open-world-design": {
-   "central_url": "https://d-fly.pages.dev/articles/npc-daily-schedules-routine-simulation-open-world-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/npc-daily-schedules-routine-simulation-open-world-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/npc-daily-schedules-routine-simulation-open-world-design/"
-   ],
+   "errors": [],
    "fingerprint": "683235faf248c51b",
    "published_at": "2026-12-25T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Living Hours: Daily Schedules, NPC Routines and Believable Towns in Open-World Games"
   },
   "npc-pathfinding-navigation-meshes-believability": {
@@ -150496,15 +150472,13 @@
    "title": "Parquet row group pruning for a weather archive analytical query"
   },
   "parry-riposte-timing-windows-action-combat-design": {
-   "central_url": "https://d-fly.pages.dev/articles/parry-riposte-timing-windows-action-combat-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/parry-riposte-timing-windows-action-combat-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/parry-riposte-timing-windows-action-combat-design/"
-   ],
+   "errors": [],
    "fingerprint": "9c02778f226c98e8",
    "published_at": "2026-12-25T08:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Standing in Front of the Blade: Parry and Riposte Timing Windows in Action Combat Design"
   },
   "parser-error-recovery-giving-useful-messages-in-a-teaching-compiler": {
@@ -156050,15 +156024,13 @@
    "title": "Pinatubo 1991 and Stratospheric Aerosol Cooling of Global Climate"
   },
   "pinball-table-layout-flipper-physics-design": {
-   "central_url": "https://d-fly.pages.dev/articles/pinball-table-layout-flipper-physics-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pinball-table-layout-flipper-physics-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/pinball-table-layout-flipper-physics-design/"
-   ],
+   "errors": [],
    "fingerprint": "2a1e3b5301026741",
    "published_at": "2026-12-25T09:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pinball table layout and flipper physics: shot geometry, drain fairness and the design of legible risk"
   },
   "pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s": {
@@ -157584,15 +157556,13 @@
    "title": "Player contracts and transfer windows: Buyouts, free agency and roster locks"
   },
   "player-housing-decoration-neighborhood-social-design": {
-   "central_url": "https://d-fly.pages.dev/articles/player-housing-decoration-neighborhood-social-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/player-housing-decoration-neighborhood-social-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/player-housing-decoration-neighborhood-social-design/"
-   ],
+   "errors": [],
    "fingerprint": "39a3f687f21a59a6",
    "published_at": "2026-12-25T09:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Player Housing, Decoration, and Neighborhoods: Designing Social Expression in Online Worlds"
   },
   "playground-climbing-frame-fall-zones-and-bark-depth-under-swings": {
@@ -160488,15 +160458,13 @@
    "title": "Postmistresses village counters and the trust placed in sealed letters"
   },
   "posture-stagger-meters-boss-weak-points-action-design": {
-   "central_url": "https://d-fly.pages.dev/articles/posture-stagger-meters-boss-weak-points-action-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/posture-stagger-meters-boss-weak-points-action-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/posture-stagger-meters-boss-weak-points-action-design/"
-   ],
+   "errors": [],
    "fingerprint": "f9562889d27a6a94",
    "published_at": "2026-12-25T09:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Posture and stagger meters in action games: poise, boss weak points and break states"
   },
   "postverbal-subject-agreement-review": {
@@ -163920,15 +163888,13 @@
    "title": "Proximal gradient splitting under composite convex objectives"
   },
   "proximity-voice-chat-spatial-audio-multiplayer-design": {
-   "central_url": "https://d-fly.pages.dev/articles/proximity-voice-chat-spatial-audio-multiplayer-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/proximity-voice-chat-spatial-audio-multiplayer-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/proximity-voice-chat-spatial-audio-multiplayer-design/"
-   ],
+   "errors": [],
    "fingerprint": "52f7ef38632d5c39",
    "published_at": "2026-12-25T09:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Proximity voice chat and spatial audio communication design in multiplayer games"
   },
   "proxy-consent-fluctuating-capacity-emergency-stroke-trials": {
@@ -167314,15 +167280,13 @@
    "title": "Railway hotel porters carrying luggage for passengers stranded by snow"
   },
   "railway-network-route-building-ticket-contracts-design": {
-   "central_url": "https://d-fly.pages.dev/articles/railway-network-route-building-ticket-contracts-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/railway-network-route-building-ticket-contracts-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/railway-network-route-building-ticket-contracts-design/"
-   ],
+   "errors": [],
    "fingerprint": "c875c651a009685d",
    "published_at": "2026-12-25T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Railway network route-building games: ticket contracts, connectivity, blocking and endgame scoring"
   },
   "railway-noise-barriers-bedroom-windows-and-night-freight-through-suburbs": {
@@ -174308,15 +174272,13 @@
    "title": "Rhotic and Non-Rhotic English Accents: History, Identity and Listening Range"
   },
   "rhythm-game-note-charts-timing-windows-design": {
-   "central_url": "https://d-fly.pages.dev/articles/rhythm-game-note-charts-timing-windows-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rhythm-game-note-charts-timing-windows-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/rhythm-game-note-charts-timing-windows-design/"
-   ],
+   "errors": [],
    "fingerprint": "080e9e9be37c85be",
    "published_at": "2026-12-25T09:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rhythm game note charts and timing windows: latency calibration, readable patterns and fair difficulty"
   },
   "rhythm-heaven-tapping-and-flicking-to-musical-cues-with-minimal-visuals": {
@@ -189908,15 +189870,13 @@
    "title": "Ski wax glide and snow crystal temperature on a groomed slope"
   },
   "skill-based-matchmaking-rating-queue-design": {
-   "central_url": "https://d-fly.pages.dev/articles/skill-based-matchmaking-rating-queue-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/skill-based-matchmaking-rating-queue-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/skill-based-matchmaking-rating-queue-design/"
-   ],
+   "errors": [],
    "fingerprint": "ed21728e624c1981",
    "published_at": "2026-12-25T08:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Honest Lobby: Skill-Based Matchmaking, MMR Estimation and Queue Design"
   },
   "skill-trees-build-identity-respec-choice-paralysis-design": {
@@ -196665,15 +196625,13 @@
    "title": "Stamina Bars as Risk Budgets in Action Game Combat"
   },
   "stamina-systems-action-games-pacing-design": {
-   "central_url": "https://d-fly.pages.dev/articles/stamina-systems-action-games-pacing-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stamina-systems-action-games-pacing-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/stamina-systems-action-games-pacing-design/"
-   ],
+   "errors": [],
    "fingerprint": "e3333d075d919ce1",
    "published_at": "2026-12-25T08:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Green Bar Decides: Stamina Systems, Combat Pacing and the Price of One More Swing"
   },
   "standard-english-ideology-education": {
@@ -204033,15 +203991,13 @@
    "title": "Technology as tool and power: dependence, skill and society"
   },
   "technology-tree-research-branching-strategy-game-design": {
-   "central_url": "https://d-fly.pages.dev/articles/technology-tree-research-branching-strategy-game-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/technology-tree-research-branching-strategy-game-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/technology-tree-research-branching-strategy-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "7a219146eb19d38c",
    "published_at": "2026-12-25T08:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Branching Futures: Technology Trees, Research Prerequisites and Era Pacing in Strategy Games"
   },
   "teenage-parents-school-continuation-support-their-own-mothers": {
@@ -212443,15 +212399,13 @@
    "title": "Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight"
   },
   "turn-based-initiative-order-action-economy-design": {
-   "central_url": "https://d-fly.pages.dev/articles/turn-based-initiative-order-action-economy-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-initiative-order-action-economy-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/turn-based-initiative-order-action-economy-design/"
-   ],
+   "errors": [],
    "fingerprint": "efe268f842d791b0",
    "published_at": "2026-12-25T09:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Initiative Order and Action Economy in Turn-Based Game Design"
   },
   "turning-a-roast-dinner-into-soup-and-the-leftovers-that-must-cool-safely": {
@@ -218620,15 +218574,13 @@
    "title": "Wealth taxation: concentrated power, fair opportunity and avoidance"
   },
   "weapon-wheel-radial-menu-selection-time-accessibility-design": {
-   "central_url": "https://d-fly.pages.dev/articles/weapon-wheel-radial-menu-selection-time-accessibility-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-wheel-radial-menu-selection-time-accessibility-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/weapon-wheel-radial-menu-selection-time-accessibility-design/"
-   ],
+   "errors": [],
    "fingerprint": "b16b748d9e7e1bd1",
    "published_at": "2026-12-25T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weapon wheel and radial menu design: selection time, muscle memory, slow-motion and accessibility"
   },
   "wear-levelling-across-memory-cards-in-trail-counters-that-log-every-walker": {
@@ -223211,15 +223163,13 @@
    "title": "Zinc anodes quietly sacrificing themselves to keep steel hulls from rusting at sea"
   },
   "zipline-traversal-speed-height-network-open-world-design": {
-   "central_url": "https://d-fly.pages.dev/articles/zipline-traversal-speed-height-network-open-world-design/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/zipline-traversal-speed-height-network-open-world-design/",
+   "checked_at": "2026-12-25T17:18:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/zipline-traversal-speed-height-network-open-world-design/"
-   ],
+   "errors": [],
    "fingerprint": "615b06042c67ecaf",
    "published_at": "2026-12-25T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zipline traversal in open-world games: speed, height advantage, network placement and vulnerability"
   },
   "zirconia-ceramic-sintering-and-yttria-segregation-at-boundaries": {
