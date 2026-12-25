@@ -10,7 +10,7 @@ function dgBadges(e){
 const m=[];const total=Object.keys(e.read).length;
 const discs=new Set(Object.values(e.read).map(x=>x.discipline));
 if(total>=1)m.push("🏅 First Flight"); if(total>=10)m.push("🏅 Reading Dragonfly");
-if(discs.size>=14)m.push("🏆 All Disciplines"); return m;
+if(discs.size>=14)m.push("All Disciplines"); return m;
 }
 function dgShow(e){
 e=e||dgState();const el=document.getElementById("dg-score");if(!el)return;
