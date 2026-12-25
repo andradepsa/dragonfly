@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 16:43:57 -03",
+  "gerado_em": "2026-12-25 16:46:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19008
+    "restantes": 18984
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19008",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18984",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,175 +43,10 @@
       ]
     },
     {
-      "slug": "need-not-have-bought-tickets-in-regrets-at-a-museum-desk",
-      "title": "Need not have bought tickets in regrets at a museum desk",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/need-not-have-bought-tickets-in-regrets-at-a-museum-desk/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paint-the-gate-green-in-a-work-list-at-a-community-garden",
-      "title": "Paint the gate green in a work list at a community garden",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/paint-the-gate-green-in-a-work-list-at-a-community-garden/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk",
-      "title": "Put the meeting back until Monday in messages at a town hall desk",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh",
-      "title": "Saw the heron rise at dawn in a birdwatcher notebook by a marsh",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seem-to-know-the-answer-in-guesses-during-a-pub-quiz",
-      "title": "Seem to know the answer in guesses during a pub quiz",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/seem-to-know-the-answer-in-guesses-during-a-pub-quiz/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village",
-      "title": "So narrow was the lane that buses waited in a mountain village",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time",
-      "title": "Some soup for a guest in an inn kitchen at closing time",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn",
-      "title": "Such a warm welcome that strangers stayed in a border town inn",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse",
-      "title": "The door opened by itself in a caretaker log at a lighthouse",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide",
-      "title": "The oldest bridge ever crossed in tales told by a river guide",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter",
-      "title": "This novel reads well in reviews pinned at a bookshop counter",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate",
-      "title": "Acetone cyanohydrin conversion toward methyl methacrylate monomer intermediate",
+      "slug": "dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer",
+      "title": "Dimethyl terephthalate ester exchange with ethylene glycol toward polyester oligomer",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid",
-      "title": "Acrolein oxidation over molybdenum vanadium oxide toward acrylic acid",
+      "slug": "epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor",
+      "title": "Epichlorohydrin synthesis through allyl chloride hypochlorination toward epoxy precursor",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network",
-      "title": "Acrylamide polymerisation in aqueous solution toward polyacrylamide hydrogel network",
+      "slug": "ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol",
+      "title": "Ethylene oxide hydration over ion exchange resin toward monoethylene glycol",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product",
-      "title": "Aniline alkylation with methanol over alumina toward dimethylaniline product",
+      "slug": "ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer",
+      "title": "Ethylene propylene rubber polymerisation over vanadium catalyst toward amorphous elastomer",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer",
-      "title": "Butyl rubber cationic polymerisation at low temperature toward isobutylene copolymer",
+      "slug": "glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup",
+      "title": "Glucose reduction with hydrogen over Raney nickel toward sorbitol syrup",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry",
-      "title": "Calcium carbide hydrolysis toward acetylene gas and lime slurry",
+      "slug": "glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate",
+      "title": "Glycerol chlorination with hydrogen chloride toward dichloropropanol intermediate",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals",
-      "title": "Camphor synthesis through isoborneol oxidation toward bicyclic ketone crystals",
+      "slug": "lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup",
+      "title": "Lactose hydrolysis over beta galactosidase toward glucose galactose syrup",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution",
-      "title": "Cellulose hydrolysis with concentrated acid toward glucose sugar solution",
+      "slug": "lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions",
+      "title": "Lignin depolymerisation through reductive catalysis toward phenolic oil fractions",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex",
-      "title": "Chloroprene polymerisation through emulsion radicals toward polychloroprene latex",
+      "slug": "lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder",
+      "title": "Lithium carbonate precipitation from brine concentrate toward battery grade powder",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate",
-      "title": "Citral hydrogenation over palladium toward citronellal fragrance intermediate",
+      "slug": "menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol",
+      "title": "Menthol synthesis through citral cyclisation toward isopulegol intermediate alcohol",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake",
-      "title": "Cobalt hydroxide precipitation from sulphate liquor toward battery intermediate cake",
+      "slug": "methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter",
+      "title": "Methyl acetate carbonylation toward acetic anhydride over rhodium promoter",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture",
-      "title": "Cumene oxidation toward hydroperoxide intermediate in phenol manufacture",
+      "slug": "phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid",
+      "title": "Phosphoric acid concentration through evaporation toward merchant grade acid",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +223,175 @@
       "erros": []
     },
     {
-      "slug": "cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution",
-      "title": "Cyclohexanone oxime rearrangement in oleum toward caprolactam salt solution",
+      "slug": "polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt",
+      "title": "Polycarbonate synthesis through diphenyl carbonate exchange toward bisphenol polymer melt",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals",
+      "title": "Potassium chloride crystallisation from carnallite brine toward potash crystals",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rosin-glycerol-reaction-toward-tackifying-resin-ester-product",
+      "title": "Rosin glycerol reaction toward tackifying resin ester product",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rosin-glycerol-reaction-toward-tackifying-resin-ester-product/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds",
+      "title": "Silicone rubber vulcanisation with peroxide toward heat resistant gasket compounds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules",
+      "title": "Sodium acrylate polymerisation toward superabsorbent hydrogel granules",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture",
+      "title": "Sorbitol hydrogenolysis over ruthenium carbon toward propylene glycol mixture",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams",
+      "title": "Starch liquefaction with alpha amylase toward maltodextrin syrup streams",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules",
+      "title": "Superphosphate curing through acidulation of phosphate rock toward granules",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor",
+      "title": "Titanium dioxide sulphate route hydrolysis toward anatase pigment precursor",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate",
+      "title": "Turpentine isomerisation over acid clay toward camphene resin intermediate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment",
+      "title": "Xylene isomerisation over platinum mordenite toward para xylene enrichment",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener",
+      "title": "Xylose hydrogenation over nickel catalyst toward xylitol crystalline sweetener",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
