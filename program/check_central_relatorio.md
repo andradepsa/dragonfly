@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 15:58:32 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 16:06:03 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19636
+- catalogo_total: 19644
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 15:58:32 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19030
+- restantes: 19014
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19030
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19014
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 15:58:32 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS cutting-in-paint-along-a-ceiling-line-without-tape
-- titulo: Cutting in paint along a ceiling line without tape
+### PASS reproofing-a-tent-flysheet-with-a-spray-on-coating
+- titulo: Reproofing a tent flysheet with a spray on coating
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-in-paint-along-a-ceiling-line-without-tape/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/reproofing-a-tent-flysheet-with-a-spray-on-coating/
 - erro: nenhum
 
-### PASS eco-printing-leaves-onto-silk-with-iron-mordant-water
-- titulo: Eco printing leaves onto silk with iron mordant water
+### PASS rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table
+- titulo: Rewaxing a waxed cotton rain jacket on a kitchen table
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/eco-printing-leaves-onto-silk-with-iron-mordant-water/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table/
 - erro: nenhum
 
-### PASS felting-a-wool-pouch-around-a-resist-with-soapy-water
-- titulo: Felting a wool pouch around a resist with soapy water
+### PASS servicing-a-cup-and-cone-hub-with-fresh-ball-bearings
+- titulo: Servicing a cup and cone hub with fresh ball bearings
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/felting-a-wool-pouch-around-a-resist-with-soapy-water/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-cup-and-cone-hub-with-fresh-ball-bearings/
 - erro: nenhum
 
-### PASS filleting-a-round-fish-and-removing-pin-bones
-- titulo: Filleting a round fish and removing pin bones
+### PASS setting-a-plane-blade-and-cap-iron-for-fine-shavings
+- titulo: Setting a plane blade and cap iron for fine shavings
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/filleting-a-round-fish-and-removing-pin-bones/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/setting-a-plane-blade-and-cap-iron-for-fine-shavings/
 - erro: nenhum
 
-### PASS firing-a-raku-kiln-and-reducing-pots-in-sawdust
-- titulo: Firing a raku kiln and reducing pots in sawdust
+### PASS sewing-a-shank-button-with-a-thread-wrap-stem
+- titulo: Sewing a shank button with a thread wrap stem
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/firing-a-raku-kiln-and-reducing-pots-in-sawdust/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-shank-button-with-a-thread-wrap-stem/
 - erro: nenhum
 
-### PASS fitting-brush-seals-to-a-draughty-sash-window
-- titulo: Fitting brush seals to a draughty sash window
+### PASS shaping-baguettes-and-proofing-them-in-a-linen-couche
+- titulo: Shaping baguettes and proofing them in a linen couche
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-brush-seals-to-a-draughty-sash-window/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/shaping-baguettes-and-proofing-them-in-a-linen-couche/
 - erro: nenhum
 
-### PASS fitting-laminate-flooring-with-expansion-gaps-at-walls
-- titulo: Fitting laminate flooring with expansion gaps at walls
+### PASS soldering-a-stained-glass-panel-with-copper-foil-seams
+- titulo: Soldering a stained glass panel with copper foil seams
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-laminate-flooring-with-expansion-gaps-at-walls/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/soldering-a-stained-glass-panel-with-copper-foil-seams/
 - erro: nenhum
 
-### PASS flaring-a-brake-pipe-end-with-a-handheld-flaring-tool
-- titulo: Flaring a brake pipe end with a handheld flaring tool
+### PASS sowing-carrot-seed-mixed-with-sand-in-shallow-furrows
+- titulo: Sowing carrot seed mixed with sand in shallow furrows
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/flaring-a-brake-pipe-end-with-a-handheld-flaring-tool/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-carrot-seed-mixed-with-sand-in-shallow-furrows/
 - erro: nenhum
 
-### PASS forging-a-simple-hook-from-mild-steel-bar-stock
-- titulo: Forging a simple hook from mild steel bar stock
+### PASS spinning-yarn-on-a-drop-spindle-with-park-and-draft
+- titulo: Spinning yarn on a drop spindle with park and draft
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/forging-a-simple-hook-from-mild-steel-bar-stock/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/spinning-yarn-on-a-drop-spindle-with-park-and-draft/
 - erro: nenhum
 
-### PASS glazing-bisque-mugs-by-dipping-and-wiping-the-foot
-- titulo: Glazing bisque mugs by dipping and wiping the foot
+### PASS steam-bending-a-thin-ash-strip-around-a-former
+- titulo: Steam bending a thin ash strip around a former
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-bisque-mugs-by-dipping-and-wiping-the-foot/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/steam-bending-a-thin-ash-strip-around-a-former/
 - erro: nenhum
 
-### PASS haltering-a-nervous-horse-in-a-quiet-stable-yard
-- titulo: Haltering a nervous horse in a quiet stable yard
+### PASS stretching-new-upholstery-webbing-across-a-chair-frame
+- titulo: Stretching new upholstery webbing across a chair frame
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/haltering-a-nervous-horse-in-a-quiet-stable-yard/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-new-upholstery-webbing-across-a-chair-frame/
 - erro: nenhum
 
-### PASS hanging-a-garden-gate-so-it-swings-level-and-true
-- titulo: Hanging a garden gate so it swings level and true
+### PASS thinning-clustered-apple-fruitlets-to-single-fruits
+- titulo: Thinning clustered apple fruitlets to single fruits
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-garden-gate-so-it-swings-level-and-true/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/thinning-clustered-apple-fruitlets-to-single-fruits/
 - erro: nenhum
 
-### PASS laminating-croissant-dough-around-a-butter-block
-- titulo: Laminating croissant dough around a butter block
+### PASS trimming-a-leather-hard-pot-foot-with-a-loop-tool
+- titulo: Trimming a leather hard pot foot with a loop tool
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/laminating-croissant-dough-around-a-butter-block/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-a-leather-hard-pot-foot-with-a-loop-tool/
 - erro: nenhum
 
-### PASS layering-a-blackberry-cane-tip-into-moist-soil
-- titulo: Layering a blackberry cane tip into moist soil
+### PASS warping-a-rigid-heddle-loom-for-a-plain-weave-scarf
+- titulo: Warping a rigid heddle loom for a plain weave scarf
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/layering-a-blackberry-cane-tip-into-moist-soil/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/warping-a-rigid-heddle-loom-for-a-plain-weave-scarf/
 - erro: nenhum
 
-### PASS levelling-a-washing-machine-on-adjustable-feet
-- titulo: Levelling a washing machine on adjustable feet
+### PASS wrapping-drop-handlebar-tape-from-the-ends-upward
+- titulo: Wrapping drop handlebar tape from the ends upward
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/levelling-a-washing-machine-on-adjustable-feet/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/wrapping-drop-handlebar-tape-from-the-ends-upward/
 - erro: nenhum
 
-### PASS making-a-paper-lampshade-around-a-wire-ring-frame
-- titulo: Making a paper lampshade around a wire ring frame
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-a-paper-lampshade-around-a-wire-ring-frame/
+### PASS adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links
+- titulo: Adaptive Huffman coding for deep sea buoy message compression over acoustic links
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links/
 - erro: nenhum
 
-### PASS oiling-the-bobbin-race-of-a-mechanical-sewing-machine
-- titulo: Oiling the bobbin race of a mechanical sewing machine
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-the-bobbin-race-of-a-mechanical-sewing-machine/
+### PASS b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms
+- titulo: B tree page split thresholds for land registry parcel index maintenance during housing booms
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms/
 - erro: nenhum
 
-### PASS patching-a-torn-wetsuit-knee-with-neoprene-glue
-- titulo: Patching a torn wetsuit knee with neoprene glue
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-torn-wetsuit-knee-with-neoprene-glue/
+### PASS banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts
+- titulo: Banded edit distance alignment for OCR correction of parish register transcripts
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts/
 - erro: nenhum
 
-### PASS planing-a-sticking-internal-door-on-the-hinge-side
-- titulo: Planing a sticking internal door on the hinge side
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/planing-a-sticking-internal-door-on-the-hinge-side/
+### PASS bgp-route-flap-damping-for-regional-internet-exchange-route-servers
+- titulo: BGP route flap damping for regional internet exchange route servers
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-flap-damping-for-regional-internet-exchange-route-servers/
 - erro: nenhum
 
-### PASS quench-hardening-a-small-carbon-steel-punch-in-oil
-- titulo: Quench hardening a small carbon steel punch in oil
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/quench-hardening-a-small-carbon-steel-punch-in-oil/
+### PASS bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats
+- titulo: Bidirectional Dijkstra search for canal lock passage planning for narrowboats
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats/
 - erro: nenhum
 
-### PASS removing-chewing-gum-from-carpet-pile-with-ice-cubes
-- titulo: Removing chewing gum from carpet pile with ice cubes
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-chewing-gum-from-carpet-pile-with-ice-cubes/
+### PASS certificate-pinning-fallback-for-home-dialysis-monitor-update-channels
+- titulo: Certificate pinning fallback for home dialysis monitor update channels
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-pinning-fallback-for-home-dialysis-monitor-update-channels/
 - erro: nenhum
 
-### PASS rendering-duck-fat-slowly-and-straining-it-clear
-- titulo: Rendering duck fat slowly and straining it clear
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rendering-duck-fat-slowly-and-straining-it-clear/
+### PASS circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways
+- titulo: Circuit breaker half open probing for mountain refuge reservation payment gateways
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways/
 - erro: nenhum
 
-### PASS repairing-a-rotten-fence-post-with-a-concrete-spur
-- titulo: Repairing a rotten fence post with a concrete spur
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-rotten-fence-post-with-a-concrete-spur/
+### PASS count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges
+- titulo: Count min sketch estimation for turnstile passenger flows in metro interchanges
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges/
 - erro: nenhum
 
-### PASS replacing-worn-ferrules-on-walking-poles-for-hill-paths
-- titulo: Replacing worn ferrules on walking poles for hill paths
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-worn-ferrules-on-walking-poles-for-hill-paths/
+### PASS crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams
+- titulo: CRDT counter merging for community orchard harvest tallies shared by volunteer teams
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams/
 - erro: nenhum
