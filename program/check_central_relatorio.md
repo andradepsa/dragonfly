@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 14:42:52 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 14:49:16 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19387
+- catalogo_total: 19394
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 14:42:52 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19189
+- restantes: 19172
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19189
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19172
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 14:42:52 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows
-- titulo: Charge shot risk windows: Holding fire to gain power while movement slows
+### PASS idle-incremental-games-prestige-reset-exponential-growth-waiting-design
+- titulo: Idle and incremental games: prestige resets, exponential growth and the design of waiting
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/
+- url: https://andradepsa.github.io/dragonfly-game/articles/idle-incremental-games-prestige-reset-exponential-growth-waiting-design/
 - erro: nenhum
 
-### PASS mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t
-- titulo: Mulligan rules and opening hand repair: Redrawing weak starting hands at a cost in cards or tempo
+### PASS match-three-cascade-design-board-refill-special-pieces-difficulty
+- titulo: Match-three cascade design: board refill, special pieces and difficulty
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/
+- url: https://andradepsa.github.io/dragonfly-game/articles/match-three-cascade-design-board-refill-special-pieces-difficulty/
 - erro: nenhum
 
-### PASS action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves
-- titulo: Action queue prediction: Showing turn order so players plan around enemy moves
+### PASS deckbuilding-thinning-synergy-card-removal-engine-design
+- titulo: Deckbuilding and dilution: thinning, synergy and card removal as engine design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/
+- url: https://andradepsa.github.io/dragonfly-game/articles/deckbuilding-thinning-synergy-card-removal-engine-design/
 - erro: nenhum
 
-### PASS procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions
-- titulo: Procedural quest grammar: Combining verbs, targets and locations into generated missions
+### PASS fog-of-war-hidden-information-scouting-memory-decay
+- titulo: Fog of war and hidden information: scouting, memory decay and decisions under partial visibility
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/
+- url: https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-hidden-information-scouting-memory-decay/
 - erro: nenhum
 
-### PASS into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike
-- titulo: Into the Breach telegraphed attacks: Enemy intentions shown a turn before they strike
+### PASS new-game-plus-replay-design-carried-power-remixed-encounters
+- titulo: New Game Plus and replay design: carried power, remixed encounters and second-run mastery
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike/
+- url: https://andradepsa.github.io/dragonfly-game/articles/new-game-plus-replay-design-carried-power-remixed-encounters/
 - erro: nenhum
 
-### PASS valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds
-- titulo: Valorant ultimate economy: Tracking orb points and ultimate readiness across rounds
+### PASS cozy-games-safety-abundance-softness-care-design
+- titulo: Cozy play as a contract of care: safety, abundance and softness
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds/
+- url: https://andradepsa.github.io/dragonfly-game/articles/cozy-games-safety-abundance-softness-care-design/
 - erro: nenhum
 
-### PASS rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo
-- titulo: Rocket League boost starvation: Denying opponent boost pads to control tempo
+### PASS photo-mode-virtual-photography-free-camera-composition-community
+- titulo: Photo mode and virtual photography: free camera, composition and community in video games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo/
+- url: https://andradepsa.github.io/dragonfly-game/articles/photo-mode-virtual-photography-free-camera-composition-community/
 - erro: nenhum
 
-### PASS fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses
-- titulo: Fighting game frame traps: Attack strings leaving deliberate gaps to bait button presses
+### PASS hitstop-freeze-frames-impact-feel-timing-readability-action-games
+- titulo: Hitstop and freeze frames: impact feel, timing and readability in action games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses/
+- url: https://andradepsa.github.io/dragonfly-game/articles/hitstop-freeze-frames-impact-feel-timing-readability-action-games/
 - erro: nenhum
 
-### PASS northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island
-- titulo: Northgard clan asymmetry: Distinct Viking clans expanding across a hostile island
+### PASS save-scumming-save-reload-design-randomness-failure-recovery-player-agency
+- titulo: Save-scumming and save/reload design: randomness, failure recovery and player agency in video games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island/
+- url: https://andradepsa.github.io/dragonfly-game/articles/save-scumming-save-reload-design-randomness-failure-recovery-player-agency/
 - erro: nenhum
 
-### PASS speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners
-- titulo: Speedrun route randomiser races: Seeded item placement raced live by multiple runners
+### PASS first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help
+- titulo: The first ten minutes: tutorial and onboarding design, context-sensitive instruction, freedom and help on demand in video games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners/
+- url: https://andradepsa.github.io/dragonfly-game/articles/first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help/
 - erro: nenhum
 
-### PASS eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces
-- titulo: Eye gaze menu navigation: Dwell selection and gaze cursors in strategy interfaces
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces/
+### PASS adams-spectral-sequence-and-stable-homotopy-groups-of-spheres
+- titulo: Adams spectral sequence and stable homotopy groups of spheres
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/adams-spectral-sequence-and-stable-homotopy-groups-of-spheres/
 - erro: nenhum
 
-### PASS cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning
-- titulo: Cognitive load in quest journals: Chunking objectives and recapping story beats for returning players
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning/
+### PASS alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics
+- titulo: Alon combinatorial Nullstellensatz and polynomial method in combinatorics
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics/
 - erro: nenhum
 
-### PASS typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games
-- titulo: Typing games and touch typing fluency: Letter drills disguised as racing and defence games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games/
+### PASS anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories
+- titulo: Anosov closing lemma and periodic orbits near recurrent trajectories
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories/
 - erro: nenhum
 
-### PASS fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles
-- titulo: Fraction walls in puzzle games: Visual part-whole models embedded in platform puzzles
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles/
+### PASS arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds
+- titulo: Arnold conjecture and Hamiltonian periodic orbits on symplectic manifolds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds/
 - erro: nenhum
 
-### PASS historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity
-- titulo: Historical empathy through diary games: Playing ordinary routines under wartime scarcity
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity/
+### PASS aubry-mather-theory-and-minimizing-measures-on-torus-dynamics
+- titulo: Aubry Mather theory and minimizing measures on torus dynamics
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/aubry-mather-theory-and-minimizing-measures-on-torus-dynamics/
 - erro: nenhum
 
-### PASS coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters
-- titulo: Coding games with visual blocks: Drag-and-drop logic controlling robots and characters
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters/
+### PASS balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models
+- titulo: Balog Szemeredi Gowers theorem and additive energy in graph models
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models/
 - erro: nenhum
 
-### PASS pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s
-- titulo: Pinball tilt mechanisms and anti-cheating: Pendulum switches ending balls when cabinets are shaken
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s/
+### PASS blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares
+- titulo: Blakers Massey theorem and connectivity of homotopy pushout squares
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares/
 - erro: nenhum
 
-### PASS play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne
-- titulo: Play-by-mail turn sheets: Postal moderation of multiplayer strategy games before home internet
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne/
+### PASS bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics
+- titulo: Bourgain Furstenberg Katz Tao sum product estimates in arithmetic combinatorics
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics/
 - erro: nenhum
 
-### PASS link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro
-- titulo: Link cable trading cultures: Wired handheld connections enabling creature exchange in playgrounds
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro/
+### PASS bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems
+- titulo: Bowen pressure and dimension theory in conformal dynamical systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems/
 - erro: nenhum
 
-### PASS arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters
-- titulo: Arcade token economies: Proprietary tokens, prize tickets and redemption counters
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters/
+### PASS cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups
+- titulo: Cauchy Davenport theorem and sumset lower bounds in cyclic groups
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups/
 - erro: nenhum
 
-### PASS diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f
-- titulo: Diegetic save points and rest sites: Bonfires, typewriters and benches marking safety inside fiction
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f/
+### PASS chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems
+- titulo: Chevalley Warning theorem and zeros of polynomials over prime residue systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems/
 - erro: nenhum
 
-### PASS crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del
-- titulo: Crowdfunding stretch goals and scope creep: Funding milestones adding features that delay delivery
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del/
+### PASS dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions
+- titulo: Dani Margulis linearization and recurrence estimates near cusp excursions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions/
 - erro: nenhum
 
-### PASS diegetic-interface-hud-legibility-spine-light-wrist-map
-- titulo: Diegetic interfaces and the price of looking away: spine lights, wrist maps and the legibility budget of the heads-up display
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/diegetic-interface-hud-legibility-spine-light-wrist-map/
+### PASS donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections
+- titulo: Donaldson polynomial invariants and moduli spaces of anti self dual connections
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections/
 - erro: nenhum
 
-### PASS auto-battler-design-draft-synergy-economy-positioning-shared-pool
-- titulo: Auto battlers as delegated agency: shop choices, trait thresholds, interest pricing, formation geometry
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/auto-battler-design-draft-synergy-economy-positioning-shared-pool/
+### PASS eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras
+- titulo: Eilenberg Moore spectral sequence and Tor terms over graded algebras
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras/
 - erro: nenhum
