@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 20:38:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 20:43:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20494
+- catalogo_total: 20522
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 20:38:08 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 23
 - falharam: 2
-- restantes: 18590
+- restantes: 18595
 
 ## Prova
-- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 18590
+- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 18595
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -36,140 +36,140 @@ Data/hora: 2026-12-25 20:38:08 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1075/i
 - erro: malformed DOI: 10.1075/i
 
-### PASS baghdad-railway-anatolia-mesopotamia-empire-1903-1940
-- titulo: Baghdad Railway: Anatolian Grain, German Capital and Ottoman Empire, 1903-1940
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/baghdad-railway-anatolia-mesopotamia-empire-1903-1940/
+### PASS genre-based-english-writing-modelling-joint-construction
+- titulo: Genre-Based English Writing Instruction: Modelling, Joint Construction and Independent Texts
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/genre-based-english-writing-modelling-joint-construction/
 - erro: nenhum
 
-### PASS welland-canal-niagara-shipping-locks-1829-1932
-- titulo: Welland Canal: Niagara Locks, Grain Fleets and Canadian Trade, 1829-1932
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/welland-canal-niagara-shipping-locks-1829-1932/
+### PASS written-corrective-feedback-english-focused-correction-use
+- titulo: Written Corrective Feedback in English: Focused Correction Learners Actually Use
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/written-corrective-feedback-english-focused-correction-use/
 - erro: nenhum
 
-### PASS manchester-ship-canal-port-industry-1887-1894
-- titulo: Manchester Ship Canal: Ocean Ships, Cotton Mills and an Inland Port, 1887-1894
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manchester-ship-canal-port-industry-1887-1894/
-- erro: nenhum
-
-### PASS kiel-canal-germany-baltic-north-sea-1887-1895
-- titulo: Kiel Canal: Warships, Merchantmen and the Baltic Shortcut in Germany, 1887-1895
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kiel-canal-germany-baltic-north-sea-1887-1895/
-- erro: nenhum
-
-### PASS lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders
-- titulo: Lubotzky Samuels Vishne complexes and high dimensional expanders
+### PASS goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings
+- titulo: Goss zeta values and Bernoulli Carlitz numbers over rational rings
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings/
 - erro: nenhum
 
-### PASS antt-land-transport-agency-highways-railways-brazil-2001-2015
-- titulo: ANTT Land Transport Agency: Highway Concessions, Railways and Passenger Rights in Brazil, 2001-2015
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/antt-land-transport-agency-highways-railways-brazil-2001-2015/
-- erro: nenhum
-
-### PASS cheque-clearing-house-banco-do-brasil-1921-1970
-- titulo: Cheque Clearing House: Banco do Brasil, Paper Payments and Urban Commerce, 1921-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cheque-clearing-house-banco-do-brasil-1921-1970/
-- erro: nenhum
-
-### PASS fgv-economic-research-inflation-indices-brazil-1944-1970
-- titulo: FGV Economic Research: Inflation Indices, National Accounts and Technocracy in Brazil, 1944-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fgv-economic-research-inflation-indices-brazil-1944-1970/
-- erro: nenhum
-
-### PASS brady-plan-debt-restructuring-brazil-1992-1994
-- titulo: Brady Plan Debt Restructuring: Bank Creditors, Collateral Bonds and Brazil, 1992-1994
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brady-plan-debt-restructuring-brazil-1992-1994/
-- erro: nenhum
-
-### PASS alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients
-- titulo: Alon Boppana bound and Ramanujan graphs over congruence quotients
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients/
-- erro: nenhum
-
-### PASS cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders
-- titulo: Cheeger constants and Laplacian gaps on bounded degree expanders
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders/
-- erro: nenhum
-
-### PASS edit-distance-banding-for-spell-checking-in-historical-newspaper-archives
-- titulo: Edit distance banding for spell checking in historical newspaper archives
+### PASS image-caption-grounding-for-museum-photographs-described-to-blind-visitors
+- titulo: Image caption grounding for museum photographs described to blind visitors
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/edit-distance-banding-for-spell-checking-in-historical-newspaper-archives/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/image-caption-grounding-for-museum-photographs-described-to-blind-visitors/
 - erro: nenhum
 
-### PASS naor-young-inequality-and-cut-metrics-under-terminal-embeddings
-- titulo: Naor Young inequality and cut metrics under terminal embeddings
+### PASS wait-time-english-classroom-questioning-silence-thinking
+- titulo: Wait Time in English Classroom Questioning: Silence, Thinking and Wider Participation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/wait-time-english-classroom-questioning-silence-thinking/
+- erro: nenhum
+
+### PASS exit-tickets-hinge-questions-english-formative-decisions
+- titulo: Exit Tickets and Hinge Questions in English: Minute-by-Minute Formative Decisions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/exit-tickets-hinge-questions-english-formative-decisions/
+- erro: nenhum
+
+### PASS flipped-english-lessons-explanation-home-practice-class
+- titulo: Flipped English Lessons: Moving Explanation Home and Practice into Class
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/flipped-english-lessons-explanation-home-practice-class/
+- erro: nenhum
+
+### PASS virtual-exchange-english-learners-structured-online-dialogue
+- titulo: Virtual Exchange for English Learners: Structured Online Dialogue Across Borders
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/virtual-exchange-english-learners-structured-online-dialogue/
+- erro: nenhum
+
+### PASS anderson-motives-and-transcendence-of-special-values-in-positive-characteristic
+- titulo: Anderson motives and transcendence of special values in positive characteristic
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/naor-young-inequality-and-cut-metrics-under-terminal-embeddings/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/anderson-motives-and-transcendence-of-special-values-in-positive-characteristic/
 - erro: nenhum
 
-### PASS bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces
-- titulo: Bourgain embedding and metric cotype bounds for Banach spaces
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces/
-- erro: nenhum
-
-### PASS journal-commit-spacing-for-dashcam-storage-on-urban-buses
-- titulo: Journal commit spacing for dashcam storage on urban buses
+### PASS k-means-seeding-stability-for-customer-segmentation-in-a-credit-union
+- titulo: K means seeding stability for customer segmentation in a credit union
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/journal-commit-spacing-for-dashcam-storage-on-urban-buses/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/k-means-seeding-stability-for-customer-segmentation-in-a-credit-union/
 - erro: nenhum
 
-### PASS taelman-units-and-class-module-indices-over-global-rings
-- titulo: Taelman units and class module indices over global rings
+### PASS peer-feedback-english-writing-training-reviewers-usable-comments
+- titulo: Peer Feedback in English Writing Classes: Training Reviewers to Give Usable Comments
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/peer-feedback-english-writing-training-reviewers-usable-comments/
+- erro: nenhum
+
+### PASS transplant-coordinators-english-organ-offer-waiting-list-calls
+- titulo: English for Transplant Coordinators: Organ Offers, Waiting Lists and Midnight Calls
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/transplant-coordinators-english-organ-offer-waiting-list-calls/
+- erro: nenhum
+
+### PASS spinal-cord-rehabilitation-english-bladder-bowel-wheelchair-transfers
+- titulo: English for Spinal Cord Rehabilitation: Bladder, Bowel, Skin and Wheelchair Transfers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/spinal-cord-rehabilitation-english-bladder-bowel-wheelchair-transfers/
+- erro: nenhum
+
+### PASS sepsis-recognition-english-ward-nurses-escalation-antibiotics
+- titulo: English for Sepsis Recognition: Ward Nurses, Escalation Calls and Antibiotic Timing
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/sepsis-recognition-english-ward-nurses-escalation-antibiotics/
+- erro: nenhum
+
+### PASS neonatal-unit-english-parents-incubator-feeding-updates
+- titulo: English in the Neonatal Unit: Parents, Incubators, Feeding Plans and Daily Updates
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/neonatal-unit-english-parents-incubator-feeding-updates/
+- erro: nenhum
+
+### PASS drinfeld-modules-and-shtuka-cohomology-over-curves-in-characteristic-p
+- titulo: Drinfeld modules and shtuka cohomology over curves in characteristic p
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/taelman-units-and-class-module-indices-over-global-rings/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/drinfeld-modules-and-shtuka-cohomology-over-curves-in-characteristic-p/
 - erro: nenhum
 
-### PASS synthetic-presenter-disclosure-labels-english-trust-likeness-consent
-- titulo: Synthetic Presenter Disclosure Labels in English: Trust, Likeness and Viewer Consent
+### PASS hospice-nurses-english-comfort-goals-family-meetings
+- titulo: English for Hospice Nurses: Comfort Goals, Family Meetings and Gentle Prognosis Talk
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/synthetic-presenter-disclosure-labels-english-trust-likeness-consent/
+- url: https://andradepsa.github.io/dragonfly-english/articles/hospice-nurses-english-comfort-goals-family-meetings/
 - erro: nenhum
 
-### PASS news-app-push-notifications-english-breaking-alerts-restraint-trust
-- titulo: News App Push Notifications in English: Breaking Alerts, Restraint and Reader Trust
+### PASS fertility-clinic-english-ivf-cycle-embryo-transfer-instructions
+- titulo: English in the Fertility Clinic: IVF Cycles, Embryo Transfer and Honest Chances
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/news-app-push-notifications-english-breaking-alerts-restraint-trust/
+- url: https://andradepsa.github.io/dragonfly-english/articles/fertility-clinic-english-ivf-cycle-embryo-transfer-instructions/
 - erro: nenhum
 
-### PASS hayes-modules-and-sign-normalized-rank-one-modules
-- titulo: Hayes modules and sign normalized rank one modules
+### PASS endoscopy-nurses-english-sedation-consent-bowel-preparation
+- titulo: English for Endoscopy Nurses: Sedation, Consent and Bowel Preparation Instructions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/endoscopy-nurses-english-sedation-consent-bowel-preparation/
+- erro: nenhum
+
+### PASS lubin-tate-groups-and-local-class-theory-via-formal-modules
+- titulo: Lubin Tate groups and local class theory via formal modules
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hayes-modules-and-sign-normalized-rank-one-modules/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lubin-tate-groups-and-local-class-theory-via-formal-modules/
 - erro: nenhum
 
-### PASS football-club-matchday-posts-english-line-ups-momentum-supporters
-- titulo: Football Club Matchday Posts in English: Line-Ups, Momentum and Supporter Address
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/football-club-matchday-posts-english-line-ups-momentum-supporters/
+### PASS swap-thrashing-detection-in-virtual-desktops-for-remote-examination-sessions
+- titulo: Swap thrashing detection in virtual desktops for remote examination sessions
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/swap-thrashing-detection-in-virtual-desktops-for-remote-examination-sessions/
 - erro: nenhum
 
-### PASS university-open-day-livestreams-english-tours-questions-belonging
-- titulo: University Open-Day Livestreams in English: Campus Tours, Questions and Belonging
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/university-open-day-livestreams-english-tours-questions-belonging/
+### PASS perrin-riou-regulators-and-big-exponential-maps-in-iwasawa-modules
+- titulo: Perrin Riou regulators and big exponential maps in Iwasawa modules
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/perrin-riou-regulators-and-big-exponential-maps-in-iwasawa-modules/
 - erro: nenhum
 
-### PASS election-candidate-short-videos-english-captions-promises-address
-- titulo: Election Candidate Short Videos in English: Captions, Promises and Constituency Address
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/election-candidate-short-videos-english-captions-promises-address/
-- erro: nenhum
-
-### PASS emergency-alert-text-messages-english-location-action-all-clear
-- titulo: Emergency Alert Text Messages in English: Location, Action Verbs and the All-Clear
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/emergency-alert-text-messages-english-location-action-all-clear/
+### PASS mazur-control-theorem-and-selmer-corank-growth-in-towers
+- titulo: Mazur control theorem and Selmer corank growth in towers
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mazur-control-theorem-and-selmer-corank-growth-in-towers/
 - erro: nenhum
