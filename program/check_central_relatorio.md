@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 17:49:44 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 17:55:28 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20020
+- catalogo_total: 20027
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 17:49:44 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18838
+- restantes: 18821
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18838
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18821
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 17:49:44 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS puxa-vida-and-the-whistle-let-out-at-the-steep-hill
-- titulo: Puxa vida and the whistle let out at the steep hill
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/puxa-vida-and-the-whistle-let-out-at-the-steep-hill/
-- erro: nenhum
-
-### PASS seguir-em-frente-and-the-road-resumed-after-the-fallen-tree
-- titulo: Seguir em frente and the road resumed after the fallen tree
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/seguir-em-frente-and-the-road-resumed-after-the-fallen-tree/
-- erro: nenhum
-
-### PASS seja-como-for-and-the-picnic-kept-under-a-doubtful-sky
-- titulo: Seja como for and the picnic kept under a doubtful sky
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/seja-como-for-and-the-picnic-kept-under-a-doubtful-sky/
-- erro: nenhum
-
-### PASS ser-capaz-de-and-the-small-boat-trusted-against-the-current
-- titulo: Ser capaz de and the small boat trusted against the current
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ser-capaz-de-and-the-small-boat-trusted-against-the-current/
-- erro: nenhum
-
-### PASS ter-a-ver-com-and-the-smell-of-rain-inside-a-memory
-- titulo: Ter a ver com and the smell of rain inside a memory
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-a-ver-com-and-the-smell-of-rain-inside-a-memory/
-- erro: nenhum
-
-### PASS ter-vontade-de-and-the-swim-imagined-during-a-hot-afternoon
-- titulo: Ter vontade de and the swim imagined during a hot afternoon
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-vontade-de-and-the-swim-imagined-during-a-hot-afternoon/
-- erro: nenhum
-
-### PASS voltar-atras-and-the-step-retraced-to-the-lost-key
-- titulo: Voltar atras and the step retraced to the lost key
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-atras-and-the-step-retraced-to-the-lost-key/
-- erro: nenhum
-
-### PASS a-little-sugar-and-little-patience-in-a-cafe-queue-during-a-power-cut
-- titulo: A little sugar and little patience in a cafe queue during a power cut
+### PASS ought-to-have-warned-us-in-complaints-after-a-burst-water-main
+- titulo: Ought to have warned us in complaints after a burst water main
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/a-little-sugar-and-little-patience-in-a-cafe-queue-during-a-power-cut/
+- url: https://andradepsa.github.io/dragonfly-english/articles/ought-to-have-warned-us-in-complaints-after-a-burst-water-main/
 - erro: nenhum
 
-### PASS a-number-of-bees-and-the-number-of-hives-in-an-apiary-census
-- titulo: A number of bees and the number of hives in an apiary census
+### PASS she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court
+- titulo: She said she was tired in a witness summary read aloud in court
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/a-number-of-bees-and-the-number-of-hives-in-an-apiary-census/
+- url: https://andradepsa.github.io/dragonfly-english/articles/she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court/
 - erro: nenhum
 
-### PASS about-to-ring-the-bell-in-a-chapel-porch-before-a-wedding
-- titulo: About to ring the bell in a chapel porch before a wedding
+### PASS so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table
+- titulo: So do I and neither do I in chat across a train compartment table
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/about-to-ring-the-bell-in-a-chapel-porch-before-a-wedding/
+- url: https://andradepsa.github.io/dragonfly-english/articles/so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table/
 - erro: nenhum
 
-### PASS accustomed-to-early-starts-in-a-dairy-farm-diary-through-winter
-- titulo: Accustomed to early starts in a dairy farm diary through winter
+### PASS supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door
+- titulo: Supposed to arrive at noon in a delivery note taped to a warehouse door
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/accustomed-to-early-starts-in-a-dairy-farm-diary-through-winter/
+- url: https://andradepsa.github.io/dragonfly-english/articles/supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door/
 - erro: nenhum
 
-### PASS bound-to-rain-by-evening-in-forecasts-chalked-on-a-harbour-board
-- titulo: Bound to rain by evening in forecasts chalked on a harbour board
+### PASS too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway
+- titulo: Too heavy to carry and light enough to drag in a removals van doorway
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bound-to-rain-by-evening-in-forecasts-chalked-on-a-harbour-board/
+- url: https://andradepsa.github.io/dragonfly-english/articles/too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway/
 - erro: nenhum
 
-### PASS cannot-help-humming-along-in-a-choir-rehearsal-behind-a-piano
-- titulo: Cannot help humming along in a choir rehearsal behind a piano
+### PASS will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school
+- titulo: Will have been teaching for decades in a retirement speech at a rural school
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cannot-help-humming-along-in-a-choir-rehearsal-behind-a-piano/
+- url: https://andradepsa.github.io/dragonfly-english/articles/will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school/
 - erro: nenhum
 
-### PASS either-the-soup-or-the-salad-in-a-canteen-queue-at-noon
-- titulo: Either the soup or the salad in a canteen queue at noon
+### PASS would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts
+- titulo: Would rather stay late in bakery roster talks about dawn shifts
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/either-the-soup-or-the-salad-in-a-canteen-queue-at-noon/
+- url: https://andradepsa.github.io/dragonfly-english/articles/would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts/
 - erro: nenhum
 
-### PASS had-been-waiting-since-dawn-in-a-queue-outside-a-passport-annex
-- titulo: Had been waiting since dawn in a queue outside a passport annex
+### PASS you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk
+- titulo: You did lock the gate did you not beside a stable yard at dusk
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/had-been-waiting-since-dawn-in-a-queue-outside-a-passport-annex/
+- url: https://andradepsa.github.io/dragonfly-english/articles/you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk/
 - erro: nenhum
 
-### PASS had-better-check-the-rope-in-warnings-at-a-climbing-wall
-- titulo: Had better check the rope in warnings at a climbing wall
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/had-better-check-the-rope-in-warnings-at-a-climbing-wall/
+### PASS acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride
+- titulo: Acetylene hydrochlorination over mercuric chloride toward vinyl chloride
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride/
 - erro: nenhum
 
-### PASS hardly-had-the-soup-arrived-when-the-phone-rang-in-a-bistro-corner
-- titulo: Hardly had the soup arrived when the phone rang in a bistro corner
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hardly-had-the-soup-arrived-when-the-phone-rang-in-a-bistro-corner/
+### PASS aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals
+- titulo: Aldol condensation between acetone and benzaldehyde toward dibenzalacetone crystals
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals/
 - erro: nenhum
 
-### PASS if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue
-- titulo: If only the bridge were open in laments from a stranded bus queue
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue/
+### PASS alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd
+- titulo: Alkaline hydrolysis of tallow triglycerides toward sodium soap curd
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd/
 - erro: nenhum
 
-### PASS if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor
-- titulo: If you had saved more you would be calm now in advice from a debt counsellor
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor/
+### PASS alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal
+- titulo: Alumina electrolysis in cryolite melt toward molten aluminium metal
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal/
 - erro: nenhum
 
-### PASS in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk
-- titulo: In order to catch the dawn bus in notes pinned above a hostel bunk
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk/
+### PASS ammonium-nitrate-melt-prilling-in-tower-granulation-systems
+- titulo: Ammonium nitrate melt prilling in tower granulation systems
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ammonium-nitrate-melt-prilling-in-tower-granulation-systems/
 - erro: nenhum
 
-### PASS looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse
-- titulo: Looking forward to seeing you in postcards from a seaside guesthouse
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse/
+### PASS anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains
+- titulo: Anionic polymerisation of styrene with butyllithium toward narrow dispersity chains
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains/
 - erro: nenhum
 
-### PASS no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium
-- titulo: No sooner had the gates opened than the crowd surged at a stadium
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium/
+### PASS anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers
+- titulo: Anodising of aluminium sheet in oxalic acid toward porous oxide layers
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers/
 - erro: nenhum
 
-### PASS not-only-did-the-choir-sing-but-it-also-marched-through-the-market
-- titulo: Not only did the choir sing but it also marched through the market
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/not-only-did-the-choir-sing-but-it-also-marched-through-the-market/
+### PASS basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing
+- titulo: Basic oxygen steelmaking decarburisation with oxygen lance blowing
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing/
 - erro: nenhum
 
-### PASS not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary
-- titulo: Not until the tide turned did the boats leave a muddy estuary
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary/
+### PASS bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate
+- titulo: Bayer digestion of bauxite ore with caustic soda toward alumina hydrate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate/
+- erro: nenhum
+
+### PASS caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips
+- titulo: Caprolactam ring opening polymerisation toward nylon six resin chips
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips/
+- erro: nenhum
+
+### PASS claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide
+- titulo: Claisen condensation of ethyl acetate toward ethyl acetoacetate under ethoxide
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide/
+- erro: nenhum
+
+### PASS coconut-shell-char-steam-activation-toward-microporous-activated-carbon
+- titulo: Coconut shell char steam activation toward microporous activated carbon
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coconut-shell-char-steam-activation-toward-microporous-activated-carbon/
+- erro: nenhum
+
+### PASS copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells
+- titulo: Copper anode dissolution and cathode deposition in sulfate electrolyte cells
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells/
+- erro: nenhum
+
+### PASS enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing
+- titulo: Enzymatic hydrolysis of lactose in milk with beta galactosidase dosing
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing/
+- erro: nenhum
+
+### PASS epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines
+- titulo: Epoxy resin crosslinking with amine hardeners toward adhesive bond lines
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines/
+- erro: nenhum
+
+### PASS ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal
+- titulo: Ferric coagulation of humic river water toward settled turbidity removal
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal/
 - erro: nenhum

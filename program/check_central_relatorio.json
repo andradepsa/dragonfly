@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 17:49:44 -03",
+  "gerado_em": "2026-12-25 17:55:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20020,
+    "catalogo_total": 20027,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18838
+    "restantes": 18821
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18838",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18821",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,115 +43,10 @@
       ]
     },
     {
-      "slug": "puxa-vida-and-the-whistle-let-out-at-the-steep-hill",
-      "title": "Puxa vida and the whistle let out at the steep hill",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/puxa-vida-and-the-whistle-let-out-at-the-steep-hill/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seguir-em-frente-and-the-road-resumed-after-the-fallen-tree",
-      "title": "Seguir em frente and the road resumed after the fallen tree",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/seguir-em-frente-and-the-road-resumed-after-the-fallen-tree/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seja-como-for-and-the-picnic-kept-under-a-doubtful-sky",
-      "title": "Seja como for and the picnic kept under a doubtful sky",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/seja-como-for-and-the-picnic-kept-under-a-doubtful-sky/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ser-capaz-de-and-the-small-boat-trusted-against-the-current",
-      "title": "Ser capaz de and the small boat trusted against the current",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ser-capaz-de-and-the-small-boat-trusted-against-the-current/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ter-a-ver-com-and-the-smell-of-rain-inside-a-memory",
-      "title": "Ter a ver com and the smell of rain inside a memory",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ter-a-ver-com-and-the-smell-of-rain-inside-a-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ter-vontade-de-and-the-swim-imagined-during-a-hot-afternoon",
-      "title": "Ter vontade de and the swim imagined during a hot afternoon",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ter-vontade-de-and-the-swim-imagined-during-a-hot-afternoon/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voltar-atras-and-the-step-retraced-to-the-lost-key",
-      "title": "Voltar atras and the step retraced to the lost key",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-atras-and-the-step-retraced-to-the-lost-key/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-little-sugar-and-little-patience-in-a-cafe-queue-during-a-power-cut",
-      "title": "A little sugar and little patience in a cafe queue during a power cut",
+      "slug": "ought-to-have-warned-us-in-complaints-after-a-burst-water-main",
+      "title": "Ought to have warned us in complaints after a burst water main",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/a-little-sugar-and-little-patience-in-a-cafe-queue-during-a-power-cut/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/ought-to-have-warned-us-in-complaints-after-a-burst-water-main/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "a-number-of-bees-and-the-number-of-hives-in-an-apiary-census",
-      "title": "A number of bees and the number of hives in an apiary census",
+      "slug": "she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court",
+      "title": "She said she was tired in a witness summary read aloud in court",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/a-number-of-bees-and-the-number-of-hives-in-an-apiary-census/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "about-to-ring-the-bell-in-a-chapel-porch-before-a-wedding",
-      "title": "About to ring the bell in a chapel porch before a wedding",
+      "slug": "so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table",
+      "title": "So do I and neither do I in chat across a train compartment table",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/about-to-ring-the-bell-in-a-chapel-porch-before-a-wedding/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "accustomed-to-early-starts-in-a-dairy-farm-diary-through-winter",
-      "title": "Accustomed to early starts in a dairy farm diary through winter",
+      "slug": "supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door",
+      "title": "Supposed to arrive at noon in a delivery note taped to a warehouse door",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/accustomed-to-early-starts-in-a-dairy-farm-diary-through-winter/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "bound-to-rain-by-evening-in-forecasts-chalked-on-a-harbour-board",
-      "title": "Bound to rain by evening in forecasts chalked on a harbour board",
+      "slug": "too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway",
+      "title": "Too heavy to carry and light enough to drag in a removals van doorway",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bound-to-rain-by-evening-in-forecasts-chalked-on-a-harbour-board/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "cannot-help-humming-along-in-a-choir-rehearsal-behind-a-piano",
-      "title": "Cannot help humming along in a choir rehearsal behind a piano",
+      "slug": "will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school",
+      "title": "Will have been teaching for decades in a retirement speech at a rural school",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cannot-help-humming-along-in-a-choir-rehearsal-behind-a-piano/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "either-the-soup-or-the-salad-in-a-canteen-queue-at-noon",
-      "title": "Either the soup or the salad in a canteen queue at noon",
+      "slug": "would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts",
+      "title": "Would rather stay late in bakery roster talks about dawn shifts",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/either-the-soup-or-the-salad-in-a-canteen-queue-at-noon/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "had-been-waiting-since-dawn-in-a-queue-outside-a-passport-annex",
-      "title": "Had been waiting since dawn in a queue outside a passport annex",
+      "slug": "you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk",
+      "title": "You did lock the gate did you not beside a stable yard at dusk",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/had-been-waiting-since-dawn-in-a-queue-outside-a-passport-annex/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "had-better-check-the-rope-in-warnings-at-a-climbing-wall",
-      "title": "Had better check the rope in warnings at a climbing wall",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/had-better-check-the-rope-in-warnings-at-a-climbing-wall/",
+      "slug": "acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride",
+      "title": "Acetylene hydrochlorination over mercuric chloride toward vinyl chloride",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "hardly-had-the-soup-arrived-when-the-phone-rang-in-a-bistro-corner",
-      "title": "Hardly had the soup arrived when the phone rang in a bistro corner",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hardly-had-the-soup-arrived-when-the-phone-rang-in-a-bistro-corner/",
+      "slug": "aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals",
+      "title": "Aldol condensation between acetone and benzaldehyde toward dibenzalacetone crystals",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue",
-      "title": "If only the bridge were open in laments from a stranded bus queue",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue/",
+      "slug": "alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd",
+      "title": "Alkaline hydrolysis of tallow triglycerides toward sodium soap curd",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor",
-      "title": "If you had saved more you would be calm now in advice from a debt counsellor",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor/",
+      "slug": "alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal",
+      "title": "Alumina electrolysis in cryolite melt toward molten aluminium metal",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk",
-      "title": "In order to catch the dawn bus in notes pinned above a hostel bunk",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk/",
+      "slug": "ammonium-nitrate-melt-prilling-in-tower-granulation-systems",
+      "title": "Ammonium nitrate melt prilling in tower granulation systems",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonium-nitrate-melt-prilling-in-tower-granulation-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse",
-      "title": "Looking forward to seeing you in postcards from a seaside guesthouse",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse/",
+      "slug": "anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains",
+      "title": "Anionic polymerisation of styrene with butyllithium toward narrow dispersity chains",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium",
-      "title": "No sooner had the gates opened than the crowd surged at a stadium",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium/",
+      "slug": "anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers",
+      "title": "Anodising of aluminium sheet in oxalic acid toward porous oxide layers",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "not-only-did-the-choir-sing-but-it-also-marched-through-the-market",
-      "title": "Not only did the choir sing but it also marched through the market",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/not-only-did-the-choir-sing-but-it-also-marched-through-the-market/",
+      "slug": "basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing",
+      "title": "Basic oxygen steelmaking decarburisation with oxygen lance blowing",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +283,115 @@
       "erros": []
     },
     {
-      "slug": "not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary",
-      "title": "Not until the tide turned did the boats leave a muddy estuary",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary/",
+      "slug": "bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate",
+      "title": "Bayer digestion of bauxite ore with caustic soda toward alumina hydrate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips",
+      "title": "Caprolactam ring opening polymerisation toward nylon six resin chips",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide",
+      "title": "Claisen condensation of ethyl acetate toward ethyl acetoacetate under ethoxide",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coconut-shell-char-steam-activation-toward-microporous-activated-carbon",
+      "title": "Coconut shell char steam activation toward microporous activated carbon",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coconut-shell-char-steam-activation-toward-microporous-activated-carbon/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells",
+      "title": "Copper anode dissolution and cathode deposition in sulfate electrolyte cells",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing",
+      "title": "Enzymatic hydrolysis of lactose in milk with beta galactosidase dosing",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines",
+      "title": "Epoxy resin crosslinking with amine hardeners toward adhesive bond lines",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal",
+      "title": "Ferric coagulation of humic river water toward settled turbidity removal",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
