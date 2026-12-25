@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 18:38:26 -03",
+  "gerado_em": "2026-12-25 18:42:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20108,
+    "catalogo_total": 20115,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18686
+    "restantes": 18669
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18686",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18669",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,70 +43,10 @@
       ]
     },
     {
-      "slug": "pearl-divers-descending-on-weighted-ropes-at-dawn",
-      "title": "Pearl divers descending on weighted ropes at dawn",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/pearl-divers-descending-on-weighted-ropes-at-dawn/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "puppeteers-mending-marionettes-behind-a-booth-curtain",
-      "title": "Puppeteers mending marionettes behind a booth curtain",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/puppeteers-mending-marionettes-behind-a-booth-curtain/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scout-leaders-pitching-tents-with-teenagers-on-a-wet-campsite",
-      "title": "Scout leaders pitching tents with teenagers on a wet campsite",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/scout-leaders-pitching-tents-with-teenagers-on-a-wet-campsite/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seed-savers-sorting-bean-varieties-into-labelled-envelopes",
-      "title": "Seed savers sorting bean varieties into labelled envelopes",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/seed-savers-sorting-bean-varieties-into-labelled-envelopes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "beatrice-overhearing-a-staged-garden-talk-and-vowing-to-tame-her-heart",
-      "title": "Beatrice overhearing a staged garden talk and vowing to tame her heart",
+      "slug": "queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod",
+      "title": "Queequeg carving his sea chest lid while recovering aboard the Pequod",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/beatrice-overhearing-a-staged-garden-talk-and-vowing-to-tame-her-heart/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -118,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "billy-budd-striking-a-master-at-arms-before-a-drumhead-court",
-      "title": "Billy Budd striking a master at arms before a drumhead court",
+      "slug": "the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree",
+      "title": "The Pardoner telling of three rioters and gold beneath an oak tree",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/billy-budd-striking-a-master-at-arms-before-a-drumhead-court/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn",
-      "title": "Brutus weighing tyranny against loyalty in an orchard before dawn",
+      "slug": "the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury",
+      "title": "The Wife of Bath arguing mastery in marriage on the road to Canterbury",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria",
-      "title": "Cleopatra dressing as a queen to meet death in a monument at Alexandria",
+      "slug": "viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario",
+      "title": "Viola carrying a ring back to Olivia while dressed as Cesario",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "cordelia-answering-nothing-in-a-throne-room-divided-by-a-map",
-      "title": "Cordelia answering nothing in a throne room divided by a map",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/cordelia-answering-nothing-in-a-throne-room-divided-by-a-map/",
+      "slug": "braiding-long-hair-into-a-single-plait-before-swimming",
+      "title": "Braiding long hair into a single plait before swimming",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/braiding-long-hair-into-a-single-plait-before-swimming/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "desdemona-singing-of-a-willow-tree-on-the-night-before-murder",
-      "title": "Desdemona singing of a willow tree on the night before murder",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/desdemona-singing-of-a-willow-tree-on-the-night-before-murder/",
+      "slug": "cleaning-a-fish-tank-filter-sponge-in-removed-tank-water",
+      "title": "Cleaning a fish tank filter sponge in removed tank water",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-fish-tank-filter-sponge-in-removed-tank-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma",
-      "title": "Fabrizio watching lamp signals from a prison tower in Parma",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma/",
+      "slug": "collecting-warm-eggs-from-a-hen-coop-each-morning",
+      "title": "Collecting warm eggs from a hen coop each morning",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-warm-eggs-from-a-hen-coop-each-morning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying",
-      "title": "Hector removing a plumed helmet so his baby son stops crying",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying/",
+      "slug": "cracking-a-mature-coconut-with-the-back-of-a-cleaver",
+      "title": "Cracking a mature coconut with the back of a cleaver",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cracking-a-mature-coconut-with-the-back-of-a-cleaver/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets",
-      "title": "Jake Barnes and Brett Ashley parting in a taxi through Madrid streets",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets/",
+      "slug": "culturing-milk-kefir-grains-on-a-shaded-kitchen-counter",
+      "title": "Culturing milk kefir grains on a shaded kitchen counter",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/culturing-milk-kefir-grains-on-a-shaded-kitchen-counter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville",
-      "title": "Janie telling Phoebe a life story on a porch at dusk in Eatonville",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville/",
+      "slug": "drying-apple-rings-threaded-on-string-near-the-stove",
+      "title": "Drying apple rings threaded on string near the stove",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-apple-rings-threaded-on-string-near-the-stove/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres",
-      "title": "Julien Sorel grasping a hand in a dark garden at Verrieres",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres/",
+      "slug": "drying-wet-walking-boots-stuffed-with-crumpled-newspaper",
+      "title": "Drying wet walking boots stuffed with crumpled newspaper",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-wet-walking-boots-stuffed-with-crumpled-newspaper/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it",
-      "title": "Kino hiding a great pearl from buyers who pretend to scorn it",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it/",
+      "slug": "dusting-ceiling-fan-blades-inside-an-old-pillowcase",
+      "title": "Dusting ceiling fan blades inside an old pillowcase",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dusting-ceiling-fan-blades-inside-an-old-pillowcase/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "levin-swinging-a-scythe-among-peasants-in-a-summer-meadow",
-      "title": "Levin swinging a scythe among peasants in a summer meadow",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/levin-swinging-a-scythe-among-peasants-in-a-summer-meadow/",
+      "slug": "fastening-cloth-nappies-with-safety-pins-and-waterproof-covers",
+      "title": "Fastening cloth nappies with safety pins and waterproof covers",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fastening-cloth-nappies-with-safety-pins-and-waterproof-covers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "medea-weighing-revenge-against-her-children-in-a-corinth-courtyard",
-      "title": "Medea weighing revenge against her children in a Corinth courtyard",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/medea-weighing-revenge-against-her-children-in-a-corinth-courtyard/",
+      "slug": "freezing-vegetable-stock-in-muffin-trays-for-portioned-cubes",
+      "title": "Freezing vegetable stock in muffin trays for portioned cubes",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/freezing-vegetable-stock-in-muffin-trays-for-portioned-cubes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house",
-      "title": "Molly Bloom saying yes again in bed as dawn nears a Dublin house",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house/",
+      "slug": "grating-whole-nutmeg-over-warm-milk-before-bedtime",
+      "title": "Grating whole nutmeg over warm milk before bedtime",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/grating-whole-nutmeg-over-warm-milk-before-bedtime/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river",
-      "title": "Nick Adams pitching a tent beside a burned town and a cold river",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river/",
+      "slug": "grooming-a-horse-hoof-with-a-pick-before-riding",
+      "title": "Grooming a horse hoof with a pick before riding",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/grooming-a-horse-hoof-with-a-pick-before-riding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey",
-      "title": "Oblomov sinking deeper into a sofa while Stolz urges a journey",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey/",
+      "slug": "labelling-charging-cables-with-coloured-tape-flags-at-both-ends",
+      "title": "Labelling charging cables with coloured tape flags at both ends",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-charging-cables-with-coloured-tape-flags-at-both-ends/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates",
-      "title": "Oedipus demanding the truth from a shepherd outside the palace gates",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates/",
+      "slug": "labelling-freezer-drawers-by-month-with-masking-tape",
+      "title": "Labelling freezer drawers by month with masking tape",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-freezer-drawers-by-month-with-masking-tape/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +313,10 @@
       "erros": []
     },
     {
-      "slug": "ophelia-handing-out-herbs-while-singing-in-a-danish-court",
-      "title": "Ophelia handing out herbs while singing in a Danish court",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ophelia-handing-out-herbs-while-singing-in-a-danish-court/",
+      "slug": "lacing-hiking-boots-with-a-heel-lock-loop-for-descents",
+      "title": "Lacing hiking boots with a heel lock loop for descents",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lacing-hiking-boots-with-a-heel-lock-loop-for-descents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +328,70 @@
       "erros": []
     },
     {
-      "slug": "portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer",
-      "title": "Portia pleading mercy in a Venetian court while dressed as a lawyer",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer/",
+      "slug": "making-breadcrumbs-from-stale-loaf-ends-in-a-food-processor",
+      "title": "Making breadcrumbs from stale loaf ends in a food processor",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-breadcrumbs-from-stale-loaf-ends-in-a-food-processor/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marking-carrot-rows-with-string-stretched-between-pegs",
+      "title": "Marking carrot rows with string stretched between pegs",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/marking-carrot-rows-with-string-stretched-between-pegs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "melting-beeswax-with-almond-oil-for-homemade-lip-balm",
+      "title": "Melting beeswax with almond oil for homemade lip balm",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/melting-beeswax-with-almond-oil-for-homemade-lip-balm/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "milking-a-dairy-goat-by-hand-into-a-steel-pail",
+      "title": "Milking a dairy goat by hand into a steel pail",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/milking-a-dairy-goat-by-hand-into-a-steel-pail/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "organising-spice-jars-alphabetically-on-a-narrow-pantry-shelf",
+      "title": "Organising spice jars alphabetically on a narrow pantry shelf",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/organising-spice-jars-alphabetically-on-a-narrow-pantry-shelf/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
