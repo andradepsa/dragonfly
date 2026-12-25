@@ -52,11 +52,17 @@ def _min_css(css):
     css=css.replace(";}", "}").strip()
     return css
 def _ref_html(r):
+    # Causa do DOI cortado (2026-12-25): [^\s&lt;] e classe de caracteres,
+    # excluia as letras l e t, cortando 10.1089/glr2... em 10.1089/g.
+    # Link inteiro: para em espaco ou <, e tira pontuacao final da frase.
     t=esc(ref_text(r))
-    t=re.sub(r"(https://doi\.org/[^\s&lt;]+)",
-             r'<a href="\1" rel="noopener">\1</a>',t)
-    t=re.sub(r'(?<!href=")(https://(?!doi\.org/)[^\s&lt;]+)',
-             r'<a href="\1" rel="noopener">\1</a>',t)
+    def _link(m):
+        url=m.group(1); trail=""
+        while url and url[-1] in ".,;:!?":
+            trail=url[-1]+trail; url=url[:-1]
+        return f'<a href="{url}" rel="noopener">{url}</a>{trail}'
+    t=re.sub(r"(https://doi\.org/[^\s<]+)",_link,t)
+    t=re.sub(r'(?<!href=")(https://(?!doi\.org/)[^\s<]+)',_link,t)
     return t
 def tex_esc(s):
     s=str(s)
@@ -402,7 +408,7 @@ def generate(a, ids, base=R):
     # Single page for all papers (Paulo 2026-12-21): canonical is the
     # central Worker page /articles/<slug>/, mounted from the JSON on
     # display; PDF/LaTeX keep their discipline URLs (preserved).
-    canonical = f"https://d-fly.pages.dev/articles/{a['slug']}/"
+    canonical = f"https://andradepsa.github.io/fly/articles/{a['slug']}/"
     paper_url = f"{abase}/articles/{a['slug']}/"
     pdf_url = f"{paper_url}article.pdf"; tex_url = f"{paper_url}article.tex"
     desc = meta_description(a)
@@ -417,14 +423,14 @@ def generate(a, ids, base=R):
                     "name": a["author"], "identifier": CFG["author_orcid_url"],
                     "sameAs": [CFG["author_orcid_url"]]},
          "publisher": {"@type": "Organization", "name": "Dragonfly",
-                       "url": "https://d-fly.pages.dev/"},
+                       "url": "https://andradepsa.github.io/fly/"},
          "isPartOf": {"@type": "Periodical", "name": journal, "url": abase + "/"},
          "license": license_url, "isAccessibleForFree": True,
          "genre": atype or a.get("article_type",""),
          "about": [{"@type": "Thing", "name": k} for k in a["keywords"]],
          "citation": [{"@type": "CreativeWork", "name": ref_text(r)} for r in a["references"]],
-         "image": "https://d-fly.pages.dev/og-image.png",
-         "thumbnailUrl": "https://d-fly.pages.dev/og-image.png",
+         "image": "https://andradepsa.github.io/dragonfly/og-image.png",
+         "thumbnailUrl": "https://andradepsa.github.io/dragonfly/og-image.png",
          "datePublished": published_iso(a), "dateModified": published_iso(a),
          "identifier": {"@type": "PropertyValue", "propertyID": "Dragonfly code",
                          "value": display_code(ids.get("code","")),
@@ -436,7 +442,7 @@ def generate(a, ids, base=R):
               "contentUrl": tex_url}]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Dragonfly",
-             "item": "https://d-fly.pages.dev/"},
+             "item": "https://andradepsa.github.io/fly/"},
             {"@type": "ListItem", "position": 2, "name": journal,
              "item": abase + "/"},
             {"@type": "ListItem", "position": 3, "name": a["title"],
@@ -463,8 +469,8 @@ def generate(a, ids, base=R):
 <link rel="sitemap" type="application/xml" href="{abase}/sitemap.xml">
 <link rel="license" href="{license_url}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23f5a623'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://d-fly.pages.dev" crossorigin>
-<link rel="dns-prefetch" href="https://d-fly.pages.dev">
+<link rel="preconnect" href="https://andradepsa.github.io" crossorigin>
+<link rel="dns-prefetch" href="https://andradepsa.github.io">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{esc(journal)}">
 <meta property="og:locale" content="en_US">
@@ -476,14 +482,14 @@ def generate(a, ids, base=R):
 <meta property="article:published_time" content="{published_iso(a)}">
 <meta property="article:modified_time" content="{published_iso(a)}">
 {''.join(f'<meta property="article:tag" content="{esc(k)}">' for k in a['keywords'])}
-<meta property="og:image" content="https://d-fly.pages.dev/og-image.png">
+<meta property="og:image" content="https://andradepsa.github.io/dragonfly/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dragonfly, scientific articles">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:secure_url" content="https://d-fly.pages.dev/og-image.png">
+<meta property="og:image:secure_url" content="https://andradepsa.github.io/dragonfly/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://d-fly.pages.dev/og-image.png">
+<meta name="twitter:image" content="https://andradepsa.github.io/dragonfly/og-image.png">
 <meta name="twitter:title" content="{esc(a['title'])}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image:alt" content="Dragonfly, scientific articles">
