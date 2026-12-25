@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 15:35:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 15:41:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19570
+- catalogo_total: 19583
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 15:35:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19084
+- restantes: 19073
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19084
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19073
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 15:35:34 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS fratercula-beak-grooves-gripping-rows-of-sand-eels
-- titulo: Fratercula beak grooves gripping rows of sand eels
+### PASS scorpion-metasoma-venom-metering-adjusting-sting-dose
+- titulo: Scorpion metasoma venom metering adjusting sting dose
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/fratercula-beak-grooves-gripping-rows-of-sand-eels/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/scorpion-metasoma-venom-metering-adjusting-sting-dose/
 - erro: nenhum
 
-### PASS geobacter-nanowire-pili-conducting-electrons-to-iron-minerals
-- titulo: Geobacter nanowire pili conducting electrons to iron minerals
+### PASS sea-otter-kelp-wrapping-anchoring-pups-in-currents
+- titulo: Sea otter kelp wrapping anchoring pups in currents
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/geobacter-nanowire-pili-conducting-electrons-to-iron-minerals/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-otter-kelp-wrapping-anchoring-pups-in-currents/
 - erro: nenhum
 
-### PASS giant-lobelia-rosette-insulation-against-nightly-frost-cycles
-- titulo: Giant lobelia rosette insulation against nightly frost cycles
+### PASS sea-turtle-magnetic-map-navigation-returning-to-natal-beaches
+- titulo: Sea turtle magnetic map navigation returning to natal beaches
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/giant-lobelia-rosette-insulation-against-nightly-frost-cycles/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-turtle-magnetic-map-navigation-returning-to-natal-beaches/
 - erro: nenhum
 
-### PASS gila-monster-venom-peptides-slowing-gut-emptying-after-meals
-- titulo: Gila monster venom peptides slowing gut emptying after meals
+### PASS seahorse-tail-grasping-seagrass-blades-in-surge-zones
+- titulo: Seahorse tail grasping seagrass blades in surge zones
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/gila-monster-venom-peptides-slowing-gut-emptying-after-meals/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/seahorse-tail-grasping-seagrass-blades-in-surge-zones/
 - erro: nenhum
 
-### PASS hammerhead-cephalofoil-electroreceptor-spacing-widening-sensory-swath
-- titulo: Hammerhead cephalofoil electroreceptor spacing widening sensory swath
+### PASS secretary-bird-stomping-strikes-crushing-snake-vertebrae
+- titulo: Secretary bird stomping strikes crushing snake vertebrae
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hammerhead-cephalofoil-electroreceptor-spacing-widening-sensory-swath/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/secretary-bird-stomping-strikes-crushing-snake-vertebrae/
 - erro: nenhum
 
-### PASS harpy-eagle-talon-grip-exerting-crushing-pressure-on-sloths
-- titulo: Harpy eagle talon grip exerting crushing pressure on sloths
+### PASS sugar-glider-patagium-gliding-between-eucalypt-crowns
+- titulo: Sugar glider patagium gliding between eucalypt crowns
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/harpy-eagle-talon-grip-exerting-crushing-pressure-on-sloths/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sugar-glider-patagium-gliding-between-eucalypt-crowns/
 - erro: nenhum
 
-### PASS hawk-moth-proboscis-uncoiling-into-deep-orchid-spurs
-- titulo: Hawk moth proboscis uncoiling into deep orchid spurs
+### PASS surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets
+- titulo: Surinam toad dorsal skin pockets incubating eggs to froglets
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hawk-moth-proboscis-uncoiling-into-deep-orchid-spurs/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets/
 - erro: nenhum
 
-### PASS hellbender-skin-folds-absorbing-oxygen-in-cold-streams
-- titulo: Hellbender skin folds absorbing oxygen in cold streams
+### PASS swiftlet-saliva-nests-cemented-onto-vertical-cave-walls
+- titulo: Swiftlet saliva nests cemented onto vertical cave walls
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hellbender-skin-folds-absorbing-oxygen-in-cold-streams/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/swiftlet-saliva-nests-cemented-onto-vertical-cave-walls/
 - erro: nenhum
 
-### PASS humpback-bubble-net-herding-concentrating-krill-schools
-- titulo: Humpback bubble net herding concentrating krill schools
+### PASS tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy
+- titulo: Tank bromeliad rosettes housing frog nurseries in canopy
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/humpback-bubble-net-herding-concentrating-krill-schools/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy/
 - erro: nenhum
 
-### PASS kangaroo-rat-hindlimb-ricochet-escaping-owl-strikes
-- titulo: Kangaroo rat hindlimb ricochet escaping owl strikes
+### PASS tarsier-enormous-eyes-and-ultrasonic-communication-calls
+- titulo: Tarsier enormous eyes and ultrasonic communication calls
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/kangaroo-rat-hindlimb-ricochet-escaping-owl-strikes/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tarsier-enormous-eyes-and-ultrasonic-communication-calls/
 - erro: nenhum
 
-### PASS leatherback-countercurrent-heat-retention-during-cold-ocean-dives
-- titulo: Leatherback countercurrent heat retention during cold ocean dives
+### PASS thresher-shark-tail-slap-stunning-sardine-schools
+- titulo: Thresher shark tail slap stunning sardine schools
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/leatherback-countercurrent-heat-retention-during-cold-ocean-dives/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/thresher-shark-tail-slap-stunning-sardine-schools/
 - erro: nenhum
 
-### PASS lichen-cortex-screening-algae-from-ultraviolet-exposure
-- titulo: Lichen cortex screening algae from ultraviolet exposure
+### PASS tuatara-parietal-eye-sensing-seasonal-day-length-changes
+- titulo: Tuatara parietal eye sensing seasonal day length changes
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lichen-cortex-screening-algae-from-ultraviolet-exposure/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tuatara-parietal-eye-sensing-seasonal-day-length-changes/
 - erro: nenhum
 
-### PASS lyrebird-syrinx-mimicry-copying-chainsaw-and-camera-sounds
-- titulo: Lyrebird syrinx mimicry copying chainsaw and camera sounds
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lyrebird-syrinx-mimicry-copying-chainsaw-and-camera-sounds/
+### PASS anaximander-drawing-a-coastline-around-the-boundless-apeiron
+- titulo: Anaximander drawing a coastline around the boundless apeiron
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anaximander-drawing-a-coastline-around-the-boundless-apeiron/
 - erro: nenhum
 
-### PASS manatee-hindgut-fermentation-and-slow-seagrass-digestion
-- titulo: Manatee hindgut fermentation and slow seagrass digestion
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/manatee-hindgut-fermentation-and-slow-seagrass-digestion/
+### PASS augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time
+- titulo: Augustine counting psalm verses while a church bell marks passing time
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time/
 - erro: nenhum
 
-### PASS mistletoe-haustorium-tapping-host-xylem-water-columns
-- titulo: Mistletoe haustorium tapping host xylem water columns
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mistletoe-haustorium-tapping-host-xylem-water-columns/
+### PASS averroes-reconciling-star-tables-with-scripture-in-a-court-observatory
+- titulo: Averroes reconciling star tables with scripture in a court observatory
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-reconciling-star-tables-with-scripture-in-a-court-observatory/
 - erro: nenhum
 
-### PASS mola-basking-behaviour-rewarming-after-cold-deep-dives
-- titulo: Mola basking behaviour rewarming after cold deep dives
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mola-basking-behaviour-rewarming-after-cold-deep-dives/
+### PASS berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees
+- titulo: Berkeley listening for a courtyard tree that nobody currently sees
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees/
 - erro: nenhum
 
-### PASS moray-pharyngeal-jaws-protracting-to-grip-captured-prey
-- titulo: Moray pharyngeal jaws protracting to grip captured prey
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/moray-pharyngeal-jaws-protracting-to-grip-captured-prey/
+### PASS camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat
+- titulo: Camus pushing a boulder up a quarry slope under noon heat
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat/
 - erro: nenhum
 
-### PASS morpho-scale-ridges-generating-iridescent-blue-hues
-- titulo: Morpho scale ridges generating iridescent blue hues
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/morpho-scale-ridges-generating-iridescent-blue-hues/
+### PASS cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition
+- titulo: Cicero weighing duty toward a republic that rewards loud ambition
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition/
 - erro: nenhum
 
-### PASS olm-cave-salamander-starvation-endurance-and-skin-pigment-loss
-- titulo: Olm cave salamander starvation endurance and skin pigment loss
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/olm-cave-salamander-starvation-endurance-and-skin-pigment-loss/
+### PASS confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table
+- titulo: Confucius seating guests so courtesy becomes visible around a banquet table
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table/
 - erro: nenhum
 
-### PASS photinus-lantern-oxygen-gating-controlling-pulse-timing
-- titulo: Photinus lantern oxygen gating controlling pulse timing
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/photinus-lantern-oxygen-gating-controlling-pulse-timing/
+### PASS democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room
+- titulo: Democritus watching dust motes turn inside a sunlit mill room
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room/
 - erro: nenhum
 
-### PASS pika-haypile-curing-alpine-plants-for-winter-stores
-- titulo: Pika haypile curing alpine plants for winter stores
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pika-haypile-curing-alpine-plants-for-winter-stores/
+### PASS fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue
+- titulo: Fanon meeting a border guard gaze inside a crowded clinic queue
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue/
 - erro: nenhum
 
-### PASS platypus-ankle-spur-venom-delivery-during-breeding-season-contests
-- titulo: Platypus ankle spur venom delivery during breeding season contests
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/platypus-ankle-spur-venom-delivery-during-breeding-season-contests/
+### PASS gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century
+- titulo: Gadamer translating an old harbour chart for sailors from another century
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century/
 - erro: nenhum
 
-### PASS pronghorn-trachea-and-lungs-sustaining-high-speed-endurance
-- titulo: Pronghorn trachea and lungs sustaining high speed endurance
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pronghorn-trachea-and-lungs-sustaining-high-speed-endurance/
+### PASS habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room
+- titulo: Habermas hearing newspapers read aloud in a smoky London tavern room
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room/
 - erro: nenhum
 
-### PASS rattlesnake-rattle-keratin-segments-warning-approaching-large-mammals
-- titulo: Rattlesnake rattle keratin segments warning approaching large mammals
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rattlesnake-rattle-keratin-segments-warning-approaching-large-mammals/
+### PASS lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town
+- titulo: Lucretius hearing rain swerve across roof tiles above a sleeping town
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town/
 - erro: nenhum
