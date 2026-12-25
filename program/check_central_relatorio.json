@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 14:53:21 -03",
+  "gerado_em": "2026-12-25 14:55:54 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19412,
+    "catalogo_total": 19434,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19166
+    "restantes": 19164
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19166",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19164",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "slug": "erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic",
-      "title": "Erdos Heilbronn problem and restricted sumsets in modular arithmetic",
+      "slug": "serre-spectral-sequence-and-cohomology-of-path-space-constructions",
+      "title": "Serre spectral sequence and cohomology of path space constructions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/serre-spectral-sequence-and-cohomology-of-path-space-constructions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -58,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory",
-      "title": "Freudenthal suspension theorem and stable range in homotopy theory",
+      "slug": "sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics",
+      "title": "Sinai Ruelle Bowen measures and ergodic attractors in hyperbolic dynamics",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -73,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices",
-      "title": "Furstenberg Kesten theorem and top Lyapunov exponent of random matrices",
+      "slug": "smale-h-cobordism-theorem-and-high-dimensional-surgery-theory",
+      "title": "Smale h cobordism theorem and high dimensional surgery theory",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/smale-h-cobordism-theorem-and-high-dimensional-surgery-theory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -88,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves",
-      "title": "Grothendieck Riemann Roch theorem and Chern characters on coherent sheaves",
+      "slug": "szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions",
+      "title": "Szemeredi theorem and density increments on long arithmetic progressions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -103,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles",
-      "title": "Hamilton Jacobi equation and viscosity solutions on cotangent bundles",
+      "slug": "szemeredi-trotter-theorem-and-incidences-between-points-and-lines",
+      "title": "Szemeredi Trotter theorem and incidences between points and lines",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-theorem-and-incidences-between-points-and-lines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -118,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds",
-      "title": "Hirzebruch signature theorem and Pontryagin numbers on oriented manifolds",
+      "slug": "whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes",
+      "title": "Whitehead theorem and weak homotopy equivalence between CW complexes",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation",
-      "title": "KAM theorem and persistence of quasiperiodic tori under perturbation",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation/",
+      "slug": "a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour",
+      "title": "A deriva and the small boat turning slowly beyond a harbour",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products",
-      "title": "Kingman subadditive ergodic theorem and growth rates of random products",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products/",
+      "slug": "a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open",
+      "title": "A pe and the walkers crossing a market square before the stalls open",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "kunneth-theorem-and-tensor-products-in-homology-computations",
-      "title": "Kunneth theorem and tensor products in homology computations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kunneth-theorem-and-tensor-products-in-homology-computations/",
+      "slug": "abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range",
+      "title": "Abrir mao and the striker passing instead of shooting from close range",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds",
-      "title": "Lax Oleinik semigroup and weak KAM theory on compact manifolds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds/",
+      "slug": "alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper",
+      "title": "Alem de and the cook adding herbs beyond salt and pepper",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds",
-      "title": "Ledrappier Young formula and entropy dimension along unstable manifolds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds/",
+      "slug": "ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone",
+      "title": "Ao mesmo tempo and the cook stirring soup while answering a ringing telephone",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics",
-      "title": "Legendre transform and convex conjugates in Hamiltonian mechanics",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics/",
+      "slug": "ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge",
+      "title": "Ao vivo and the reporter describing rising water beside a bridge",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces",
-      "title": "Leray spectral sequence and sheaf cohomology on paracompact spaces",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces/",
+      "slug": "ate-logo-and-the-neighbours-waving-from-a-gate-after-supper",
+      "title": "Ate logo and the neighbours waving from a gate after supper",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ate-logo-and-the-neighbours-waving-from-a-gate-after-supper/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "margulis-measure-and-orbit-closures-in-homogeneous-dynamics",
-      "title": "Margulis measure and orbit closures in homogeneous dynamics",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-measure-and-orbit-closures-in-homogeneous-dynamics/",
+      "slug": "bem-cedo-and-the-baker-lighting-ovens-while-streets-remain-dark",
+      "title": "Bem cedo and the baker lighting ovens while streets remain dark",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bem-cedo-and-the-baker-lighting-ovens-while-streets-remain-dark/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology",
-      "title": "Mayer Vietoris sequence and homology of unions in algebraic topology",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology/",
+      "slug": "bem-devagar-and-the-elder-descending-wet-steps-holding-a-rail",
+      "title": "Bem devagar and the elder descending wet steps holding a rail",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bem-devagar-and-the-elder-descending-wet-steps-holding-a-rail/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "morse-lemma-and-critical-points-on-smooth-manifolds",
-      "title": "Morse lemma and critical points on smooth manifolds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/morse-lemma-and-critical-points-on-smooth-manifolds/",
+      "slug": "boa-noite-and-the-host-greeting-guests-arriving-for-supper",
+      "title": "Boa noite and the host greeting guests arriving for supper",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/boa-noite-and-the-host-greeting-guests-arriving-for-supper/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "moser-theorem-and-volume-preserving-maps-between-compact-domains",
-      "title": "Moser theorem and volume preserving maps between compact domains",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/moser-theorem-and-volume-preserving-maps-between-compact-domains/",
+      "slug": "chamar-a-atencao-and-the-red-scarf-brightening-a-grey-platform-crowd",
+      "title": "Chamar a atencao and the red scarf brightening a grey platform crowd",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/chamar-a-atencao-and-the-red-scarf-brightening-a-grey-platform-crowd/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces",
-      "title": "Mozes Shah theorem and equidistribution of expanding translates on homogeneous spaces",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces/",
+      "slug": "chegar-tarde-and-the-guest-slipping-into-a-wedding-during-vows",
+      "title": "Chegar tarde and the guest slipping into a wedding during vows",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/chegar-tarde-and-the-guest-slipping-into-a-wedding-during-vows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +313,10 @@
       "erros": []
     },
     {
-      "slug": "oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics",
-      "title": "Oseledets multiplicative ergodic theorem and Lyapunov spectra in random dynamics",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics/",
+      "slug": "com-jeito-and-the-tailor-easing-a-needle-through-thick-cloth",
+      "title": "Com jeito and the tailor easing a needle through thick cloth",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-jeito-and-the-tailor-easing-a-needle-through-thick-cloth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +328,10 @@
       "erros": []
     },
     {
-      "slug": "patterson-sullivan-measures-and-limit-sets-of-kleinian-groups",
-      "title": "Patterson Sullivan measures and limit sets of Kleinian groups",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/patterson-sullivan-measures-and-limit-sets-of-kleinian-groups/",
+      "slug": "deixar-para-depois-and-the-homeowner-watching-rain-stain-an-unpainted-wall",
+      "title": "Deixar para depois and the homeowner watching rain stain an unpainted wall",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/deixar-para-depois-and-the-homeowner-watching-rain-stain-an-unpainted-wall/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +343,10 @@
       "erros": []
     },
     {
-      "slug": "pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories",
-      "title": "Pesin theory and Lyapunov exponents along nonuniformly hyperbolic trajectories",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories/",
+      "slug": "dia-a-dia-and-the-shopkeeper-opening-shutters-through-changing-seasons",
+      "title": "Dia a dia and the shopkeeper opening shutters through changing seasons",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dia-a-dia-and-the-shopkeeper-opening-shutters-through-changing-seasons/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +358,10 @@
       "erros": []
     },
     {
-      "slug": "pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds",
-      "title": "Pontryagin Thom construction and cobordism classes of embedded manifolds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds/",
+      "slug": "em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue",
+      "title": "Em dobro and the baker selling two loaves for a festival queue",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +373,10 @@
       "erros": []
     },
     {
-      "slug": "sard-theorem-and-measure-zero-images-of-critical-values",
-      "title": "Sard theorem and measure zero images of critical values",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sard-theorem-and-measure-zero-images-of-critical-values/",
+      "slug": "em-volta-and-the-children-circling-a-storyteller-under-a-tree",
+      "title": "Em volta and the children circling a storyteller under a tree",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-volta-and-the-children-circling-a-storyteller-under-a-tree/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +388,10 @@
       "erros": []
     },
     {
-      "slug": "seiberg-witten-equations-and-monopole-invariants-on-four-manifolds",
-      "title": "Seiberg Witten equations and monopole invariants on four manifolds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seiberg-witten-equations-and-monopole-invariants-on-four-manifolds/",
+      "slug": "estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen",
+      "title": "Estar ocupado and the plumber answering calls from a soaked kitchen",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
