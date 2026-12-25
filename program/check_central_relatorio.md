@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 16:46:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 16:48:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19782
+- catalogo_total: 19783
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 16:46:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18984
+- restantes: 18961
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18984
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18961
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 16:46:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer
-- titulo: Dimethyl terephthalate ester exchange with ethylene glycol toward polyester oligomer
+### PASS zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder
+- titulo: Zinc oxide calcination of carbonate ore toward pigment grade powder
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder/
 - erro: nenhum
 
-### PASS epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor
-- titulo: Epichlorohydrin synthesis through allyl chloride hypochlorination toward epoxy precursor
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor/
+### PASS accretion-column-luminosity-oscillation-in-x-ray-pulsars
+- titulo: Accretion column luminosity oscillation in X ray pulsars
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/accretion-column-luminosity-oscillation-in-x-ray-pulsars/
 - erro: nenhum
 
-### PASS ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol
-- titulo: Ethylene oxide hydration over ion exchange resin toward monoethylene glycol
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol/
+### PASS atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes
+- titulo: Atmospheric neutrino mass ordering sensitivity in ice based telescopes
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes/
 - erro: nenhum
 
-### PASS ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer
-- titulo: Ethylene propylene rubber polymerisation over vanadium catalyst toward amorphous elastomer
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer/
+### PASS atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles
+- titulo: Atom interferometer phase sensitivity in cold rubidium ensembles
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles/
 - erro: nenhum
 
-### PASS glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup
-- titulo: Glucose reduction with hydrogen over Raney nickel toward sorbitol syrup
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup/
+### PASS bell-correlation-visibility-in-entangled-photon-pair-sources
+- titulo: Bell correlation visibility in entangled photon pair sources
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/bell-correlation-visibility-in-entangled-photon-pair-sources/
 - erro: nenhum
 
-### PASS glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate
-- titulo: Glycerol chlorination with hydrogen chloride toward dichloropropanol intermediate
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate/
+### PASS charm-meson-mixing-parameter-constraints-from-decay-time-analyses
+- titulo: Charm meson mixing parameter constraints from decay time analyses
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/charm-meson-mixing-parameter-constraints-from-decay-time-analyses/
 - erro: nenhum
 
-### PASS lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup
-- titulo: Lactose hydrolysis over beta galactosidase toward glucose galactose syrup
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup/
+### PASS coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging
+- titulo: Coherent anti Stokes Raman contrast in lipid droplet imaging
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging/
 - erro: nenhum
 
-### PASS lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions
-- titulo: Lignin depolymerisation through reductive catalysis toward phenolic oil fractions
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions/
+### PASS dark-photon-resonance-search-in-electron-positron-annihilation-scans
+- titulo: Dark photon resonance search in electron positron annihilation scans
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/
 - erro: nenhum
 
-### PASS lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder
-- titulo: Lithium carbonate precipitation from brine concentrate toward battery grade powder
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder/
+### PASS domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets
+- titulo: Domain wall creep exponent in cobalt platinum multilayer magnets
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets/
 - erro: nenhum
 
-### PASS menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol
-- titulo: Menthol synthesis through citral cyclisation toward isopulegol intermediate alcohol
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol/
+### PASS dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas
+- titulo: Dust acoustic wave dispersion in strongly coupled complex plasmas
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas/
 - erro: nenhum
 
-### PASS methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter
-- titulo: Methyl acetate carbonylation toward acetic anhydride over rhodium promoter
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter/
+### PASS heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals
+- titulo: Heavy fermion mass enhancement in ytterbium rhodium disilicide crystals
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals/
 - erro: nenhum
 
-### PASS phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid
-- titulo: Phosphoric acid concentration through evaporation toward merchant grade acid
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid/
+### PASS helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources
+- titulo: Helicon wave antenna coupling resistance in argon plasma sources
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources/
 - erro: nenhum
 
-### PASS polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt
-- titulo: Polycarbonate synthesis through diphenyl carbonate exchange toward bisphenol polymer melt
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt/
+### PASS infrared-spectral-blanketing-by-heavy-r-process-ejecta
+- titulo: Infrared spectral blanketing by heavy r process ejecta
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/infrared-spectral-blanketing-by-heavy-r-process-ejecta/
 - erro: nenhum
 
-### PASS potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals
-- titulo: Potassium chloride crystallisation from carnallite brine toward potash crystals
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals/
+### PASS interstellar-dust-extinction-curve-toward-hot-subdwarf-stars
+- titulo: Interstellar dust extinction curve toward hot subdwarf stars
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-extinction-curve-toward-hot-subdwarf-stars/
 - erro: nenhum
 
-### PASS rosin-glycerol-reaction-toward-tackifying-resin-ester-product
-- titulo: Rosin glycerol reaction toward tackifying resin ester product
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/rosin-glycerol-reaction-toward-tackifying-resin-ester-product/
+### PASS ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas
+- titulo: Ion temperature gradient turbulence saturation in stellarator plasmas
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas/
 - erro: nenhum
 
-### PASS silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds
-- titulo: Silicone rubber vulcanisation with peroxide toward heat resistant gasket compounds
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds/
+### PASS laser-induced-breakdown-threshold-in-transparent-dielectric-solids
+- titulo: Laser induced breakdown threshold in transparent dielectric solids
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/laser-induced-breakdown-threshold-in-transparent-dielectric-solids/
 - erro: nenhum
 
-### PASS sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules
-- titulo: Sodium acrylate polymerisation toward superabsorbent hydrogel granules
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules/
+### PASS near-infrared-absorption-band-shape-in-water-vapour-spectroscopy
+- titulo: Near infrared absorption band shape in water vapour spectroscopy
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/near-infrared-absorption-band-shape-in-water-vapour-spectroscopy/
 - erro: nenhum
 
-### PASS sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture
-- titulo: Sorbitol hydrogenolysis over ruthenium carbon toward propylene glycol mixture
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture/
+### PASS nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals
+- titulo: Nematic susceptibility anisotropy in barium iron arsenide pnictide crystals
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals/
 - erro: nenhum
 
-### PASS starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams
-- titulo: Starch liquefaction with alpha amylase toward maltodextrin syrup streams
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams/
+### PASS nuclear-spin-coherence-in-silicon-carbide-colour-centres
+- titulo: Nuclear spin coherence in silicon carbide colour centres
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/nuclear-spin-coherence-in-silicon-carbide-colour-centres/
 - erro: nenhum
 
-### PASS superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules
-- titulo: Superphosphate curing through acidulation of phosphate rock toward granules
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules/
+### PASS photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms
+- titulo: Photon bunching statistics in resonant emission from single trapped atoms
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms/
 - erro: nenhum
 
-### PASS titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor
-- titulo: Titanium dioxide sulphate route hydrolysis toward anatase pigment precursor
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor/
+### PASS photonic-qubit-loss-tolerance-in-measurement-based-computing
+- titulo: Photonic qubit loss tolerance in measurement based computing
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-qubit-loss-tolerance-in-measurement-based-computing/
 - erro: nenhum
 
-### PASS turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate
-- titulo: Turpentine isomerisation over acid clay toward camphene resin intermediate
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate/
+### PASS planetary-nebula-expansion-velocity-in-evolved-low-mass-stars
+- titulo: Planetary nebula expansion velocity in evolved low mass stars
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/planetary-nebula-expansion-velocity-in-evolved-low-mass-stars/
 - erro: nenhum
 
-### PASS xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment
-- titulo: Xylene isomerisation over platinum mordenite toward para xylene enrichment
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment/
+### PASS primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps
+- titulo: Primordial gravitational wave curl pattern search in polarised sky maps
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps/
 - erro: nenhum
 
-### PASS xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener
-- titulo: Xylose hydrogenation over nickel catalyst toward xylitol crystalline sweetener
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener/
+### PASS proton-decay-lifetime-search-in-water-cherenkov-detectors
+- titulo: Proton decay lifetime search in water Cherenkov detectors
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/proton-decay-lifetime-search-in-water-cherenkov-detectors/
 - erro: nenhum
