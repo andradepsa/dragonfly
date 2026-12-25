@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 15:48:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 15:54:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19595
+- catalogo_total: 19630
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 15:48:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19037
+- restantes: 19048
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19037
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19048
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 15:48:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter
-- titulo: Lamplighters beginning dusk rounds along gas lit terraces in winter
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter/
-- erro: nenhum
-
-### PASS milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work
-- titulo: Milkmen leaving bottles on doorsteps before streets wake for work
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work/
-- erro: nenhum
-
-### PASS motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows
-- titulo: Motor drivers waiting beside stage doors while actors take their bows
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows/
-- erro: nenhum
-
-### PASS pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains
-- titulo: Pawnbrokers valuing wedding rings across a counter screened by curtains
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains/
-- erro: nenhum
-
-### PASS projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls
-- titulo: Projectionists rewinding burnt reels after the last show empties stalls
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls/
-- erro: nenhum
-
-### PASS quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof
-- titulo: Quarrymen splitting slate blocks beneath a dripping rock gallery roof
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof/
-- erro: nenhum
-
-### PASS saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts
-- titulo: Saddlers stitching harness leather for brewery drays and farm carts
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts/
-- erro: nenhum
-
-### PASS scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead
-- titulo: Scout leaders teaching knots under canvas while rain drums overhead
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead/
-- erro: nenhum
-
-### PASS stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars
-- titulo: Stepfamilies negotiating holiday rotas across two households and three calendars
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars/
-- erro: nenhum
-
-### PASS telephonists-connecting-night-calls-across-a-manual-exchange-switchboard
-- titulo: Telephonists connecting night calls across a manual exchange switchboard
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/telephonists-connecting-night-calls-across-a-manual-exchange-switchboard/
-- erro: nenhum
-
-### PASS tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed
-- titulo: Tunnellers timbering a heading driven under a tidal river bed
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed/
-- erro: nenhum
-
-### PASS typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table
-- titulo: Typesetters composing metal type by hand beside a stone imposing table
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table/
-- erro: nenhum
-
-### PASS typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool
-- titulo: Typists making carbon copies inside a noisy municipal typing pool
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool/
-- erro: nenhum
-
-### PASS widowers-learning-cookery-together-around-a-community-kitchen-stove
-- titulo: Widowers learning cookery together around a community kitchen stove
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/widowers-learning-cookery-together-around-a-community-kitchen-stove/
-- erro: nenhum
-
-### PASS ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun
-- titulo: Ah Q turning a beating into a spiritual victory in a novella by Lu Xun
+### PASS fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos
+- titulo: Fabiano crossing cracked earth with his family in Barren Lives by Graciliano Ramos
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos/
 - erro: nenhum
 
-### PASS alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll
-- titulo: Alice following a waistcoated rabbit underground in a tale by Lewis Carroll
+### PASS faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe
+- titulo: Faust bargaining with Mephistopheles in a study in a drama by Johann Wolfgang von Goethe
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe/
 - erro: nenhum
 
-### PASS bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville
-- titulo: Bartleby refusing tasks behind a screen in a story by Herman Melville
+### PASS hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann
+- titulo: Hans Castorp lingering in a mountain sanatorium in The Magic Mountain by Thomas Mann
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann/
 - erro: nenhum
 
-### PASS candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire
-- titulo: Candide resolving to cultivate a garden in a tale by Voltaire
+### PASS janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston
+- titulo: Janie Crawford beneath a blossoming pear tree in a novel by Zora Neale Hurston
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston/
 - erro: nenhum
 
-### PASS colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez
-- titulo: Colonel Aureliano Buendia making little gold fishes in a novel by Gabriel Garcia Marquez
+### PASS jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin
+- titulo: Jia Baoyu carrying a magic jade at birth in Dream of the Red Chamber by Cao Xueqin
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin/
 - erro: nenhum
 
-### PASS cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo
-- titulo: Cosette carrying a heavy bucket through woods in Les Miserables by Victor Hugo
+### PASS lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare
+- titulo: Lady Macbeth rubbing imagined blood from her hands in a tragedy by William Shakespeare
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare/
 - erro: nenhum
 
-### PASS dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes
-- titulo: Dionysus rowing across a frog filled lake in The Frogs by Aristophanes
+### PASS meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus
+- titulo: Meursault facing glare on an Algerian beach in The Stranger by Albert Camus
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus/
 - erro: nenhum
 
-### PASS dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde
-- titulo: Dorian Gray hiding a changing portrait upstairs in a novel by Oscar Wilde
+### PASS paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri
+- titulo: Paolo and Francesca circling on infernal winds in the Inferno by Dante Alighieri
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri/
 - erro: nenhum
 
-### PASS edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas
-- titulo: Edmond Dantes escaping an island prison by sea in a novel by Alexandre Dumas
+### PASS riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa
+- titulo: Riobaldo recounting jagunco campaigns by a river in a novel by Joao Guimaraes Rosa
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa/
 - erro: nenhum
 
-### PASS emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert
-- titulo: Emma Bovary dancing at a country ball in a novel by Gustave Flaubert
+### PASS roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre
+- titulo: Roquentin staring at a chestnut root in Nausea by Jean Paul Sartre
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre/
+- erro: nenhum
+
+### PASS rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi
+- titulo: Rostam recognising a dying son too late in the Shahnameh by Ferdowsi
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi/
+- erro: nenhum
+
+### PASS rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi
+- titulo: Rumi hearing separation in a reed flute in the Masnavi by Jalaluddin Rumi
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi/
+- erro: nenhum
+
+### PASS sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes
+- titulo: Sancho Panza governing a supposed island in a novel by Miguel de Cervantes
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes/
+- erro: nenhum
+
+### PASS tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin
+- titulo: Tatyana Larina writing a confession by candlelight in Eugene Onegin by Alexander Pushkin
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin/
+- erro: nenhum
+
+### PASS backflushing-an-espresso-machine-group-head-weekly
+- titulo: Backflushing an espresso machine group head weekly
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/backflushing-an-espresso-machine-group-head-weekly/
+- erro: nenhum
+
+### PASS balancing-radiator-lockshield-valves-room-by-room
+- titulo: Balancing radiator lockshield valves room by room
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/balancing-radiator-lockshield-valves-room-by-room/
+- erro: nenhum
+
+### PASS carding-washed-wool-fleece-into-rolags-for-spinning
+- titulo: Carding washed wool fleece into rolags for spinning
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/carding-washed-wool-fleece-into-rolags-for-spinning/
+- erro: nenhum
+
+### PASS carving-a-linocut-block-and-printing-greeting-cards
+- titulo: Carving a linocut block and printing greeting cards
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/carving-a-linocut-block-and-printing-greeting-cards/
+- erro: nenhum
+
+### PASS changing-a-car-cabin-pollen-filter-behind-the-glovebox
+- titulo: Changing a car cabin pollen filter behind the glovebox
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-cabin-pollen-filter-behind-the-glovebox/
+- erro: nenhum
+
+### PASS cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush
+- titulo: Cleaning a blocked fridge drain hole with a pipe brush
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush/
+- erro: nenhum
+
+### PASS cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper
+- titulo: Cleaning algae from aquarium glass with a magnetic scraper
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper/
+- erro: nenhum
+
+### PASS cleaning-lint-from-tumble-dryer-condenser-fins-safely
+- titulo: Cleaning lint from tumble dryer condenser fins safely
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-lint-from-tumble-dryer-condenser-fins-safely/
+- erro: nenhum
+
+### PASS clearing-blocked-jets-in-a-dishwasher-spray-arm
+- titulo: Clearing blocked jets in a dishwasher spray arm
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/clearing-blocked-jets-in-a-dishwasher-spray-arm/
+- erro: nenhum
+
+### PASS collecting-eggs-and-candling-them-for-cracks-at-dusk
+- titulo: Collecting eggs and candling them for cracks at dusk
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-eggs-and-candling-them-for-cracks-at-dusk/
 - erro: nenhum
