@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 16:32:28 -03",
+  "gerado_em": "2026-12-25 16:36:37 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19656,
+    "catalogo_total": 19662,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18978
+    "restantes": 18960
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18978",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18960",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,250 +43,10 @@
       ]
     },
     {
-      "slug": "prerequisite-cycle-detection-for-university-timetable-validation-at-term-planning",
-      "title": "Prerequisite cycle detection for university timetable validation at term planning",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/prerequisite-cycle-detection-for-university-timetable-validation-at-term-planning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "priority-inheritance-for-infusion-pump-firmware-task-scheduling-in-intensive-care-units",
-      "title": "Priority inheritance for infusion pump firmware task scheduling in intensive care units",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/priority-inheritance-for-infusion-pump-firmware-task-scheduling-in-intensive-care-units/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts",
-      "title": "Raft snapshot transfer for lighthouse controller configuration replication along rocky coasts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows",
-      "title": "Reed Solomon erasure coding for polar station data vault replication over satellite windows",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments",
-      "title": "Reservoir sampling for river turbidity probe telemetry on upland catchments",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches",
-      "title": "Reverse compensation sequencing for interlibrary loan fulfilment across county branches",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification",
-      "title": "Secure enclave attestation for electronic ballot box controller software verification",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week",
-      "title": "Snapshot isolation checks for examination marking grade entry during results week",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics",
-      "title": "Stride prefetch detection for genomic variant browser track loading in research clinics",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons",
-      "title": "Tiered compaction scheduling for weather radar sweep archives during storm seasons",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets",
-      "title": "TinyLFU cache admission for offline map tile caches on ambulance tablets",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tls-session-ticket-rotation-for-bus-stop-display-controller-fleets",
-      "title": "TLS session ticket rotation for bus stop display controller fleets",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-ticket-rotation-for-bus-stop-display-controller-fleets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings",
-      "title": "Token bucket rate limiting for livestock auction bidding gateways on market mornings",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation",
-      "title": "Vector clock conflict resolution for offline midwife visit notes synchronisation",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters",
-      "title": "Work stealing schedulers for satellite image tile processing across ground station clusters",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions",
-      "title": "Write ahead log compaction for railway signalling event recorders at rural junctions",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry",
-      "title": "Ambrosetti Rabinowitz mountain pass theorem and saddle point geometry",
+      "slug": "dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces",
+      "title": "Dunford Pettis theorem and weak compactness criteria in Banach spaces",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds",
-      "title": "Atiyah Singer index theorem and elliptic operators on compact manifolds",
+      "slug": "ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces",
+      "title": "Ekeland variational principle and perturbed minimization in complete metric spaces",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces",
-      "title": "Bishop Phelps theorem and support points on convex sets in normed spaces",
+      "slug": "erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics",
+      "title": "Erdos Ko Rado theorem and intersecting families of subsets in combinatorics",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "borel-cantelli-lemmas-and-almost-sure-convergence-of-events",
-      "title": "Borel Cantelli lemmas and almost sure convergence of events",
+      "slug": "graphon-limits-and-homomorphism-densities-in-dense-graph-sequences",
+      "title": "Graphon limits and homomorphism densities in dense graph sequences",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/borel-cantelli-lemmas-and-almost-sure-convergence-of-events/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graphon-limits-and-homomorphism-densities-in-dense-graph-sequences/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "burkholder-davis-gundy-inequalities-and-martingale-square-functions",
-      "title": "Burkholder Davis Gundy inequalities and martingale square functions",
+      "slug": "gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds",
+      "title": "Gromov compactness theorem and convergence of metric spaces under curvature bounds",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/burkholder-davis-gundy-inequalities-and-martingale-square-functions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations",
-      "title": "Crandall Rabinowitz bifurcation theorem and simple eigenvalue crossing in nonlinear equations",
+      "slug": "hales-jewett-theorem-and-combinatorial-lines-in-alphabet-cubes",
+      "title": "Hales Jewett theorem and combinatorial lines in alphabet cubes",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hales-jewett-theorem-and-combinatorial-lines-in-alphabet-cubes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability",
-      "title": "Doob optional stopping theorem and bounded martingale sampling in probability",
+      "slug": "hartman-grobman-theorem-and-linearization-near-hyperbolic-equilibria-in-dynamics",
+      "title": "Hartman Grobman theorem and linearization near hyperbolic equilibria in dynamics",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hartman-grobman-theorem-and-linearization-near-hyperbolic-equilibria-in-dynamics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +148,250 @@
       "erros": []
     },
     {
-      "slug": "duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry",
-      "title": "Duistermaat Heckman theorem and moment map measures in symplectic geometry",
+      "slug": "hindman-theorem-and-sums-of-sequences-in-ramsey-theory-of-integers",
+      "title": "Hindman theorem and sums of sequences in Ramsey theory of integers",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hindman-theorem-and-sums-of-sequences-in-ramsey-theory-of-integers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "katona-circle-method-and-intersecting-families-on-a-cyclic-ordering",
+      "title": "Katona circle method and intersecting families on a cyclic ordering",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/katona-circle-method-and-intersecting-families-on-a-cyclic-ordering/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "klingenberg-injectivity-radius-estimates-in-riemannian-geometry-and-curvature",
+      "title": "Klingenberg injectivity radius estimates in Riemannian geometry and curvature",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/klingenberg-injectivity-radius-estimates-in-riemannian-geometry-and-curvature/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kolmogorov-zero-one-law-and-tail-events-in-probability-theory",
+      "title": "Kolmogorov zero one law and tail events in probability theory",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kolmogorov-zero-one-law-and-tail-events-in-probability-theory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "levy-continuity-theorem-and-weak-convergence-of-probability-measures",
+      "title": "Levy continuity theorem and weak convergence of probability measures",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/levy-continuity-theorem-and-weak-convergence-of-probability-measures/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lovasz-local-lemma-and-resampling-algorithms-for-rare-bad-events",
+      "title": "Lovasz local lemma and resampling algorithms for rare bad events",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-local-lemma-and-resampling-algorithms-for-rare-bad-events/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lusternik-schnirelmann-category-and-cup-length-bounds-on-manifolds",
+      "title": "Lusternik Schnirelmann category and cup length bounds on manifolds",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lusternik-schnirelmann-category-and-cup-length-bounds-on-manifolds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nehari-manifold-method-and-ground-state-solutions-of-nonlinear-equations",
+      "title": "Nehari manifold method and ground state solutions of nonlinear equations",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/nehari-manifold-method-and-ground-state-solutions-of-nonlinear-equations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "palais-smale-condition-and-compactness-loss-in-variational-problems",
+      "title": "Palais Smale condition and compactness loss in variational problems",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/palais-smale-condition-and-compactness-loss-in-variational-problems/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plunnecke-ruzsa-inequalities-and-sumset-growth-in-additive-combinatorics",
+      "title": "Plunnecke Ruzsa inequalities and sumset growth in additive combinatorics",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/plunnecke-ruzsa-inequalities-and-sumset-growth-in-additive-combinatorics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rauch-comparison-theorem-and-jacobi-variations-along-geodesics-in-geometry",
+      "title": "Rauch comparison theorem and Jacobi variations along geodesics in geometry",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rauch-comparison-theorem-and-jacobi-variations-along-geodesics-in-geometry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "skorokhod-representation-theorem-and-coupling-constructions-in-probability-theory",
+      "title": "Skorokhod representation theorem and coupling constructions in probability theory",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-representation-theorem-and-coupling-constructions-in-probability-theory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "synge-theorem-and-topology-under-positive-sectional-curvature-in-geometry",
+      "title": "Synge theorem and topology under positive sectional curvature in geometry",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/synge-theorem-and-topology-under-positive-sectional-curvature-in-geometry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vosper-theorem-and-critical-pairs-in-additive-combinatorics-over-prime-moduli",
+      "title": "Vosper theorem and critical pairs in additive combinatorics over prime moduli",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/vosper-theorem-and-critical-pairs-in-additive-combinatorics-over-prime-moduli/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "com-alegria-and-the-dancers-entering-a-square-at-harvest-time",
+      "title": "Com alegria and the dancers entering a square at harvest time",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-alegria-and-the-dancers-entering-a-square-at-harvest-time/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope",
+      "title": "Com carinho and the grandmother folding a letter into an envelope",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "com-medo-and-the-cat-hidden-under-a-bed-during-thunder",
+      "title": "Com medo and the cat hidden under a bed during thunder",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-medo-and-the-cat-hidden-under-a-bed-during-thunder/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
