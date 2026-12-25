@@ -63,8 +63,8 @@ CFG["projects"]=projects
 (R/"config.json").write_text(json.dumps(CFG,ensure_ascii=False,indent=2),encoding="utf-8")
 print(len(projects),"projects:",", ".join(p["repository"] for p in projects))
 
-# Central (separada, nao e disciplina): config central_volumes=2 gera
-# projects/dragonfly-2, =3 gera tambem dragonfly-3, e assim por diante.
+# Central (separada, nao e disciplina): config central_volumes=3 gera
+# projects/dragonfly-2 e dragonfly-3 (terceiras criadas 2026-12-25), e assim por diante.
 # A central antiga continua chamada e usada; nada e movido ou apagado.
 central_qty=int(CFG.get("central_volumes",1))
 central_volumes=["dragonfly"]+[f"dragonfly-{v}" for v in range(2,central_qty+1)]
@@ -75,6 +75,8 @@ for vol,repo in enumerate(central_volumes,1):
  (p/"config.json").write_text(json.dumps({"project":"Dragonfly central","volume":vol,"repository":repo,"central_source":"andradepsa/dragonfly"},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  (p/"volumes.json").write_text(json.dumps({"central_volumes":central_volumes,"active":repo},indent=2)+"\n",encoding="utf-8")
 CFG.setdefault("central_folder",{})["volumes"]=central_volumes
-CFG["central_folder"]["active_volume"]=central_volumes[-1]
+CFG["central_folder"].setdefault("active_volume","dragonfly")
+CFG["central_folder"].setdefault("next_volume","dragonfly-2")
+CFG["central_folder"].setdefault("after_next_volume","dragonfly-3")
 (R/"config.json").write_text(json.dumps(CFG,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("central volumes:",central_volumes)
