@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 14:49:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 14:53:21 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19394
+- catalogo_total: 19412
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 14:49:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19172
+- restantes: 19166
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19172
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19166
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 14:49:16 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS idle-incremental-games-prestige-reset-exponential-growth-waiting-design
-- titulo: Idle and incremental games: prestige resets, exponential growth and the design of waiting
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/idle-incremental-games-prestige-reset-exponential-growth-waiting-design/
-- erro: nenhum
-
-### PASS match-three-cascade-design-board-refill-special-pieces-difficulty
-- titulo: Match-three cascade design: board refill, special pieces and difficulty
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/match-three-cascade-design-board-refill-special-pieces-difficulty/
-- erro: nenhum
-
-### PASS deckbuilding-thinning-synergy-card-removal-engine-design
-- titulo: Deckbuilding and dilution: thinning, synergy and card removal as engine design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/deckbuilding-thinning-synergy-card-removal-engine-design/
-- erro: nenhum
-
-### PASS fog-of-war-hidden-information-scouting-memory-decay
-- titulo: Fog of war and hidden information: scouting, memory decay and decisions under partial visibility
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-hidden-information-scouting-memory-decay/
-- erro: nenhum
-
-### PASS new-game-plus-replay-design-carried-power-remixed-encounters
-- titulo: New Game Plus and replay design: carried power, remixed encounters and second-run mastery
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/new-game-plus-replay-design-carried-power-remixed-encounters/
-- erro: nenhum
-
-### PASS cozy-games-safety-abundance-softness-care-design
-- titulo: Cozy play as a contract of care: safety, abundance and softness
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cozy-games-safety-abundance-softness-care-design/
-- erro: nenhum
-
-### PASS photo-mode-virtual-photography-free-camera-composition-community
-- titulo: Photo mode and virtual photography: free camera, composition and community in video games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/photo-mode-virtual-photography-free-camera-composition-community/
-- erro: nenhum
-
-### PASS hitstop-freeze-frames-impact-feel-timing-readability-action-games
-- titulo: Hitstop and freeze frames: impact feel, timing and readability in action games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/hitstop-freeze-frames-impact-feel-timing-readability-action-games/
-- erro: nenhum
-
-### PASS save-scumming-save-reload-design-randomness-failure-recovery-player-agency
-- titulo: Save-scumming and save/reload design: randomness, failure recovery and player agency in video games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/save-scumming-save-reload-design-randomness-failure-recovery-player-agency/
-- erro: nenhum
-
-### PASS first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help
-- titulo: The first ten minutes: tutorial and onboarding design, context-sensitive instruction, freedom and help on demand in video games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help/
-- erro: nenhum
-
-### PASS adams-spectral-sequence-and-stable-homotopy-groups-of-spheres
-- titulo: Adams spectral sequence and stable homotopy groups of spheres
+### PASS erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic
+- titulo: Erdos Heilbronn problem and restricted sumsets in modular arithmetic
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/adams-spectral-sequence-and-stable-homotopy-groups-of-spheres/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic/
 - erro: nenhum
 
-### PASS alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics
-- titulo: Alon combinatorial Nullstellensatz and polynomial method in combinatorics
+### PASS freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory
+- titulo: Freudenthal suspension theorem and stable range in homotopy theory
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory/
 - erro: nenhum
 
-### PASS anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories
-- titulo: Anosov closing lemma and periodic orbits near recurrent trajectories
+### PASS furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices
+- titulo: Furstenberg Kesten theorem and top Lyapunov exponent of random matrices
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices/
 - erro: nenhum
 
-### PASS arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds
-- titulo: Arnold conjecture and Hamiltonian periodic orbits on symplectic manifolds
+### PASS grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves
+- titulo: Grothendieck Riemann Roch theorem and Chern characters on coherent sheaves
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves/
 - erro: nenhum
 
-### PASS aubry-mather-theory-and-minimizing-measures-on-torus-dynamics
-- titulo: Aubry Mather theory and minimizing measures on torus dynamics
+### PASS hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles
+- titulo: Hamilton Jacobi equation and viscosity solutions on cotangent bundles
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/aubry-mather-theory-and-minimizing-measures-on-torus-dynamics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles/
 - erro: nenhum
 
-### PASS balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models
-- titulo: Balog Szemeredi Gowers theorem and additive energy in graph models
+### PASS hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds
+- titulo: Hirzebruch signature theorem and Pontryagin numbers on oriented manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds/
 - erro: nenhum
 
-### PASS blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares
-- titulo: Blakers Massey theorem and connectivity of homotopy pushout squares
+### PASS kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation
+- titulo: KAM theorem and persistence of quasiperiodic tori under perturbation
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation/
 - erro: nenhum
 
-### PASS bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics
-- titulo: Bourgain Furstenberg Katz Tao sum product estimates in arithmetic combinatorics
+### PASS kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products
+- titulo: Kingman subadditive ergodic theorem and growth rates of random products
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products/
 - erro: nenhum
 
-### PASS bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems
-- titulo: Bowen pressure and dimension theory in conformal dynamical systems
+### PASS kunneth-theorem-and-tensor-products-in-homology-computations
+- titulo: Kunneth theorem and tensor products in homology computations
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kunneth-theorem-and-tensor-products-in-homology-computations/
 - erro: nenhum
 
-### PASS cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups
-- titulo: Cauchy Davenport theorem and sumset lower bounds in cyclic groups
+### PASS lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds
+- titulo: Lax Oleinik semigroup and weak KAM theory on compact manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds/
 - erro: nenhum
 
-### PASS chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems
-- titulo: Chevalley Warning theorem and zeros of polynomials over prime residue systems
+### PASS ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds
+- titulo: Ledrappier Young formula and entropy dimension along unstable manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds/
 - erro: nenhum
 
-### PASS dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions
-- titulo: Dani Margulis linearization and recurrence estimates near cusp excursions
+### PASS legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics
+- titulo: Legendre transform and convex conjugates in Hamiltonian mechanics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics/
 - erro: nenhum
 
-### PASS donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections
-- titulo: Donaldson polynomial invariants and moduli spaces of anti self dual connections
+### PASS leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces
+- titulo: Leray spectral sequence and sheaf cohomology on paracompact spaces
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces/
 - erro: nenhum
 
-### PASS eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras
-- titulo: Eilenberg Moore spectral sequence and Tor terms over graded algebras
+### PASS margulis-measure-and-orbit-closures-in-homogeneous-dynamics
+- titulo: Margulis measure and orbit closures in homogeneous dynamics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-measure-and-orbit-closures-in-homogeneous-dynamics/
+- erro: nenhum
+
+### PASS mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology
+- titulo: Mayer Vietoris sequence and homology of unions in algebraic topology
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology/
+- erro: nenhum
+
+### PASS morse-lemma-and-critical-points-on-smooth-manifolds
+- titulo: Morse lemma and critical points on smooth manifolds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/morse-lemma-and-critical-points-on-smooth-manifolds/
+- erro: nenhum
+
+### PASS moser-theorem-and-volume-preserving-maps-between-compact-domains
+- titulo: Moser theorem and volume preserving maps between compact domains
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/moser-theorem-and-volume-preserving-maps-between-compact-domains/
+- erro: nenhum
+
+### PASS mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces
+- titulo: Mozes Shah theorem and equidistribution of expanding translates on homogeneous spaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces/
+- erro: nenhum
+
+### PASS oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics
+- titulo: Oseledets multiplicative ergodic theorem and Lyapunov spectra in random dynamics
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics/
+- erro: nenhum
+
+### PASS patterson-sullivan-measures-and-limit-sets-of-kleinian-groups
+- titulo: Patterson Sullivan measures and limit sets of Kleinian groups
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/patterson-sullivan-measures-and-limit-sets-of-kleinian-groups/
+- erro: nenhum
+
+### PASS pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories
+- titulo: Pesin theory and Lyapunov exponents along nonuniformly hyperbolic trajectories
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories/
+- erro: nenhum
+
+### PASS pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds
+- titulo: Pontryagin Thom construction and cobordism classes of embedded manifolds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds/
+- erro: nenhum
+
+### PASS sard-theorem-and-measure-zero-images-of-critical-values
+- titulo: Sard theorem and measure zero images of critical values
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sard-theorem-and-measure-zero-images-of-critical-values/
+- erro: nenhum
+
+### PASS seiberg-witten-equations-and-monopole-invariants-on-four-manifolds
+- titulo: Seiberg Witten equations and monopole invariants on four manifolds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/seiberg-witten-equations-and-monopole-invariants-on-four-manifolds/
 - erro: nenhum
