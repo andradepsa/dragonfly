@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 17:15:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 17:17:49 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19841
+- catalogo_total: 19882
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 17:15:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18899
+- restantes: 18916
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18899
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18916
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 17:15:33 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly
-- titulo: Squid chromatophore radial muscles expanding pigment sacs rapidly
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly/
-- erro: nenhum
-
-### PASS synanceia-venom-spines-injecting-toxins-through-dorsal-grooves
-- titulo: Synanceia venom spines injecting toxins through dorsal grooves
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/synanceia-venom-spines-injecting-toxins-through-dorsal-grooves/
-- erro: nenhum
-
-### PASS syngnathus-male-brood-pouch-nutrient-transfer-to-embryos
-- titulo: Syngnathus male brood pouch nutrient transfer to embryos
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/syngnathus-male-brood-pouch-nutrient-transfer-to-embryos/
-- erro: nenhum
-
-### PASS tunicate-siphon-currents-and-cellulose-tunic-construction
-- titulo: Tunicate siphon currents and cellulose tunic construction
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tunicate-siphon-currents-and-cellulose-tunic-construction/
-- erro: nenhum
-
-### PASS wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport
-- titulo: Wolf spider maternal egg sac carrying and spiderling transport
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport/
-- erro: nenhum
-
-### PASS wollemi-pine-coppice-shoots-resprouting-after-blaze-damage
-- titulo: Wollemi pine coppice shoots resprouting after blaze damage
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-coppice-shoots-resprouting-after-blaze-damage/
-- erro: nenhum
-
-### PASS yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress
-- titulo: Yeast cell aggregation settling protecting cells from ethanol stress
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress/
-- erro: nenhum
-
-### PASS anselm-argues-being-beside-a-painter-sketching-an-unseen-tower
-- titulo: Anselm argues being beside a painter sketching an unseen tower
+### PASS mill-and-liberty-beside-a-bookseller-shelving-banned-pamphlets
+- titulo: Mill and liberty beside a bookseller shelving banned pamphlets
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-argues-being-beside-a-painter-sketching-an-unseen-tower/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mill-and-liberty-beside-a-bookseller-shelving-banned-pamphlets/
 - erro: nenhum
 
-### PASS aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam
-- titulo: Aquinas and natural law beside a miller judging a broken dam
+### PASS nozick-and-entitlement-beside-a-beachcomber-gathering-shells-at-low-tide
+- titulo: Nozick and entitlement beside a beachcomber gathering shells at low tide
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nozick-and-entitlement-beside-a-beachcomber-gathering-shells-at-low-tide/
 - erro: nenhum
 
-### PASS arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square
-- titulo: Arendt and action beside neighbours debating a new well in a town square
+### PASS parmenides-and-being-beside-a-mason-squaring-a-granite-block
+- titulo: Parmenides and being beside a mason squaring a granite block
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/parmenides-and-being-beside-a-mason-squaring-a-granite-block/
 - erro: nenhum
 
-### PASS beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road
-- titulo: Beauvoir and freedom beside a cyclist repairing a puncture on a country road
+### PASS peirce-and-inquiry-beside-a-telegraph-operator-decoding-a-garbled-message
+- titulo: Peirce and inquiry beside a telegraph operator decoding a garbled message
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/peirce-and-inquiry-beside-a-telegraph-operator-decoding-a-garbled-message/
 - erro: nenhum
 
-### PASS dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream
-- titulo: Dewey and experience beside children building a dam in a schoolyard stream
+### PASS seneca-and-anger-beside-a-scribe-copying-decrees-before-dusk
+- titulo: Seneca and anger beside a scribe copying decrees before dusk
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/seneca-and-anger-beside-a-scribe-copying-decrees-before-dusk/
 - erro: nenhum
 
-### PASS epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden
-- titulo: Epicurus sharing bread and olives with neighbours in a walled garden
+### PASS spinoza-and-substance-beside-a-lens-grinder-polishing-glass-discs
+- titulo: Spinoza and substance beside a lens grinder polishing glass discs
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/spinoza-and-substance-beside-a-lens-grinder-polishing-glass-discs/
 - erro: nenhum
 
-### PASS foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons
-- titulo: Foucault and discipline beside a school porter ringing bells between lessons
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons/
+### PASS allotment-gardeners-sharing-a-water-butt-during-a-dry-july
+- titulo: Allotment gardeners sharing a water butt during a dry July
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/allotment-gardeners-sharing-a-water-butt-during-a-dry-july/
 - erro: nenhum
 
-### PASS heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks
-- titulo: Heidegger and care beside a signalman watching fog cover the tracks
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks/
+### PASS beekeepers-inspecting-hives-in-an-orchard-in-late-summer
+- titulo: Beekeepers inspecting hives in an orchard in late summer
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/beekeepers-inspecting-hives-in-an-orchard-in-late-summer/
 - erro: nenhum
 
-### PASS heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river
-- titulo: Heraclitus and becoming beside a ferryman poling across a brown river
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river/
+### PASS caravan-dwellers-gathering-around-a-communal-tap-in-summer
+- titulo: Caravan dwellers gathering around a communal tap in summer
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/caravan-dwellers-gathering-around-a-communal-tap-in-summer/
 - erro: nenhum
 
-### PASS husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them
-- titulo: Husserl and bracketing beside a botanist sketching leaves without naming them
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them/
+### PASS choir-members-learning-harmonies-in-a-school-hall-on-thursdays
+- titulo: Choir members learning harmonies in a school hall on Thursdays
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/choir-members-learning-harmonies-in-a-school-hall-on-thursdays/
 - erro: nenhum
 
-### PASS james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse
-- titulo: James and the will to believe beside a mountaineer crossing a crevasse
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse/
+### PASS cleaners-mopping-hospital-corridors-between-visiting-hours
+- titulo: Cleaners mopping hospital corridors between visiting hours
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cleaners-mopping-hospital-corridors-between-visiting-hours/
 - erro: nenhum
 
-### PASS kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock
-- titulo: Kant and autonomy beside a clockmaker regulating a tower clock
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock/
+### PASS ferry-crews-tying-ropes-during-a-harbour-gale
+- titulo: Ferry crews tying ropes during a harbour gale
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/ferry-crews-tying-ropes-during-a-harbour-gale/
 - erro: nenhum
 
-### PASS kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours
-- titulo: Kierkegaard and despair beside a clerk copying ledgers after hours
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours/
+### PASS funeral-directors-arranging-chairs-before-a-service-begins
+- titulo: Funeral directors arranging chairs before a service begins
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/funeral-directors-arranging-chairs-before-a-service-begins/
 - erro: nenhum
 
-### PASS levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak
-- titulo: Levinas and the face beside a nurse washing a patient who cannot speak
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak/
+### PASS librarians-shelving-returns-in-a-branch-library-after-school
+- titulo: Librarians shelving returns in a branch library after school
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/librarians-shelving-returns-in-a-branch-library-after-school/
 - erro: nenhum
 
-### PASS locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges
-- titulo: Locke and property beside a gardener enclosing a common plot with hedges
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges/
+### PASS lighthouse-keepers-trimming-lamps-above-a-rocky-shore
+- titulo: Lighthouse keepers trimming lamps above a rocky shore
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lighthouse-keepers-trimming-lamps-above-a-rocky-shore/
 - erro: nenhum
 
-### PASS marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds
-- titulo: Marcus Aurelius and mortality beside a camp surgeon dressing wounds
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds/
+### PASS lock-keepers-opening-gates-for-narrowboats-on-a-canal-at-dawn
+- titulo: Lock keepers opening gates for narrowboats on a canal at dawn
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lock-keepers-opening-gates-for-narrowboats-on-a-canal-at-dawn/
 - erro: nenhum
 
-### PASS marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy
-- titulo: Marx and alienation beside a seamstress sewing coats she cannot buy
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy/
+### PASS narrowboat-residents-gathering-for-a-towpath-barbecue-in-june
+- titulo: Narrowboat residents gathering for a towpath barbecue in June
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/narrowboat-residents-gathering-for-a-towpath-barbecue-in-june/
+- erro: nenhum
+
+### PASS net-menders-repairing-trawler-nets-on-a-quayside
+- titulo: Net menders repairing trawler nets on a quayside
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/net-menders-repairing-trawler-nets-on-a-quayside/
+- erro: nenhum
+
+### PASS night-bakers-loading-ovens-while-a-town-sleeps
+- titulo: Night bakers loading ovens while a town sleeps
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/night-bakers-loading-ovens-while-a-town-sleeps/
+- erro: nenhum
+
+### PASS porters-wheeling-barrows-through-a-wholesale-market-before-sunrise
+- titulo: Porters wheeling barrows through a wholesale market before sunrise
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/porters-wheeling-barrows-through-a-wholesale-market-before-sunrise/
+- erro: nenhum
+
+### PASS post-carriers-sorting-letters-in-a-depot-before-sunrise
+- titulo: Post carriers sorting letters in a depot before sunrise
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/post-carriers-sorting-letters-in-a-depot-before-sunrise/
+- erro: nenhum
+
+### PASS potters-wedging-clay-in-a-shared-studio-on-a-rainy-evening
+- titulo: Potters wedging clay in a shared studio on a rainy evening
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/potters-wedging-clay-in-a-shared-studio-on-a-rainy-evening/
+- erro: nenhum
+
+### PASS railway-shunters-coupling-wagons-in-a-marshalling-yard-at-night
+- titulo: Railway shunters coupling wagons in a marshalling yard at night
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/railway-shunters-coupling-wagons-in-a-marshalling-yard-at-night/
+- erro: nenhum
+
+### PASS reed-cutters-bundling-stems-on-a-marsh-in-january
+- titulo: Reed cutters bundling stems on a marsh in January
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/reed-cutters-bundling-stems-on-a-marsh-in-january/
 - erro: nenhum
