@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 19:13:42 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 19:20:09 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20161
+- catalogo_total: 20184
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 19:13:42 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18619
+- restantes: 18618
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18619
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18618
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 19:13:42 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS harry-haller-entering-a-magic-theatre-of-many-selves
-- titulo: Harry Haller entering a magic theatre of many selves
+### PASS gogol-refusing-the-name-his-parents-carried-from-calcutta
+- titulo: Gogol refusing the name his parents carried from Calcutta
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/harry-haller-entering-a-magic-theatre-of-many-selves/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/gogol-refusing-the-name-his-parents-carried-from-calcutta/
 - erro: nenhum
 
-### PASS elesin-dancing-toward-death-while-a-colonial-ruler-intervenes
-- titulo: Elesin dancing toward death while a colonial ruler intervenes
+### PASS abel-returning-mute-to-a-pueblo-after-war-and-prison
+- titulo: Abel returning mute to a pueblo after war and prison
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/elesin-dancing-toward-death-while-a-colonial-ruler-intervenes/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/abel-returning-mute-to-a-pueblo-after-war-and-prison/
 - erro: nenhum
 
-### PASS carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation
-- titulo: Carotenoid degradation during tomato paste concentration under vacuum evaporation
+### PASS mizoguchi-circling-a-golden-pavilion-he-cannot-possess
+- titulo: Mizoguchi circling a golden pavilion he cannot possess
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/mizoguchi-circling-a-golden-pavilion-he-cannot-possess/
+- erro: nenhum
+
+### PASS magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia
+- titulo: Magnesium hydroxide precipitation from seawater bitterns toward refractory magnesia
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia/
 - erro: nenhum
 
-### PASS elena-and-lila-trading-brilliance-across-a-naples-courtyard
-- titulo: Elena and Lila trading brilliance across a Naples courtyard
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/elena-and-lila-trading-brilliance-across-a-naples-courtyard/
-- erro: nenhum
-
-### PASS urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing
-- titulo: Urea granulation in rotating drums with formaldehyde based conditioner dosing
+### PASS lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality
+- titulo: Lime calcination in rotary kilns toward reactive quicklime quality
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality/
 - erro: nenhum
 
-### PASS askar-mapping-a-childhood-between-somalia-and-ethiopia
-- titulo: Askar mapping a childhood between Somalia and Ethiopia
+### PASS tereza-arriving-with-a-suitcase-at-the-door-of-tomas
+- titulo: Tereza arriving with a suitcase at the door of Tomas
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/askar-mapping-a-childhood-between-somalia-and-ethiopia/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/tereza-arriving-with-a-suitcase-at-the-door-of-tomas/
 - erro: nenhum
 
-### PASS callie-narrating-a-body-that-changes-the-family-story
-- titulo: Callie narrating a body that changes the family story
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/callie-narrating-a-body-that-changes-the-family-story/
-- erro: nenhum
-
-### PASS evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines
-- titulo: Evaporative crystallisation of sodium chloride from solar saltworks brines
+### PASS borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces
+- titulo: Borosilicate glass melting and boron volatilisation in oxy fuel furnaces
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces/
 - erro: nenhum
 
-### PASS june-kashpaw-walking-into-snow-on-the-way-home
-- titulo: June Kashpaw walking into snow on the way home
+### PASS hans-castorp-staying-seven-years-above-a-sanatorium-valley
+- titulo: Hans Castorp staying seven years above a sanatorium valley
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/june-kashpaw-walking-into-snow-on-the-way-home/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-staying-seven-years-above-a-sanatorium-valley/
 - erro: nenhum
 
-### PASS absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers
-- titulo: Absorption of sulfur dioxide into limestone slurry in wet scrubber towers
+### PASS graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes
+- titulo: Graphene oxide reduction with ascorbic acid toward conductive ink pastes
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes/
 - erro: nenhum
 
-### PASS nnu-ego-counting-children-against-hunger-in-colonial-lagos
-- titulo: Nnu Ego counting children against hunger in colonial Lagos
+### PASS maya-memorizing-poems-behind-the-counter-in-stamps
+- titulo: Maya memorizing poems behind the counter in Stamps
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/nnu-ego-counting-children-against-hunger-in-colonial-lagos/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/maya-memorizing-poems-behind-the-counter-in-stamps/
 - erro: nenhum
 
-### PASS crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors
-- titulo: Crystallisation of ammonium sulfate from caprolactam plant mother liquors
+### PASS perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks
+- titulo: Perovskite solar absorber crystallisation from lead iodide precursor inks
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks/
 - erro: nenhum
 
-### PASS tayo-gathering-stories-to-heal-a-drought-stricken-land
-- titulo: Tayo gathering stories to heal a drought stricken land
+### PASS esperanza-counting-windows-she-will-one-day-own-on-mango-street
+- titulo: Esperanza counting windows she will one day own on Mango Street
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/tayo-gathering-stories-to-heal-a-drought-stricken-land/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/esperanza-counting-windows-she-will-one-day-own-on-mango-street/
 - erro: nenhum
 
-### PASS cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles
-- titulo: Cocoa butter polymorphic crystal transitions during chocolate tempering cycles
+### PASS sol-gel-silica-coating-transparency-on-solar-cover-glass-panes
+- titulo: Sol gel silica coating transparency on solar cover glass panes
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-coating-transparency-on-solar-cover-glass-panes/
 - erro: nenhum
 
-### PASS a-blind-man-guiding-a-hand-across-a-cathedral-drawing
-- titulo: A blind man guiding a hand across a cathedral drawing
+### PASS a-city-going-blind-ward-by-ward-behind-quarantine-walls
+- titulo: A city going blind ward by ward behind quarantine walls
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-blind-man-guiding-a-hand-across-a-cathedral-drawing/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-city-going-blind-ward-by-ward-behind-quarantine-walls/
 - erro: nenhum
 
-### PASS pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid
-- titulo: Pectin extraction from citrus peel with hot dilute nitric acid
+### PASS whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk
+- titulo: Whether or if after ask in reported questions at a border interview desk
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk/
+- erro: nenhum
+
+### PASS hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules
+- titulo: Hydrothermal synthesis of hydroxyapatite powder toward bone graft granules
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules/
 - erro: nenhum
 
-### PASS thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk
-- titulo: Thomas Cromwell counting wool and souls at a counting house desk
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk/
+### PASS what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers
+- titulo: What I need is a quieter room in pseudo clefts from tenants seeking transfers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers/
 - erro: nenhum
 
-### PASS sarah-staring-out-to-sea-from-the-cobb-at-lyme
-- titulo: Sarah staring out to sea from the Cobb at Lyme
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sarah-staring-out-to-sea-from-the-cobb-at-lyme/
-- erro: nenhum
-
-### PASS biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds
-- titulo: Biogas desulfurisation over iron oxide coated woodchip media beds
+### PASS melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles
+- titulo: Melamine resin tableware moulding compound cure under heated press cycles
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles/
 - erro: nenhum
 
-### PASS two-scholars-chasing-letters-between-victorian-poets
-- titulo: Two scholars chasing letters between Victorian poets
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/two-scholars-chasing-letters-between-victorian-poets/
+### PASS provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements
+- titulo: Provided that the hall stays dry in conditions written into rental agreements
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements/
 - erro: nenhum
 
-### PASS perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing
-- titulo: Perchlorate bioreduction in packed bed reactors with acetate donor dosing
+### PASS cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets
+- titulo: Cellulose nanocrystal reinforcement inside polylactic acid composite sheets
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets/
 - erro: nenhum
 
-### PASS july-carrying-keys-to-rooms-that-were-never-his
-- titulo: July carrying keys to rooms that were never his
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/july-carrying-keys-to-rooms-that-were-never-his/
+### PASS as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters
+- titulo: As if the sea were glass in similes used by harbour weather presenters
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters/
 - erro: nenhum
 
-### PASS connell-and-marianne-misreading-each-other-between-sligo-and-dublin
-- titulo: Connell and Marianne misreading each other between Sligo and Dublin
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/connell-and-marianne-misreading-each-other-between-sligo-and-dublin/
-- erro: nenhum
-
-### PASS photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries
-- titulo: Photocatalytic degradation of carbamazepine residues on titanium dioxide slurries
+### PASS acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers
+- titulo: Acrylic pressure sensitive adhesive tack from butyl acrylate copolymers
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers/
+- erro: nenhum
+
+### PASS in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist
+- titulo: In case the river rises in precaution clauses on a camping checklist
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist/
+- erro: nenhum
+
+### PASS polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages
+- titulo: Polyvinyl chloride heat stabilisation with calcium zinc stearate packages
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages/
 - erro: nenhum
