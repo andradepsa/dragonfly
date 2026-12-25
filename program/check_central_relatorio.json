@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 19:05:05 -03",
+  "gerado_em": "2026-12-25 19:13:42 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20152,
+    "catalogo_total": 20161,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18634
+    "restantes": 18619
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18634",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18619",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,280 +43,10 @@
       ]
     },
     {
-      "slug": "lsm-compaction-debt-alarms-in-air-quality-sensor-historians",
-      "title": "LSM compaction debt alarms in air quality sensor historians",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-compaction-debt-alarms-in-air-quality-sensor-historians/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "materialised-view-refresh-windows-for-school-transport-route-dashboards",
-      "title": "Materialised view refresh windows for school transport route dashboards",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/materialised-view-refresh-windows-for-school-transport-route-dashboards/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "minimum-cut-partitioning-for-electricity-feeder-islanding-studies",
-      "title": "Minimum cut partitioning for electricity feeder islanding studies",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cut-partitioning-for-electricity-feeder-islanding-studies/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mpls-label-stack-depth-in-regional-rail-signalling-networks",
-      "title": "MPLS label stack depth in regional rail signalling networks",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mpls-label-stack-depth-in-regional-rail-signalling-networks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation",
-      "title": "NAT rebinding timers for home energy gateways behind carrier translation",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "outbox-relay-polling-intervals-for-municipal-permit-payment-systems",
-      "title": "Outbox relay polling intervals for municipal permit payment systems",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/outbox-relay-polling-intervals-for-municipal-permit-payment-systems/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "page-replacement-working-set-sampling-in-digital-signage-players",
-      "title": "Page replacement working set sampling in digital signage players",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/page-replacement-working-set-sampling-in-digital-signage-players/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "privacy-budget-accounting-for-cycling-count-releases-by-city-districts",
-      "title": "Privacy budget accounting for cycling count releases by city districts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budget-accounting-for-cycling-count-releases-by-city-districts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras",
-      "title": "Quantisation aware training for orchard pest detection on edge cameras",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raft-snapshot-compaction-in-veterinary-practice-record-clusters",
-      "title": "Raft snapshot compaction in veterinary practice record clusters",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-compaction-in-veterinary-practice-record-clusters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reservoir-sampling-quotas-for-citizen-science-bird-observation-streams",
-      "title": "Reservoir sampling quotas for citizen science bird observation streams",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-quotas-for-citizen-science-bird-observation-streams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "segment-tree-lazy-propagation-in-irrigation-canal-gate-control",
-      "title": "Segment tree lazy propagation in irrigation canal gate control",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/segment-tree-lazy-propagation-in-irrigation-canal-gate-control/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spanning-tree-root-guard-placement-in-hospital-ward-access-switches",
-      "title": "Spanning tree root guard placement in hospital ward access switches",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/spanning-tree-root-guard-placement-in-hospital-ward-access-switches/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "state-machine-phrase-matching-over-community-interview-transcripts",
-      "title": "State machine phrase matching over community interview transcripts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/state-machine-phrase-matching-over-community-interview-transcripts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tail-drop-thresholds-for-warehouse-voice-picking-headsets",
-      "title": "Tail drop thresholds for warehouse voice picking headsets",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tail-drop-thresholds-for-warehouse-voice-picking-headsets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "topological-sort-cycle-reports-for-university-module-prerequisite-planners",
-      "title": "Topological sort cycle reports for university module prerequisite planners",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/topological-sort-cycle-reports-for-university-module-prerequisite-planners/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "transparency-log-gossip-among-regional-university-mail-gateways",
-      "title": "Transparency log gossip among regional university mail gateways",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-gossip-among-regional-university-mail-gateways/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "webauthn-attestation-checks-for-notary-document-signing-kiosks",
-      "title": "WebAuthn attestation checks for notary document signing kiosks",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-attestation-checks-for-notary-document-signing-kiosks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cora-riding-a-literal-railroad-beneath-slaveholding-states",
-      "title": "Cora riding a literal railroad beneath slaveholding states",
+      "slug": "harry-haller-entering-a-magic-theatre-of-many-selves",
+      "title": "Harry Haller entering a magic theatre of many selves",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/harry-haller-entering-a-magic-theatre-of-many-selves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,25 +58,10 @@
       "erros": []
     },
     {
-      "slug": "activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers",
-      "title": "Activated persulfate oxidation of trichloroethylene plumes in sandy aquifers",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nakata-talking-to-cats-while-kafka-runs-from-home",
-      "title": "Nakata talking to cats while Kafka runs from home",
+      "slug": "elesin-dancing-toward-death-while-a-colonial-ruler-intervenes",
+      "title": "Elesin dancing toward death while a colonial ruler intervenes",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/nakata-talking-to-cats-while-kafka-runs-from-home/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/elesin-dancing-toward-death-while-a-colonial-ruler-intervenes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells",
-      "title": "Lead dioxide anode oxidation of phenol residues in industrial wastewater cells",
+      "slug": "carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation",
+      "title": "Carotenoid degradation during tomato paste concentration under vacuum evaporation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "shimamura-watching-snow-country-through-a-train-window",
-      "title": "Shimamura watching snow country through a train window",
+      "slug": "elena-and-lila-trading-brilliance-across-a-naples-courtyard",
+      "title": "Elena and Lila trading brilliance across a Naples courtyard",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/shimamura-watching-snow-country-through-a-train-window/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/elena-and-lila-trading-brilliance-across-a-naples-courtyard/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +103,295 @@
       "erros": []
     },
     {
-      "slug": "polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability",
-      "title": "Polybutylene terephthalate crystallisation in injection moulds and dimensional stability",
+      "slug": "urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing",
+      "title": "Urea granulation in rotating drums with formaldehyde based conditioner dosing",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "askar-mapping-a-childhood-between-somalia-and-ethiopia",
+      "title": "Askar mapping a childhood between Somalia and Ethiopia",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/askar-mapping-a-childhood-between-somalia-and-ethiopia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "callie-narrating-a-body-that-changes-the-family-story",
+      "title": "Callie narrating a body that changes the family story",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/callie-narrating-a-body-that-changes-the-family-story/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines",
+      "title": "Evaporative crystallisation of sodium chloride from solar saltworks brines",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "june-kashpaw-walking-into-snow-on-the-way-home",
+      "title": "June Kashpaw walking into snow on the way home",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/june-kashpaw-walking-into-snow-on-the-way-home/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers",
+      "title": "Absorption of sulfur dioxide into limestone slurry in wet scrubber towers",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nnu-ego-counting-children-against-hunger-in-colonial-lagos",
+      "title": "Nnu Ego counting children against hunger in colonial Lagos",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/nnu-ego-counting-children-against-hunger-in-colonial-lagos/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors",
+      "title": "Crystallisation of ammonium sulfate from caprolactam plant mother liquors",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tayo-gathering-stories-to-heal-a-drought-stricken-land",
+      "title": "Tayo gathering stories to heal a drought stricken land",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/tayo-gathering-stories-to-heal-a-drought-stricken-land/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles",
+      "title": "Cocoa butter polymorphic crystal transitions during chocolate tempering cycles",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-blind-man-guiding-a-hand-across-a-cathedral-drawing",
+      "title": "A blind man guiding a hand across a cathedral drawing",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-blind-man-guiding-a-hand-across-a-cathedral-drawing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid",
+      "title": "Pectin extraction from citrus peel with hot dilute nitric acid",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk",
+      "title": "Thomas Cromwell counting wool and souls at a counting house desk",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sarah-staring-out-to-sea-from-the-cobb-at-lyme",
+      "title": "Sarah staring out to sea from the Cobb at Lyme",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sarah-staring-out-to-sea-from-the-cobb-at-lyme/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds",
+      "title": "Biogas desulfurisation over iron oxide coated woodchip media beds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "two-scholars-chasing-letters-between-victorian-poets",
+      "title": "Two scholars chasing letters between Victorian poets",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/two-scholars-chasing-letters-between-victorian-poets/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing",
+      "title": "Perchlorate bioreduction in packed bed reactors with acetate donor dosing",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "july-carrying-keys-to-rooms-that-were-never-his",
+      "title": "July carrying keys to rooms that were never his",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/july-carrying-keys-to-rooms-that-were-never-his/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "connell-and-marianne-misreading-each-other-between-sligo-and-dublin",
+      "title": "Connell and Marianne misreading each other between Sligo and Dublin",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/connell-and-marianne-misreading-each-other-between-sligo-and-dublin/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries",
+      "title": "Photocatalytic degradation of carbamazepine residues on titanium dioxide slurries",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
