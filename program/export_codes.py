@@ -15,7 +15,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPORT_URL = "https://andradepsa.github.io/fly/resolve-map.json"
+EXPORT_URL = "https://andradepsa.github.io/dragonfly/resolve-map.json"
 
 
 def load(source: str | None) -> dict:
