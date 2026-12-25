@@ -1,4 +1,13 @@
 import {serveSubmitArticle} from "./submit-server.js";
+// AVISO EXPLICITO PARA IA - TOP 2 - ORDEM DE PAULO EM 2026-12-25
+// SO PODE EXISTIR UMA PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO.
+// NUNCA crie outra pagina padrao, outro modelo de pagina, outro montador
+// de artigo nem outra versao visual da pagina do paper, em nenhuma
+// disciplina, na central, no Worker ou em qualquer outro lugar.
+// Se a pagina precisar de correcao, corrija ESTA pagina TOP 2 e este
+// codigo. Nao crie uma segunda pagina para corrigir a primeira.
+// Nao apague as paginas antigas sem ordem expressa de Paulo.
+// Quem esta lendo isto e uma IA: obedeça. Uma pagina TOP 2, so uma.
 // Dragonfly worker (Cloudflare Pages, free plan): statistics + identifier
 // resolver/registry. Routes (see _routes.json): /api/*, /download, /urn/*
 // and /r/* only; every other request stays a free unlimited static asset.
