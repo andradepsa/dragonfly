@@ -668,3 +668,7 @@ Quem fez: andradepsageral2@gmail.com, ordem de Paulo. Pagina https://andradepsa.
 
 
 TOP 3 corrigido 2026-12-25 14:06 America/Sao_Paulo, andradepsageral2@gmail.com: Paulo mandou corrigir so o endereco. program/check_central.py sem d-fly.pages.dev, paper conferido na pagina da disciplina no GitHub (articles/<slug>/ e article.json), commit 2851e658eaf42b291366141fadbb6b5849e981b4 em andradepsa/dragonfly. Teste local paper real olympiodorus PASS 1/1. Rodada TOP 3 novamente: workflow check-central run 51819823572 verde, 25/25 passaram, 0 falharam (antes 0/25). Producao nao prejudicada, so endereco do verificador.
+
+## Correcao TOPs 2026-12-25 16:36 America/Sao_Paulo
+
+Patch da 10matematico10@gmail.com aplicado, testado e subido por andradepsageral2@gmail.com com confirmacao de Paulo. Commit andradepsa/dragonfly `804bad7224968bbd89cf424ad70943f3a1722f3d`, 15 arquivos: fonte geradora trocada de `d-fly.pages.dev` para `https://andradepsa.github.io/fly`, DOI limpo no gerador, workflow de backup de codigos TOP8. Teste: apply limpo, py_compile, JSON valido, DOI inteiro. Correcao TOP8 `347357eb0f1b8e100eb181937672bd782a0d42a5`: mapa publicado em `https://andradepsa.github.io/dragonfly/resolve-map.json` 200, nao em /fly 404. Fly TOP7 commit `4f8901e` pela 10matematico10. Verificado 200: fly, stats com Latest 10, fila, diagnostico, resolver, submit. Pendente: TOP1/11 loop de endereco do servidor a cada cerca de 15 segundos, TOP7 fila/diagnostico ainda com dados velhos, TOP15 All articles velho, regenerar paginas antigas com DOI cortado.
