@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 15:44:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 15:48:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19589
+- catalogo_total: 19595
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 15:44:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19055
+- restantes: 19037
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19055
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19037
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 15:44:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity
-- titulo: Maimonides erasing epithets from a scroll to guard divine unity
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity/
-- erro: nenhum
-
-### PASS nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl
-- titulo: Nagarjuna questioning a monk who clings to a begging bowl
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl/
-- erro: nenhum
-
-### PASS ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities
-- titulo: Ockham trimming glosses from a manuscript crowded with needless entities
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities/
-- erro: nenhum
-
-### PASS pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn
-- titulo: Pascal weighing a wager across a dice table in a roadside inn
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn/
-- erro: nenhum
-
-### PASS rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision
-- titulo: Rousseau hearing a village vote turn private hunger toward common provision
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision/
-- erro: nenhum
-
-### PASS russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere
-- titulo: Russell searching a catalogue for a king who never reigned anywhere
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere/
-- erro: nenhum
-
-### PASS schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain
-- titulo: Schopenhauer pulling puppet strings behind a travelling theatre curtain
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain/
-- erro: nenhum
-
-### PASS simone-weil-attending-to-a-factory-press-through-a-long-night-shift
-- titulo: Simone Weil attending to a factory press through a long night shift
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-attending-to-a-factory-press-through-a-long-night-shift/
-- erro: nenhum
-
-### PASS socrates-pressing-a-sandal-maker-to-name-courage-under-questioning
-- titulo: Socrates pressing a sandal maker to name courage under questioning
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/socrates-pressing-a-sandal-maker-to-name-courage-under-questioning/
-- erro: nenhum
-
-### PASS thales-tracing-harbour-shadows-toward-a-hidden-source-of-water
-- titulo: Thales tracing harbour shadows toward a hidden source of water
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/thales-tracing-harbour-shadows-toward-a-hidden-source-of-water/
-- erro: nenhum
-
-### PASS wollstonecraft-teaching-geography-to-girls-denied-a-serious-education
-- titulo: Wollstonecraft teaching geography to girls denied a serious education
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-teaching-geography-to-girls-denied-a-serious-education/
-- erro: nenhum
-
-### PASS zeno-halving-a-stadium-track-until-motion-loses-its-footing
-- titulo: Zeno halving a stadium track until motion loses its footing
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/zeno-halving-a-stadium-track-until-motion-loses-its-footing/
-- erro: nenhum
-
-### PASS zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him
-- titulo: Zhuangzi waking as a watchman unsure whether wings had carried him
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him/
-- erro: nenhum
-
-### PASS auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard
-- titulo: Auctioneers selling farm implements to neighbours gathered in a muddy yard
+### PASS lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter
+- titulo: Lamplighters beginning dusk rounds along gas lit terraces in winter
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter/
 - erro: nenhum
 
-### PASS cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop
-- titulo: Cabinetmakers veneering drawer fronts with walnut in a shared workshop
+### PASS milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work
+- titulo: Milkmen leaving bottles on doorsteps before streets wake for work
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work/
 - erro: nenhum
 
-### PASS charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post
-- titulo: Charwomen scrubbing stone steps before clerks arrive with morning post
+### PASS motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows
+- titulo: Motor drivers waiting beside stage doors while actors take their bows
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows/
 - erro: nenhum
 
-### PASS cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning
-- titulo: Cheesemakers turning heavy wheels along damp cellar shelves each morning
+### PASS pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains
+- titulo: Pawnbrokers valuing wedding rings across a counter screened by curtains
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains/
 - erro: nenhum
 
-### PASS constables-walking-a-market-beat-as-traders-shutter-their-stalls
-- titulo: Constables walking a market beat as traders shutter their stalls
+### PASS projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls
+- titulo: Projectionists rewinding burnt reels after the last show empties stalls
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/constables-walking-a-market-beat-as-traders-shutter-their-stalls/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls/
 - erro: nenhum
 
-### PASS coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt
-- titulo: Coopers driving iron hoops down staves that still smell of malt
+### PASS quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof
+- titulo: Quarrymen splitting slate blocks beneath a dripping rock gallery roof
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof/
 - erro: nenhum
 
-### PASS doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain
-- titulo: Doormen hailing cabs beneath a hotel canopy during sudden rain
+### PASS saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts
+- titulo: Saddlers stitching harness leather for brewery drays and farm carts
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts/
 - erro: nenhum
 
-### PASS farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn
-- titulo: Farriers trimming hooves while carters hold restless horses at dawn
+### PASS scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead
+- titulo: Scout leaders teaching knots under canvas while rain drums overhead
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead/
 - erro: nenhum
 
-### PASS glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing
-- titulo: Glaziers replacing broken panes above a tenement stairwell landing
+### PASS stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars
+- titulo: Stepfamilies negotiating holiday rotas across two households and three calendars
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars/
 - erro: nenhum
 
-### PASS goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring
-- titulo: Goatherds following bell sounds across terraced mountain pasture in spring
+### PASS telephonists-connecting-night-calls-across-a-manual-exchange-switchboard
+- titulo: Telephonists connecting night calls across a manual exchange switchboard
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/telephonists-connecting-night-calls-across-a-manual-exchange-switchboard/
 - erro: nenhum
 
-### PASS hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier
-- titulo: Hedgers pleaching hawthorn whips into a living stock proof barrier
+### PASS tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed
+- titulo: Tunnellers timbering a heading driven under a tidal river bed
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed/
+- erro: nenhum
+
+### PASS typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table
+- titulo: Typesetters composing metal type by hand beside a stone imposing table
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table/
+- erro: nenhum
+
+### PASS typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool
+- titulo: Typists making carbon copies inside a noisy municipal typing pool
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool/
+- erro: nenhum
+
+### PASS widowers-learning-cookery-together-around-a-community-kitchen-stove
+- titulo: Widowers learning cookery together around a community kitchen stove
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/widowers-learning-cookery-together-around-a-community-kitchen-stove/
+- erro: nenhum
+
+### PASS ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun
+- titulo: Ah Q turning a beating into a spiritual victory in a novella by Lu Xun
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun/
+- erro: nenhum
+
+### PASS alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll
+- titulo: Alice following a waistcoated rabbit underground in a tale by Lewis Carroll
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll/
+- erro: nenhum
+
+### PASS bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville
+- titulo: Bartleby refusing tasks behind a screen in a story by Herman Melville
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville/
+- erro: nenhum
+
+### PASS candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire
+- titulo: Candide resolving to cultivate a garden in a tale by Voltaire
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire/
+- erro: nenhum
+
+### PASS colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez
+- titulo: Colonel Aureliano Buendia making little gold fishes in a novel by Gabriel Garcia Marquez
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez/
+- erro: nenhum
+
+### PASS cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo
+- titulo: Cosette carrying a heavy bucket through woods in Les Miserables by Victor Hugo
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo/
+- erro: nenhum
+
+### PASS dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes
+- titulo: Dionysus rowing across a frog filled lake in The Frogs by Aristophanes
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes/
+- erro: nenhum
+
+### PASS dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde
+- titulo: Dorian Gray hiding a changing portrait upstairs in a novel by Oscar Wilde
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde/
+- erro: nenhum
+
+### PASS edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas
+- titulo: Edmond Dantes escaping an island prison by sea in a novel by Alexandre Dumas
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas/
+- erro: nenhum
+
+### PASS emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert
+- titulo: Emma Bovary dancing at a country ball in a novel by Gustave Flaubert
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert/
 - erro: nenhum
