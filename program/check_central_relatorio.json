@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 17:55:28 -03",
+  "gerado_em": "2026-12-25 18:02:27 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20027,
+    "catalogo_total": 20037,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18821
+    "restantes": 18807
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18821",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18807",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,130 +43,10 @@
       ]
     },
     {
-      "slug": "ought-to-have-warned-us-in-complaints-after-a-burst-water-main",
-      "title": "Ought to have warned us in complaints after a burst water main",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ought-to-have-warned-us-in-complaints-after-a-burst-water-main/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court",
-      "title": "She said she was tired in a witness summary read aloud in court",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table",
-      "title": "So do I and neither do I in chat across a train compartment table",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door",
-      "title": "Supposed to arrive at noon in a delivery note taped to a warehouse door",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway",
-      "title": "Too heavy to carry and light enough to drag in a removals van doorway",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school",
-      "title": "Will have been teaching for decades in a retirement speech at a rural school",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts",
-      "title": "Would rather stay late in bakery roster talks about dawn shifts",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk",
-      "title": "You did lock the gate did you not beside a stable yard at dusk",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride",
-      "title": "Acetylene hydrochlorination over mercuric chloride toward vinyl chloride",
+      "slug": "gypsum-plaster-hydration-setting-toward-calcium-sulfate-dihydrate-boards",
+      "title": "Gypsum plaster hydration setting toward calcium sulfate dihydrate boards",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gypsum-plaster-hydration-setting-toward-calcium-sulfate-dihydrate-boards/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals",
-      "title": "Aldol condensation between acetone and benzaldehyde toward dibenzalacetone crystals",
+      "slug": "haloform-reaction-of-acetone-with-iodine-alkali-toward-iodoform-crystals",
+      "title": "Haloform reaction of acetone with iodine alkali toward iodoform crystals",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/haloform-reaction-of-acetone-with-iodine-alkali-toward-iodoform-crystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd",
-      "title": "Alkaline hydrolysis of tallow triglycerides toward sodium soap curd",
+      "slug": "hard-chromium-electrodeposition-from-chromic-acid-baths-onto-piston-rods",
+      "title": "Hard chromium electrodeposition from chromic acid baths onto piston rods",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hard-chromium-electrodeposition-from-chromic-acid-baths-onto-piston-rods/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal",
-      "title": "Alumina electrolysis in cryolite melt toward molten aluminium metal",
+      "slug": "hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle",
+      "title": "Hydrogen peroxide synthesis by anthraquinone autoxidation cycle",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "ammonium-nitrate-melt-prilling-in-tower-granulation-systems",
-      "title": "Ammonium nitrate melt prilling in tower granulation systems",
+      "slug": "kraft-cooking-of-pine-chips-toward-lignin-removal-in-batch-digesters",
+      "title": "Kraft cooking of pine chips toward lignin removal in batch digesters",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonium-nitrate-melt-prilling-in-tower-granulation-systems/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kraft-cooking-of-pine-chips-toward-lignin-removal-in-batch-digesters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains",
-      "title": "Anionic polymerisation of styrene with butyllithium toward narrow dispersity chains",
+      "slug": "lithium-intercalation-into-graphite-anodes-during-cell-charging-cycles",
+      "title": "Lithium intercalation into graphite anodes during cell charging cycles",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-intercalation-into-graphite-anodes-during-cell-charging-cycles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers",
-      "title": "Anodising of aluminium sheet in oxalic acid toward porous oxide layers",
+      "slug": "mond-process-nickel-carbonyl-formation-and-decomposition-toward-pure-nickel",
+      "title": "Mond process nickel carbonyl formation and decomposition toward pure nickel",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mond-process-nickel-carbonyl-formation-and-decomposition-toward-pure-nickel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing",
-      "title": "Basic oxygen steelmaking decarburisation with oxygen lance blowing",
+      "slug": "ostwald-oxidation-of-ammonia-over-platinum-gauze-toward-nitric-acid",
+      "title": "Ostwald oxidation of ammonia over platinum gauze toward nitric acid",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ostwald-oxidation-of-ammonia-over-platinum-gauze-toward-nitric-acid/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate",
-      "title": "Bayer digestion of bauxite ore with caustic soda toward alumina hydrate",
+      "slug": "oxygen-reduction-on-platinum-carbon-cathodes-inside-membrane-fuel-cells",
+      "title": "Oxygen reduction on platinum carbon cathodes inside membrane fuel cells",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-reduction-on-platinum-carbon-cathodes-inside-membrane-fuel-cells/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips",
-      "title": "Caprolactam ring opening polymerisation toward nylon six resin chips",
+      "slug": "ozone-treatment-of-bromide-bearing-water-and-bromate-control-strategies",
+      "title": "Ozone treatment of bromide bearing water and bromate control strategies",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ozone-treatment-of-bromide-bearing-water-and-bromate-control-strategies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide",
-      "title": "Claisen condensation of ethyl acetate toward ethyl acetoacetate under ethoxide",
+      "slug": "polyurethane-elastomer-curing-with-diisocyanate-and-polyol-blends-in-moulds",
+      "title": "Polyurethane elastomer curing with diisocyanate and polyol blends in moulds",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-elastomer-curing-with-diisocyanate-and-polyol-blends-in-moulds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "coconut-shell-char-steam-activation-toward-microporous-activated-carbon",
-      "title": "Coconut shell char steam activation toward microporous activated carbon",
+      "slug": "portland-cement-clinker-phase-formation-in-rotary-kiln-burning-zones",
+      "title": "Portland cement clinker phase formation in rotary kiln burning zones",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coconut-shell-char-steam-activation-toward-microporous-activated-carbon/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/portland-cement-clinker-phase-formation-in-rotary-kiln-burning-zones/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells",
-      "title": "Copper anode dissolution and cathode deposition in sulfate electrolyte cells",
+      "slug": "silicone-elastomer-crosslinking-with-platinum-hydrosilylation-catalysts",
+      "title": "Silicone elastomer crosslinking with platinum hydrosilylation catalysts",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-elastomer-crosslinking-with-platinum-hydrosilylation-catalysts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing",
-      "title": "Enzymatic hydrolysis of lactose in milk with beta galactosidase dosing",
+      "slug": "sodium-cycle-ion-exchange-softening-of-hard-groundwater-in-resin-columns",
+      "title": "Sodium cycle ion exchange softening of hard groundwater in resin columns",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-cycle-ion-exchange-softening-of-hard-groundwater-in-resin-columns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines",
-      "title": "Epoxy resin crosslinking with amine hardeners toward adhesive bond lines",
+      "slug": "sodium-metal-electrowinning-from-molten-sodium-chloride-calcium-chloride-mixtures",
+      "title": "Sodium metal electrowinning from molten sodium chloride calcium chloride mixtures",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-metal-electrowinning-from-molten-sodium-chloride-calcium-chloride-mixtures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +268,130 @@
       "erros": []
     },
     {
-      "slug": "ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal",
-      "title": "Ferric coagulation of humic river water toward settled turbidity removal",
+      "slug": "solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals",
+      "title": "Solvay carbonation of ammoniated brine toward sodium bicarbonate crystals",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron",
+      "title": "Thermite reaction between iron oxide and aluminium powder toward molten iron",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors",
+      "title": "Urea synthesis from ammonia and carbon dioxide in carbamate reactors",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide",
+      "title": "Vanadium pentoxide oxidation of sulfur dioxide toward sulfur trioxide",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains",
+      "title": "Vinyl chloride polymerisation in suspension reactors toward resin grains",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "watts-bath-nickel-deposition-onto-steel-bracket-hardware",
+      "title": "Watts bath nickel deposition onto steel bracket hardware",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/watts-bath-nickel-deposition-onto-steel-bracket-hardware/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes",
+      "title": "Zinc electrowinning from sulfate leach liquor onto aluminium cathodes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves",
+      "title": "ZSM5 zeolite crystallisation from aluminosilicate gels in autoclaves",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems",
+      "title": "Asteroid rotation lightcurve amplitude in binary near Earth systems",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
