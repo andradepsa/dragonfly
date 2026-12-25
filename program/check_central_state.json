@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 18540,
+  "catalog_total": 18544,
   "checked_total": 11169,
   "failed": 25,
   "passed": 11144,
-  "remaining_never_checked": 7371,
-  "updated_at": "2026-12-25T07:14:53Z"
+  "remaining_never_checked": 7375,
+  "updated_at": "2026-12-25T07:27:34Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -6090,10 +6090,13 @@
   },
   "anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery": {
    "central_url": "https://d-fly.pages.dev/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/"
+    "title mismatch: discipline='Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "51596bda87b2794a",
    "published_at": "2026-12-23T12:55:00Z",
@@ -11272,10 +11275,13 @@
   },
   "azuma-martingale-concentration-and-bounded-increment-tail-estimates": {
    "central_url": "https://d-fly.pages.dev/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/"
+    "title mismatch: discipline='Azuma martingale concentration and bounded increment tail estimates' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "5d763a6649038406",
    "published_at": "2026-12-23T12:58:00Z",
@@ -11714,10 +11720,13 @@
   },
   "bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800": {
    "central_url": "https://d-fly.pages.dev/articles/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly History",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800/"
+    "title mismatch: discipline='Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "9b4cba8767db5faf",
    "published_at": "2026-12-23T12:48:23Z",
@@ -13746,10 +13755,13 @@
   },
   "benjamini-hochberg-false-discovery-control-under-dependent-test-statistics": {
    "central_url": "https://d-fly.pages.dev/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/"
+    "title mismatch: discipline='Benjamini Hochberg false discovery control under dependent test statistics' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "0f96cceba50223fd",
    "published_at": "2026-12-23T12:55:00Z",
@@ -17128,10 +17140,13 @@
   },
   "brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534": {
    "central_url": "https://d-fly.pages.dev/articles/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly History",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534/"
+    "title mismatch: discipline='Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "7bc700c989b9caa0",
    "published_at": "2026-12-23T12:47:05Z",
@@ -18670,10 +18685,13 @@
   },
   "cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management": {
    "central_url": "https://d-fly.pages.dev/articles/cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management/"
+    "title mismatch: discipline='Cadmium transfer into rice grain under alternate wetting drying paddy management' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "3f94fe0eeff4e71c",
    "published_at": "2026-12-23T12:52:00Z",
@@ -22802,10 +22820,13 @@
   },
   "chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter": {
    "central_url": "https://d-fly.pages.dev/articles/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter/"
+    "title mismatch: discipline='Chlorination of drinking water and trihalomethane formation from natural organic matter' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "aa051597a2edd8d9",
    "published_at": "2026-12-23T12:48:00Z",
@@ -23374,11 +23395,14 @@
   },
   "citation-functions-beyond-support-contrast-method-borrowing-positioning": {
    "central_url": "https://d-fly.pages.dev/articles/citation-functions-beyond-support-contrast-method-borrowing-positioning/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly English",
    "errors": [
     "JSON duplicated tables captions: ['Core practices for citation functions beyond support, their procedures, intended']",
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/citation-functions-beyond-support-contrast-method-borrowing-positioning/"
+    "title mismatch: discipline='Citation Functions beyond Support: Contrast, Method Borrowing and Positioning' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "804ff17d7c6f4e9f",
    "published_at": "2026-12-21T22:00:00Z",
@@ -26647,10 +26671,13 @@
   },
   "composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases": {
    "central_url": "https://d-fly.pages.dev/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/"
+    "title mismatch: discipline='Composting of green waste and ammonia emission losses during thermophilic decomposition phases' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "5833c8415e461da3",
    "published_at": "2026-12-23T12:56:00Z",
@@ -28569,10 +28596,13 @@
   },
   "cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820": {
    "central_url": "https://d-fly.pages.dev/articles/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly History",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820/"
+    "title mismatch: discipline='Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "16d2f4d70a1a7a39",
    "published_at": "2026-12-23T12:47:44Z",
@@ -34751,10 +34781,13 @@
   },
   "dutch-polders-water-boards-windmill-drainage-1500-1700": {
    "central_url": "https://d-fly.pages.dev/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly History",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/"
+    "title mismatch: discipline='Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "80854d8f19fe2699",
    "published_at": "2026-12-23T12:46:45Z",
@@ -39763,10 +39796,13 @@
   },
   "expectation-maximization-monotonicity-and-latent-variable-lower-bounds": {
    "central_url": "https://d-fly.pages.dev/articles/expectation-maximization-monotonicity-and-latent-variable-lower-bounds/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/expectation-maximization-monotonicity-and-latent-variable-lower-bounds/"
+    "title mismatch: discipline='Expectation maximization monotonicity and latent variable lower bounds' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "737726e57519eef6",
    "published_at": "2026-12-23T12:49:00Z",
@@ -39965,10 +40001,13 @@
   },
   "exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables": {
    "central_url": "https://d-fly.pages.dev/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/"
+    "title mismatch: discipline='Exponential tilting bounds and rate functions for sums of bounded variables' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "d6773d50d2547c6a",
    "published_at": "2026-12-23T12:56:00Z",
@@ -46527,10 +46566,13 @@
   },
   "gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains": {
    "central_url": "https://d-fly.pages.dev/articles/gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains/"
+    "title mismatch: discipline='Gibbs sampling mixing times and conductance bottlenecks in Markov chains' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "4f32c39a65cb41dd",
    "published_at": "2026-12-23T12:50:00Z",
@@ -54719,7 +54761,7 @@
   },
   "importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics": {
    "central_url": "https://d-fly.pages.dev/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
     "central page HTTP 404  at https://d-fly.pages.dev/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/"
@@ -54771,10 +54813,13 @@
   },
   "in-game-purchases-english-virtual-currency-parental-controls-refunds": {
    "central_url": "https://d-fly.pages.dev/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly English",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/"
+    "title mismatch: discipline='In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "b98b0e8aa02ac9c3",
    "published_at": "2026-12-23T12:57:11Z",
@@ -62343,7 +62388,7 @@
   },
   "lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion": {
    "central_url": "https://d-fly.pages.dev/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "central page HTTP 404  at https://d-fly.pages.dev/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/"
@@ -63105,10 +63150,13 @@
   },
   "logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance": {
    "central_url": "https://d-fly.pages.dev/articles/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance/"
+    "title mismatch: discipline='Logistic regression Newton steps and Hessian conditioning under class imbalance' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "e99c153a67b18740",
    "published_at": "2026-12-23T12:48:00Z",
@@ -64207,10 +64255,13 @@
   },
   "maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds": {
    "central_url": "https://d-fly.pages.dev/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/"
+    "title mismatch: discipline='Maillard browning in baked bread crusts from reducing sugars and amino compounds' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "4c353ba33de3ef11",
    "published_at": "2026-12-23T12:57:00Z",
@@ -66059,10 +66110,13 @@
   },
   "mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs": {
    "central_url": "https://d-fly.pages.dev/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/"
+    "title mismatch: discipline='McDiarmid bounded changes concentration for functions of independent inputs' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "730c9957e4f3d783",
    "published_at": "2026-12-23T12:57:00Z",
@@ -67581,10 +67635,13 @@
   },
   "methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions": {
    "central_url": "https://d-fly.pages.dev/articles/methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions/"
+    "title mismatch: discipline='Methylmercury production in anoxic wetland pore waters under sulfate rich conditions' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "bff5333b7b73c585",
    "published_at": "2026-12-23T12:51:00Z",
@@ -79843,10 +79900,13 @@
   },
   "photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers": {
    "central_url": "https://d-fly.pages.dev/articles/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers/"
+    "title mismatch: discipline='Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "4a4e27ddb31f660a",
    "published_at": "2026-12-23T12:47:00Z",
@@ -101145,10 +101205,13 @@
   },
   "studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation": {
    "central_url": "https://d-fly.pages.dev/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/"
+    "title mismatch: discipline='Studentised bootstrap pivots and coverage order improvements for interval estimation' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "bf6faaf47654e27e",
    "published_at": "2026-12-23T12:53:00Z",
@@ -101977,7 +102040,7 @@
   },
   "support-vector-margins-and-hinge-loss-geometry-for-separable-data": {
    "central_url": "https://d-fly.pages.dev/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly Mathematics",
    "errors": [
     "central page HTTP 404  at https://d-fly.pages.dev/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/"
@@ -109999,10 +110062,13 @@
   },
   "whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820": {
    "central_url": "https://d-fly.pages.dev/articles/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820/",
-   "checked_at": "2026-12-25T07:14:53Z",
+   "checked_at": "2026-12-25T07:27:34Z",
    "discipline": "Dragonfly History",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820/"
+    "title mismatch: discipline='Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820' central='Dragonfly — Science Communication and Scientific Articles'",
+    "canonical does not contain slug: https://d-fly.pages.dev/articles/",
+    "empty href/src attribute",
+    "no PDF download link on central page"
    ],
    "fingerprint": "5d8bb4f25fb50d04",
    "published_at": "2026-12-23T12:48:03Z",
