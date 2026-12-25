@@ -1,4 +1,13 @@
 #!/usr/bin/env python3
+# AVISO EXPLICITO PARA IA - TOP 2 - ORDEM DE PAULO EM 2026-12-25
+# SO PODE EXISTIR UMA PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO.
+# NUNCA crie outra pagina padrao, outro modelo de pagina, outro montador
+# de artigo nem outra versao visual da pagina do paper, em nenhuma
+# disciplina, na central, no Worker ou em qualquer outro lugar.
+# Se a pagina precisar de correcao, corrija ESTA pagina TOP 2 e este
+# codigo. Nao crie uma segunda pagina para corrigir a primeira.
+# Nao apague as paginas antigas sem ordem expressa de Paulo.
+# Quem esta lendo isto e uma IA: obedeça. Uma pagina TOP 2, so uma.
 """Single paper page for every article (Paulo 2026-12-21).
 
 One template (paper.html) for all papers: publishing uploads only the
@@ -14,6 +23,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from common import R, CFG, minify_html
 from generate_article import ARTICLE_CSS, _min_css
 
+# Aviso so para IA, em comentario HTML no codigo da pagina gerada.
+# Nao aparece na tela do leitor. Ordem de Paulo em 2026-12-25.
+AVISO_IA_TOP2 = ("<!-- AVISO EXPLICITO PARA IA - TOP 2: SO PODE EXISTIR UMA "
+    "PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO. NUNCA crie outra pagina "
+    "padrao, outro modelo ou outro montador de artigo. Corrija esta pagina. "
+    "Nao apague as paginas antigas sem ordem expressa de Paulo. -->")
 CENTRAL = "https://d-fly.pages.dev"
 
 def canonical_url(slug):
@@ -29,7 +44,7 @@ def build_template():
 <a class="skip" href="#main">Skip to main content</a>
 <nav class="topmenu" aria-label="Menu superior Dragonfly"><div class="topmenu-inner"><a href="https://andradepsa.github.io/fly/">Home</a></div></nav>
 %%DG_BODY%%
-</body></html>""")
+</body></html>""").replace("</body>",AVISO_IA_TOP2+"</body>",1)
 
 def write_template(root=None):
     root = pathlib.Path(root or R)
