@@ -45,20 +45,20 @@
     }
   },
   "projects_per_discipline": {
-    "Mathematics": 2,
-    "Portuguese": 2,
-    "English": 2,
-    "Chemistry": 2,
-    "Physics": 2,
-    "History": 2,
-    "Geography": 2,
-    "Biology": 2,
-    "Philosophy": 2,
-    "Sociology": 2,
-    "Literature": 2,
-    "General Knowledge": 2,
-    "Computer Science": 2,
-    "Game": 2
+    "Mathematics": 3,
+    "Portuguese": 3,
+    "English": 3,
+    "Chemistry": 3,
+    "Physics": 3,
+    "History": 3,
+    "Geography": 3,
+    "Biology": 3,
+    "Philosophy": 3,
+    "Sociology": 3,
+    "Literature": 3,
+    "General Knowledge": 3,
+    "Computer Science": 3,
+    "Game": 3
   },
   "projects": [
     {
@@ -368,6 +368,160 @@
       "articles_json": "https://andradepsa.github.io/dragonfly-game-2/articles.json",
       "articles_index": "https://andradepsa.github.io/dragonfly-game-2/articles-index.json",
       "articles_url": "https://andradepsa.github.io/dragonfly-game-2/articles/"
+    },
+    {
+      "discipline": "Mathematics",
+      "name": "Dragonfly Mathematics volume 3",
+      "volume": 3,
+      "code": "mat3",
+      "repository": "dragonfly-mathematics-3",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-mathematics-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-mathematics-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-mathematics-3/articles/"
+    },
+    {
+      "discipline": "Portuguese",
+      "name": "Dragonfly Portuguese volume 3",
+      "volume": 3,
+      "code": "por3",
+      "repository": "dragonfly-portuguese-3",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-portuguese-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-portuguese-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-portuguese-3/articles/"
+    },
+    {
+      "discipline": "English",
+      "name": "Dragonfly English volume 3",
+      "volume": 3,
+      "code": "eng3",
+      "repository": "dragonfly-english-3",
+      "url": "https://andradepsa.github.io/dragonfly-english-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-english-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-english-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-english-3/articles/"
+    },
+    {
+      "discipline": "Chemistry",
+      "name": "Dragonfly Chemistry volume 3",
+      "volume": 3,
+      "code": "che3",
+      "repository": "dragonfly-chemistry-3",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-chemistry-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-chemistry-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-chemistry-3/articles/"
+    },
+    {
+      "discipline": "Physics",
+      "name": "Dragonfly Physics volume 3",
+      "volume": 3,
+      "code": "phy3",
+      "repository": "dragonfly-physics-3",
+      "url": "https://andradepsa.github.io/dragonfly-physics-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-physics-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-physics-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-physics-3/articles/"
+    },
+    {
+      "discipline": "History",
+      "name": "Dragonfly History volume 3",
+      "volume": 3,
+      "code": "his3",
+      "repository": "dragonfly-history-3",
+      "url": "https://andradepsa.github.io/dragonfly-history-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-history-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-history-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-history-3/articles/"
+    },
+    {
+      "discipline": "Geography",
+      "name": "Dragonfly Geography volume 3",
+      "volume": 3,
+      "code": "geo3",
+      "repository": "dragonfly-geography-3",
+      "url": "https://andradepsa.github.io/dragonfly-geography-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-geography-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-geography-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-geography-3/articles/"
+    },
+    {
+      "discipline": "Biology",
+      "name": "Dragonfly Biology volume 3",
+      "volume": 3,
+      "code": "bio3",
+      "repository": "dragonfly-biology-3",
+      "url": "https://andradepsa.github.io/dragonfly-biology-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-biology-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-biology-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-biology-3/articles/"
+    },
+    {
+      "discipline": "Philosophy",
+      "name": "Dragonfly Philosophy volume 3",
+      "volume": 3,
+      "code": "phi3",
+      "repository": "dragonfly-philosophy-3",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-philosophy-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-philosophy-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-philosophy-3/articles/"
+    },
+    {
+      "discipline": "Sociology",
+      "name": "Dragonfly Sociology volume 3",
+      "volume": 3,
+      "code": "soc3",
+      "repository": "dragonfly-sociology-3",
+      "url": "https://andradepsa.github.io/dragonfly-sociology-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-sociology-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-sociology-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-sociology-3/articles/"
+    },
+    {
+      "discipline": "Literature",
+      "name": "Dragonfly Literature volume 3",
+      "volume": 3,
+      "code": "lit3",
+      "repository": "dragonfly-literature-3",
+      "url": "https://andradepsa.github.io/dragonfly-literature-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-literature-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-literature-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-literature-3/articles/"
+    },
+    {
+      "discipline": "General Knowledge",
+      "name": "Dragonfly General Knowledge volume 3",
+      "volume": 3,
+      "code": "gen3",
+      "repository": "dragonfly-general-knowledge-3",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-general-knowledge-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-general-knowledge-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-general-knowledge-3/articles/"
+    },
+    {
+      "discipline": "Computer Science",
+      "name": "Dragonfly Computer Science volume 3",
+      "volume": 3,
+      "code": "com3",
+      "repository": "dragonfly-computer-science-3",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-computer-science-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-computer-science-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-computer-science-3/articles/"
+    },
+    {
+      "discipline": "Game",
+      "name": "Dragonfly Game volume 3",
+      "volume": 3,
+      "code": "gam3",
+      "repository": "dragonfly-game-3",
+      "url": "https://andradepsa.github.io/dragonfly-game-3/",
+      "articles_json": "https://andradepsa.github.io/dragonfly-game-3/articles.json",
+      "articles_index": "https://andradepsa.github.io/dragonfly-game-3/articles-index.json",
+      "articles_url": "https://andradepsa.github.io/dragonfly-game-3/articles/"
     }
   ],
   "issn": "PENDING-ISSN-REGISTRATION",
@@ -382,10 +536,12 @@
     "rule": "Single central folder: make every shared change only in the central dragonfly folder/repository, then run the sync command. Discipline projects publish their own articles in their own repository (about 1 GB each) and access the complete central folder; shared files copied into a discipline project are generated and overwritten on sync - never edit them there.",
     "volumes": [
       "dragonfly",
-      "dragonfly-2"
+      "dragonfly-2",
+      "dragonfly-3"
     ],
     "active_volume": "dragonfly",
-    "next_volume": "dragonfly-2"
+    "next_volume": "dragonfly-2",
+    "after_next_volume": "dragonfly-3"
   },
   "statistics": {
     "endpoint": "https://d-fly.pages.dev/api/stats",
@@ -434,5 +590,5 @@
     "extras_deferred_never_lost": true,
     "github_safety": "500 articles = 1 batch = 1 commit/push per repository; wait at least 10 minutes between pushes (max 6/hour/repo, below GitHub Pages soft limit); extras stay in inbox for next batch"
   },
-  "central_volumes": 2
+  "central_volumes": 3
 }
