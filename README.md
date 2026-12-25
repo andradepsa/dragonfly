@@ -1,3 +1,7 @@
+## TOP 2 todas as paginas regeneradas no padrao novo, 2026-12-25 09:14 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo em 2026-12-25 09:14. Lote de teste antes na maquina. Regeneradas 18.639 paginas nas 14 disciplinas, 1 ja estava no padrao novo, total 18.640 paginas, falhas 0, um commit por disciplina: Game 717 a5e2b94, Geography 930 18fe3e4, Mathematics 967 55f148b, Computer Science 987 efc7942, Sociology 1.030 f40ce5d, General Knowledge 1.089 558739f, Chemistry 1.094 43bc3a0, Literature 1.088 79240e5, English 1.224 f905770, Physics 1.441 67e4588, Portuguese 1.308 851eeeb, History 1.786 0583474, Philosophy 1.968 51b1a71, Biology 3.011 8ca173a. Casca nova em todas: menu superior so Home centralizado, botoes diretos Download PDF e Download LaTeX, codigo para a pagina do paper, sem Share nem painel lateral, texto Dragonfly no final do paper. Preservados head e SEO, corpo, secoes, referencias, codigo identificador, canonical, PDF e LaTeX, nada apagado. Prova ao vivo: amostra das 14 disciplinas no padrao novo com codigo, PDF e LaTeX do exemplo de Portugues 200. Exemplo: https://andradepsa.github.io/dragonfly-portuguese/articles/angolar-creole-sao-tome-fishing-communities-language/
+
 # Dragonfly 🪰
 
 ## TOP 2 pagina padrao nova no ar, 2026-12-25 09:04 America/Sao_Paulo
