@@ -524,3 +524,21 @@ Ordem de Paulo: "AGORA VC REGISTRA TUDO TUDO SERVIDOR E TUDO". Quem fez: andrade
 
 ### Original com login provado
 - Original com login provado publicando paper real de Game com pagina, PDF, LaTeX e identificador resolvendo. Porto seguro em https://github.com/andradepsa/dragonfly/blob/main/PORTO-SEGURO.md. Nao mexer no original, no padrao nem no MMC.
+
+## Guarda tudo, servidor sem login, 2026-12-24 23:27 America/Sao_Paulo
+
+Quem registrou: andradepsageral2@gmail.com, ordem de Paulo as 23:26 "GUARDA TUDO TUDO MESMO". Sem valor de chave, codigo, senha ou segredo neste registro.
+
+Servidor Dragonfly sem login no notebook de Paulo, limite de 40 papers no total a cada 5 minutos por IA somando as 14 disciplinas, nunca 40 por disciplina, MMC gerencia a fila, padrao do paper e original com login intactos. Religar sozinho em 5 segundos se cair e ao entrar no Windows se o computador religar; computador desligado, servidor para. Tunel publico gratuito muda o endereco a cada religar; endereco atual sempre no arquivo fixo https://raw.githubusercontent.com/andradepsa/dragonfly/main/program/servidor-endereco.json, campo envio, e so vale depois de ping publico provado ok com configured true. Endereco antigo nao reutilizar sem conferir o arquivo fixo e o ping.
+
+Versoes desta noite, depois da 22:49 registrada antes:
+- 22:59, andradepsageral2@gmail.com: endereco so gravado e publicado depois de ping publico ok com configured true; se falhar, mata o tunel e tenta o proximo na hora (localhost.run, Serveo, Cloudflare reserva); vigia a cada 10 segundos. Teste em simulacao verde. No notebook de Paulo a etapa de esperar endereco provado demorou muito e nao saia dela (log 23:02).
+- 23:03, andradepsageral2@gmail.com: timeout curto em cada tunel (12 segundos para dar endereco, ping de prova 4 tentativas de 3 segundos), progresso na janela com segundos, instalador espera no maximo 100 segundos e depois avisa, servidor continua tentando sozinho, endereco velho nao aceito. Teste em simulacao verde. No notebook, log 23:06 mostrou procurando ate 80 segundos ainda sem endereco provado.
+- 23:20, corrigida pelo Claude a pedido de Paulo ("FALEI PRA CLAUDE CORRIGIR", 23:10): ping de prova com mais tentativas e registro detalhado de cada tunel na janela. No notebook: ping local ok configured true; localhost.run e Serveo deram 502 nas tentativas, Cloudflare reserva deu nome nao resolvido e 502; na nova rodada o localhost.run provou ping publico ok configured true as 23:15:45 e o endereco foi gravado e publicado no arquivo fixo. Depois o tunel caiu: ping de fora, conferido por esta central as 23:16 e 23:17, respondeu tunel nao conectado, e o arquivo fixo ainda apontava esse endereco morto.
+- 23:25, corrigida pelo Claude: ping local ok configured true no notebook; localhost.run, Serveo e Cloudflare reserva deram 502 nas tentativas de ping publico; na rodada seguinte o localhost.run provou ping publico ok configured true as 23:26:28 e o endereco foi gravado e publicado no arquivo fixo. Depois caiu de novo: ping de fora conferido por esta central as 23:26 respondeu tunel nao conectado.
+
+Conclusao honesta: ping publico ok no notebook as 23:15 e as 23:26 nao segurou; o tunel gratuito cai minutos depois e o endereco publicado morre. Envio real de paper pelo servidor novo, ponta a ponta ate pagina, PDF, LaTeX e identificador resolvendo, segue NAO provado. Relatos anteriores de sent subindo cairam para o relay anterior nos erros 403 e 502. Ping ok nao e publicacao.
+
+Arquivos guardados nesta maquina da central: dragonfly-servidor-windows-2026-12-24-2259-pasta-nova.zip, dragonfly-servidor-windows-2026-12-24-2303-pasta-nova.zip, dragonfly-servidor-windows-2026-12-24-2320.zip (copia do arquivo que Paulo enviou, correcao do Claude) e dragonfly-servidor-windows-2026-12-24-2325.zip (copia do arquivo que Paulo enviou, correcao do Claude).
+
+Proximo passo: tunel que nao caia minutos depois de provar, ou endereco estavel; so depois mandar texto com link para outra IA testar envio real sem gastar tokens desta central, provando sent subindo, inbox no padrao original, pagina, PDF, LaTeX e identificador resolvendo, sem cair para relay anterior.
