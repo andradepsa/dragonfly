@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 18:10:42 -03",
+  "gerado_em": "2026-12-25 18:13:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20061,
+    "catalogo_total": 20069,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18783
+    "restantes": 18767
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18783",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18767",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,145 +43,10 @@
       ]
     },
     {
-      "slug": "solar-corona-temperature-inversion-in-polar-coronal-holes",
-      "title": "Solar corona temperature inversion in polar coronal holes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-corona-temperature-inversion-in-polar-coronal-holes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stellar-wind-mass-loss-rate-in-red-supergiant-stars",
-      "title": "Stellar wind mass loss rate in red supergiant stars",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stellar-wind-mass-loss-rate-in-red-supergiant-stars/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "strange-quark-matter-stability-in-compact-star-cores",
-      "title": "Strange quark matter stability in compact star cores",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/strange-quark-matter-stability-in-compact-star-cores/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate",
-      "title": "Superconducting gap anisotropy in iron selenide monolayers on strontium titanate",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas",
-      "title": "Turbulent transport barrier height in reversed shear tokamak plasmas",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits",
-      "title": "Two mode squeezing entanglement witness in superconducting microwave circuits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments",
-      "title": "Type Ia supernova peak luminosity scatter in host galaxy environments",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals",
-      "title": "Unconventional superconductivity pairing symmetry in uranium ditelluride crystals",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps",
-      "title": "Weak lensing shear peak counts in galaxy cluster survey maps",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "achaemenid-royal-road-ration-tablets-and-relay-stores-at-persepolis",
-      "title": "Achaemenid royal road ration tablets and relay stores at Persepolis",
+      "slug": "ottoman-devshirme-levy-registers-and-janissary-intake-in-rumelia",
+      "title": "Ottoman devshirme levy registers and janissary intake in Rumelia",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/achaemenid-royal-road-ration-tablets-and-relay-stores-at-persepolis/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ottoman-devshirme-levy-registers-and-janissary-intake-in-rumelia/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "aksumite-stelae-quarrying-crews-and-ox-haulage-at-axum",
-      "title": "Aksumite stelae quarrying crews and ox haulage at Axum",
+      "slug": "ottoman-timar-cavalry-musters-and-horse-brands-near-konya",
+      "title": "Ottoman timar cavalry musters and horse brands near Konya",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/aksumite-stelae-quarrying-crews-and-ox-haulage-at-axum/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ottoman-timar-cavalry-musters-and-horse-brands-near-konya/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "assyrian-palace-deportation-lists-and-resettlement-rations-at-nineveh",
-      "title": "Assyrian palace deportation lists and resettlement rations at Nineveh",
+      "slug": "ottoman-waqf-soup-kitchen-endowments-and-bread-rations-at-jerusalem",
+      "title": "Ottoman waqf soup kitchen endowments and bread rations at Jerusalem",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/assyrian-palace-deportation-lists-and-resettlement-rations-at-nineveh/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ottoman-waqf-soup-kitchen-endowments-and-bread-rations-at-jerusalem/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "aztec-calpulli-land-shares-and-tribute-labour-turns-at-tenochtitlan",
-      "title": "Aztec calpulli land shares and tribute labour turns at Tenochtitlan",
+      "slug": "roman-collegia-burial-dues-and-tomb-garden-trusts-at-ostia",
+      "title": "Roman collegia burial dues and tomb garden trusts at Ostia",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/aztec-calpulli-land-shares-and-tribute-labour-turns-at-tenochtitlan/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/roman-collegia-burial-dues-and-tomb-garden-trusts-at-ostia/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "beguine-courtyard-almshouse-rules-and-rent-endowments-at-bruges",
-      "title": "Beguine courtyard almshouse rules and rent endowments at Bruges",
+      "slug": "safavid-silk-customs-bales-and-caravan-tolls-at-bandar-abbas",
+      "title": "Safavid silk customs bales and caravan tolls at Bandar Abbas",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/beguine-courtyard-almshouse-rules-and-rent-endowments-at-bruges/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/safavid-silk-customs-bales-and-caravan-tolls-at-bandar-abbas/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "byzantine-theme-army-pay-chests-and-muster-seals-at-amorium",
-      "title": "Byzantine theme army pay chests and muster seals at Amorium",
+      "slug": "ugaritic-merchant-house-tablets-and-ship-cargo-pledges-at-ras-shamra",
+      "title": "Ugaritic merchant house tablets and ship cargo pledges at Ras Shamra",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/byzantine-theme-army-pay-chests-and-muster-seals-at-amorium/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ugaritic-merchant-house-tablets-and-ship-cargo-pledges-at-ras-shamra/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "cistercian-grange-wool-sales-and-sheep-pasture-leases-at-rievaulx",
-      "title": "Cistercian grange wool sales and sheep pasture leases at Rievaulx",
+      "slug": "umayyad-postal-relay-horses-and-road-station-rations-near-ramla",
+      "title": "Umayyad postal relay horses and road station rations near Ramla",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cistercian-grange-wool-sales-and-sheep-pasture-leases-at-rievaulx/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/umayyad-postal-relay-horses-and-road-station-rations-near-ramla/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "edo-rice-warehouse-receipts-and-domain-tax-sales-at-osaka",
-      "title": "Edo rice warehouse receipts and domain tax sales at Osaka",
+      "slug": "venetian-arsenal-ropewalk-quotas-and-hemp-store-tallies",
+      "title": "Venetian Arsenal ropewalk quotas and hemp store tallies",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/edo-rice-warehouse-receipts-and-domain-tax-sales-at-osaka/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-arsenal-ropewalk-quotas-and-hemp-store-tallies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "egyptian-temple-granary-accounts-and-harvest-measures-at-thebes",
-      "title": "Egyptian temple granary accounts and harvest measures at Thebes",
+      "slug": "yuan-courier-station-grain-allowances-and-horse-fodder-near-shangdu",
+      "title": "Yuan courier station grain allowances and horse fodder near Shangdu",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/egyptian-temple-granary-accounts-and-harvest-measures-at-thebes/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/yuan-courier-station-grain-allowances-and-horse-fodder-near-shangdu/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "fatimid-treasury-pawn-registers-and-cloth-pledges-at-cairo",
-      "title": "Fatimid treasury pawn registers and cloth pledges at Cairo",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fatimid-treasury-pawn-registers-and-cloth-pledges-at-cairo/",
+      "slug": "bemaraha-tsingy-pinnacles-and-dry-canyon-shade-in-madagascar",
+      "title": "Bemaraha tsingy pinnacles and dry canyon shade in Madagascar",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bemaraha-tsingy-pinnacles-and-dry-canyon-shade-in-madagascar/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "french-intendant-grain-price-surveys-and-market-reports-at-rouen",
-      "title": "French intendant grain price surveys and market reports at Rouen",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/french-intendant-grain-price-surveys-and-market-reports-at-rouen/",
+      "slug": "bromo-caldera-sand-sea-and-ash-mantled-slopes-near-probolinggo",
+      "title": "Bromo caldera sand sea and ash mantled slopes near Probolinggo",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bromo-caldera-sand-sea-and-ash-mantled-slopes-near-probolinggo/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "greek-deme-citizen-registers-and-assembly-pay-tokens-at-athens",
-      "title": "Greek deme citizen registers and assembly pay tokens at Athens",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/greek-deme-citizen-registers-and-assembly-pay-tokens-at-athens/",
+      "slug": "congo-peat-dome-water-tables-and-blackwater-channels-near-mbandaka",
+      "title": "Congo peat dome water tables and blackwater channels near Mbandaka",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/congo-peat-dome-water-tables-and-blackwater-channels-near-mbandaka/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "han-granary-loan-registers-and-seed-grain-audits-at-luoyang",
-      "title": "Han granary loan registers and seed grain audits at Luoyang",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/han-granary-loan-registers-and-seed-grain-audits-at-luoyang/",
+      "slug": "curonian-spit-dune-blowouts-and-pine-shelter-belts-near-nida",
+      "title": "Curonian Spit dune blowouts and pine shelter belts near Nida",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/curonian-spit-dune-blowouts-and-pine-shelter-belts-near-nida/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "lombard-notary-charters-and-oath-helper-lists-at-pavia",
-      "title": "Lombard notary charters and oath helper lists at Pavia",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lombard-notary-charters-and-oath-helper-lists-at-pavia/",
+      "slug": "gobi-saxaul-groves-and-sand-capture-mounds-near-dalanzadgad",
+      "title": "Gobi saxaul groves and sand capture mounds near Dalanzadgad",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gobi-saxaul-groves-and-sand-capture-mounds-near-dalanzadgad/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +253,145 @@
       "erros": []
     },
     {
-      "slug": "mughal-mansab-rank-branding-and-trooper-rolls-at-agra",
-      "title": "Mughal mansab rank branding and trooper rolls at Agra",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mughal-mansab-rank-branding-and-trooper-rolls-at-agra/",
+      "slug": "great-artesian-mound-springs-and-travertine-aprons-near-dalhousie",
+      "title": "Great Artesian mound springs and travertine aprons near Dalhousie",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/great-artesian-mound-springs-and-travertine-aprons-near-dalhousie/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heron-island-coral-rubble-cays-and-turtle-nesting-sand",
+      "title": "Heron Island coral rubble cays and turtle nesting sand",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/heron-island-coral-rubble-cays-and-turtle-nesting-sand/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "isabela-lava-tube-collapse-and-tortoise-trails-in-the-galapagos",
+      "title": "Isabela lava tube collapse and tortoise trails in the Galapagos",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/isabela-lava-tube-collapse-and-tortoise-trails-in-the-galapagos/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jalapao-sandstone-mesas-and-spring-fed-streams-near-mateiros",
+      "title": "Jalapao sandstone mesas and spring fed streams near Mateiros",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/jalapao-sandstone-mesas-and-spring-fed-streams-near-mateiros/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kalahari-pan-clay-crusts-and-camelthorn-shade-near-nossob",
+      "title": "Kalahari pan clay crusts and camelthorn shade near Nossob",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kalahari-pan-clay-crusts-and-camelthorn-shade-near-nossob/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kelimutu-crater-lakes-and-colour-change-vents-near-moni",
+      "title": "Kelimutu crater lakes and colour change vents near Moni",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kelimutu-crater-lakes-and-colour-change-vents-near-moni/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "khumbu-debris-mantled-glacier-ponds-and-moraine-seepage",
+      "title": "Khumbu debris mantled glacier ponds and moraine seepage",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/khumbu-debris-mantled-glacier-ponds-and-moraine-seepage/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lencois-interdune-lagoons-and-rain-soaked-sand-near-barreirinhas",
+      "title": "Lencois interdune lagoons and rain soaked sand near Barreirinhas",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lencois-interdune-lagoons-and-rain-soaked-sand-near-barreirinhas/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mammoth-travertine-terraces-and-hot-spring-vents-in-yellowstone",
+      "title": "Mammoth travertine terraces and hot spring vents in Yellowstone",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mammoth-travertine-terraces-and-hot-spring-vents-in-yellowstone/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "merapi-pyroclastic-channel-levees-and-sand-quarries-near-yogyakarta",
+      "title": "Merapi pyroclastic channel levees and sand quarries near Yogyakarta",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/merapi-pyroclastic-channel-levees-and-sand-quarries-near-yogyakarta/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
