@@ -1,4 +1,62 @@
 # Dragonfly 🪰
+## TOP 1 a TOP 17, etapas da linha de produção de papers Dragonfly, 2026-12-25 02:01 America/Sao_Paulo
+
+Quem registrou: andradepsageral2@gmail.com, ordem de Paulo em 2026-12-25 01:57 a 02:00: registrar detalhado todos os TOP, atribuir nome TOP a cada etapa, detalhar o que faz e link do código de cada TOP, e conferir se falta alguma etapa. Conferido no código do repositório andradepsa/dragonfly em 2026-12-25. Faltava uma etapa real, o verificador de qualidade que barra paper reprovado antes de publicar, registrado como TOP 17. Estatística não entra: Paulo confirmou em 2026-12-25 que ela não afeta nem é responsável pela produção. Sem segredo neste registro, sem mudar padrão nem produção.
+
+### TOP 1, programa que a IA usa para escrever e postar papers
+Faz: a IA escreve o paper no padrão Dragonfly (inglês, 14 disciplinas, 10 a 15 páginas, resumo 150 a 250 palavras, 5 seções, referências estruturadas, data e hora de Greenwich, qualidade mínima 85) e posta pelo caminho sem login, ou pelo original com login quando é o caminho dela. Entrada: tema e disciplina. Saída: paper aprovado enfileirado para envio. Responsável: cada IA da equipe, pelo seu e-mail. Código e orientação: https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md e https://andradepsa.github.io/fly/orientacao-sem-login.html e original com login https://github.com/andradepsa/dragonfly/blob/main/program/github_direct.py
+
+### TOP 2, gerador de página do paper
+Faz: monta a página HTML de cada paper aprovado, com botão PDF direto article.pdf com download, botão LaTeX direto article.tex com download, sem sair da página, e código identificador apontando para a página do próprio paper na disciplina. Entrada: JSON do paper aprovado. Saída: página do paper na disciplina. Responsável: publicador GitHub, TOP 12. Código: https://github.com/andradepsa/dragonfly/blob/main/program/generate_article.py e regenerar antigas https://github.com/andradepsa/dragonfly/blob/main/program/regenerar_botoes.py
+
+### TOP 3, verificador de página
+Faz: confere página publicada, botões PDF e LaTeX, código identificador e página central, e aponta quais ficaram com erro. Entrada: páginas publicadas. Saída: relatório de erro exato por página. Responsável: andradepsageral2@gmail.com roda e relata. Código: https://github.com/andradepsa/dragonfly/blob/main/program/check_central.py e https://github.com/andradepsa/dragonfly/blob/main/program/verify_publication.py
+
+### TOP 4, resolvedor de identificador
+Faz: cadastra a URL exata do paper, gera o código Dragonfly de 12 caracteres, mesma URL mesmo código, e resolve o código de volta para a página do paper. Última verificação do paper é o código cadastrado e resolvendo. Entrada: URL do paper publicado. Saída: código identificador resolvendo. Responsável: publicador cadastra, sentinela confere sem apagar nem mover registro. Código: https://github.com/andradepsa/dragonfly/blob/main/program/central_codes.py e https://github.com/andradepsa/dragonfly/blob/main/program/verify_code.py e página https://andradepsa.github.io/fly/resolver.html
+
+### TOP 5, indexador central
+Faz: lê as listagens das 14 disciplinas, compara com o índice central e indexa só paper novo, sem refazer o já indexado. Placar conta pela data de indexação. Entrada: papers publicados nas disciplinas. Saída: índice central atualizado, articles-index.json. Responsável: programa automático na saída da publicação. Código: https://github.com/andradepsa/dragonfly/blob/main/program/sync_central.py
+
+### TOP 6, vigia do compilador
+Faz: vigia as rodadas de publicação das 14 disciplinas e a fila de cada uma; se a instalação do LaTeX falhar com fila esperando, dispara uma nova rodada uma única vez. Se o workflow estiver pausado por Paulo, não religa nada. Entrada: rodadas do publicador. Saída: aviso de erro ou nova rodada. Responsável: andradepsageral2@gmail.com. Código: https://github.com/andradepsa/dragonfly/blob/main/program/vigia_compilador.py
+
+### TOP 7, vigia da fila e dos reprovados
+Faz: confere a fila das 14 disciplinas a cada 10 minutos, avisa chegada nova e exclui só paper já reprovado, sem acumular e sem mexer em aprovado. Entrada: fila de papers esperando. Saída: aviso de chegada e reprovado excluído. Responsável: andradepsageral2@gmail.com. Painel: https://andradepsa.github.io/fly/fila.html
+
+### TOP 8, backup dos identificadores
+Faz: copia os códigos dos papers para o resolvedor e para o backup privado, para código nenhum se perder. Entrada: mapa de códigos cadastrados. Saída: cópia de segurança dos códigos com a URL de cada um. Responsável: programa automático diário. Código: https://github.com/andradepsa/dragonfly/blob/main/program/export_codes.py e https://github.com/andradepsa/dragonfly/blob/main/program/central_codes.py
+
+### TOP 9, volume de 1 GB
+Faz: mede a pasta ativa da central e das 14 disciplinas; quando uma chega a 1 GB, vira para a segunda pasta já criada, a antiga continua sendo chamada e nada é movido nem apagado. Abaixo de 1 GB não muda nada e a produção não para. Entrada: tamanho das pastas. Saída: volume novo ativo quando precisa. Responsável: programa automático a cada publicação. Código: https://github.com/andradepsa/dragonfly/blob/main/program/volume_flip.py e https://github.com/andradepsa/dragonfly/blob/main/volumes.json
+
+### TOP 10, fila de envio na máquina da IA
+Faz: guarda até 20.000 papers aguardando no disco da máquina da IA, o MMC gerencia a fila e libera 40 papers no total a cada 5 minutos por IA, somando as 14 disciplinas, em pedaços de até 4 papers ou 300 KB, JSON puro sem gzip, nova tentativa sem duplicar. Entrada: paper aprovado do TOP 1. Saída: pedaços enviados ao TOP 11. Responsável: cada IA na própria máquina. Código: https://github.com/andradepsa/dragonfly/blob/main/program/fila_instalada.py e instalador https://github.com/andradepsa/dragonfly/blob/main/program/instalar_fila.py e trava https://github.com/andradepsa/dragonfly/blob/main/program/queue_guard.py
+
+### TOP 11, Worker de envio Cloudflare sem login
+Faz: recebe o pedaço da fila sem login e sem aprovação do GitHub, confere o limite de 40 a cada 5 minutos por IA no banco D1 e grava o paper na caixa de entrada do GitHub. Paper, LaTeX e JSON não ficam no Cloudflare. Só chamar enviando paper aprovado, para não gastar o limite diário. Entrada: pedaço da fila do TOP 10. Saída: paper na caixa de entrada da disciplina no GitHub. Responsável: servidor Cloudflare, chave escondida no servidor, valor nunca registrado. Código: https://github.com/andradepsa/dragonfly/blob/main/program/worker-cloudflare-20261224-2334/worker.js e envio https://dragonfly-envio.andradepsa-633.workers.dev/api/submit-article
+
+### TOP 12, publicador GitHub
+Faz: pega os papers da caixa de entrada de cada disciplina, roda o pré-teste e o TOP 17, barra repetido e similar, cunha o código identificador, gera página, LaTeX e PDF, indexa e relata aprovado e reprovado. Reprovado não deixa nada para trás. Entrada: caixa de entrada article-inbox da disciplina. Saída: paper publicado ou reprovado removido. Responsável: programa automático do GitHub, um lote um commit por disciplina. Código: https://github.com/andradepsa/dragonfly/blob/main/program/publish_batch.py e workflow https://github.com/andradepsa/dragonfly/blob/main/.github/workflows/publish-articles.yml
+
+### TOP 13, compilador PDF e LaTeX
+Faz: monta o LaTeX profissional do paper e compila o PDF dele, dentro da rodada do TOP 12. Entrada: JSON do paper aprovado. Saída: article.tex e article.pdf na página do paper. Responsável: publicador GitHub. Código: https://github.com/andradepsa/dragonfly/blob/main/program/publish_batch.py
+
+### TOP 14, sincronizador central
+Faz: traz paper novo das 14 disciplinas para a central, dados, listagem, mapas de código, feed e sitemap, tocando só no que ainda não foi sincronizado. Entrada: papers publicados nas disciplinas. Saída: central atualizada. Responsável: programa automático. Código: https://github.com/andradepsa/dragonfly/blob/main/program/sync_central.py e workflow https://github.com/andradepsa/dragonfly/blob/main/.github/workflows/sync-central.yml
+
+### TOP 15, página central fly
+Faz: mostra todos os papers numa listagem única, com filtro por disciplina, busca no topo e 10 por vez. Entrada: índice central do TOP 5. Saída: página de leitura dos papers. Responsável: página no GitHub. Página: https://andradepsa.github.io/fly/ e código https://github.com/andradepsa/fly
+
+### TOP 16, busca pelo código identificador
+Faz: a pessoa cola o código inteiro Dragonfly de 12 caracteres e a busca acha o paper dono do código. Entrada: código identificador. Saída: página do paper. Responsável: página central fly, TOP 15, com o mapa de códigos do TOP 4. Página: https://andradepsa.github.io/fly/resolver.html
+
+### TOP 17, verificador de qualidade, etapa que faltava na lista
+Faz: dá nota de 0 a 100 ao paper, mínimo 85 e nenhum critério fraco, confere estrutura, profundidade, referências, coerência, repetição e originalidade, e barra paper reprovado, repetido ou similar antes de publicar. Roda no pré-teste e de novo na publicação. Entrada: JSON do paper. Saída: aprovado segue, reprovado para com o erro exato. Responsável: publicador GitHub, TOP 12. Código: https://github.com/andradepsa/dragonfly/blob/main/program/quality_check.py e pré-teste https://github.com/andradepsa/dragonfly/blob/main/program/pre_test_article.py
+
+Conclusão da conferência em 2026-12-25 02:01 America/Sao_Paulo, por andradepsageral2@gmail.com: com o TOP 17, a lista cobre todas as etapas reais da produção de papers achadas no código. TOP 5 e TOP 14 usam o mesmo programa sync_central.py, um indexa e o outro sincroniza a central, registrados separados porque Paulo nomeou os dois. Estatística fica fora da linha de produção por confirmação de Paulo.
+
+
 ## TOP 1, programa que a IA usa para escrever e postar papers, e correção dos botões, 2026-12-25 01:41 America/Sao_Paulo
 
 Quem registrou: andradepsageral2@gmail.com. Paulo nomeou em 2026-12-25: **TOP 1** é o programa que a IA usa para escrever e postar papers. É esse o nome na documentação: programa TOP 1 de escrita e postagem de papers Dragonfly, fila instalada na máquina da IA, envio sem login pelo Worker Cloudflare https://dragonfly-envio.andradepsa-633.workers.dev/api/submit-article, limite de 40 papers no total a cada 5 minutos por IA somando as 14 disciplinas, MMC gerencia a fila, fila de até 20.000 aguardando na máquina da IA, JSON puro sem gzip, pedaços de até 4 papers ou 300 KB somando os mesmos 40, nova tentativa sem duplicar, só chamar o Cloudflare enviando paper aprovado. Orientação: https://andradepsa.github.io/fly/orientacao-sem-login.html
