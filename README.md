@@ -678,3 +678,8 @@ Patch da 10matematico10@gmail.com aplicado, testado e subido por andradepsageral
 
 
 Registro 2026-12-25 17:09 America/Sao_Paulo, andradepsageral2@gmail.com: Paulo mandou voltar versao anterior da pagina fly. Causa tela branca: patch TOPs restantes commit e59cd15 no index.html, erro old address remained depois de apagar tela. Revertido so index.html de andradepsa/fly para versao dc9549a, commit c8f32a2ea0e71c059cb819bc938a549b22525fec. Pages built, ao vivo 200, 672 bytes, carregador anterior, destino d-fly 200. Outros arquivos do patch (fila, diagnostico, stats) nao revertidos.
+
+
+## Aviso pagina unica fly - 2026-12-25 17:14 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Ordem de Paulo: aviso igual ao da pagina de papers TOP2 no topo da pagina fly. Colocado comentario HTML invisivel no topo do codigo de andradepsa/fly index.html: pagina unica inicial Dragonfly, nao criar outra pagina inicial, outro modelo ou outro montador, corrigir esta pagina, nao alterar nem apagar sem ordem expressa de Paulo. Commit cc21cedb850136e0f8070ee48fc0501a45f46c0d. So comentario, visual e carregador intactos. Pages built, fly 200 com aviso ao vivo.
