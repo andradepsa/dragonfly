@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 17:03:02 -03",
+  "gerado_em": "2026-12-25 17:08:56 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19822,
+    "catalogo_total": 19831,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18928
+    "restantes": 18913
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18928",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18913",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,175 +43,10 @@
       ]
     },
     {
-      "slug": "liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo",
-      "title": "Liuwa Plain wildebeest migration and pan grasslands near Kalabo",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "loktak-phumdi-mats-and-lake-island-homes-near-moirang",
-      "title": "Loktak phumdi mats and lake island homes near Moirang",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/loktak-phumdi-mats-and-lake-island-homes-near-moirang/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat",
-      "title": "Meghalaya living root bridges and limestone gorges near Nongriat",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mojave-lava-tubes-and-cinder-cones-near-baker",
-      "title": "Mojave lava tubes and cinder cones near Baker",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mojave-lava-tubes-and-cinder-cones-near-baker/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena",
-      "title": "Monte Roraima tepui summit pools and quartzite walls near Santa Elena",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab",
-      "title": "Musandam drowned valley inlets and limestone headlands near Khasab",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen",
-      "title": "Naeroyfjord narrow inlets and goat pastures near Gudvangen",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross",
-      "title": "Skeleton Coast seal colonies and gravel plains near Cape Cross",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "taal-volcano-island-crater-lake-near-talisay",
-      "title": "Taal volcano island crater lake near Talisay",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/taal-volcano-island-crater-lake-near-talisay/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar",
-      "title": "Velavadar blackbuck grassland and saline depressions near Bhavnagar",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi",
-      "title": "Wadi Shab travertine pools and date palm channels near Tiwi",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "armoured-algal-thecal-plates-and-red-tide-toxin-production",
-      "title": "Armoured algal thecal plates and red tide toxin production",
+      "slug": "lamprey-oral-disc-suction-rasping-host-tissue-for-blood",
+      "title": "Lamprey oral disc suction rasping host tissue for blood",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/armoured-algal-thecal-plates-and-red-tide-toxin-production/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lamprey-oral-disc-suction-rasping-host-tissue-for-blood/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily",
-      "title": "Brachiopod lophophore feeding inside hinged shell valves daily",
+      "slug": "lancelet-notochord-swimming-burrowing-in-coarse-sand-beds",
+      "title": "Lancelet notochord swimming burrowing in coarse sand beds",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lancelet-notochord-swimming-burrowing-in-coarse-sand-beds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels",
-      "title": "Bullet ant venom peptides prolonging pain through sodium channels",
+      "slug": "lantern-photophore-countershading-erasing-silhouettes-viewed-from-below",
+      "title": "Lantern photophore countershading erasing silhouettes viewed from below",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lantern-photophore-countershading-erasing-silhouettes-viewed-from-below/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "chameleon-iridophore-crystal-lattices-tuning-skin-colour-change",
-      "title": "Chameleon iridophore crystal lattices tuning skin colour change",
+      "slug": "mantis-raptorial-forelegs-folding-spines-around-captured-prey",
+      "title": "Mantis raptorial forelegs folding spines around captured prey",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chameleon-iridophore-crystal-lattices-tuning-skin-colour-change/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mantis-raptorial-forelegs-folding-spines-around-captured-prey/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "cicada-tymbal-buckling-producing-loud-calling-song-pulses",
-      "title": "Cicada tymbal buckling producing loud calling song pulses",
+      "slug": "monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks",
+      "title": "Monarch cardenolide sequestration deterring vertebrate predator attacks",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cicada-tymbal-buckling-producing-loud-calling-song-pulses/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "climbing-perch-opercular-chambers-surviving-overland-drought-journeys",
-      "title": "Climbing perch opercular chambers surviving overland drought journeys",
+      "slug": "moss-protonema-threads-colonising-bare-damp-soil-surfaces",
+      "title": "Moss protonema threads colonising bare damp soil surfaces",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/climbing-perch-opercular-chambers-surviving-overland-drought-journeys/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/moss-protonema-threads-colonising-bare-damp-soil-surfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally",
-      "title": "Clubmoss strobili releasing spores from microphyll axils seasonally",
+      "slug": "moth-ear-ultrasound-evasion-triggering-diving-escape-responses",
+      "title": "Moth ear ultrasound evasion triggering diving escape responses",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/moth-ear-ultrasound-evasion-triggering-diving-escape-responses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water",
-      "title": "Coelacanth lipid rich swim bladder buoyancy in deep water",
+      "slug": "mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud",
+      "title": "Mudskipper pelvic appendage crutching across exposed tidal mud",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts",
-      "title": "Coral polyp skeleton deposition under aragonite saturation shifts",
+      "slug": "odonate-nymph-rectal-gills-pumping-water-for-respiration",
+      "title": "Odonate nymph rectal gills pumping water for respiration",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/odonate-nymph-rectal-gills-pumping-water-for-respiration/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "ephemeroptera-subimago-moult-enabling-brief-adult-mating-season",
-      "title": "Ephemeroptera subimago moult enabling brief adult mating season",
+      "slug": "orb-weaver-web-tension-tuning-prey-vibration-signal-transmission",
+      "title": "Orb weaver web tension tuning prey vibration signal transmission",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ephemeroptera-subimago-moult-enabling-brief-adult-mating-season/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/orb-weaver-web-tension-tuning-prey-vibration-signal-transmission/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "giant-sequoia-bark-insulating-cambium-during-crown-blazes",
-      "title": "Giant sequoia bark insulating cambium during crown blazes",
+      "slug": "oyster-reef-beds-clearing-estuarine-water-column-turbidity",
+      "title": "Oyster reef beds clearing estuarine water column turbidity",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/giant-sequoia-bark-insulating-cambium-during-crown-blazes/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/oyster-reef-beds-clearing-estuarine-water-column-turbidity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage",
-      "title": "Horsetail silica ridged stems resisting herbivore grazing damage",
+      "slug": "portuguese-man-o-war-gas-sac-sailing-across-surface-currents",
+      "title": "Portuguese man o war gas sac sailing across surface currents",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/portuguese-man-o-war-gas-sac-sailing-across-surface-currents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +223,175 @@
       "erros": []
     },
     {
-      "slug": "kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts",
-      "title": "Kissing bug gut symbionts provisioning B vitamins to hosts",
+      "slug": "powdery-mildew-conidia-chains-spreading-across-leaf-surfaces",
+      "title": "Powdery mildew conidia chains spreading across leaf surfaces",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/powdery-mildew-conidia-chains-spreading-across-leaf-surfaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pterois-venomous-dorsal-rays-deterring-reef-predator-attacks",
+      "title": "Pterois venomous dorsal rays deterring reef predator attacks",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pterois-venomous-dorsal-rays-deterring-reef-predator-attacks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells",
+      "title": "Rust fungus haustoria siphoning nutrients from living host cells",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues",
+      "title": "Saltmarsh cordgrass aerenchyma oxygenating buried rhizome tissues",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sargassum-air-bladders-buoying-mats-across-atlantic-gyres",
+      "title": "Sargassum air bladders buoying mats across Atlantic gyres",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sargassum-air-bladders-buoying-mats-across-atlantic-gyres/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seadragon-concealment-appendages-swaying-among-kelp-canopy-growth",
+      "title": "Seadragon concealment appendages swaying among kelp canopy growth",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seadragon-concealment-appendages-swaying-among-kelp-canopy-growth/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats",
+      "title": "Seagrass meadow carbon burial beneath dense rhizome mats",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shipworm-gut-symbionts-digesting-cellulose-from-bored-timber",
+      "title": "Shipworm gut symbionts digesting cellulose from bored timber",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shipworm-gut-symbionts-digesting-cellulose-from-bored-timber/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silkworm-silk-protein-spinning-through-spinneret-duct-alignment",
+      "title": "Silkworm silk protein spinning through spinneret duct alignment",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/silkworm-silk-protein-spinning-through-spinneret-duct-alignment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths",
+      "title": "Slime mould plasmodium network optimisation seeking shortest food paths",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "smut-fungus-galls-replacing-cereal-grains-with-spore-masses",
+      "title": "Smut fungus galls replacing cereal grains with spore masses",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/smut-fungus-galls-replacing-cereal-grains-with-spore-masses/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "snowshoe-hare-winter-whitening-under-photoperiod-control-signals",
+      "title": "Snowshoe hare winter whitening under photoperiod control signals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snowshoe-hare-winter-whitening-under-photoperiod-control-signals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
