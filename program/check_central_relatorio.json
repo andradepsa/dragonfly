@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 19:20:09 -03",
+  "gerado_em": "2026-12-25 19:23:55 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20184,
+    "catalogo_total": 20212,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18618
+    "restantes": 18622
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18618",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18622",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,220 +43,10 @@
       ]
     },
     {
-      "slug": "gogol-refusing-the-name-his-parents-carried-from-calcutta",
-      "title": "Gogol refusing the name his parents carried from Calcutta",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/gogol-refusing-the-name-his-parents-carried-from-calcutta/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "abel-returning-mute-to-a-pueblo-after-war-and-prison",
-      "title": "Abel returning mute to a pueblo after war and prison",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/abel-returning-mute-to-a-pueblo-after-war-and-prison/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mizoguchi-circling-a-golden-pavilion-he-cannot-possess",
-      "title": "Mizoguchi circling a golden pavilion he cannot possess",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/mizoguchi-circling-a-golden-pavilion-he-cannot-possess/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia",
-      "title": "Magnesium hydroxide precipitation from seawater bitterns toward refractory magnesia",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality",
-      "title": "Lime calcination in rotary kilns toward reactive quicklime quality",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tereza-arriving-with-a-suitcase-at-the-door-of-tomas",
-      "title": "Tereza arriving with a suitcase at the door of Tomas",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/tereza-arriving-with-a-suitcase-at-the-door-of-tomas/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces",
-      "title": "Borosilicate glass melting and boron volatilisation in oxy fuel furnaces",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hans-castorp-staying-seven-years-above-a-sanatorium-valley",
-      "title": "Hans Castorp staying seven years above a sanatorium valley",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-staying-seven-years-above-a-sanatorium-valley/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes",
-      "title": "Graphene oxide reduction with ascorbic acid toward conductive ink pastes",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maya-memorizing-poems-behind-the-counter-in-stamps",
-      "title": "Maya memorizing poems behind the counter in Stamps",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/maya-memorizing-poems-behind-the-counter-in-stamps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks",
-      "title": "Perovskite solar absorber crystallisation from lead iodide precursor inks",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "esperanza-counting-windows-she-will-one-day-own-on-mango-street",
-      "title": "Esperanza counting windows she will one day own on Mango Street",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/esperanza-counting-windows-she-will-one-day-own-on-mango-street/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sol-gel-silica-coating-transparency-on-solar-cover-glass-panes",
-      "title": "Sol gel silica coating transparency on solar cover glass panes",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-coating-transparency-on-solar-cover-glass-panes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-city-going-blind-ward-by-ward-behind-quarantine-walls",
-      "title": "A city going blind ward by ward behind quarantine walls",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-city-going-blind-ward-by-ward-behind-quarantine-walls/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk",
-      "title": "Whether or if after ask in reported questions at a border interview desk",
+      "slug": "despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall",
+      "title": "Despite the rain and in spite of delays in grant applications for a village hall",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules",
-      "title": "Hydrothermal synthesis of hydroxyapatite powder toward bone graft granules",
+      "slug": "butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds",
+      "title": "Butyl rubber vulcanisation with sulfur accelerators in inner tube compounds",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +73,25 @@
       "erros": []
     },
     {
-      "slug": "what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers",
-      "title": "What I need is a quieter room in pseudo clefts from tenants seeking transfers",
+      "slug": "urea-formaldehyde-foam-insulation-ageing-and-formaldehyde-emission-decay",
+      "title": "Urea formaldehyde foam insulation ageing and formaldehyde emission decay",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/urea-formaldehyde-foam-insulation-ageing-and-formaldehyde-emission-decay/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chicken-soup-and-stone-wall-as-noun-pairs-on-a-cafe-menu-board",
+      "title": "Chicken soup and stone wall as noun pairs on a cafe menu board",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/chicken-soup-and-stone-wall-as-noun-pairs-on-a-cafe-menu-board/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles",
-      "title": "Melamine resin tableware moulding compound cure under heated press cycles",
+      "slug": "phenol-formaldehyde-resole-resin-curing-in-plywood-adhesive-lines",
+      "title": "Phenol formaldehyde resole resin curing in plywood adhesive lines",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/phenol-formaldehyde-resole-resin-curing-in-plywood-adhesive-lines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +118,25 @@
       "erros": []
     },
     {
-      "slug": "provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements",
-      "title": "Provided that the hall stays dry in conditions written into rental agreements",
+      "slug": "hydrogen-evolution-on-molybdenum-sulfur-catalyst-edges-in-acidic-electrolytes",
+      "title": "Hydrogen evolution on molybdenum sulfur catalyst edges in acidic electrolytes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-evolution-on-molybdenum-sulfur-catalyst-edges-in-acidic-electrolytes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "scissors-trousers-and-glasses-on-a-tailor-counter-beside-pattern-books",
+      "title": "Scissors trousers and glasses on a tailor counter beside pattern books",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/scissors-trousers-and-glasses-on-a-tailor-counter-beside-pattern-books/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets",
-      "title": "Cellulose nanocrystal reinforcement inside polylactic acid composite sheets",
+      "slug": "supercapacitor-activated-carbon-electrodes-in-organic-carbonate-electrolytes",
+      "title": "Supercapacitor activated carbon electrodes in organic carbonate electrolytes",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/supercapacitor-activated-carbon-electrodes-in-organic-carbonate-electrolytes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters",
-      "title": "As if the sea were glass in similes used by harbour weather presenters",
+      "slug": "someone-has-left-an-umbrella-in-lost-property-notices-at-a-leisure-centre",
+      "title": "Someone has left an umbrella in lost property notices at a leisure centre",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/someone-has-left-an-umbrella-in-lost-property-notices-at-a-leisure-centre/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers",
-      "title": "Acrylic pressure sensitive adhesive tack from butyl acrylate copolymers",
+      "slug": "electrodeposition-of-zinc-nickel-alloy-coatings-from-alkaline-cyanide-baths",
+      "title": "Electrodeposition of zinc nickel alloy coatings from alkaline cyanide baths",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electrodeposition-of-zinc-nickel-alloy-coatings-from-alkaline-cyanide-baths/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist",
-      "title": "In case the river rises in precaution clauses on a camping checklist",
+      "slug": "each-other-and-one-another-in-wedding-speeches-by-lifelong-friends",
+      "title": "Each other and one another in wedding speeches by lifelong friends",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/each-other-and-one-another-in-wedding-speeches-by-lifelong-friends/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +208,190 @@
       "erros": []
     },
     {
-      "slug": "polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages",
-      "title": "Polyvinyl chloride heat stabilisation with calcium zinc stearate packages",
+      "slug": "roughly-forty-and-about-a-dozen-in-market-reports-on-onion-prices",
+      "title": "Roughly forty and about a dozen in market reports on onion prices",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/roughly-forty-and-about-a-dozen-in-market-reports-on-onion-prices/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cathodic-protection-of-buried-steel-pipelines-with-magnesium-anode-blocks",
+      "title": "Cathodic protection of buried steel pipelines with magnesium anode blocks",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cathodic-protection-of-buried-steel-pipelines-with-magnesium-anode-blocks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "absolutely-freezing-and-completely-silent-in-restaurant-reviews-of-winter-terraces",
+      "title": "Absolutely freezing and completely silent in restaurant reviews of winter terraces",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/absolutely-freezing-and-completely-silent-in-restaurant-reviews-of-winter-terraces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes",
+      "title": "Vanadium redox battery electrolyte crossover through ion exchange membranes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nickel-cadmium-battery-charging-reactions-and-cadmium-hydroxide-conversion",
+      "title": "Nickel cadmium battery charging reactions and cadmium hydroxide conversion",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-cadmium-battery-charging-reactions-and-cadmium-hydroxide-conversion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "frankly-and-honestly-at-the-start-of-podcast-answers-about-failure",
+      "title": "Frankly and honestly at the start of podcast answers about failure",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/frankly-and-honestly-at-the-start-of-podcast-answers-about-failure/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sulfated-zirconia-isomerisation-of-normal-butane-toward-isobutane",
+      "title": "Sulfated zirconia isomerisation of normal butane toward isobutane",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sulfated-zirconia-isomerisation-of-normal-butane-toward-isobutane/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gold-nanoparticle-oxidation-of-carbon-monoxide-at-ambient-temperature",
+      "title": "Gold nanoparticle oxidation of carbon monoxide at ambient temperature",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gold-nanoparticle-oxidation-of-carbon-monoxide-at-ambient-temperature/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "by-this-time-next-year-in-future-perfect-plans-at-a-retirement-seminar",
+      "title": "By this time next year in future perfect plans at a retirement seminar",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/by-this-time-next-year-in-future-perfect-plans-at-a-retirement-seminar/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shall-i-carry-that-when-porters-help-travellers-at-a-country-station",
+      "title": "Shall I carry that when porters help travellers at a country station",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/shall-i-carry-that-when-porters-help-travellers-at-a-country-station/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chromium-oxide-dehydrogenation-of-propane-toward-propylene-in-moving-beds",
+      "title": "Chromium oxide dehydrogenation of propane toward propylene in moving beds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chromium-oxide-dehydrogenation-of-propane-toward-propylene-in-moving-beds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "must-have-left-already-in-deduction-notes-kept-by-a-station-detective",
+      "title": "Must have left already in deduction notes kept by a station detective",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/must-have-left-already-in-deduction-notes-kept-by-a-station-detective/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "platinum-rhenium-reforming-of-naphtha-toward-aromatic-rich-reformate",
+      "title": "Platinum rhenium reforming of naphtha toward aromatic rich reformate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/platinum-rhenium-reforming-of-naphtha-toward-aromatic-rich-reformate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

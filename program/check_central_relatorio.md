@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 19:20:09 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 19:23:55 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20184
+- catalogo_total: 20212
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 19:20:09 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18618
+- restantes: 18622
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18618
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18622
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 19:20:09 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS gogol-refusing-the-name-his-parents-carried-from-calcutta
-- titulo: Gogol refusing the name his parents carried from Calcutta
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/gogol-refusing-the-name-his-parents-carried-from-calcutta/
-- erro: nenhum
-
-### PASS abel-returning-mute-to-a-pueblo-after-war-and-prison
-- titulo: Abel returning mute to a pueblo after war and prison
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/abel-returning-mute-to-a-pueblo-after-war-and-prison/
-- erro: nenhum
-
-### PASS mizoguchi-circling-a-golden-pavilion-he-cannot-possess
-- titulo: Mizoguchi circling a golden pavilion he cannot possess
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/mizoguchi-circling-a-golden-pavilion-he-cannot-possess/
-- erro: nenhum
-
-### PASS magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia
-- titulo: Magnesium hydroxide precipitation from seawater bitterns toward refractory magnesia
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia/
-- erro: nenhum
-
-### PASS lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality
-- titulo: Lime calcination in rotary kilns toward reactive quicklime quality
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality/
-- erro: nenhum
-
-### PASS tereza-arriving-with-a-suitcase-at-the-door-of-tomas
-- titulo: Tereza arriving with a suitcase at the door of Tomas
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/tereza-arriving-with-a-suitcase-at-the-door-of-tomas/
-- erro: nenhum
-
-### PASS borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces
-- titulo: Borosilicate glass melting and boron volatilisation in oxy fuel furnaces
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces/
-- erro: nenhum
-
-### PASS hans-castorp-staying-seven-years-above-a-sanatorium-valley
-- titulo: Hans Castorp staying seven years above a sanatorium valley
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-staying-seven-years-above-a-sanatorium-valley/
-- erro: nenhum
-
-### PASS graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes
-- titulo: Graphene oxide reduction with ascorbic acid toward conductive ink pastes
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes/
-- erro: nenhum
-
-### PASS maya-memorizing-poems-behind-the-counter-in-stamps
-- titulo: Maya memorizing poems behind the counter in Stamps
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/maya-memorizing-poems-behind-the-counter-in-stamps/
-- erro: nenhum
-
-### PASS perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks
-- titulo: Perovskite solar absorber crystallisation from lead iodide precursor inks
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks/
-- erro: nenhum
-
-### PASS esperanza-counting-windows-she-will-one-day-own-on-mango-street
-- titulo: Esperanza counting windows she will one day own on Mango Street
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/esperanza-counting-windows-she-will-one-day-own-on-mango-street/
-- erro: nenhum
-
-### PASS sol-gel-silica-coating-transparency-on-solar-cover-glass-panes
-- titulo: Sol gel silica coating transparency on solar cover glass panes
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-coating-transparency-on-solar-cover-glass-panes/
-- erro: nenhum
-
-### PASS a-city-going-blind-ward-by-ward-behind-quarantine-walls
-- titulo: A city going blind ward by ward behind quarantine walls
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-city-going-blind-ward-by-ward-behind-quarantine-walls/
-- erro: nenhum
-
-### PASS whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk
-- titulo: Whether or if after ask in reported questions at a border interview desk
+### PASS despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall
+- titulo: Despite the rain and in spite of delays in grant applications for a village hall
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk/
+- url: https://andradepsa.github.io/dragonfly-english/articles/despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall/
 - erro: nenhum
 
-### PASS hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules
-- titulo: Hydrothermal synthesis of hydroxyapatite powder toward bone graft granules
+### PASS butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds
+- titulo: Butyl rubber vulcanisation with sulfur accelerators in inner tube compounds
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds/
 - erro: nenhum
 
-### PASS what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers
-- titulo: What I need is a quieter room in pseudo clefts from tenants seeking transfers
+### PASS urea-formaldehyde-foam-insulation-ageing-and-formaldehyde-emission-decay
+- titulo: Urea formaldehyde foam insulation ageing and formaldehyde emission decay
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/urea-formaldehyde-foam-insulation-ageing-and-formaldehyde-emission-decay/
+- erro: nenhum
+
+### PASS chicken-soup-and-stone-wall-as-noun-pairs-on-a-cafe-menu-board
+- titulo: Chicken soup and stone wall as noun pairs on a cafe menu board
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers/
+- url: https://andradepsa.github.io/dragonfly-english/articles/chicken-soup-and-stone-wall-as-noun-pairs-on-a-cafe-menu-board/
 - erro: nenhum
 
-### PASS melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles
-- titulo: Melamine resin tableware moulding compound cure under heated press cycles
+### PASS phenol-formaldehyde-resole-resin-curing-in-plywood-adhesive-lines
+- titulo: Phenol formaldehyde resole resin curing in plywood adhesive lines
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/phenol-formaldehyde-resole-resin-curing-in-plywood-adhesive-lines/
 - erro: nenhum
 
-### PASS provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements
-- titulo: Provided that the hall stays dry in conditions written into rental agreements
+### PASS hydrogen-evolution-on-molybdenum-sulfur-catalyst-edges-in-acidic-electrolytes
+- titulo: Hydrogen evolution on molybdenum sulfur catalyst edges in acidic electrolytes
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-evolution-on-molybdenum-sulfur-catalyst-edges-in-acidic-electrolytes/
+- erro: nenhum
+
+### PASS scissors-trousers-and-glasses-on-a-tailor-counter-beside-pattern-books
+- titulo: Scissors trousers and glasses on a tailor counter beside pattern books
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements/
+- url: https://andradepsa.github.io/dragonfly-english/articles/scissors-trousers-and-glasses-on-a-tailor-counter-beside-pattern-books/
 - erro: nenhum
 
-### PASS cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets
-- titulo: Cellulose nanocrystal reinforcement inside polylactic acid composite sheets
+### PASS supercapacitor-activated-carbon-electrodes-in-organic-carbonate-electrolytes
+- titulo: Supercapacitor activated carbon electrodes in organic carbonate electrolytes
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/supercapacitor-activated-carbon-electrodes-in-organic-carbonate-electrolytes/
 - erro: nenhum
 
-### PASS as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters
-- titulo: As if the sea were glass in similes used by harbour weather presenters
+### PASS someone-has-left-an-umbrella-in-lost-property-notices-at-a-leisure-centre
+- titulo: Someone has left an umbrella in lost property notices at a leisure centre
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters/
+- url: https://andradepsa.github.io/dragonfly-english/articles/someone-has-left-an-umbrella-in-lost-property-notices-at-a-leisure-centre/
 - erro: nenhum
 
-### PASS acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers
-- titulo: Acrylic pressure sensitive adhesive tack from butyl acrylate copolymers
+### PASS electrodeposition-of-zinc-nickel-alloy-coatings-from-alkaline-cyanide-baths
+- titulo: Electrodeposition of zinc nickel alloy coatings from alkaline cyanide baths
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/electrodeposition-of-zinc-nickel-alloy-coatings-from-alkaline-cyanide-baths/
 - erro: nenhum
 
-### PASS in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist
-- titulo: In case the river rises in precaution clauses on a camping checklist
+### PASS each-other-and-one-another-in-wedding-speeches-by-lifelong-friends
+- titulo: Each other and one another in wedding speeches by lifelong friends
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist/
+- url: https://andradepsa.github.io/dragonfly-english/articles/each-other-and-one-another-in-wedding-speeches-by-lifelong-friends/
 - erro: nenhum
 
-### PASS polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages
-- titulo: Polyvinyl chloride heat stabilisation with calcium zinc stearate packages
+### PASS roughly-forty-and-about-a-dozen-in-market-reports-on-onion-prices
+- titulo: Roughly forty and about a dozen in market reports on onion prices
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/roughly-forty-and-about-a-dozen-in-market-reports-on-onion-prices/
+- erro: nenhum
+
+### PASS cathodic-protection-of-buried-steel-pipelines-with-magnesium-anode-blocks
+- titulo: Cathodic protection of buried steel pipelines with magnesium anode blocks
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cathodic-protection-of-buried-steel-pipelines-with-magnesium-anode-blocks/
+- erro: nenhum
+
+### PASS absolutely-freezing-and-completely-silent-in-restaurant-reviews-of-winter-terraces
+- titulo: Absolutely freezing and completely silent in restaurant reviews of winter terraces
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/absolutely-freezing-and-completely-silent-in-restaurant-reviews-of-winter-terraces/
+- erro: nenhum
+
+### PASS vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes
+- titulo: Vanadium redox battery electrolyte crossover through ion exchange membranes
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes/
+- erro: nenhum
+
+### PASS nickel-cadmium-battery-charging-reactions-and-cadmium-hydroxide-conversion
+- titulo: Nickel cadmium battery charging reactions and cadmium hydroxide conversion
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-cadmium-battery-charging-reactions-and-cadmium-hydroxide-conversion/
+- erro: nenhum
+
+### PASS frankly-and-honestly-at-the-start-of-podcast-answers-about-failure
+- titulo: Frankly and honestly at the start of podcast answers about failure
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/frankly-and-honestly-at-the-start-of-podcast-answers-about-failure/
+- erro: nenhum
+
+### PASS sulfated-zirconia-isomerisation-of-normal-butane-toward-isobutane
+- titulo: Sulfated zirconia isomerisation of normal butane toward isobutane
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sulfated-zirconia-isomerisation-of-normal-butane-toward-isobutane/
+- erro: nenhum
+
+### PASS gold-nanoparticle-oxidation-of-carbon-monoxide-at-ambient-temperature
+- titulo: Gold nanoparticle oxidation of carbon monoxide at ambient temperature
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gold-nanoparticle-oxidation-of-carbon-monoxide-at-ambient-temperature/
+- erro: nenhum
+
+### PASS by-this-time-next-year-in-future-perfect-plans-at-a-retirement-seminar
+- titulo: By this time next year in future perfect plans at a retirement seminar
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/by-this-time-next-year-in-future-perfect-plans-at-a-retirement-seminar/
+- erro: nenhum
+
+### PASS shall-i-carry-that-when-porters-help-travellers-at-a-country-station
+- titulo: Shall I carry that when porters help travellers at a country station
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/shall-i-carry-that-when-porters-help-travellers-at-a-country-station/
+- erro: nenhum
+
+### PASS chromium-oxide-dehydrogenation-of-propane-toward-propylene-in-moving-beds
+- titulo: Chromium oxide dehydrogenation of propane toward propylene in moving beds
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chromium-oxide-dehydrogenation-of-propane-toward-propylene-in-moving-beds/
+- erro: nenhum
+
+### PASS must-have-left-already-in-deduction-notes-kept-by-a-station-detective
+- titulo: Must have left already in deduction notes kept by a station detective
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/must-have-left-already-in-deduction-notes-kept-by-a-station-detective/
+- erro: nenhum
+
+### PASS platinum-rhenium-reforming-of-naphtha-toward-aromatic-rich-reformate
+- titulo: Platinum rhenium reforming of naphtha toward aromatic rich reformate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/platinum-rhenium-reforming-of-naphtha-toward-aromatic-rich-reformate/
 - erro: nenhum
