@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 16:59:09 -03",
+  "gerado_em": "2026-12-25 17:03:02 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19806,
+    "catalogo_total": 19822,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18936
+    "restantes": 18928
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18936",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18928",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,175 +43,10 @@
       ]
     },
     {
-      "slug": "marquesan-valley-chiefdoms-and-breadfruit-pit-stores-near-taiohae",
-      "title": "Marquesan valley chiefdoms and breadfruit pit stores near Taiohae",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/marquesan-valley-chiefdoms-and-breadfruit-pit-stores-near-taiohae/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mexican-hacienda-peon-debt-ledgers-and-tienda-accounts-near-merida",
-      "title": "Mexican hacienda peon debt ledgers and tienda accounts near Merida",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mexican-hacienda-peon-debt-ledgers-and-tienda-accounts-near-merida/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mysore-rocket-corps-pay-rolls-and-arsenal-stores-near-seringapatam",
-      "title": "Mysore rocket corps pay rolls and arsenal stores near Seringapatam",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mysore-rocket-corps-pay-rolls-and-arsenal-stores-near-seringapatam/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "north-west-company-canoe-brigade-wages-and-pemmican-stores-near-fort-william",
-      "title": "North West Company canoe brigade wages and pemmican stores near Fort William",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/north-west-company-canoe-brigade-wages-and-pemmican-stores-near-fort-william/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paraguayan-yerba-mate-obraje-labour-advances-near-asuncion",
-      "title": "Paraguayan yerba mate obraje labour advances near Asuncion",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/paraguayan-yerba-mate-obraje-labour-advances-near-asuncion/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pohnpei-nan-madol-islet-clan-titles-and-feast-tribute-near-kolonia",
-      "title": "Pohnpei Nan Madol islet clan titles and feast tribute near Kolonia",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pohnpei-nan-madol-islet-clan-titles-and-feast-tribute-near-kolonia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scottish-burgh-tolbooth-accounts-and-guild-merchant-dues-near-perth",
-      "title": "Scottish burgh tolbooth accounts and guild merchant dues near Perth",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/scottish-burgh-tolbooth-accounts-and-guild-merchant-dues-near-perth/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sepik-spirit-house-carvers-and-yam-feast-levies-near-wewak",
-      "title": "Sepik spirit house carvers and yam feast levies near Wewak",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sepik-spirit-house-carvers-and-yam-feast-levies-near-wewak/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trobriand-kula-shell-exchange-and-yam-house-stores-near-losuia",
-      "title": "Trobriand kula shell exchange and yam house stores near Losuia",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/trobriand-kula-shell-exchange-and-yam-house-stores-near-losuia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vanuatu-pig-tusk-wealth-grades-and-nakamal-levies-near-port-vila",
-      "title": "Vanuatu pig tusk wealth grades and nakamal levies near Port Vila",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vanuatu-pig-tusk-wealth-grades-and-nakamal-levies-near-port-vila/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "venezuelan-cacao-hacienda-labour-and-port-customs-near-puerto-cabello",
-      "title": "Venezuelan cacao hacienda labour and port customs near Puerto Cabello",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/venezuelan-cacao-hacienda-labour-and-port-customs-near-puerto-cabello/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "auyuittuq-granite-fjords-and-glacier-tongues-near-pangnirtung",
-      "title": "Auyuittuq granite fjords and glacier tongues near Pangnirtung",
+      "slug": "liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo",
+      "title": "Liuwa Plain wildebeest migration and pan grasslands near Kalabo",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/auyuittuq-granite-fjords-and-glacier-tongues-near-pangnirtung/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "bangweulu-swamp-papyrus-channels-and-shoebill-nesting-mounds-near-samfya",
-      "title": "Bangweulu swamp papyrus channels and shoebill nesting mounds near Samfya",
+      "slug": "loktak-phumdi-mats-and-lake-island-homes-near-moirang",
+      "title": "Loktak phumdi mats and lake island homes near Moirang",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bangweulu-swamp-papyrus-channels-and-shoebill-nesting-mounds-near-samfya/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/loktak-phumdi-mats-and-lake-island-homes-near-moirang/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "blyde-river-canyon-potholes-and-grassland-rims-near-graskop",
-      "title": "Blyde River Canyon potholes and grassland rims near Graskop",
+      "slug": "meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat",
+      "title": "Meghalaya living root bridges and limestone gorges near Nongriat",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/blyde-river-canyon-potholes-and-grassland-rims-near-graskop/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "carlsbad-cavern-chambers-and-bat-roosts-near-whites-city",
-      "title": "Carlsbad cavern chambers and bat roosts near Whites City",
+      "slug": "mojave-lava-tubes-and-cinder-cones-near-baker",
+      "title": "Mojave lava tubes and cinder cones near Baker",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/carlsbad-cavern-chambers-and-bat-roosts-near-whites-city/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mojave-lava-tubes-and-cinder-cones-near-baker/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "chiribiquete-tepui-rock-art-and-jungle-rivers-near-san-jose-del-guaviare",
-      "title": "Chiribiquete tepui rock art and jungle rivers near San Jose del Guaviare",
+      "slug": "monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena",
+      "title": "Monte Roraima tepui summit pools and quartzite walls near Santa Elena",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/chiribiquete-tepui-rock-art-and-jungle-rivers-near-san-jose-del-guaviare/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "corcovado-rainforest-and-tapir-wallows-near-puerto-jimenez",
-      "title": "Corcovado rainforest and tapir wallows near Puerto Jimenez",
+      "slug": "musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab",
+      "title": "Musandam drowned valley inlets and limestone headlands near Khasab",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/corcovado-rainforest-and-tapir-wallows-near-puerto-jimenez/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "dartmoor-granite-tors-and-blanket-bog-near-princetown",
-      "title": "Dartmoor granite tors and blanket bog near Princetown",
+      "slug": "naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen",
+      "title": "Naeroyfjord narrow inlets and goat pastures near Gudvangen",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dartmoor-granite-tors-and-blanket-bog-near-princetown/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "dovrefjell-musk-ox-tundra-and-birch-scrub-near-dombas",
-      "title": "Dovrefjell musk ox tundra and birch scrub near Dombas",
+      "slug": "skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross",
+      "title": "Skeleton Coast seal colonies and gravel plains near Cape Cross",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dovrefjell-musk-ox-tundra-and-birch-scrub-near-dombas/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "fernando-de-noronha-volcanic-islets-and-turtle-bays-near-vila-dos-remedios",
-      "title": "Fernando de Noronha volcanic islets and turtle bays near Vila dos Remedios",
+      "slug": "taal-volcano-island-crater-lake-near-talisay",
+      "title": "Taal volcano island crater lake near Talisay",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fernando-de-noronha-volcanic-islets-and-turtle-bays-near-vila-dos-remedios/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/taal-volcano-island-crater-lake-near-talisay/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point",
-      "title": "Gros Morne tablelands mantle rocks and fjord shores near Woody Point",
+      "slug": "velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar",
+      "title": "Velavadar blackbuck grassland and saline depressions near Bhavnagar",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "hortobagy-puszta-grassland-and-crane-roosts-near-debrecen",
-      "title": "Hortobagy puszta grassland and crane roosts near Debrecen",
+      "slug": "wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi",
+      "title": "Wadi Shab travertine pools and date palm channels near Tiwi",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/hortobagy-puszta-grassland-and-crane-roosts-near-debrecen/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu",
-      "title": "Kata Tjuta domes and gorge waterholes near Mutitjulu",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu/",
+      "slug": "armoured-algal-thecal-plates-and-red-tide-toxin-production",
+      "title": "Armoured algal thecal plates and red tide toxin production",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/armoured-algal-thecal-plates-and-red-tide-toxin-production/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +223,175 @@
       "erros": []
     },
     {
-      "slug": "komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang",
-      "title": "Komodo savanna hills and dragon prey meadows near Loh Liang",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang/",
+      "slug": "brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily",
+      "title": "Brachiopod lophophore feeding inside hinged shell valves daily",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels",
+      "title": "Bullet ant venom peptides prolonging pain through sodium channels",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chameleon-iridophore-crystal-lattices-tuning-skin-colour-change",
+      "title": "Chameleon iridophore crystal lattices tuning skin colour change",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chameleon-iridophore-crystal-lattices-tuning-skin-colour-change/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cicada-tymbal-buckling-producing-loud-calling-song-pulses",
+      "title": "Cicada tymbal buckling producing loud calling song pulses",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cicada-tymbal-buckling-producing-loud-calling-song-pulses/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "climbing-perch-opercular-chambers-surviving-overland-drought-journeys",
+      "title": "Climbing perch opercular chambers surviving overland drought journeys",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/climbing-perch-opercular-chambers-surviving-overland-drought-journeys/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally",
+      "title": "Clubmoss strobili releasing spores from microphyll axils seasonally",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water",
+      "title": "Coelacanth lipid rich swim bladder buoyancy in deep water",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts",
+      "title": "Coral polyp skeleton deposition under aragonite saturation shifts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ephemeroptera-subimago-moult-enabling-brief-adult-mating-season",
+      "title": "Ephemeroptera subimago moult enabling brief adult mating season",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ephemeroptera-subimago-moult-enabling-brief-adult-mating-season/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "giant-sequoia-bark-insulating-cambium-during-crown-blazes",
+      "title": "Giant sequoia bark insulating cambium during crown blazes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/giant-sequoia-bark-insulating-cambium-during-crown-blazes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage",
+      "title": "Horsetail silica ridged stems resisting herbivore grazing damage",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts",
+      "title": "Kissing bug gut symbionts provisioning B vitamins to hosts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
