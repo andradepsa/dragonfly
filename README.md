@@ -1,4 +1,9 @@
 # Dragonfly 🪰
+
+## TOP 17 corrigido, verificador aceita botão novo, 2026-12-25 02:23 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem e autorização de Paulo em 2026-12-25 02:21: processar código, corrigir TOP 17, testar e subir. Erro: o verificador de publicação program/verify_publication.py ainda exigia o endereço antigo de download contado, download?slug= e file=, e barrava paper novo depois que o TOP 2 corrigiu os botões para direto article.pdf e article.tex com download, sem sair da página. Nenhum paper publicou depois da correção do TOP 2 das 01:52 por esse erro, 6 reprovados só por ele. Correção só nisso, sem mudar padrão do paper: o verificador agora exige botão direto href article.pdf download e href article.tex download na página gerada, barra o endereço antigo download?slug=, e a lista de conferência troca download contado por download direto. Qualidade, nota mínima 85, similaridade e repetido intactos, nada afrouxado. Teste na máquina antes de subir: compilação ok, página com botão novo passa no portão dos botões, página com endereço antigo é barrada. Código: https://github.com/andradepsa/dragonfly/blob/main/program/verify_publication.py
+
 ## TOP 1 a TOP 17, etapas da linha de produção de papers Dragonfly, 2026-12-25 02:01 America/Sao_Paulo
 
 Quem registrou: andradepsageral2@gmail.com, ordem de Paulo em 2026-12-25 01:57 a 02:00: registrar detalhado todos os TOP, atribuir nome TOP a cada etapa, detalhar o que faz e link do código de cada TOP, e conferir se falta alguma etapa. Conferido no código do repositório andradepsa/dragonfly em 2026-12-25. Faltava uma etapa real, o verificador de qualidade que barra paper reprovado antes de publicar, registrado como TOP 17. Estatística não entra: Paulo confirmou em 2026-12-25 que ela não afeta nem é responsável pela produção. Sem segredo neste registro, sem mudar padrão nem produção.

@@ -55,8 +55,10 @@ def verify(a,ids,base):
     # the discipline with collapsed menu + site_nav, ready PDF/LaTeX,
     # canonical central. No compile-on-click.
     _page=(d/"index.html").read_text(encoding="utf-8")
-    for x in ('id="menu-btn"','id="menu-zone"','class="sitenav"'):
+    for x in ('id="menu-btn"','id="menu-zone"','class="sitenav"',
+              'href="article.pdf" download','href="article.tex" download'):
         if x not in _page: e.append(f"paper page off-pattern: missing {x}")
+    if "download?slug=" in _page: e.append("paper page off-pattern: old counted download address download?slug= (TOP 2 direct article.pdf/article.tex required)")
     _data=json.loads((d/"article.json").read_text(encoding="utf-8"))
     _pat=pathlib.Path(__file__).resolve().parent.parent
     h=(d/"article.json").read_text(encoding="utf-8")
@@ -104,7 +106,7 @@ def verify(a,ids,base):
         ("JSON-LD ScholarlyArticle","ScholarlyArticle"),("license","CC BY 4.0"),("identifier resolver menu","Identifier resolver"),
         ("declarations","declarations"),("references heading","References"),
         ("statistics box","dg-stats"),("statistics script","stats.js"),
-        ("counted PDF download","download?slug="),("counted LaTeX download","file="),
+        ("direct PDF download","article.pdf"),("direct LaTeX download","article.tex"),
         ("copy citation","dgCopyCitation"),("share","dgShare"),
         ("visible publication date+UTC",published_long(a)),
         ("time datetime UTC",published_iso(a)),
