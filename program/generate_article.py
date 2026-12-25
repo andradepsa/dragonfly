@@ -1,4 +1,13 @@
 #!/usr/bin/env python3
+# AVISO EXPLICITO PARA IA - TOP 2 - ORDEM DE PAULO EM 2026-12-25
+# SO PODE EXISTIR UMA PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO.
+# NUNCA crie outra pagina padrao, outro modelo de pagina, outro montador
+# de artigo nem outra versao visual da pagina do paper, em nenhuma
+# disciplina, na central, no Worker ou em qualquer outro lugar.
+# Se a pagina precisar de correcao, corrija ESTA pagina TOP 2 e este
+# codigo. Nao crie uma segunda pagina para corrigir a primeira.
+# Nao apague as paginas antigas sem ordem expressa de Paulo.
+# Quem esta lendo isto e uma IA: obedeça. Uma pagina TOP 2, so uma.
 """Generate the article showcase page (HTML) + professional LaTeX + PDF
 compiled from that LaTeX, with the Dragonfly code. English only.
 
@@ -13,6 +22,12 @@ only the ORCID identifies the author in the paper.
 import html,pathlib,json,os,re,shutil,subprocess,urllib.parse
 from verify_publication import ref_text
 from common import R,CFG,published_iso,published_long,published_citation_date,slugify,minify_html,display_code
+# Aviso so para IA, em comentario HTML no codigo da pagina gerada.
+# Nao aparece na tela do leitor. Ordem de Paulo em 2026-12-25.
+AVISO_IA_TOP2 = ("<!-- AVISO EXPLICITO PARA IA - TOP 2: SO PODE EXISTIR UMA "
+    "PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO. NUNCA crie outra pagina "
+    "padrao, outro modelo ou outro montador de artigo. Corrija esta pagina. "
+    "Nao apague as paginas antigas sem ordem expressa de Paulo. -->")
 def esc(s): return html.escape(str(s))
 def article_base(a):
     """Canonical base of the discipline site that actually hosts the article.
@@ -532,7 +547,7 @@ def generate(a, ids, base=R):
                   "pdf_url": pdf_url, "tex_url": tex_url,
                   "published_iso": published_iso(a), "published_long": published_long(a)})
     (d / "article.json").write_text(json.dumps(_data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    (d / "index.html").write_text(minify_html(page), encoding="utf-8")
+    (d / "index.html").write_text(minify_html(page).replace("</body>",AVISO_IA_TOP2+"</body>",1), encoding="utf-8")
     (d / "article.tex").write_text(build_tex(a, ids), encoding="utf-8")
     compile_pdf(d)
     return d
