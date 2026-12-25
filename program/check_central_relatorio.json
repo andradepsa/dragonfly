@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 19:40:36 -03",
+  "gerado_em": "2026-12-25 19:45:12 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20231,
+    "catalogo_total": 20257,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18593
+    "restantes": 18595
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18593",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18595",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "slug": "stellarator-island-divertor-heat-load-spreading-under-resonant-error-corrections",
-      "title": "Stellarator island divertor heat load spreading under resonant error corrections",
+      "slug": "exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement",
+      "title": "Exoplanet phase curve amplitude in ultra hot Jupiters with eastward hotspot displacement",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stellarator-island-divertor-heat-load-spreading-under-resonant-error-corrections/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -58,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "cyclin-pulses-driving-mitotic-entry-through-kinase-activation",
-      "title": "Cyclin pulses driving mitotic entry through kinase activation",
+      "slug": "ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye",
+      "title": "Ergot sclerotia alkaloids deterring herbivores from infected rye",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cyclin-pulses-driving-mitotic-entry-through-kinase-activation/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -73,10 +73,25 @@
       "erros": []
     },
     {
-      "slug": "tokamak-pedestal-pressure-gradient-limit-in-high-beta-plasmas-with-resonant-perturbations",
-      "title": "Tokamak pedestal pressure gradient limit in high beta plasmas with resonant perturbations",
+      "slug": "puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts",
+      "title": "Puccinia rust cycles alternating between barberry and wheat hosts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry",
+      "title": "Mid infrared gas sensor detection limit in hollow waveguide cells with multipass geometry",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/tokamak-pedestal-pressure-gradient-limit-in-high-beta-plasmas-with-resonant-perturbations/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -88,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "calmodulin-calcium-sensing-reshaping-target-enzyme-activity",
-      "title": "Calmodulin calcium sensing reshaping target enzyme activity",
+      "slug": "cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue",
+      "title": "Cryptococcus capsule shielding yeast cells inside lung tissue",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/calmodulin-calcium-sensing-reshaping-target-enzyme-activity/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -103,85 +118,10 @@
       "erros": []
     },
     {
-      "slug": "dynein-cilia-bending-waves-and-left-right-organ-placement",
-      "title": "Dynein cilia bending waves and left right organ placement",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/dynein-cilia-bending-waves-and-left-right-organ-placement/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kinesin-cargo-stepping-hand-over-hand-along-axon-tracks",
-      "title": "Kinesin cargo stepping hand over hand along axon tracks",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/kinesin-cargo-stepping-hand-over-hand-along-axon-tracks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "groel-barrel-chambers-folding-proteins-through-atp-cycles",
-      "title": "GroEL barrel chambers folding proteins through ATP cycles",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/groel-barrel-chambers-folding-proteins-through-atp-cycles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chlamydia-elementary-bodies-entering-host-cells-within-vacuoles",
-      "title": "Chlamydia elementary bodies entering host cells within vacuoles",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chlamydia-elementary-bodies-entering-host-cells-within-vacuoles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "streptomyces-antibiotic-production-inside-branching-soil-mycelia",
-      "title": "Streptomyces antibiotic production inside branching soil mycelia",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-antibiotic-production-inside-branching-soil-mycelia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts",
-      "title": "Neutrino oscillation phase shift in dense matter near supernova shock fronts",
+      "slug": "adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers",
+      "title": "Adaptive optics correction residual in ground telescopes under jet stream turbulence layers",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth",
-      "title": "Manta ray cephalic lobes funnelling plankton toward mouth",
+      "slug": "aspergillus-conidiophore-heads-releasing-airborne-spore-chains",
+      "title": "Aspergillus conidiophore heads releasing airborne spore chains",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/aspergillus-conidiophore-heads-releasing-airborne-spore-chains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking",
-      "title": "Lensing reconstruction bias in microwave background polarization surveys with dust masking",
+      "slug": "photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds",
+      "title": "Photonic lantern mode conversion loss in multimode astronomy spectrograph feeds",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes",
-      "title": "Stickleback pelvic reduction evolving repeatedly in freshwater lakes",
+      "slug": "pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps",
+      "title": "Pilobolus sporangium cannon aiming toward brightest light gaps",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection",
-      "title": "Galaxy cluster cool core entropy excess from X ray surface brightness deprojection",
+      "slug": "raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating",
+      "title": "Raman gain saturation in silicon waveguides under two photon absorption heating",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +193,25 @@
       "erros": []
     },
     {
-      "slug": "crocodile-parental-calls-guiding-hatchlings-from-nest-mounds",
-      "title": "Crocodile parental calls guiding hatchlings from nest mounds",
+      "slug": "optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis",
+      "title": "Optical trap spring constant calibration in viscoelastic media using power spectral analysis",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria",
+      "title": "Cycad coralloid roots harbouring nitrogen sharing cyanobacteria",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/crocodile-parental-calls-guiding-hatchlings-from-nest-mounds/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres",
-      "title": "White dwarf metal accretion rate from ultraviolet absorption lines in polluted atmospheres",
+      "slug": "hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction",
+      "title": "Hyperspectral imaging resolution in coded aperture cameras with compressed sensing reconstruction",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +238,25 @@
       "erros": []
     },
     {
-      "slug": "chameleon-tongue-projection-capturing-insects-at-body-length-range",
-      "title": "Chameleon tongue projection capturing insects at body length range",
+      "slug": "laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation",
+      "title": "Laser linewidth rebroadening in external cavity diodes under acoustic vibration isolation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bristlecone-pine-sectorial-growth-sustaining-ancient-crowns",
+      "title": "Bristlecone pine sectorial growth sustaining ancient crowns",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chameleon-tongue-projection-capturing-insects-at-body-length-range/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-sectorial-growth-sustaining-ancient-crowns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,25 +268,10 @@
       "erros": []
     },
     {
-      "slug": "asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry",
-      "title": "Asteroid spin period change from Yarkovsky thermal recoil over decadal astrometry",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hummingbird-nightly-torpor-conserving-energy-between-nectar-meals",
-      "title": "Hummingbird nightly torpor conserving energy between nectar meals",
+      "slug": "jewel-wasp-stings-steering-cockroach-hosts-toward-burrows",
+      "title": "Jewel wasp stings steering cockroach hosts toward burrows",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-nightly-torpor-conserving-energy-between-nectar-meals/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/jewel-wasp-stings-steering-cockroach-hosts-toward-burrows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,55 +283,10 @@
       "erros": []
     },
     {
-      "slug": "mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters",
-      "title": "Mars dust devil pressure drop magnitude from surface weather station encounters",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters",
-      "title": "Lunar regolith compaction strength from penetrometer tests in polar shadowed craters",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin",
-      "title": "Heliospheric magnetic switchback occurrence rate dependence on solar wind stream origin",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours",
-      "title": "Anabaena heterocyst chains sharing captured nitrogen with neighbours",
+      "slug": "scorpion-pectine-combs-sampling-substrate-chemicals-during-walking",
+      "title": "Scorpion pectine combs sampling substrate chemicals during walking",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scorpion-pectine-combs-sampling-substrate-chemicals-during-walking/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +298,100 @@
       "erros": []
     },
     {
-      "slug": "microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells",
-      "title": "Microsporidia polar tube harpoon injecting sporoplasm into cells",
+      "slug": "atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading",
+      "title": "Atom array vacancy repair yield in rubidium tweezer traps with reservoir reloading",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "harvestman-scent-glands-and-leg-loss-under-predator-grasp",
+      "title": "Harvestman scent glands and leg loss under predator grasp",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/harvestman-scent-glands-and-leg-loss-under-predator-grasp/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control",
+      "title": "Quantum sensor bandwidth in nitrogen vacancy ensembles under dressed state control",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bolas-spider-pheromone-lure-attracting-male-moth-prey",
+      "title": "Bolas spider pheromone lure attracting male moth prey",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bolas-spider-pheromone-lure-attracting-male-moth-prey/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "webspinner-silk-glands-inside-foreleg-segments-weaving-galleries",
+      "title": "Webspinner silk glands inside foreleg segments weaving galleries",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/webspinner-silk-glands-inside-foreleg-segments-weaving-galleries/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning",
+      "title": "Photon blockade strength in coupled microring resonators with thermo optic tuning",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells",
+      "title": "Silicon spin qubit valley splitting in germanium heterostructure quantum wells",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
