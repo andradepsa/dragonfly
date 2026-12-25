@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Dragonfly volume flip (Paulo 2026-12-24, andradepsageral2@gmail.com).
 
-Second folders already exist. This program is the missing link the audit
+Second and third folders already exist (third created 2026-12-25 03:29
+by order of Paulo: when the second fills 1 GB it flips to the third).
+This program is the missing link the audit
 found: it READS volumes.json, measures the ACTIVE volume of the central
 and of each of the 14 disciplines, and when the active volume reaches
 1 GB it flips `active` to the already-created next volume. The old
@@ -43,6 +45,7 @@ def flip(vol, sizes):
             base = nxt.rsplit("-", 1)[0] if nxt.rsplit("-",1)[-1].isdigit() else nxt
             num = int(nxt.rsplit("-",1)[-1]) + 1 if nxt.rsplit("-",1)[-1].isdigit() else 2
             e["next"] = f"{base}-{num}"
+            e["after_next"] = f"{base}-{num + 1}"
             flips.append((name, active, nxt, size))
             print(f"{name}: VIRADA {active} -> {nxt} (antiga continua em volumes={e['volumes']}); proxima a criar antes de precisar: {e['next']}")
         else:
@@ -76,9 +79,16 @@ def test():
         assert flips == [(name, e["active"], e["next"], LIMIT)], (name, flips)
         assert got["active"] == e["next"] and e["active"] in got["volumes"], (name, got)
         assert got["next"].endswith("-3"), (name, got)
+        assert got["after_next"].endswith("-4"), (name, got)
+        # chain: second volume full -> flips to the already-created third
+        v4, flips4, _ = flip(v3, {got["active"]: LIMIT})
+        got4 = dict(entries(v4))[name]
+        assert flips4 == [(name, got["active"], got["next"], LIMIT)], (name, flips4)
+        assert got4["active"].endswith("-3") and got4["next"].endswith("-4"), (name, got4)
+        assert e["active"] in got4["volumes"] and got["active"] in got4["volumes"], (name, got4)
         ok += 1
-        print(f"TESTE OK {name}: {e['active']} -> {got['active']}, antiga chamada, proxima {got['next']}")
-    print(f"TESTE FINAL: {ok}/15 viradas provadas (central + 14 disciplinas), abaixo de 1 GB nenhuma vira")
+        print(f"TESTE OK {name}: {e['active']} -> {got['active']} -> {got4['active']}, antigas chamadas, proxima {got4['next']}")
+    print(f"TESTE FINAL: {ok}/15 cadeias 1->2->3 provadas (central + 14 disciplinas), abaixo de 1 GB nenhuma vira")
     return 0
 
 def main():
