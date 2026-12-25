@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 15:00:19 -03",
+  "gerado_em": "2026-12-25 15:05:18 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19443,
+    "catalogo_total": 19453,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19149
+    "restantes": 19135
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19149",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19135",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,205 +43,10 @@
       ]
     },
     {
-      "slug": "fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon",
-      "title": "Fazer calor and the shoppers seeking shade under awnings at noon",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind",
-      "title": "Fazer frio and the commuters buttoning coats against a dawn wind",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus",
-      "title": "Ficar em pe and the passengers swaying in a crowded evening bus",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch",
-      "title": "Outro dia and the neighbour retelling a storm story on a porch",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners",
-      "title": "Passo a passo and the dance teacher counting beats for beginners",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pegar-leve-and-the-coach-lowering-drills-after-a-player-limps",
-      "title": "Pegar leve and the coach lowering drills after a player limps",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pegar-leve-and-the-coach-lowering-drills-after-a-player-limps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train",
-      "title": "Perder a hora and the clerk sprinting toward a departing morning train",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride",
-      "title": "Sair bem and the wedding cake surviving a bumpy van ride",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-problema-and-the-clerk-changing-a-ticket-without-a-fee",
-      "title": "Sem problema and the clerk changing a ticket without a fee",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-problema-and-the-clerk-changing-a-ticket-without-a-fee/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train",
-      "title": "Sentir falta and the migrant hearing a hometown accent on a train",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck",
-      "title": "Ter frio and the swimmer shivering on a windy pool deck",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels",
-      "title": "Ter pressa and the courier weaving through market crowds with parcels",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away",
-      "title": "Voltar para casa and the sailor seeing harbour lights after months away",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery",
-      "title": "After she had counted the till she locked the shop in routines at a corner grocery",
+      "slug": "rather-than-queue-twice-she-bought-both-tickets-in-choices-at-a-ferry-terminal",
+      "title": "Rather than queue twice she bought both tickets in choices at a ferry terminal",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/rather-than-queue-twice-she-bought-both-tickets-in-choices-at-a-ferry-terminal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio",
-      "title": "By the time the kiln cools the glaze will have settled in notes from a pottery studio",
+      "slug": "she-is-used-to-rising-before-dawn-in-routines-of-a-dairy-farmer",
+      "title": "She is used to rising before dawn in routines of a dairy farmer",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/she-is-used-to-rising-before-dawn-in-routines-of-a-dairy-farmer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock",
-      "title": "Cannot lift the crate let alone carry it in refusals at a warehouse dock",
+      "slug": "she-whispered-so-that-the-baby-would-sleep-in-evenings-at-a-terraced-house",
+      "title": "She whispered so that the baby would sleep in evenings at a terraced house",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/she-whispered-so-that-the-baby-would-sleep-in-evenings-at-a-terraced-house/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk",
-      "title": "Could you tell me where the archive is in requests at a county library desk",
+      "slug": "swimming-before-breakfast-cleared-her-head-in-routines-at-a-lakeside-hostel",
+      "title": "Swimming before breakfast cleared her head in routines at a lakeside hostel",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/swimming-before-breakfast-cleared-her-head-in-routines-at-a-lakeside-hostel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath",
-      "title": "He paused to tie his bootlace in walks along a canal towpath",
+      "slug": "take-a-torch-in-case-the-lane-floods-in-advice-from-a-hill-farmer",
+      "title": "Take a torch in case the lane floods in advice from a hill farmer",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/take-a-torch-in-case-the-lane-floods-in-advice-from-a-hill-farmer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "he-prefers-cycling-to-driving-in-habits-of-a-district-nurse",
-      "title": "He prefers cycling to driving in habits of a district nurse",
+      "slug": "the-bridge-is-said-to-date-from-roman-times-in-guidebooks-at-a-river-crossing",
+      "title": "The bridge is said to date from Roman times in guidebooks at a river crossing",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/he-prefers-cycling-to-driving-in-habits-of-a-district-nurse/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-bridge-is-said-to-date-from-roman-times-in-guidebooks-at-a-river-crossing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper",
-      "title": "If the hall were larger we would invite the whole street in plans for a harvest supper",
+      "slug": "the-train-stops-at-milltown-does-it-not-in-questions-on-a-branch-line-platform",
+      "title": "The train stops at Milltown does it not in questions on a branch line platform",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-train-stops-at-milltown-does-it-not-in-questions-on-a-branch-line-platform/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club",
-      "title": "If the map had been clearer we would not have missed the ford in recollections of a walking club",
+      "slug": "the-twins-blamed-each-other-for-the-broken-gate-in-quarrels-on-a-farm-lane",
+      "title": "The twins blamed each other for the broken gate in quarrels on a farm lane",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-twins-blamed-each-other-for-the-broken-gate-in-quarrels-on-a-farm-lane/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "it-has-been-raining-since-dawn-in-reports-from-a-moorland-weather-station",
-      "title": "It has been raining since dawn in reports from a moorland weather station",
+      "slug": "unless-the-wind-drops-the-boats-stay-ashore-in-briefings-at-a-sailing-club",
+      "title": "Unless the wind drops the boats stay ashore in briefings at a sailing club",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/it-has-been-raining-since-dawn-in-reports-from-a-moorland-weather-station/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/unless-the-wind-drops-the-boats-stay-ashore-in-briefings-at-a-sailing-club/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "it-was-the-night-porter-who-found-the-keys-in-reports-from-a-railway-hotel",
-      "title": "It was the night porter who found the keys in reports from a railway hotel",
+      "slug": "watch-out-the-ladder-is-going-to-slip-in-warnings-at-a-theatre-workshop",
+      "title": "Watch out the ladder is going to slip in warnings at a theatre workshop",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/it-was-the-night-porter-who-found-the-keys-in-reports-from-a-railway-hotel/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/watch-out-the-ladder-is-going-to-slip-in-warnings-at-a-theatre-workshop/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +193,205 @@
       "erros": []
     },
     {
-      "slug": "only-after-the-frost-lifted-did-seedlings-emerge-in-logs-from-a-rooftop-greenhouse",
-      "title": "Only after the frost lifted did seedlings emerge in logs from a rooftop greenhouse",
+      "slug": "what-the-stew-needs-is-another-hour-in-advice-from-a-canteen-cook",
+      "title": "What the stew needs is another hour in advice from a canteen cook",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/only-after-the-frost-lifted-did-seedlings-emerge-in-logs-from-a-rooftop-greenhouse/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/what-the-stew-needs-is-another-hour-in-advice-from-a-canteen-cook/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "acetone-butanol-ethanol-fermentation-by-clostridium-from-starch-hydrolysate",
+      "title": "Acetone butanol ethanol fermentation by Clostridium from starch hydrolysate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-butanol-ethanol-fermentation-by-clostridium-from-starch-hydrolysate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "appel-bromination-of-primary-alcohol-carbon-tetrabromide-triphenylphosphine-system",
+      "title": "Appel bromination of primary alcohol carbon tetrabromide triphenylphosphine system",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/appel-bromination-of-primary-alcohol-carbon-tetrabromide-triphenylphosphine-system/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "baylis-hillman-coupling-aldehyde-acrylate-dabco-allylic-alcohol-product",
+      "title": "Baylis Hillman coupling aldehyde acrylate DABCO allylic alcohol product",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/baylis-hillman-coupling-aldehyde-acrylate-dabco-allylic-alcohol-product/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biginelli-dihydropyrimidinone-condensation-aldehyde-urea-beta-keto-ester",
+      "title": "Biginelli dihydropyrimidinone condensation aldehyde urea beta keto ester",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/biginelli-dihydropyrimidinone-condensation-aldehyde-urea-beta-keto-ester/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chan-lam-coupling-of-phenylboronic-acid-with-phenol-copper-acetate",
+      "title": "Chan Lam coupling of phenylboronic acid with phenol copper acetate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chan-lam-coupling-of-phenylboronic-acid-with-phenol-copper-acetate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "citric-acid-fermentation-of-molasses-by-aspergillus-niger-under-aeration",
+      "title": "Citric acid fermentation of molasses by Aspergillus niger under aeration",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/citric-acid-fermentation-of-molasses-by-aspergillus-niger-under-aeration/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "colorimetric-phosphate-measurement-molybdenum-blue-ascorbic-acid-reagent",
+      "title": "Colorimetric phosphate measurement molybdenum blue ascorbic acid reagent",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/colorimetric-phosphate-measurement-molybdenum-blue-ascorbic-acid-reagent/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coprecipitation-magnetite-particles-iron-salts-ammonia-controlled-oxidation",
+      "title": "Coprecipitation magnetite particles iron salts ammonia controlled oxidation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coprecipitation-magnetite-particles-iron-salts-ammonia-controlled-oxidation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "corey-fuchs-conversion-of-aldehyde-through-dibromoalkene-toward-terminal-alkyne",
+      "title": "Corey Fuchs conversion of aldehyde through dibromoalkene toward terminal alkyne",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/corey-fuchs-conversion-of-aldehyde-through-dibromoalkene-toward-terminal-alkyne/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base",
+      "title": "Darzen glycidic ester condensation aldehyde alpha chloro ester base",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dess-martin-periodinane-oxidation-of-secondary-alcohol-toward-ketone-product",
+      "title": "Dess Martin periodinane oxidation of secondary alcohol toward ketone product",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dess-martin-periodinane-oxidation-of-secondary-alcohol-toward-ketone-product/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dieckmann-cyclisation-of-diethyl-adipate-toward-cyclic-beta-keto-ester",
+      "title": "Dieckmann cyclisation of diethyl adipate toward cyclic beta keto ester",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dieckmann-cyclisation-of-diethyl-adipate-toward-cyclic-beta-keto-ester/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "epoxy-resin-synthesis-from-bisphenol-a-and-epichlorohydrin-under-alkali",
+      "title": "Epoxy resin synthesis from bisphenol A and epichlorohydrin under alkali",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-synthesis-from-bisphenol-a-and-epichlorohydrin-under-alkali/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

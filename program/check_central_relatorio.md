@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 15:00:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 15:05:18 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19443
+- catalogo_total: 19453
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 15:00:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19149
+- restantes: 19135
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19149
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19135
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 15:00:19 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon
-- titulo: Fazer calor and the shoppers seeking shade under awnings at noon
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon/
-- erro: nenhum
-
-### PASS fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind
-- titulo: Fazer frio and the commuters buttoning coats against a dawn wind
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind/
-- erro: nenhum
-
-### PASS ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus
-- titulo: Ficar em pe and the passengers swaying in a crowded evening bus
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus/
-- erro: nenhum
-
-### PASS outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch
-- titulo: Outro dia and the neighbour retelling a storm story on a porch
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch/
-- erro: nenhum
-
-### PASS passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners
-- titulo: Passo a passo and the dance teacher counting beats for beginners
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners/
-- erro: nenhum
-
-### PASS pegar-leve-and-the-coach-lowering-drills-after-a-player-limps
-- titulo: Pegar leve and the coach lowering drills after a player limps
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pegar-leve-and-the-coach-lowering-drills-after-a-player-limps/
-- erro: nenhum
-
-### PASS perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train
-- titulo: Perder a hora and the clerk sprinting toward a departing morning train
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train/
-- erro: nenhum
-
-### PASS sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride
-- titulo: Sair bem and the wedding cake surviving a bumpy van ride
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride/
-- erro: nenhum
-
-### PASS sem-problema-and-the-clerk-changing-a-ticket-without-a-fee
-- titulo: Sem problema and the clerk changing a ticket without a fee
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-problema-and-the-clerk-changing-a-ticket-without-a-fee/
-- erro: nenhum
-
-### PASS sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train
-- titulo: Sentir falta and the migrant hearing a hometown accent on a train
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train/
-- erro: nenhum
-
-### PASS ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck
-- titulo: Ter frio and the swimmer shivering on a windy pool deck
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck/
-- erro: nenhum
-
-### PASS ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels
-- titulo: Ter pressa and the courier weaving through market crowds with parcels
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels/
-- erro: nenhum
-
-### PASS voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away
-- titulo: Voltar para casa and the sailor seeing harbour lights after months away
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away/
-- erro: nenhum
-
-### PASS after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery
-- titulo: After she had counted the till she locked the shop in routines at a corner grocery
+### PASS rather-than-queue-twice-she-bought-both-tickets-in-choices-at-a-ferry-terminal
+- titulo: Rather than queue twice she bought both tickets in choices at a ferry terminal
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery/
+- url: https://andradepsa.github.io/dragonfly-english/articles/rather-than-queue-twice-she-bought-both-tickets-in-choices-at-a-ferry-terminal/
 - erro: nenhum
 
-### PASS by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio
-- titulo: By the time the kiln cools the glaze will have settled in notes from a pottery studio
+### PASS she-is-used-to-rising-before-dawn-in-routines-of-a-dairy-farmer
+- titulo: She is used to rising before dawn in routines of a dairy farmer
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio/
+- url: https://andradepsa.github.io/dragonfly-english/articles/she-is-used-to-rising-before-dawn-in-routines-of-a-dairy-farmer/
 - erro: nenhum
 
-### PASS cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock
-- titulo: Cannot lift the crate let alone carry it in refusals at a warehouse dock
+### PASS she-whispered-so-that-the-baby-would-sleep-in-evenings-at-a-terraced-house
+- titulo: She whispered so that the baby would sleep in evenings at a terraced house
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock/
+- url: https://andradepsa.github.io/dragonfly-english/articles/she-whispered-so-that-the-baby-would-sleep-in-evenings-at-a-terraced-house/
 - erro: nenhum
 
-### PASS could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk
-- titulo: Could you tell me where the archive is in requests at a county library desk
+### PASS swimming-before-breakfast-cleared-her-head-in-routines-at-a-lakeside-hostel
+- titulo: Swimming before breakfast cleared her head in routines at a lakeside hostel
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk/
+- url: https://andradepsa.github.io/dragonfly-english/articles/swimming-before-breakfast-cleared-her-head-in-routines-at-a-lakeside-hostel/
 - erro: nenhum
 
-### PASS he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath
-- titulo: He paused to tie his bootlace in walks along a canal towpath
+### PASS take-a-torch-in-case-the-lane-floods-in-advice-from-a-hill-farmer
+- titulo: Take a torch in case the lane floods in advice from a hill farmer
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath/
+- url: https://andradepsa.github.io/dragonfly-english/articles/take-a-torch-in-case-the-lane-floods-in-advice-from-a-hill-farmer/
 - erro: nenhum
 
-### PASS he-prefers-cycling-to-driving-in-habits-of-a-district-nurse
-- titulo: He prefers cycling to driving in habits of a district nurse
+### PASS the-bridge-is-said-to-date-from-roman-times-in-guidebooks-at-a-river-crossing
+- titulo: The bridge is said to date from Roman times in guidebooks at a river crossing
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/he-prefers-cycling-to-driving-in-habits-of-a-district-nurse/
+- url: https://andradepsa.github.io/dragonfly-english/articles/the-bridge-is-said-to-date-from-roman-times-in-guidebooks-at-a-river-crossing/
 - erro: nenhum
 
-### PASS if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper
-- titulo: If the hall were larger we would invite the whole street in plans for a harvest supper
+### PASS the-train-stops-at-milltown-does-it-not-in-questions-on-a-branch-line-platform
+- titulo: The train stops at Milltown does it not in questions on a branch line platform
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper/
+- url: https://andradepsa.github.io/dragonfly-english/articles/the-train-stops-at-milltown-does-it-not-in-questions-on-a-branch-line-platform/
 - erro: nenhum
 
-### PASS if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club
-- titulo: If the map had been clearer we would not have missed the ford in recollections of a walking club
+### PASS the-twins-blamed-each-other-for-the-broken-gate-in-quarrels-on-a-farm-lane
+- titulo: The twins blamed each other for the broken gate in quarrels on a farm lane
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club/
+- url: https://andradepsa.github.io/dragonfly-english/articles/the-twins-blamed-each-other-for-the-broken-gate-in-quarrels-on-a-farm-lane/
 - erro: nenhum
 
-### PASS it-has-been-raining-since-dawn-in-reports-from-a-moorland-weather-station
-- titulo: It has been raining since dawn in reports from a moorland weather station
+### PASS unless-the-wind-drops-the-boats-stay-ashore-in-briefings-at-a-sailing-club
+- titulo: Unless the wind drops the boats stay ashore in briefings at a sailing club
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/it-has-been-raining-since-dawn-in-reports-from-a-moorland-weather-station/
+- url: https://andradepsa.github.io/dragonfly-english/articles/unless-the-wind-drops-the-boats-stay-ashore-in-briefings-at-a-sailing-club/
 - erro: nenhum
 
-### PASS it-was-the-night-porter-who-found-the-keys-in-reports-from-a-railway-hotel
-- titulo: It was the night porter who found the keys in reports from a railway hotel
+### PASS watch-out-the-ladder-is-going-to-slip-in-warnings-at-a-theatre-workshop
+- titulo: Watch out the ladder is going to slip in warnings at a theatre workshop
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/it-was-the-night-porter-who-found-the-keys-in-reports-from-a-railway-hotel/
+- url: https://andradepsa.github.io/dragonfly-english/articles/watch-out-the-ladder-is-going-to-slip-in-warnings-at-a-theatre-workshop/
 - erro: nenhum
 
-### PASS only-after-the-frost-lifted-did-seedlings-emerge-in-logs-from-a-rooftop-greenhouse
-- titulo: Only after the frost lifted did seedlings emerge in logs from a rooftop greenhouse
+### PASS what-the-stew-needs-is-another-hour-in-advice-from-a-canteen-cook
+- titulo: What the stew needs is another hour in advice from a canteen cook
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/only-after-the-frost-lifted-did-seedlings-emerge-in-logs-from-a-rooftop-greenhouse/
+- url: https://andradepsa.github.io/dragonfly-english/articles/what-the-stew-needs-is-another-hour-in-advice-from-a-canteen-cook/
+- erro: nenhum
+
+### PASS acetone-butanol-ethanol-fermentation-by-clostridium-from-starch-hydrolysate
+- titulo: Acetone butanol ethanol fermentation by Clostridium from starch hydrolysate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-butanol-ethanol-fermentation-by-clostridium-from-starch-hydrolysate/
+- erro: nenhum
+
+### PASS appel-bromination-of-primary-alcohol-carbon-tetrabromide-triphenylphosphine-system
+- titulo: Appel bromination of primary alcohol carbon tetrabromide triphenylphosphine system
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/appel-bromination-of-primary-alcohol-carbon-tetrabromide-triphenylphosphine-system/
+- erro: nenhum
+
+### PASS baylis-hillman-coupling-aldehyde-acrylate-dabco-allylic-alcohol-product
+- titulo: Baylis Hillman coupling aldehyde acrylate DABCO allylic alcohol product
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/baylis-hillman-coupling-aldehyde-acrylate-dabco-allylic-alcohol-product/
+- erro: nenhum
+
+### PASS biginelli-dihydropyrimidinone-condensation-aldehyde-urea-beta-keto-ester
+- titulo: Biginelli dihydropyrimidinone condensation aldehyde urea beta keto ester
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/biginelli-dihydropyrimidinone-condensation-aldehyde-urea-beta-keto-ester/
+- erro: nenhum
+
+### PASS chan-lam-coupling-of-phenylboronic-acid-with-phenol-copper-acetate
+- titulo: Chan Lam coupling of phenylboronic acid with phenol copper acetate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chan-lam-coupling-of-phenylboronic-acid-with-phenol-copper-acetate/
+- erro: nenhum
+
+### PASS citric-acid-fermentation-of-molasses-by-aspergillus-niger-under-aeration
+- titulo: Citric acid fermentation of molasses by Aspergillus niger under aeration
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/citric-acid-fermentation-of-molasses-by-aspergillus-niger-under-aeration/
+- erro: nenhum
+
+### PASS colorimetric-phosphate-measurement-molybdenum-blue-ascorbic-acid-reagent
+- titulo: Colorimetric phosphate measurement molybdenum blue ascorbic acid reagent
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/colorimetric-phosphate-measurement-molybdenum-blue-ascorbic-acid-reagent/
+- erro: nenhum
+
+### PASS coprecipitation-magnetite-particles-iron-salts-ammonia-controlled-oxidation
+- titulo: Coprecipitation magnetite particles iron salts ammonia controlled oxidation
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coprecipitation-magnetite-particles-iron-salts-ammonia-controlled-oxidation/
+- erro: nenhum
+
+### PASS corey-fuchs-conversion-of-aldehyde-through-dibromoalkene-toward-terminal-alkyne
+- titulo: Corey Fuchs conversion of aldehyde through dibromoalkene toward terminal alkyne
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/corey-fuchs-conversion-of-aldehyde-through-dibromoalkene-toward-terminal-alkyne/
+- erro: nenhum
+
+### PASS darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base
+- titulo: Darzen glycidic ester condensation aldehyde alpha chloro ester base
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base/
+- erro: nenhum
+
+### PASS dess-martin-periodinane-oxidation-of-secondary-alcohol-toward-ketone-product
+- titulo: Dess Martin periodinane oxidation of secondary alcohol toward ketone product
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dess-martin-periodinane-oxidation-of-secondary-alcohol-toward-ketone-product/
+- erro: nenhum
+
+### PASS dieckmann-cyclisation-of-diethyl-adipate-toward-cyclic-beta-keto-ester
+- titulo: Dieckmann cyclisation of diethyl adipate toward cyclic beta keto ester
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dieckmann-cyclisation-of-diethyl-adipate-toward-cyclic-beta-keto-ester/
+- erro: nenhum
+
+### PASS epoxy-resin-synthesis-from-bisphenol-a-and-epichlorohydrin-under-alkali
+- titulo: Epoxy resin synthesis from bisphenol A and epichlorohydrin under alkali
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-synthesis-from-bisphenol-a-and-epichlorohydrin-under-alkali/
 - erro: nenhum
