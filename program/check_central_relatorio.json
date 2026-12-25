@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 20:27:14 -03",
+  "gerado_em": "2026-12-25 20:31:41 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20462,
+    "catalogo_total": 20466,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 24,
-    "falharam": 1,
-    "restantes": 18605
+    "passaram": 23,
+    "falharam": 2,
+    "restantes": 18585
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18605",
+    "resultado": "RESULT: 23/25 passed, 2 failed, remaining needing check: 18585",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -41,10 +41,10 @@
       ]
     },
     {
-      "slug": "carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955",
-      "title": "Carmen Miranda from Radio to Hollywood: The Baiana Image, Samba and Transnational Stardom, 1930-1955",
+      "slug": "hohokam-canals-phoenix-basin-desert-farming",
+      "title": "Hohokam Canals and Desert Farming in the Phoenix Basin, 600 to 1450",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hohokam-canals-phoenix-basin-desert-farming/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -56,10 +56,10 @@
       "erros": []
     },
     {
-      "slug": "jornal-do-brasil-graphic-reform-design-rio-1956-1968",
-      "title": "The Jornal do Brasil Graphic Reform: Design, Photography and Modern Journalism in Rio, 1956-1968",
+      "slug": "olmec-colossal-heads-san-lorenzo-la-venta",
+      "title": "Olmec Colossal Heads, San Lorenzo and La Venta in Early Mesoamerica",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/jornal-do-brasil-graphic-reform-design-rio-1956-1968/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/olmec-colossal-heads-san-lorenzo-la-venta/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -71,10 +71,10 @@
       "erros": []
     },
     {
-      "slug": "veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992",
-      "title": "Veja Magazine and Editora Abril: Weekly News, Censorship and Middle-Class Politics in Brazil, 1968-1992",
+      "slug": "rapa-nui-moai-ahu-freshwater-polynesian-settlement",
+      "title": "Rapa Nui Moai, Ahu Platforms and Freshwater in Polynesian Settlement",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-ahu-freshwater-polynesian-settlement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -86,10 +86,10 @@
       "erros": []
     },
     {
-      "slug": "maracana-stadium-1950-world-cup-final-uruguay-brazil-memory",
-      "title": "The Maracana Stadium and the 1950 World Cup Final: Concrete, Crowds and National Mourning in Brazil",
+      "slug": "lapita-voyagers-pottery-pacific-settlement-1500-bce",
+      "title": "Lapita Voyagers and Decorated Pottery in the First Settlement of Remote Oceania",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/maracana-stadium-1950-world-cup-final-uruguay-brazil-memory/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lapita-voyagers-pottery-pacific-settlement-1500-bce/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -101,10 +101,10 @@
       "erros": []
     },
     {
-      "slug": "schengen-agreement-1985-border-free-europe-diplomacy",
-      "title": "The Schengen Agreement of 1985: Border-Free Europe, Security Fears and Compensating Controls",
+      "slug": "champa-my-son-brick-towers-maritime-kingdom",
+      "title": "Champa and My Son: Brick Towers, Shiva Worship and a Maritime Kingdom",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/schengen-agreement-1985-border-free-europe-diplomacy/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/champa-my-son-brick-towers-maritime-kingdom/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -116,11 +116,41 @@
       "erros": []
     },
     {
-      "slug": "cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers",
-      "title": "Cardiac Perfusionists and English at the Pump: Cardiopulmonary Bypass Alarms, Readbacks and Handovers",
+      "slug": "khitan-liao-dual-administration-steppe-city-907",
+      "title": "The Khitan Liao and Dual Administration between Steppe and City, 907 to 1125",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/khitan-liao-dual-administration-steppe-city-907/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nok-terracotta-iron-farming-central-nigeria-500-bce",
+      "title": "Nok Terracotta, Iron and Farming in Central Nigeria, about 500 BCE to 200 CE",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nok-terracotta-iron-farming-central-nigeria-500-bce/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vocabulary-size-testing-receptive-productive-gap-english-learners",
+      "title": "Vocabulary Size Testing in English: Measuring the Gap Between Receptive Recognition and Productive Use",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers/",
-      "status": "PASS",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
+      "status": "FAIL",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -128,13 +158,16 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "malformed DOI: 10.1075/i",
+        "malformed DOI: 10.1075/i"
+      ]
     },
     {
-      "slug": "asmr-whisper-videos-english-triggers-consent-sleep-routines",
-      "title": "ASMR Whisper Videos in English: Triggers, Consent Cues and Sleep Routines",
+      "slug": "barbers-english-consultations-fades-beard-care-appointment-talk",
+      "title": "Barbers in English: Consultations, Fades, Beard Care and Appointment Talk",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/asmr-whisper-videos-english-triggers-consent-sleep-routines/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/barbers-english-consultations-fades-beard-care-appointment-talk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -146,10 +179,10 @@
       "erros": []
     },
     {
-      "slug": "rater-training-benchmark-performances-english-writing-assessment",
-      "title": "Rater Training with Benchmark Performances in English Writing Assessment: Calibration, Drift and Fairness",
+      "slug": "animated-explainer-videos-english-voiceover-metaphor-systems",
+      "title": "Animated Explainer Videos in English: Voiceover, Metaphor and Complex Systems",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/rater-training-benchmark-performances-english-writing-assessment/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/animated-explainer-videos-english-voiceover-metaphor-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -161,10 +194,10 @@
       "erros": []
     },
     {
-      "slug": "lecture-note-taking-academic-english-listening-university-readiness",
-      "title": "Lecture Note-Taking for Academic English Listening: Selecting, Structuring and Reviewing Key Ideas",
+      "slug": "public-service-announcements-english-road-safety-repetition-persuasion",
+      "title": "Public Service Announcements in English: Road Safety, Repetition and Civic Persuasion",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/lecture-note-taking-academic-english-listening-university-readiness/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/public-service-announcements-english-road-safety-repetition-persuasion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -176,10 +209,10 @@
       "erros": []
     },
     {
-      "slug": "tiered-tasks-mixed-proficiency-english-classrooms-differentiation",
-      "title": "Tiered Tasks for Mixed-Proficiency English Classrooms: Same Goal, Different Routes and Support",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tiered-tasks-mixed-proficiency-english-classrooms-differentiation/",
+      "slug": "sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors",
+      "title": "Sudan Trevisan Vadhan hardness and pseudorandom generators from extractors",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -191,25 +224,10 @@
       "erros": []
     },
     {
-      "slug": "consciousness-raising-grammar-discovery-english-lessons-noticing",
-      "title": "Consciousness-Raising Grammar Discovery in English Lessons: Noticing Patterns Before Rules Are Given",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/consciousness-raising-grammar-discovery-english-lessons-noticing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "london-naval-treaty-1930-cruisers-submarines-limits",
-      "title": "The London Naval Treaty of 1930: Cruisers, Submarines and the Limits of Arms Control",
+      "slug": "refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980",
+      "title": "Refrigerator Repairmen and the Cold Chain: Compressors, Kitchens and Food in Brazil, 1930-1980",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/london-naval-treaty-1930-cruisers-submarines-limits/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -221,10 +239,10 @@
       "erros": []
     },
     {
-      "slug": "treaty-of-riga-1921-poland-soviet-border-settlement",
-      "title": "The Treaty of Riga of 1921: Poland, Soviet Russia and the Partition of the Borderlands",
+      "slug": "office-messengers-continuos-paper-routes-brazil-1900-1970",
+      "title": "Office Messengers and Paper Routes: Errands, Trust and Bureaucracy in Brazil, 1900-1970",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-of-riga-1921-poland-soviet-border-settlement/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/office-messengers-continuos-paper-routes-brazil-1900-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -236,10 +254,10 @@
       "erros": []
     },
     {
-      "slug": "balfour-declaration-1917-palestine-wartime-diplomacy",
-      "title": "The Balfour Declaration of 1917: Palestine, Wartime Diplomacy and Competing Promises",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/balfour-declaration-1917-palestine-wartime-diplomacy/",
+      "slug": "guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets",
+      "title": "Guruswami Sudan list decoding and multiplicity codes over large alphabets",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -251,10 +269,10 @@
       "erros": []
     },
     {
-      "slug": "entente-cordiale-1904-egypt-morocco-anglo-french",
-      "title": "The Entente Cordiale of 1904: Egypt, Morocco and the Remaking of Anglo-French Diplomacy",
+      "slug": "hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950",
+      "title": "Hearse Drivers and Funeral Processions: Horses, Mourning and Urban Order in Brazil, 1850-1950",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/entente-cordiale-1904-egypt-morocco-anglo-french/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -266,10 +284,10 @@
       "erros": []
     },
     {
-      "slug": "jari-project-plantation-pulp-amazon-enclave-brazil-1967-1990",
-      "title": "A Plantation State on the Jari: Daniel Ludwig, Pulp, Eucalyptus and Amazonian Enclave Development, 1967-1990",
+      "slug": "glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960",
+      "title": "Glaziers and Shopfront Glass: Transparency, Breakage and Street Retail in Brazil, 1880-1960",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/jari-project-plantation-pulp-amazon-enclave-brazil-1967-1990/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -281,10 +299,10 @@
       "erros": []
     },
     {
-      "slug": "serra-pelada-gold-rush-garimpo-amazon-brazil-1980-1992",
-      "title": "A Mountain of Men and Mud: Serra Pelada, Gold Rush Labour and Amazonian Frontier Violence, 1980-1992",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/serra-pelada-gold-rush-garimpo-amazon-brazil-1980-1992/",
+      "slug": "dinur-agreement-testing-and-high-rate-locally-testable-codes",
+      "title": "Dinur agreement testing and high rate locally testable codes",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dinur-agreement-testing-and-high-rate-locally-testable-codes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -296,10 +314,10 @@
       "erros": []
     },
     {
-      "slug": "fernando-de-noronha-marine-park-tourism-conservation-brazil-1988-2018",
-      "title": "An Island Between Protection and Arrival: Fernando de Noronha, Marine Conservation and Tourism in Brazil, 1988-2018",
+      "slug": "los-angeles-aqueduct-owens-valley-water-1908-1913",
+      "title": "Los Angeles Aqueduct: Owens Valley Water, Urban Growth and Rural Loss, 1908-1913",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fernando-de-noronha-marine-park-tourism-conservation-brazil-1988-2018/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/los-angeles-aqueduct-owens-valley-water-1908-1913/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -311,10 +329,10 @@
       "erros": []
     },
     {
-      "slug": "guarani-aquifer-transboundary-groundwater-governance-brazil-2000-2017",
-      "title": "Water Beneath Borders: The Guarani Aquifer, Groundwater Science and Transboundary Governance, 2000-2017",
+      "slug": "thames-barrier-london-flood-defence-1974-1982",
+      "title": "Thames Barrier: Rising Tides, Steel Gates and Flood Defence for London, 1974-1982",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/guarani-aquifer-transboundary-groundwater-governance-brazil-2000-2017/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/thames-barrier-london-flood-defence-1974-1982/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -326,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "tijuca-forest-reforestation-rio-de-janeiro-water-brazil-1861-1961",
-      "title": "Planting a Forest to Save a City: Tijuca Reforestation, Water Supply and Empire in Rio de Janeiro, 1861-1961",
+      "slug": "delta-works-netherlands-flood-barriers-1953-1997",
+      "title": "Delta Works: Storm-Surge Barriers, Estuaries and Dutch Flood Safety, 1953-1997",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tijuca-forest-reforestation-rio-de-janeiro-water-brazil-1861-1961/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/delta-works-netherlands-flood-barriers-1953-1997/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -341,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "rio-niteroi-bridge-guanabara-bay-megaproject-brazil-1968-1974",
-      "title": "Concrete Across the Bay: The Rio-Niteroi Bridge, Guanabara and Authoritarian Megaproject Politics, 1968-1974",
+      "slug": "canadian-pacific-railway-prairie-settlement-1881-1885",
+      "title": "Canadian Pacific Railway: Prairie Settlement, Mountain Passes and National Unity, 1881-1885",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rio-niteroi-bridge-guanabara-bay-megaproject-brazil-1968-1974/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/canadian-pacific-railway-prairie-settlement-1881-1885/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -356,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "chesf-sao-francisco-hydroelectric-electrification-northeast-brazil-1945-1990",
-      "title": "Current Against Drought: Chesf, the Sao Francisco River and Electrification of Northeastern Brazil, 1945-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chesf-sao-francisco-hydroelectric-electrification-northeast-brazil-1945-1990/",
+      "slug": "kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds",
+      "title": "Kaufman Oppenheim cosystolic expansion and local spectral bounds",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -371,25 +389,10 @@
       "erros": []
     },
     {
-      "slug": "cubatao-industrial-pollution-serra-do-mar-brazil-1950-1990",
-      "title": "The Valley of Death: Cubatao, Industrial Pollution and the Serra do Mar in Brazil, 1950-1990",
+      "slug": "trans-siberian-railway-empire-settlement-1891-1916",
+      "title": "Trans-Siberian Railway: Empire, Settlers and Frozen Rivers across Russia, 1891-1916",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cubatao-industrial-pollution-serra-do-mar-brazil-1950-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "purepecha-tzintzuntzan-copper-lake-patzcuaro",
-      "title": "The Purepecha Empire, Tzintzuntzan and Copper Metallurgy at Lake Patzcuaro",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/purepecha-tzintzuntzan-copper-lake-patzcuaro/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/trans-siberian-railway-empire-settlement-1891-1916/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
