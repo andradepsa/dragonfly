@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 17:20:53 -03",
+  "gerado_em": "2026-12-25 17:24:19 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19951,
+    "catalogo_total": 19952,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18961
+    "restantes": 18938
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18961",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18938",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,115 +43,10 @@
       ]
     },
     {
-      "slug": "residents-repainting-a-stairwell-together-in-a-housing-block",
-      "title": "Residents repainting a stairwell together in a housing block",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/residents-repainting-a-stairwell-together-in-a-housing-block/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rope-access-technicians-washing-tower-windows-above-a-busy-pavement",
-      "title": "Rope access technicians washing tower windows above a busy pavement",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/rope-access-technicians-washing-tower-windows-above-a-busy-pavement/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shepherds-lambing-ewes-in-a-stone-barn-during-march-nights",
-      "title": "Shepherds lambing ewes in a stone barn during March nights",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/shepherds-lambing-ewes-in-a-stone-barn-during-march-nights/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "soup-kitchen-cooks-serving-stew-in-a-church-hall-at-noon",
-      "title": "Soup kitchen cooks serving stew in a church hall at noon",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/soup-kitchen-cooks-serving-stew-in-a-church-hall-at-noon/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-sweepers-clearing-market-litter-before-traders-arrive",
-      "title": "Street sweepers clearing market litter before traders arrive",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-sweepers-clearing-market-litter-before-traders-arrive/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tram-drivers-exchanging-route-notes-in-a-canteen-between-runs",
-      "title": "Tram drivers exchanging route notes in a canteen between runs",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/tram-drivers-exchanging-route-notes-in-a-canteen-between-runs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volunteer-drivers-taking-elders-to-a-day-centre-each-week",
-      "title": "Volunteer drivers taking elders to a day centre each week",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-drivers-taking-elders-to-a-day-centre-each-week/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou",
-      "title": "A caged bird singing against clipped wings in a memoir by Maya Angelou",
+      "slug": "mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers",
+      "title": "Mick Kelly listening to music through a boarding house wall in a novel by Carson McCullers",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman",
-      "title": "A child asking what grass is in a catalogue poem by Walt Whitman",
+      "slug": "mohun-biswas-chasing-a-house-through-borrowed-rooms-in-a-novel-by-v-s-naipaul",
+      "title": "Mohun Biswas chasing a house through borrowed rooms in a novel by V S Naipaul",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/mohun-biswas-chasing-a-house-through-borrowed-rooms-in-a-novel-by-v-s-naipaul/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge",
-      "title": "A dome decreed beside a sacred river in a dream poem by Samuel Taylor Coleridge",
+      "slug": "montaigne-weighing-custom-against-reason-in-a-tower-study-essay",
+      "title": "Montaigne weighing custom against reason in a tower study essay",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/montaigne-weighing-custom-against-reason-in-a-tower-study-essay/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni",
-      "title": "A servant carrying soup between two masters at an inn in a comedy by Carlo Goldoni",
+      "slug": "morris-bober-trusting-a-stranger-behind-a-grocery-counter-in-a-novel-by-bernard-malamud",
+      "title": "Morris Bober trusting a stranger behind a grocery counter in a novel by Bernard Malamud",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/morris-bober-trusting-a-stranger-behind-a-grocery-counter-in-a-novel-by-bernard-malamud/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus",
-      "title": "A sparrow mourned beyond a thousand kisses in poems by Catullus",
+      "slug": "moses-herzog-drafting-unsent-letters-on-a-train-in-a-novel-by-saul-bellow",
+      "title": "Moses Herzog drafting unsent letters on a train in a novel by Saul Bellow",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/moses-herzog-drafting-unsent-letters-on-a-train-in-a-novel-by-saul-bellow/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa",
-      "title": "Alberto Caeiro watching sheep without metaphysics in poems by Fernando Pessoa",
+      "slug": "phedre-naming-a-stepson-desire-before-a-nurse-in-a-tragedy-by-jean-racine",
+      "title": "Phedre naming a stepson desire before a nurse in a tragedy by Jean Racine",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/phedre-naming-a-stepson-desire-before-a-nurse-in-a-tragedy-by-jean-racine/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson",
-      "title": "An aged king urging mariners toward sunset in a monologue by Alfred Tennyson",
+      "slug": "rastignac-vowing-to-conquer-paris-above-a-graveyard-in-a-novel-by-honore-de-balzac",
+      "title": "Rastignac vowing to conquer Paris above a graveyard in a novel by Honore de Balzac",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/rastignac-vowing-to-conquer-paris-above-a-graveyard-in-a-novel-by-honore-de-balzac/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope",
-      "title": "Belinda losing a lock at Hampton Court in a mock epic by Alexander Pope",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope/",
+      "slug": "airing-woollen-blankets-on-a-balcony-railing-weekly",
+      "title": "Airing woollen blankets on a balcony railing weekly",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/airing-woollen-blankets-on-a-balcony-railing-weekly/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus",
-      "title": "Clytemnestra spreading purple cloth under a returning king in Agamemnon by Aeschylus",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus/",
+      "slug": "applying-sunscreen-to-ears-neck-and-hands-outdoors",
+      "title": "Applying sunscreen to ears neck and hands outdoors",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/applying-sunscreen-to-ears-neck-and-hands-outdoors/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne",
-      "title": "Compass legs leaning toward a returning lover in a parting poem by John Donne",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne/",
+      "slug": "brushing-a-long-haired-dog-before-bath-time",
+      "title": "Brushing a long haired dog before bath time",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-long-haired-dog-before-bath-time/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid",
-      "title": "Daphne turning bark and branch beside a river in Metamorphoses by Ovid",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid/",
+      "slug": "composting-grass-clippings-mixed-with-shredded-cardboard",
+      "title": "Composting grass clippings mixed with shredded cardboard",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/composting-grass-clippings-mixed-with-shredded-cardboard/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro",
-      "title": "Del Jordan watching a mother sell encyclopedias in stories by Alice Munro",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro/",
+      "slug": "cooling-a-small-burn-under-cool-tap-water",
+      "title": "Cooling a small burn under cool tap water",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooling-a-small-burn-under-cool-tap-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola",
-      "title": "Etienne descending into a coal mine at dawn in Germinal by Emile Zola",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola/",
+      "slug": "dusting-bookshelf-tops-using-a-damp-cotton-cloth",
+      "title": "Dusting bookshelf tops using a damp cotton cloth",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dusting-bookshelf-tops-using-a-damp-cotton-cloth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais",
-      "title": "Gargantua drowning Parisians under a giant mare in a satire by Francois Rabelais",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais/",
+      "slug": "earthing-up-potato-stems-as-shoots-grow-taller",
+      "title": "Earthing up potato stems as shoots grow taller",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/earthing-up-potato-stems-as-shoots-grow-taller/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden",
-      "title": "Icarus splashing unnoticed beside a ploughman in a poem by W H Auden",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden/",
+      "slug": "gauging-tyre-pressure-ahead-of-a-long-drive",
+      "title": "Gauging tyre pressure ahead of a long drive",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/gauging-tyre-pressure-ahead-of-a-long-drive/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes",
-      "title": "Lysistrata gathering women to bar a treasury in a comedy by Aristophanes",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes/",
+      "slug": "kneading-pizza-dough-on-a-semolina-dusted-board",
+      "title": "Kneading pizza dough on a semolina dusted board",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/kneading-pizza-dough-on-a-semolina-dusted-board/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +283,115 @@
       "erros": []
     },
     {
-      "slug": "memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth",
-      "title": "Memory of Wye banks sustaining a traveller in a lyric by William Wordsworth",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth/",
+      "slug": "marinating-tofu-cubes-in-soy-and-ginger-sauce",
+      "title": "Marinating tofu cubes in soy and ginger sauce",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/marinating-tofu-cubes-in-soy-and-ginger-sauce/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "netting-blueberry-bushes-against-hungry-blackbirds-in-june",
+      "title": "Netting blueberry bushes against hungry blackbirds in June",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/netting-blueberry-bushes-against-hungry-blackbirds-in-june/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pickling-red-onion-rings-in-warm-vinegar-brine",
+      "title": "Pickling red onion rings in warm vinegar brine",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pickling-red-onion-rings-in-warm-vinegar-brine/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pricking-out-lettuce-seedlings-into-modular-trays",
+      "title": "Pricking out lettuce seedlings into modular trays",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pricking-out-lettuce-seedlings-into-modular-trays/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rehanging-a-crooked-picture-frame-on-two-hooks",
+      "title": "Rehanging a crooked picture frame on two hooks",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rehanging-a-crooked-picture-frame-on-two-hooks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "resting-eyes-by-gazing-toward-distant-rooftops-hourly",
+      "title": "Resting eyes by gazing toward distant rooftops hourly",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/resting-eyes-by-gazing-toward-distant-rooftops-hourly/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rising-bread-dough-beneath-a-damp-tea-towel",
+      "title": "Rising bread dough beneath a damp tea towel",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rising-bread-dough-beneath-a-damp-tea-towel/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "roasting-garlic-heads-wrapped-in-parchment-parcels",
+      "title": "Roasting garlic heads wrapped in parchment parcels",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/roasting-garlic-heads-wrapped-in-parchment-parcels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
