@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 19:33:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 19:40:36 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20221
+- catalogo_total: 20231
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 19:33:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18607
+- restantes: 18593
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18607
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18593
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 19:33:40 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors
-- titulo: Iron molybdate oxidation of methanol toward formaldehyde in tubular reactors
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors/
-- erro: nenhum
-
-### PASS having-the-roof-mended-before-winter-in-arrangements-with-local-builders
-- titulo: Having the roof mended before winter in arrangements with local builders
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/having-the-roof-mended-before-winter-in-arrangements-with-local-builders/
-- erro: nenhum
-
-### PASS take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor
-- titulo: Take a walk and have a look in light verb advice from a village doctor
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor/
-- erro: nenhum
-
-### PASS arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings
-- titulo: Arriving exhausted and leaving hopeful in travel blog openings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings/
-- erro: nenhum
-
-### PASS baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone
-- titulo: Baeyer Villiger oxidation of cyclohexanone with peracetic acid toward caprolactone
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone/
-- erro: nenhum
-
-### PASS painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show
-- titulo: Painting the fence red in resultative clauses on a home repair show
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show/
-- erro: nenhum
-
-### PASS how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme
-- titulo: How used to and would divide childhood memories on a reminiscence programme
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme/
-- erro: nenhum
-
-### PASS getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm
-- titulo: Getting promoted and getting soaked in workplace chat after a storm
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm/
-- erro: nenhum
-
-### PASS acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis
-- titulo: Acetal protection of heptanal with pentaerythritol under acid catalysis
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis/
-- erro: nenhum
-
-### PASS had-i-known-sooner-in-apology-letters-from-hotel-managers
-- titulo: Had I known sooner in apology letters from hotel managers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/had-i-known-sooner-in-apology-letters-from-hotel-managers/
-- erro: nenhum
-
-### PASS diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye
-- titulo: Diazo coupling between sulfanilic acid and beta naphthol toward azo dye
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye/
-- erro: nenhum
-
-### PASS why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour
-- titulo: Why ferry crews reach for going to when clouds gather over the harbour
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour/
-- erro: nenhum
-
-### PASS plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures
-- titulo: Plasma torch electrode erosion rate in thermal spray coating processes with argon hydrogen mixtures
+### PASS stellarator-island-divertor-heat-load-spreading-under-resonant-error-corrections
+- titulo: Stellarator island divertor heat load spreading under resonant error corrections
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stellarator-island-divertor-heat-load-spreading-under-resonant-error-corrections/
 - erro: nenhum
 
-### PASS parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute
-- titulo: Parathyroid calcium sensing controlling hormone release minute by minute
+### PASS cyclin-pulses-driving-mitotic-entry-through-kinase-activation
+- titulo: Cyclin pulses driving mitotic entry through kinase activation
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cyclin-pulses-driving-mitotic-entry-through-kinase-activation/
 - erro: nenhum
 
-### PASS ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps
-- titulo: Ionospheric scintillation index forecasting from total electron content gradient maps
+### PASS tokamak-pedestal-pressure-gradient-limit-in-high-beta-plasmas-with-resonant-perturbations
+- titulo: Tokamak pedestal pressure gradient limit in high beta plasmas with resonant perturbations
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/tokamak-pedestal-pressure-gradient-limit-in-high-beta-plasmas-with-resonant-perturbations/
 - erro: nenhum
 
-### PASS magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry
-- titulo: Magnetopause reconnection rate dependence on magnetosheath plasma beta asymmetry
+### PASS calmodulin-calcium-sensing-reshaping-target-enzyme-activity
+- titulo: Calmodulin calcium sensing reshaping target enzyme activity
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/calmodulin-calcium-sensing-reshaping-target-enzyme-activity/
+- erro: nenhum
+
+### PASS dynein-cilia-bending-waves-and-left-right-organ-placement
+- titulo: Dynein cilia bending waves and left right organ placement
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/dynein-cilia-bending-waves-and-left-right-organ-placement/
+- erro: nenhum
+
+### PASS kinesin-cargo-stepping-hand-over-hand-along-axon-tracks
+- titulo: Kinesin cargo stepping hand over hand along axon tracks
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/kinesin-cargo-stepping-hand-over-hand-along-axon-tracks/
+- erro: nenhum
+
+### PASS groel-barrel-chambers-folding-proteins-through-atp-cycles
+- titulo: GroEL barrel chambers folding proteins through ATP cycles
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/groel-barrel-chambers-folding-proteins-through-atp-cycles/
+- erro: nenhum
+
+### PASS chlamydia-elementary-bodies-entering-host-cells-within-vacuoles
+- titulo: Chlamydia elementary bodies entering host cells within vacuoles
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/chlamydia-elementary-bodies-entering-host-cells-within-vacuoles/
+- erro: nenhum
+
+### PASS streptomyces-antibiotic-production-inside-branching-soil-mycelia
+- titulo: Streptomyces antibiotic production inside branching soil mycelia
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-antibiotic-production-inside-branching-soil-mycelia/
+- erro: nenhum
+
+### PASS neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts
+- titulo: Neutrino oscillation phase shift in dense matter near supernova shock fronts
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts/
 - erro: nenhum
 
-### PASS sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction
-- titulo: Sarcomere crossbridge cycling shortening muscle strands during contraction
+### PASS manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth
+- titulo: Manta ray cephalic lobes funnelling plankton toward mouth
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth/
 - erro: nenhum
 
-### PASS coronal-loop-heating-rate-from-small-reconnection-event-energy-distributions-in-active-regions
-- titulo: Coronal loop heating rate from small reconnection event energy distributions in active regions
+### PASS lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking
+- titulo: Lensing reconstruction bias in microwave background polarization surveys with dust masking
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/coronal-loop-heating-rate-from-small-reconnection-event-energy-distributions-in-active-regions/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking/
 - erro: nenhum
 
-### PASS osteoclast-acid-pits-resorbing-mineralised-bone-matrix-surfaces
-- titulo: Osteoclast acid pits resorbing mineralised bone matrix surfaces
+### PASS stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes
+- titulo: Stickleback pelvic reduction evolving repeatedly in freshwater lakes
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/osteoclast-acid-pits-resorbing-mineralised-bone-matrix-surfaces/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes/
 - erro: nenhum
 
-### PASS hall-thruster-plume-divergence-angle-under-cathode-coupling-voltage-variation
-- titulo: Hall thruster plume divergence angle under cathode coupling voltage variation
+### PASS galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection
+- titulo: Galaxy cluster cool core entropy excess from X ray surface brightness deprojection
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/hall-thruster-plume-divergence-angle-under-cathode-coupling-voltage-variation/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection/
 - erro: nenhum
 
-### PASS platelet-plugs-sealing-torn-vessel-walls-within-minutes
-- titulo: Platelet plugs sealing torn vessel walls within minutes
+### PASS crocodile-parental-calls-guiding-hatchlings-from-nest-mounds
+- titulo: Crocodile parental calls guiding hatchlings from nest mounds
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/platelet-plugs-sealing-torn-vessel-walls-within-minutes/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/crocodile-parental-calls-guiding-hatchlings-from-nest-mounds/
 - erro: nenhum
 
-### PASS magnetized-liner-inertial-fusion-neutron-yield-variation-with-axial-magnetic-bias-strength
-- titulo: Magnetized liner inertial fusion neutron yield variation with axial magnetic bias strength
+### PASS white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres
+- titulo: White dwarf metal accretion rate from ultraviolet absorption lines in polluted atmospheres
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetized-liner-inertial-fusion-neutron-yield-variation-with-axial-magnetic-bias-strength/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres/
 - erro: nenhum
 
-### PASS colon-butyrate-nourishing-barrier-cells-and-calming-immune-tone
-- titulo: Colon butyrate nourishing barrier cells and calming immune tone
+### PASS chameleon-tongue-projection-capturing-insects-at-body-length-range
+- titulo: Chameleon tongue projection capturing insects at body length range
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/colon-butyrate-nourishing-barrier-cells-and-calming-immune-tone/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/chameleon-tongue-projection-capturing-insects-at-body-length-range/
 - erro: nenhum
 
-### PASS pancreatic-zymogen-activation-cascades-digesting-meals-inside-gut
-- titulo: Pancreatic zymogen activation cascades digesting meals inside gut
+### PASS asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry
+- titulo: Asteroid spin period change from Yarkovsky thermal recoil over decadal astrometry
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry/
+- erro: nenhum
+
+### PASS hummingbird-nightly-torpor-conserving-energy-between-nectar-meals
+- titulo: Hummingbird nightly torpor conserving energy between nectar meals
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pancreatic-zymogen-activation-cascades-digesting-meals-inside-gut/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-nightly-torpor-conserving-energy-between-nectar-meals/
+- erro: nenhum
+
+### PASS mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters
+- titulo: Mars dust devil pressure drop magnitude from surface weather station encounters
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters/
+- erro: nenhum
+
+### PASS lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters
+- titulo: Lunar regolith compaction strength from penetrometer tests in polar shadowed craters
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters/
+- erro: nenhum
+
+### PASS heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin
+- titulo: Heliospheric magnetic switchback occurrence rate dependence on solar wind stream origin
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin/
+- erro: nenhum
+
+### PASS anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours
+- titulo: Anabaena heterocyst chains sharing captured nitrogen with neighbours
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours/
+- erro: nenhum
+
+### PASS microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells
+- titulo: Microsporidia polar tube harpoon injecting sporoplasm into cells
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells/
 - erro: nenhum
