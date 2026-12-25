@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 19250,
   "checked_total": 18621,
-  "failed": 18609,
-  "passed": 12,
+  "failed": 18584,
+  "passed": 37,
   "remaining_never_checked": 629,
-  "updated_at": "2026-12-25T17:09:46Z"
+  "updated_at": "2026-12-25T17:13:11Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -24825,15 +24825,13 @@
    "title": "Battlefield Tourists: Trench Visits, Empathy, a Century"
   },
   "battleground-objective-scoring-team-pvp-design": {
-   "central_url": "https://d-fly.pages.dev/articles/battleground-objective-scoring-team-pvp-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battleground-objective-scoring-team-pvp-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/battleground-objective-scoring-team-pvp-design/"
-   ],
+   "errors": [],
    "fingerprint": "1fda227c7fa30119",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Battleground Objective Scoring in Team PvP: Capture-the-Flag, Node Control, Comebacks, Premades, and Anti-AFK Design"
   },
   "battleship-search-patterns-hunting-targeting-and-probability-density-maps": {
@@ -55558,15 +55556,13 @@
    "title": "Summing one to one thousand with a controlled loop: invariants, traces, and computational thinking"
   },
   "controller-deadzone-stick-drift-calibration-design": {
-   "central_url": "https://d-fly.pages.dev/articles/controller-deadzone-stick-drift-calibration-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/controller-deadzone-stick-drift-calibration-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/controller-deadzone-stick-drift-calibration-design/"
-   ],
+   "errors": [],
    "fingerprint": "18221efa07d3d421",
    "published_at": "2026-12-25T09:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Controller stick deadzones and stick drift: axial and radial calibration for precise, accessible play"
   },
   "controlling-the-share-of-false-positives-when-thousands-of-hypotheses-are-screened": {
@@ -58282,15 +58278,13 @@
    "title": "Craft Fair Sellers: Handmade Claims, Pricing Time, Making"
   },
   "crafting-orders-commission-market-design": {
-   "central_url": "https://d-fly.pages.dev/articles/crafting-orders-commission-market-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crafting-orders-commission-market-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/crafting-orders-commission-market-design/"
-   ],
+   "errors": [],
    "fingerprint": "e2c9b6d3814e19d3",
    "published_at": "2026-12-25T10:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crafting Orders and Commission Markets in MMORPGs: Public, Personal, and Guild Orders, Quality Tiers, Recrafting, and Crafter Reputation"
   },
   "crafting-systems-resource-sinks-survival-games": {
@@ -58952,15 +58946,13 @@
    "title": "The Sisyphus fragment and Critias: religion, fear and social control"
   },
   "critical-hit-chance-damage-variance-design": {
-   "central_url": "https://d-fly.pages.dev/articles/critical-hit-chance-damage-variance-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/critical-hit-chance-damage-variance-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/critical-hit-chance-damage-variance-design/"
-   ],
+   "errors": [],
    "fingerprint": "5d1558ebab3f9a81",
    "published_at": "2026-12-25T09:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Critical hits by design: chance, multiplier and damage variance without surrendering agency"
   },
   "critical-literacy-janks-power-access-redesign": {
@@ -59180,15 +59172,13 @@
    "title": "Crossword setter clue lists and the definition halves solvers test against wordplay"
   },
   "crowd-control-diminishing-returns-pvp-design": {
-   "central_url": "https://d-fly.pages.dev/articles/crowd-control-diminishing-returns-pvp-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crowd-control-diminishing-returns-pvp-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/crowd-control-diminishing-returns-pvp-design/"
-   ],
+   "errors": [],
    "fingerprint": "8e0d9c9963411c2a",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Budgeting helplessness: crowd control diminishing returns, category sharing, trinket cooldowns, and counterplay windows in PvP"
   },
   "crowd-energy-arena-esports-live-events": {
@@ -70436,15 +70426,13 @@
    "title": "Dung beetles steering by the Milky Way while rolling dung balls"
   },
   "dungeon-finder-automated-group-formation-design": {
-   "central_url": "https://d-fly.pages.dev/articles/dungeon-finder-automated-group-formation-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-finder-automated-group-formation-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/dungeon-finder-automated-group-formation-design/"
-   ],
+   "errors": [],
    "fingerprint": "26a29c138e7647a8",
    "published_at": "2026-12-25T09:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Queue as Social Infrastructure: Dungeon Finder Design, Role Scarcity, and Automated Group Formation"
   },
   "dunhuang-cave-mural-donors-and-silk-banner-gifts": {
@@ -73712,15 +73700,13 @@
    "title": "Element assembly and truss displacement under a crown load"
   },
   "elemental-reactions-combination-systems-design": {
-   "central_url": "https://d-fly.pages.dev/articles/elemental-reactions-combination-systems-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/elemental-reactions-combination-systems-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/elemental-reactions-combination-systems-design/"
-   ],
+   "errors": [],
    "fingerprint": "8eab18d28b4f6481",
    "published_at": "2026-12-25T09:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elemental reaction and combination systems: priming, triggering, cooldowns, readability and balance"
   },
   "elena-and-lila-trading-brilliance-across-a-naples-courtyard": {
@@ -80970,15 +80956,13 @@
    "title": "Fact Checking Services: verifying public claims against with a newsroom rating despite partisan distrust of, mechanisms and consequences"
   },
   "faction-renown-reputation-progression-design": {
-   "central_url": "https://d-fly.pages.dev/articles/faction-renown-reputation-progression-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/faction-renown-reputation-progression-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/faction-renown-reputation-progression-design/"
-   ],
+   "errors": [],
    "fingerprint": "676e4efdfd973a1a",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Faction Renown and Reputation Progression Design in MMORPGs: Unlock Pacing, Account-Wide Trust, Paragon Caches, Catch-Up Mechanics, and Alt Friendliness"
   },
   "factor-h-complement-regulation-alternative-pathway-host-surfaces": {
@@ -97718,15 +97702,13 @@
    "title": "Guide dog training logs and the obstacle words handlers record after routes"
   },
   "guild-bank-permissions-withdrawal-limits-design": {
-   "central_url": "https://d-fly.pages.dev/articles/guild-bank-permissions-withdrawal-limits-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/guild-bank-permissions-withdrawal-limits-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/guild-bank-permissions-withdrawal-limits-design/"
-   ],
+   "errors": [],
    "fingerprint": "aaa9e258693f0c7b",
    "published_at": "2026-12-25T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guild Bank Permissions and Withdrawal Limits: Tabs, Audit Logs, Repairs, and Trust in MMORPGs"
   },
   "guild-clan-social-structures-roles-banks-design": {
@@ -101246,15 +101228,13 @@
    "title": "Heidi goat herd and grandfather hut above the Swiss village"
   },
   "heirloom-scaling-account-bound-gear-design": {
-   "central_url": "https://d-fly.pages.dev/articles/heirloom-scaling-account-bound-gear-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/heirloom-scaling-account-bound-gear-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/heirloom-scaling-account-bound-gear-design/"
-   ],
+   "errors": [],
    "fingerprint": "5cce5015fa05bcae",
    "published_at": "2026-12-25T10:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heirloom Scaling and Account-Bound Leveling Gear in MMORPGs: Experience Bonuses, Upgrade Tiers, and Quest-Reward Value"
   },
   "heliamphora-nutans-sun-pitcher-tepui-summit-rain": {
@@ -107534,15 +107514,13 @@
    "title": "Image caption grounding for museum photographs described to blind visitors"
   },
   "image-upscaling-frame-generation-latency-artifacts-design": {
-   "central_url": "https://d-fly.pages.dev/articles/image-upscaling-frame-generation-latency-artifacts-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/image-upscaling-frame-generation-latency-artifacts-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/image-upscaling-frame-generation-latency-artifacts-design/"
-   ],
+   "errors": [],
    "fingerprint": "7c0f9d8a5d611a3d",
    "published_at": "2026-12-25T09:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Image upscaling and frame generation in games: latency, artifacts and reconstruction design"
   },
   "imams-youth-questions-authority-challenged-online-sermons": {
@@ -107930,15 +107908,13 @@
    "title": "The Library Inside the Dungeon: Codex Entries, Lore Archives and Reading as Discovery"
   },
   "in-game-mail-cash-on-delivery-trade-design": {
-   "central_url": "https://d-fly.pages.dev/articles/in-game-mail-cash-on-delivery-trade-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/in-game-mail-cash-on-delivery-trade-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/in-game-mail-cash-on-delivery-trade-design/"
-   ],
+   "errors": [],
    "fingerprint": "484a3480f8c064ac",
    "published_at": "2026-12-25T09:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trust in the Mailbox: Cash-on-Delivery Trade and Asynchronous Transfer Design in MMORPGs"
   },
   "in-game-purchases-english-virtual-currency-parental-controls-refunds": {
@@ -110438,15 +110414,13 @@
    "title": "Interrupt coalescing timers for point of sale terminal networks"
   },
   "interrupt-dispel-rotation-coordination-design": {
-   "central_url": "https://d-fly.pages.dev/articles/interrupt-dispel-rotation-coordination-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/interrupt-dispel-rotation-coordination-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/interrupt-dispel-rotation-coordination-design/"
-   ],
+   "errors": [],
    "fingerprint": "68254b555d02091f",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whose interrupt is it: cast bars, cooldown ladders, dispel priority, and backup discipline in group PvE design"
   },
   "intersex-adults-childhood-surgeries-campaigns-bodily-autonomy": {
@@ -120809,15 +120783,13 @@
    "title": "The Levee Effect and the Safe Development Paradox"
   },
   "level-scaling-open-world-progression-design": {
-   "central_url": "https://d-fly.pages.dev/articles/level-scaling-open-world-progression-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/level-scaling-open-world-progression-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/level-scaling-open-world-progression-design/"
-   ],
+   "errors": [],
    "fingerprint": "560a40c58cec0803",
    "published_at": "2026-12-25T10:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Level Scaling in Open-World RPG/MMORPG Progression: Bands, Downscaling, Upscaling, Gear, Zones, Parties, Rewards, Power Fantasy, Legacy Mode"
   },
   "levelling-a-washing-machine-on-adjustable-feet": {
@@ -138675,15 +138647,13 @@
    "title": "Mystacocarids: moustache shrimps living between beach sand grains"
   },
   "mythic-keystone-timed-dungeon-scaling-design": {
-   "central_url": "https://d-fly.pages.dev/articles/mythic-keystone-timed-dungeon-scaling-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mythic-keystone-timed-dungeon-scaling-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/mythic-keystone-timed-dungeon-scaling-design/"
-   ],
+   "errors": [],
    "fingerprint": "f6ba9db22db57f46",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mythic Keystone Timed Dungeon Scaling Design in MMORPGs: Key Levels, Weekly Affixes, Timers, Death Penalties, Loot Scaling, Routes, Rating, and Leavers"
   },
   "mythology-systems-and-god-characters-pantheons-boons-and-divine-rivalries": {
@@ -153454,15 +153424,13 @@
    "title": "Personal Identity Over Time: Survival, Continuity and What Matters in the Self"
   },
   "personal-loot-allocation-raid-design": {
-   "central_url": "https://d-fly.pages.dev/articles/personal-loot-allocation-raid-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/personal-loot-allocation-raid-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/personal-loot-allocation-raid-design/"
-   ],
+   "errors": [],
    "fingerprint": "c0cf199eed3db4ee",
    "published_at": "2026-12-25T10:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Personal Loot MMORPG Raid: Master/Group Loot, Independent/Bonus Roll, Trade Window, Council, Bad-Luck/Duplicate Protection, Off-Spec, Split Runs, Trust Fairness"
   },
   "personal-tax-returns-english-allowances-deductions-penalties": {
@@ -167288,15 +167256,13 @@
    "title": "Ragusan merchant consulates and ship insurance contracts in Dubrovnik"
   },
   "raid-lockout-weekly-reset-progression-design": {
-   "central_url": "https://d-fly.pages.dev/articles/raid-lockout-weekly-reset-progression-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/raid-lockout-weekly-reset-progression-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/raid-lockout-weekly-reset-progression-design/"
-   ],
+   "errors": [],
    "fingerprint": "d516f63adc2aacf3",
    "published_at": "2026-12-25T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raid Lockouts and Weekly Resets: Loot Eligibility, Split Runs, and Schedule Pressure in MMORPGs"
   },
   "rail-track-expansion-gaps": {
@@ -172928,15 +172894,13 @@
    "title": "Resource conversion chains: Turning wood into planks, planks into buildings"
   },
   "respawn-timers-wave-respawn-team-shooter-design": {
-   "central_url": "https://d-fly.pages.dev/articles/respawn-timers-wave-respawn-team-shooter-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/respawn-timers-wave-respawn-team-shooter-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/respawn-timers-wave-respawn-team-shooter-design/"
-   ],
+   "errors": [],
    "fingerprint": "d850fb19873bd5c4",
    "published_at": "2026-12-25T09:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Respawn timers and wave respawning in team shooters: regrouping, asymmetry and comeback design"
   },
   "respiratory-asthma-airway-hyperresponsiveness-inflammation": {
@@ -207861,15 +207825,13 @@
    "title": "Threat Intelligence Analysts in English: Indicator Confidence, Source Grading and Warning Briefs"
   },
   "threat-table-taunt-swap-tank-design": {
-   "central_url": "https://d-fly.pages.dev/articles/threat-table-taunt-swap-tank-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/threat-table-taunt-swap-tank-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/threat-table-taunt-swap-tank-design/"
-   ],
+   "errors": [],
    "fingerprint": "ae674b40685c4c13",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Holding the line by numbers: threat tables, taunt fixates, and tank-swap windows in MMORPG encounter design"
   },
   "three-generations-sharing-one-night-market-stall-and-one-ledger": {
@@ -215551,15 +215513,13 @@
    "title": "Vem aumentando semana a semana and change that creeps upward"
   },
   "vendor-dynamic-pricing-stock-economy-design": {
-   "central_url": "https://d-fly.pages.dev/articles/vendor-dynamic-pricing-stock-economy-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/vendor-dynamic-pricing-stock-economy-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/vendor-dynamic-pricing-stock-economy-design/"
-   ],
+   "errors": [],
    "fingerprint": "4637f090a6e45e30",
    "published_at": "2026-12-25T09:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vendor dynamic pricing and stock in game economies: supply, demand, memory, and fair regional markets"
   },
   "venetian-arsenal-galley-production-and-state-shipbuilding-labour": {
@@ -217762,15 +217722,13 @@
    "title": "War games and civilian perspectives: Refugees, medics and occupied towns"
   },
   "war-mode-opt-in-open-world-pvp-design": {
-   "central_url": "https://d-fly.pages.dev/articles/war-mode-opt-in-open-world-pvp-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/war-mode-opt-in-open-world-pvp-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/war-mode-opt-in-open-world-pvp-design/"
-   ],
+   "errors": [],
    "fingerprint": "873e82f8e74e9b84",
    "published_at": "2026-12-25T10:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "War Mode Opt-In Open-World PvP in MMORPGs: Bonuses, Faction Imbalance, Sharding, Bounties, Griefing, and Toggling"
   },
   "war-of-the-pacific-1879-1884-chile-peru-bolivia-nitrate-borders-sea-power": {
@@ -219082,15 +219040,13 @@
    "title": "You deserve a weekend without dishes: modalization, domestic labour and advertising persuasion"
   },
   "weekly-reward-vault-choice-architecture-design": {
-   "central_url": "https://d-fly.pages.dev/articles/weekly-reward-vault-choice-architecture-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weekly-reward-vault-choice-architecture-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/weekly-reward-vault-choice-architecture-design/"
-   ],
+   "errors": [],
    "fingerprint": "0e39c939776fb86f",
    "published_at": "2026-12-25T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weekly Reward Vaults as Choice Architecture: Slots, Bad-Luck Protection, and the Calendar of Play"
   },
   "weekly-shop-window-last-month-clothes-old-sociology-review": {
@@ -221509,15 +221465,13 @@
    "title": "Writing Workspace Invite Emails in English: Roles, Permissions and Expiring Links"
   },
   "world-boss-spawn-tagging-loot-design": {
-   "central_url": "https://d-fly.pages.dev/articles/world-boss-spawn-tagging-loot-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/world-boss-spawn-tagging-loot-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/world-boss-spawn-tagging-loot-design/"
-   ],
+   "errors": [],
    "fingerprint": "9e9ecd4d5ac84968",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "World Boss Design in MMORPGs: Spawn Windows, Tagging and Faction Credit, Scaling, Griefing, Loot, and Weekly Lockouts"
   },
   "world-economic-conference-london-1933-currency-trade-failure": {
@@ -221557,27 +221511,23 @@
    "title": "World Englishes, Local Norms and the Ownership of Correctness"
   },
   "world-quest-emissary-rotation-design": {
-   "central_url": "https://d-fly.pages.dev/articles/world-quest-emissary-rotation-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/world-quest-emissary-rotation-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/world-quest-emissary-rotation-design/"
-   ],
+   "errors": [],
    "fingerprint": "70eb93ed5d7e680a",
    "published_at": "2026-12-25T10:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rotating without obligating: world quest emissary bundles, expiration timers, map density, and anti-burnout caps in MMORPGs"
   },
   "world-sharding-phasing-population-layer-design": {
-   "central_url": "https://d-fly.pages.dev/articles/world-sharding-phasing-population-layer-design/",
-   "checked_at": "2026-12-25T17:09:46Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-game/articles/world-sharding-phasing-population-layer-design/",
+   "checked_at": "2026-12-25T17:13:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/world-sharding-phasing-population-layer-design/"
-   ],
+   "errors": [],
    "fingerprint": "9a7f054fc1c61758",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One zone, many worlds: sharding, phasing, population layers, and social visibility in MMORPG design"
   },
   "world-wide-web-cern-1989-1993-hypertext-open-release": {
