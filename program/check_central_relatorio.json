@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 19:59:19 -03",
+  "gerado_em": "2026-12-25 20:04:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18580
+    "restantes": 18556
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18580",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18556",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,310 +43,10 @@
       ]
     },
     {
-      "slug": "phylloxera-convention-berne-1881-vineyard-plant-protection",
-      "title": "A Louse Crosses Borders: The Berne Phylloxera Convention and Plant Protection",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/phylloxera-convention-berne-1881-vineyard-plant-protection/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bering-sea-fur-seal-arbitration-paris-1893-conservation",
-      "title": "Seals, Sovereignty and Science: The Bering Sea Fur Seal Arbitration, 1893",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bering-sea-fur-seal-arbitration-paris-1893-conservation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "north-sea-fisheries-convention-1882-hague-policing-trawlers",
-      "title": "Policing Trawlers Beyond the Shore: The North Sea Fisheries Convention, 1882",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/north-sea-fisheries-convention-1882-hague-policing-trawlers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "clayton-bulwer-treaty-1850-central-america-canal-rivalry",
-      "title": "Neither Empire Alone: The Clayton-Bulwer Treaty and Canal Rivalry, 1850-1901",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/clayton-bulwer-treaty-1850-central-america-canal-rivalry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oregon-treaty-1846-forty-ninth-parallel-pacific-northwest",
-      "title": "Fifty-Four Forty or Fight, Then Compromise: The Oregon Treaty of 1846",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/oregon-treaty-1846-forty-ninth-parallel-pacific-northwest/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "webster-ashburton-treaty-1842-maine-new-brunswick-boundary",
-      "title": "A Line Through Timber Country: The Webster-Ashburton Treaty of 1842",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/webster-ashburton-treaty-1842-maine-new-brunswick-boundary/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rush-bagot-agreement-1817-great-lakes-naval-disarmament",
-      "title": "Disarming the Lakes: The Rush-Bagot Agreement and Naval Restraint, 1817-1871",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rush-bagot-agreement-1817-great-lakes-naval-disarmament/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "latin-monetary-union-franc-coinage-convention-1865-1927",
-      "title": "One Franc, Many Treasuries: The Latin Monetary Union and Coinage Diplomacy, 1865-1927",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/latin-monetary-union-franc-coinage-convention-1865-1927/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "water-soaked-manioc-meal-river-markets-para-1900-2000",
-      "title": "Water-Soaked Meal and River Markets: Manioc Foodways and Trade in Para, 1900-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/water-soaked-manioc-meal-river-markets-para-1900-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lobster-diving-jangada-fishers-ceara-export-trade-1955-2000",
-      "title": "Diving for Export: Lobster Boats, Jangada Fishers and Risk on the Ceara Coast, 1955-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lobster-diving-jangada-fishers-ceara-export-trade-1955-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "charqueadas-river-trade-corumba-pantanal-cattle-1880-1960",
-      "title": "Salt Meat and River Steamers: Charqueadas, Cattle Trade and Corumba in the Pantanal, 1880-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/charqueadas-river-trade-corumba-pantanal-cattle-1880-1960/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "conilon-coffee-smallholders-cooperatives-espirito-santo-1960-2005",
-      "title": "Robusta on Small Farms: Conilon Coffee, Cooperatives and Family Labour in Espirito Santo, 1960-2005",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/conilon-coffee-smallholders-cooperatives-espirito-santo-1960-2005/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sugar-quotas-cane-suppliers-usina-consolidation-pernambuco-1933-1975",
-      "title": "Quotas and Cane Suppliers: Mill Consolidation under Sugar Regulation in Pernambuco, 1933-1975",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sugar-quotas-cane-suppliers-usina-consolidation-pernambuco-1933-1975/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brazil-nut-processing-factories-belem-export-standards-1940-2000",
-      "title": "Shelling the Forest Harvest: Brazil Nut Factories and Export Standards in Belem, 1940-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brazil-nut-processing-factories-belem-export-standards-1940-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mate-institute-milling-standards-parana-argentina-trade-1938-1970",
-      "title": "The Mate Institute, Milling Standards and Argentine Trade in Parana, 1938-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mate-institute-milling-standards-parana-argentina-trade-1938-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "joseph-banks-naturalist-correspondents-seeds-letters-1768-1820",
-      "title": "Joseph Banks and the Paper Empire: Naturalist Correspondents, Seeds and Letters, 1768-1820",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/joseph-banks-naturalist-correspondents-seeds-letters-1768-1820/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "layard-nineveh-assyrian-excavations-british-museum-1845-1851",
-      "title": "Digging Nineveh: Austen Henry Layard, Assyrian Excavations and the British Museum, 1845-1851",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/layard-nineveh-assyrian-excavations-british-museum-1845-1851/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "imperial-academy-sciences-st-petersburg-siberian-expeditions-1724-1800",
-      "title": "The Imperial Academy of Sciences in St Petersburg and Siberian Expeditions, 1724-1800",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/imperial-academy-sciences-st-petersburg-siberian-expeditions-1724-1800/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "niger-river-mapping-lander-baikie-steam-navigation-1830-1857",
-      "title": "Mapping the Niger River: Lander, Baikie, Steam Navigation and African Knowledge, 1830-1857",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/niger-river-mapping-lander-baikie-steam-navigation-1830-1857/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "james-clark-ross-erebus-antarctic-magnetic-exploration-1839-1843",
-      "title": "Sailing to the Magnetic South: James Clark Ross, HMS Erebus and Antarctic Exploration, 1839-1843",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/james-clark-ross-erebus-antarctic-magnetic-exploration-1839-1843/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "author-contribution-statements-english-credit-roles-teams",
-      "title": "Author Contribution Statements in English: Credit Roles Without Inflated Claims",
+      "slug": "hotel-minibar-disputes-english-sealed-stock-billing-evidence-fair-refunds",
+      "title": "Hotel Minibar Disputes in English: Sealed Stock, Billing Evidence and Fair Refunds",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/author-contribution-statements-english-credit-roles-teams/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-minibar-disputes-english-sealed-stock-billing-evidence-fair-refunds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "shelf-edge-price-disputes-english-till-overrides-date-checks-queue-care",
-      "title": "Shelf-Edge Price Disputes in English: Till Overrides, Date Checks and Queue Care",
+      "slug": "hotel-laundry-desks-english-turnaround-times-stain-reports-lost-garments",
+      "title": "Hotel Laundry Desks in English: Turnaround Times, Stain Reports and Lost Garments",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/shelf-edge-price-disputes-english-till-overrides-date-checks-queue-care/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-laundry-desks-english-turnaround-times-stain-reports-lost-garments/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "sensory-friendly-shopping-hours-english-dimmed-lights-quiet-tills-calm-queues",
-      "title": "Sensory-Friendly Shopping Hours in English: Dimmed Lights, Quiet Tills and Calm Queues",
+      "slug": "gift-card-enquiries-english-balances-expiry-dates-lost-card-fraud-checks",
+      "title": "Gift-Card Enquiries in English: Balances, Expiry Dates and Lost-Card Fraud Checks",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sensory-friendly-shopping-hours-english-dimmed-lights-quiet-tills-calm-queues/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/gift-card-enquiries-english-balances-expiry-dates-lost-card-fraud-checks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +88,310 @@
       "erros": []
     },
     {
-      "slug": "large-print-audio-menus-english-reading-dishes-aloud-without-taking-over",
-      "title": "Large-Print and Audio Menus in English: Reading Dishes Aloud Without Taking Over",
+      "slug": "fitting-room-attendants-english-garment-counts-privacy-accessible-cubicles",
+      "title": "Fitting-Room Attendants in English: Garment Counts, Privacy and Accessible Cubicles",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/large-print-audio-menus-english-reading-dishes-aloud-without-taking-over/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fitting-room-attendants-english-garment-counts-privacy-accessible-cubicles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "click-and-collect-handovers-english-substitutions-chilled-bags-identity-checks",
+      "title": "Click-and-Collect Handovers in English: Substitutions, Chilled Bags and Identity Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/click-and-collect-handovers-english-substitutions-chilled-bags-identity-checks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "assistance-dogs-cafes-english-seating-water-bowls-allergy-conflicts",
+      "title": "Assistance Dogs in Cafes in English: Seating, Water Bowls and Allergy Conflicts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/assistance-dogs-cafes-english-seating-water-bowls-allergy-conflicts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "concrete-pump-operators-english-hose-couplings-blockages-washout-areas",
+      "title": "Concrete Pump Operators in English: Hose Couplings, Blockages and Washout Areas",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/concrete-pump-operators-english-hose-couplings-blockages-washout-areas/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885",
+      "title": "Kew Gardens under the Hookers: Botanical Empire, Plant Transfer and Colonial Gardens, 1841-1885",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "paris-museum-natural-history-collections-revolution-empire-1793-1850",
+      "title": "A Republic of Specimens: The Paris Museum of Natural History from Revolution to Empire, 1793-1850",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/paris-museum-natural-history-collections-revolution-empire-1793-1850/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855",
+      "title": "Charting Dangerous Coasts: The Admiralty Hydrographic Office, Francis Beaufort and Naval Surveys, 1829-1855",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855",
+      "title": "Measuring a Meridian across Empires: The Struve Geodetic Arc and Triangulation in Northern Europe, 1816-1855",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "royal-geographical-society-london-expedition-sponsorship-maps-1830-1870",
+      "title": "The Royal Geographical Society in London: Expedition Sponsorship, Map Rooms and Imperial Knowledge, 1830-1870",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/royal-geographical-society-london-expedition-sponsorship-maps-1830-1870/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "municipal-stables-manure-depots-stable-waste-brazil-1870-1950",
+      "title": "Municipal Stables, Manure Depots and Stable Waste Removal in Brazil, 1870-1950",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/municipal-stables-manure-depots-stable-waste-brazil-1870-1950/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950",
+      "title": "Cellular Prisons and Workshop Labour in Brazilian Houses of Correction, 1830-1950",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960",
+      "title": "Sisterhoods, Lay Boards and Ward Finance in Brazilian Charity Hospitals, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950",
+      "title": "Iron-and-Glass Covered Markets and Municipal Food Retail in Brazil, 1860-1950",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960",
+      "title": "Fire Insurance Surveys and Warehouse Fire Prevention in Brazilian Ports, 1880-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960",
+      "title": "Veterinary Inspection and Cold Storage at Brazilian Municipal Abattoirs, 1900-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "beagle-channel-mediation-1984-argentina-chile-maritime-border",
+      "title": "Papal Mediation in the Beagle Channel: Argentina, Chile and Southern Maritime Borders, 1977-1984",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/beagle-channel-mediation-1984-argentina-chile-maritime-border/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "torrijos-carter-treaties-1977-panama-canal-sovereignty",
+      "title": "Returning a Canal Zone: Torrijos-Carter Treaties, Panama Sovereignty and Hemispheric Borders, 1977-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/torrijos-carter-treaties-1977-panama-canal-sovereignty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simla-agreement-1972-kashmir-line-of-control-india-pakistan",
+      "title": "From Ceasefire Line to Line of Control: Simla Agreement, Kashmir and India-Pakistan Borders, 1971-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/simla-agreement-1972-kashmir-line-of-control-india-pakistan/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "treaty-kars-1921-turkey-soviet-caucasus-border",
+      "title": "Mountains Divided at Kars: Turkey, Soviet Republics and the Caucasus Border, 1921-1991",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-kars-1921-turkey-soviet-caucasus-border/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "durand-line-1893-afghanistan-british-india-tribal-frontier",
+      "title": "Drawing the Durand Line: Afghanistan, British India and a Tribal Frontier, 1893-1947",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/durand-line-1893-afghanistan-british-india-tribal-frontier/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gadsden-purchase-1853-united-states-mexico-desert-border",
+      "title": "Railroads and a Desert Line: The Gadsden Purchase and the United States-Mexico Border, 1853-1854",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/gadsden-purchase-1853-united-states-mexico-desert-border/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
