@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 15:21:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 15:27:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19501
+- catalogo_total: 19544
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 15:21:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19087
+- restantes: 19106
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19087
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19106
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 15:21:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering
-- titulo: Quantum dot photon coherence loss from charge noise spectral wandering
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering/
-- erro: nenhum
-
-### PASS raman-sideband-cooling-limits-for-levitated-silica-microspheres
-- titulo: Raman sideband cooling limits for levitated silica microspheres
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-sideband-cooling-limits-for-levitated-silica-microspheres/
-- erro: nenhum
-
-### PASS rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models
-- titulo: Rare kaon decay branching ratio constraints on new interaction models
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models/
-- erro: nenhum
-
-### PASS rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation
-- titulo: Rydberg atom array blockade radius calibration for many body simulation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation/
-- erro: nenhum
-
-### PASS solar-coronal-rain-condensation-cycles-along-post-eruption-loops
-- titulo: Solar coronal rain condensation cycles along post eruption loops
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-coronal-rain-condensation-cycles-along-post-eruption-loops/
-- erro: nenhum
-
-### PASS solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes
-- titulo: Solar wind switchback radial evolution between inner heliosphere probes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes/
-- erro: nenhum
-
-### PASS spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes
-- titulo: Spin ice magnetic charge relaxation spectra under demagnetizing geometry changes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes/
-- erro: nenhum
-
-### PASS strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields
-- titulo: Strontium clock thermal radiation correction uncertainty with cooled radiation shields
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields/
-- erro: nenhum
-
-### PASS tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes
-- titulo: Tidal disruption event disk circularization timescale around supermassive black holes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes/
-- erro: nenhum
-
-### PASS tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression
-- titulo: Tokamak disruption shattered pellet assimilation and runaway seed suppression
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression/
-- erro: nenhum
-
-### PASS whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans
-- titulo: Whispering gallery resonator thermo optic bistability under pump detuning scans
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans/
-- erro: nenhum
-
-### PASS white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences
-- titulo: White dwarf crystallization latent heat delay in cooling sequences
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences/
-- erro: nenhum
-
-### PASS xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates
-- titulo: Xenon target recoil rate seasonal phase tests for weakly interacting candidates
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates/
-- erro: nenhum
-
-### PASS z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays
-- titulo: Z pinch neck instability saturation in pulsed power wire arrays
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays/
-- erro: nenhum
-
-### PASS baray-reservoir-embankments-and-rice-tax-villages-near-angkor
-- titulo: Baray reservoir embankments and rice tax villages near Angkor
+### PASS knotted-cord-audits-and-storehouse-tallies-in-inca-cusco
+- titulo: Knotted cord audits and storehouse tallies in Inca Cusco
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/baray-reservoir-embankments-and-rice-tax-villages-near-angkor/
+- url: https://andradepsa.github.io/dragonfly-history/articles/knotted-cord-audits-and-storehouse-tallies-in-inca-cusco/
 - erro: nenhum
 
-### PASS caravan-well-fees-and-salt-slab-taxes-in-ghadames
-- titulo: Caravan well fees and salt slab taxes in Ghadames
+### PASS madrasa-student-stipends-and-book-copying-in-fez
+- titulo: Madrasa student stipends and book copying in Fez
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/caravan-well-fees-and-salt-slab-taxes-in-ghadames/
+- url: https://andradepsa.github.io/dragonfly-history/articles/madrasa-student-stipends-and-book-copying-in-fez/
 - erro: nenhum
 
-### PASS caravanserai-lodging-fees-and-caravan-tolls-near-isfahan
-- titulo: Caravanserai lodging fees and caravan tolls near Isfahan
+### PASS maritime-consulate-arbitration-and-galley-insurance-in-barcelona
+- titulo: Maritime consulate arbitration and galley insurance in Barcelona
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/caravanserai-lodging-fees-and-caravan-tolls-near-isfahan/
+- url: https://andradepsa.github.io/dragonfly-history/articles/maritime-consulate-arbitration-and-galley-insurance-in-barcelona/
 - erro: nenhum
 
-### PASS cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres
-- titulo: Cloth hall tolls and belfry bell ringing in medieval Ypres
+### PASS olive-oil-press-shares-and-harvest-wages-near-sfax
+- titulo: Olive oil press shares and harvest wages near Sfax
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres/
+- url: https://andradepsa.github.io/dragonfly-history/articles/olive-oil-press-shares-and-harvest-wages-near-sfax/
 - erro: nenhum
 
-### PASS clove-plantation-labour-and-dhow-freight-charges-in-zanzibar
-- titulo: Clove plantation labour and dhow freight charges in Zanzibar
+### PASS panama-hat-weaving-workshops-and-export-brokers-in-cuenca
+- titulo: Panama hat weaving workshops and export brokers in Cuenca
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/clove-plantation-labour-and-dhow-freight-charges-in-zanzibar/
+- url: https://andradepsa.github.io/dragonfly-history/articles/panama-hat-weaving-workshops-and-export-brokers-in-cuenca/
 - erro: nenhum
 
-### PASS cochineal-insect-harvesting-and-dye-exports-from-tenerife
-- titulo: Cochineal insect harvesting and dye exports from Tenerife
+### PASS peanut-seed-credit-and-rail-freight-queues-in-kaolack
+- titulo: Peanut seed credit and rail freight queues in Kaolack
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cochineal-insect-harvesting-and-dye-exports-from-tenerife/
+- url: https://andradepsa.github.io/dragonfly-history/articles/peanut-seed-credit-and-rail-freight-queues-in-kaolack/
 - erro: nenhum
 
-### PASS copperbelt-compound-housing-and-mine-recruitment-near-kitwe
-- titulo: Copperbelt compound housing and mine recruitment near Kitwe
+### PASS peat-colony-canal-digging-and-barge-tolls-near-groningen
+- titulo: Peat colony canal digging and barge tolls near Groningen
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/copperbelt-compound-housing-and-mine-recruitment-near-kitwe/
+- url: https://andradepsa.github.io/dragonfly-history/articles/peat-colony-canal-digging-and-barge-tolls-near-groningen/
 - erro: nenhum
 
-### PASS diamond-claim-pegging-and-river-gravel-washing-near-kimberley
-- titulo: Diamond claim pegging and river gravel washing near Kimberley
+### PASS rundale-townland-strips-and-potato-ridge-sharing-in-donegal
+- titulo: Rundale townland strips and potato ridge sharing in Donegal
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/diamond-claim-pegging-and-river-gravel-washing-near-kimberley/
+- url: https://andradepsa.github.io/dragonfly-history/articles/rundale-townland-strips-and-potato-ridge-sharing-in-donegal/
 - erro: nenhum
 
-### PASS emerald-mining-tribute-and-pit-labour-registers-near-muzo
-- titulo: Emerald mining tribute and pit labour registers near Muzo
+### PASS salt-caravan-loading-and-well-shaft-repairs-at-taoudenni
+- titulo: Salt caravan loading and well shaft repairs at Taoudenni
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/emerald-mining-tribute-and-pit-labour-registers-near-muzo/
+- url: https://andradepsa.github.io/dragonfly-history/articles/salt-caravan-loading-and-well-shaft-repairs-at-taoudenni/
 - erro: nenhum
 
-### PASS herring-gutting-crews-and-barrel-cooperage-in-wick
-- titulo: Herring gutting crews and barrel cooperage in Wick
+### PASS sardine-cannery-piece-rates-and-tinplate-supply-in-concarneau
+- titulo: Sardine cannery piece rates and tinplate supply in Concarneau
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/herring-gutting-crews-and-barrel-cooperage-in-wick/
+- url: https://andradepsa.github.io/dragonfly-history/articles/sardine-cannery-piece-rates-and-tinplate-supply-in-concarneau/
+- erro: nenhum
+
+### PASS sound-dues-toll-collection-and-shipmasters-protests-at-elsinore
+- titulo: Sound dues toll collection and shipmasters protests at Elsinore
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sound-dues-toll-collection-and-shipmasters-protests-at-elsinore/
+- erro: nenhum
+
+### PASS tea-estate-plucking-baskets-and-factory-withering-sheds-near-mulanje
+- titulo: Tea estate plucking baskets and factory withering sheds near Mulanje
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tea-estate-plucking-baskets-and-factory-withering-sheds-near-mulanje/
+- erro: nenhum
+
+### PASS transhumant-sheep-routes-and-mesta-court-fines-near-segovia
+- titulo: Transhumant sheep routes and Mesta court fines near Segovia
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/transhumant-sheep-routes-and-mesta-court-fines-near-segovia/
+- erro: nenhum
+
+### PASS warehouse-stair-rents-and-dried-cod-grading-in-bergen
+- titulo: Warehouse stair rents and dried cod grading in Bergen
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/warehouse-stair-rents-and-dried-cod-grading-in-bergen/
+- erro: nenhum
+
+### PASS atoll-lagoon-pass-currents-and-pearl-oyster-beds-near-rangiroa
+- titulo: Atoll lagoon pass currents and pearl oyster beds near Rangiroa
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/atoll-lagoon-pass-currents-and-pearl-oyster-beds-near-rangiroa/
+- erro: nenhum
+
+### PASS basalt-column-cooling-joints-and-puffin-burrows-near-vik
+- titulo: Basalt column cooling joints and puffin burrows near Vik
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/basalt-column-cooling-joints-and-puffin-burrows-near-vik/
+- erro: nenhum
+
+### PASS benguela-upwelling-fog-and-lichen-fields-near-henties-bay
+- titulo: Benguela upwelling fog and lichen fields near Henties Bay
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/benguela-upwelling-fog-and-lichen-fields-near-henties-bay/
+- erro: nenhum
+
+### PASS cenote-water-levels-and-limestone-collapse-dolines-near-valladolid
+- titulo: Cenote water levels and limestone collapse dolines near Valladolid
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cenote-water-levels-and-limestone-collapse-dolines-near-valladolid/
+- erro: nenhum
+
+### PASS crab-burrow-networks-and-creek-bank-retreat-near-khulna
+- titulo: Crab burrow networks and creek bank retreat near Khulna
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/crab-burrow-networks-and-creek-bank-retreat-near-khulna/
+- erro: nenhum
+
+### PASS esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla
+- titulo: Esker ridges and kettle lakes in Finnish lake country near Jyvaskyla
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla/
+- erro: nenhum
+
+### PASS fog-water-harvesting-on-loma-slopes-near-paposo
+- titulo: Fog water harvesting on loma slopes near Paposo
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/fog-water-harvesting-on-loma-slopes-near-paposo/
+- erro: nenhum
+
+### PASS fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus
+- titulo: Fynbos fire return intervals and protea seed banks near Hermanus
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus/
+- erro: nenhum
+
+### PASS gibber-plain-pavement-and-opal-workings-near-coober-pedy
+- titulo: Gibber plain pavement and opal workings near Coober Pedy
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/gibber-plain-pavement-and-opal-workings-near-coober-pedy/
+- erro: nenhum
+
+### PASS haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj
+- titulo: Haor basin flash floods and boro rice harvests near Sunamganj
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj/
 - erro: nenhum

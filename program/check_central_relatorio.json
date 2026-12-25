@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 15:21:13 -03",
+  "gerado_em": "2026-12-25 15:27:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19501,
+    "catalogo_total": 19544,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19087
+    "restantes": 19106
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19087",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19106",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,220 +43,10 @@
       ]
     },
     {
-      "slug": "quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering",
-      "title": "Quantum dot photon coherence loss from charge noise spectral wandering",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raman-sideband-cooling-limits-for-levitated-silica-microspheres",
-      "title": "Raman sideband cooling limits for levitated silica microspheres",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-sideband-cooling-limits-for-levitated-silica-microspheres/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models",
-      "title": "Rare kaon decay branching ratio constraints on new interaction models",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation",
-      "title": "Rydberg atom array blockade radius calibration for many body simulation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solar-coronal-rain-condensation-cycles-along-post-eruption-loops",
-      "title": "Solar coronal rain condensation cycles along post eruption loops",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-coronal-rain-condensation-cycles-along-post-eruption-loops/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes",
-      "title": "Solar wind switchback radial evolution between inner heliosphere probes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes",
-      "title": "Spin ice magnetic charge relaxation spectra under demagnetizing geometry changes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields",
-      "title": "Strontium clock thermal radiation correction uncertainty with cooled radiation shields",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes",
-      "title": "Tidal disruption event disk circularization timescale around supermassive black holes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression",
-      "title": "Tokamak disruption shattered pellet assimilation and runaway seed suppression",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans",
-      "title": "Whispering gallery resonator thermo optic bistability under pump detuning scans",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences",
-      "title": "White dwarf crystallization latent heat delay in cooling sequences",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates",
-      "title": "Xenon target recoil rate seasonal phase tests for weakly interacting candidates",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays",
-      "title": "Z pinch neck instability saturation in pulsed power wire arrays",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baray-reservoir-embankments-and-rice-tax-villages-near-angkor",
-      "title": "Baray reservoir embankments and rice tax villages near Angkor",
+      "slug": "knotted-cord-audits-and-storehouse-tallies-in-inca-cusco",
+      "title": "Knotted cord audits and storehouse tallies in Inca Cusco",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/baray-reservoir-embankments-and-rice-tax-villages-near-angkor/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/knotted-cord-audits-and-storehouse-tallies-in-inca-cusco/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "caravan-well-fees-and-salt-slab-taxes-in-ghadames",
-      "title": "Caravan well fees and salt slab taxes in Ghadames",
+      "slug": "madrasa-student-stipends-and-book-copying-in-fez",
+      "title": "Madrasa student stipends and book copying in Fez",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/caravan-well-fees-and-salt-slab-taxes-in-ghadames/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/madrasa-student-stipends-and-book-copying-in-fez/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "caravanserai-lodging-fees-and-caravan-tolls-near-isfahan",
-      "title": "Caravanserai lodging fees and caravan tolls near Isfahan",
+      "slug": "maritime-consulate-arbitration-and-galley-insurance-in-barcelona",
+      "title": "Maritime consulate arbitration and galley insurance in Barcelona",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/caravanserai-lodging-fees-and-caravan-tolls-near-isfahan/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/maritime-consulate-arbitration-and-galley-insurance-in-barcelona/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres",
-      "title": "Cloth hall tolls and belfry bell ringing in medieval Ypres",
+      "slug": "olive-oil-press-shares-and-harvest-wages-near-sfax",
+      "title": "Olive oil press shares and harvest wages near Sfax",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/olive-oil-press-shares-and-harvest-wages-near-sfax/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "clove-plantation-labour-and-dhow-freight-charges-in-zanzibar",
-      "title": "Clove plantation labour and dhow freight charges in Zanzibar",
+      "slug": "panama-hat-weaving-workshops-and-export-brokers-in-cuenca",
+      "title": "Panama hat weaving workshops and export brokers in Cuenca",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/clove-plantation-labour-and-dhow-freight-charges-in-zanzibar/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/panama-hat-weaving-workshops-and-export-brokers-in-cuenca/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "cochineal-insect-harvesting-and-dye-exports-from-tenerife",
-      "title": "Cochineal insect harvesting and dye exports from Tenerife",
+      "slug": "peanut-seed-credit-and-rail-freight-queues-in-kaolack",
+      "title": "Peanut seed credit and rail freight queues in Kaolack",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cochineal-insect-harvesting-and-dye-exports-from-tenerife/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peanut-seed-credit-and-rail-freight-queues-in-kaolack/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "copperbelt-compound-housing-and-mine-recruitment-near-kitwe",
-      "title": "Copperbelt compound housing and mine recruitment near Kitwe",
+      "slug": "peat-colony-canal-digging-and-barge-tolls-near-groningen",
+      "title": "Peat colony canal digging and barge tolls near Groningen",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/copperbelt-compound-housing-and-mine-recruitment-near-kitwe/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peat-colony-canal-digging-and-barge-tolls-near-groningen/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "diamond-claim-pegging-and-river-gravel-washing-near-kimberley",
-      "title": "Diamond claim pegging and river gravel washing near Kimberley",
+      "slug": "rundale-townland-strips-and-potato-ridge-sharing-in-donegal",
+      "title": "Rundale townland strips and potato ridge sharing in Donegal",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/diamond-claim-pegging-and-river-gravel-washing-near-kimberley/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rundale-townland-strips-and-potato-ridge-sharing-in-donegal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "emerald-mining-tribute-and-pit-labour-registers-near-muzo",
-      "title": "Emerald mining tribute and pit labour registers near Muzo",
+      "slug": "salt-caravan-loading-and-well-shaft-repairs-at-taoudenni",
+      "title": "Salt caravan loading and well shaft repairs at Taoudenni",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/emerald-mining-tribute-and-pit-labour-registers-near-muzo/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/salt-caravan-loading-and-well-shaft-repairs-at-taoudenni/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +178,220 @@
       "erros": []
     },
     {
-      "slug": "herring-gutting-crews-and-barrel-cooperage-in-wick",
-      "title": "Herring gutting crews and barrel cooperage in Wick",
+      "slug": "sardine-cannery-piece-rates-and-tinplate-supply-in-concarneau",
+      "title": "Sardine cannery piece rates and tinplate supply in Concarneau",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/herring-gutting-crews-and-barrel-cooperage-in-wick/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sardine-cannery-piece-rates-and-tinplate-supply-in-concarneau/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sound-dues-toll-collection-and-shipmasters-protests-at-elsinore",
+      "title": "Sound dues toll collection and shipmasters protests at Elsinore",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sound-dues-toll-collection-and-shipmasters-protests-at-elsinore/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tea-estate-plucking-baskets-and-factory-withering-sheds-near-mulanje",
+      "title": "Tea estate plucking baskets and factory withering sheds near Mulanje",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tea-estate-plucking-baskets-and-factory-withering-sheds-near-mulanje/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "transhumant-sheep-routes-and-mesta-court-fines-near-segovia",
+      "title": "Transhumant sheep routes and Mesta court fines near Segovia",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/transhumant-sheep-routes-and-mesta-court-fines-near-segovia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "warehouse-stair-rents-and-dried-cod-grading-in-bergen",
+      "title": "Warehouse stair rents and dried cod grading in Bergen",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/warehouse-stair-rents-and-dried-cod-grading-in-bergen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "atoll-lagoon-pass-currents-and-pearl-oyster-beds-near-rangiroa",
+      "title": "Atoll lagoon pass currents and pearl oyster beds near Rangiroa",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/atoll-lagoon-pass-currents-and-pearl-oyster-beds-near-rangiroa/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "basalt-column-cooling-joints-and-puffin-burrows-near-vik",
+      "title": "Basalt column cooling joints and puffin burrows near Vik",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/basalt-column-cooling-joints-and-puffin-burrows-near-vik/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "benguela-upwelling-fog-and-lichen-fields-near-henties-bay",
+      "title": "Benguela upwelling fog and lichen fields near Henties Bay",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/benguela-upwelling-fog-and-lichen-fields-near-henties-bay/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cenote-water-levels-and-limestone-collapse-dolines-near-valladolid",
+      "title": "Cenote water levels and limestone collapse dolines near Valladolid",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cenote-water-levels-and-limestone-collapse-dolines-near-valladolid/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "crab-burrow-networks-and-creek-bank-retreat-near-khulna",
+      "title": "Crab burrow networks and creek bank retreat near Khulna",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/crab-burrow-networks-and-creek-bank-retreat-near-khulna/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla",
+      "title": "Esker ridges and kettle lakes in Finnish lake country near Jyvaskyla",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fog-water-harvesting-on-loma-slopes-near-paposo",
+      "title": "Fog water harvesting on loma slopes near Paposo",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fog-water-harvesting-on-loma-slopes-near-paposo/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus",
+      "title": "Fynbos fire return intervals and protea seed banks near Hermanus",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gibber-plain-pavement-and-opal-workings-near-coober-pedy",
+      "title": "Gibber plain pavement and opal workings near Coober Pedy",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gibber-plain-pavement-and-opal-workings-near-coober-pedy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj",
+      "title": "Haor basin flash floods and boro rice harvests near Sunamganj",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
