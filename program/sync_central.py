@@ -10,7 +10,9 @@ history kept, nothing already indexed is rechecked or rewritten.
 import concurrent.futures, datetime, hashlib, html, json, math, pathlib, re, time, urllib.request
 from common import R, CFG, slugify, bare_code, display_code, mint_code, CODE_ALPHABET
 
-BASE = "https://d-fly.pages.dev/"
+# Endereco central vigente: pagina no GitHub (decisao Paulo 2026-12-24).
+# d-fly.pages.dev e o endereco antigo Cloudflare, nao gravar mais.
+BASE = "https://andradepsa.github.io/fly/"
 # Scoreboard day = indexing day (Paulo 2026-12-22), not the paper date.
 NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"); START = time.monotonic(); CHANGED = []; log = lambda msg: print(f"[sync {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}] {msg}", flush=True); finish = lambda summary: (log(f"FIM UTC={datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} duracao={time.monotonic() - START:.1f}s"), log(f"RESUMO: {summary}")); pname = lambda p: p.get("name") or p.get("discipline") or p.get("repository") or "?"; log(f"INICIO UTC={NOW} etapa=carregar-indice-central disciplinas_configuradas={len(CFG.get('projects', []))}")
 def load(p, d):
