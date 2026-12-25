@@ -115,7 +115,7 @@ if HAS_LATEX:
     _rep=R/"test/latest-report.json"
     report=json.loads(_rep.read_text()) if _rep.exists() else {"approved":[],"rejected":["publish --test produced no report: "+(r.stderr or r.stdout or "")[-300:]]}
     check("publish --test approves 1",len(report["approved"])==1 and not report["rejected"])
-    check("one pattern: paper page + JSON + tex + pdf generated, collapsed menu",all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]) and 'id="menu-btn"' in (d/"index.html").read_text() and 'class="trophy"' not in (d/"index.html").read_text())
+    check("one pattern TOP 2: paper page + JSON + tex + pdf, menu so Home",all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]) and 'class="topmenu"' in (d/"index.html").read_text() and '>Home</a>' in (d/"index.html").read_text() and 'id="menu-btn"' not in (d/"index.html").read_text())
     if not all((d/f).exists() for f in ["index.html","article.json","article.tex","article.pdf"]):
         print("publish --test generated no page/TeX/PDF; report:",report)
         print(f"{ok}/{tot} ({skipped} skipped)"); sys.exit(1)
@@ -123,11 +123,11 @@ if HAS_LATEX:
     _art=(d/"article.json").read_text(); h=_art+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
 else:
     skip("publish --test approves 1","no LaTeX compiler on this machine")
-    skip("one pattern: paper page + JSON + tex + pdf generated, collapsed menu","no LaTeX compiler on this machine")
+    skip("one pattern TOP 2: paper page + JSON + tex + pdf, menu so Home","no LaTeX compiler on this machine")
     skip("pdf starts with %PDF","no LaTeX compiler on this machine")
     _art=(R/"examples/example-article.json").read_text(); h=_art+(PATTERN/"paper.html").read_text()+(PATTERN/"_worker.js").read_text()
-check("Dragonfly code only on the page, visible in Article information, no URN/ARK/Handle","<dt>Identifier</dt>" in h and "Dragonfly-" in h and "urn:m10" not in _art and ">URN<" not in h)
-check("article page in English",'<html lang="en">' in h and "Abstract" in h and "References" in h and "Finish reading" in h)
+check("Dragonfly code only on the page, visible in code box, no URN/ARK/Handle","Dragonfly code:" in h and "Dragonfly-" in h and "urn:m10" not in _art and ">URN<" not in h)
+check("article page in English",'<html lang="en">' in h and "Abstract" in h and "References" in h and "How to cite" in h)
 reg=json.loads((R/"identifier-registry.json").read_text())
 check("test minted nothing real",reg["next"]==1 and not reg["articles"])
 r=subprocess.run([sys.executable,"program/generate_showcase.py"],cwd=R,capture_output=True,text=True)
@@ -149,8 +149,8 @@ else:
     skip("ORCID in tex and pdf","no LaTeX compiler on this machine")
     skip("paper named Dragonfly Journal of Mathematics, no author name in tex/pdf","no LaTeX compiler on this machine")
     skip("professional LaTeX compiled to PDF (no plain fallback)","no LaTeX compiler on this machine")
-check("no game block; menu 5+5 + resolver site-wide","dgComplete" not in h and "game.js" not in idx and "🎮" not in idx+h and all(x in idx for x in ['class="sitenav"','href="resolver.html">Identifier resolver','grid-template-columns:repeat(5,1fr)']) and 'href="/resolver.html">Identifier resolver' in h and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text() and "resolver.html" in (R/"sitemap-pages.xml").read_text())
-check("paper menu collapses, hover/button/Esc/noscript, no trophy on paper",all(x in h for x in ['id="menu-btn"','id="menu-zone"','aria-controls="paper-menu"',"body.menu-open .topbar","mouseenter","Escape","<noscript>"]) and 'class="trophy"' not in h)
+check("no game block; menu 5+5 + resolver site-wide","dgComplete" not in h and "game.js" not in idx and "🎮" not in idx+h and all(x in idx for x in ['class="sitenav"','href="resolver.html">Identifier resolver','grid-template-columns:repeat(5,1fr)']) and (R/"resolver.html").exists() and "n2t.net" in (R/"resolver.html").read_text() and "resolver.html" in (R/"sitemap-pages.xml").read_text())
+check("TOP 2 paper menu so Home centralizado, sem menu antigo nem share",all(x in h for x in ['data-top2="2026-12-25-0904"','class="topmenu"','>Home</a>']) and all(x not in h for x in ['id="menu-btn"','id="menu-zone"','dgShare','class="trophy"']))
 ps=json.loads((R/"projects.json").read_text())
 pcheck("14 projects, 1 per discipline (13 + Game)",(lambda: len(ps)==14 and len({x["discipline"] for x in ps})==14 and all((R/"projects"/x["repository"]/"index.html").exists() and not (R/"projects"/x["repository"]/"program").exists() for x in ps)))
 check("central site calls every project",all(x["url"] in idx for x in ps if x["discipline"] not in ("Portuguese","English")) and "articles-index.json" in idx)
@@ -186,7 +186,7 @@ pcheck("theoretical-base registry+gate in central pattern only",(lambda: (R/"the
 pcheck("sources on own subpage, home restored: central+14 sources.html list general+per-discipline, linked from home, NOT on home",(lambda: all(x in (R/"README.md").read_text() for x in ["Theoretical base sources","Nature Portfolio","DiGRA Digital Library","Games and Culture"]) and 'href="sources.html">Sources' in idx and 'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx and all(x in (R/"sources.html").read_text() for x in ['id="theoretical-base-sources"',"Nature Portfolio","DiGRA Digital Library","theoretical-base-sources.json"]) and "sources.html" in (R/"sitemap-pages.xml").read_text() and all("Theoretical base sources" in (R/"projects"/x["repository"]/"README.md").read_text() and "Nature Portfolio" in (R/"projects"/x["repository"]/"README.md").read_text() and 'id="theoretical-base-sources"' not in (R/"projects"/x["repository"]/"index.html").read_text() and 'href="sources.html">Sources' in (R/"projects"/x["repository"]/"index.html").read_text() and 'id="theoretical-base-sources"' in (R/"projects"/x["repository"]/"sources.html").read_text() and all(n in __import__("html").unescape((R/"projects"/x["repository"]/"sources.html").read_text()) for n in disc_bases[x["discipline"]]) for x in ps)))
 pcheck("single central folder: edit only central, disciplines publish own + access complete central",((lambda: "Single central folder" in (R/"README.md").read_text() and json.loads((R/"config.json").read_text())["central_folder"]["edit_only_here"] is True and all((R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").exists() and "edit only there" in (R/"projects"/x["repository"]/"CENTRAL-SOURCE.md").read_text() and "Single central folder" in (R/"projects"/x["repository"]/"README.md").read_text() and set(json.loads((R/"projects"/x["repository"]/"config.json").read_text()))=={"project","discipline","disciplines","discipline_code","volume","site_base"} for x in ps))))
 pcheck("organization chart subpage linked from home + sitemap, thin 14, English/current (no false pending)",(lambda: 'href="organograma.html">Organization chart' in idx and 'lang="en"' in (R/"organograma.html").read_text() and all(x not in (R/"organograma.html").read_text() for x in ["Falta","Pasta central","≤10","Primeiros artigos"]) and all(x in (R/"organograma.html").read_text() for x in ["12 articles published","quality checker","batch of 500","reader map"]) and "organograma.html" in (R/"sitemap-pages.xml").read_text() and (R/"organograma.html").exists() and all((R/"projects"/x["repository"]/"organograma.html").exists() and 'href="organograma.html">Organization chart' in (R/"projects"/x["repository"]/"index.html").read_text() for x in ps)))
-pcheck("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(lambda: (R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["dg-stats","stats.js","article.pdf","dgCopyCitation","dgShare"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps)))
+pcheck("paper statistics: worker+routes+client+dashboard, counted downloads, nav link, thin 14",(lambda: (R/"_worker.js").exists() and "/api/stats" in (R/"_worker.js").read_text() and "pdf_download" in (R/"_worker.js").read_text() and "unique_readers" in (R/"_worker.js").read_text() and json.loads((R/"_routes.json").read_text())["include"]==["/api/*","/download","/urn","/urn/*","/r","/r/*","/articles/*"] and (R/"stats.js").exists() and "reading_time" in (R/"stats.js").read_text() and 'href="stats.html">Statistics' in idx and "stats.html" in (R/"sitemap-pages.xml").read_text() and all(x in (R/"stats.html").read_text() for x in ["Paper Statistics","PDF downloads","Unique readers","Every paper"]) and all(x in h for x in ["article.pdf","article.tex","Dragonfly code:"]) and all((R/"projects"/x["repository"]/"stats.js").exists() and 'href="stats.html">Statistics' in (R/"projects"/x["repository"]/"index.html").read_text() and (R/"projects"/x["repository"]/"stats.html").exists() for x in ps)))
 check("total automation: publish regenerates whole showcase", "generate_showcase.py" in (R/"program/publish_batch.py").read_text())
 
 # complete audit gates: anti-repetition similar papers, malformed batch, stats vectors
@@ -566,8 +566,8 @@ check("v55+v59 single page: JSON, code only, template+Worker SSR, no urn:m10",
       (len(_arts)>=12 if HAS_PROJECTS else True) and len(list((R/"data").glob("*.json")))>=12
       and all("urn:m10" not in f.read_text() and json.loads(f.read_text())["canonical"].startswith("https://d-fly.pages.dev/articles/")
           and json.loads(f.read_text())["code"].startswith("Dragonfly-") for f in _arts)
-      and "<dt>Identifier</dt>" in _wk2 and "https://d-fly.pages.dev/r/" in _wk2
-      and "%%DG_HEAD%%" in _tpl and "%%DG_BODY%%" in _tpl and 'id="menu-btn"' in _tpl
+      and "Dragonfly code:" in _wk2 and "https://d-fly.pages.dev/r/" in _wk2
+      and "%%DG_HEAD%%" in _tpl and "%%DG_BODY%%" in _tpl and 'class="topmenu"' in _tpl and '>Home</a>' in _tpl
       and "servePaper" in _wk2 and "/articles/*" in (R/"_routes.json").read_text()
       and "urn:m10" not in _res and "urn:m10" not in _idx)
 # v63 code registered + central sync (Paulo 2026-12-21): paper born in a

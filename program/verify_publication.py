@@ -51,13 +51,18 @@ def verify(a,ids,base):
     for f in ("index.html","article.json","article.tex","article.pdf"):
         if not (d/f).exists(): e.append(f"missing generated file {d/f} (generator must produce index.html + article.json + article.tex + article.pdf in articles/{a['slug']}/)")
     if e: return e
-    # One page pattern everywhere (Paulo 2026-12-21): per-paper page in
-    # the discipline with collapsed menu + site_nav, ready PDF/LaTeX,
-    # canonical central. No compile-on-click.
+    # Pagina padrao unica TOP 2 (Paulo 2026-12-25 09:04, previa 08:56):
+    # menu superior so Home centralizado, texto Dragonfly no final,
+    # PDF/LaTeX diretos, codigo para a pagina do paper, sem compartilhar.
     _page=(d/"index.html").read_text(encoding="utf-8")
-    for x in ('id="menu-btn"','id="menu-zone"','class="sitenav"',
-              'href="article.pdf" download','href="article.tex" download'):
-        if x not in _page: e.append(f"paper page off-pattern: missing {x}")
+    for x in ('data-top2="2026-12-25-0904"','class="topmenu"',
+              '<a href="https://andradepsa.github.io/fly/">Home</a>',
+              'href="article.pdf" download','href="article.tex" download',
+              'Dragonfly code:','How to cite',
+              'A science communication website with scientific articles of 10 to 15 pages'):
+        if x not in _page: e.append(f"paper page off-pattern TOP 2: missing {x}")
+    for x in ('id="menu-btn"','id="menu-zone"','class="sitenav"','dgShare','>Share<'):
+        if x in _page: e.append(f"paper page off-pattern TOP 2: old menu/share still present {x}")
     if "download?slug=" in _page: e.append("paper page off-pattern: old counted download address download?slug= (TOP 2 direct article.pdf/article.tex required)")
     _data=json.loads((d/"article.json").read_text(encoding="utf-8"))
     _pat=pathlib.Path(__file__).resolve().parent.parent
@@ -101,13 +106,10 @@ def verify(a,ids,base):
         ("BreadcrumbList JSON-LD","BreadcrumbList"),("ScholarlyArticle graph",'"@graph"'),
         ("Atom autodiscovery",'application/atom+xml'),("sitemap discovery",'sitemap.xml'),
         ("PDF alternate",'application/pdf'),("LaTeX alternate",'application/x-tex'),
-("deferred stats script",'<script defer src="/stats.js">'),
         ("justified text","text-align:justify"),("single h1 marker",'article-title'),
-        ("JSON-LD ScholarlyArticle","ScholarlyArticle"),("license","CC BY 4.0"),("identifier resolver menu","Identifier resolver"),
+        ("JSON-LD ScholarlyArticle","ScholarlyArticle"),("license","CC BY 4.0"),
         ("declarations","declarations"),("references heading","References"),
-        ("statistics box","dg-stats"),("statistics script","stats.js"),
         ("direct PDF download","article.pdf"),("direct LaTeX download","article.tex"),
-        ("copy citation","dgCopyCitation"),("share","dgShare"),
         ("visible publication date+UTC",published_long(a)),
         ("time datetime UTC",published_iso(a)),
         ("citation_date",'citation_date'),
@@ -131,7 +133,7 @@ def verify(a,ids,base):
         ("JSON-LD thumbnail","thumbnailUrl"),("JSON-LD citations","citation:"),
         ("JSON-LD about keywords","about:"),
         ("keywords meta",'keywords'),
-        ("all-articles internal link",'href="/articles/">All articles</a>'),
+
         ("citation_publication_date","citation_publication_date"),
         ("DC.date",'DC.date'),
         ("article:published_time","article:published_time"),

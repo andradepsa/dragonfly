@@ -1,5 +1,13 @@
 # Dragonfly 🪰
 
+## TOP 2 pagina padrao nova no ar, 2026-12-25 09:04 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo em 2026-12-25 08:51 criar pagina padrao nova, ajustes 08:54 menu superior so Home e 08:55 texto Dragonfly no final do paper com Home centralizado na horizontal, previa aprovada 08:56 e autorizacao 09:04 pode subir. Nao apagar as outras paginas: nenhuma pagina antiga foi apagada, as ja publicadas continuam como estao e paper novo nasce na pagina padrao nova.
+
+O que entrou: TOP 2 gerador program/generate_article.py monta uma so pagina padrao para todo paper novo, menu superior fixo so com Home centralizado para https://andradepsa.github.io/fly/, selos unicos, autor e ORCID, botoes diretos Download PDF article.pdf e Download LaTeX article.tex sem sair da pagina, caixa do codigo Dragonfly apontando para a pagina do proprio paper, Abstract, palavras chave, cinco secoes completas, declaracoes, referencias, How to cite e texto Dragonfly no final do paper. Sem compartilhar, sem menu escondido, sem painel lateral. Modelo central program/paper_template.py, paper.html regenerado e montagem central _worker.js no mesmo padrao. TOP 17 program/verify_publication.py acompanhou: exige a pagina nova e barra menu antigo e Share na pagina gerada, qualidade minima 85, similaridade e repetido intactos. Audit e tests alinhados no mesmo padrao. Padrao do paper, codigo identificador, canonical, PDF e LaTeX intactos.
+
+Teste na maquina antes de subir: paper real attunement-questline-access-design, codigo Dragonfly-zGP6V0u7Qqbm, gerado no modelo novo com Home centralizado, botoes diretos, codigo, secoes e referencias, sem travessao e sem menu antigo; verificador aprovou a pagina nova com zero erro e barrou a mesma pagina com menu antigo recolocado. PDF real ja publicado nao foi recompilado no teste.
+
 ## Recusados só pelo botão antigo TOP 17 reenviados para inbox, 2026-12-25 02:49 America/Sao_Paulo
 
 Quem fez: andradepsageral2@gmail.com, ordem e autorização de Paulo em 2026-12-25 02:43: processar código, reenviar recusados TOP 17 para inbox. Varredura no histórico Git dos latest-report.json das 14 disciplinas, rodadas de 2026-12-25 02:06, 02:16 e 02:26 America/Sao_Paulo, só paper cujo único erro era o botão antigo, missing counted PDF download download?slug= e missing counted LaTeX download file=. Paper com erro de qualidade, similaridade, repetido, título no PDF ou páginas ficou fora, não reenviado. Resultado: Português 23 e Literatura 9, total 32; nas outras 12 disciplinas nenhum recusado só por esse erro. Em Literatura, 10 papers tinham o erro do botão junto com outro erro e ficaram fora.

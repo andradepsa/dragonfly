@@ -100,8 +100,9 @@ pcheck("scoreboard: trophy menu, today/start-end no-Total by discipline, latest 
       "scoreboard.html" in (R/"sitemap-pages.xml").read_text() and
       all((R/"projects"/x["repository"]/"scoreboard.html").exists() and 'class="trophy" href="scoreboard.html" aria-label="Scoreboard"' in (R/"projects"/x["repository"]/"index.html").read_text() for x in projects)))
 _ga=(R/"program/generate_article.py").read_text(encoding="utf-8")
-check("paper menu collapses in central generator only (hover/button/Esc/noscript/print)",
-      all(x in _ga for x in ['id="menu-btn"','id="menu-zone"',"body.menu-open .topbar","mouseenter","Escape","<noscript>","#menu-zone,#menu-btn"]))
+check("TOP 2 pagina padrao unica: menu so Home centralizado, texto no final, sem menu antigo",
+      all(x in _ga for x in ['data-top2="2026-12-25-0904"','class="topmenu"','justify-content:center','>Home</a>','A science communication website'])
+      and all(x not in _ga for x in ['id="menu-btn"','id="menu-zone"','dgShare']))
 check("central home: original, sources/statistics/organograma as subpage links only",
       'href="sources.html">Sources' in idx and 'href="stats.html">Statistics' in idx and
       'href="organograma.html">Organization chart' in idx and

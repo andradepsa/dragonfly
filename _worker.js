@@ -598,13 +598,13 @@ async function servePaperMontar(request,env){
 ${(a.keywords||[]).map(k=>`<meta property="article:tag" content="${esc(k)}">`).join("")}
 <meta property="og:image" content="https://d-fly.pages.dev/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Dragonfly — scientific articles">
+<meta property="og:image:alt" content="Dragonfly, scientific articles">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:secure_url" content="https://d-fly.pages.dev/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://d-fly.pages.dev/og-image.png">
 <meta name="twitter:title" content="${esc(a.title)}"><meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image:alt" content="Dragonfly — scientific articles">
+<meta name="twitter:image:alt" content="Dragonfly, scientific articles">
 <meta name="DC.title" content="${esc(a.title)}"><meta name="DC.creator" content="${esc(a.author)}">
 <meta name="DC.subject" content="${esc((a.keywords||[]).join(", "))}">
 <meta name="DC.description" content="${esc(desc)}"><meta name="DC.publisher" content="${esc(journal)}">
@@ -648,46 +648,24 @@ ${(a.keywords||[]).map(k=>`<meta name="citation_keywords" content="${esc(k)}">`)
     +(a.article_type?`<span class="badge plain">${esc(String(a.article_type).replace(/-/g," ").replace(/\b\w/g,c=>c.toUpperCase()))}</span>`:"")
     +(a.bncc?`<span class="badge plain">BNCC ${esc(a.bncc)}</span>`:"")
     +(a.classification||[]).map(c=>`<span class="badge plain">${esc(c)}</span>`).join("");
-  const body=`<div class="wrap"><div class="hero"><div class="kicker">${badges}</div>
+  const body=`<main id="main"><article aria-labelledby="article-title">
+<nav class="badges" aria-label="Article classification">${badges}</nav>
 <h1 id="article-title">${esc(a.title)}</h1>
-<p class="byline"><span><strong>${esc(a.author)}</strong></span>
-<span>ORCID <a rel="author noopener" href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a></span>
-<span>Published <time datetime="${esc(a.published_iso||a.published_at)}">${esc(a.published_long||"")}</time></span>
-<span>${words.toLocaleString("en-US")} words · about ${minutes} min read</span></p>
+<div class="meta"><strong>${esc(a.author)}</strong> · ORCID <a rel="author noopener" href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · Published <time datetime="${esc(a.published_iso||a.published_at)}">${esc(a.published_long||"")}</time> · ${esc(a.discipline)}</div>
 <div class="actions">
-<a class="btn primary" href="${esc(dl("pdf"))}" download aria-label="Download PDF (10 to 15 pages)">⬇ Download PDF</a>
-<a class="btn" href="${esc(dl("tex"))}" download aria-label="Download LaTeX source">⬇ LaTeX source</a>
-<button class="btn" type="button" onclick="dgCopyCitation(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(citeText)})">Copy citation</button>
-<button class="btn" type="button" onclick="dgShare(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(a.title)})">Share</button>
-</div></div>
-<div class="layout"><main id="main"><article aria-labelledby="article-title">
+<a class="btn primary" href="${esc(dl("pdf"))}" download aria-label="Download PDF (10 to 15 pages)">Download PDF</a>
+<a class="btn" href="${esc(dl("tex"))}" download aria-label="Download LaTeX source">Download LaTeX</a>
+<a class="btn" href="https://andradepsa.github.io/fly/">All articles</a>
+</div>
+<div class="id"><b>Dragonfly code:</b> <a href="${esc(paperUrl)}">${esc(code)}</a></div>
 <section class="abstract" aria-labelledby="abstract-h"><h2 id="abstract-h">Abstract</h2>
 <p>${esc(a.abstract)}</p>
-<div class="keywords"><span class="lab">Keywords</span><ul>${(a.keywords||[]).map(k=>`<li class="chip">${esc(k)}</li>`).join("")}</ul></div>
+<div class="keywords"><b>Keywords:</b><ul>${(a.keywords||[]).map(k=>`<li class="chip">${esc(k)}</li>`).join("")}</ul></div>
 </section>${secs}${floats}${declHtml}
 <section class="sec" id="references"><h2>References</h2><ol class="refs">${refs}</ol></section>
-<div class="finish"><p>Finished reading this article?</p>
-<button class="btn primary" type="button" data-dg-slug="${esc(slug)}" onclick="dgStatsEvent(${jsAttr(slug)},${jsAttr(a.discipline)},'reading_complete')">Finish reading</button></div>
-</article></main>
-<aside aria-label="Article tools and information">
-<nav class="panel" aria-label="Contents"><h2>Contents</h2><ol>${toc}</ol></nav>
-<section class="panel" aria-label="Article information"><h2>Article information</h2><dl>
-<div><dt>Journal</dt><dd>${esc(journal)}</dd></div>
-<div><dt>Identifier</dt><dd class="mono"><a href="${esc(paperUrl)}">${esc(code)}</a></dd></div>
-<div><dt>Published</dt><dd><time datetime="${esc(a.published_iso||a.published_at)}">${esc(a.published_long||"")}</time></dd></div>
-<div><dt>Author ORCID</dt><dd><a href="https://orcid.org/0009-0007-6299-2008">https://orcid.org/0009-0007-6299-2008</a></dd></div>
-<div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — open access</dd></div>
-</dl></section>
-<section class="panel" aria-label="How to cite"><h2>How to cite</h2>
-<p class="citebox">${esc(citeText)}</p>
-<button class="btn" type="button" onclick="dgCopyCitation(${jsAttr(slug)},${jsAttr(a.discipline)},${jsAttr(citeText)})">Copy citation</button></section>
-<section class="panel" aria-label="Paper statistics"><h2>Paper statistics</h2>
-<div id="dg-stats" data-slug="${esc(slug)}" data-discipline="${esc(a.discipline)}" aria-live="polite">📊 Paper statistics loading…</div></section>
-</aside></div></div>
-<footer><div class="foot-in">
-<span>Dragonfly ${esc(a.discipline)} — scientific publishing by Paulo Sérgio de Andrade · ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · CC BY 4.0</span>
-<nav aria-label="Footer"><a href="/articles/">All articles</a><a href="/stats.html">Statistics</a><a href="/policies.html">Policies</a><a href="https://www.matematico10.com.br/">matematico10.com.br</a></nav>
-</div></footer>`;
+<section class="cite" aria-label="How to cite"><h2>How to cite</h2><p class="citebox">${esc(citeText)}</p></section>
+<footer>Dragonfly · A science communication website with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID 0009-0007-6299-2008). Every article carries one persistent identifier, its Dragonfly code, with open PDF and LaTeX files.</footer>
+</article></main>`;
   const html=tpl.replace("%%DG_HEAD%%",head).replace("%%DG_BODY%%",body);
   return new Response(request.method==="HEAD"?null:html,{status:200,headers:{
     "Content-Type":"text/html; charset=utf-8",
