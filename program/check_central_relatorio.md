@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 20:09:06 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 20:14:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20328
+- catalogo_total: 20405
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-25 20:09:06 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 18545
+- restantes: 18597
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 18545
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 18597
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS dataprev-social-security-data-processing-brazil-1974-2010
-- titulo: Dataprev and the Computerisation of Social Security Records in Brazil, 1974-2010
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dataprev-social-security-data-processing-brazil-1974-2010/
-- erro: nenhum
-
-### PASS electronic-voting-machines-electoral-administration-brazil-1996-2022
-- titulo: Electronic Voting Machines and Electoral Administration in Brazil, 1996-2022
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/electronic-voting-machines-electoral-administration-brazil-1996-2022/
-- erro: nenhum
-
-### PASS cvm-securities-commission-capital-market-regulation-brazil-1976-2007
-- titulo: The Securities Commission and Capital Market Regulation in Brazil, 1976-2007
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cvm-securities-commission-capital-market-regulation-brazil-1976-2007/
-- erro: nenhum
-
-### PASS gaia-hypothesis-lovelock-margulis-1972-1991
-- titulo: The Gaia Hypothesis of Lovelock and Margulis, 1972-1991: Earth System, Feedback and Scientific Controversy
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gaia-hypothesis-lovelock-margulis-1972-1991/
-- erro: nenhum
-
-### PASS numerical-weather-prediction-richardson-charney-1922-1950
-- titulo: Numerical Weather Prediction from Richardson to Charney, 1922-1950: Equations, Computers and Forecasts
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/numerical-weather-prediction-richardson-charney-1922-1950/
-- erro: nenhum
-
-### PASS vostok-ice-core-climate-archive-1980-1999
-- titulo: The Vostok Ice Core as Climate Archive, 1980-1999: Antarctic Drilling, Bubbles and Carbon Dioxide
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vostok-ice-core-climate-archive-1980-1999/
-- erro: nenhum
-
-### PASS concorde-supersonic-airliner-britain-france-1969-2003
-- titulo: Concorde and the Supersonic Airliner, 1969-2003: Anglo-French Engineering, Noise and Prestige Economics
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/concorde-supersonic-airliner-britain-france-1969-2003/
-- erro: nenhum
-
-### PASS fukushima-daiichi-nuclear-accident-2011-2023
-- titulo: Fukushima Daiichi and Nuclear Accident, 2011-2023: Tsunami, Meltdown, Evacuation and Energy Politics
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fukushima-daiichi-nuclear-accident-2011-2023/
-- erro: nenhum
-
-### PASS exxon-valdez-oil-spill-alaska-1989-1990
-- titulo: The Exxon Valdez Oil Spill in Alaska, 1989-1990: Tanker Grounding, Cleanup and Coastal Livelihoods
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/exxon-valdez-oil-spill-alaska-1989-1990/
-- erro: nenhum
-
-### PASS love-canal-niagara-chemical-waste-1976-1980
-- titulo: Love Canal and Chemical Waste at Niagara Falls, 1976-1980: Buried Toxins, Residents and Superfund
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/love-canal-niagara-chemical-waste-1976-1980/
-- erro: nenhum
-
-### PASS limits-to-growth-club-of-rome-1972-2004
-- titulo: The Limits to Growth and the Club of Rome, 1972-2004: World Models, Overshoot and Sustainability
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/limits-to-growth-club-of-rome-1972-2004/
-- erro: nenhum
-
-### PASS laser-maiman-townes-schawlow-1960-1971
-- titulo: The Laser from Maser to Ruby Beam, 1960-1971: Maiman, Townes, Schawlow and Coherent Light
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/laser-maiman-townes-schawlow-1960-1971/
-- erro: nenhum
-
-### PASS dolly-sheep-cloning-roslin-1996-2003
-- titulo: Dolly the Sheep and Mammalian Cloning at Roslin, 1996-2003: Reprogramming, Ethics and Public Trust
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dolly-sheep-cloning-roslin-1996-2003/
-- erro: nenhum
-
-### PASS rio-2016-olympic-games-legacy-evictions-and-urban-change-brazil
-- titulo: The Rio 2016 Olympic Games: Legacy Promises, Evictions and Urban Transformation in Brazil
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rio-2016-olympic-games-legacy-evictions-and-urban-change-brazil/
-- erro: nenhum
-
-### PASS brazil-1982-world-cup-tele-santana-beautiful-losers-spain
-- titulo: Brazil at the 1982 World Cup in Spain: Tele Santana, Beautiful Football and the Memory of Defeat
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brazil-1982-world-cup-tele-santana-beautiful-losers-spain/
-- erro: nenhum
-
-### PASS garrincha-botafogo-dribbling-joy-and-tragedy-brazil-1953-1966
-- titulo: Garrincha, Botafogo and the Dribbling Joy of Brazil: Genius, Disability and a Tragic Afterlife, 1953-1966
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/garrincha-botafogo-dribbling-joy-and-tragedy-brazil-1953-1966/
-- erro: nenhum
-
-### PASS food-delivery-complaint-handlers-english-cold-meals-missing-items-refunds
-- titulo: Food Delivery Complaint Handlers in English: Cold Meals, Missing Items and Refunds
+### PASS after-school-club-coordinators-english-registers-pickup-cancellations
+- titulo: After-School Club Coordinators and English Registers: Pickup Authorisation, Cancellations and Waiting Lists
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/food-delivery-complaint-handlers-english-cold-meals-missing-items-refunds/
+- url: https://andradepsa.github.io/dragonfly-english/articles/after-school-club-coordinators-english-registers-pickup-cancellations/
 - erro: nenhum
 
-### PASS group-reservation-coordinators-english-rooming-lists-deposits-attrition-clauses
-- titulo: Group Reservation Coordinators in English: Rooming Lists, Deposits and Attrition Clauses
+### PASS school-receptionists-english-visitor-sign-in-late-arrivals-phone-messages
+- titulo: School Receptionists and English at the Front Desk: Visitor Sign-In, Late Arrivals and Phone Messages
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/group-reservation-coordinators-english-rooming-lists-deposits-attrition-clauses/
+- url: https://andradepsa.github.io/dragonfly-english/articles/school-receptionists-english-visitor-sign-in-late-arrivals-phone-messages/
 - erro: nenhum
 
-### PASS school-canteen-supervisors-english-queues-portion-choice-meal-confidentiality
-- titulo: School Canteen Supervisors in English: Queues, Portion Choice and Meal Confidentiality
+### PASS school-it-technicians-english-helpdesk-tickets-passwords-classroom-devices
+- titulo: School IT Technicians and English Helpdesk Tickets: Passwords, Devices and Classroom Downtime
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/school-canteen-supervisors-english-queues-portion-choice-meal-confidentiality/
+- url: https://andradepsa.github.io/dragonfly-english/articles/school-it-technicians-english-helpdesk-tickets-passwords-classroom-devices/
 - erro: nenhum
 
-### PASS street-food-pitch-coordinators-english-power-water-waste-trader-briefings
-- titulo: Street Food Pitch Coordinators in English: Power, Water, Waste and Trader Briefings
+### PASS school-meal-assistants-english-queue-choices-dietary-needs-dining-hall
+- titulo: School Meal Assistants and English in the Dining Hall: Queue Choices, Dietary Needs and Calm Lunchtimes
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/street-food-pitch-coordinators-english-power-water-waste-trader-briefings/
+- url: https://andradepsa.github.io/dragonfly-english/articles/school-meal-assistants-english-queue-choices-dietary-needs-dining-hall/
 - erro: nenhum
 
-### PASS hotel-breakfast-buffet-attendants-english-replenishment-egg-stations-closing-times
-- titulo: Hotel Breakfast Buffet Attendants in English: Replenishment, Egg Stations and Closing Times
+### PASS school-transport-coordinators-english-route-changes-late-bus-messages
+- titulo: School Transport Coordinators and English Route Changes: Late Buses, Stops and Family Messages
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hotel-breakfast-buffet-attendants-english-replenishment-egg-stations-closing-times/
+- url: https://andradepsa.github.io/dragonfly-english/articles/school-transport-coordinators-english-route-changes-late-bus-messages/
 - erro: nenhum
 
-### PASS menu-allergen-matrix-auditors-english-restaurant-chains-recipe-changes
-- titulo: Menu Allergen Matrix Auditors in English: Recipe Changes, Cross-Contact and Chain Restaurants
+### PASS school-librarians-english-reading-pathways-book-talks-family-borrowing
+- titulo: School Librarians and English Reading Pathways: Book Talks, Reading Lists and Family Borrowing
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/menu-allergen-matrix-auditors-english-restaurant-chains-recipe-changes/
+- url: https://andradepsa.github.io/dragonfly-english/articles/school-librarians-english-reading-pathways-book-talks-family-borrowing/
 - erro: nenhum
 
-### PASS cheesemongers-english-counter-tastings-rind-storage-pairing-advice
-- titulo: Cheesemongers and English at the Counter: Tastings, Rind Care and Pairing Advice
+### PASS school-laboratory-technicians-english-preparation-requests-stock-rotation
+- titulo: School Laboratory Technicians and English Preparation Requests: Stock Rotation and Safe Practicals
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cheesemongers-english-counter-tastings-rind-storage-pairing-advice/
+- url: https://andradepsa.github.io/dragonfly-english/articles/school-laboratory-technicians-english-preparation-requests-stock-rotation/
 - erro: nenhum
 
-### PASS school-attendance-officers-english-family-meetings-barriers-return-plans
-- titulo: School Attendance Officers and English Family Meetings: Barriers, Support and Return Plans
+### PASS school-mediators-english-restorative-meetings-pupil-conflict-repair
+- titulo: School Mediators and English in Restorative Meetings: Pupil Conflict, Apology and Repair
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/school-attendance-officers-english-family-meetings-barriers-return-plans/
+- url: https://andradepsa.github.io/dragonfly-english/articles/school-mediators-english-restorative-meetings-pupil-conflict-repair/
 - erro: nenhum
 
-### PASS volunteer-reading-mentors-english-paired-reading-praise-safeguarding
-- titulo: Volunteer Reading Mentors and English Paired Reading: Praise, Prompting and Safeguarding Boundaries
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/volunteer-reading-mentors-english-paired-reading-praise-safeguarding/
+### PASS gramado-film-festival-brazilian-cinema-celebration-1973-2000
+- titulo: The Gramado Film Festival and Brazilian Cinema: Kikitos, Tourism and the Politics of Celebration, 1973-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/gramado-film-festival-brazilian-cinema-celebration-1973-2000/
+- erro: nenhum
+
+### PASS sertanejo-music-radio-and-agribusiness-interior-brazil-1929-2000
+- titulo: Sertanejo Music, Radio and Agribusiness in Interior Brazil: From Caipira Duos to Stadium Country, 1929-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sertanejo-music-radio-and-agribusiness-interior-brazil-1929-2000/
+- erro: nenhum
+
+### PASS gazeta-de-noticias-cheap-newspaper-rio-1875-1942
+- titulo: Gazeta de Noticias and the Cheap Newspaper in Rio de Janeiro: Street Sales, Literature and Politics, 1875-1942
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/gazeta-de-noticias-cheap-newspaper-rio-1875-1942/
+- erro: nenhum
+
+### PASS tv-tupi-first-brazilian-television-station-1950-1980
+- titulo: TV Tupi and the Birth of Brazilian Television: Assis Chateaubriand, Live Studios and a New Public, 1950-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tv-tupi-first-brazilian-television-station-1950-1980/
+- erro: nenhum
+
+### PASS icty-hague-war-crimes-tribunal-yugoslavia-1993-2017
+- titulo: The International Criminal Tribunal for the Former Yugoslavia: Justice, War and Memory at The Hague, 1993-2017
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/icty-hague-war-crimes-tribunal-yugoslavia-1993-2017/
+- erro: nenhum
+
+### PASS cyprus-unficyp-green-line-peacekeeping-1964-2024
+- titulo: Cyprus, UNFICYP and the Green Line: Peacekeeping, Partition and Everyday Peace, 1964-2024
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cyprus-unficyp-green-line-peacekeeping-1964-2024/
+- erro: nenhum
+
+### PASS western-sahara-minurso-referendum-peacekeeping-1991-2020
+- titulo: Western Sahara and MINURSO: Referendum, Peacekeeping and Frozen Self-Determination, 1991-2020
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/western-sahara-minurso-referendum-peacekeeping-1991-2020/
+- erro: nenhum
+
+### PASS cluster-munitions-convention-oslo-2008-humanitarian-disarmament
+- titulo: The Convention on Cluster Munitions, Oslo 2008: Humanitarian Disarmament and the Stigma of a Weapon
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cluster-munitions-convention-oslo-2008-humanitarian-disarmament/
+- erro: nenhum
+
+### PASS statelessness-conventions-1954-1961-nationality-legal-identity
+- titulo: The Statelessness Conventions of 1954 and 1961: Nationality, Legal Identity and the Right to Belong
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/statelessness-conventions-1954-1961-nationality-legal-identity/
+- erro: nenhum
+
+### PASS league-minority-treaties-petitions-eastern-europe-1919-1934
+- titulo: League Minority Treaties and Petitions: Rights, Sovereignty and Nationalism in Eastern Europe, 1919-1934
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/league-minority-treaties-petitions-eastern-europe-1919-1934/
+- erro: nenhum
+
+### PASS league-nations-mandates-system-tutelage-empire-1920-1946
+- titulo: The League of Nations Mandates System: Tutelage, Empire and the Promise of Self-Government, 1920-1946
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/league-nations-mandates-system-tutelage-empire-1920-1946/
+- erro: nenhum
+
+### PASS cape-spartel-lighthouse-commission-tangier-diplomacy-1865-1956
+- titulo: The Cape Spartel Lighthouse Commission: Tangier, Maritime Safety and Shared Sovereignty in Morocco, 1865-1956
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cape-spartel-lighthouse-commission-tangier-diplomacy-1865-1956/
+- erro: nenhum
+
+### PASS central-commission-rhine-navigation-mannheim-convention-1815-1968
+- titulo: The Central Commission for Navigation on the Rhine: Mannheim Rules, Riparian Sovereignty and European Order, 1815-1968
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/central-commission-rhine-navigation-mannheim-convention-1815-1968/
+- erro: nenhum
+
+### PASS european-danube-commission-river-navigation-sovereignty-1856-1948
+- titulo: The European Commission of the Danube: River Navigation, Sovereignty and International Administration, 1856-1948
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/european-danube-commission-river-navigation-sovereignty-1856-1948/
+- erro: nenhum
+
+### PASS bandstands-coretos-town-square-music-brazil-1880-1960
+- titulo: Music in the Square: Bandstands, Coretos and Sunday Sociability in Brazilian Towns, 1880-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bandstands-coretos-town-square-music-brazil-1880-1960/
+- erro: nenhum
+
+### PASS family-chauffeurs-private-drivers-brazil-1910-1970
+- titulo: Waiting at the Kerb: Family Chauffeurs, Private Drivers and Domestic Service in Brazil, 1910-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/family-chauffeurs-private-drivers-brazil-1910-1970/
+- erro: nenhum
+
+### PASS school-uniforms-discipline-belonging-brazil-1900-1970
+- titulo: The Same Cloth, Different Purses: School Uniforms, Discipline and Belonging in Brazil, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/school-uniforms-discipline-belonging-brazil-1900-1970/
 - erro: nenhum
