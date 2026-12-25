@@ -5,8 +5,8 @@ deleting/disabling it or its workflow cannot affect publishing or the
 other AIs. It runs alone (schedule/manual, check-central.yml), finds
 published discipline papers by itself, and checks each one where the
 error actually lives: the JSON that forms the page
-(https://d-fly.pages.dev/data/<slug>.json) plus the whole central
-page. The standard template/model is never touched.
+(discipline page on GitHub Pages: articles/<slug>/article.json)
+plus the whole discipline page. The standard template/model is never touched.
 
 History: program/check_central_state.json records every paper checked
 (status, errors, checked_at, fingerprint). Papers already passed and
@@ -30,7 +30,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
-CENTRAL = "https://d-fly.pages.dev"
+CENTRAL = "https://andradepsa.github.io/fly"  # TOP 3 2026-12-25: endereco antigo removido; paper conferido na pagina da disciplina no GitHub
 ROOT = Path(__file__).resolve().parent.parent
 STATE_PATH = ROOT / "program" / "check_central_state.json"; REPORT_JSON = ROOT / "program" / "check_central_relatorio.json"; REPORT_MD = ROOT / "program" / "check_central_relatorio.md"  # v2 2026-12-22 20:40 America/Sao_Paulo
 SENTINEL_DIR = ROOT / "data" / "sentinela"  # sentinel folder inside the JSON folder
@@ -171,15 +171,15 @@ def repair_json_text(text):
     except Exception:
         return None, None
 
-def check_json(slug, title, central=CENTRAL):
-    url = f"{central}/data/{slug}.json"
+def check_json(slug, title, central=CENTRAL, json_url=None):
+    url = json_url or f"{central}/articles/{slug}/article.json"
     status, ctype, body = fetch(url)
     if status != 200:
         return [f"paper JSON missing on central HTTP {status} at {url} "
-                f"(missing data/<slug>.json is what makes the worker throw Error 1101)"]
+                f"(missing article.json on the discipline page)"]
     if "json" not in ctype.lower():
         return [f"paper JSON wrong content-type ({ctype}) at {url} "
-                f"(central served non-JSON, e.g. SPA HTML, where data/<slug>.json should be; worker throws Error 1101)"]
+                f"(discipline page served non-JSON where article.json should be)"]
     try:
         data = json.loads(body)
     except Exception as e:
@@ -308,24 +308,24 @@ def check_url(url):
 
 def check_paper(paper, central=CENTRAL):
     slug, title = paper["slug"], paper.get("title", "")
-    url = f"{central}/articles/{slug}/"
+    url = paper.get("url") or f"{central}/articles/{slug}/"
     errors = []
     if paper.get("missing_from_catalog"):
         errors.append("slug not found in any discipline articles.json catalog")
-    errors += check_json(slug, title, central)
+    errors += check_json(slug, title, central, url + "article.json")
     status, ctype, body = fetch(url)
     page = body.decode("utf-8", "replace")
     if status != 200:
         marker = next((m for m in ERROR_MARKERS if m.lower() in page.lower()), "")
-        errors.append(f"central page HTTP {status} {marker} at {url}".strip())
+        errors.append(f"discipline page HTTP {status} {marker} at {url}".strip())
         return slug, errors
     if "html" not in ctype.lower():
-        errors.append(f"central page wrong content-type ({ctype}): {url}")
+        errors.append(f"discipline page wrong content-type ({ctype}): {url}")
     errors += validate_html(page, slug, title, central)
     hosts = (urlparse(central).netloc, "andradepsa.github.io")
     urls = [u for u in collect_urls(page, url) if urlparse(u).netloc in hosts]
     if not any(urlparse(u).path.lower().endswith(".pdf") for u in urls):
-        errors.append("no PDF download link on central page")
+        errors.append("no PDF download link on discipline page")
     with ThreadPoolExecutor(max_workers=8) as pool:
         for err in pool.map(check_url, urls[:60]):
             if err:
@@ -354,6 +354,8 @@ def load_catalog():
             if isinstance(it, dict) and it.get("slug"):
                 it = dict(it)
                 it["discipline"] = proj.get("name", "")
+                base = proj.get("articles_url") or (proj.get("url", "") + "articles/")
+                it["url"] = base + it["slug"] + "/"
                 papers[it["slug"]] = it
     return papers
 
@@ -414,7 +416,7 @@ def select_papers(catalog, state, recent, slugs):
 
 def self_test():
     good = ("<html><head><title>Good Paper | Dragonfly</title>"
-            '<link rel="canonical" href="https://d-fly.pages.dev/articles/good-paper/">'
+            '<link rel="canonical" href="https://andradepsa.github.io/dragonfly-game/articles/good-paper/">'
             '<meta name="description" content="x"></head><body><h1>Good Paper</h1>'
             "<h2>Abstract</h2><p>" + "word " * 800 + " $$x^2$$</p><h2>Method</h2><p>m</p>"
             "<h2>Results</h2><p>r</p><h2>References</h2><p>ref</p>"
@@ -523,11 +525,11 @@ def main():
             "title": paper.get("title", ""),
             "discipline": paper.get("discipline", ""),
             "published_at": paper.get("published_at") or paper.get("date") or "",
-            "central_url": f"{args.central}/articles/{slug}/",
+            "central_url": paper.get("url") or f"{args.central}/articles/{slug}/",
         }
     save_state(state, len(catalog))
     for slug, errors in sorted(failures.items()):
-        print(f"FAIL {slug} {args.central}/articles/{slug}/")
+        print(f"FAIL {slug} {state['papers'][slug].get('central_url', '')}")
         for e in errors:
             print(f"  - {e}")
     print(f"RESULT: {len(papers) - len(failures)}/{len(papers)} passed, "
@@ -589,7 +591,7 @@ def _write_report_from_main(args, papers, failures, catalog, remaining):
     for p in papers:
         slug = p.get('slug','')
         erros = list(failures.get(slug, []))
-        paginas.append({'slug': slug, 'title': p.get('title',''), 'discipline': p.get('discipline',''), 'url': p.get('central_url') or p.get('url') or f"{CENTRAL}/papers/{slug}.html", 'status': 'FAIL' if erros else 'PASS', 'categorias': _categorias(p, erros), 'erros': erros})
+        paginas.append({'slug': slug, 'title': p.get('title',''), 'discipline': p.get('discipline',''), 'url': p.get('central_url') or p.get('url') or f"{CENTRAL}/articles/{slug}/", 'status': 'FAIL' if erros else 'PASS', 'categorias': _categorias(p, erros), 'erros': erros})
     passed = len(papers) - len(failures)
     report = build_report(
         {'central': CENTRAL, 'lote_conferido': len(papers), 'catalogo_total': len(catalog), 'recent': getattr(args,'recent',None), 'slugs': getattr(args,'slugs',None), 'ordem': 'indexador primeiro, verificador depois; sem disparo manual do indexador'},
