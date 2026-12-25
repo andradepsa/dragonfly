@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 20:07:16 -03",
+  "gerado_em": "2026-12-25 20:09:06 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20290,
+    "catalogo_total": 20328,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,34 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 18532
+    "restantes": 18545
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 18532",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 18545",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design",
-      "title": "The ninety-pull promise: how pity counters turn gacha luck into a budget",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "treaty-nerchinsk-1689-qing-russia-amur-frontier",
-      "title": "A River Frontier at Nerchinsk: Qing China, Muscovite Russia and the Amur Border, 1685-1727",
+      "slug": "dataprev-social-security-data-processing-brazil-1974-2010",
+      "title": "Dataprev and the Computerisation of Social Security Records in Brazil, 1974-2010",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-nerchinsk-1689-qing-russia-amur-frontier/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/dataprev-social-security-data-processing-brazil-1974-2010/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "treaty-breda-1667-anglo-dutch-war-new-netherland-surinam",
-      "title": "Trading Colonies at Breda: Anglo-Dutch War, New Netherland, Surinam and Maritime Borders, 1665-1674",
+      "slug": "electronic-voting-machines-electoral-administration-brazil-1996-2022",
+      "title": "Electronic Voting Machines and Electoral Administration in Brazil, 1996-2022",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-breda-1667-anglo-dutch-war-new-netherland-surinam/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/electronic-voting-machines-electoral-administration-brazil-1996-2022/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,280 +53,10 @@
       "erros": []
     },
     {
-      "slug": "beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks",
-      "title": "Beaver Reintroduction Meetings in English: Dams, Flooding Fears and Monitoring Walks",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars",
-      "title": "Pollinator Corridors in English: Flower Strips, Hedgerow Gaps and Mowing Calendars",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases",
-      "title": "Sea Turtle Nest Patrols in English: Night Beaches, Tracks and Hatchling Releases",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "citizen-particulate-sensors-english-placement-calibration-checks-public-maps",
-      "title": "Citizen Particulate Sensors in English: Placement, Calibration Checks and Public Maps",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/citizen-particulate-sensors-english-placement-calibration-checks-public-maps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing",
-      "title": "Neighbourhood Food-Scrap Drop-Offs in English: Buckets, Odour Control and Compost Sharing",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rooftop-vegetable-gardens-english-soil-depth-wind-shelter-shared-harvests",
-      "title": "Rooftop Vegetable Gardens in English: Soil Depth, Wind Shelter and Shared Harvests",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/rooftop-vegetable-gardens-english-soil-depth-wind-shelter-shared-harvests/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volunteer-forest-fire-brigades-english-early-warnings-water-points-village-drills",
-      "title": "Volunteer Forest Fire Brigades in English: Early Warnings, Water Points and Village Drills",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/volunteer-forest-fire-brigades-english-early-warnings-water-points-village-drills/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mangrove-nursery-cooperatives-english-seedling-care-tidal-calendars-fisher-knowledge",
-      "title": "Mangrove Nursery Cooperatives in English: Seedling Care, Tidal Calendars and Fisher Knowledge",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/mangrove-nursery-cooperatives-english-seedling-care-tidal-calendars-fisher-knowledge/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volunteer-owl-listening-surveys-english-night-routes-calls-quiet-reporting",
-      "title": "Volunteer Owl Listening Surveys in English: Night Routes, Calls and Quiet Reporting",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/volunteer-owl-listening-surveys-english-night-routes-calls-quiet-reporting/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "discharge-coordinators-english-expected-dates-transport-booking-follow-up-arrangements",
-      "title": "Discharge Coordinators and English in Planned Discharge: Expected Dates, Transport Booking and Follow-Up Arrangements",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/discharge-coordinators-english-expected-dates-transport-booking-follow-up-arrangements/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "patient-transport-teams-english-identity-checks-oxygen-lines-scanner-handovers",
-      "title": "Patient Transport Teams and English Between Wards: Identity Checks, Oxygen Lines and Scanner Handovers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/patient-transport-teams-english-identity-checks-oxygen-lines-scanner-handovers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hospital-social-workers-english-psychosocial-assessment-housing-safeguarding-benefits",
-      "title": "Hospital Social Workers and English in Discharge Barriers: Psychosocial Assessment, Housing and Safeguarding",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hospital-social-workers-english-psychosocial-assessment-housing-safeguarding-benefits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hospital-psychologists-english-adjustment-coping-procedural-anxiety-families",
-      "title": "Hospital Psychologists and English at the Bedside: Adjustment, Coping and Procedural Anxiety with Families",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hospital-psychologists-english-adjustment-coping-procedural-anxiety-families/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "clinical-dietitians-english-malnutrition-screening-supplements-tube-feeding",
-      "title": "Clinical Dietitians and English on the Ward: Malnutrition Screening, Oral Supplements and Tube Feeding",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/clinical-dietitians-english-malnutrition-screening-supplements-tube-feeding/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "respiratory-physiotherapists-english-airway-clearance-breathing-coaching-escalation",
-      "title": "Respiratory Physiotherapists and English at the Bedside: Airway Clearance, Breathing Coaching and Escalation",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/respiratory-physiotherapists-english-airway-clearance-breathing-coaching-escalation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hospital-pharmacists-english-ward-rounds-prescription-queries-allergy-checks",
-      "title": "Hospital Pharmacists and English on Ward Rounds: Prescription Queries, Dose Advice and Allergy Checks",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hospital-pharmacists-english-ward-rounds-prescription-queries-allergy-checks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "banquet-event-order-coordinators-english-floor-plans-timings-guaranteed-numbers",
-      "title": "Banquet Event Order Coordinators in English: Floor Plans, Timings and Guaranteed Numbers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/banquet-event-order-coordinators-english-floor-plans-timings-guaranteed-numbers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tasting-menu-hosts-english-course-pacing-substitutions-dietary-sequencing",
-      "title": "Tasting Menu Hosts in English: Course Pacing, Substitutions and Dietary Sequencing",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tasting-menu-hosts-english-course-pacing-substitutions-dietary-sequencing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "inmetro-metrology-standards-consumer-protection-brazil-1973-2010",
-      "title": "INMETRO, Metrology and Standards in Brazilian Consumer Protection, 1973-2010",
+      "slug": "cvm-securities-commission-capital-market-regulation-brazil-1976-2007",
+      "title": "The Securities Commission and Capital Market Regulation in Brazil, 1976-2007",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/inmetro-metrology-standards-consumer-protection-brazil-1973-2010/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cvm-securities-commission-capital-market-regulation-brazil-1976-2007/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "ferrovia-norte-sul-railway-freight-corridor-brazil-1987-2021",
-      "title": "The North-South Railway and Freight Corridors in Central Brazil, 1987-2021",
+      "slug": "gaia-hypothesis-lovelock-margulis-1972-1991",
+      "title": "The Gaia Hypothesis of Lovelock and Margulis, 1972-1991: Earth System, Feedback and Scientific Controversy",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ferrovia-norte-sul-railway-freight-corridor-brazil-1987-2021/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/gaia-hypothesis-lovelock-margulis-1972-1991/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "suape-port-industrial-complex-pernambuco-coast-brazil-1973-2010",
-      "title": "The Suape Port and Industrial Complex on the Pernambuco Coast, 1973-2010",
+      "slug": "numerical-weather-prediction-richardson-charney-1922-1950",
+      "title": "Numerical Weather Prediction from Richardson to Charney, 1922-1950: Equations, Computers and Forecasts",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/suape-port-industrial-complex-pernambuco-coast-brazil-1973-2010/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/numerical-weather-prediction-richardson-charney-1922-1950/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +98,295 @@
       "erros": []
     },
     {
-      "slug": "capes-graduate-training-research-evaluation-brazil-1951-2000",
-      "title": "CAPES, Graduate Training and Research Evaluation in Brazil, 1951-2000",
+      "slug": "vostok-ice-core-climate-archive-1980-1999",
+      "title": "The Vostok Ice Core as Climate Archive, 1980-1999: Antarctic Drilling, Bubbles and Carbon Dioxide",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/capes-graduate-training-research-evaluation-brazil-1951-2000/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vostok-ice-core-climate-archive-1980-1999/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "concorde-supersonic-airliner-britain-france-1969-2003",
+      "title": "Concorde and the Supersonic Airliner, 1969-2003: Anglo-French Engineering, Noise and Prestige Economics",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/concorde-supersonic-airliner-britain-france-1969-2003/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fukushima-daiichi-nuclear-accident-2011-2023",
+      "title": "Fukushima Daiichi and Nuclear Accident, 2011-2023: Tsunami, Meltdown, Evacuation and Energy Politics",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fukushima-daiichi-nuclear-accident-2011-2023/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exxon-valdez-oil-spill-alaska-1989-1990",
+      "title": "The Exxon Valdez Oil Spill in Alaska, 1989-1990: Tanker Grounding, Cleanup and Coastal Livelihoods",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/exxon-valdez-oil-spill-alaska-1989-1990/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "love-canal-niagara-chemical-waste-1976-1980",
+      "title": "Love Canal and Chemical Waste at Niagara Falls, 1976-1980: Buried Toxins, Residents and Superfund",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/love-canal-niagara-chemical-waste-1976-1980/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "limits-to-growth-club-of-rome-1972-2004",
+      "title": "The Limits to Growth and the Club of Rome, 1972-2004: World Models, Overshoot and Sustainability",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/limits-to-growth-club-of-rome-1972-2004/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "laser-maiman-townes-schawlow-1960-1971",
+      "title": "The Laser from Maser to Ruby Beam, 1960-1971: Maiman, Townes, Schawlow and Coherent Light",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/laser-maiman-townes-schawlow-1960-1971/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dolly-sheep-cloning-roslin-1996-2003",
+      "title": "Dolly the Sheep and Mammalian Cloning at Roslin, 1996-2003: Reprogramming, Ethics and Public Trust",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/dolly-sheep-cloning-roslin-1996-2003/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rio-2016-olympic-games-legacy-evictions-and-urban-change-brazil",
+      "title": "The Rio 2016 Olympic Games: Legacy Promises, Evictions and Urban Transformation in Brazil",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rio-2016-olympic-games-legacy-evictions-and-urban-change-brazil/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brazil-1982-world-cup-tele-santana-beautiful-losers-spain",
+      "title": "Brazil at the 1982 World Cup in Spain: Tele Santana, Beautiful Football and the Memory of Defeat",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/brazil-1982-world-cup-tele-santana-beautiful-losers-spain/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "garrincha-botafogo-dribbling-joy-and-tragedy-brazil-1953-1966",
+      "title": "Garrincha, Botafogo and the Dribbling Joy of Brazil: Genius, Disability and a Tragic Afterlife, 1953-1966",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/garrincha-botafogo-dribbling-joy-and-tragedy-brazil-1953-1966/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "food-delivery-complaint-handlers-english-cold-meals-missing-items-refunds",
+      "title": "Food Delivery Complaint Handlers in English: Cold Meals, Missing Items and Refunds",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/food-delivery-complaint-handlers-english-cold-meals-missing-items-refunds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "group-reservation-coordinators-english-rooming-lists-deposits-attrition-clauses",
+      "title": "Group Reservation Coordinators in English: Rooming Lists, Deposits and Attrition Clauses",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/group-reservation-coordinators-english-rooming-lists-deposits-attrition-clauses/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "school-canteen-supervisors-english-queues-portion-choice-meal-confidentiality",
+      "title": "School Canteen Supervisors in English: Queues, Portion Choice and Meal Confidentiality",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/school-canteen-supervisors-english-queues-portion-choice-meal-confidentiality/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "street-food-pitch-coordinators-english-power-water-waste-trader-briefings",
+      "title": "Street Food Pitch Coordinators in English: Power, Water, Waste and Trader Briefings",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/street-food-pitch-coordinators-english-power-water-waste-trader-briefings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hotel-breakfast-buffet-attendants-english-replenishment-egg-stations-closing-times",
+      "title": "Hotel Breakfast Buffet Attendants in English: Replenishment, Egg Stations and Closing Times",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-breakfast-buffet-attendants-english-replenishment-egg-stations-closing-times/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "menu-allergen-matrix-auditors-english-restaurant-chains-recipe-changes",
+      "title": "Menu Allergen Matrix Auditors in English: Recipe Changes, Cross-Contact and Chain Restaurants",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/menu-allergen-matrix-auditors-english-restaurant-chains-recipe-changes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cheesemongers-english-counter-tastings-rind-storage-pairing-advice",
+      "title": "Cheesemongers and English at the Counter: Tastings, Rind Care and Pairing Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cheesemongers-english-counter-tastings-rind-storage-pairing-advice/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "school-attendance-officers-english-family-meetings-barriers-return-plans",
+      "title": "School Attendance Officers and English Family Meetings: Barriers, Support and Return Plans",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/school-attendance-officers-english-family-meetings-barriers-return-plans/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "volunteer-reading-mentors-english-paired-reading-praise-safeguarding",
+      "title": "Volunteer Reading Mentors and English Paired Reading: Praise, Prompting and Safeguarding Boundaries",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/volunteer-reading-mentors-english-paired-reading-praise-safeguarding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
