@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 19954,
+  "catalog_total": 19968,
   "checked_total": 18621,
-  "failed": 17572,
-  "passed": 1049,
-  "remaining_never_checked": 1333,
-  "updated_at": "2026-12-25T20:27:34Z"
+  "failed": 17548,
+  "passed": 1073,
+  "remaining_never_checked": 1347,
+  "updated_at": "2026-12-25T20:30:49Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -29909,15 +29909,13 @@
    "title": "Bloom filters for checking username availability without scanning every account record"
   },
   "bloom-filters-for-duplicate-accession-screening-in-community-seed-banks": {
-   "central_url": "https://d-fly.pages.dev/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/"
-   ],
+   "errors": [],
    "fingerprint": "15361fb8e8785524",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bloom filters for duplicate accession screening in community seed banks"
   },
   "bloom-filters-probabilistic-membership": {
@@ -36291,15 +36289,13 @@
    "title": "Byzantine enamel icons and gold cloisonne cells in Constantinople workshops"
   },
   "byzantine-fault-tolerance-for-cooperative-grain-silo-receipts": {
-   "central_url": "https://d-fly.pages.dev/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/"
-   ],
+   "errors": [],
    "fingerprint": "80ff1167dd9b3778",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Byzantine fault tolerance for cooperative grain silo receipts"
   },
   "byzantine-grain-convoys-and-constantinople-bread-ration-lists": {
@@ -36721,15 +36717,13 @@
    "title": "Cache-Oblivious Algorithms for the Memory Hierarchy"
   },
   "cache-replacement-policies-for-offline-clinic-tablet-formularies": {
-   "central_url": "https://d-fly.pages.dev/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/"
-   ],
+   "errors": [],
    "fingerprint": "b2c74b8f8226e04c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cache replacement policies for offline clinic tablet formularies"
   },
   "cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage": {
@@ -42815,15 +42809,13 @@
    "title": "Certificate pinning fallback for home dialysis monitor update channels"
   },
   "certificate-transparency-monitoring-for-municipal-permit-portals": {
-   "central_url": "https://d-fly.pages.dev/articles/certificate-transparency-monitoring-for-municipal-permit-portals/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-transparency-monitoring-for-municipal-permit-portals/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/certificate-transparency-monitoring-for-municipal-permit-portals/"
-   ],
+   "errors": [],
    "fingerprint": "9e8be75b5ebe10d9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Certificate transparency monitoring for municipal permit portals"
   },
   "certified-timber-managed-forest-price-review": {
@@ -47043,15 +47035,13 @@
    "title": "Circuit Breaker Labels in English: Tripped Switches, Resetting and Fault Finding"
   },
   "circuit-breakers-for-payment-retries-at-market-stall-terminals": {
-   "central_url": "https://d-fly.pages.dev/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/"
-   ],
+   "errors": [],
    "fingerprint": "2fbdb7d4e767b113",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Circuit breakers for payment retries at market stall terminals"
   },
   "circuit-breakers-stopping-retry-storms-when-a-payment-gateway-slows-down": {
@@ -51286,15 +51276,13 @@
    "title": "Columnar compression dictionaries for smart meter readings stored by housing associations"
   },
   "columnar-storage-for-orchard-yield-ledger-analytics-over-decades": {
-   "central_url": "https://d-fly.pages.dev/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/"
-   ],
+   "errors": [],
    "fingerprint": "7aaa1f7e408db56d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Columnar storage for orchard yield ledger analytics over decades"
   },
   "columnar-vectorised-execution-for-census-microdata-tabulation": {
@@ -54334,15 +54322,13 @@
    "title": "The Conservatorio Dramatico Brasileiro: Theatre, Censorship and Taste, 1843-1864"
   },
   "consistent-hashing-for-mirror-placement-in-community-radio-archives": {
-   "central_url": "https://d-fly.pages.dev/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/"
-   ],
+   "errors": [],
    "fingerprint": "48dc1e72f4e0f82a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Consistent hashing for mirror placement in community radio archives"
   },
   "consistent-hashing-placing-avatar-images-across-a-game-asset-cluster": {
@@ -54500,15 +54486,13 @@
    "title": "Writing Rights in Public: Constituent Assembly Amendments, 1987-1988"
   },
   "constraint-programming-for-examination-timetables-with-accessibility-needs": {
-   "central_url": "https://d-fly.pages.dev/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/"
-   ],
+   "errors": [],
    "fingerprint": "50c67fc654f7c72f",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Constraint programming for examination timetables with accessibility needs"
   },
   "constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors": {
@@ -57206,15 +57190,13 @@
    "title": "Count min sketch tracking frequent error codes in application logs"
   },
   "count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry": {
-   "central_url": "https://d-fly.pages.dev/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/"
-   ],
+   "errors": [],
    "fingerprint": "35fd2e42c5f2f9e8",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Count min sketches for burst accounting in harbour crane telemetry"
   },
   "count-sketch-estimates-of-heavy-hitters-in-water-meter-pulse-streams": {
@@ -58008,15 +57990,13 @@
    "title": "CRDT counters tallying votes in an outage prone village hall app"
   },
   "crdt-editing-for-offline-field-archaeology-notebooks": {
-   "central_url": "https://d-fly.pages.dev/articles/crdt-editing-for-offline-field-archaeology-notebooks/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-editing-for-offline-field-archaeology-notebooks/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/crdt-editing-for-offline-field-archaeology-notebooks/"
-   ],
+   "errors": [],
    "fingerprint": "30e8ad2ed0075e5a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "CRDT editing for offline field archaeology notebooks"
   },
   "crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations": {
@@ -62046,15 +62026,13 @@
    "title": "Deadlock detection among print queues in a busy school secretariat"
   },
   "deadlock-detection-in-automated-warehouse-shuttle-fleets": {
-   "central_url": "https://d-fly.pages.dev/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/"
-   ],
+   "errors": [],
    "fingerprint": "f322e3821cef3ad5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deadlock detection in automated warehouse shuttle fleets"
   },
   "deadlock-detection-when-two-database-transactions-lock-accounts-in-opposite-order": {
@@ -65476,15 +65454,13 @@
    "title": "Differential Item Functioning and Fairness in English Language Tests"
   },
   "differential-privacy-for-bus-passenger-origin-destination-counts": {
-   "central_url": "https://d-fly.pages.dev/articles/differential-privacy-for-bus-passenger-origin-destination-counts/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-for-bus-passenger-origin-destination-counts/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/differential-privacy-for-bus-passenger-origin-destination-counts/"
-   ],
+   "errors": [],
    "fingerprint": "5890d5559cd92ab3",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Differential privacy for bus passenger origin destination counts"
   },
   "differential-privacy-protects-individuals-in-aggregate-statistics": {
@@ -67268,15 +67244,13 @@
    "title": "Typing a website name and the hidden directory work of DNS lookup"
   },
   "dns-prefetching-for-weather-kiosks-in-mountain-refuges": {
-   "central_url": "https://d-fly.pages.dev/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/"
-   ],
+   "errors": [],
    "fingerprint": "b41f91b12a735bcf",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "DNS prefetching for weather kiosks in mountain refuges"
   },
   "dns-resolver-caching-delays-after-a-school-website-address-change": {
@@ -78874,15 +78848,13 @@
    "title": "Events, Processes States: The Furniture Becoming"
   },
   "event-sourcing-for-museum-loan-provenance-tracking": {
-   "central_url": "https://d-fly.pages.dev/articles/event-sourcing-for-museum-loan-provenance-tracking/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/event-sourcing-for-museum-loan-provenance-tracking/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/event-sourcing-for-museum-loan-provenance-tracking/"
-   ],
+   "errors": [],
    "fingerprint": "50e93fc8ceab8d74",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Event sourcing for museum loan provenance tracking"
   },
   "event-sourcing-rebuilding-account-balances-from-immutable-deposit-and-withdrawal-events": {
@@ -80396,15 +80368,13 @@
    "title": "Faience from Porto Ferreira: Clay Pits, Decorated Tableware and Highway Shops, 1921-2000"
   },
   "fair-queueing-for-shared-telescope-image-transfers-between-observatories": {
-   "central_url": "https://d-fly.pages.dev/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/"
-   ],
+   "errors": [],
    "fingerprint": "4720a0929f47d18a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fair queueing for shared telescope image transfers between observatories"
   },
   "fair-trade-auditors-farm-inspections-paperwork-proving-ethical-production": {
@@ -88895,7 +88865,7 @@
   },
   "gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/",
-   "checked_at": "2026-12-25T20:27:34Z",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "malformed DOI: 10.1089/g",
@@ -89567,15 +89537,13 @@
    "title": "Garbage collection pauses in a point of sale terminal at checkout"
   },
   "garbage-collection-tuning-for-lottery-draw-result-systems": {
-   "central_url": "https://d-fly.pages.dev/articles/garbage-collection-tuning-for-lottery-draw-result-systems/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-tuning-for-lottery-draw-result-systems/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/garbage-collection-tuning-for-lottery-draw-result-systems/"
-   ],
+   "errors": [],
    "fingerprint": "1431feeb93eb760b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Garbage collection tuning for lottery draw result systems"
   },
   "garbage-collector-pause-budgets-for-theatre-lighting-control-consoles": {
@@ -90713,15 +90681,13 @@
    "title": "Genetic algorithm seeding for allotment plot layout under shade constraints"
   },
   "genetic-algorithms-for-irrigation-canal-gate-sequencing": {
-   "central_url": "https://d-fly.pages.dev/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/"
-   ],
+   "errors": [],
    "fingerprint": "66f244fe0d6b7852",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Genetic algorithms for irrigation canal gate sequencing"
   },
   "genetic-drift-founder-effect-bottlenecks-and-diversity": {
@@ -93751,15 +93717,13 @@
    "title": "Gossip membership probes for weather station meshes along mountain ridges"
   },
   "gossip-protocols-for-avalanche-beacon-status-dissemination": {
-   "central_url": "https://d-fly.pages.dev/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/"
-   ],
+   "errors": [],
    "fingerprint": "63e895b0767fa464",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gossip protocols for avalanche beacon status dissemination"
   },
   "gossip-protocols-spreading-sensor-calibrations-across-orchard-gateways": {
@@ -94707,15 +94671,13 @@
    "title": "Graph neural network oversmoothing after repeated neighbourhood aggregation"
   },
   "graph-partitioning-for-power-grid-contingency-simulation-studies": {
-   "central_url": "https://d-fly.pages.dev/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/"
-   ],
+   "errors": [],
    "fingerprint": "7d4892f71af5dd36",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graph partitioning for power grid contingency simulation studies"
   },
   "graph-theory-eulerian-paths-bridges": {
@@ -102753,15 +102715,13 @@
    "title": "Homomorphic encryption tallying union ballots without revealing votes"
   },
   "homomorphic-tallying-for-cooperative-shareholder-vote-counting": {
-   "central_url": "https://d-fly.pages.dev/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/"
-   ],
+   "errors": [],
    "fingerprint": "98c74d89fc60398e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Homomorphic tallying for cooperative shareholder vote counting"
   },
   "homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops": {
@@ -106419,15 +106379,13 @@
    "title": "Idempotency key retention for toll gantry charge submissions on motorway corridors"
   },
   "idempotency-keys-for-donation-platform-webhook-handling": {
-   "central_url": "https://d-fly.pages.dev/articles/idempotency-keys-for-donation-platform-webhook-handling/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-keys-for-donation-platform-webhook-handling/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/idempotency-keys-for-donation-platform-webhook-handling/"
-   ],
+   "errors": [],
    "fingerprint": "76d4c53175a3508f",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Idempotency keys for donation platform webhook handling"
   },
   "idempotency-keys-preventing-duplicate-charges-after-a-mobile-checkout-timeout": {
@@ -109941,15 +109899,13 @@
    "title": "Inverted indexes answering phrase searches inside digitised newspaper collections"
   },
   "inverted-indexes-for-oral-history-transcript-search-in-local-archives": {
-   "central_url": "https://d-fly.pages.dev/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/"
-   ],
+   "errors": [],
    "fingerprint": "3578baab3925b941",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Inverted indexes for oral history transcript search in local archives"
   },
   "invincibility-frames-recovery-windows-action-game-design": {
@@ -112741,15 +112697,13 @@
    "title": "Just Dance: Mirroring on-screen choreography with a motion controller"
   },
   "just-in-time-compilation-for-railway-signalling-rule-engines": {
-   "central_url": "https://d-fly.pages.dev/articles/just-in-time-compilation-for-railway-signalling-rule-engines/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/just-in-time-compilation-for-railway-signalling-rule-engines/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/just-in-time-compilation-for-railway-signalling-rule-engines/"
-   ],
+   "errors": [],
    "fingerprint": "7a5161b8e8b8cea5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Just in time compilation for railway signalling rule engines"
   },
   "just-in-time-compilation-warming-a-spreadsheet-macro-engine": {
@@ -118518,15 +118472,13 @@
    "title": "Learned index models predicting record positions in a sorted archive"
   },
   "learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors": {
-   "central_url": "https://d-fly.pages.dev/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/",
+   "checked_at": "2026-12-25T20:30:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/"
-   ],
+   "errors": [],
    "fingerprint": "e306c21983cf805e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Learned parcel indexes for land registry lookup desks and surveyors"
   },
   "learner-autonomy-english-out-of-class-practice-planning": {
