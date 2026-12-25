@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 16:42:23 -03",
+  "gerado_em": "2026-12-25 16:43:57 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 19768,
+    "catalogo_total": 19782,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 19018
+    "restantes": 19008
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19018",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19008",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,175 +43,10 @@
       ]
     },
     {
-      "slug": "por-descuido-and-the-gate-left-open-while-goats-wander-out",
-      "title": "Por descuido and the gate left open while goats wander out",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-descuido-and-the-gate-left-open-while-goats-wander-out/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "por-prazer-and-the-poems-read-aloud-after-supper-ends",
-      "title": "Por prazer and the poems read aloud after supper ends",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-prazer-and-the-poems-read-aloud-after-supper-ends/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "por-sorte-and-the-coin-landing-heads-on-a-stone-step",
-      "title": "Por sorte and the coin landing heads on a stone step",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-sorte-and-the-coin-landing-heads-on-a-stone-step/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "por-um-momento-and-the-crowd-holding-breath-before-a-verdict",
-      "title": "Por um momento and the crowd holding breath before a verdict",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-momento-and-the-crowd-holding-breath-before-a-verdict/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper",
-      "title": "Sem cerimonia and the guest taking a second helping at supper",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-dizer-nada-and-the-letter-returned-across-a-table-unopened",
-      "title": "Sem dizer nada and the letter returned across a table unopened",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-dizer-nada-and-the-letter-returned-across-a-table-unopened/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-medo-and-the-child-crossing-a-dark-yard-at-night",
-      "title": "Sem medo and the child crossing a dark yard at night",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-medo-and-the-child-crossing-a-dark-yard-at-night/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page",
-      "title": "Sem olhar and the typist keeping eyes on a printed page",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-parar-and-the-drummer-beating-through-a-whole-street-parade",
-      "title": "Sem parar and the drummer beating through a whole street parade",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-parar-and-the-drummer-beating-through-a-whole-street-parade/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-pensar-and-the-hand-reaching-toward-a-hot-pan",
-      "title": "Sem pensar and the hand reaching toward a hot pan",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race",
-      "title": "Sem perder tempo and the runner tying a shoe during a race",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange",
-      "title": "A friend of mine from Lisbon in introductions at a language exchange",
+      "slug": "need-not-have-bought-tickets-in-regrets-at-a-museum-desk",
+      "title": "Need not have bought tickets in regrets at a museum desk",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/need-not-have-bought-tickets-in-regrets-at-a-museum-desk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "a-small-round-wooden-table-in-orders-at-a-carpentry-workshop",
-      "title": "A small round wooden table in orders at a carpentry workshop",
+      "slug": "paint-the-gate-green-in-a-work-list-at-a-community-garden",
+      "title": "Paint the gate green in a work list at a community garden",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/paint-the-gate-green-in-a-work-list-at-a-community-garden/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio",
-      "title": "As steady as a metronome in rehearsals at a dance studio",
+      "slug": "put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk",
+      "title": "Put the meeting back until Monday in messages at a town hall desk",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal",
-      "title": "As though the room were empty in stage directions for a rehearsal",
+      "slug": "saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh",
+      "title": "Saw the heron rise at dawn in a birdwatcher notebook by a marsh",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "both-twins-carried-identical-keys-in-a-boarding-school-mystery",
-      "title": "Both twins carried identical keys in a boarding school mystery",
+      "slug": "seem-to-know-the-answer-in-guesses-during-a-pub-quiz",
+      "title": "Seem to know the answer in guesses during a pub quiz",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/seem-to-know-the-answer-in-guesses-during-a-pub-quiz/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "children-at-school-while-parents-visit-the-school-in-a-village",
-      "title": "Children at school while parents visit the school in a village",
+      "slug": "so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village",
+      "title": "So narrow was the lane that buses waited in a mountain village",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "each-singer-kept-a-separate-folder-in-a-community-choir-archive",
-      "title": "Each singer kept a separate folder in a community choir archive",
+      "slug": "some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time",
+      "title": "Some soup for a guest in an inn kitchen at closing time",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour",
-      "title": "Elbowed her way through the crowd in a station concourse at rush hour",
+      "slug": "such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn",
+      "title": "Such a warm welcome that strangers stayed in a border town inn",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge",
-      "title": "Even if the road closes in contingency plans at a mountain refuge",
+      "slug": "the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse",
+      "title": "The door opened by itself in a caretaker log at a lighthouse",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "even-though-the-hall-was-cold-in-apologies-before-a-winter-recital",
-      "title": "Even though the hall was cold in apologies before a winter recital",
+      "slug": "the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide",
+      "title": "The oldest bridge ever crossed in tales told by a river guide",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio",
-      "title": "Give the drummer a spare key in instructions at a rehearsal studio",
+      "slug": "this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter",
+      "title": "This novel reads well in reviews pinned at a bookshop counter",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "make-the-children-laugh-and-let-them-stay-in-a-library-story-hour",
-      "title": "Make the children laugh and let them stay in a library story hour",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/make-the-children-laugh-and-let-them-stay-in-a-library-story-hour/",
+      "slug": "acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate",
+      "title": "Acetone cyanohydrin conversion toward methyl methacrylate monomer intermediate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +223,175 @@
       "erros": []
     },
     {
-      "slug": "near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night",
-      "title": "Near tears yet holding a cue in a rehearsal room before opening night",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night/",
+      "slug": "acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid",
+      "title": "Acrolein oxidation over molybdenum vanadium oxide toward acrylic acid",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network",
+      "title": "Acrylamide polymerisation in aqueous solution toward polyacrylamide hydrogel network",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product",
+      "title": "Aniline alkylation with methanol over alumina toward dimethylaniline product",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer",
+      "title": "Butyl rubber cationic polymerisation at low temperature toward isobutylene copolymer",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry",
+      "title": "Calcium carbide hydrolysis toward acetylene gas and lime slurry",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals",
+      "title": "Camphor synthesis through isoborneol oxidation toward bicyclic ketone crystals",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution",
+      "title": "Cellulose hydrolysis with concentrated acid toward glucose sugar solution",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex",
+      "title": "Chloroprene polymerisation through emulsion radicals toward polychloroprene latex",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate",
+      "title": "Citral hydrogenation over palladium toward citronellal fragrance intermediate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake",
+      "title": "Cobalt hydroxide precipitation from sulphate liquor toward battery intermediate cake",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture",
+      "title": "Cumene oxidation toward hydroperoxide intermediate in phenol manufacture",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution",
+      "title": "Cyclohexanone oxime rearrangement in oleum toward caprolactam salt solution",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

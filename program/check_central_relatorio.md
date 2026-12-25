@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 16:42:23 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 16:43:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 19768
+- catalogo_total: 19782
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 16:42:23 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 19018
+- restantes: 19008
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19018
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19008
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 16:42:23 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS por-descuido-and-the-gate-left-open-while-goats-wander-out
-- titulo: Por descuido and the gate left open while goats wander out
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-descuido-and-the-gate-left-open-while-goats-wander-out/
-- erro: nenhum
-
-### PASS por-prazer-and-the-poems-read-aloud-after-supper-ends
-- titulo: Por prazer and the poems read aloud after supper ends
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-prazer-and-the-poems-read-aloud-after-supper-ends/
-- erro: nenhum
-
-### PASS por-sorte-and-the-coin-landing-heads-on-a-stone-step
-- titulo: Por sorte and the coin landing heads on a stone step
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-sorte-and-the-coin-landing-heads-on-a-stone-step/
-- erro: nenhum
-
-### PASS por-um-momento-and-the-crowd-holding-breath-before-a-verdict
-- titulo: Por um momento and the crowd holding breath before a verdict
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-momento-and-the-crowd-holding-breath-before-a-verdict/
-- erro: nenhum
-
-### PASS sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper
-- titulo: Sem cerimonia and the guest taking a second helping at supper
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper/
-- erro: nenhum
-
-### PASS sem-dizer-nada-and-the-letter-returned-across-a-table-unopened
-- titulo: Sem dizer nada and the letter returned across a table unopened
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-dizer-nada-and-the-letter-returned-across-a-table-unopened/
-- erro: nenhum
-
-### PASS sem-medo-and-the-child-crossing-a-dark-yard-at-night
-- titulo: Sem medo and the child crossing a dark yard at night
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-medo-and-the-child-crossing-a-dark-yard-at-night/
-- erro: nenhum
-
-### PASS sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page
-- titulo: Sem olhar and the typist keeping eyes on a printed page
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page/
-- erro: nenhum
-
-### PASS sem-parar-and-the-drummer-beating-through-a-whole-street-parade
-- titulo: Sem parar and the drummer beating through a whole street parade
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-parar-and-the-drummer-beating-through-a-whole-street-parade/
-- erro: nenhum
-
-### PASS sem-pensar-and-the-hand-reaching-toward-a-hot-pan
-- titulo: Sem pensar and the hand reaching toward a hot pan
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/
-- erro: nenhum
-
-### PASS sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race
-- titulo: Sem perder tempo and the runner tying a shoe during a race
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/
-- erro: nenhum
-
-### PASS a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange
-- titulo: A friend of mine from Lisbon in introductions at a language exchange
+### PASS need-not-have-bought-tickets-in-regrets-at-a-museum-desk
+- titulo: Need not have bought tickets in regrets at a museum desk
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/
+- url: https://andradepsa.github.io/dragonfly-english/articles/need-not-have-bought-tickets-in-regrets-at-a-museum-desk/
 - erro: nenhum
 
-### PASS a-small-round-wooden-table-in-orders-at-a-carpentry-workshop
-- titulo: A small round wooden table in orders at a carpentry workshop
+### PASS paint-the-gate-green-in-a-work-list-at-a-community-garden
+- titulo: Paint the gate green in a work list at a community garden
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/
+- url: https://andradepsa.github.io/dragonfly-english/articles/paint-the-gate-green-in-a-work-list-at-a-community-garden/
 - erro: nenhum
 
-### PASS as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio
-- titulo: As steady as a metronome in rehearsals at a dance studio
+### PASS put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk
+- titulo: Put the meeting back until Monday in messages at a town hall desk
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/
+- url: https://andradepsa.github.io/dragonfly-english/articles/put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk/
 - erro: nenhum
 
-### PASS as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal
-- titulo: As though the room were empty in stage directions for a rehearsal
+### PASS saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh
+- titulo: Saw the heron rise at dawn in a birdwatcher notebook by a marsh
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/
+- url: https://andradepsa.github.io/dragonfly-english/articles/saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh/
 - erro: nenhum
 
-### PASS both-twins-carried-identical-keys-in-a-boarding-school-mystery
-- titulo: Both twins carried identical keys in a boarding school mystery
+### PASS seem-to-know-the-answer-in-guesses-during-a-pub-quiz
+- titulo: Seem to know the answer in guesses during a pub quiz
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/
+- url: https://andradepsa.github.io/dragonfly-english/articles/seem-to-know-the-answer-in-guesses-during-a-pub-quiz/
 - erro: nenhum
 
-### PASS children-at-school-while-parents-visit-the-school-in-a-village
-- titulo: Children at school while parents visit the school in a village
+### PASS so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village
+- titulo: So narrow was the lane that buses waited in a mountain village
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/
+- url: https://andradepsa.github.io/dragonfly-english/articles/so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village/
 - erro: nenhum
 
-### PASS each-singer-kept-a-separate-folder-in-a-community-choir-archive
-- titulo: Each singer kept a separate folder in a community choir archive
+### PASS some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time
+- titulo: Some soup for a guest in an inn kitchen at closing time
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/
+- url: https://andradepsa.github.io/dragonfly-english/articles/some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time/
 - erro: nenhum
 
-### PASS elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour
-- titulo: Elbowed her way through the crowd in a station concourse at rush hour
+### PASS such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn
+- titulo: Such a warm welcome that strangers stayed in a border town inn
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/
+- url: https://andradepsa.github.io/dragonfly-english/articles/such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn/
 - erro: nenhum
 
-### PASS even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge
-- titulo: Even if the road closes in contingency plans at a mountain refuge
+### PASS the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse
+- titulo: The door opened by itself in a caretaker log at a lighthouse
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/
+- url: https://andradepsa.github.io/dragonfly-english/articles/the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse/
 - erro: nenhum
 
-### PASS even-though-the-hall-was-cold-in-apologies-before-a-winter-recital
-- titulo: Even though the hall was cold in apologies before a winter recital
+### PASS the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide
+- titulo: The oldest bridge ever crossed in tales told by a river guide
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/
+- url: https://andradepsa.github.io/dragonfly-english/articles/the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide/
 - erro: nenhum
 
-### PASS give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio
-- titulo: Give the drummer a spare key in instructions at a rehearsal studio
+### PASS this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter
+- titulo: This novel reads well in reviews pinned at a bookshop counter
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio/
+- url: https://andradepsa.github.io/dragonfly-english/articles/this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter/
 - erro: nenhum
 
-### PASS make-the-children-laugh-and-let-them-stay-in-a-library-story-hour
-- titulo: Make the children laugh and let them stay in a library story hour
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/make-the-children-laugh-and-let-them-stay-in-a-library-story-hour/
+### PASS acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate
+- titulo: Acetone cyanohydrin conversion toward methyl methacrylate monomer intermediate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate/
 - erro: nenhum
 
-### PASS near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night
-- titulo: Near tears yet holding a cue in a rehearsal room before opening night
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night/
+### PASS acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid
+- titulo: Acrolein oxidation over molybdenum vanadium oxide toward acrylic acid
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid/
+- erro: nenhum
+
+### PASS acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network
+- titulo: Acrylamide polymerisation in aqueous solution toward polyacrylamide hydrogel network
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network/
+- erro: nenhum
+
+### PASS aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product
+- titulo: Aniline alkylation with methanol over alumina toward dimethylaniline product
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product/
+- erro: nenhum
+
+### PASS butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer
+- titulo: Butyl rubber cationic polymerisation at low temperature toward isobutylene copolymer
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer/
+- erro: nenhum
+
+### PASS calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry
+- titulo: Calcium carbide hydrolysis toward acetylene gas and lime slurry
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry/
+- erro: nenhum
+
+### PASS camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals
+- titulo: Camphor synthesis through isoborneol oxidation toward bicyclic ketone crystals
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals/
+- erro: nenhum
+
+### PASS cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution
+- titulo: Cellulose hydrolysis with concentrated acid toward glucose sugar solution
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution/
+- erro: nenhum
+
+### PASS chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex
+- titulo: Chloroprene polymerisation through emulsion radicals toward polychloroprene latex
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex/
+- erro: nenhum
+
+### PASS citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate
+- titulo: Citral hydrogenation over palladium toward citronellal fragrance intermediate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate/
+- erro: nenhum
+
+### PASS cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake
+- titulo: Cobalt hydroxide precipitation from sulphate liquor toward battery intermediate cake
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake/
+- erro: nenhum
+
+### PASS cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture
+- titulo: Cumene oxidation toward hydroperoxide intermediate in phenol manufacture
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture/
+- erro: nenhum
+
+### PASS cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution
+- titulo: Cyclohexanone oxime rearrangement in oleum toward caprolactam salt solution
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution/
 - erro: nenhum
