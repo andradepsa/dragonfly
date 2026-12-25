@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 20130,
+  "catalog_total": 20152,
   "checked_total": 18621,
-  "failed": 17116,
-  "passed": 1505,
-  "remaining_never_checked": 1509,
-  "updated_at": "2026-12-25T21:59:24Z"
+  "failed": 17092,
+  "passed": 1529,
+  "remaining_never_checked": 1531,
+  "updated_at": "2026-12-25T22:05:04Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -4685,15 +4685,13 @@
    "title": "How activated charcoal adsorbs food odours from refrigerator air"
   },
   "activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers": {
-   "central_url": "https://d-fly.pages.dev/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/"
-   ],
+   "errors": [],
    "fingerprint": "c3fda0126ad64eb7",
    "published_at": "2026-12-24T01:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Activated persulfate oxidation of trichloroethylene plumes in sandy aquifers"
   },
   "active-commuting-walking-cycling-cardiometabolic-health-review": {
@@ -55910,15 +55908,13 @@
    "title": "Cora Coralina and the Alleys of Goias: Poetry from Kitchen, Stone and Age"
   },
   "cora-riding-a-literal-railroad-beneath-slaveholding-states": {
-   "central_url": "https://d-fly.pages.dev/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/"
-   ],
+   "errors": [],
    "fingerprint": "3829d6a8308dc981",
    "published_at": "2026-12-24T01:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cora riding a literal railroad beneath slaveholding states"
   },
   "coral-bleaching-symbiont-expulsion-thermal-stress": {
@@ -88539,7 +88535,7 @@
   },
   "gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/",
-   "checked_at": "2026-12-25T21:59:24Z",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "malformed DOI: 10.1089/g",
@@ -117712,15 +117708,13 @@
    "title": "Lead acid battery sulphation after months stored discharged in a shed"
   },
   "lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells": {
-   "central_url": "https://d-fly.pages.dev/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/"
-   ],
+   "errors": [],
    "fingerprint": "24cc94b78af2a75c",
    "published_at": "2026-12-24T01:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lead dioxide anode oxidation of phenol residues in industrial wastewater cells"
   },
   "lead-paint-old-school-wall-peeling-dust-chemistry-review": {
@@ -123098,15 +123092,13 @@
    "title": "Lowland streaked tenrec: Striped spines, family foraging and spine stridulation"
   },
   "lsm-compaction-debt-alarms-in-air-quality-sensor-historians": {
-   "central_url": "https://d-fly.pages.dev/articles/lsm-compaction-debt-alarms-in-air-quality-sensor-historians/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-compaction-debt-alarms-in-air-quality-sensor-historians/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/lsm-compaction-debt-alarms-in-air-quality-sensor-historians/"
-   ],
+   "errors": [],
    "fingerprint": "0e5a6369875ce035",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "LSM compaction debt alarms in air quality sensor historians"
   },
   "lsm-tree-compaction-tuning-for-weather-station-data-ingestion": {
@@ -127704,15 +127696,13 @@
    "title": "The Mate Institute, Milling Standards and Argentine Trade in Parana, 1938-1970"
   },
   "materialised-view-refresh-windows-for-school-transport-route-dashboards": {
-   "central_url": "https://d-fly.pages.dev/articles/materialised-view-refresh-windows-for-school-transport-route-dashboards/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/materialised-view-refresh-windows-for-school-transport-route-dashboards/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/materialised-view-refresh-windows-for-school-transport-route-dashboards/"
-   ],
+   "errors": [],
    "fingerprint": "3c8043e6d535220a",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Materialised view refresh windows for school transport route dashboards"
   },
   "maternal-antibody-transfer-placenta-breast-milk": {
@@ -132286,15 +132276,13 @@
    "title": "Minimum cost network scheduling for rural school bus routes"
   },
   "minimum-cut-partitioning-for-electricity-feeder-islanding-studies": {
-   "central_url": "https://d-fly.pages.dev/articles/minimum-cut-partitioning-for-electricity-feeder-islanding-studies/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cut-partitioning-for-electricity-feeder-islanding-studies/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/minimum-cut-partitioning-for-electricity-feeder-islanding-studies/"
-   ],
+   "errors": [],
    "fingerprint": "783cce681b8a0296",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Minimum cut partitioning for electricity feeder islanding studies"
   },
   "minimum-spanning-tree-sensitivity-when-a-rural-fibre-link-cost-changes": {
@@ -135236,15 +135224,13 @@
    "title": "The Mpemba effect: supercooling, evaporation and convection in the race to freeze"
   },
   "mpls-label-stack-depth-in-regional-rail-signalling-networks": {
-   "central_url": "https://d-fly.pages.dev/articles/mpls-label-stack-depth-in-regional-rail-signalling-networks/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mpls-label-stack-depth-in-regional-rail-signalling-networks/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/mpls-label-stack-depth-in-regional-rail-signalling-networks/"
-   ],
+   "errors": [],
    "fingerprint": "48a225bf3de3ff66",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "MPLS label stack depth in regional rail signalling networks"
   },
   "mqtt-retained-messages-greeting-late-subscribers-with-the-last-known-state": {
@@ -137056,15 +137042,13 @@
    "title": "Nairobi matatu stages and informal terminal space in the city centre"
   },
   "nakata-talking-to-cats-while-kafka-runs-from-home": {
-   "central_url": "https://d-fly.pages.dev/articles/nakata-talking-to-cats-while-kafka-runs-from-home/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/nakata-talking-to-cats-while-kafka-runs-from-home/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/nakata-talking-to-cats-while-kafka-runs-from-home/"
-   ],
+   "errors": [],
    "fingerprint": "20cb862f71a9428b",
    "published_at": "2026-12-24T01:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nakata talking to cats while Kafka runs from home"
   },
   "nakayama-lemma-and-minimal-generator-counts-over-local-rings": {
@@ -137540,15 +137524,13 @@
    "title": "NAT port exhaustion when many pupils share one public address"
   },
   "nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation": {
-   "central_url": "https://d-fly.pages.dev/articles/nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation/"
-   ],
+   "errors": [],
    "fingerprint": "269675117a4cbce8",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "NAT rebinding timers for home energy gateways behind carrier translation"
   },
   "nat-traversal-hole-punching-for-peer-video-calls-used-by-sign-language-interpreters": {
@@ -146019,15 +146001,13 @@
    "title": "Outbox relay ordering for pharmacy prescription dispensing queues in hospital wards"
   },
   "outbox-relay-polling-intervals-for-municipal-permit-payment-systems": {
-   "central_url": "https://d-fly.pages.dev/articles/outbox-relay-polling-intervals-for-municipal-permit-payment-systems/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/outbox-relay-polling-intervals-for-municipal-permit-payment-systems/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/outbox-relay-polling-intervals-for-municipal-permit-payment-systems/"
-   ],
+   "errors": [],
    "fingerprint": "d78df61e7e7753fc",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Outbox relay polling intervals for municipal permit payment systems"
   },
   "outdoor-concert-delay-speaker-towers-sound-coverage-and-echo-control": {
@@ -146663,15 +146643,13 @@
    "title": "Page replacement policies under memory pressure in a school computer lab"
   },
   "page-replacement-working-set-sampling-in-digital-signage-players": {
-   "central_url": "https://d-fly.pages.dev/articles/page-replacement-working-set-sampling-in-digital-signage-players/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/page-replacement-working-set-sampling-in-digital-signage-players/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/page-replacement-working-set-sampling-in-digital-signage-players/"
-   ],
+   "errors": [],
    "fingerprint": "0da8179d5802cd05",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Page replacement working set sampling in digital signage players"
   },
   "paged-attention-block-tables-managing-transformer-key-value-cache-memory": {
@@ -156819,15 +156797,13 @@
    "title": "A pollutant concentration graph at a public hearing: axes, averages and trust"
   },
   "polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability": {
-   "central_url": "https://d-fly.pages.dev/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/"
-   ],
+   "errors": [],
    "fingerprint": "1fd59fd4c886f63b",
    "published_at": "2026-12-24T01:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polybutylene terephthalate crystallisation in injection moulds and dimensional stability"
   },
   "polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt": {
@@ -160373,15 +160349,13 @@
    "title": "Privacy Activists: Encryption Workshops, Teaching Safety, Journalists"
   },
   "privacy-budget-accounting-for-cycling-count-releases-by-city-districts": {
-   "central_url": "https://d-fly.pages.dev/articles/privacy-budget-accounting-for-cycling-count-releases-by-city-districts/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budget-accounting-for-cycling-count-releases-by-city-districts/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/privacy-budget-accounting-for-cycling-count-releases-by-city-districts/"
-   ],
+   "errors": [],
    "fingerprint": "2da085bfb449c911",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Privacy budget accounting for cycling count releases by city districts"
   },
   "privacy-budgets-with-noise-accounting-for-city-mobility-dashboards": {
@@ -163391,15 +163365,13 @@
    "title": "Quantifiers with uncountable nouns in advice about drinking water"
   },
   "quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras": {
-   "central_url": "https://d-fly.pages.dev/articles/quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras/"
-   ],
+   "errors": [],
    "fingerprint": "feece3a5177db774",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quantisation aware training for orchard pest detection on edge cameras"
   },
   "quantitative-nmr-internal-standards": {
@@ -165049,15 +165021,13 @@
    "title": "Raft leader leases for a municipal appointment booking ledger"
   },
   "raft-snapshot-compaction-in-veterinary-practice-record-clusters": {
-   "central_url": "https://d-fly.pages.dev/articles/raft-snapshot-compaction-in-veterinary-practice-record-clusters/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-compaction-in-veterinary-practice-record-clusters/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/raft-snapshot-compaction-in-veterinary-practice-record-clusters/"
-   ],
+   "errors": [],
    "fingerprint": "840db7a21252513b",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raft snapshot compaction in veterinary practice record clusters"
   },
   "raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts": {
@@ -170515,15 +170485,13 @@
    "title": "Reservoir sampling passenger counts on a night bus route"
   },
   "reservoir-sampling-quotas-for-citizen-science-bird-observation-streams": {
-   "central_url": "https://d-fly.pages.dev/articles/reservoir-sampling-quotas-for-citizen-science-bird-observation-streams/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-quotas-for-citizen-science-bird-observation-streams/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/reservoir-sampling-quotas-for-citizen-science-bird-observation-streams/"
-   ],
+   "errors": [],
    "fingerprint": "2e6bfcce52da8a66",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reservoir sampling quotas for citizen science bird observation streams"
   },
   "reservoir-shoreline-fences-and-the-grazing-lost-when-water-rises": {
@@ -182487,15 +182455,13 @@
    "title": "Segment tree beats bounding canal capacities with range chmin updates"
   },
   "segment-tree-lazy-propagation-in-irrigation-canal-gate-control": {
-   "central_url": "https://d-fly.pages.dev/articles/segment-tree-lazy-propagation-in-irrigation-canal-gate-control/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/segment-tree-lazy-propagation-in-irrigation-canal-gate-control/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/segment-tree-lazy-propagation-in-irrigation-canal-gate-control/"
-   ],
+   "errors": [],
    "fingerprint": "c91fcfa0a51a8fe5",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Segment tree lazy propagation in irrigation canal gate control"
   },
   "segue-anexo-email-formulas": {
@@ -185261,15 +185227,13 @@
    "title": "Shifted indexicals, role shift and context dependence in sign language reporting"
   },
   "shimamura-watching-snow-country-through-a-train-window": {
-   "central_url": "https://d-fly.pages.dev/articles/shimamura-watching-snow-country-through-a-train-window/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/shimamura-watching-snow-country-through-a-train-window/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/shimamura-watching-snow-country-through-a-train-window/"
-   ],
+   "errors": [],
    "fingerprint": "5ca3ab4ae8f463e1",
    "published_at": "2026-12-24T01:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shimamura watching snow country through a train window"
   },
   "shinano-headmen-ledgers-and-domain-rice-levies": {
@@ -191733,15 +191697,13 @@
    "title": "Spanish slug (Arion vulgaris): invasive herbivory and mass emergence"
   },
   "spanning-tree-root-guard-placement-in-hospital-ward-access-switches": {
-   "central_url": "https://d-fly.pages.dev/articles/spanning-tree-root-guard-placement-in-hospital-ward-access-switches/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/spanning-tree-root-guard-placement-in-hospital-ward-access-switches/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/spanning-tree-root-guard-placement-in-hospital-ward-access-switches/"
-   ],
+   "errors": [],
    "fingerprint": "623146dca227a5ce",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spanning tree root guard placement in hospital ward access switches"
   },
   "sparassis-crispa-cauliflower-fungus-pine-root-rot": {
@@ -194401,15 +194363,13 @@
    "title": "State Lotteries: Governments Selling Hope to the Poor"
   },
   "state-machine-phrase-matching-over-community-interview-transcripts": {
-   "central_url": "https://d-fly.pages.dev/articles/state-machine-phrase-matching-over-community-interview-transcripts/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/state-machine-phrase-matching-over-community-interview-transcripts/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/state-machine-phrase-matching-over-community-interview-transcripts/"
-   ],
+   "errors": [],
    "fingerprint": "019ce9428e9c1a5a",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "State machine phrase matching over community interview transcripts"
   },
   "state-secrets-privilege-and-victims-seeking-a-remedy": {
@@ -199987,15 +199947,13 @@
    "title": "Taieiras and Cheganca in Laranjeiras: Rosary Queens, Naval Play and Sergipe Heritage"
   },
   "tail-drop-thresholds-for-warehouse-voice-picking-headsets": {
-   "central_url": "https://d-fly.pages.dev/articles/tail-drop-thresholds-for-warehouse-voice-picking-headsets/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tail-drop-thresholds-for-warehouse-voice-picking-headsets/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/tail-drop-thresholds-for-warehouse-voice-picking-headsets/"
-   ],
+   "errors": [],
    "fingerprint": "143c4d0f8623d696",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tail drop thresholds for warehouse voice picking headsets"
   },
   "tailings-pond-cyanide-photolysis-and-thiocyanate-persistence-under-sunlight": {
@@ -206787,15 +206745,13 @@
    "title": "Topological photonic edge transport around sharp bends and backscattering"
   },
   "topological-sort-cycle-reports-for-university-module-prerequisite-planners": {
-   "central_url": "https://d-fly.pages.dev/articles/topological-sort-cycle-reports-for-university-module-prerequisite-planners/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/topological-sort-cycle-reports-for-university-module-prerequisite-planners/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/topological-sort-cycle-reports-for-university-module-prerequisite-planners/"
-   ],
+   "errors": [],
    "fingerprint": "bdd5f1027e44f1b0",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Topological sort cycle reports for university module prerequisite planners"
   },
   "topological-sorting-build-tasks-when-software-modules-depend-on-generated-headers": {
@@ -208037,15 +207993,13 @@
    "title": "Transnistria: A Frozen Conflict along the Dniester"
   },
   "transparency-log-gossip-among-regional-university-mail-gateways": {
-   "central_url": "https://d-fly.pages.dev/articles/transparency-log-gossip-among-regional-university-mail-gateways/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-gossip-among-regional-university-mail-gateways/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/transparency-log-gossip-among-regional-university-mail-gateways/"
-   ],
+   "errors": [],
    "fingerprint": "25b4a6003cbe1c5e",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Transparency log gossip among regional university mail gateways"
   },
   "transparency-log-monitoring-for-council-service-domains-after-registrar-changes": {
@@ -215963,15 +215917,13 @@
    "title": "WebAssembly sandboxing for a plugin marketplace in schools"
   },
   "webauthn-attestation-checks-for-notary-document-signing-kiosks": {
-   "central_url": "https://d-fly.pages.dev/articles/webauthn-attestation-checks-for-notary-document-signing-kiosks/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-attestation-checks-for-notary-document-signing-kiosks/",
+   "checked_at": "2026-12-25T22:05:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/webauthn-attestation-checks-for-notary-document-signing-kiosks/"
-   ],
+   "errors": [],
    "fingerprint": "d4fa5388fef02bce",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "WebAuthn attestation checks for notary document signing kiosks"
   },
   "webauthn-passkeys-for-a-university-student-portal-login": {

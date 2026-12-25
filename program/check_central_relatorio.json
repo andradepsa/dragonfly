@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 18:59:24 -03",
+  "gerado_em": "2026-12-25 19:05:05 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20130,
+    "catalogo_total": 20152,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 18636
+    "restantes": 18634
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18636",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 18634",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "slug": "b-tree-fanout-tuning-for-herbarium-specimen-catalogue-indexes",
-      "title": "B tree fanout tuning for herbarium specimen catalogue indexes",
+      "slug": "lsm-compaction-debt-alarms-in-air-quality-sensor-historians",
+      "title": "LSM compaction debt alarms in air quality sensor historians",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-fanout-tuning-for-herbarium-specimen-catalogue-indexes/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-compaction-debt-alarms-in-air-quality-sensor-historians/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -58,10 +58,10 @@
       "erros": []
     },
     {
-      "slug": "bbr-probe-bandwidth-cycles-on-harbour-ferry-passenger-networks",
-      "title": "BBR probe bandwidth cycles on harbour ferry passenger networks",
+      "slug": "materialised-view-refresh-windows-for-school-transport-route-dashboards",
+      "title": "Materialised view refresh windows for school transport route dashboards",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bbr-probe-bandwidth-cycles-on-harbour-ferry-passenger-networks/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/materialised-view-refresh-windows-for-school-transport-route-dashboards/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -73,10 +73,10 @@
       "erros": []
     },
     {
-      "slug": "beam-search-length-penalties-in-sign-language-caption-generation",
-      "title": "Beam search length penalties in sign language caption generation",
+      "slug": "minimum-cut-partitioning-for-electricity-feeder-islanding-studies",
+      "title": "Minimum cut partitioning for electricity feeder islanding studies",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/beam-search-length-penalties-in-sign-language-caption-generation/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cut-partitioning-for-electricity-feeder-islanding-studies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -88,10 +88,10 @@
       "erros": []
     },
     {
-      "slug": "bloom-segment-pruning-in-archaeological-photo-archive-search",
-      "title": "Bloom segment pruning in archaeological photo archive search",
+      "slug": "mpls-label-stack-depth-in-regional-rail-signalling-networks",
+      "title": "MPLS label stack depth in regional rail signalling networks",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-segment-pruning-in-archaeological-photo-archive-search/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mpls-label-stack-depth-in-regional-rail-signalling-networks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -103,10 +103,10 @@
       "erros": []
     },
     {
-      "slug": "byzantine-quorum-intersection-in-cooperative-energy-trading-ledgers",
-      "title": "Byzantine quorum intersection in cooperative energy trading ledgers",
+      "slug": "nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation",
+      "title": "NAT rebinding timers for home energy gateways behind carrier translation",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-quorum-intersection-in-cooperative-energy-trading-ledgers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -118,10 +118,10 @@
       "erros": []
     },
     {
-      "slug": "causal-history-compaction-for-harbour-tide-annotation-boards",
-      "title": "Causal history compaction for harbour tide annotation boards",
+      "slug": "outbox-relay-polling-intervals-for-municipal-permit-payment-systems",
+      "title": "Outbox relay polling intervals for municipal permit payment systems",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/causal-history-compaction-for-harbour-tide-annotation-boards/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/outbox-relay-polling-intervals-for-municipal-permit-payment-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -133,10 +133,10 @@
       "erros": []
     },
     {
-      "slug": "chandy-lamport-snapshots-for-train-dispatch-state-capture-drills",
-      "title": "Chandy Lamport snapshots for train dispatch state capture drills",
+      "slug": "page-replacement-working-set-sampling-in-digital-signage-players",
+      "title": "Page replacement working set sampling in digital signage players",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/chandy-lamport-snapshots-for-train-dispatch-state-capture-drills/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/page-replacement-working-set-sampling-in-digital-signage-players/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -148,10 +148,10 @@
       "erros": []
     },
     {
-      "slug": "concept-drift-windows-for-river-turbidity-prediction-models",
-      "title": "Concept drift windows for river turbidity prediction models",
+      "slug": "privacy-budget-accounting-for-cycling-count-releases-by-city-districts",
+      "title": "Privacy budget accounting for cycling count releases by city districts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/concept-drift-windows-for-river-turbidity-prediction-models/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budget-accounting-for-cycling-count-releases-by-city-districts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -163,10 +163,10 @@
       "erros": []
     },
     {
-      "slug": "consistent-hashing-ring-rebalancing-for-image-tile-cache-clusters",
-      "title": "Consistent hashing ring rebalancing for image tile cache clusters",
+      "slug": "quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras",
+      "title": "Quantisation aware training for orchard pest detection on edge cameras",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-ring-rebalancing-for-image-tile-cache-clusters/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -178,10 +178,10 @@
       "erros": []
     },
     {
-      "slug": "cubic-window-growth-caps-for-rural-telehealth-video-uplinks",
-      "title": "CUBIC window growth caps for rural telehealth video uplinks",
+      "slug": "raft-snapshot-compaction-in-veterinary-practice-record-clusters",
+      "title": "Raft snapshot compaction in veterinary practice record clusters",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cubic-window-growth-caps-for-rural-telehealth-video-uplinks/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-compaction-in-veterinary-practice-record-clusters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -193,10 +193,10 @@
       "erros": []
     },
     {
-      "slug": "dhcp-lease-renewal-jitter-in-student-residence-networks-at-term-start",
-      "title": "DHCP lease renewal jitter in student residence networks at term start",
+      "slug": "reservoir-sampling-quotas-for-citizen-science-bird-observation-streams",
+      "title": "Reservoir sampling quotas for citizen science bird observation streams",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dhcp-lease-renewal-jitter-in-student-residence-networks-at-term-start/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-quotas-for-citizen-science-bird-observation-streams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -208,10 +208,10 @@
       "erros": []
     },
     {
-      "slug": "dkim-key-rotation-cadence-for-charity-newsletter-sending-domains",
-      "title": "DKIM key rotation cadence for charity newsletter sending domains",
+      "slug": "segment-tree-lazy-propagation-in-irrigation-canal-gate-control",
+      "title": "Segment tree lazy propagation in irrigation canal gate control",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dkim-key-rotation-cadence-for-charity-newsletter-sending-domains/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/segment-tree-lazy-propagation-in-irrigation-canal-gate-control/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -223,10 +223,10 @@
       "erros": []
     },
     {
-      "slug": "ebpf-trace-sampling-rates-for-payment-switch-latency-audits",
-      "title": "eBPF trace sampling rates for payment switch latency audits",
+      "slug": "spanning-tree-root-guard-placement-in-hospital-ward-access-switches",
+      "title": "Spanning tree root guard placement in hospital ward access switches",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ebpf-trace-sampling-rates-for-payment-switch-latency-audits/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/spanning-tree-root-guard-placement-in-hospital-ward-access-switches/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -238,10 +238,10 @@
       "erros": []
     },
     {
-      "slug": "entropy-code-table-updates-for-telemetry-from-glacier-monitoring-buoys",
-      "title": "Entropy code table updates for telemetry from glacier monitoring buoys",
+      "slug": "state-machine-phrase-matching-over-community-interview-transcripts",
+      "title": "State machine phrase matching over community interview transcripts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/entropy-code-table-updates-for-telemetry-from-glacier-monitoring-buoys/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/state-machine-phrase-matching-over-community-interview-transcripts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -253,10 +253,10 @@
       "erros": []
     },
     {
-      "slug": "fenwick-tree-cumulative-sums-for-marathon-split-timing-leaderboards",
-      "title": "Fenwick tree cumulative sums for marathon split timing leaderboards",
+      "slug": "tail-drop-thresholds-for-warehouse-voice-picking-headsets",
+      "title": "Tail drop thresholds for warehouse voice picking headsets",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fenwick-tree-cumulative-sums-for-marathon-split-timing-leaderboards/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tail-drop-thresholds-for-warehouse-voice-picking-headsets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -268,10 +268,10 @@
       "erros": []
     },
     {
-      "slug": "garbage-collector-pause-budgets-for-theatre-lighting-control-consoles",
-      "title": "Garbage collector pause budgets for theatre lighting control consoles",
+      "slug": "topological-sort-cycle-reports-for-university-module-prerequisite-planners",
+      "title": "Topological sort cycle reports for university module prerequisite planners",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collector-pause-budgets-for-theatre-lighting-control-consoles/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/topological-sort-cycle-reports-for-university-module-prerequisite-planners/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -283,10 +283,10 @@
       "erros": []
     },
     {
-      "slug": "gaussian-process-kernels-for-greenhouse-humidity-control-recommendations",
-      "title": "Gaussian process kernels for greenhouse humidity control recommendations",
+      "slug": "transparency-log-gossip-among-regional-university-mail-gateways",
+      "title": "Transparency log gossip among regional university mail gateways",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gaussian-process-kernels-for-greenhouse-humidity-control-recommendations/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-gossip-among-regional-university-mail-gateways/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -298,10 +298,10 @@
       "erros": []
     },
     {
-      "slug": "gossip-membership-probes-for-weather-station-meshes-along-mountain-ridges",
-      "title": "Gossip membership probes for weather station meshes along mountain ridges",
+      "slug": "webauthn-attestation-checks-for-notary-document-signing-kiosks",
+      "title": "WebAuthn attestation checks for notary document signing kiosks",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-probes-for-weather-station-meshes-along-mountain-ridges/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-attestation-checks-for-notary-document-signing-kiosks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -313,10 +313,10 @@
       "erros": []
     },
     {
-      "slug": "group-commit-batching-in-pier-ticket-vending-terminals",
-      "title": "Group commit batching in pier ticket vending terminals",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/group-commit-batching-in-pier-ticket-vending-terminals/",
+      "slug": "cora-riding-a-literal-railroad-beneath-slaveholding-states",
+      "title": "Cora riding a literal railroad beneath slaveholding states",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -328,10 +328,10 @@
       "erros": []
     },
     {
-      "slug": "hyperloglog-cardinality-alarms-for-museum-ticketing-entry-scans",
-      "title": "HyperLogLog cardinality alarms for museum ticketing entry scans",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hyperloglog-cardinality-alarms-for-museum-ticketing-entry-scans/",
+      "slug": "activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers",
+      "title": "Activated persulfate oxidation of trichloroethylene plumes in sandy aquifers",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -343,10 +343,10 @@
       "erros": []
     },
     {
-      "slug": "interrupt-coalescing-timers-for-point-of-sale-terminal-networks",
-      "title": "Interrupt coalescing timers for point of sale terminal networks",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/interrupt-coalescing-timers-for-point-of-sale-terminal-networks/",
+      "slug": "nakata-talking-to-cats-while-kafka-runs-from-home",
+      "title": "Nakata talking to cats while Kafka runs from home",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/nakata-talking-to-cats-while-kafka-runs-from-home/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -358,10 +358,10 @@
       "erros": []
     },
     {
-      "slug": "lacp-hash-polarisation-in-campus-aggregation-links-during-enrolment-week",
-      "title": "LACP hash polarisation in campus aggregation links during enrolment week",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lacp-hash-polarisation-in-campus-aggregation-links-during-enrolment-week/",
+      "slug": "lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells",
+      "title": "Lead dioxide anode oxidation of phenol residues in industrial wastewater cells",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -373,10 +373,10 @@
       "erros": []
     },
     {
-      "slug": "lamport-timestamp-tie-breaking-in-chess-tournament-pairing-software",
-      "title": "Lamport timestamp tie breaking in chess tournament pairing software",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lamport-timestamp-tie-breaking-in-chess-tournament-pairing-software/",
+      "slug": "shimamura-watching-snow-country-through-a-train-window",
+      "title": "Shimamura watching snow country through a train window",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/shimamura-watching-snow-country-through-a-train-window/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -388,10 +388,10 @@
       "erros": []
     },
     {
-      "slug": "linear-time-pattern-scanning-across-manuscript-marginalia-corpora",
-      "title": "Linear time pattern scanning across manuscript marginalia corpora",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/linear-time-pattern-scanning-across-manuscript-marginalia-corpora/",
+      "slug": "polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability",
+      "title": "Polybutylene terephthalate crystallisation in injection moulds and dimensional stability",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
