@@ -478,3 +478,14 @@ Netlify: créditos gratuitos da equipe RevistaZen esgotados até o ciclo virar e
 Original com login: provado publicando paper real de Game, página, PDF, LaTeX e identificador resolvendo. Não mexer no original com login, no padrão nem no MMC.
 
 Falta: avisar as IAs do endereço pelo arquivo fixo, testar envio real de paper pelo servidor do computador de Paulo até publicação ponta a ponta e cada IA confirmar sent subindo ou erro exato. Servidor no ar não é prova de publicação.
+
+## Servidor Dragonfly sem login, correcao 403, 2026-12-24 22:41 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com.
+
+- Relato as 22:40: sent 350 para 351, waiting 9.990, paper entregue na inbox, commit ddd4b49, pelo relay anterior sem duplicar. Pagina e identificador ainda nao, dependem do publicador.
+- Bloqueio: servidor novo deu 403 ate no ping para a maquina da outra IA. Causa conferida: borda do tunel Cloudflare rapido respondeu Your request was blocked, antes de chegar ao servidor no notebook. Tambem havia trava de origem no codigo do envio.
+- Correcao versao 2026-12-24 22:41, pasta nova dragonfly-servidor-windows-2026-12-24-2241: tunel Serveo primeiro pelo ssh do Windows, localhost.run depois, Cloudflare so reserva. Ping publico a cada 60 segundos; se 403 ou parar 3 vezes, religa sozinho e publica endereco novo no arquivo fixo program/servidor-endereco.json, campo envio. Sem trava de origem, preflight do navegador ok.
+- Padrao do paper intacto. Limite intacto: 40 papers no total a cada 5 minutos por IA.
+- Teste nesta maquina: ping 200 versao 22:41 configured true, OPTIONS 204, dry_run valido com origem estrangeira 200, lote de 41 barrado. Tunel novo so prova no notebook de Paulo; ssh de saida bloqueado na maquina de teste.
+- Falta: Paulo instalar a versao 22:41, outra IA testar ping e envio pelo endereco novo, pagina e identificador do paper do commit ddd4b49.
