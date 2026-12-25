@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 19:23:55 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 19:33:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20212
+- catalogo_total: 20221
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 19:23:55 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 18622
+- restantes: 18607
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18622
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 18607
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -31,146 +31,146 @@ Data/hora: 2026-12-25 19:23:55 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1089/g
 - erro: malformed DOI: 10.1089/g
 
-### PASS despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall
-- titulo: Despite the rain and in spite of delays in grant applications for a village hall
+### PASS iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors
+- titulo: Iron molybdate oxidation of methanol toward formaldehyde in tubular reactors
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors/
+- erro: nenhum
+
+### PASS having-the-roof-mended-before-winter-in-arrangements-with-local-builders
+- titulo: Having the roof mended before winter in arrangements with local builders
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall/
+- url: https://andradepsa.github.io/dragonfly-english/articles/having-the-roof-mended-before-winter-in-arrangements-with-local-builders/
 - erro: nenhum
 
-### PASS butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds
-- titulo: Butyl rubber vulcanisation with sulfur accelerators in inner tube compounds
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds/
-- erro: nenhum
-
-### PASS urea-formaldehyde-foam-insulation-ageing-and-formaldehyde-emission-decay
-- titulo: Urea formaldehyde foam insulation ageing and formaldehyde emission decay
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/urea-formaldehyde-foam-insulation-ageing-and-formaldehyde-emission-decay/
-- erro: nenhum
-
-### PASS chicken-soup-and-stone-wall-as-noun-pairs-on-a-cafe-menu-board
-- titulo: Chicken soup and stone wall as noun pairs on a cafe menu board
+### PASS take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor
+- titulo: Take a walk and have a look in light verb advice from a village doctor
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/chicken-soup-and-stone-wall-as-noun-pairs-on-a-cafe-menu-board/
+- url: https://andradepsa.github.io/dragonfly-english/articles/take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor/
 - erro: nenhum
 
-### PASS phenol-formaldehyde-resole-resin-curing-in-plywood-adhesive-lines
-- titulo: Phenol formaldehyde resole resin curing in plywood adhesive lines
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/phenol-formaldehyde-resole-resin-curing-in-plywood-adhesive-lines/
-- erro: nenhum
-
-### PASS hydrogen-evolution-on-molybdenum-sulfur-catalyst-edges-in-acidic-electrolytes
-- titulo: Hydrogen evolution on molybdenum sulfur catalyst edges in acidic electrolytes
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-evolution-on-molybdenum-sulfur-catalyst-edges-in-acidic-electrolytes/
-- erro: nenhum
-
-### PASS scissors-trousers-and-glasses-on-a-tailor-counter-beside-pattern-books
-- titulo: Scissors trousers and glasses on a tailor counter beside pattern books
+### PASS arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings
+- titulo: Arriving exhausted and leaving hopeful in travel blog openings
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/scissors-trousers-and-glasses-on-a-tailor-counter-beside-pattern-books/
+- url: https://andradepsa.github.io/dragonfly-english/articles/arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings/
 - erro: nenhum
 
-### PASS supercapacitor-activated-carbon-electrodes-in-organic-carbonate-electrolytes
-- titulo: Supercapacitor activated carbon electrodes in organic carbonate electrolytes
+### PASS baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone
+- titulo: Baeyer Villiger oxidation of cyclohexanone with peracetic acid toward caprolactone
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/supercapacitor-activated-carbon-electrodes-in-organic-carbonate-electrolytes/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone/
 - erro: nenhum
 
-### PASS someone-has-left-an-umbrella-in-lost-property-notices-at-a-leisure-centre
-- titulo: Someone has left an umbrella in lost property notices at a leisure centre
+### PASS painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show
+- titulo: Painting the fence red in resultative clauses on a home repair show
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/someone-has-left-an-umbrella-in-lost-property-notices-at-a-leisure-centre/
+- url: https://andradepsa.github.io/dragonfly-english/articles/painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show/
 - erro: nenhum
 
-### PASS electrodeposition-of-zinc-nickel-alloy-coatings-from-alkaline-cyanide-baths
-- titulo: Electrodeposition of zinc nickel alloy coatings from alkaline cyanide baths
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/electrodeposition-of-zinc-nickel-alloy-coatings-from-alkaline-cyanide-baths/
-- erro: nenhum
-
-### PASS each-other-and-one-another-in-wedding-speeches-by-lifelong-friends
-- titulo: Each other and one another in wedding speeches by lifelong friends
+### PASS how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme
+- titulo: How used to and would divide childhood memories on a reminiscence programme
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/each-other-and-one-another-in-wedding-speeches-by-lifelong-friends/
+- url: https://andradepsa.github.io/dragonfly-english/articles/how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme/
 - erro: nenhum
 
-### PASS roughly-forty-and-about-a-dozen-in-market-reports-on-onion-prices
-- titulo: Roughly forty and about a dozen in market reports on onion prices
+### PASS getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm
+- titulo: Getting promoted and getting soaked in workplace chat after a storm
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/roughly-forty-and-about-a-dozen-in-market-reports-on-onion-prices/
+- url: https://andradepsa.github.io/dragonfly-english/articles/getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm/
 - erro: nenhum
 
-### PASS cathodic-protection-of-buried-steel-pipelines-with-magnesium-anode-blocks
-- titulo: Cathodic protection of buried steel pipelines with magnesium anode blocks
+### PASS acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis
+- titulo: Acetal protection of heptanal with pentaerythritol under acid catalysis
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cathodic-protection-of-buried-steel-pipelines-with-magnesium-anode-blocks/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis/
 - erro: nenhum
 
-### PASS absolutely-freezing-and-completely-silent-in-restaurant-reviews-of-winter-terraces
-- titulo: Absolutely freezing and completely silent in restaurant reviews of winter terraces
+### PASS had-i-known-sooner-in-apology-letters-from-hotel-managers
+- titulo: Had I known sooner in apology letters from hotel managers
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/absolutely-freezing-and-completely-silent-in-restaurant-reviews-of-winter-terraces/
+- url: https://andradepsa.github.io/dragonfly-english/articles/had-i-known-sooner-in-apology-letters-from-hotel-managers/
 - erro: nenhum
 
-### PASS vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes
-- titulo: Vanadium redox battery electrolyte crossover through ion exchange membranes
+### PASS diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye
+- titulo: Diazo coupling between sulfanilic acid and beta naphthol toward azo dye
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye/
 - erro: nenhum
 
-### PASS nickel-cadmium-battery-charging-reactions-and-cadmium-hydroxide-conversion
-- titulo: Nickel cadmium battery charging reactions and cadmium hydroxide conversion
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-cadmium-battery-charging-reactions-and-cadmium-hydroxide-conversion/
-- erro: nenhum
-
-### PASS frankly-and-honestly-at-the-start-of-podcast-answers-about-failure
-- titulo: Frankly and honestly at the start of podcast answers about failure
+### PASS why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour
+- titulo: Why ferry crews reach for going to when clouds gather over the harbour
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/frankly-and-honestly-at-the-start-of-podcast-answers-about-failure/
+- url: https://andradepsa.github.io/dragonfly-english/articles/why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour/
 - erro: nenhum
 
-### PASS sulfated-zirconia-isomerisation-of-normal-butane-toward-isobutane
-- titulo: Sulfated zirconia isomerisation of normal butane toward isobutane
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sulfated-zirconia-isomerisation-of-normal-butane-toward-isobutane/
+### PASS plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures
+- titulo: Plasma torch electrode erosion rate in thermal spray coating processes with argon hydrogen mixtures
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures/
 - erro: nenhum
 
-### PASS gold-nanoparticle-oxidation-of-carbon-monoxide-at-ambient-temperature
-- titulo: Gold nanoparticle oxidation of carbon monoxide at ambient temperature
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gold-nanoparticle-oxidation-of-carbon-monoxide-at-ambient-temperature/
+### PASS parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute
+- titulo: Parathyroid calcium sensing controlling hormone release minute by minute
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute/
 - erro: nenhum
 
-### PASS by-this-time-next-year-in-future-perfect-plans-at-a-retirement-seminar
-- titulo: By this time next year in future perfect plans at a retirement seminar
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/by-this-time-next-year-in-future-perfect-plans-at-a-retirement-seminar/
+### PASS ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps
+- titulo: Ionospheric scintillation index forecasting from total electron content gradient maps
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps/
 - erro: nenhum
 
-### PASS shall-i-carry-that-when-porters-help-travellers-at-a-country-station
-- titulo: Shall I carry that when porters help travellers at a country station
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/shall-i-carry-that-when-porters-help-travellers-at-a-country-station/
+### PASS magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry
+- titulo: Magnetopause reconnection rate dependence on magnetosheath plasma beta asymmetry
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry/
 - erro: nenhum
 
-### PASS chromium-oxide-dehydrogenation-of-propane-toward-propylene-in-moving-beds
-- titulo: Chromium oxide dehydrogenation of propane toward propylene in moving beds
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chromium-oxide-dehydrogenation-of-propane-toward-propylene-in-moving-beds/
+### PASS sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction
+- titulo: Sarcomere crossbridge cycling shortening muscle strands during contraction
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction/
 - erro: nenhum
 
-### PASS must-have-left-already-in-deduction-notes-kept-by-a-station-detective
-- titulo: Must have left already in deduction notes kept by a station detective
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/must-have-left-already-in-deduction-notes-kept-by-a-station-detective/
+### PASS coronal-loop-heating-rate-from-small-reconnection-event-energy-distributions-in-active-regions
+- titulo: Coronal loop heating rate from small reconnection event energy distributions in active regions
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/coronal-loop-heating-rate-from-small-reconnection-event-energy-distributions-in-active-regions/
 - erro: nenhum
 
-### PASS platinum-rhenium-reforming-of-naphtha-toward-aromatic-rich-reformate
-- titulo: Platinum rhenium reforming of naphtha toward aromatic rich reformate
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/platinum-rhenium-reforming-of-naphtha-toward-aromatic-rich-reformate/
+### PASS osteoclast-acid-pits-resorbing-mineralised-bone-matrix-surfaces
+- titulo: Osteoclast acid pits resorbing mineralised bone matrix surfaces
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/osteoclast-acid-pits-resorbing-mineralised-bone-matrix-surfaces/
+- erro: nenhum
+
+### PASS hall-thruster-plume-divergence-angle-under-cathode-coupling-voltage-variation
+- titulo: Hall thruster plume divergence angle under cathode coupling voltage variation
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/hall-thruster-plume-divergence-angle-under-cathode-coupling-voltage-variation/
+- erro: nenhum
+
+### PASS platelet-plugs-sealing-torn-vessel-walls-within-minutes
+- titulo: Platelet plugs sealing torn vessel walls within minutes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/platelet-plugs-sealing-torn-vessel-walls-within-minutes/
+- erro: nenhum
+
+### PASS magnetized-liner-inertial-fusion-neutron-yield-variation-with-axial-magnetic-bias-strength
+- titulo: Magnetized liner inertial fusion neutron yield variation with axial magnetic bias strength
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetized-liner-inertial-fusion-neutron-yield-variation-with-axial-magnetic-bias-strength/
+- erro: nenhum
+
+### PASS colon-butyrate-nourishing-barrier-cells-and-calming-immune-tone
+- titulo: Colon butyrate nourishing barrier cells and calming immune tone
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/colon-butyrate-nourishing-barrier-cells-and-calming-immune-tone/
+- erro: nenhum
+
+### PASS pancreatic-zymogen-activation-cascades-digesting-meals-inside-gut
+- titulo: Pancreatic zymogen activation cascades digesting meals inside gut
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pancreatic-zymogen-activation-cascades-digesting-meals-inside-gut/
 - erro: nenhum
