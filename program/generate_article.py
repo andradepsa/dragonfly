@@ -216,7 +216,7 @@ __ABSTRACT__
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{__CODE__} (\url{https://d-fly.pages.dev/r/__CODE__})\\[3pt]
+Dragonfly code: \texttt{__CODE__} (\url{__PAPER_URL__})\\[3pt]
 \textbf{Published:} __PUBLISHED_LONG__\\[3pt]
 \textbf{How to cite:} __CITE__ \texttt{__CODE__}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -248,6 +248,7 @@ __REFERENCES__
       "__META_LINE__":(r"\vspace{3pt}{\small\color{dggray}%s\par}"%tex_esc(" · ".join(meta))) if meta else "",
       "__PUBLISHED_LONG__":tex_esc(published_long(a)),"__PUBLISHED_ISO__":published_iso(a),
       "__CODE__":display_code(ids.get("code","")),
+      "__PAPER_URL__":f"{article_base(a)}/articles/{a['slug']}/",
       "__CITE__":tex_esc(cite),"__SECTIONS__":secs,"__FLOATS__":floats,
       "__DECLARATIONS__":decl_tex,"__REFERENCES__":"\n".join(refs)}
     for k,v in repl.items(): tex=tex.replace(k,v)
@@ -442,7 +443,8 @@ def generate(a, ids, base=R):
     # central Worker page /articles/<slug>/, mounted from the JSON on
     # display; PDF/LaTeX keep their discipline URLs (preserved).
     canonical = f"https://d-fly.pages.dev/articles/{a['slug']}/"
-    pdf_url = f"{abase}/articles/{a['slug']}/article.pdf"; tex_url = f"{abase}/articles/{a['slug']}/article.tex"
+    paper_url = f"{abase}/articles/{a['slug']}/"
+    pdf_url = f"{paper_url}article.pdf"; tex_url = f"{paper_url}article.tex"
     desc = meta_description(a)
     license_url = CFG.get("license_url", "https://creativecommons.org/licenses/by/4.0/")
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
@@ -466,7 +468,7 @@ def generate(a, ids, base=R):
          "datePublished": published_iso(a), "dateModified": published_iso(a),
          "identifier": {"@type": "PropertyValue", "propertyID": "Dragonfly code",
                          "value": display_code(ids.get("code","")),
-                         "url": "https://d-fly.pages.dev/r/" + display_code(ids.get("code",""))},
+                         "url": paper_url},
          "encoding": [
              {"@type": "MediaObject", "encodingFormat": "application/pdf",
               "contentUrl": pdf_url},
@@ -480,13 +482,11 @@ def generate(a, ids, base=R):
             {"@type": "ListItem", "position": 3, "name": a["title"],
              "item": canonical}]}]},
         ensure_ascii=False,separators=(",",":")).replace("</", "<\\/")
-    stats_base = "https://d-fly.pages.dev"
-    def dl(file):
-        q = urllib.parse.urlencode({"slug": a["slug"], "discipline": a["discipline"], "file": file,
-            "to": (pdf_url if file=="pdf" else tex_url)})  # o arquivo mora na disciplina; no central esse endereco nao existe
-        return f"{stats_base}/download?{q}"
-    dl_pdf, dl_tex = dl("pdf"), dl("tex")
-    cite_text = f"{a['title']}. {journal}. Published {published_long(a)}. {display_code(ids.get('code',''))} https://d-fly.pages.dev/r/{display_code(ids.get('code',''))}"
+    # Botoes direto no arquivo da disciplina (Paulo 2026-12-25): sem passar
+    # pelo /download do endereco antigo, que baixava e caia na inicial.
+    # Relativo + download = baixa sem sair da pagina do paper.
+    dl_pdf, dl_tex = "article.pdf", "article.tex"
+    cite_text = f"{a['title']}. {journal}. Published {published_long(a)}. {display_code(ids.get('code',''))} {paper_url}"
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(a['title'])} | {esc(journal)}</title>
@@ -570,8 +570,8 @@ def generate(a, ids, base=R):
 <span>Published <time datetime="{published_iso(a)}">{published_long(a)}</time></span>
 <span>{words:,} words · about {minutes} min read</span></p>
 <div class="actions">
-<a class="btn primary" href="{dl_pdf}" aria-label="Download PDF (10 to 15 pages)"><span aria-hidden="true">⬇</span> Download PDF</a>
-<a class="btn" href="{dl_tex}" aria-label="Download LaTeX source"><span aria-hidden="true">⬇</span> LaTeX source</a>
+<a class="btn primary" href="{dl_pdf}" download aria-label="Download PDF (10 to 15 pages)"><span aria-hidden="true">⬇</span> Download PDF</a>
+<a class="btn" href="{dl_tex}" download aria-label="Download LaTeX source"><span aria-hidden="true">⬇</span> LaTeX source</a>
 <button class="btn" type="button" onclick="dgCopyCitation({js(a['slug'])},{js(a['discipline'])},{js(cite_text)})">Copy citation</button>
 <button class="btn" type="button" onclick="dgShare({js(a['slug'])},{js(a['discipline'])},{js(a['title'])})">Share</button>
 </div>
@@ -595,7 +595,7 @@ def generate(a, ids, base=R):
 <nav class="panel" aria-label="Contents"><h2>Contents</h2><ol>{''.join(toc_items)}</ol></nav>
 <section class="panel" aria-label="Article information"><h2>Article information</h2><dl>
 <div><dt>Journal</dt><dd>{esc(journal)}</dd></div>
-<div><dt>Identifier</dt><dd class="mono"><a href="https://d-fly.pages.dev/r/{esc(display_code(ids.get('code','')))}">{esc(display_code(ids.get('code','')))}</a></dd></div>
+<div><dt>Identifier</dt><dd class="mono"><a href="{paper_url}">{esc(display_code(ids.get('code','')))}</a></dd></div>
 <div><dt>Published</dt><dd><time datetime="{published_iso(a)}">{published_long(a)}</time></dd></div>
 <div><dt>Author ORCID</dt><dd><a href="{CFG['author_orcid_url']}">{CFG['author_orcid_url']}</a></dd></div>
 <div><dt>License</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — open access</dd></div>
