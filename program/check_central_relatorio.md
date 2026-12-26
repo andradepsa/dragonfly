@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:25:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:31:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20394
+- catalogo_total: 22541
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:25:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 16933
+- restantes: 18999
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 16933
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18999
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:25:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS trapped-ion-motional-heating-rates-in-cryogenic-surface-electrode-traps
-- titulo: Trapped ion motional heating rates in cryogenic surface electrode traps
+### PASS seo-analysts-matching-search-intent-english-headings-snippets-query-language
+- titulo: SEO Analysts Matching Search Intent: English Headings, Snippets and Query Language
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/seo-analysts-matching-search-intent-english-headings-snippets-query-language/
+- erro: nenhum
+
+### PASS short-video-producers-replying-camera-english-comment-threads-serial-storytelling
+- titulo: Short Video Producers Replying on Camera: English Comment Threads and Serial Storytelling
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/short-video-producers-replying-camera-english-comment-threads-serial-storytelling/
+- erro: nenhum
+
+### PASS relative-clause-stacking-in-land-registry-descriptions-of-boundary-hedges
+- titulo: Relative clause stacking in land registry descriptions of boundary hedges
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/relative-clause-stacking-in-land-registry-descriptions-of-boundary-hedges/
+- erro: nenhum
+
+### PASS bosonic-cat-qubit-stabilization-in-a-superconducting-resonator-with-two-photon-drive
+- titulo: Bosonic cat qubit stabilization in a superconducting resonator with two photon drive
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/trapped-ion-motional-heating-rates-in-cryogenic-surface-electrode-traps/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/bosonic-cat-qubit-stabilization-in-a-superconducting-resonator-with-two-photon-drive/
 - erro: nenhum
 
-### PASS shinano-headmen-ledgers-and-domain-rice-levies
-- titulo: Shinano headmen ledgers and domain rice levies
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/shinano-headmen-ledgers-and-domain-rice-levies/
-- erro: nenhum
-
-### PASS feeding-garden-birds-fat-balls-during-a-hard-cold-snap
-- titulo: Feeding garden birds fat balls during a hard cold snap
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/feeding-garden-birds-fat-balls-during-a-hard-cold-snap/
-- erro: nenhum
-
-### PASS channel-analysts-interpreting-retention-graphs-english-metrics-programming-choices
-- titulo: Channel Analysts Interpreting Retention Graphs: English Metrics Talk and Programming Choices
+### PASS community-managers-welcoming-newcomers-english-onboarding-rituals-belonging
+- titulo: Community Managers Welcoming Newcomers: English Onboarding Rituals and Belonging Cues
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/channel-analysts-interpreting-retention-graphs-english-metrics-programming-choices/
+- url: https://andradepsa.github.io/dragonfly-english/articles/community-managers-welcoming-newcomers-english-onboarding-rituals-belonging/
 - erro: nenhum
 
-### PASS rydberg-atom-array-entanglement-generation-with-transversal-gate-sequences
-- titulo: Rydberg atom array entanglement generation with transversal gate sequences
+### PASS em-particular-and-the-spotlight-on-one-case-among-many
+- titulo: Em particular and the spotlight on one case among many
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-particular-and-the-spotlight-on-one-case-among-many/
+- erro: nenhum
+
+### PASS heavy-parity-protected-qubit-coherence-in-granular-aluminium-superinductor-loops
+- titulo: Heavy parity protected qubit coherence in granular aluminium superinductor loops
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-entanglement-generation-with-transversal-gate-sequences/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-parity-protected-qubit-coherence-in-granular-aluminium-superinductor-loops/
 - erro: nenhum
 
-### PASS fact-checkers-rating-viral-claims-english-verdict-labels-evidence-corrections
-- titulo: Fact Checkers Rating Viral Claims: English Verdict Labels, Evidence Trails and Corrections
+### PASS modal-perfect-regret-in-letters-home-from-merchant-navy-cooks
+- titulo: Modal perfect regret in letters home from merchant navy cooks
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fact-checkers-rating-viral-claims-english-verdict-labels-evidence-corrections/
-- erro: nenhum
-
-### PASS digital-accessibility-specialists-alt-text-english-image-description-screen-readers
-- titulo: Digital Accessibility Specialists Writing Alt Text: English Image Description and Screen Readers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/digital-accessibility-specialists-alt-text-english-image-description-screen-readers/
-- erro: nenhum
-
-### PASS ux-writing-designers-naming-interface-actions-english-verbs-labels-completion
-- titulo: UX Writing Designers Naming Interface Actions: English Verbs, Labels and Task Completion
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ux-writing-designers-naming-interface-actions-english-verbs-labels-completion/
+- url: https://andradepsa.github.io/dragonfly-english/articles/modal-perfect-regret-in-letters-home-from-merchant-navy-cooks/
 - erro: nenhum
