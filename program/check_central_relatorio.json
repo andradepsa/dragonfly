@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:52:14 -03",
+  "gerado_em": "2026-12-26 07:58:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21728,
+    "catalogo_total": 21758,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18626
+    "restantes": 18648
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18626",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18648",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -311,36 +311,6 @@
       ]
     },
     {
-      "slug": "subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights",
-      "title": "Subject auxiliary inversion in quiz show questions posed under studio lights",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pampas-gaucho-estancia-cattle-borderlands-1777-1889",
-      "title": "Gauchos, Estancias and Cattle Borderlands in the Pampas of Brazil, Uruguay and Argentina, 1777-1889",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pampas-gaucho-estancia-cattle-borderlands-1777-1889/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "sertao-drought-migration-retirantes-roads-1877-1932",
       "title": "Drought Migration and Retirantes on the Roads of the Brazilian Sertao, 1877-1932",
       "discipline": "Dragonfly History",
@@ -359,40 +329,10 @@
       ]
     },
     {
-      "slug": "legal-amazon-boundary-state-planning-frontier-1953-1988",
-      "title": "The Legal Amazon Boundary and State Planning as a Frontier Licence in Brazil, 1953-1988",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/legal-amazon-boundary-state-planning-frontier-1953-1988/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations",
-      "title": "Duhamel integral formulas and source term superposition for parabolic equations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough",
-      "title": "Obligatory control verbs in recipe steps telling cooks to rest dough",
+      "slug": "counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews",
+      "title": "Counterfactual wishes in reunion speeches by retired trawler crews",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "magdeburg-law-town-charters-eastern-europe-1188-1400",
-      "title": "Charters that Travelled: Magdeburg Law, Town Foundations and Urban Autonomy in Eastern Europe",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/magdeburg-law-town-charters-eastern-europe-1188-1400/",
+      "slug": "manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells",
+      "title": "Manganese dissolution from spinel cathodes during warm storage in carbonate electrolyte cells",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "novgorod-birch-bark-letters-veche-fur-trade",
-      "title": "Writing on Birch Bark: Novgorod, the Veche and Fur Trade in Medieval Rus",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/novgorod-birch-bark-letters-veche-fur-trade/",
+      "slug": "servicing-a-petrol-mower-blade-and-air-filter-in-spring",
+      "title": "Servicing a petrol mower blade and air sieve in spring",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-petrol-mower-blade-and-air-filter-in-spring/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +374,70 @@
       "erros": []
     },
     {
-      "slug": "sasanian-fire-temples-zoroastrian-priests-land",
-      "title": "Keeping the Fire: Sasanian Fire Temples, Zoroastrian Priests and Landed Endowment in Iran",
+      "slug": "japanese-shoen-estates-tax-exemption-medieval-land",
+      "title": "Estates beyond the Tax Register: Shoen, Tax Exemption and Layered Land Rights in Medieval Japan",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sasanian-fire-temples-zoroastrian-priests-land/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones",
+      "title": "KAM torus persistence under small Hamiltonian perturbations and resonance zones",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal",
+      "title": "Nem um nem outro and the two doors closed in a single refusal",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary",
+      "title": "Hypothetical conditionals in insurance adverts promising cover after burglary",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis",
+      "title": "Oxygen evolution on nickel iron oxyhydroxide anodes in alkaline water electrolysis",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

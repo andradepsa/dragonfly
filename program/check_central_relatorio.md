@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:52:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:58:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21728
+- catalogo_total: 21758
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 07:52:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18626
+- restantes: 18648
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18626
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18648
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -134,18 +134,6 @@ Data/hora: 2026-12-26 07:52:14 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights
-- titulo: Subject auxiliary inversion in quiz show questions posed under studio lights
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights/
-- erro: nenhum
-
-### PASS pampas-gaucho-estancia-cattle-borderlands-1777-1889
-- titulo: Gauchos, Estancias and Cattle Borderlands in the Pampas of Brazil, Uruguay and Argentina, 1777-1889
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pampas-gaucho-estancia-cattle-borderlands-1777-1889/
-- erro: nenhum
-
 ### FAIL sertao-drought-migration-retirantes-roads-1877-1932
 - titulo: Drought Migration and Retirantes on the Roads of the Brazilian Sertao, 1877-1932
 - disciplina: Dragonfly History
@@ -153,38 +141,50 @@ Data/hora: 2026-12-26 07:52:14 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS legal-amazon-boundary-state-planning-frontier-1953-1988
-- titulo: The Legal Amazon Boundary and State Planning as a Frontier Licence in Brazil, 1953-1988
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/legal-amazon-boundary-state-planning-frontier-1953-1988/
-- erro: nenhum
-
-### PASS duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations
-- titulo: Duhamel integral formulas and source term superposition for parabolic equations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations/
-- erro: nenhum
-
-### PASS obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough
-- titulo: Obligatory control verbs in recipe steps telling cooks to rest dough
+### PASS counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews
+- titulo: Counterfactual wishes in reunion speeches by retired trawler crews
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough/
+- url: https://andradepsa.github.io/dragonfly-english/articles/counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews/
 - erro: nenhum
 
-### PASS magdeburg-law-town-charters-eastern-europe-1188-1400
-- titulo: Charters that Travelled: Magdeburg Law, Town Foundations and Urban Autonomy in Eastern Europe
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/magdeburg-law-town-charters-eastern-europe-1188-1400/
+### PASS manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells
+- titulo: Manganese dissolution from spinel cathodes during warm storage in carbonate electrolyte cells
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells/
 - erro: nenhum
 
-### PASS novgorod-birch-bark-letters-veche-fur-trade
-- titulo: Writing on Birch Bark: Novgorod, the Veche and Fur Trade in Medieval Rus
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/novgorod-birch-bark-letters-veche-fur-trade/
+### PASS servicing-a-petrol-mower-blade-and-air-filter-in-spring
+- titulo: Servicing a petrol mower blade and air sieve in spring
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-petrol-mower-blade-and-air-filter-in-spring/
 - erro: nenhum
 
-### PASS sasanian-fire-temples-zoroastrian-priests-land
-- titulo: Keeping the Fire: Sasanian Fire Temples, Zoroastrian Priests and Landed Endowment in Iran
+### PASS japanese-shoen-estates-tax-exemption-medieval-land
+- titulo: Estates beyond the Tax Register: Shoen, Tax Exemption and Layered Land Rights in Medieval Japan
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sasanian-fire-temples-zoroastrian-priests-land/
+- url: https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/
+- erro: nenhum
+
+### PASS kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones
+- titulo: KAM torus persistence under small Hamiltonian perturbations and resonance zones
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/
+- erro: nenhum
+
+### PASS nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal
+- titulo: Nem um nem outro and the two doors closed in a single refusal
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/
+- erro: nenhum
+
+### PASS hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary
+- titulo: Hypothetical conditionals in insurance adverts promising cover after burglary
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/
+- erro: nenhum
+
+### PASS oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis
+- titulo: Oxygen evolution on nickel iron oxyhydroxide anodes in alkaline water electrolysis
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/
 - erro: nenhum
