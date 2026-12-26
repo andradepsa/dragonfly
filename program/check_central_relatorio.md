@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:40:49 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:46:16 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22415
+- catalogo_total: 22425
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:40:49 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18945
+- restantes: 18947
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18945
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18947
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:40:49 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS generic-you-in-advice-columns-answering-anxious-new-parents
-- titulo: Generic you in advice columns answering anxious new parents
+### PASS personal-tax-returns-english-allowances-deductions-penalties
+- titulo: Personal Tax Returns in English: Allowances, Deductions and Penalties
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/generic-you-in-advice-columns-answering-anxious-new-parents/
+- url: https://andradepsa.github.io/dragonfly-english/articles/personal-tax-returns-english-allowances-deductions-penalties/
 - erro: nenhum
 
-### PASS primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches
-- titulo: Primordial black hole evaporation gamma ray bursts in nearby galactic halo searches
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches/
+### PASS active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys
+- titulo: Active contour segmentation for lichen growth photographs on gravestone surveys
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys/
 - erro: nenhum
 
-### PASS axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths
-- titulo: Axion like particle conversion in neutron star magnetospheres at radio wavelengths
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths/
-- erro: nenhum
-
-### PASS adult-vaccination-clinics-english-eligibility-consent-side-effects
-- titulo: English for Adult Vaccination Clinics: Eligibility, Consent and Side Effects
+### PASS preposition-stranding-in-songs-about-leaving-home-towns-behind
+- titulo: Preposition stranding in songs about leaving home towns behind
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/adult-vaccination-clinics-english-eligibility-consent-side-effects/
+- url: https://andradepsa.github.io/dragonfly-english/articles/preposition-stranding-in-songs-about-leaving-home-towns-behind/
 - erro: nenhum
 
-### PASS diante-de-and-composure-before-a-watching-audience
-- titulo: Diante de and composure before a watching audience
+### PASS harbour-pilots-boarding-tankers-in-rough-seas
+- titulo: Harbour pilots boarding tankers in rough seas
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/harbour-pilots-boarding-tankers-in-rough-seas/
+- erro: nenhum
+
+### PASS crossing-a-busy-road-with-a-child-at-a-zebra-crossing
+- titulo: Crossing a busy road with a child at a zebra crossing
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/crossing-a-busy-road-with-a-child-at-a-zebra-crossing/
+- erro: nenhum
+
+### PASS longe-de-and-distance-measured-in-more-than-kilometres
+- titulo: Longe de and distance measured in more than kilometres
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/diante-de-and-composure-before-a-watching-audience/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/longe-de-and-distance-measured-in-more-than-kilometres/
 - erro: nenhum
 
-### PASS de-fato-and-the-fact-confirmed-after-the-rumour-spread
-- titulo: De fato and the fact confirmed after the rumour spread
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-fato-and-the-fact-confirmed-after-the-rumour-spread/
+### PASS chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization
+- titulo: Chiral plasmon resonance in twisted gold nanorod dimers under circular polarization
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization/
 - erro: nenhum
 
-### PASS degree-words-grading-storm-warnings-in-coastal-weather-bulletins
-- titulo: Degree words grading storm warnings in coastal weather bulletins
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/degree-words-grading-storm-warnings-in-coastal-weather-bulletins/
-- erro: nenhum
-
-### PASS polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw
-- titulo: Polish Lithuanian sejm deputies and liberum veto debates in Warsaw
+### PASS manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990
+- titulo: Manaus Free Trade Zone: Industry, Migration and Amazonian Development, 1967-1990
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw/
+- url: https://andradepsa.github.io/dragonfly-history/articles/manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990/
 - erro: nenhum

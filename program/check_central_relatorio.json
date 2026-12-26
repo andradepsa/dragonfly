@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:40:49 -03",
+  "gerado_em": "2026-12-26 12:46:16 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22415,
+    "catalogo_total": 22425,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18945
+    "restantes": 18947
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18945",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18947",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "generic-you-in-advice-columns-answering-anxious-new-parents",
-      "title": "Generic you in advice columns answering anxious new parents",
+      "slug": "personal-tax-returns-english-allowances-deductions-penalties",
+      "title": "Personal Tax Returns in English: Allowances, Deductions and Penalties",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/generic-you-in-advice-columns-answering-anxious-new-parents/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/personal-tax-returns-english-allowances-deductions-penalties/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches",
-      "title": "Primordial black hole evaporation gamma ray bursts in nearby galactic halo searches",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches/",
+      "slug": "active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys",
+      "title": "Active contour segmentation for lichen growth photographs on gravestone surveys",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,25 +359,10 @@
       "erros": []
     },
     {
-      "slug": "axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths",
-      "title": "Axion like particle conversion in neutron star magnetospheres at radio wavelengths",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adult-vaccination-clinics-english-eligibility-consent-side-effects",
-      "title": "English for Adult Vaccination Clinics: Eligibility, Consent and Side Effects",
+      "slug": "preposition-stranding-in-songs-about-leaving-home-towns-behind",
+      "title": "Preposition stranding in songs about leaving home towns behind",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/adult-vaccination-clinics-english-eligibility-consent-side-effects/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/preposition-stranding-in-songs-about-leaving-home-towns-behind/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +374,40 @@
       "erros": []
     },
     {
-      "slug": "diante-de-and-composure-before-a-watching-audience",
-      "title": "Diante de and composure before a watching audience",
+      "slug": "harbour-pilots-boarding-tankers-in-rough-seas",
+      "title": "Harbour pilots boarding tankers in rough seas",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/harbour-pilots-boarding-tankers-in-rough-seas/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "crossing-a-busy-road-with-a-child-at-a-zebra-crossing",
+      "title": "Crossing a busy road with a child at a zebra crossing",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/crossing-a-busy-road-with-a-child-at-a-zebra-crossing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "longe-de-and-distance-measured-in-more-than-kilometres",
+      "title": "Longe de and distance measured in more than kilometres",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/diante-de-and-composure-before-a-watching-audience/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/longe-de-and-distance-measured-in-more-than-kilometres/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "de-fato-and-the-fact-confirmed-after-the-rumour-spread",
-      "title": "De fato and the fact confirmed after the rumour spread",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-fato-and-the-fact-confirmed-after-the-rumour-spread/",
+      "slug": "chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization",
+      "title": "Chiral plasmon resonance in twisted gold nanorod dimers under circular polarization",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "degree-words-grading-storm-warnings-in-coastal-weather-bulletins",
-      "title": "Degree words grading storm warnings in coastal weather bulletins",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/degree-words-grading-storm-warnings-in-coastal-weather-bulletins/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw",
-      "title": "Polish Lithuanian sejm deputies and liberum veto debates in Warsaw",
+      "slug": "manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990",
+      "title": "Manaus Free Trade Zone: Industry, Migration and Amazonian Development, 1967-1990",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
