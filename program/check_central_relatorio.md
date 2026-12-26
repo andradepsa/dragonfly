@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:59:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:01:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21988
+- catalogo_total: 22001
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:59:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18798
+- restantes: 18803
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18798
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18803
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:59:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879
-- titulo: Macadam, Tolls and Stagecoaches: The Uniao e Industria Road between Petropolis and Juiz de Fora, 1856-1879
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879/
+### PASS grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions
+- titulo: Grignard addition of phenylmagnesium bromide to benzaldehyde under dry ether conditions
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions/
 - erro: nenhum
 
-### PASS wunderlich-clinical-thermometry-fever-charts-1868
-- titulo: Wunderlich, Clinical Thermometry and Fever Charts, 1868
+### PASS ether-anaesthesia-morton-boston-surgery-1846
+- titulo: Ether Anaesthesia and the Transformation of Surgery, Boston 1846
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/wunderlich-clinical-thermometry-fever-charts-1868/
+- url: https://andradepsa.github.io/dragonfly-history/articles/ether-anaesthesia-morton-boston-surgery-1846/
 - erro: nenhum
 
-### PASS einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924
-- titulo: Einthoven and the Electrocardiograph in Leiden, 1903-1924
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924/
-- erro: nenhum
-
-### PASS laennec-stethoscope-auscultation-paris-1816-1819
-- titulo: Laennec, the Stethoscope and Auscultation in Paris, 1816-1819
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/laennec-stethoscope-auscultation-paris-1816-1819/
-- erro: nenhum
-
-### PASS snow-cover-insulation-subnivean-ecology-winter
-- titulo: Snowpack Insulates Subnivean Spaces Sheltering Small Mammals Through Winter
+### PASS snake-skull-kinesis-large-prey-swallowing
+- titulo: Kinetic Skulls Let Snakes Swallow Prey Wider Than Their Heads
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/snow-cover-insulation-subnivean-ecology-winter/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/snake-skull-kinesis-large-prey-swallowing/
 - erro: nenhum
 
-### PASS lister-antiseptic-surgery-carbolic-glasgow-1867
-- titulo: Lister and Antiseptic Surgery with Carbolic Acid, Glasgow 1867
+### PASS landsteiner-blood-groups-transfusion-safety-1900-1914
+- titulo: Landsteiner, Blood Groups and Transfusion Safety, 1900-1914
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lister-antiseptic-surgery-carbolic-glasgow-1867/
+- url: https://andradepsa.github.io/dragonfly-history/articles/landsteiner-blood-groups-transfusion-safety-1900-1914/
 - erro: nenhum
 
-### PASS fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals
-- titulo: Fourier series Gibbs overshoot near jump discontinuities on periodic intervals
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals/
+### PASS fleming-penicillin-laboratory-observation-1928-1945
+- titulo: Fleming, Penicillin and Laboratory Observation, 1928-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/fleming-penicillin-laboratory-observation-1928-1945/
 - erro: nenhum
 
-### PASS weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise
-- titulo: Weak forms of auxiliaries in cockpit checklists read over engine noise
+### PASS curie-radium-radioactivity-paris-laboratory-1898-1906
+- titulo: Marie Curie, Radium and Radioactivity in Paris, 1898-1906
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/curie-radium-radioactivity-paris-laboratory-1898-1906/
+- erro: nenhum
+
+### PASS demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces
+- titulo: Demonstrative pronouns in estate agent tours around damp Victorian terraces
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise/
+- url: https://andradepsa.github.io/dragonfly-english/articles/demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces/
+- erro: nenhum
+
+### PASS copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature
+- titulo: Copper catalysed azide alkyne cycloaddition in aqueous ethanol at ambient temperature
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature/
 - erro: nenhum

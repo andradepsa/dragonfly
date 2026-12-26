@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 08:59:20 -03",
+  "gerado_em": "2026-12-26 09:01:26 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21988,
+    "catalogo_total": 22001,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18798
+    "restantes": 18803
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18798",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18803",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879",
-      "title": "Macadam, Tolls and Stagecoaches: The Uniao e Industria Road between Petropolis and Juiz de Fora, 1856-1879",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879/",
+      "slug": "grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions",
+      "title": "Grignard addition of phenylmagnesium bromide to benzaldehyde under dry ether conditions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "wunderlich-clinical-thermometry-fever-charts-1868",
-      "title": "Wunderlich, Clinical Thermometry and Fever Charts, 1868",
+      "slug": "ether-anaesthesia-morton-boston-surgery-1846",
+      "title": "Ether Anaesthesia and the Transformation of Surgery, Boston 1846",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/wunderlich-clinical-thermometry-fever-charts-1868/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ether-anaesthesia-morton-boston-surgery-1846/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,40 +359,10 @@
       "erros": []
     },
     {
-      "slug": "einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924",
-      "title": "Einthoven and the Electrocardiograph in Leiden, 1903-1924",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "laennec-stethoscope-auscultation-paris-1816-1819",
-      "title": "Laennec, the Stethoscope and Auscultation in Paris, 1816-1819",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/laennec-stethoscope-auscultation-paris-1816-1819/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "snow-cover-insulation-subnivean-ecology-winter",
-      "title": "Snowpack Insulates Subnivean Spaces Sheltering Small Mammals Through Winter",
+      "slug": "snake-skull-kinesis-large-prey-swallowing",
+      "title": "Kinetic Skulls Let Snakes Swallow Prey Wider Than Their Heads",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snow-cover-insulation-subnivean-ecology-winter/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snake-skull-kinesis-large-prey-swallowing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "lister-antiseptic-surgery-carbolic-glasgow-1867",
-      "title": "Lister and Antiseptic Surgery with Carbolic Acid, Glasgow 1867",
+      "slug": "landsteiner-blood-groups-transfusion-safety-1900-1914",
+      "title": "Landsteiner, Blood Groups and Transfusion Safety, 1900-1914",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lister-antiseptic-surgery-carbolic-glasgow-1867/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/landsteiner-blood-groups-transfusion-safety-1900-1914/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals",
-      "title": "Fourier series Gibbs overshoot near jump discontinuities on periodic intervals",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals/",
+      "slug": "fleming-penicillin-laboratory-observation-1928-1945",
+      "title": "Fleming, Penicillin and Laboratory Observation, 1928-1945",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fleming-penicillin-laboratory-observation-1928-1945/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +404,40 @@
       "erros": []
     },
     {
-      "slug": "weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise",
-      "title": "Weak forms of auxiliaries in cockpit checklists read over engine noise",
+      "slug": "curie-radium-radioactivity-paris-laboratory-1898-1906",
+      "title": "Marie Curie, Radium and Radioactivity in Paris, 1898-1906",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/curie-radium-radioactivity-paris-laboratory-1898-1906/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces",
+      "title": "Demonstrative pronouns in estate agent tours around damp Victorian terraces",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature",
+      "title": "Copper catalysed azide alkyne cycloaddition in aqueous ethanol at ambient temperature",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
