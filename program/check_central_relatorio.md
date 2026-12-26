@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:53:41 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:58:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22139
+- catalogo_total: 22144
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:53:41 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18877
+- restantes: 18874
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18877
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18874
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:53:41 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS tuning-a-guitar-by-fifth-fret-harmonics-and-listening-beats
-- titulo: Tuning a guitar by upper fret harmonics and listening beats
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tuning-a-guitar-by-fifth-fret-harmonics-and-listening-beats/
+### PASS property-based-testing-for-payment-rounding-in-a-billing-engine
+- titulo: Property based testing for payment rounding in a billing engine
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-for-payment-rounding-in-a-billing-engine/
 - erro: nenhum
 
-### PASS rowing-clubs-regattas-rio-sporting-leisure-1890-1920
-- titulo: Rowing Clubs and Regattas: Sporting Leisure in Rio, 1890-1920
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rowing-clubs-regattas-rio-sporting-leisure-1890-1920/
+### PASS retransmission-timers-for-lorry-telematics-crossing-rural-not-spots-on-delivery-rounds
+- titulo: Retransmission timers for lorry telematics crossing rural not spots on delivery rounds
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/retransmission-timers-for-lorry-telematics-crossing-rural-not-spots-on-delivery-rounds/
 - erro: nenhum
 
-### PASS dracula-and-train-timetables-racing-against-sunset-in-stoker
-- titulo: Dracula and train timetables racing against sunset in Stoker
+### PASS lifeguards-scanning-lanes-at-a-crowded-municipal-pool
+- titulo: Lifeguards scanning lanes at a crowded municipal pool
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lifeguards-scanning-lanes-at-a-crowded-municipal-pool/
+- erro: nenhum
+
+### PASS incremental-compilation-caching-for-a-monorepo-of-teaching-tools
+- titulo: Incremental compilation caching for a monorepo of teaching tools
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-compilation-caching-for-a-monorepo-of-teaching-tools/
+- erro: nenhum
+
+### PASS de-proposito-and-the-foul-that-everyone-saw-was-intended
+- titulo: De proposito and the foul that everyone saw was intended
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-proposito-and-the-foul-that-everyone-saw-was-intended/
+- erro: nenhum
+
+### PASS don-quixote-and-inn-yards-mistaken-for-castles-in-cervantes
+- titulo: Don Quixote and inn yards mistaken for castles in Cervantes
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/dracula-and-train-timetables-racing-against-sunset-in-stoker/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/don-quixote-and-inn-yards-mistaken-for-castles-in-cervantes/
 - erro: nenhum
 
-### PASS ebpf-observability-probes-for-container-latency-diagnosis
-- titulo: eBPF observability probes for container latency diagnosis
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ebpf-observability-probes-for-container-latency-diagnosis/
+### PASS theatre-audio-description-english-blind-audiences-live-performance
+- titulo: Theatre Audio Description in English: Blind Audiences, Live Timing and Verbal Scenography
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/theatre-audio-description-english-blind-audiences-live-performance/
 - erro: nenhum
 
-### PASS sem-querer-and-the-apology-that-arrives-before-the-accusation
-- titulo: Sem querer and the apology that arrives before the accusation
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-querer-and-the-apology-that-arrives-before-the-accusation/
-- erro: nenhum
-
-### PASS que-pena-and-the-sympathy-offered-when-the-trip-was-cancelled
-- titulo: Que pena and the sympathy offered when the trip was cancelled
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/que-pena-and-the-sympathy-offered-when-the-trip-was-cancelled/
-- erro: nenhum
-
-### PASS organising-receipts-in-a-folder-for-a-tax-return
-- titulo: Organising receipts in a folder for a tax return
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/organising-receipts-in-a-folder-for-a-tax-return/
-- erro: nenhum
-
-### PASS taint-tracking-static-analysis-for-public-sector-web-forms
-- titulo: Taint tracking static analysis for public sector web forms
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/taint-tracking-static-analysis-for-public-sector-web-forms/
+### PASS film-colour-grading-notes-english-directors-cinematographers-dailies
+- titulo: Film Colour Grading Notes in English: Directors, Cinematographers and the Evidence of Dailies
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/film-colour-grading-notes-english-directors-cinematographers-dailies/
 - erro: nenhum
