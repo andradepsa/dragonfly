@@ -1,6 +1,6 @@
 name: Refunil TOP17 Literature
 # Caller fino: a logica vive so no repo central
-# (program/refunil_publicados.py). Ritmo MMC: lote 10 por hora,
+# (program/refunil_publicados.py). Ritmo MMC: lote 1000 por rodada,
 # anti-loop em refunil-estado.json. Nao desligar nem apagar.
 on:
   schedule:
@@ -18,7 +18,7 @@ jobs:
   refunil:
     uses: andradepsa/dragonfly/.github/workflows/refunil-publicados.yml@main
     with:
-      lote: '10'
+      lote: '1000'
     permissions:
       contents: write
     secrets: inherit
