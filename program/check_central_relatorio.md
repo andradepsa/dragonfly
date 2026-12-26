@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 10:27:09 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 10:31:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22225
+- catalogo_total: 22243
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 10:27:09 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18923
+- restantes: 18933
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18923
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18933
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 10:27:09 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS king-lear-and-heath-storms-stripping-borrowed-authority-in-shakespeare
-- titulo: King Lear and heath storms stripping borrowed authority in Shakespeare
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/king-lear-and-heath-storms-stripping-borrowed-authority-in-shakespeare/
-- erro: nenhum
-
-### PASS zero-trust-microsegmentation-for-a-water-utility-control-network
-- titulo: Zero trust microsegmentation for a water utility control network
+### PASS software-bill-of-materials-triage-for-hospital-application-estates
+- titulo: Software bill of materials triage for hospital application estates
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/zero-trust-microsegmentation-for-a-water-utility-control-network/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/software-bill-of-materials-triage-for-hospital-application-estates/
 - erro: nenhum
 
-### PASS por-volta-de-and-the-hour-that-refuses-to-be-exact
-- titulo: Por volta de and the hour that refuses to be exact
+### PASS bus-drivers-urban-routes-passengers-brazil-1920-1970
+- titulo: Drivers of City Buses, Daily Routes and Working Passengers, Brazil 1920-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bus-drivers-urban-routes-passengers-brazil-1920-1970/
+- erro: nenhum
+
+### PASS trata-se-de-and-the-notice-that-names-what-the-meeting-is-about
+- titulo: Trata se de and the notice that names what the meeting is about
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-volta-de-and-the-hour-that-refuses-to-be-exact/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/trata-se-de-and-the-notice-that-names-what-the-meeting-is-about/
 - erro: nenhum
 
-### PASS vale-a-pena-and-the-hill-climbed-for-the-view-over-the-bay
-- titulo: Vale a pena and the hill climbed for the view over the bay
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vale-a-pena-and-the-hill-climbed-for-the-view-over-the-bay/
-- erro: nenhum
-
-### PASS shaving-with-a-safety-razor-after-mapping-beard-grain
-- titulo: Shaving with a safety razor after mapping beard grain
+### PASS tying-a-blood-knot-in-monofilament-fishing-line
+- titulo: Tying a blood knot in single strand angling line
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/shaving-with-a-safety-razor-after-mapping-beard-grain/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-blood-knot-in-monofilament-fishing-line/
 - erro: nenhum
 
-### PASS credential-guessing-rate-limits-for-public-library-accounts
-- titulo: Credential guessing rate limits for public library accounts
+### PASS privacy-budgets-with-noise-accounting-for-city-mobility-dashboards
+- titulo: Privacy budgets with noise accounting for city mobility dashboards
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/credential-guessing-rate-limits-for-public-library-accounts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budgets-with-noise-accounting-for-city-mobility-dashboards/
 - erro: nenhum
 
-### PASS federated-averaging-stragglers-in-keyboard-prediction-models-trained-on-school-tablets
-- titulo: Federated averaging stragglers in keyboard prediction models trained on school tablets
+### PASS the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka
+- titulo: The Trial and court corridors that swallow an accused clerk in Kafka
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka/
+- erro: nenhum
+
+### PASS quilting-patchwork-squares-with-a-walking-foot-attachment
+- titulo: Quilting patchwork squares with a walking foot attachment
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilting-patchwork-squares-with-a-walking-foot-attachment/
+- erro: nenhum
+
+### PASS webauthn-passkeys-for-a-university-student-portal-login
+- titulo: WebAuthn passkeys for a university student portal login
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/federated-averaging-stragglers-in-keyboard-prediction-models-trained-on-school-tablets/
-- erro: nenhum
-
-### PASS school-caretakers-unlocking-classrooms-before-teachers-arrive
-- titulo: School caretakers unlocking classrooms before teachers arrive
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/school-caretakers-unlocking-classrooms-before-teachers-arrive/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-passkeys-for-a-university-student-portal-login/
 - erro: nenhum

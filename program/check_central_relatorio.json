@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 10:27:09 -03",
+  "gerado_em": "2026-12-26 10:31:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22225,
+    "catalogo_total": 22243,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18923
+    "restantes": 18933
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18923",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18933",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "king-lear-and-heath-storms-stripping-borrowed-authority-in-shakespeare",
-      "title": "King Lear and heath storms stripping borrowed authority in Shakespeare",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/king-lear-and-heath-storms-stripping-borrowed-authority-in-shakespeare/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zero-trust-microsegmentation-for-a-water-utility-control-network",
-      "title": "Zero trust microsegmentation for a water utility control network",
+      "slug": "software-bill-of-materials-triage-for-hospital-application-estates",
+      "title": "Software bill of materials triage for hospital application estates",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/zero-trust-microsegmentation-for-a-water-utility-control-network/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/software-bill-of-materials-triage-for-hospital-application-estates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,25 @@
       "erros": []
     },
     {
-      "slug": "por-volta-de-and-the-hour-that-refuses-to-be-exact",
-      "title": "Por volta de and the hour that refuses to be exact",
+      "slug": "bus-drivers-urban-routes-passengers-brazil-1920-1970",
+      "title": "Drivers of City Buses, Daily Routes and Working Passengers, Brazil 1920-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bus-drivers-urban-routes-passengers-brazil-1920-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trata-se-de-and-the-notice-that-names-what-the-meeting-is-about",
+      "title": "Trata se de and the notice that names what the meeting is about",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-volta-de-and-the-hour-that-refuses-to-be-exact/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/trata-se-de-and-the-notice-that-names-what-the-meeting-is-about/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,25 +374,10 @@
       "erros": []
     },
     {
-      "slug": "vale-a-pena-and-the-hill-climbed-for-the-view-over-the-bay",
-      "title": "Vale a pena and the hill climbed for the view over the bay",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vale-a-pena-and-the-hill-climbed-for-the-view-over-the-bay/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shaving-with-a-safety-razor-after-mapping-beard-grain",
-      "title": "Shaving with a safety razor after mapping beard grain",
+      "slug": "tying-a-blood-knot-in-monofilament-fishing-line",
+      "title": "Tying a blood knot in single strand angling line",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/shaving-with-a-safety-razor-after-mapping-beard-grain/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-blood-knot-in-monofilament-fishing-line/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "credential-guessing-rate-limits-for-public-library-accounts",
-      "title": "Credential guessing rate limits for public library accounts",
+      "slug": "privacy-budgets-with-noise-accounting-for-city-mobility-dashboards",
+      "title": "Privacy budgets with noise accounting for city mobility dashboards",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/credential-guessing-rate-limits-for-public-library-accounts/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budgets-with-noise-accounting-for-city-mobility-dashboards/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +404,40 @@
       "erros": []
     },
     {
-      "slug": "federated-averaging-stragglers-in-keyboard-prediction-models-trained-on-school-tablets",
-      "title": "Federated averaging stragglers in keyboard prediction models trained on school tablets",
+      "slug": "the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka",
+      "title": "The Trial and court corridors that swallow an accused clerk in Kafka",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quilting-patchwork-squares-with-a-walking-foot-attachment",
+      "title": "Quilting patchwork squares with a walking foot attachment",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilting-patchwork-squares-with-a-walking-foot-attachment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "webauthn-passkeys-for-a-university-student-portal-login",
+      "title": "WebAuthn passkeys for a university student portal login",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/federated-averaging-stragglers-in-keyboard-prediction-models-trained-on-school-tablets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "school-caretakers-unlocking-classrooms-before-teachers-arrive",
-      "title": "School caretakers unlocking classrooms before teachers arrive",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-caretakers-unlocking-classrooms-before-teachers-arrive/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-passkeys-for-a-university-student-portal-login/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

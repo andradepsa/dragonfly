@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22225,
+  "catalog_total": 22243,
   "checked_total": 18621,
-  "failed": 15324,
-  "passed": 3297,
-  "remaining_never_checked": 3604,
-  "updated_at": "2026-12-26T13:27:09Z"
+  "failed": 15316,
+  "passed": 3305,
+  "remaining_never_checked": 3622,
+  "updated_at": "2026-12-26T13:31:07Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -35055,15 +35055,13 @@
    "title": "Bus Drivers: Passenger Conflict, Emotional Costs, Schedules"
   },
   "bus-drivers-urban-routes-passengers-brazil-1920-1970": {
-   "central_url": "https://d-fly.pages.dev/articles/bus-drivers-urban-routes-passengers-brazil-1920-1970/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bus-drivers-urban-routes-passengers-brazil-1920-1970/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/bus-drivers-urban-routes-passengers-brazil-1920-1970/"
-   ],
+   "errors": [],
    "fingerprint": "403a3dca24a7d4e3",
    "published_at": "2026-12-23T11:28:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drivers of City Buses, Daily Routes and Working Passengers, Brazil 1920-1970"
   },
   "bus-drivers-waving-across-routes-at-the-same-corner-daily": {
@@ -53639,7 +53637,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57368,7 +57366,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -68133,7 +68131,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -82326,7 +82324,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91657,7 +91655,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91908,7 +91906,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95403,7 +95401,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -131201,7 +131199,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -157848,15 +157846,13 @@
    "title": "Privacy budget accounting for cycling count releases by city districts"
   },
   "privacy-budgets-with-noise-accounting-for-city-mobility-dashboards": {
-   "central_url": "https://d-fly.pages.dev/articles/privacy-budgets-with-noise-accounting-for-city-mobility-dashboards/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budgets-with-noise-accounting-for-city-mobility-dashboards/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/privacy-budgets-with-noise-accounting-for-city-mobility-dashboards/"
-   ],
+   "errors": [],
    "fingerprint": "1642a7ee2752e53f",
    "published_at": "2026-12-23T11:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Privacy budgets with noise accounting for city mobility dashboards"
   },
   "privacy-surveillance-consent-digital-life": {
@@ -161720,15 +161716,13 @@
    "title": "Quilt block seam allowances and finished blanket dimensions"
   },
   "quilting-patchwork-squares-with-a-walking-foot-attachment": {
-   "central_url": "https://d-fly.pages.dev/articles/quilting-patchwork-squares-with-a-walking-foot-attachment/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilting-patchwork-squares-with-a-walking-foot-attachment/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/quilting-patchwork-squares-with-a-walking-foot-attachment/"
-   ],
+   "errors": [],
    "fingerprint": "68db619317f007dc",
    "published_at": "2026-12-23T11:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quilting patchwork squares with a walking foot attachment"
   },
   "quine-indeterminacy-translation-ontology-and-naturalism": {
@@ -162335,7 +162329,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -174970,7 +174964,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -179091,7 +179085,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180876,7 +180870,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -184345,7 +184339,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -186779,15 +186773,13 @@
    "title": "Soft starter ramp voltage compressor torque and light flicker on starting"
   },
   "software-bill-of-materials-triage-for-hospital-application-estates": {
-   "central_url": "https://d-fly.pages.dev/articles/software-bill-of-materials-triage-for-hospital-application-estates/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/software-bill-of-materials-triage-for-hospital-application-estates/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/software-bill-of-materials-triage-for-hospital-application-estates/"
-   ],
+   "errors": [],
    "fingerprint": "8319aa0b5c3da6c6",
    "published_at": "2026-12-23T11:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Software bill of materials triage for hospital application estates"
   },
   "software-incident-postmortems-english-blameless-timelines-actions": {
@@ -201101,15 +201093,13 @@
    "title": "The Trans-Amazonian Highway after 1970: Colonisation Roads and Forest Frontiers"
   },
   "the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka": {
-   "central_url": "https://d-fly.pages.dev/articles/the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka/"
-   ],
+   "errors": [],
    "fingerprint": "13f21626552a0310",
    "published_at": "2026-12-23T11:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Trial and court corridors that swallow an accused clerk in Kafka"
   },
   "the-true-cost-of-a-payday-advance-in-weekly-instalments-fees-converted-to-a-monthly-rate": {
@@ -204442,7 +204432,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -204866,15 +204856,13 @@
    "title": "Trapped ion motional heating rates in cryogenic surface electrode traps"
   },
   "trata-se-de-and-the-notice-that-names-what-the-meeting-is-about": {
-   "central_url": "https://d-fly.pages.dev/articles/trata-se-de-and-the-notice-that-names-what-the-meeting-is-about/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/trata-se-de-and-the-notice-that-names-what-the-meeting-is-about/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/trata-se-de-and-the-notice-that-names-what-the-meeting-is-about/"
-   ],
+   "errors": [],
    "fingerprint": "86cbd28ccfd23a7c",
    "published_at": "2026-12-23T11:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trata se de and the notice that names what the meeting is about"
   },
   "travel-illness-english-pharmacy-symptoms-clinic-referral": {
@@ -206664,15 +206652,13 @@
    "title": "Two-Voice Reading for Dialogue Punctuation in Portuguese"
   },
   "tying-a-blood-knot-in-monofilament-fishing-line": {
-   "central_url": "https://d-fly.pages.dev/articles/tying-a-blood-knot-in-monofilament-fishing-line/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-blood-knot-in-monofilament-fishing-line/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/tying-a-blood-knot-in-monofilament-fishing-line/"
-   ],
+   "errors": [],
    "fingerprint": "576d44f1dd5d4ce3",
    "published_at": "2026-12-23T11:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tying a blood knot in single strand angling line"
   },
   "tying-a-bowline-knot-around-a-mooring-ring-with-one-hand": {
@@ -209045,7 +209031,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209654,7 +209640,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -210475,7 +210461,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T13:27:09Z",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
@@ -212489,15 +212475,13 @@
    "title": "WebAuthn attestation checks for notary document signing kiosks"
   },
   "webauthn-passkeys-for-a-university-student-portal-login": {
-   "central_url": "https://d-fly.pages.dev/articles/webauthn-passkeys-for-a-university-student-portal-login/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-passkeys-for-a-university-student-portal-login/",
+   "checked_at": "2026-12-26T13:31:07Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/webauthn-passkeys-for-a-university-student-portal-login/"
-   ],
+   "errors": [],
    "fingerprint": "e9c1507c0635127b",
    "published_at": "2026-12-23T11:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "WebAuthn passkeys for a university student portal login"
   },
   "webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails": {
