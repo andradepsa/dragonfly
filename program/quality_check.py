@@ -160,6 +160,23 @@ def quality_report(a):
         sc += 1
     else:
         notes.append(f"reference(s) never cited in the text: {[f'[{i}]' for i in _uncited] if _uncited else 'references list is empty'}; cite each listed reference at least once in a section or remove it and renumber in first-citation order")
+    # On-topic references (Paulo 2026-12-26): generic references outside
+    # the theme do not ground the paper. A reference counts as on-topic
+    # when its title shares a distinctive word (6-letter stem) with the
+    # article title/keywords. Hard failure only when most references
+    # are off-topic (<40% on-topic), so interdisciplinary good papers
+    # with some broad references are not barred by false alarm.
+    _GENERIC = set("study studies research analysis review evidence theory theoretical background education learning teaching school student students science scientific journal article paper approach method methods model models framework system systems development history historical social society culture cultural general introduction using based toward towards through between within among".split())
+    def _topic_words(t):
+        return {w[:6] for w in norm(t) if len(w) >= 4 and w not in STOP and w not in _GENERIC}
+    _topic = _topic_words(a.get("title", "") + " " + " ".join(
+        k for k in a.get("keywords", []) if isinstance(k, str))
+        if isinstance(a.get("keywords"), list) else a.get("title", ""))
+    _ontopic = [i for i, r in enumerate(refs, 1) if isinstance(r, dict)
+                and _topic_words(r.get("title", "")) & _topic]
+    _offtopic = [i for i in range(1, len(refs) + 1) if i not in _ontopic]
+    if refs and len(_ontopic) < 0.4 * len(refs):
+        notes.append(f"off-topic/generic references: only {len(_ontopic)}/{len(refs)} reference titles share a distinctive word with the article title/keywords (off-topic: {[f'[{i}] {refs[i-1].get(chr(39)+'title'+chr(39))!r}' if isinstance(refs[i-1], dict) else f'[{i}]' for i in _offtopic]}); replace generic references with references about this exact theme and cite each one in the text")
     # currency: literature must include recent work (classics still count
     # for the rest; this is 2 points, not a ban on old sources)
     pub_year = int(a["published_at"][:4]) if isinstance(a.get("published_at"), str) \
@@ -347,6 +364,12 @@ def quality_report(a):
         hard.append(f"citation(s) {[f'[{n}]' for n in sorted(set(out_of_range))]} point to no reference (only [1]-[{len(refs)}] exist)")
     if dup_ref:
         hard.append("duplicated reference(s): " + "; ".join(_dup_pairs))
+    if not cited:
+        hard.append("no in-text citations at all: cite references throughout the sections with [n] markers; a reference list alone does not ground the paper")
+    if _uncited:
+        hard.append(f"reference(s) {[f'[{i}]' for i in _uncited]} never cited in the text; cite each listed reference at least once or remove it and renumber in first-citation order")
+    if refs and len(_ontopic) < 0.4 * len(refs):
+        hard.append(f"generic/off-topic references: only {len(_ontopic)}/{len(refs)} reference titles are about this theme (title/keywords); replace off-topic references {[f'[{i}]' for i in _offtopic]} with references about the exact theme and cite each in the text")
     return {"score": score, "min_score": MIN_SCORE,
             "criterion_min_fraction": CRITERION_MIN,
             "weak_criteria": weak, "hard_failures": hard,
