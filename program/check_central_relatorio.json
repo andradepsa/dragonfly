@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 11:34:04 -03",
+  "gerado_em": "2026-12-26 11:38:03 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22303,
+    "catalogo_total": 22307,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18921
+    "restantes": 18917
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18921",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18917",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "ferry-crews-loading-cars-under-a-severe-storm-warning",
-      "title": "Ferry crews loading cars under a severe storm warning",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/ferry-crews-loading-cars-under-a-severe-storm-warning/",
+      "slug": "deixar-de-and-the-habit-set-down-like-a-heavy-bag",
+      "title": "Deixar de and the habit set down like a heavy bag",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/deixar-de-and-the-habit-set-down-like-a-heavy-bag/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,25 @@
       "erros": []
     },
     {
-      "slug": "segment-routing-packet-steering-for-hospital-imaging-transfers",
-      "title": "Segment routing packet steering for hospital imaging transfers",
+      "slug": "ate-mesmo-and-the-sceptic-converted-by-a-street-performance",
+      "title": "Ate mesmo and the sceptic converted by a street performance",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ate-mesmo-and-the-sceptic-converted-by-a-street-performance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "in-band-network-telemetry-with-p4-switches-in-a-campus-data-centre",
+      "title": "In band network telemetry with P4 switches in a campus data centre",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/segment-routing-packet-steering-for-hospital-imaging-transfers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/in-band-network-telemetry-with-p4-switches-in-a-campus-data-centre/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "males-revolt-salvador-1835-muslim-enslaved-africans",
-      "title": "The Malês Revolt of 1835 in Salvador: Muslim Africans, Literacy and Urban Insurrection",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/males-revolt-salvador-1835-muslim-enslaved-africans/",
+      "slug": "stretching-calf-muscles-after-a-long-run-on-pavement",
+      "title": "Stretching calf muscles after a long run on pavement",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-calf-muscles-after-a-long-run-on-pavement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "quaritere-quilombo-teresa-benguela-mato-grosso-1770",
-      "title": "The Quariterê Quilombo and Teresa de Benguela: Black Government in Mato Grosso before 1770",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/quaritere-quilombo-teresa-benguela-mato-grosso-1770/",
+      "slug": "stretching-watercolour-paper-on-a-board-with-gum-tape",
+      "title": "Stretching watercolour paper on a board with gum tape",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-watercolour-paper-on-a-board-with-gum-tape/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "chemical-weapons-convention-1993-opcw-inspection-disarmament",
-      "title": "The Chemical Weapons Convention of 1993: The OPCW, Inspection and the Diplomacy of Disarmament",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chemical-weapons-convention-1993-opcw-inspection-disarmament/",
+      "slug": "ao-longo-de-and-the-river-path-that-measures-a-year",
+      "title": "Ao longo de and the river path that measures a year",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-longo-de-and-the-river-path-that-measures-a-year/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,40 +419,25 @@
       "erros": []
     },
     {
-      "slug": "webrtc-simulcast-layer-selection-for-sign-language-classes-online",
-      "title": "WebRTC simulcast layer selection for sign language classes online",
+      "slug": "apenas-and-the-small-amount-that-still-changes-the-recipe",
+      "title": "Apenas and the small amount that still changes the recipe",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/apenas-and-the-small-amount-that-still-changes-the-recipe/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lorawan-adaptive-data-rate-control-for-hillside-irrigation-sensors",
+      "title": "LoRaWAN adaptive data rate control for hillside irrigation sensors",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-simulcast-layer-selection-for-sign-language-classes-online/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy",
-      "title": "The Kyoto Protocol of 1997: Climate Targets, Flexible Mechanisms and the Diplomacy of Differentiation",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maastricht-treaty-1992-european-union-monetary-union-citizenship",
-      "title": "The Maastricht Treaty of 1992: European Union, Monetary Union and the Politics of Citizenship",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/maastricht-treaty-1992-european-union-monetary-union-citizenship/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lorawan-adaptive-data-rate-control-for-hillside-irrigation-sensors/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

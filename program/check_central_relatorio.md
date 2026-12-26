@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:34:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:38:03 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22303
+- catalogo_total: 22307
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:34:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18921
+- restantes: 18917
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18921
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18917
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:34:04 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS ferry-crews-loading-cars-under-a-severe-storm-warning
-- titulo: Ferry crews loading cars under a severe storm warning
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/ferry-crews-loading-cars-under-a-severe-storm-warning/
+### PASS deixar-de-and-the-habit-set-down-like-a-heavy-bag
+- titulo: Deixar de and the habit set down like a heavy bag
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/deixar-de-and-the-habit-set-down-like-a-heavy-bag/
 - erro: nenhum
 
-### PASS segment-routing-packet-steering-for-hospital-imaging-transfers
-- titulo: Segment routing packet steering for hospital imaging transfers
+### PASS ate-mesmo-and-the-sceptic-converted-by-a-street-performance
+- titulo: Ate mesmo and the sceptic converted by a street performance
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ate-mesmo-and-the-sceptic-converted-by-a-street-performance/
+- erro: nenhum
+
+### PASS in-band-network-telemetry-with-p4-switches-in-a-campus-data-centre
+- titulo: In band network telemetry with P4 switches in a campus data centre
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/segment-routing-packet-steering-for-hospital-imaging-transfers/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/in-band-network-telemetry-with-p4-switches-in-a-campus-data-centre/
 - erro: nenhum
 
-### PASS males-revolt-salvador-1835-muslim-enslaved-africans
-- titulo: The Malês Revolt of 1835 in Salvador: Muslim Africans, Literacy and Urban Insurrection
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/males-revolt-salvador-1835-muslim-enslaved-africans/
+### PASS stretching-calf-muscles-after-a-long-run-on-pavement
+- titulo: Stretching calf muscles after a long run on pavement
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-calf-muscles-after-a-long-run-on-pavement/
 - erro: nenhum
 
-### PASS quaritere-quilombo-teresa-benguela-mato-grosso-1770
-- titulo: The Quariterê Quilombo and Teresa de Benguela: Black Government in Mato Grosso before 1770
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/quaritere-quilombo-teresa-benguela-mato-grosso-1770/
+### PASS stretching-watercolour-paper-on-a-board-with-gum-tape
+- titulo: Stretching watercolour paper on a board with gum tape
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-watercolour-paper-on-a-board-with-gum-tape/
 - erro: nenhum
 
-### PASS chemical-weapons-convention-1993-opcw-inspection-disarmament
-- titulo: The Chemical Weapons Convention of 1993: The OPCW, Inspection and the Diplomacy of Disarmament
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chemical-weapons-convention-1993-opcw-inspection-disarmament/
+### PASS ao-longo-de-and-the-river-path-that-measures-a-year
+- titulo: Ao longo de and the river path that measures a year
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-longo-de-and-the-river-path-that-measures-a-year/
 - erro: nenhum
 
-### PASS webrtc-simulcast-layer-selection-for-sign-language-classes-online
-- titulo: WebRTC simulcast layer selection for sign language classes online
+### PASS apenas-and-the-small-amount-that-still-changes-the-recipe
+- titulo: Apenas and the small amount that still changes the recipe
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/apenas-and-the-small-amount-that-still-changes-the-recipe/
+- erro: nenhum
+
+### PASS lorawan-adaptive-data-rate-control-for-hillside-irrigation-sensors
+- titulo: LoRaWAN adaptive data rate control for hillside irrigation sensors
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-simulcast-layer-selection-for-sign-language-classes-online/
-- erro: nenhum
-
-### PASS kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy
-- titulo: The Kyoto Protocol of 1997: Climate Targets, Flexible Mechanisms and the Diplomacy of Differentiation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy/
-- erro: nenhum
-
-### PASS maastricht-treaty-1992-european-union-monetary-union-citizenship
-- titulo: The Maastricht Treaty of 1992: European Union, Monetary Union and the Politics of Citizenship
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/maastricht-treaty-1992-european-union-monetary-union-citizenship/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lorawan-adaptive-data-rate-control-for-hillside-irrigation-sensors/
 - erro: nenhum
