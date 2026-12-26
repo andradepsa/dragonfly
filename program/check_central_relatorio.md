@@ -1,23 +1,23 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 01:09:22 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 01:18:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21183
+- catalogo_total: 21194
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 12
-- falharam: 13
-- restantes: 18469
+- passaram: 11
+- falharam: 14
+- restantes: 18468
 
 ## Prova
-- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18469
+- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18468
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -113,74 +113,75 @@ Data/hora: 2026-12-26 01:09:22 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments
-- titulo: Mycobacterium waxy envelope resisting macrophage killing inside phagosome compartments
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments/
-- erro: nenhum
-
-### PASS natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans
-- titulo: Natto fermentation producing sticky polyglutamate threads around cooked soybeans
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans/
-- erro: nenhum
-
-### PASS entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents
-- titulo: Entoproct stalked sieve grazers bending calyx crowns toward food currents
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents/
-- erro: nenhum
-
-### PASS pangolin-keratin-scale-armour-rolling-defence-against-large-predators
-- titulo: Pangolin keratin scale armour rolling defence against large predators
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pangolin-keratin-scale-armour-rolling-defence-against-large-predators/
-- erro: nenhum
-
-### PASS funeral-societies-burial-costs-workers-brazil-1890-1940
-- titulo: Funeral Societies and Burial Costs among Workers in Brazil, 1890-1940
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/funeral-societies-burial-costs-workers-brazil-1890-1940/
-- erro: nenhum
-
-### PASS namibia-independence-1990-untag-south-africa-occupation-decolonization
-- titulo: Namibia Independence in 1990: UNTAG, South African Occupation and Decolonization
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/namibia-independence-1990-untag-south-africa-occupation-decolonization/
-- erro: nenhum
-
-### PASS falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory
-- titulo: The Falklands War of 1982: Argentina, Britain and South Atlantic Sovereignty
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory/
-- erro: nenhum
-
-### PASS human-genome-project-1990-2003-public-private-sequencing-race-ethics
-- titulo: The Human Genome Project, 1990-2003: Public-Private Sequencing Race and Ethics
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/human-genome-project-1990-2003-public-private-sequencing-race-ethics/
-- erro: nenhum
-
-### PASS stockholm-conference-1972-human-environment-unep-global-governance
-- titulo: The Stockholm Conference of 1972: Human Environment, UNEP and Global Governance
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/stockholm-conference-1972-human-environment-unep-global-governance/
-- erro: nenhum
-
-### PASS e-values-and-anytime-valid-inference-under-optional-stopping
-- titulo: E values and anytime valid inference under optional stopping
+### PASS lasry-lions-master-equation-and-large-population-game-equilibria
+- titulo: Lasry Lions master equation and large population game equilibria
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/e-values-and-anytime-valid-inference-under-optional-stopping/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lasry-lions-master-equation-and-large-population-game-equilibria/
 - erro: nenhum
 
-### PASS asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves
-- titulo: Asteroid regolith thermal inertia from diurnal infrared brightness curves
+### PASS comet-coma-water-production-rate-from-hydroxyl-radio-emission-mapping
+- titulo: Comet coma water production rate from hydroxyl radio emission mapping
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/comet-coma-water-production-rate-from-hydroxyl-radio-emission-mapping/
 - erro: nenhum
 
-### PASS great-slave-lake-ice-breakup-and-barge-landings-at-hay-river
-- titulo: Great Slave Lake ice breakup and barge landings at Hay River
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/great-slave-lake-ice-breakup-and-barge-landings-at-hay-river/
+### PASS partial-regularity-criteria-for-suitable-navier-stokes-solutions
+- titulo: Partial regularity criteria for suitable Navier Stokes solutions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/partial-regularity-criteria-for-suitable-navier-stokes-solutions/
+- erro: nenhum
+
+### PASS diamond-magnetometry-sensitivity-under-green-pump-power-saturation
+- titulo: Diamond magnetometry sensitivity under green pump power saturation
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/diamond-magnetometry-sensitivity-under-green-pump-power-saturation/
+- erro: nenhum
+
+### PASS zero-shot-retrieval-of-oral-history-clips-by-spoken-place-names-in-dialect
+- titulo: Zero shot retrieval of oral history clips by spoken place names in dialect
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/zero-shot-retrieval-of-oral-history-clips-by-spoken-place-names-in-dialect/
+- erro: nenhum
+
+### PASS onsager-conjecture-and-convex-integration-for-euler-equations
+- titulo: Onsager conjecture and convex integration for Euler equations
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/onsager-conjecture-and-convex-integration-for-euler-equations/
+- erro: nenhum
+
+### PASS circular-hydraulic-jump-kitchen-sink-surface-tension-gravity
+- titulo: The ring in the kitchen sink: circular hydraulic jump, surface tension and the limits of gravity
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/circular-hydraulic-jump-kitchen-sink-surface-tension-gravity/
+- erro: nenhum
+
+### FAIL transcribing-breath-punctuation-pause-and-the-remaking-of-oral
+- titulo: Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/
+- erro: malformed DOI: 10.1525/j
+- erro: malformed DOI: 10.1525/j
+
+### PASS silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and
+- titulo: Silent Failures in Executable Heritage: Emulation Fidelity, Bit Rot, and Evidentiary Standards for Software Preservation
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and/
+- erro: nenhum
+
+### PASS reading-the-patch-notes-version-histories-as-primary-sources-for-the
+- titulo: Reading the Patch Notes: Version Histories as Primary Sources for the Historiography of Digital Games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/reading-the-patch-notes-version-histories-as-primary-sources-for-the/
+- erro: nenhum
+
+### PASS rasmussen-s-invariant-and-slice-genus-bounds-for-knots
+- titulo: Rasmussen s invariant and slice genus bounds for knots
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rasmussen-s-invariant-and-slice-genus-bounds-for-knots/
+- erro: nenhum
+
+### PASS quantum-anomalous-hall-quantization-in-magnetically-doped-bismuth-telluride-layers
+- titulo: Quantum anomalous Hall quantization in magnetically doped bismuth telluride layers
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-anomalous-hall-quantization-in-magnetically-doped-bismuth-telluride-layers/
 - erro: nenhum
