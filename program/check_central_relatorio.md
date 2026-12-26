@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 05:09:03 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 05:18:36 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21381
+- catalogo_total: 21391
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 05:09:03 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS brauer-groups-and-quaternion-algebras-over-local-number-domains
-- titulo: Brauer groups and quaternion algebras over local number domains
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/
-- erro: nenhum
-
-### PASS quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness
-- titulo: Quantum Hall plateau width in graphene nanoribbons with edge roughness
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/
-- erro: nenhum
-
-### PASS kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers
-- titulo: Kubota Leopoldt interpolation and Bernoulli numbers at negative integers
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/
-- erro: nenhum
-
-### PASS iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers
-- titulo: Iwasawa main conjecture and p-adic zeta values in cyclotomic towers
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/
-- erro: nenhum
-
-### PASS spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias
-- titulo: Spin ice monopole density in dysprosium titanate under angled magnetic bias
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/
-- erro: nenhum
-
-### PASS adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus
-- titulo: Adipose leptin messages tuning hunger circuits in the hypothalamus
+### PASS crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes
+- titulo: CRISPR spacer acquisition by Cas1 Cas2 integrase complexes
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/
 - erro: nenhum
 
-### PASS autoinducer-threshold-switching-in-luminous-vibrio-populations
-- titulo: Autoinducer threshold switching in luminous Vibrio populations
+### PASS hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids
+- titulo: Hematopoietic stem cell niche signals in bone marrow sinusoids
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/
 - erro: nenhum
 
-### PASS barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces
-- titulo: Barnacle cement curing and adhesion on submerged hull surfaces
+### PASS honeybee-dance-calibration-through-optic-motion-and-odour-samples
+- titulo: Honeybee dance calibration through optic motion and odour samples
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/
 - erro: nenhum
 
-### PASS caspase-cascade-activation-after-mitochondrial-membrane-permeabilization
-- titulo: Caspase cascade activation after mitochondrial membrane permeabilization
+### PASS honeypot-ant-replete-workers-storing-nectar-in-arid-nests
+- titulo: Honeypot ant replete workers storing nectar in arid nests
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/
 - erro: nenhum
 
-### PASS cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics
-- titulo: Cnidarian nematocyst capsule discharge and prey capture mechanics
+### PASS horseshoe-bat-doppler-compensation-during-echolocation-pursuit
+- titulo: Horseshoe bat Doppler compensation during echolocation pursuit
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/
+- erro: nenhum
+
+### PASS legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection
+- titulo: Legume root nodule leghemoglobin and nitrogenase oxygen protection
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/
+- erro: nenhum
+
+### PASS mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes
+- titulo: Mimosa pudica leaf folding through pulvinus turgor changes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/
+- erro: nenhum
+
+### PASS mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation
+- titulo: Mitochondrial heteroplasmy bottleneck during oocyte maturation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/
+- erro: nenhum
+
+### PASS mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge
+- titulo: Mussel byssus thread adhesion on wet rock in wave surge
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge/
+- erro: nenhum
+
+### PASS natal-stream-odour-memory-guiding-adult-salmon-spawning-returns
+- titulo: Natal stream odour memory guiding adult salmon spawning returns
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns/
 - erro: nenhum
