@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 10:43:02 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 10:46:28 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22263
+- catalogo_total: 22265
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 10:43:02 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18945
+- restantes: 18939
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18945
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18939
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 10:43:02 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS query-plan-caching-for-a-university-timetable-reporting-service
-- titulo: Query plan caching for a university timetable reporting service
+### PASS write-ahead-log-group-commit-for-theatre-ticket-sales-bursts
+- titulo: Write ahead log group commit for theatre ticket sales bursts
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/query-plan-caching-for-a-university-timetable-reporting-service/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-group-commit-for-theatre-ticket-sales-bursts/
 - erro: nenhum
 
-### PASS bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit
-- titulo: Bleeding hydraulic bicycle brakes with a syringe kit
+### PASS gutter-clearing-quotations-english-downpipes-access
+- titulo: Gutter Clearing Quotations in English: Downpipes, Access Equipment and Debris Removal
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/gutter-clearing-quotations-english-downpipes-access/
+- erro: nenhum
+
+### PASS bleeding-radiators-english-bleed-keys-pressure-gauges
+- titulo: Bleeding Radiators in English: Bleed Keys, Pressure Gauges and Cold Spots
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bleeding-radiators-english-bleed-keys-pressure-gauges/
+- erro: nenhum
+
+### PASS pest-control-notices-english-bait-stations-reentry
+- titulo: Pest Control Notices in English: Bait Stations, Re-entry Times and Pet Safety
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pest-control-notices-english-bait-stations-reentry/
+- erro: nenhum
+
+### PASS draught-proofing-windows-english-seals-condensation
+- titulo: Draught Proofing Windows in English: Seals, Condensation and Winter Heat Loss
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/draught-proofing-windows-english-seals-condensation/
+- erro: nenhum
+
+### PASS circuit-breaker-labels-english-tripped-switches-reset
+- titulo: Circuit Breaker Labels in English: Tripped Switches, Resetting and Fault Finding
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/circuit-breaker-labels-english-tripped-switches-reset/
+- erro: nenhum
+
+### PASS revising-vocabulary-with-paper-cards-on-a-bus-journey
+- titulo: Revising vocabulary with paper cards on a bus journey
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/revising-vocabulary-with-paper-cards-on-a-bus-journey/
 - erro: nenhum
 
-### PASS bitmap-indexing-for-river-surge-sensor-threshold-queries
-- titulo: Bitmap indexing for river surge sensor threshold queries
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bitmap-indexing-for-river-surge-sensor-threshold-queries/
-- erro: nenhum
-
-### PASS beekeepers-inspecting-shared-hives-on-a-city-rooftop
-- titulo: Beekeepers inspecting shared hives on a city rooftop
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/beekeepers-inspecting-shared-hives-on-a-city-rooftop/
-- erro: nenhum
-
-### PASS heat-illness-prevention-briefings-english-trail-running-events
-- titulo: Heat Illness Prevention Briefings in English for Trail Running Events: Shade, Fluids and Withdrawal
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/heat-illness-prevention-briefings-english-trail-running-events/
-- erro: nenhum
-
-### PASS referee-decision-explanations-english-amateur-rugby-matches
-- titulo: Referee Decision Explanations in English during Amateur Rugby Matches: Clarity, Authority and Dissent
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/referee-decision-explanations-english-amateur-rugby-matches/
-- erro: nenhum
-
-### PASS coaching-cues-english-youth-football-training-brevity-timing
-- titulo: Coaching Cues in English for Youth Football Training: Brevity, Timing and Player Understanding
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/coaching-cues-english-youth-football-training-brevity-timing/
-- erro: nenhum
-
-### PASS supondo-que-and-the-imaginary-rain-over-a-wedding-plan
-- titulo: Supondo que and the imaginary rain over a wedding plan
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/supondo-que-and-the-imaginary-rain-over-a-wedding-plan/
+### PASS rinsing-a-wetsuit-and-drying-it-inside-out-in-shade
+- titulo: Rinsing a wetsuit and drying it inside out in shade
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rinsing-a-wetsuit-and-drying-it-inside-out-in-shade/
 - erro: nenhum

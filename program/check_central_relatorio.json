@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 10:43:02 -03",
+  "gerado_em": "2026-12-26 10:46:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22263,
+    "catalogo_total": 22265,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18945
+    "restantes": 18939
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18945",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18939",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "query-plan-caching-for-a-university-timetable-reporting-service",
-      "title": "Query plan caching for a university timetable reporting service",
+      "slug": "write-ahead-log-group-commit-for-theatre-ticket-sales-bursts",
+      "title": "Write ahead log group commit for theatre ticket sales bursts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/query-plan-caching-for-a-university-timetable-reporting-service/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-group-commit-for-theatre-ticket-sales-bursts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,85 @@
       "erros": []
     },
     {
-      "slug": "bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit",
-      "title": "Bleeding hydraulic bicycle brakes with a syringe kit",
+      "slug": "gutter-clearing-quotations-english-downpipes-access",
+      "title": "Gutter Clearing Quotations in English: Downpipes, Access Equipment and Debris Removal",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/gutter-clearing-quotations-english-downpipes-access/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bleeding-radiators-english-bleed-keys-pressure-gauges",
+      "title": "Bleeding Radiators in English: Bleed Keys, Pressure Gauges and Cold Spots",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/bleeding-radiators-english-bleed-keys-pressure-gauges/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pest-control-notices-english-bait-stations-reentry",
+      "title": "Pest Control Notices in English: Bait Stations, Re-entry Times and Pet Safety",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pest-control-notices-english-bait-stations-reentry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "draught-proofing-windows-english-seals-condensation",
+      "title": "Draught Proofing Windows in English: Seals, Condensation and Winter Heat Loss",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/draught-proofing-windows-english-seals-condensation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "circuit-breaker-labels-english-tripped-switches-reset",
+      "title": "Circuit Breaker Labels in English: Tripped Switches, Resetting and Fault Finding",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/circuit-breaker-labels-english-tripped-switches-reset/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "revising-vocabulary-with-paper-cards-on-a-bus-journey",
+      "title": "Revising vocabulary with paper cards on a bus journey",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/revising-vocabulary-with-paper-cards-on-a-bus-journey/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,85 +434,10 @@
       "erros": []
     },
     {
-      "slug": "bitmap-indexing-for-river-surge-sensor-threshold-queries",
-      "title": "Bitmap indexing for river surge sensor threshold queries",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bitmap-indexing-for-river-surge-sensor-threshold-queries/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "beekeepers-inspecting-shared-hives-on-a-city-rooftop",
-      "title": "Beekeepers inspecting shared hives on a city rooftop",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/beekeepers-inspecting-shared-hives-on-a-city-rooftop/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heat-illness-prevention-briefings-english-trail-running-events",
-      "title": "Heat Illness Prevention Briefings in English for Trail Running Events: Shade, Fluids and Withdrawal",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/heat-illness-prevention-briefings-english-trail-running-events/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "referee-decision-explanations-english-amateur-rugby-matches",
-      "title": "Referee Decision Explanations in English during Amateur Rugby Matches: Clarity, Authority and Dissent",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/referee-decision-explanations-english-amateur-rugby-matches/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "coaching-cues-english-youth-football-training-brevity-timing",
-      "title": "Coaching Cues in English for Youth Football Training: Brevity, Timing and Player Understanding",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/coaching-cues-english-youth-football-training-brevity-timing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "supondo-que-and-the-imaginary-rain-over-a-wedding-plan",
-      "title": "Supondo que and the imaginary rain over a wedding plan",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/supondo-que-and-the-imaginary-rain-over-a-wedding-plan/",
+      "slug": "rinsing-a-wetsuit-and-drying-it-inside-out-in-shade",
+      "title": "Rinsing a wetsuit and drying it inside out in shade",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rinsing-a-wetsuit-and-drying-it-inside-out-in-shade/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
