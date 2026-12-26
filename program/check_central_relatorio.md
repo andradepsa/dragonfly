@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 10:31:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 10:43:02 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22243
+- catalogo_total: 22263
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 10:31:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18933
+- restantes: 18945
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18933
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18945
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 10:31:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS software-bill-of-materials-triage-for-hospital-application-estates
-- titulo: Software bill of materials triage for hospital application estates
+### PASS query-plan-caching-for-a-university-timetable-reporting-service
+- titulo: Query plan caching for a university timetable reporting service
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/software-bill-of-materials-triage-for-hospital-application-estates/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/query-plan-caching-for-a-university-timetable-reporting-service/
 - erro: nenhum
 
-### PASS bus-drivers-urban-routes-passengers-brazil-1920-1970
-- titulo: Drivers of City Buses, Daily Routes and Working Passengers, Brazil 1920-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bus-drivers-urban-routes-passengers-brazil-1920-1970/
+### PASS bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit
+- titulo: Bleeding hydraulic bicycle brakes with a syringe kit
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit/
 - erro: nenhum
 
-### PASS trata-se-de-and-the-notice-that-names-what-the-meeting-is-about
-- titulo: Trata se de and the notice that names what the meeting is about
+### PASS bitmap-indexing-for-river-surge-sensor-threshold-queries
+- titulo: Bitmap indexing for river surge sensor threshold queries
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bitmap-indexing-for-river-surge-sensor-threshold-queries/
+- erro: nenhum
+
+### PASS beekeepers-inspecting-shared-hives-on-a-city-rooftop
+- titulo: Beekeepers inspecting shared hives on a city rooftop
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/beekeepers-inspecting-shared-hives-on-a-city-rooftop/
+- erro: nenhum
+
+### PASS heat-illness-prevention-briefings-english-trail-running-events
+- titulo: Heat Illness Prevention Briefings in English for Trail Running Events: Shade, Fluids and Withdrawal
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/heat-illness-prevention-briefings-english-trail-running-events/
+- erro: nenhum
+
+### PASS referee-decision-explanations-english-amateur-rugby-matches
+- titulo: Referee Decision Explanations in English during Amateur Rugby Matches: Clarity, Authority and Dissent
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/referee-decision-explanations-english-amateur-rugby-matches/
+- erro: nenhum
+
+### PASS coaching-cues-english-youth-football-training-brevity-timing
+- titulo: Coaching Cues in English for Youth Football Training: Brevity, Timing and Player Understanding
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/coaching-cues-english-youth-football-training-brevity-timing/
+- erro: nenhum
+
+### PASS supondo-que-and-the-imaginary-rain-over-a-wedding-plan
+- titulo: Supondo que and the imaginary rain over a wedding plan
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/trata-se-de-and-the-notice-that-names-what-the-meeting-is-about/
-- erro: nenhum
-
-### PASS tying-a-blood-knot-in-monofilament-fishing-line
-- titulo: Tying a blood knot in single strand angling line
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-blood-knot-in-monofilament-fishing-line/
-- erro: nenhum
-
-### PASS privacy-budgets-with-noise-accounting-for-city-mobility-dashboards
-- titulo: Privacy budgets with noise accounting for city mobility dashboards
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budgets-with-noise-accounting-for-city-mobility-dashboards/
-- erro: nenhum
-
-### PASS the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka
-- titulo: The Trial and court corridors that swallow an accused clerk in Kafka
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka/
-- erro: nenhum
-
-### PASS quilting-patchwork-squares-with-a-walking-foot-attachment
-- titulo: Quilting patchwork squares with a walking foot attachment
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilting-patchwork-squares-with-a-walking-foot-attachment/
-- erro: nenhum
-
-### PASS webauthn-passkeys-for-a-university-student-portal-login
-- titulo: WebAuthn passkeys for a university student portal login
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-passkeys-for-a-university-student-portal-login/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/supondo-que-and-the-imaginary-rain-over-a-wedding-plan/
 - erro: nenhum

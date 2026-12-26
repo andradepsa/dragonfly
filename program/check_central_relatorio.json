@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 10:31:07 -03",
+  "gerado_em": "2026-12-26 10:43:02 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22243,
+    "catalogo_total": 22263,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18933
+    "restantes": 18945
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18933",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18945",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "software-bill-of-materials-triage-for-hospital-application-estates",
-      "title": "Software bill of materials triage for hospital application estates",
+      "slug": "query-plan-caching-for-a-university-timetable-reporting-service",
+      "title": "Query plan caching for a university timetable reporting service",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/software-bill-of-materials-triage-for-hospital-application-estates/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/query-plan-caching-for-a-university-timetable-reporting-service/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "bus-drivers-urban-routes-passengers-brazil-1920-1970",
-      "title": "Drivers of City Buses, Daily Routes and Working Passengers, Brazil 1920-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bus-drivers-urban-routes-passengers-brazil-1920-1970/",
+      "slug": "bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit",
+      "title": "Bleeding hydraulic bicycle brakes with a syringe kit",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/bleeding-hydraulic-bicycle-brakes-with-a-syringe-kit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,85 +359,85 @@
       "erros": []
     },
     {
-      "slug": "trata-se-de-and-the-notice-that-names-what-the-meeting-is-about",
-      "title": "Trata se de and the notice that names what the meeting is about",
+      "slug": "bitmap-indexing-for-river-surge-sensor-threshold-queries",
+      "title": "Bitmap indexing for river surge sensor threshold queries",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bitmap-indexing-for-river-surge-sensor-threshold-queries/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "beekeepers-inspecting-shared-hives-on-a-city-rooftop",
+      "title": "Beekeepers inspecting shared hives on a city rooftop",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/beekeepers-inspecting-shared-hives-on-a-city-rooftop/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heat-illness-prevention-briefings-english-trail-running-events",
+      "title": "Heat Illness Prevention Briefings in English for Trail Running Events: Shade, Fluids and Withdrawal",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/heat-illness-prevention-briefings-english-trail-running-events/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "referee-decision-explanations-english-amateur-rugby-matches",
+      "title": "Referee Decision Explanations in English during Amateur Rugby Matches: Clarity, Authority and Dissent",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/referee-decision-explanations-english-amateur-rugby-matches/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coaching-cues-english-youth-football-training-brevity-timing",
+      "title": "Coaching Cues in English for Youth Football Training: Brevity, Timing and Player Understanding",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/coaching-cues-english-youth-football-training-brevity-timing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "supondo-que-and-the-imaginary-rain-over-a-wedding-plan",
+      "title": "Supondo que and the imaginary rain over a wedding plan",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/trata-se-de-and-the-notice-that-names-what-the-meeting-is-about/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tying-a-blood-knot-in-monofilament-fishing-line",
-      "title": "Tying a blood knot in single strand angling line",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-blood-knot-in-monofilament-fishing-line/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "privacy-budgets-with-noise-accounting-for-city-mobility-dashboards",
-      "title": "Privacy budgets with noise accounting for city mobility dashboards",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budgets-with-noise-accounting-for-city-mobility-dashboards/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka",
-      "title": "The Trial and court corridors that swallow an accused clerk in Kafka",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quilting-patchwork-squares-with-a-walking-foot-attachment",
-      "title": "Quilting patchwork squares with a walking foot attachment",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilting-patchwork-squares-with-a-walking-foot-attachment/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "webauthn-passkeys-for-a-university-student-portal-login",
-      "title": "WebAuthn passkeys for a university student portal login",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-passkeys-for-a-university-student-portal-login/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/supondo-que-and-the-imaginary-rain-over-a-wedding-plan/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
