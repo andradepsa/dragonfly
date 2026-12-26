@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 05:39:49 -03",
+  "gerado_em": "2026-12-26 05:48:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21403,
+    "catalogo_total": 21414,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18469
+    "restantes": 18470
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18469",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18470",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater",
-      "title": "Noctiluca bioluminescence triggered by shear stress in seawater",
+      "slug": "termite-mound-chimney-convection-and-nest-temperature-regulation",
+      "title": "Termite mound chimney convection and nest temperature regulation",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling",
-      "title": "Octopus sucker chemotactile sensing and arm autonomy in prey handling",
+      "slug": "thymic-selection-shaping-the-t-cell-receptor-repertoire",
+      "title": "Thymic selection shaping the T cell receptor repertoire",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "parent-marked-methylation-dosage-control-at-imprinted-loci",
-      "title": "Parent marked methylation dosage control at imprinted loci",
+      "slug": "woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption",
+      "title": "Woodpecker hyoid tongue wrapping and skull shock absorption",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation",
-      "title": "Peacock mantis dactyl club mineral armour and impact cavitation",
+      "slug": "yeast-sup35-prion-inheritance-and-protein-conformation-memory",
+      "title": "Yeast Sup35 prion inheritance and protein conformation memory",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "physarum-plasmodium-network-growth-toward-oat-nutrient-sources",
-      "title": "Physarum plasmodium network growth toward oat nutrient sources",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/",
+      "slug": "central-limit-theorem-berry-esseen-rates-and-third-moment-corrections",
+      "title": "Central limit theorem Berry Esseen rates and third moment corrections",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal",
-      "title": "PINK1 Parkin mitophagy tagging depolarized mitochondria for removal",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/",
+      "slug": "methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps",
+      "title": "Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture",
-      "title": "Pitcher plant digestive enzyme secretion and insect nutrient capture",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/",
+      "slug": "arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard",
+      "title": "Arcadia and garden plans argued across two centuries at Sidley Park in Stoppard",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "restriction-endonuclease-defence-systems-guarding-bacterial-genomes",
-      "title": "Restriction endonuclease defence systems guarding bacterial genomes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/",
+      "slug": "anticoagulant-clinic-english-warfarin-inr-bleeding-advice",
+      "title": "Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "spider-dragline-silk-toughness-from-aligned-protein-nanocrystals",
-      "title": "Spider dragline silk toughness from aligned protein nanocrystals",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/",
+      "slug": "azuma-martingale-concentration-and-bounded-increment-tail-estimates",
+      "title": "Azuma martingale concentration and bounded increment tail estimates",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity",
-      "title": "Synaptic vesicle recycling at presynaptic boutons during sustained activity",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/",
+      "slug": "lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion",
+      "title": "Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

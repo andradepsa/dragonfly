@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 05:39:49 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 05:48:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21403
+- catalogo_total: 21414
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 05:39:49 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18469
+- restantes: 18470
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18469
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18470
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 05:39:49 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater
-- titulo: Noctiluca bioluminescence triggered by shear stress in seawater
+### PASS termite-mound-chimney-convection-and-nest-temperature-regulation
+- titulo: Termite mound chimney convection and nest temperature regulation
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/
 - erro: nenhum
 
-### PASS octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling
-- titulo: Octopus sucker chemotactile sensing and arm autonomy in prey handling
+### PASS thymic-selection-shaping-the-t-cell-receptor-repertoire
+- titulo: Thymic selection shaping the T cell receptor repertoire
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/
 - erro: nenhum
 
-### PASS parent-marked-methylation-dosage-control-at-imprinted-loci
-- titulo: Parent marked methylation dosage control at imprinted loci
+### PASS woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption
+- titulo: Woodpecker hyoid tongue wrapping and skull shock absorption
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/
 - erro: nenhum
 
-### PASS peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation
-- titulo: Peacock mantis dactyl club mineral armour and impact cavitation
+### PASS yeast-sup35-prion-inheritance-and-protein-conformation-memory
+- titulo: Yeast Sup35 prion inheritance and protein conformation memory
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/
 - erro: nenhum
 
-### PASS physarum-plasmodium-network-growth-toward-oat-nutrient-sources
-- titulo: Physarum plasmodium network growth toward oat nutrient sources
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/
+### PASS central-limit-theorem-berry-esseen-rates-and-third-moment-corrections
+- titulo: Central limit theorem Berry Esseen rates and third moment corrections
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/
 - erro: nenhum
 
-### PASS pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal
-- titulo: PINK1 Parkin mitophagy tagging depolarized mitochondria for removal
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/
+### PASS methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps
+- titulo: Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/
 - erro: nenhum
 
-### PASS pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture
-- titulo: Pitcher plant digestive enzyme secretion and insect nutrient capture
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/
+### PASS arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard
+- titulo: Arcadia and garden plans argued across two centuries at Sidley Park in Stoppard
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/
 - erro: nenhum
 
-### PASS restriction-endonuclease-defence-systems-guarding-bacterial-genomes
-- titulo: Restriction endonuclease defence systems guarding bacterial genomes
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/
+### PASS anticoagulant-clinic-english-warfarin-inr-bleeding-advice
+- titulo: Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/
 - erro: nenhum
 
-### PASS spider-dragline-silk-toughness-from-aligned-protein-nanocrystals
-- titulo: Spider dragline silk toughness from aligned protein nanocrystals
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/
+### PASS azuma-martingale-concentration-and-bounded-increment-tail-estimates
+- titulo: Azuma martingale concentration and bounded increment tail estimates
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/
 - erro: nenhum
 
-### PASS synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity
-- titulo: Synaptic vesicle recycling at presynaptic boutons during sustained activity
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/
+### PASS lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion
+- titulo: Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/
 - erro: nenhum
