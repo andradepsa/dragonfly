@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:43:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:52:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22314
+- catalogo_total: 22343
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:43:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18916
+- restantes: 18937
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18916
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18937
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:43:40 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte
-- titulo: Wuthering Heights and windows that divide house from moor in Bronte
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte/
+### PASS public-wifi-safety-english-warnings-captive-portals-vpn
+- titulo: Public Wi-Fi Safety in English: Warnings, Captive Portals and VPNs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/public-wifi-safety-english-warnings-captive-portals-vpn/
 - erro: nenhum
 
-### PASS keeping-a-commonplace-book-of-quotations-and-marginal-notes
-- titulo: Keeping a commonplace book of quotations and marginal notes
+### PASS app-permission-requests-english-location-camera-microphone
+- titulo: App Permission Requests in English: Location, Camera and Microphone
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/app-permission-requests-english-location-camera-microphone/
+- erro: nenhum
+
+### PASS authenticator-apps-english-backup-codes-setup-instructions
+- titulo: Authenticator Apps in English: Backup Codes and Setup Instructions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/authenticator-apps-english-backup-codes-setup-instructions/
+- erro: nenhum
+
+### PASS justamente-and-the-exact-seat-where-the-story-happened
+- titulo: Justamente and the exact seat where the story happened
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/justamente-and-the-exact-seat-where-the-story-happened/
+- erro: nenhum
+
+### PASS applying-sunscreen-evenly-before-outdoor-sport-at-noon
+- titulo: Applying sunscreen evenly before outdoor sport at noon
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-commonplace-book-of-quotations-and-marginal-notes/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/applying-sunscreen-evenly-before-outdoor-sport-at-noon/
 - erro: nenhum
 
-### PASS write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts
-- titulo: Write skew detection in serialisable booking for village sports hall courts
+### PASS quic-connection-migration-for-ambulance-telemetry-across-rural-mobile-cells
+- titulo: QUIC connection migration for ambulance telemetry across rural mobile cells
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quic-connection-migration-for-ambulance-telemetry-across-rural-mobile-cells/
 - erro: nenhum
 
-### PASS cloud-photo-backups-english-storage-quotas-sharing-links
-- titulo: Cloud Photo Backups in English: Storage Quotas and Sharing Links
+### PASS passkey-sign-in-english-prompts-recovery-trusted-devices
+- titulo: Passkey Sign-In in English: Prompts, Recovery and Trusted Devices
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cloud-photo-backups-english-storage-quotas-sharing-links/
+- url: https://andradepsa.github.io/dragonfly-english/articles/passkey-sign-in-english-prompts-recovery-trusted-devices/
 - erro: nenhum
 
-### PASS messaging-group-chats-english-blocking-reporting-muting
-- titulo: Messaging Group Chats in English: Blocking, Reporting and Muting
+### PASS cruise-embarkation-english-muster-drills-shore-excursions
+- titulo: Cruise Embarkation in English: Muster Drills and Shore Excursions
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/messaging-group-chats-english-blocking-reporting-muting/
-- erro: nenhum
-
-### PASS bbr-congestion-control-for-telehealth-video-on-congested-rural-links
-- titulo: BBR congestion control for telehealth video on congested rural links
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bbr-congestion-control-for-telehealth-video-on-congested-rural-links/
-- erro: nenhum
-
-### PASS social-profile-privacy-settings-english-audiences-tagging
-- titulo: Social Profile Privacy Settings in English: Audiences and Tagging
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/social-profile-privacy-settings-english-audiences-tagging/
-- erro: nenhum
-
-### PASS software-update-notifications-english-restart-deadlines-patches
-- titulo: Software Update Notifications in English: Restarts, Deadlines and Patches
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/software-update-notifications-english-restart-deadlines-patches/
+- url: https://andradepsa.github.io/dragonfly-english/articles/cruise-embarkation-english-muster-drills-shore-excursions/
 - erro: nenhum
