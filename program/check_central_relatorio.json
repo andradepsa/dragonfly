@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 13:14:43 -03",
+  "gerado_em": "2026-12-26 13:20:21 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22485,
+    "catalogo_total": 22496,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18967
+    "restantes": 18970
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18967",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18970",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators",
-      "title": "Cavity optomechanical sideband asymmetry in levitated nanodiamond oscillators",
+      "slug": "photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources",
+      "title": "Photonic cluster state generation in silicon nitride microring comb sources",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,25 +344,10 @@
       "erros": []
     },
     {
-      "slug": "jump-starting-a-car-with-leads-in-correct-order",
-      "title": "Jump starting a car with leads in correct order",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/jump-starting-a-car-with-leads-in-correct-order/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "possessive-determiners-in-lullaby-verses-sung-across-generations",
-      "title": "Possessive determiners in lullaby verses sung across generations",
+      "slug": "civil-registration-certificates-english-births-marriages-deaths",
+      "title": "Civil Registration Certificates in English: Births, Marriages and Deaths",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/possessive-determiners-in-lullaby-verses-sung-across-generations/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/civil-registration-certificates-english-births-marriages-deaths/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise",
-      "title": "Single photon purity degradation in gallium arsenide quantum dots under charge noise",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise/",
+      "slug": "competitive-examination-notices-public-posts-syllabus-appeals",
+      "title": "Competitive Examination Notices for Public Posts: Syllabus and Appeals",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/competitive-examination-notices-public-posts-syllabus-appeals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching",
-      "title": "Mending denim jeans at the inner thigh with sashiko stitching",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching/",
+      "slug": "condominium-meeting-minutes-english-motions-quorum-charges",
+      "title": "Condominium Meeting Minutes in English: Motions, Quorum and Charges",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/condominium-meeting-minutes-english-motions-quorum-charges/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +389,40 @@
       "erros": []
     },
     {
-      "slug": "apos-and-the-silence-that-followed-the-final-whistle",
-      "title": "Apos and the silence that followed the final whistle",
+      "slug": "lasting-powers-attorney-english-capacity-safeguards-duties",
+      "title": "Lasting Powers of Attorney in English: Capacity, Safeguards and Duties",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/lasting-powers-attorney-english-capacity-safeguards-duties/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks",
+      "title": "English for Astronomy Outreach Presenters: Telescope Nights, Light Pollution and Public Talks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "conforme-and-the-plan-adjusted-as-the-river-rose",
+      "title": "Conforme and the plan adjusted as the river rose",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/apos-and-the-silence-that-followed-the-final-whistle/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/conforme-and-the-plan-adjusted-as-the-river-rose/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators",
-      "title": "Squeezed light escape losses in periodically poled phosphate crystal resonators",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "surgical-informed-consent-forms-english-risks-alternatives-capacity",
-      "title": "Surgical Informed Consent Forms in English: Risks, Alternatives, Capacity",
+      "slug": "amount-words-grading-bakery-orders-placed-before-dawn-deliveries",
+      "title": "Amount words grading bakery orders placed before dawn deliveries",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/surgical-informed-consent-forms-english-risks-alternatives-capacity/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/amount-words-grading-bakery-orders-placed-before-dawn-deliveries/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

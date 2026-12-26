@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:14:43 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:20:21 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22485
+- catalogo_total: 22496
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:14:43 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18967
+- restantes: 18970
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18967
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18970
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:14:43 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators
-- titulo: Cavity optomechanical sideband asymmetry in levitated nanodiamond oscillators
+### PASS photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources
+- titulo: Photonic cluster state generation in silicon nitride microring comb sources
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources/
 - erro: nenhum
 
-### PASS jump-starting-a-car-with-leads-in-correct-order
-- titulo: Jump starting a car with leads in correct order
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/jump-starting-a-car-with-leads-in-correct-order/
-- erro: nenhum
-
-### PASS possessive-determiners-in-lullaby-verses-sung-across-generations
-- titulo: Possessive determiners in lullaby verses sung across generations
+### PASS civil-registration-certificates-english-births-marriages-deaths
+- titulo: Civil Registration Certificates in English: Births, Marriages and Deaths
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/possessive-determiners-in-lullaby-verses-sung-across-generations/
+- url: https://andradepsa.github.io/dragonfly-english/articles/civil-registration-certificates-english-births-marriages-deaths/
 - erro: nenhum
 
-### PASS single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise
-- titulo: Single photon purity degradation in gallium arsenide quantum dots under charge noise
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise/
+### PASS competitive-examination-notices-public-posts-syllabus-appeals
+- titulo: Competitive Examination Notices for Public Posts: Syllabus and Appeals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/competitive-examination-notices-public-posts-syllabus-appeals/
 - erro: nenhum
 
-### PASS mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching
-- titulo: Mending denim jeans at the inner thigh with sashiko stitching
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching/
+### PASS condominium-meeting-minutes-english-motions-quorum-charges
+- titulo: Condominium Meeting Minutes in English: Motions, Quorum and Charges
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/condominium-meeting-minutes-english-motions-quorum-charges/
 - erro: nenhum
 
-### PASS apos-and-the-silence-that-followed-the-final-whistle
-- titulo: Apos and the silence that followed the final whistle
+### PASS lasting-powers-attorney-english-capacity-safeguards-duties
+- titulo: Lasting Powers of Attorney in English: Capacity, Safeguards and Duties
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/lasting-powers-attorney-english-capacity-safeguards-duties/
+- erro: nenhum
+
+### PASS astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks
+- titulo: English for Astronomy Outreach Presenters: Telescope Nights, Light Pollution and Public Talks
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks/
+- erro: nenhum
+
+### PASS conforme-and-the-plan-adjusted-as-the-river-rose
+- titulo: Conforme and the plan adjusted as the river rose
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/apos-and-the-silence-that-followed-the-final-whistle/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/conforme-and-the-plan-adjusted-as-the-river-rose/
 - erro: nenhum
 
-### PASS squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators
-- titulo: Squeezed light escape losses in periodically poled phosphate crystal resonators
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators/
-- erro: nenhum
-
-### PASS surgical-informed-consent-forms-english-risks-alternatives-capacity
-- titulo: Surgical Informed Consent Forms in English: Risks, Alternatives, Capacity
+### PASS amount-words-grading-bakery-orders-placed-before-dawn-deliveries
+- titulo: Amount words grading bakery orders placed before dawn deliveries
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/surgical-informed-consent-forms-english-risks-alternatives-capacity/
+- url: https://andradepsa.github.io/dragonfly-english/articles/amount-words-grading-bakery-orders-placed-before-dawn-deliveries/
 - erro: nenhum
