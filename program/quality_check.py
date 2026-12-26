@@ -370,6 +370,35 @@ def quality_report(a):
         hard.append(f"reference(s) {[f'[{i}]' for i in _uncited]} never cited in the text; cite each listed reference at least once or remove it and renumber in first-citation order")
     if refs and len(_ontopic) < 0.4 * len(refs):
         hard.append(f"generic/off-topic references: only {len(_ontopic)}/{len(refs)} reference titles are about this theme (title/keywords); replace off-topic references {[f'[{i}]' for i in _offtopic]} with references about the exact theme and cite each in the text")
+    # Extra safe quality gates (Paulo 2026-12-26), only clear cases so
+    # good papers are not barred by false alarm.
+    _broken = re.findall(r"\b(?:is|are|was|were)\s+(?:a|an|the)\s+(?:during|between|among|within|across)\b|\b(?:parties|studies|results|findings|systems|methods)\s+is\b|\b(the|a|an|of|to|in)\s+\1\b",
+                         (abstract + " " + body).lower())
+    if _broken:
+        hard.append("broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English")
+    _first = next((c for c in abstract.strip() if c.isalpha()), "")
+    if _first and _first.islower():
+        hard.append("abstract starts with a lowercase letter (proper name in lowercase); capitalize the first word of the abstract")
+    if concl and _topic and not (_topic_words(concl) & _topic):
+        hard.append("generic template conclusion: the Conclusion mentions no distinctive word from the title/keywords; rewrite it about this exact theme and its results")
+    _table_errors = []
+    for _t in a.get("tables", []) if isinstance(a.get("tables"), list) else []:
+        _rows = _t.get("rows", []) if isinstance(_t, dict) else []
+        if not _rows:
+            continue
+        _labels = [str(r[0]).strip().lower() for r in _rows[1:] if isinstance(r, list) and r]
+        if len(_labels) != len(set(_labels)):
+            _table_errors.append("duplicate row label (swapped/duplicated indicator)")
+        _head = [str(h) for h in _rows[0]] if isinstance(_rows[0], list) else []
+        for _ci, _h in enumerate(_head):
+            if "%" in _h or "percent" in _h.lower():
+                for _r in _rows[1:]:
+                    if isinstance(_r, list) and _ci < len(_r):
+                        _m = re.search(r"\d+(?:\.\d+)?", str(_r[_ci]))
+                        if _m and float(_m.group()) > 100:
+                            _table_errors.append(f"percentage over 100 in column {_h!r}: {_r[_ci]!r} (swapped indicator)")
+    if _table_errors:
+        hard.append("table indicator error: " + "; ".join(sorted(set(_table_errors))) + "; fix the table values/labels")
     return {"score": score, "min_score": MIN_SCORE,
             "criterion_min_fraction": CRITERION_MIN,
             "weak_criteria": weak, "hard_failures": hard,
