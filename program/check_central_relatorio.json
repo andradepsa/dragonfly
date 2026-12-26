@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:46:16 -03",
+  "gerado_em": "2026-12-26 12:53:53 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22425,
+    "catalogo_total": 22468,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18947
+    "restantes": 18982
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18947",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18982",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,115 +329,115 @@
       ]
     },
     {
-      "slug": "personal-tax-returns-english-allowances-deductions-penalties",
-      "title": "Personal Tax Returns in English: Allowances, Deductions and Penalties",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/personal-tax-returns-english-allowances-deductions-penalties/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys",
-      "title": "Active contour segmentation for lichen growth photographs on gravestone surveys",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "preposition-stranding-in-songs-about-leaving-home-towns-behind",
-      "title": "Preposition stranding in songs about leaving home towns behind",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/preposition-stranding-in-songs-about-leaving-home-towns-behind/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "harbour-pilots-boarding-tankers-in-rough-seas",
-      "title": "Harbour pilots boarding tankers in rough seas",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/harbour-pilots-boarding-tankers-in-rough-seas/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crossing-a-busy-road-with-a-child-at-a-zebra-crossing",
-      "title": "Crossing a busy road with a child at a zebra crossing",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/crossing-a-busy-road-with-a-child-at-a-zebra-crossing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "longe-de-and-distance-measured-in-more-than-kilometres",
-      "title": "Longe de and distance measured in more than kilometres",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/longe-de-and-distance-measured-in-more-than-kilometres/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization",
-      "title": "Chiral plasmon resonance in twisted gold nanorod dimers under circular polarization",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990",
-      "title": "Manaus Free Trade Zone: Industry, Migration and Amazonian Development, 1967-1990",
+      "slug": "navigation-araguaia-river-steamers-rapids-frontier-trade-1860-1930",
+      "title": "Navigation on the Araguaia River: Steamers, Rapids and Frontier Trade, 1860-1930",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/navigation-araguaia-river-steamers-rapids-frontier-trade-1860-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cattle-ranching-pantanal-floods-peons-wetland-estates-1850-1950",
+      "title": "Cattle Ranching in the Pantanal: Floods, Peons and Wetland Estates, 1850-1950",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cattle-ranching-pantanal-floods-peons-wetland-estates-1850-1950/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nominalised-verbs-in-council-minutes-about-road-resurfacing-delays",
+      "title": "Nominalised verbs in council minutes about road resurfacing delays",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/nominalised-verbs-in-council-minutes-about-road-resurfacing-delays/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plasmonic-nanocavity-strong-coupling-in-gold-nanoparticle-on-mirror-geometries",
+      "title": "Plasmonic nanocavity strong coupling in gold nanoparticle on mirror geometries",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanocavity-strong-coupling-in-gold-nanoparticle-on-mirror-geometries/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peoples-upper-xingu-first-contacts-villas-boas-park-creation-1943-1961",
+      "title": "Peoples of the Upper Xingu: First Contacts, the Villas Boas Brothers and Park Creation, 1943-1961",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peoples-upper-xingu-first-contacts-villas-boas-park-creation-1943-1961/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "march-to-west-vargas-colonisation-frontier-propaganda-central-brazil-1938-1945",
+      "title": "The March to the West: Vargas, Colonisation and Frontier Propaganda in Central Brazil, 1938-1945",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/march-to-west-vargas-colonisation-frontier-propaganda-central-brazil-1938-1945/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "resonance-sensing-in-titanium-dioxide-nanodisk-arrays-under-aqueous-immersion",
+      "title": "Resonance sensing in titanium dioxide nanodisk arrays under aqueous immersion",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/resonance-sensing-in-titanium-dioxide-nanodisk-arrays-under-aqueous-immersion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "candangos-built-brasilia-migration-camps-labour-new-capital-1956-1960",
+      "title": "Candangos Who Built Brasilia: Migration, Camps and Labour in the New Capital, 1956-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/candangos-built-brasilia-migration-camps-labour-new-capital-1956-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

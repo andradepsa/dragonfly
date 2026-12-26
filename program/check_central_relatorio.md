@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:46:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:53:53 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22425
+- catalogo_total: 22468
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:46:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18947
+- restantes: 18982
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18947
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18982
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:46:16 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS personal-tax-returns-english-allowances-deductions-penalties
-- titulo: Personal Tax Returns in English: Allowances, Deductions and Penalties
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/personal-tax-returns-english-allowances-deductions-penalties/
-- erro: nenhum
-
-### PASS active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys
-- titulo: Active contour segmentation for lichen growth photographs on gravestone surveys
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/active-contour-segmentation-for-lichen-growth-photographs-on-gravestone-surveys/
-- erro: nenhum
-
-### PASS preposition-stranding-in-songs-about-leaving-home-towns-behind
-- titulo: Preposition stranding in songs about leaving home towns behind
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/preposition-stranding-in-songs-about-leaving-home-towns-behind/
-- erro: nenhum
-
-### PASS harbour-pilots-boarding-tankers-in-rough-seas
-- titulo: Harbour pilots boarding tankers in rough seas
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/harbour-pilots-boarding-tankers-in-rough-seas/
-- erro: nenhum
-
-### PASS crossing-a-busy-road-with-a-child-at-a-zebra-crossing
-- titulo: Crossing a busy road with a child at a zebra crossing
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/crossing-a-busy-road-with-a-child-at-a-zebra-crossing/
-- erro: nenhum
-
-### PASS longe-de-and-distance-measured-in-more-than-kilometres
-- titulo: Longe de and distance measured in more than kilometres
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/longe-de-and-distance-measured-in-more-than-kilometres/
-- erro: nenhum
-
-### PASS chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization
-- titulo: Chiral plasmon resonance in twisted gold nanorod dimers under circular polarization
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/chiral-plasmon-resonance-in-twisted-gold-nanorod-dimers-under-circular-polarization/
-- erro: nenhum
-
-### PASS manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990
-- titulo: Manaus Free Trade Zone: Industry, Migration and Amazonian Development, 1967-1990
+### PASS navigation-araguaia-river-steamers-rapids-frontier-trade-1860-1930
+- titulo: Navigation on the Araguaia River: Steamers, Rapids and Frontier Trade, 1860-1930
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manaus-free-trade-zone-industry-migration-amazonian-development-1967-1990/
+- url: https://andradepsa.github.io/dragonfly-history/articles/navigation-araguaia-river-steamers-rapids-frontier-trade-1860-1930/
+- erro: nenhum
+
+### PASS cattle-ranching-pantanal-floods-peons-wetland-estates-1850-1950
+- titulo: Cattle Ranching in the Pantanal: Floods, Peons and Wetland Estates, 1850-1950
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cattle-ranching-pantanal-floods-peons-wetland-estates-1850-1950/
+- erro: nenhum
+
+### PASS nominalised-verbs-in-council-minutes-about-road-resurfacing-delays
+- titulo: Nominalised verbs in council minutes about road resurfacing delays
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/nominalised-verbs-in-council-minutes-about-road-resurfacing-delays/
+- erro: nenhum
+
+### PASS plasmonic-nanocavity-strong-coupling-in-gold-nanoparticle-on-mirror-geometries
+- titulo: Plasmonic nanocavity strong coupling in gold nanoparticle on mirror geometries
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanocavity-strong-coupling-in-gold-nanoparticle-on-mirror-geometries/
+- erro: nenhum
+
+### PASS peoples-upper-xingu-first-contacts-villas-boas-park-creation-1943-1961
+- titulo: Peoples of the Upper Xingu: First Contacts, the Villas Boas Brothers and Park Creation, 1943-1961
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/peoples-upper-xingu-first-contacts-villas-boas-park-creation-1943-1961/
+- erro: nenhum
+
+### PASS march-to-west-vargas-colonisation-frontier-propaganda-central-brazil-1938-1945
+- titulo: The March to the West: Vargas, Colonisation and Frontier Propaganda in Central Brazil, 1938-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/march-to-west-vargas-colonisation-frontier-propaganda-central-brazil-1938-1945/
+- erro: nenhum
+
+### PASS resonance-sensing-in-titanium-dioxide-nanodisk-arrays-under-aqueous-immersion
+- titulo: Resonance sensing in titanium dioxide nanodisk arrays under aqueous immersion
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/resonance-sensing-in-titanium-dioxide-nanodisk-arrays-under-aqueous-immersion/
+- erro: nenhum
+
+### PASS candangos-built-brasilia-migration-camps-labour-new-capital-1956-1960
+- titulo: Candangos Who Built Brasilia: Migration, Camps and Labour in the New Capital, 1956-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/candangos-built-brasilia-migration-camps-labour-new-capital-1956-1960/
 - erro: nenhum
