@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 10:07:15 -03",
+  "gerado_em": "2026-12-26 10:13:01 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22175,
+    "catalogo_total": 22187,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18897
+    "restantes": 18901
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18897",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18901",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "art-criticism-english-exhibition-reviews-evidence-comparison-verdict",
-      "title": "Art Criticism in English: Exhibition Reviews, Evidence, Comparison and the Earned Verdict",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/art-criticism-english-exhibition-reviews-evidence-comparison-verdict/",
+      "slug": "knowledge-distillation-for-animal-camera-trap-labelling",
+      "title": "Knowledge distillation for animal camera trap labelling",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/knowledge-distillation-for-animal-camera-trap-labelling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,55 @@
       "erros": []
     },
     {
-      "slug": "stringing-a-recurve-bow-and-setting-brace-height",
-      "title": "Stringing a recurve bow and setting brace height",
+      "slug": "hand-signals-calls-english-group-cycling-rides-road-safety",
+      "title": "Hand Signals and Calls in English for Group Cycling Rides: Hazards, Rotation and Road Safety",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hand-signals-calls-english-group-cycling-rides-road-safety/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marathon-pacemaker-communication-english-split-calls-crowds",
+      "title": "Marathon Pacemaker Communication in English: Split Calls, Crowd Noise and Group Cohesion",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/marathon-pacemaker-communication-english-split-calls-crowds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "open-water-swimming-safety-briefings-english-race-starts",
+      "title": "Open Water Swimming Safety Briefings in English before Race Starts: Currents, Buoys and Rescue Signals",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/open-water-swimming-safety-briefings-english-race-starts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cutting-hair-at-home-with-clippers-and-graded-guards",
+      "title": "Cutting hair at home with clippers and graded guards",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stringing-a-recurve-bow-and-setting-brace-height/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-hair-at-home-with-clippers-and-graded-guards/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "drift-detection-for-payment-fraud-models-under-seasonal-change",
-      "title": "Drift detection for payment fraud models under seasonal change",
+      "slug": "index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places",
+      "title": "Index selection for archive catalogue searches mixing names dates and places",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/drift-detection-for-payment-fraud-models-under-seasonal-change/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "photojournalism-caption-verification-english-wire-desks-date-place",
-      "title": "Photojournalism Caption Verification in English: Wire Desks, Date, Place and Context",
+      "slug": "spotting-commands-english-strength-training-gym-safety",
+      "title": "Spotting Commands in English for Strength Training: Bar Path, Rack Safety and Partner Trust",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/photojournalism-caption-verification-english-wire-desks-date-place/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/spotting-commands-english-strength-training-gym-safety/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,55 +434,10 @@
       "erros": []
     },
     {
-      "slug": "stage-managers-prompt-book-english-cue-calling-theatre-backstage",
-      "title": "Stage Managers and the Prompt Book in English: Cue Calling, Safety and Backstage Trust",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/stage-managers-prompt-book-english-cue-calling-theatre-backstage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "contextual-bandits-for-hint-selection-in-algebra-tutoring-software",
-      "title": "Contextual bandits for hint selection in algebra tutoring software",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/contextual-bandits-for-hint-selection-in-algebra-tutoring-software/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cheesemongers-english-ripening-rind-care-guided-tasting-retail",
-      "title": "Cheesemongers English: Ripening, Rind Care and Guided Tasting for Retail Customers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cheesemongers-english-ripening-rind-care-guided-tasting-retail/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "orienteering-map-briefings-english-forest-navigation-events",
-      "title": "Orienteering Map Briefings in English for Forest Events: Contours, Control Descriptions and Route Choice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/orienteering-map-briefings-english-forest-navigation-events/",
+      "slug": "a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony",
+      "title": "A vontade and ease at a table where nobody stands on ceremony",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

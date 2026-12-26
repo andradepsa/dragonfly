@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22175,
+  "catalog_total": 22187,
   "checked_total": 18621,
-  "failed": 15348,
-  "passed": 3273,
-  "remaining_never_checked": 3554,
-  "updated_at": "2026-12-26T13:07:15Z"
+  "failed": 15340,
+  "passed": 3281,
+  "remaining_never_checked": 3566,
+  "updated_at": "2026-12-26T13:13:01Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -2661,15 +2661,13 @@
    "title": "A voicemail novel of estranged brothers after a funeral"
   },
   "a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony": {
-   "central_url": "https://d-fly.pages.dev/articles/a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony/"
-   ],
+   "errors": [],
    "fingerprint": "1a8dd7df1e7f1e9c",
    "published_at": "2026-12-23T11:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A vontade and ease at a table where nobody stands on ceremony"
   },
   "a-wallet-returned-from-a-night-bus-bench-with-every-note-inside": {
@@ -53643,7 +53641,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57374,7 +57372,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -58838,15 +58836,13 @@
    "title": "Cutscenes, Skipping, and Cinematic Control of Pacing"
   },
   "cutting-hair-at-home-with-clippers-and-graded-guards": {
-   "central_url": "https://d-fly.pages.dev/articles/cutting-hair-at-home-with-clippers-and-graded-guards/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-hair-at-home-with-clippers-and-graded-guards/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cutting-hair-at-home-with-clippers-and-graded-guards/"
-   ],
+   "errors": [],
    "fingerprint": "0b0e21d3e27f92d0",
    "published_at": "2026-12-23T11:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cutting hair at home with clippers and graded guards"
   },
   "cutting-in-paint-along-a-ceiling-line-without-tape": {
@@ -68141,7 +68137,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -82338,7 +82334,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91669,7 +91665,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91920,7 +91916,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95415,7 +95411,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -96621,15 +96617,13 @@
    "title": "Why hand sanitiser gel feels cool and works: ethanol, water, carbomer and protein denaturation"
   },
   "hand-signals-calls-english-group-cycling-rides-road-safety": {
-   "central_url": "https://d-fly.pages.dev/articles/hand-signals-calls-english-group-cycling-rides-road-safety/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hand-signals-calls-english-group-cycling-rides-road-safety/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/hand-signals-calls-english-group-cycling-rides-road-safety/"
-   ],
+   "errors": [],
    "fingerprint": "2fe5dc7dc2edcf4e",
    "published_at": "2026-12-23T11:37:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hand Signals and Calls in English for Group Cycling Rides: Hazards, Rotation and Road Safety"
   },
   "handwashing-hygiene-infection-prevention": {
@@ -105385,15 +105379,13 @@
    "title": "The independent journalist who publishes directly online without a newsroom: freedom, verification and precarity"
   },
   "index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places": {
-   "central_url": "https://d-fly.pages.dev/articles/index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places/"
-   ],
+   "errors": [],
    "fingerprint": "7b609ce372d065fa",
    "published_at": "2026-12-23T11:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Index selection for archive catalogue searches mixing names dates and places"
   },
   "index-selectivity-guesses-that-mislead-a-query-planner-at-harvest-time": {
@@ -112974,15 +112966,13 @@
    "title": "Knowledge distillation for a bird call recogniser on a solar recorder"
   },
   "knowledge-distillation-for-animal-camera-trap-labelling": {
-   "central_url": "https://d-fly.pages.dev/articles/knowledge-distillation-for-animal-camera-trap-labelling/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/knowledge-distillation-for-animal-camera-trap-labelling/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/knowledge-distillation-for-animal-camera-trap-labelling/"
-   ],
+   "errors": [],
    "fingerprint": "0b78fc94bd81fdb9",
    "published_at": "2026-12-23T11:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Knowledge distillation for animal camera trap labelling"
   },
   "knowledge-first-factivity-williamson": {
@@ -124346,15 +124336,13 @@
    "title": "Marathon pace drift across the second half of a city race"
   },
   "marathon-pacemaker-communication-english-split-calls-crowds": {
-   "central_url": "https://d-fly.pages.dev/articles/marathon-pacemaker-communication-english-split-calls-crowds/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/marathon-pacemaker-communication-english-split-calls-crowds/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/marathon-pacemaker-communication-english-split-calls-crowds/"
-   ],
+   "errors": [],
    "fingerprint": "1e846d09101ee57a",
    "published_at": "2026-12-23T11:37:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marathon Pacemaker Communication in English: Split Calls, Crowd Noise and Group Cohesion"
   },
   "marathon-runners-charity-vests-suffering-converted-public-virtue": {
@@ -131223,7 +131211,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -141781,15 +141769,13 @@
    "title": "Open Source Commons: Maintenance Labour Behind Free Software"
   },
   "open-water-swimming-safety-briefings-english-race-starts": {
-   "central_url": "https://d-fly.pages.dev/articles/open-water-swimming-safety-briefings-english-race-starts/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/open-water-swimming-safety-briefings-english-race-starts/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/open-water-swimming-safety-briefings-english-race-starts/"
-   ],
+   "errors": [],
    "fingerprint": "331cb31924379648",
    "published_at": "2026-12-23T11:37:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Open Water Swimming Safety Briefings in English before Race Starts: Currents, Buoys and Rescue Signals"
   },
   "open-world-map-markers-exploration-curiosity": {
@@ -162365,7 +162351,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -175000,7 +174986,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -179123,7 +179109,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180908,7 +180894,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -184379,7 +184365,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -190553,15 +190539,13 @@
    "title": "Spotting a scam message that asks for bank codes"
   },
   "spotting-commands-english-strength-training-gym-safety": {
-   "central_url": "https://d-fly.pages.dev/articles/spotting-commands-english-strength-training-gym-safety/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/spotting-commands-english-strength-training-gym-safety/",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/spotting-commands-english-strength-training-gym-safety/"
-   ],
+   "errors": [],
    "fingerprint": "cd39979ddcf122f0",
    "published_at": "2026-12-23T11:36:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spotting Commands in English for Strength Training: Bar Path, Rack Safety and Partner Trust"
   },
   "spotting-phishing-messages-that-imitate-bank-alerts": {
@@ -204486,7 +204470,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -209091,7 +209075,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209700,7 +209684,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -210521,7 +210505,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T13:07:15Z",
+   "checked_at": "2026-12-26T13:13:01Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
