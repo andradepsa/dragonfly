@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:36:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:39:55 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21888
+- catalogo_total: 21891
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:36:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18730
+- restantes: 18725
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18730
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18725
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:36:29 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers
-- titulo: Tough constructions in cookbook headnotes promising easy weeknight suppers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers/
-- erro: nenhum
-
-### PASS cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution
-- titulo: Cannizzaro disproportionation of benzaldehyde in concentrated potassium hydroxide solution
+### PASS nitration-of-methyl-benzoate-with-mixed-acid-and-meta-directing-ester-control
+- titulo: Nitration of methyl benzoate with mixed acid and meta directing ester control
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-of-methyl-benzoate-with-mixed-acid-and-meta-directing-ester-control/
 - erro: nenhum
 
-### PASS synthetic-biology-genetic-circuit-design-principles
-- titulo: Genetic Circuits Implement Logic and Memory in Living Cells
+### PASS byzantine-silk-guilds-book-of-eparch-constantinople
+- titulo: Silk under Supervision: Byzantine Guilds, the Book of the Eparch and Urban Order in Constantinople
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/byzantine-silk-guilds-book-of-eparch-constantinople/
+- erro: nenhum
+
+### PASS sperm-storage-queen-ant-colony-lifetime-supply
+- titulo: Ant Queens Store Lifetime Sperm Supplies from a Single Mating Flight
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/synthetic-biology-genetic-circuit-design-principles/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sperm-storage-queen-ant-colony-lifetime-supply/
 - erro: nenhum
 
-### PASS sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents
-- titulo: Sandmeyer replacement of diazonium groups by chloride using copper chloride reagents
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents/
+### PASS via-anchieta-escarpment-highway-santos-plateau-1939-1953
+- titulo: Concrete on the Escarpment: The Via Anchieta Highway between Santos and the Plateau, 1939-1953
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/via-anchieta-escarpment-highway-santos-plateau-1939-1953/
 - erro: nenhum
 
-### PASS draught-proofing-a-front-door-with-brush-strip-seals
-- titulo: Draught sealing a front door with brush strip seals
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/draught-proofing-a-front-door-with-brush-strip-seals/
-- erro: nenhum
-
-### PASS stem-cell-niche-want-signalling-intestinal-renewal
-- titulo: Wnt Signalling from the Niche Maintains Intestinal Stem Cell Identity
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/stem-cell-niche-want-signalling-intestinal-renewal/
-- erro: nenhum
-
-### PASS jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices
-- titulo: Jordan block chains and generalized eigenspaces for defective matrices
+### PASS perron-eigenvector-positivity-for-irreducible-nonnegative-matrices-and-spectral-radius
+- titulo: Perron eigenvector positivity for irreducible nonnegative matrices and spectral radius
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/perron-eigenvector-positivity-for-irreducible-nonnegative-matrices-and-spectral-radius/
 - erro: nenhum
 
-### PASS fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal
-- titulo: Fronting of adverbials in sports headlines after a late winning goal
+### PASS dar-branco-and-the-blank-that-swallows-a-rehearsed-speech
+- titulo: Dar branco and the blank that swallows a rehearsed speech
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-branco-and-the-blank-that-swallows-a-rehearsed-speech/
+- erro: nenhum
+
+### PASS collective-nouns-for-animals-in-nature-guide-entries-beside-wetland-hides
+- titulo: Collective nouns for animals in nature guide entries beside wetland hides
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal/
+- url: https://andradepsa.github.io/dragonfly-english/articles/collective-nouns-for-animals-in-nature-guide-entries-beside-wetland-hides/
+- erro: nenhum
+
+### PASS bromination-of-acetanilide-with-bromine-in-acetic-acid-toward-para-substituted-product
+- titulo: Bromination of acetanilide with bromine in acetic acid toward para substituted product
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bromination-of-acetanilide-with-bromine-in-acetic-acid-toward-para-substituted-product/
 - erro: nenhum

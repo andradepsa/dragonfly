@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 08:36:29 -03",
+  "gerado_em": "2026-12-26 08:39:55 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21888,
+    "catalogo_total": 21891,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18730
+    "restantes": 18725
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18730",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18725",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers",
-      "title": "Tough constructions in cookbook headnotes promising easy weeknight suppers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution",
-      "title": "Cannizzaro disproportionation of benzaldehyde in concentrated potassium hydroxide solution",
+      "slug": "nitration-of-methyl-benzoate-with-mixed-acid-and-meta-directing-ester-control",
+      "title": "Nitration of methyl benzoate with mixed acid and meta directing ester control",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-of-methyl-benzoate-with-mixed-acid-and-meta-directing-ester-control/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,25 @@
       "erros": []
     },
     {
-      "slug": "synthetic-biology-genetic-circuit-design-principles",
-      "title": "Genetic Circuits Implement Logic and Memory in Living Cells",
+      "slug": "byzantine-silk-guilds-book-of-eparch-constantinople",
+      "title": "Silk under Supervision: Byzantine Guilds, the Book of the Eparch and Urban Order in Constantinople",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/byzantine-silk-guilds-book-of-eparch-constantinople/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sperm-storage-queen-ant-colony-lifetime-supply",
+      "title": "Ant Queens Store Lifetime Sperm Supplies from a Single Mating Flight",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/synthetic-biology-genetic-circuit-design-principles/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sperm-storage-queen-ant-colony-lifetime-supply/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents",
-      "title": "Sandmeyer replacement of diazonium groups by chloride using copper chloride reagents",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents/",
+      "slug": "via-anchieta-escarpment-highway-santos-plateau-1939-1953",
+      "title": "Concrete on the Escarpment: The Via Anchieta Highway between Santos and the Plateau, 1939-1953",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/via-anchieta-escarpment-highway-santos-plateau-1939-1953/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,40 +389,10 @@
       "erros": []
     },
     {
-      "slug": "draught-proofing-a-front-door-with-brush-strip-seals",
-      "title": "Draught sealing a front door with brush strip seals",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/draught-proofing-a-front-door-with-brush-strip-seals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stem-cell-niche-want-signalling-intestinal-renewal",
-      "title": "Wnt Signalling from the Niche Maintains Intestinal Stem Cell Identity",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stem-cell-niche-want-signalling-intestinal-renewal/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices",
-      "title": "Jordan block chains and generalized eigenspaces for defective matrices",
+      "slug": "perron-eigenvector-positivity-for-irreducible-nonnegative-matrices-and-spectral-radius",
+      "title": "Perron eigenvector positivity for irreducible nonnegative matrices and spectral radius",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/perron-eigenvector-positivity-for-irreducible-nonnegative-matrices-and-spectral-radius/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +404,40 @@
       "erros": []
     },
     {
-      "slug": "fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal",
-      "title": "Fronting of adverbials in sports headlines after a late winning goal",
+      "slug": "dar-branco-and-the-blank-that-swallows-a-rehearsed-speech",
+      "title": "Dar branco and the blank that swallows a rehearsed speech",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-branco-and-the-blank-that-swallows-a-rehearsed-speech/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "collective-nouns-for-animals-in-nature-guide-entries-beside-wetland-hides",
+      "title": "Collective nouns for animals in nature guide entries beside wetland hides",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/collective-nouns-for-animals-in-nature-guide-entries-beside-wetland-hides/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bromination-of-acetanilide-with-bromine-in-acetic-acid-toward-para-substituted-product",
+      "title": "Bromination of acetanilide with bromine in acetic acid toward para substituted product",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/bromination-of-acetanilide-with-bromine-in-acetic-acid-toward-para-substituted-product/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
