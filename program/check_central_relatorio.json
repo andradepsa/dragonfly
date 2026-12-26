@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 14:14:20 -03",
+  "gerado_em": "2026-12-26 14:18:29 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22685,
+    "catalogo_total": 22692,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19087
+    "restantes": 19086
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19087",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19086",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,70 +329,10 @@
       ]
     },
     {
-      "slug": "artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders",
-      "title": "Artisan Bakers English: Fermentation Timing, Flour Variability and Wholesale Orders",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication",
-      "title": "Specialty Baristas English: Extraction Diagnosis, Milk Texture and Queue Communication",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice",
-      "title": "Cellar Sommeliers English: Fault Detection, Decanting Choices and Honest Bottle Advice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers",
-      "title": "Industrial Kitchen Chefs English: Brigade Orders, Allergen Escalation and Shift Handovers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases",
-      "title": "Weyl node separation in tantalum arsenide crystals from quantum oscillation phases",
+      "slug": "spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning",
+      "title": "Spin liquid continuum in ruthenium chloride honeycomb layers under magnetic tuning",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +344,25 @@
       "erros": []
     },
     {
-      "slug": "dividing-overgrown-hostas-in-shaded-beds-during-early-spring",
-      "title": "Dividing overgrown hostas in shaded beds during early spring",
+      "slug": "gupta-era-temple-grants-and-village-assemblies-in-central-india",
+      "title": "Gupta era temple grants and village assemblies in central India",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/gupta-era-temple-grants-and-village-assemblies-in-central-india/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mucking-out-a-stable-and-laying-fresh-straw-bedding",
+      "title": "Mucking out a stable and laying fresh straw bedding",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-overgrown-hostas-in-shaded-beds-during-early-spring/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mucking-out-a-stable-and-laying-fresh-straw-bedding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "no-entanto-and-the-turn-that-resists-an-easy-conclusion",
-      "title": "No entanto and the turn that resists an easy conclusion",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/no-entanto-and-the-turn-that-resists-an-easy-conclusion/",
+      "slug": "optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants",
+      "title": "visual current occlusion handling for conveyor belt defect spotting in bottling plants",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +389,55 @@
       "erros": []
     },
     {
-      "slug": "present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls",
-      "title": "Present perfect continuous complaints in tenant letters about damp walls",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls/",
+      "slug": "quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning",
+      "title": "Quantum critical scaling in ytterbium rhodium silicide near zero temperature tuning",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank",
+      "title": "Taxi drivers keeping queue discipline at an airport terminal rank",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response",
+      "title": "Heavy electron coherence temperature in cerium cobalt indium crystals from Hall response",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nuclear-non-proliferation-treaty-1968-bargain-atoms",
+      "title": "The Nuclear Non-Proliferation Treaty of 1968 and the Bargain over Atoms",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nuclear-non-proliferation-treaty-1968-bargain-atoms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

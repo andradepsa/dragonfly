@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:14:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:18:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22685
+- catalogo_total: 22692
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:14:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19087
+- restantes: 19086
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19087
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19086
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:14:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders
-- titulo: Artisan Bakers English: Fermentation Timing, Flour Variability and Wholesale Orders
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders/
-- erro: nenhum
-
-### PASS specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication
-- titulo: Specialty Baristas English: Extraction Diagnosis, Milk Texture and Queue Communication
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication/
-- erro: nenhum
-
-### PASS cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice
-- titulo: Cellar Sommeliers English: Fault Detection, Decanting Choices and Honest Bottle Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice/
-- erro: nenhum
-
-### PASS industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers
-- titulo: Industrial Kitchen Chefs English: Brigade Orders, Allergen Escalation and Shift Handovers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers/
-- erro: nenhum
-
-### PASS weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases
-- titulo: Weyl node separation in tantalum arsenide crystals from quantum oscillation phases
+### PASS spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning
+- titulo: Spin liquid continuum in ruthenium chloride honeycomb layers under magnetic tuning
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning/
 - erro: nenhum
 
-### PASS dividing-overgrown-hostas-in-shaded-beds-during-early-spring
-- titulo: Dividing overgrown hostas in shaded beds during early spring
+### PASS gupta-era-temple-grants-and-village-assemblies-in-central-india
+- titulo: Gupta era temple grants and village assemblies in central India
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/gupta-era-temple-grants-and-village-assemblies-in-central-india/
+- erro: nenhum
+
+### PASS mucking-out-a-stable-and-laying-fresh-straw-bedding
+- titulo: Mucking out a stable and laying fresh straw bedding
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-overgrown-hostas-in-shaded-beds-during-early-spring/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mucking-out-a-stable-and-laying-fresh-straw-bedding/
 - erro: nenhum
 
-### PASS no-entanto-and-the-turn-that-resists-an-easy-conclusion
-- titulo: No entanto and the turn that resists an easy conclusion
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/no-entanto-and-the-turn-that-resists-an-easy-conclusion/
+### PASS optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants
+- titulo: visual current occlusion handling for conveyor belt defect spotting in bottling plants
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants/
 - erro: nenhum
 
-### PASS present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls
-- titulo: Present perfect continuous complaints in tenant letters about damp walls
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls/
+### PASS quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning
+- titulo: Quantum critical scaling in ytterbium rhodium silicide near zero temperature tuning
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning/
+- erro: nenhum
+
+### PASS taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank
+- titulo: Taxi drivers keeping queue discipline at an airport terminal rank
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank/
+- erro: nenhum
+
+### PASS heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response
+- titulo: Heavy electron coherence temperature in cerium cobalt indium crystals from Hall response
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response/
+- erro: nenhum
+
+### PASS nuclear-non-proliferation-treaty-1968-bargain-atoms
+- titulo: The Nuclear Non-Proliferation Treaty of 1968 and the Bargain over Atoms
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nuclear-non-proliferation-treaty-1968-bargain-atoms/
 - erro: nenhum
