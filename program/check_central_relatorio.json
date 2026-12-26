@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 22:41:39 -03",
+  "gerado_em": "2026-12-25 22:48:56 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20854,
+    "catalogo_total": 20866,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18482
+    "restantes": 18472
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18482",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18472",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,310 +77,10 @@
       ]
     },
     {
-      "slug": "surat-customs-brokers-mughal-port-trade-1572-1680",
-      "title": "Surat Customs Brokers and Mughal Port Trade, 1572-1680",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/surat-customs-brokers-mughal-port-trade-1572-1680/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "iodometric-titration-of-copper-sulfate-using-potassium-iodide-and-thiosulfate-endpoint-detection",
-      "title": "Iodometric titration of copper sulfate using potassium iodide and thiosulfate endpoint detection",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/iodometric-titration-of-copper-sulfate-using-potassium-iodide-and-thiosulfate-endpoint-detection/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hawaiian-ahupuaa-land-divisions-and-fishpond-labour-at-heeia",
-      "title": "Hawaiian ahupuaa land divisions and fishpond labour at Heeia",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hawaiian-ahupuaa-land-divisions-and-fishpond-labour-at-heeia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "municipal-traffic-inspectors-bus-stop-regulation-brazil-1920-1980",
-      "title": "Municipal Traffic Inspectors and Bus Stop Regulation in Brazil, 1920-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/municipal-traffic-inspectors-bus-stop-regulation-brazil-1920-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "suburban-station-telegraph-operators-train-orders-brazil-1870-1960",
-      "title": "Suburban Station Telegraph Operators and Train Orders in Brazil, 1870-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/suburban-station-telegraph-operators-train-orders-brazil-1870-1960/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tram-depot-night-watchmen-car-cleaners-brazil-1890-1965",
-      "title": "Tram Depot Night Watchmen and Car Cleaners in Brazil, 1890-1965",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tram-depot-night-watchmen-car-cleaners-brazil-1890-1965/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bus-terminal-announcers-luggage-clerks-brazil-1940-1990",
-      "title": "Bus Terminal Announcers and Luggage Clerks in Brazil, 1940-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bus-terminal-announcers-luggage-clerks-brazil-1940-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "alkaline-hydrolysis-kinetics-of-ethyl-acetate-with-sodium-hydroxide-in-aqueous-solution",
-      "title": "Alkaline hydrolysis kinetics of ethyl acetate with sodium hydroxide in aqueous solution",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-kinetics-of-ethyl-acetate-with-sodium-hydroxide-in-aqueous-solution/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "two-phase-locking-deadlock-detection-in-parcel-depot-sorting-control",
-      "title": "Two phase locking deadlock detection in parcel depot sorting control",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/two-phase-locking-deadlock-detection-in-parcel-depot-sorting-control/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "taxi-stand-telephone-attendants-night-dispatch-brazil-1930-1980",
-      "title": "Taxi Stand Telephone Attendants and Night Dispatch in Brazil, 1930-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/taxi-stand-telephone-attendants-night-dispatch-brazil-1930-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trolleybus-drivers-overhead-wire-crews-brazil-1949-1990",
-      "title": "Trolleybus Drivers and Overhead Wire Crews in Brazil, 1949-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/trolleybus-drivers-overhead-wire-crews-brazil-1949-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ferry-ticket-sellers-pier-queues-brazilian-port-cities-1860-1970",
-      "title": "Ferry Ticket Sellers and Pier Queues in Brazilian Port Cities, 1860-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ferry-ticket-sellers-pier-queues-brazilian-port-cities-1860-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "suburban-railway-ticket-inspectors-fare-evasion-brazil-1900-1975",
-      "title": "Suburban Railway Ticket Inspectors and Fare Evasion in Brazil, 1900-1975",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/suburban-railway-ticket-inspectors-fare-evasion-brazil-1900-1975/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "methanolysis-of-soybean-triglycerides-with-methanol-over-potassium-hydroxide-catalyst",
-      "title": "Methanolysis of soybean triglycerides with methanol over potassium hydroxide catalyst",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methanolysis-of-soybean-triglycerides-with-methanol-over-potassium-hydroxide-catalyst/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910",
-      "title": "Horse Omnibus Drivers and Stable Hands in Brazilian Capitals, 1850-1910",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent",
-      "title": "Williamson ether synthesis from sodium phenoxide and ethyl bromide in ethanol solvent",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature",
-      "title": "Claisen rearrangement of allyl phenyl ether upon heating neat at high temperature",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blanching-green-beans-before-freezing-them-in-bags",
-      "title": "Blanching green beans before freezing them in bags",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/blanching-green-beans-before-freezing-them-in-bags/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anycast-catchment-shifts-for-public-weather-warning-pages-during-storms",
-      "title": "Anycast catchment shifts for public weather warning pages during storms",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anycast-catchment-shifts-for-public-weather-warning-pages-during-storms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rolling-fresh-pasta-dough-through-a-hand-crank-machine",
-      "title": "Rolling fresh pasta dough through a hand crank machine",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rolling-fresh-pasta-dough-through-a-hand-crank-machine/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues",
-      "title": "Grain Elevator Tickets in English: Moisture Readings, Dockage and Lorry Queues",
+      "slug": "egg-carton-labels-english-laying-dates-size-grades-cracked-shells",
+      "title": "Egg Carton Labels in English: Laying Dates, Size Grades and Cracked Shells",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/egg-carton-labels-english-laying-dates-size-grades-cracked-shells/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +92,310 @@
       "erros": []
     },
     {
-      "slug": "farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils",
-      "title": "Farmers Market Allergen Signs in English: Nuts, Eggs, Milk and Shared Utensils",
+      "slug": "archive-deeds-of-gift-english-donor-restrictions-access",
+      "title": "Deeds of Gift and English Donor Restrictions in Archives",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/archive-deeds-of-gift-english-donor-restrictions-access/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst",
+      "title": "Suzuki coupling of arylboronic acids with bromobenzene over palladium acetate catalyst",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi",
+      "title": "Zulu cattle regiments and royal kraal grain pits at Ulundi",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brewing-pour-over-coffee-with-a-paper-filter-cone",
+      "title": "Brewing pour over coffee with a paper filter cone",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/brewing-pour-over-coffee-with-a-paper-filter-cone/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride",
+      "title": "Friedel Crafts acylation of anisole with acetyl chloride over aluminium chloride",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "drying-herb-bunches-upside-down-in-a-dark-cupboard",
+      "title": "Drying herb bunches upside down in a dark cupboard",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-herb-bunches-upside-down-in-a-dark-cupboard/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links",
+      "title": "Leader election timeouts for tide gauge gateways on intermittent shore links",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "septic-tank-emptying-english-desludging-access-covers-maintenance",
+      "title": "Septic Tank Emptying in English: Desludging, Access Covers and Maintenance",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/septic-tank-emptying-english-desludging-access-covers-maintenance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dial-a-ride-english-booking-pickup-windows-escorts-shopping",
+      "title": "Dial-a-Ride in English: Booking, Pickup Windows, Escorts and Shopping Trips",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dial-a-ride-english-booking-pickup-windows-escorts-shopping/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents",
+      "title": "Wittig methylenation of cyclohexanone with methyltriphenylphosphonium ylide reagents",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "making-yoghurt-in-a-thermos-flask-overnight",
+      "title": "Making yoghurt in a thermos flask overnight",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-yoghurt-in-a-thermos-flask-overnight/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shared-stairwell-cleaning-rotas-english-flats-fairness-notices",
+      "title": "Shared Stairwell Cleaning Rotas in English: Flats, Fairness and Neighbour Notices",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/shared-stairwell-cleaning-rotas-english-flats-fairness-notices/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "freezer-failure-english-power-cuts-refreezing-food-safety",
+      "title": "Freezer Failure in English: Power Cuts, Refreezing Decisions and Food Safety",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/freezer-failure-english-power-cuts-refreezing-food-safety/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene",
+      "title": "Diels Alder cycloaddition between butadiene and maleic anhydride in warm xylene",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "blind-cords-english-child-safety-cleats-rented-homes",
+      "title": "Blind Cords in English: Child Safety, Cleats and Tensioners in Rented Homes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/blind-cords-english-child-safety-cleats-rented-homes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dosette-boxes-english-pharmacy-labels-missed-doses-carers",
+      "title": "Dosette Boxes in English: Pharmacy Labels, Missed Doses and Carer Handovers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dosette-boxes-english-pharmacy-labels-missed-doses-carers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rental-e-scooters-english-pavement-parking-dropped-kerbs-warnings",
+      "title": "Rental E-Scooters in English: Pavement Parking, Dropped Kerbs and Pedestrian Warnings",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/rental-e-scooters-english-pavement-parking-dropped-kerbs-warnings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aldol-condensation-of-acetone-with-benzaldehyde-under-dilute-sodium-hydroxide-catalysis",
+      "title": "Aldol condensation of acetone with benzaldehyde under dilute sodium hydroxide catalysis",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-of-acetone-with-benzaldehyde-under-dilute-sodium-hydroxide-catalysis/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "proofing-a-sourdough-starter-on-a-warm-kitchen-shelf",
+      "title": "Proofing a sourdough starter on a warm kitchen shelf",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/proofing-a-sourdough-starter-on-a-warm-kitchen-shelf/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "worm-bins-english-bedding-feeding-scraps-harvesting-castings",
+      "title": "Worm Bins in English: Bedding, Feeding Kitchen Scraps and Harvesting Castings",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/worm-bins-english-bedding-feeding-scraps-harvesting-castings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "microchip-cat-flaps-english-selective-entry-curfew-neighbours",
+      "title": "Microchip Cat Flaps in English: Selective Entry, Curfew Timers and Neighbour Cats",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/microchip-cat-flaps-english-selective-entry-curfew-neighbours/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
