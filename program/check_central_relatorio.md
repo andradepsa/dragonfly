@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:39:55 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:44:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21891
+- catalogo_total: 21927
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:39:55 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18725
+- restantes: 18753
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18725
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18753
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:39:55 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS nitration-of-methyl-benzoate-with-mixed-acid-and-meta-directing-ester-control
-- titulo: Nitration of methyl benzoate with mixed acid and meta directing ester control
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-of-methyl-benzoate-with-mixed-acid-and-meta-directing-ester-control/
-- erro: nenhum
-
-### PASS byzantine-silk-guilds-book-of-eparch-constantinople
-- titulo: Silk under Supervision: Byzantine Guilds, the Book of the Eparch and Urban Order in Constantinople
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/byzantine-silk-guilds-book-of-eparch-constantinople/
-- erro: nenhum
-
-### PASS sperm-storage-queen-ant-colony-lifetime-supply
-- titulo: Ant Queens Store Lifetime Sperm Supplies from a Single Mating Flight
+### PASS species-distribution-model-climate-projection-uncertainty
+- titulo: Species Distribution Models Project Climate Range Shifts with Substantial Uncertainty
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sperm-storage-queen-ant-colony-lifetime-supply/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/species-distribution-model-climate-projection-uncertainty/
 - erro: nenhum
 
-### PASS via-anchieta-escarpment-highway-santos-plateau-1939-1953
-- titulo: Concrete on the Escarpment: The Via Anchieta Highway between Santos and the Plateau, 1939-1953
+### PASS belem-brasilia-highway-road-integration-1958-1970
+- titulo: Dirt, Dust and Integration: Opening the Belem-Brasilia Highway, 1958-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/via-anchieta-escarpment-highway-santos-plateau-1939-1953/
+- url: https://andradepsa.github.io/dragonfly-history/articles/belem-brasilia-highway-road-integration-1958-1970/
 - erro: nenhum
 
-### PASS perron-eigenvector-positivity-for-irreducible-nonnegative-matrices-and-spectral-radius
-- titulo: Perron eigenvector positivity for irreducible nonnegative matrices and spectral radius
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/perron-eigenvector-positivity-for-irreducible-nonnegative-matrices-and-spectral-radius/
+### PASS species-area-relationship-power-law-scaling
+- titulo: Richer Plots on Bigger Islands Follow Predictable Mathematical Curves
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/species-area-relationship-power-law-scaling/
 - erro: nenhum
 
-### PASS dar-branco-and-the-blank-that-swallows-a-rehearsed-speech
-- titulo: Dar branco and the blank that swallows a rehearsed speech
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-branco-and-the-blank-that-swallows-a-rehearsed-speech/
+### PASS belem-braganca-railway-colonisation-food-supply-1884-1965
+- titulo: Feeding Belem by Rail: The Belem-Braganca Line, Colonisation Nuclei and Smallholder Food Supply, 1884-1965
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/belem-braganca-railway-colonisation-food-supply-1884-1965/
 - erro: nenhum
 
-### PASS collective-nouns-for-animals-in-nature-guide-entries-beside-wetland-hides
-- titulo: Collective nouns for animals in nature guide entries beside wetland hides
+### PASS spawning-aggregation-grouper-fishery-vulnerability
+- titulo: Spawning Aggregations Concentrate Groupers Making Them Exceptionally Vulnerable to Fishing
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spawning-aggregation-grouper-fishery-vulnerability/
+- erro: nenhum
+
+### PASS manaus-floating-dock-rubber-boom-river-levels-1902-1920
+- titulo: A Harbour That Rose and Fell: The Floating Dock of Manaus and the Rubber Boom, 1902-1920
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/manaus-floating-dock-rubber-boom-river-levels-1902-1920/
+- erro: nenhum
+
+### PASS somitogenesis-clock-wavefront-segmentation-rhythm
+- titulo: Segmentation Clock Oscillations Pace Somite Formation Along the Body Axis
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/somitogenesis-clock-wavefront-segmentation-rhythm/
+- erro: nenhum
+
+### PASS passive-constructions-in-incident-reports-written-by-railway-signal-operators
+- titulo: Passive constructions in incident reports written by railway signal operators
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/collective-nouns-for-animals-in-nature-guide-entries-beside-wetland-hides/
-- erro: nenhum
-
-### PASS bromination-of-acetanilide-with-bromine-in-acetic-acid-toward-para-substituted-product
-- titulo: Bromination of acetanilide with bromine in acetic acid toward para substituted product
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bromination-of-acetanilide-with-bromine-in-acetic-acid-toward-para-substituted-product/
+- url: https://andradepsa.github.io/dragonfly-english/articles/passive-constructions-in-incident-reports-written-by-railway-signal-operators/
 - erro: nenhum
