@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 02:49:10 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 02:59:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21253
+- catalogo_total: 21257
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 02:49:10 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 11
 - falharam: 14
-- restantes: 18461
+- restantes: 18454
 
 ## Prova
-- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18461
+- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18454
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -120,68 +120,68 @@ Data/hora: 2026-12-26 02:49:10 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
 
-### PASS ortelius-theatrum-orbis-terrarum-atlas-1570
-- titulo: Ortelius and the Theatrum Orbis Terrarum of 1570: The Atlas as a Book of Maps
+### PASS gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones
+- titulo: Gesture recognition latency for sign language practice apps on older phones
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/
+- erro: nenhum
+
+### PASS o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962
+- titulo: O Tico-Tico and Brazilian Childhood: Comics, School Humour and Print Citizenship, 1905-1962
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ortelius-theatrum-orbis-terrarum-atlas-1570/
+- url: https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/
 - erro: nenhum
 
-### PASS portuguese-reading-cabinet-recife-immigrant-reading-1850-1930
-- titulo: Portuguese Reading Cabinet and Immigrant Reading in Recife, 1850-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/portuguese-reading-cabinet-recife-immigrant-reading-1850-1930/
-- erro: nenhum
-
-### PASS rennell-bengal-survey-hindoostan-map-1764-1793
-- titulo: James Rennell and the Survey of Bengal: Rivers, Routes and the Map of Hindoostan, 1764-1793
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rennell-bengal-survey-hindoostan-map-1764-1793/
-- erro: nenhum
-
-### PASS rumyantsev-museum-library-lenin-library-moscow-1862-1945
-- titulo: Rumyantsev Museum Library to Lenin Library in Moscow, 1862-1945
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rumyantsev-museum-library-lenin-library-moscow-1862-1945/
-- erro: nenhum
-
-### PASS western-ghats-shola-grasslands-and-stream-headwaters-near-munnar
-- titulo: Western Ghats shola grasslands and stream headwaters near Munnar
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/western-ghats-shola-grasslands-and-stream-headwaters-near-munnar/
-- erro: nenhum
-
-### PASS noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules
-- titulo: Noise sensitivity and Fourier spectra of Boolean voting rules
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules/
-- erro: nenhum
-
-### PASS hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs
-- titulo: Hadron calorimeter energy resolution for pions in test beam runs
+### PASS inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry
+- titulo: Inertial fusion capsule implosion symmetry from X ray drive asymmetry
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/
 - erro: nenhum
 
-### PASS chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice
-- titulo: The Chagos Archipelago Depopulation: Diego Garcia, Mauritius and Decolonization Justice
+### PASS choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940
+- titulo: Choro Circles and Instrumental Sociability: Backyards, Radio and Respectability in Brazil, 1870-1940
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice/
+- url: https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/
 - erro: nenhum
 
-### PASS nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage
-- titulo: Nauru Phosphate Mining and Trusteeship: Independence in 1968 and Environmental Damage
+### PASS forro-dance-halls-accordion-migration-courtship-brazil-1940-1980
+- titulo: Forro Dance Halls and the Accordion: Migration, Courtship and Northeastern Sound in Brazil, 1940-1980
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage/
+- url: https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/
 - erro: nenhum
 
-### PASS kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs
-- titulo: Kahn Kalai spread lemma and thresholds for random subgraphs
+### PASS baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900
+- titulo: Baptismal Compadrio in Brazil: Godparents, Kinship and Obligation across Slavery and Freedom, 1700-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/
+- erro: nenhum
+
+### PASS bible-colporteurs-brazilian-roads-protestant-print-1850-1930
+- titulo: Bible Colporteurs on Brazilian Roads: Protestant Print, Peddling and Conversion, 1850-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/
+- erro: nenhum
+
+### PASS hypergraph-containers-and-counting-independent-sets-in-sparse-graphs
+- titulo: Hypergraph containers and counting independent sets in sparse graphs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/
 - erro: nenhum
 
-### PASS free-electron-laser-gain-length-saturation-in-undulator-sections
-- titulo: Free electron laser gain length saturation in undulator sections
+### PASS stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry
+- titulo: Stellarator neoclassical transport ripple loss in quasi symmetric geometry
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/
+- erro: nenhum
+
+### PASS ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970
+- titulo: Ex-Voto Rooms at Brazilian Shrines: Painted Miracles, Promises and Public Memory, 1800-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/
+- erro: nenhum
+
+### PASS folia-de-reis-house-visits-song-blessing-brazil-1900-1970
+- titulo: Folia de Reis House Visits: Song, Blessing and Reciprocity in Interior Brazil, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/
 - erro: nenhum

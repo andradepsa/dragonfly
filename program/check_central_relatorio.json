@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 02:49:10 -03",
+  "gerado_em": "2026-12-26 02:59:01 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21253,
+    "catalogo_total": 21257,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 11,
     "falharam": 14,
-    "restantes": 18461
+    "restantes": 18454
   },
   "prova": {
-    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18461",
+    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18454",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -275,10 +275,25 @@
       ]
     },
     {
-      "slug": "ortelius-theatrum-orbis-terrarum-atlas-1570",
-      "title": "Ortelius and the Theatrum Orbis Terrarum of 1570: The Atlas as a Book of Maps",
+      "slug": "gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones",
+      "title": "Gesture recognition latency for sign language practice apps on older phones",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962",
+      "title": "O Tico-Tico and Brazilian Childhood: Comics, School Humour and Print Citizenship, 1905-1962",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ortelius-theatrum-orbis-terrarum-atlas-1570/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -290,85 +305,10 @@
       "erros": []
     },
     {
-      "slug": "portuguese-reading-cabinet-recife-immigrant-reading-1850-1930",
-      "title": "Portuguese Reading Cabinet and Immigrant Reading in Recife, 1850-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/portuguese-reading-cabinet-recife-immigrant-reading-1850-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rennell-bengal-survey-hindoostan-map-1764-1793",
-      "title": "James Rennell and the Survey of Bengal: Rivers, Routes and the Map of Hindoostan, 1764-1793",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rennell-bengal-survey-hindoostan-map-1764-1793/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rumyantsev-museum-library-lenin-library-moscow-1862-1945",
-      "title": "Rumyantsev Museum Library to Lenin Library in Moscow, 1862-1945",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rumyantsev-museum-library-lenin-library-moscow-1862-1945/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "western-ghats-shola-grasslands-and-stream-headwaters-near-munnar",
-      "title": "Western Ghats shola grasslands and stream headwaters near Munnar",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/western-ghats-shola-grasslands-and-stream-headwaters-near-munnar/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules",
-      "title": "Noise sensitivity and Fourier spectra of Boolean voting rules",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs",
-      "title": "Hadron calorimeter energy resolution for pions in test beam runs",
+      "slug": "inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry",
+      "title": "Inertial fusion capsule implosion symmetry from X ray drive asymmetry",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +320,10 @@
       "erros": []
     },
     {
-      "slug": "chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice",
-      "title": "The Chagos Archipelago Depopulation: Diego Garcia, Mauritius and Decolonization Justice",
+      "slug": "choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940",
+      "title": "Choro Circles and Instrumental Sociability: Backyards, Radio and Respectability in Brazil, 1870-1940",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +335,10 @@
       "erros": []
     },
     {
-      "slug": "nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage",
-      "title": "Nauru Phosphate Mining and Trusteeship: Independence in 1968 and Environmental Damage",
+      "slug": "forro-dance-halls-accordion-migration-courtship-brazil-1940-1980",
+      "title": "Forro Dance Halls and the Accordion: Migration, Courtship and Northeastern Sound in Brazil, 1940-1980",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +350,40 @@
       "erros": []
     },
     {
-      "slug": "kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs",
-      "title": "Kahn Kalai spread lemma and thresholds for random subgraphs",
+      "slug": "baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900",
+      "title": "Baptismal Compadrio in Brazil: Godparents, Kinship and Obligation across Slavery and Freedom, 1700-1900",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bible-colporteurs-brazilian-roads-protestant-print-1850-1930",
+      "title": "Bible Colporteurs on Brazilian Roads: Protestant Print, Peddling and Conversion, 1850-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hypergraph-containers-and-counting-independent-sets-in-sparse-graphs",
+      "title": "Hypergraph containers and counting independent sets in sparse graphs",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +395,40 @@
       "erros": []
     },
     {
-      "slug": "free-electron-laser-gain-length-saturation-in-undulator-sections",
-      "title": "Free electron laser gain length saturation in undulator sections",
+      "slug": "stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry",
+      "title": "Stellarator neoclassical transport ripple loss in quasi symmetric geometry",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970",
+      "title": "Ex-Voto Rooms at Brazilian Shrines: Painted Miracles, Promises and Public Memory, 1800-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "folia-de-reis-house-visits-song-blessing-brazil-1900-1970",
+      "title": "Folia de Reis House Visits: Song, Blessing and Reciprocity in Interior Brazil, 1900-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
