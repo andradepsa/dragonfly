@@ -72,7 +72,7 @@ def aviso_html(r):
             "resolve to this notice instead of a broken link.</p>"
             "</body></html>\n")
 
-def aplicar_local(root, repo, resultado, estado):
+def aplicar_local(root, repo, resultado, estado, novos=()):
     aprovados = {r["slug"] for r in resultado if r["veredito"] == "aprovado"}
     barrados = [r for r in resultado if r["veredito"] == "barrado"]
     # Trava dura: aprovado nunca entra na lista de remocao.
@@ -100,6 +100,9 @@ def aplicar_local(root, repo, resultado, estado):
     for r in resultado:
         if r["veredito"] in ("aprovado", "barrado") and r["slug"] not in estado[repo]:
             estado[repo].append(r["slug"])
+    for s in novos:
+        if s not in estado[repo]:
+            estado[repo].append(s)
     estado.setdefault("removidos", [])
     for s in removidos:
         if s not in estado["removidos"]:
@@ -130,7 +133,13 @@ def main():
     # lote pequeno: os mais antigos ainda nao refunilados (anti-loop)
     estado = json.loads(estado_p.read_text()) if estado_p.exists() else {}
     vistos = set(estado.get(repo, [])) | set(estado.get("removidos", []))
-    fila = [a for a in arts if a["slug"] not in vistos][:lote]
+    # Novo ja aprovado pelo funil TOP 17 nao entra no reenvio: paper
+    # publicado a partir do corte nasce conferido, fora do refunil.
+    CORTE = "2026-12-26T00:00:00Z"
+    novos = [a["slug"] for a in arts
+             if str(a.get("published_at", "")) >= CORTE and a["slug"] not in vistos]
+    fila = [a for a in arts if a["slug"] not in vistos
+            and str(a.get("published_at", "")) < CORTE][:lote]
     resultado = []
     for a in fila:
         slug = a["slug"]
@@ -156,6 +165,7 @@ def main():
                  "aprovados": sum(r["veredito"] == "aprovado" for r in resultado),
                  "barrados": sum(r["veredito"] == "barrado" for r in resultado),
                  "erros_leitura": sum(r["veredito"] == "erro" for r in resultado),
+                 "novos_fora_refunil": len(novos),
                  "resultado": resultado}
     if local:
         (local / "refunil-lote.txt").write_text(str(len(resultado)), encoding="utf-8")
@@ -165,7 +175,7 @@ def main():
         print(json.dumps(relatorio, ensure_ascii=False, indent=1))
         return
     if "--aplicar" in sys.argv and local:
-        relatorio["aplicado"] = aplicar_local(local, repo, resultado, estado)
+        relatorio["aplicado"] = aplicar_local(local, repo, resultado, estado, novos)
         (local / "refunil-relatorio.json").write_text(
             json.dumps(relatorio, ensure_ascii=False, indent=1), encoding="utf-8")
     elif "--aplicar" in sys.argv:
