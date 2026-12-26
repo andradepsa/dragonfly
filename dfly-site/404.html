@@ -8,7 +8,9 @@
 fetch('https://andradepsa.github.io/fly/?v='+Date.now()).then(function(r){return r.text();}).then(function(h){
 h=h.split("var BASE='/fly/';").join("var BASE='/';")
 .split('/^\\\\/fly(?=\\\\/|$)/').join('/^\\\\/d-fly(?=\\\\/|$)/')
-.split('andradepsa.github.io/fly').join('d-fly.pages.dev');
+.split('andradepsa.github.io/fly').join('d-fly.pages.dev')
+.split('href="stats.html"').join('href="https://andradepsa.github.io/fly/stats.html"')
+.split('d-fly.pages.dev/stats.html').join('andradepsa.github.io/fly/stats.html');
 document.open();document.write(h);document.close();
 }).catch(function(e){document.body.innerHTML='<p style="font-family:system-ui,sans-serif;padding:2rem">Dragonfly: <a href="https://andradepsa.github.io/fly/">open the page</a></p>';});
 </script>
