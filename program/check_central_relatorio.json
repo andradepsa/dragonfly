@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 22:13:37 -03",
+  "gerado_em": "2026-12-25 22:19:25 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20788,
+    "catalogo_total": 20793,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18526
+    "restantes": 18509
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18526",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18509",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,100 +77,10 @@
       ]
     },
     {
-      "slug": "neighbourhood-newsletters-english-notices-events-local-services",
-      "title": "Writing English Neighbourhood Newsletters: Notices, Events and Local Services",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-newsletters-english-notices-events-local-services/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "abandoned-vehicle-reports-english-condition-removal-notices",
-      "title": "Reporting Abandoned Vehicles in English: Condition, Ownership Checks and Removal",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/abandoned-vehicle-reports-english-condition-removal-notices/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "graffiti-removal-requests-english-surfaces-consent-offensive-content",
-      "title": "English Graffiti Removal Requests: Surfaces, Offensive Content and Consent",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/graffiti-removal-requests-english-surfaces-consent-offensive-content/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-lighting-fault-reports-english-lamp-numbers-safety",
-      "title": "Reporting Street Lighting Faults in English: Locations, Lamp Numbers and Safety",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/street-lighting-fault-reports-english-lamp-numbers-safety/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "penalty-charge-notices-english-deadlines-discounts-appeals",
-      "title": "Reading English Penalty Charge Notices: Deadlines, Discounts and Appeals",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/penalty-charge-notices-english-deadlines-discounts-appeals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "municipal-service-counter-tickets-english-queue-calls-documents",
-      "title": "English at Municipal Service Counters: Queue Tickets, Calls and Documents",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/municipal-service-counter-tickets-english-queue-calls-documents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages",
-      "title": "Nylon salt polymerisation equilibrium and water removal during melt condensation stages",
+      "slug": "ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts",
+      "title": "Ethylene oligomerisation to linear alpha alkenes with nickel homogeneous catalysts",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -182,85 +92,10 @@
       "erros": []
     },
     {
-      "slug": "adjusting-a-rear-derailleur-with-barrel-adjuster-turns",
-      "title": "Adjusting a rear derailleur with barrel adjuster turns",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/adjusting-a-rear-derailleur-with-barrel-adjuster-turns/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hip-replacement-rehabilitation-english-crutches-stairs-home-exercises",
-      "title": "Hip Replacement Rehabilitation in English: Crutches, Stairs, and Home Exercises",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hip-replacement-rehabilitation-english-crutches-stairs-home-exercises/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms",
-      "title": "Constipation Advice in Pharmacy English: Laxatives, Fibre, and Red Flags",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control",
-      "title": "Insomnia Clinic English: Sleep Hygiene, CBT-I, and Stimulus Control",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cataract-surgery-consent-english-lens-choices-recovery-drops",
-      "title": "Cataract Surgery Consent in English: Lens Choices and Recovery Drops",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cataract-surgery-consent-english-lens-choices-recovery-drops/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids",
-      "title": "Polystyrene bead suspension polymerisation stabilised by polyvinyl alcohol protective colloids",
+      "slug": "toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures",
+      "title": "Toluene disproportionation over zeolite catalysts toward xylene and benzene product mixtures",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,100 +107,10 @@
       "erros": []
     },
     {
-      "slug": "oiling-a-bicycle-chain-after-wiping-grit-from-links",
-      "title": "Oiling a bicycle chain after wiping grit from links",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-a-bicycle-chain-after-wiping-grit-from-links/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "breastfeeding-support-english-latch-pain-milk-supply-midwives",
-      "title": "Breastfeeding Support in English: Latch, Pain, and Milk Supply",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/breastfeeding-support-english-latch-pain-milk-supply-midwives/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "menopause-consultations-english-hot-flushes-hormone-therapy-choices",
-      "title": "Menopause Consultations in English: Hot Flushes and Hormone Therapy Choices",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/menopause-consultations-english-hot-flushes-hormone-therapy-choices/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement",
-      "title": "Smoking Cessation in Pharmacy English: Quit Dates and Nicotine Replacement",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cervical-screening-invitations-english-hpv-results-colposcopy-choices",
-      "title": "Cervical Screening Invitations in English: HPV Results and Colposcopy Choices",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cervical-screening-invitations-english-hpv-results-colposcopy-choices/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "propagating-spider-plant-babies-in-small-pots-of-compost",
-      "title": "Propagating spider plant babies in small pots of compost",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/propagating-spider-plant-babies-in-small-pots-of-compost/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors",
-      "title": "Polyethylene branching control in chromium catalysed slurry polymerisation reactors",
+      "slug": "cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts",
+      "title": "Cyclohexane oxidation toward adipic acid intermediates with cobalt acetate catalysts",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,25 +122,280 @@
       "erros": []
     },
     {
-      "slug": "staking-runner-beans-up-a-wigwam-of-bamboo-canes",
-      "title": "Staking runner beans up a wigwam of bamboo canes",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-runner-beans-up-a-wigwam-of-bamboo-canes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn",
-      "title": "Paxos ballot contention in harbour crane scheduling services under churn",
+      "slug": "bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts",
+      "title": "BGP route dampening tuning for small internet providers after cable cuts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "portobras-federal-port-administration-brazil-1975-1990",
+      "title": "Portobras and Federal Port Administration in Brazil, 1975-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/portobras-federal-port-administration-brazil-1975-1990/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "banco-amazonia-rubber-credit-regional-development-1942-1970",
+      "title": "The Bank of Amazonia, Rubber Credit and Regional Development, 1942-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/banco-amazonia-rubber-credit-regional-development-1942-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn",
+      "title": "Dividing rhubarb crowns with a sharp spade in autumn",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "income-tax-introduction-fiscal-state-brazil-1922-1945",
+      "title": "Introducing Income Tax and Building the Fiscal State in Brazil, 1922-1945",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/income-tax-introduction-fiscal-state-brazil-1922-1945/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "methane-oxidation-over-palladium-alumina-catalysts-in-lean-burn-engine-exhaust",
+      "title": "Methane oxidation over palladium alumina catalysts in lean burn engine exhaust",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methane-oxidation-over-palladium-alumina-catalysts-in-lean-burn-engine-exhaust/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deadheading-repeat-flowering-roses-through-the-summer",
+      "title": "Deadheading repeat flowering roses through the summer",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/deadheading-repeat-flowering-roses-through-the-summer/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "siderbras-federal-steel-holding-brazil-1973-1990",
+      "title": "Steel Mills, Prices and Industrial Policy under Siderbras, 1973-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/siderbras-federal-steel-holding-brazil-1973-1990/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rede-ferroviaria-federal-state-railways-brazil-1957-1999",
+      "title": "The Federal Railway Network and State Railways in Brazil, 1957-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rede-ferroviaria-federal-state-railways-brazil-1957-1999/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "volatile-organic-compound-oxidation-over-manganese-oxide-catalysts-in-exhaust-gas-streams",
+      "title": "Volatile organic compound oxidation over manganese oxide catalysts in exhaust gas streams",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/volatile-organic-compound-oxidation-over-manganese-oxide-catalysts-in-exhaust-gas-streams/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "khazar-toll-stations-and-fur-markets-at-itil-on-the-volga",
+      "title": "Khazar toll stations and fur markets at Itil on the Volga",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/khazar-toll-stations-and-fur-markets-at-itil-on-the-volga/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "abraham-accords-2020-arab-israeli-normalisation-diplomacy",
+      "title": "The Abraham Accords of 2020 and Arab-Israeli Normalisation Diplomacy",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/abraham-accords-2020-arab-israeli-normalisation-diplomacy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "two-plus-four-treaty-1990-german-reunification-sovereignty",
+      "title": "The Two Plus Four Treaty of 1990 and German Reunification Sovereignty",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/two-plus-four-treaty-1990-german-reunification-sovereignty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mercury-vapour-capture-on-sulfur-impregnated-activated-carbon-beds-at-power-stations",
+      "title": "Mercury vapour capture on sulfur impregnated activated carbon beds at power stations",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mercury-vapour-capture-on-sulfur-impregnated-activated-carbon-beds-at-power-stations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sowing-tomato-seeds-in-trays-on-a-sunny-windowsill",
+      "title": "Sowing tomato seeds in trays on a sunny windowsill",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-tomato-seeds-in-trays-on-a-sunny-windowsill/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "read-repair-quorum-choices-for-pharmacy-stock-ledgers-between-branches",
+      "title": "Read repair quorum choices for pharmacy stock ledgers between branches",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/read-repair-quorum-choices-for-pharmacy-stock-ledgers-between-branches/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anglo-russian-convention-1907-persia-afghanistan-tibet",
+      "title": "The Anglo-Russian Convention of 1907 and the Partition of Persia",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/anglo-russian-convention-1907-persia-afghanistan-tibet/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pruning-an-apple-tree-during-winter-dormancy",
+      "title": "Pruning an apple tree during winter dormancy",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-an-apple-tree-during-winter-dormancy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "convention-of-kanagawa-1854-perry-japan-opening-ports",
+      "title": "Commodore Perry and the Convention of Kanagawa Opening Japan in 1854",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/convention-of-kanagawa-1854-perry-japan-opening-ports/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
