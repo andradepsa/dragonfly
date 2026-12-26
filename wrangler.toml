@@ -1,0 +1,6 @@
+# d-fly.pages.dev: so o endereco e Cloudflare (ordem Paulo 2026-12-25 21:40).
+# Saida leve dfly-site carrega a pagina fly do GitHub. Repo inteiro tem
+# mais de 20.000 arquivos, acima do limite Pages gratuito, build nao fechava.
+name = "d-fly"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "./dfly-site"
