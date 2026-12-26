@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 06:37:56 -03",
+  "gerado_em": "2026-12-26 06:45:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21454,
+    "catalogo_total": 21465,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18470
+    "restantes": 18471
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18470",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18471",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800",
-      "title": "Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800/",
+      "slug": "tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive",
+      "title": "Tiling a kitchen splashback with spacers and powdered adhesive",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820",
-      "title": "Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820/",
+      "slug": "depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines",
+      "title": "Depth completion for greenhouse robot arms reaching through tomato vines",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,55 @@
       "erros": []
     },
     {
-      "slug": "logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance",
-      "title": "Logistic regression Newton steps and Hessian conditioning under class imbalance",
+      "slug": "dutch-polders-water-boards-windmill-drainage-1500-1700",
+      "title": "Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "roman-index-prohibited-books-censorship-print-1559-1664",
+      "title": "Roman Index of Prohibited Books, Censorship and Print Control from Paul IV to Alexander VII",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/roman-index-prohibited-books-censorship-print-1559-1664/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "london-coffeehouses-news-print-sociability-1652-1714",
+      "title": "London Coffeehouses, News Print and Urban Sociability from Pasqua Rosée to Queen Anne",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/london-coffeehouses-news-print-sociability-1652-1714/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties",
+      "title": "Kernel ridge regression and bandwidth selection under reproducing norm penalties",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter",
-      "title": "Chlorination of drinking water and trihalomethane formation from natural organic matter",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter/",
+      "slug": "canal-boat-dwellers-mooring-along-a-towpath-through-winter",
+      "title": "Canal boat dwellers mooring along a towpath through winter",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/canal-boat-dwellers-mooring-along-a-towpath-through-winter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov",
-      "title": "A Hero of Our Time and a duel staged above a Caucasus ravine in Lermontov",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov/",
+      "slug": "curing-bacon-at-home-with-salt-sugar-and-nitrite",
+      "title": "Curing bacon at home with salt sugar and nitrite",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/curing-bacon-at-home-with-salt-sugar-and-nitrite/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820",
-      "title": "Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820",
+      "slug": "venetian-lazarettos-plague-boards-public-health-1575-1631",
+      "title": "Venetian Lazarettos, Plague Boards and Urban Public Health during the Epidemics of 1575 and 1630",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-lazarettos-plague-boards-public-health-1575-1631/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,55 +428,10 @@
       "erros": []
     },
     {
-      "slug": "brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534",
-      "title": "Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534",
+      "slug": "prussian-canton-system-recruitment-villages-1733-1786",
+      "title": "Prussian Canton System, Village Recruitment and Military Obligation from Frederick William I to Frederick II",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "support-vector-margins-and-hinge-loss-geometry-for-separable-data",
-      "title": "Support vector margins and hinge loss geometry for separable data",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers",
-      "title": "Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev",
-      "title": "Fathers and Sons and nihilist arguments across a country estate in Turgenev",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/prussian-canton-system-recruitment-villages-1733-1786/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

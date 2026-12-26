@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 06:37:56 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 06:45:28 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21454
+- catalogo_total: 21465
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 06:37:56 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18470
+- restantes: 18471
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18470
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18471
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 06:37:56 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800
-- titulo: Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800/
+### PASS tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive
+- titulo: Tiling a kitchen splashback with spacers and powdered adhesive
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive/
 - erro: nenhum
 
-### PASS whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820
-- titulo: Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820/
+### PASS depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines
+- titulo: Depth completion for greenhouse robot arms reaching through tomato vines
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines/
 - erro: nenhum
 
-### PASS logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance
-- titulo: Logistic regression Newton steps and Hessian conditioning under class imbalance
+### PASS dutch-polders-water-boards-windmill-drainage-1500-1700
+- titulo: Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/
+- erro: nenhum
+
+### PASS roman-index-prohibited-books-censorship-print-1559-1664
+- titulo: Roman Index of Prohibited Books, Censorship and Print Control from Paul IV to Alexander VII
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/roman-index-prohibited-books-censorship-print-1559-1664/
+- erro: nenhum
+
+### PASS london-coffeehouses-news-print-sociability-1652-1714
+- titulo: London Coffeehouses, News Print and Urban Sociability from Pasqua Rosée to Queen Anne
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/london-coffeehouses-news-print-sociability-1652-1714/
+- erro: nenhum
+
+### PASS kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties
+- titulo: Kernel ridge regression and bandwidth selection under reproducing norm penalties
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties/
 - erro: nenhum
 
-### PASS chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter
-- titulo: Chlorination of drinking water and trihalomethane formation from natural organic matter
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter/
+### PASS canal-boat-dwellers-mooring-along-a-towpath-through-winter
+- titulo: Canal boat dwellers mooring along a towpath through winter
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/canal-boat-dwellers-mooring-along-a-towpath-through-winter/
 - erro: nenhum
 
-### PASS a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov
-- titulo: A Hero of Our Time and a duel staged above a Caucasus ravine in Lermontov
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov/
+### PASS curing-bacon-at-home-with-salt-sugar-and-nitrite
+- titulo: Curing bacon at home with salt sugar and nitrite
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/curing-bacon-at-home-with-salt-sugar-and-nitrite/
 - erro: nenhum
 
-### PASS cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820
-- titulo: Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820
+### PASS venetian-lazarettos-plague-boards-public-health-1575-1631
+- titulo: Venetian Lazarettos, Plague Boards and Urban Public Health during the Epidemics of 1575 and 1630
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820/
+- url: https://andradepsa.github.io/dragonfly-history/articles/venetian-lazarettos-plague-boards-public-health-1575-1631/
 - erro: nenhum
 
-### PASS brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534
-- titulo: Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534
+### PASS prussian-canton-system-recruitment-villages-1733-1786
+- titulo: Prussian Canton System, Village Recruitment and Military Obligation from Frederick William I to Frederick II
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534/
-- erro: nenhum
-
-### PASS support-vector-margins-and-hinge-loss-geometry-for-separable-data
-- titulo: Support vector margins and hinge loss geometry for separable data
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/
-- erro: nenhum
-
-### PASS photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers
-- titulo: Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers/
-- erro: nenhum
-
-### PASS fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev
-- titulo: Fathers and Sons and nihilist arguments across a country estate in Turgenev
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev/
+- url: https://andradepsa.github.io/dragonfly-history/articles/prussian-canton-system-recruitment-villages-1733-1786/
 - erro: nenhum
