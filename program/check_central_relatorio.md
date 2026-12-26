@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 21:44:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 21:49:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20700
+- catalogo_total: 20711
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 21:44:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 22
 - falharam: 3
-- restantes: 18548
+- restantes: 18537
 
 ## Prova
-- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18548
+- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18537
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -43,134 +43,134 @@ Data/hora: 2026-12-25 21:44:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7312/m
 - erro: malformed DOI: 10.7312/m
 
-### PASS full-time-schools-rio-darcy-ribeiro-cieps-1982-1994
-- titulo: Full-Time Schools in Rio de Janeiro: Darcy Ribeiro and the CIEPs, 1982-1994
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/full-time-schools-rio-darcy-ribeiro-cieps-1982-1994/
-- erro: nenhum
-
-### PASS offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000
-- titulo: Offerings to Iemanja: Fishers, Candomble and the February Festival in Salvador, 1920-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000/
-- erro: nenhum
-
-### PASS base-ecclesial-communities-liberation-theology-brazil-1964-1985
-- titulo: Base Ecclesial Communities and Liberation Theology in Brazil, 1964-1985
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/base-ecclesial-communities-liberation-theology-brazil-1964-1985/
-- erro: nenhum
-
-### PASS clube-esquina-friendship-roads-minas-song-1963-1972
-- titulo: Clube da Esquina: Friendship, Roads and Minas Gerais Song, 1963-1972
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/clube-esquina-friendship-roads-minas-song-1963-1972/
-- erro: nenhum
-
-### PASS small-language-model-routing-for-council-enquiry-triage-between-departments
-- titulo: Small language model routing for council enquiry triage between departments
+### PASS hardware-key-attestation-for-water-meter-update-signing-by-small-utilities
+- titulo: Hardware key attestation for water meter update signing by small utilities
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/small-language-model-routing-for-council-enquiry-triage-between-departments/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hardware-key-attestation-for-water-meter-update-signing-by-small-utilities/
 - erro: nenhum
 
-### PASS teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971
-- titulo: Teatro de Arena and Forum Theatre: Collective Creation under Dictatorship, 1953-1971
+### PASS english-sleep-technicians-overnight-studies-sensors-cpap-setup
+- titulo: English for Sleep Technicians: Overnight Studies, Sensors and CPAP Setup
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-sleep-technicians-overnight-studies-sensors-cpap-setup/
+- erro: nenhum
+
+### PASS bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes
+- titulo: Bot challenge escalation for stadium booking queues during seasonal rushes
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes/
+- erro: nenhum
+
+### PASS esquipulas-ii-1987-central-american-peacemaking-arias-plan
+- titulo: The Esquipulas II Accord of 1987 and Central American Peacemaking
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971/
+- url: https://andradepsa.github.io/dragonfly-history/articles/esquipulas-ii-1987-central-american-peacemaking-arias-plan/
 - erro: nenhum
 
-### PASS password-manager-vault-sharing-for-small-accountancy-teams-handling-client-logins
-- titulo: Password manager vault sharing for small accountancy teams handling client logins
+### PASS tashkent-declaration-1966-india-pakistan-war-kashmir
+- titulo: The Tashkent Declaration of 1966 after the India-Pakistan War
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tashkent-declaration-1966-india-pakistan-war-kashmir/
+- erro: nenhum
+
+### PASS organisation-african-unity-addis-ababa-1963-pan-africanism
+- titulo: The Organisation of African Unity Founded at Addis Ababa in 1963
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/organisation-african-unity-addis-ababa-1963-pan-africanism/
+- erro: nenhum
+
+### PASS rio-treaty-1947-inter-american-collective-security-hemisphere
+- titulo: The Rio Treaty of 1947 and Inter-American Collective Security
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rio-treaty-1947-inter-american-collective-security-hemisphere/
+- erro: nenhum
+
+### PASS tehran-conference-1943-grand-alliance-overlord-poland
+- titulo: The Tehran Conference of 1943 and the Bargaining of the Grand Alliance
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tehran-conference-1943-grand-alliance-overlord-poland/
+- erro: nenhum
+
+### PASS dawes-plan-1924-german-reparations-american-loans-ruhr
+- titulo: The Dawes Plan of 1924 and the Reordering of German Reparations
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dawes-plan-1924-german-reparations-american-loans-ruhr/
+- erro: nenhum
+
+### PASS page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores
+- titulo: Page cache scan resistance for nightly reporting on retail transaction stores
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/password-manager-vault-sharing-for-small-accountancy-teams-handling-client-logins/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores/
 - erro: nenhum
 
-### PASS language-test-raters-english-benchmark-scripts-severity-drift-adjudication
-- titulo: Language Test Raters in English: Benchmark Scripts, Severity Drift and Adjudication Notes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/language-test-raters-english-benchmark-scripts-severity-drift-adjudication/
+### PASS inps-social-security-unification-benefit-administration-brazil-1966-1990
+- titulo: Social Security Unification and Benefit Administration under INPS, 1966-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/inps-social-security-unification-benefit-administration-brazil-1966-1990/
 - erro: nenhum
 
-### PASS coastguard-coordinators-english-mayday-relays-search-patterns-casualty-counts
-- titulo: English for Coastguard Coordinators: Mayday Relays, Search Patterns and Casualty Counts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/coastguard-coordinators-english-mayday-relays-search-patterns-casualty-counts/
+### PASS ipea-applied-economic-research-state-planning-brazil-1964-1990
+- titulo: Applied Economic Research and State Planning at Ipea, 1964-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ipea-applied-economic-research-state-planning-brazil-1964-1990/
 - erro: nenhum
 
-### PASS river-wardens-english-pollution-incidents-angler-checks-bank-erosion
-- titulo: English for River Wardens: Pollution Incidents, Angler Checks and Bank Erosion Reports
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/river-wardens-english-pollution-incidents-angler-checks-bank-erosion/
+### PASS anatel-telecommunications-regulation-competition-brazil-1997-2010
+- titulo: Telecommunications Regulation and Competition under Anatel in Brazil, 1997-2010
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/anatel-telecommunications-regulation-competition-brazil-1997-2010/
 - erro: nenhum
 
-### PASS field-ecologists-english-transect-briefings-species-uncertainty-landowner-access
-- titulo: English for Field Ecologists: Transect Briefings, Species Uncertainty and Landowner Access
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/field-ecologists-english-transect-briefings-species-uncertainty-landowner-access/
+### PASS furnas-hydroelectric-dams-regional-power-brazil-1957-1990
+- titulo: Hydroelectric Dams and Regional Power under Furnas, 1957-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/furnas-hydroelectric-dams-regional-power-brazil-1957-1990/
 - erro: nenhum
 
-### PASS scholarship-interviewers-english-need-merit-evidence-probing-questions
-- titulo: Scholarship Interviewers in English: Need, Merit and Evidence Probing Questions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/scholarship-interviewers-english-need-merit-evidence-probing-questions/
+### PASS nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988
+- titulo: Nuclear Fuel, Reactors and Industrial Ambition under Nuclebras, 1974-1988
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988/
 - erro: nenhum
 
-### PASS driving-examiners-english-manoeuvre-briefings-fault-explanations-debriefs
-- titulo: Driving Examiners in English: Manoeuvre Briefings, Fault Explanations and Test Debriefs
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/driving-examiners-english-manoeuvre-briefings-fault-explanations-debriefs/
+### PASS sudam-amazon-development-incentives-planning-brazil-1966-2001
+- titulo: Amazon Development Incentives and Planning under Sudam, 1966-2001
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sudam-amazon-development-incentives-planning-brazil-1966-2001/
 - erro: nenhum
 
-### PASS music-examiners-english-aural-tests-sight-reading-marking-comments
-- titulo: Music Examiners in English: Aural Tests, Sight-Reading Prompts and Marking Comments
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/music-examiners-english-aural-tests-sight-reading-marking-comments/
+### PASS incra-colonisation-cadastre-land-conflict-brazil-1970-1985
+- titulo: Colonisation, Cadastre and Land Conflict under Incra, 1970-1985
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/incra-colonisation-cadastre-land-conflict-brazil-1970-1985/
 - erro: nenhum
 
-### PASS prompt-caching-reuse-for-legal-document-summarisation-in-advice-centres
-- titulo: Prompt caching reuse for legal document summarisation in advice centres
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/prompt-caching-reuse-for-legal-document-summarisation-in-advice-centres/
+### PASS infraero-airports-runways-concessions-brazil-1973-2011
+- titulo: Airports, Runways and Concessions under Infraero in Brazil, 1973-2011
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/infraero-airports-runways-concessions-brazil-1973-2011/
 - erro: nenhum
 
-### PASS school-counsellors-english-confidentiality-limits-risk-conversations-referrals
-- titulo: School Counsellors in English: Confidentiality Limits, Risk Conversations and Referral Thresholds
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/school-counsellors-english-confidentiality-limits-risk-conversations-referrals/
+### PASS serpro-federal-data-processing-tax-administration-brazil-1964-1990
+- titulo: Federal Data Processing and Tax Administration under Serpro, 1964-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/serpro-federal-data-processing-tax-administration-brazil-1964-1990/
 - erro: nenhum
 
-### PASS university-admissions-tutors-english-contextual-offers-statements-interviews
-- titulo: University Admissions Tutors in English: Contextual Offers, Personal Statements and Interviews
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/university-admissions-tutors-english-contextual-offers-statements-interviews/
+### PASS ragusa-quarantine-maritime-statutes-adriatic-1377-1450
+- titulo: Ragusa Quarantine Rules and Maritime Statutes in the Adriatic, 1377-1450
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ragusa-quarantine-maritime-statutes-adriatic-1377-1450/
 - erro: nenhum
 
-### PASS exam-invigilators-english-access-arrangements-escorts-malpractice-logs
-- titulo: Exam Invigilators in English: Access Arrangements, Toilet Escorts and Malpractice Logs
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/exam-invigilators-english-access-arrangements-escorts-malpractice-logs/
+### PASS longquan-celadon-kilns-export-trade-1100-1400
+- titulo: Longquan Celadon Kilns and Maritime Export Trade, 1100-1400
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/longquan-celadon-kilns-export-trade-1100-1400/
 - erro: nenhum
 
-### PASS sen-coordinators-english-provision-maps-annual-reviews-family-meetings
-- titulo: SEN Coordinators in English: Provision Maps, Annual Reviews and Family Meetings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sen-coordinators-english-provision-maps-annual-reviews-family-meetings/
-- erro: nenhum
-
-### PASS dyslexia-assessors-english-phonological-profiles-timed-reading-reports
-- titulo: Dyslexia Assessors in English: Phonological Profiles, Timed Reading and Diagnostic Reports
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dyslexia-assessors-english-phonological-profiles-timed-reading-reports/
-- erro: nenhum
-
-### PASS accessibility-auditors-english-wcag-reports-severity-remediation
-- titulo: Accessibility Auditors in English: WCAG Reports, Severity and Remediation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/accessibility-auditors-english-wcag-reports-severity-remediation/
-- erro: nenhum
-
-### PASS english-community-dietitians-food-access-meal-planning-group-sessions
-- titulo: English for Community Dietitians: Food Access, Meal Planning and Group Sessions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-community-dietitians-food-access-meal-planning-group-sessions/
+### PASS starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening
+- titulo: Starch gelatinisation granule swelling in hot water pastes for sauce thickening
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening/
 - erro: nenhum

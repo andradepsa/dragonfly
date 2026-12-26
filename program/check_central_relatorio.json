@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 21:44:13 -03",
+  "gerado_em": "2026-12-25 21:49:05 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20700,
+    "catalogo_total": 20711,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18548
+    "restantes": 18537
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18548",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18537",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,70 +77,10 @@
       ]
     },
     {
-      "slug": "full-time-schools-rio-darcy-ribeiro-cieps-1982-1994",
-      "title": "Full-Time Schools in Rio de Janeiro: Darcy Ribeiro and the CIEPs, 1982-1994",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/full-time-schools-rio-darcy-ribeiro-cieps-1982-1994/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000",
-      "title": "Offerings to Iemanja: Fishers, Candomble and the February Festival in Salvador, 1920-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "base-ecclesial-communities-liberation-theology-brazil-1964-1985",
-      "title": "Base Ecclesial Communities and Liberation Theology in Brazil, 1964-1985",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/base-ecclesial-communities-liberation-theology-brazil-1964-1985/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "clube-esquina-friendship-roads-minas-song-1963-1972",
-      "title": "Clube da Esquina: Friendship, Roads and Minas Gerais Song, 1963-1972",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/clube-esquina-friendship-roads-minas-song-1963-1972/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "small-language-model-routing-for-council-enquiry-triage-between-departments",
-      "title": "Small language model routing for council enquiry triage between departments",
+      "slug": "hardware-key-attestation-for-water-meter-update-signing-by-small-utilities",
+      "title": "Hardware key attestation for water meter update signing by small utilities",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/small-language-model-routing-for-council-enquiry-triage-between-departments/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hardware-key-attestation-for-water-meter-update-signing-by-small-utilities/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -152,10 +92,40 @@
       "erros": []
     },
     {
-      "slug": "teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971",
-      "title": "Teatro de Arena and Forum Theatre: Collective Creation under Dictatorship, 1953-1971",
+      "slug": "english-sleep-technicians-overnight-studies-sensors-cpap-setup",
+      "title": "English for Sleep Technicians: Overnight Studies, Sensors and CPAP Setup",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-sleep-technicians-overnight-studies-sensors-cpap-setup/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes",
+      "title": "Bot challenge escalation for stadium booking queues during seasonal rushes",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "esquipulas-ii-1987-central-american-peacemaking-arias-plan",
+      "title": "The Esquipulas II Accord of 1987 and Central American Peacemaking",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/esquipulas-ii-1987-central-american-peacemaking-arias-plan/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -167,10 +137,85 @@
       "erros": []
     },
     {
-      "slug": "password-manager-vault-sharing-for-small-accountancy-teams-handling-client-logins",
-      "title": "Password manager vault sharing for small accountancy teams handling client logins",
+      "slug": "tashkent-declaration-1966-india-pakistan-war-kashmir",
+      "title": "The Tashkent Declaration of 1966 after the India-Pakistan War",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tashkent-declaration-1966-india-pakistan-war-kashmir/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "organisation-african-unity-addis-ababa-1963-pan-africanism",
+      "title": "The Organisation of African Unity Founded at Addis Ababa in 1963",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/organisation-african-unity-addis-ababa-1963-pan-africanism/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rio-treaty-1947-inter-american-collective-security-hemisphere",
+      "title": "The Rio Treaty of 1947 and Inter-American Collective Security",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rio-treaty-1947-inter-american-collective-security-hemisphere/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tehran-conference-1943-grand-alliance-overlord-poland",
+      "title": "The Tehran Conference of 1943 and the Bargaining of the Grand Alliance",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tehran-conference-1943-grand-alliance-overlord-poland/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dawes-plan-1924-german-reparations-american-loans-ruhr",
+      "title": "The Dawes Plan of 1924 and the Reordering of German Reparations",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/dawes-plan-1924-german-reparations-american-loans-ruhr/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores",
+      "title": "Page cache scan resistance for nightly reporting on retail transaction stores",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/password-manager-vault-sharing-for-small-accountancy-teams-handling-client-logins/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -182,10 +227,10 @@
       "erros": []
     },
     {
-      "slug": "language-test-raters-english-benchmark-scripts-severity-drift-adjudication",
-      "title": "Language Test Raters in English: Benchmark Scripts, Severity Drift and Adjudication Notes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-test-raters-english-benchmark-scripts-severity-drift-adjudication/",
+      "slug": "inps-social-security-unification-benefit-administration-brazil-1966-1990",
+      "title": "Social Security Unification and Benefit Administration under INPS, 1966-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/inps-social-security-unification-benefit-administration-brazil-1966-1990/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -197,10 +242,10 @@
       "erros": []
     },
     {
-      "slug": "coastguard-coordinators-english-mayday-relays-search-patterns-casualty-counts",
-      "title": "English for Coastguard Coordinators: Mayday Relays, Search Patterns and Casualty Counts",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/coastguard-coordinators-english-mayday-relays-search-patterns-casualty-counts/",
+      "slug": "ipea-applied-economic-research-state-planning-brazil-1964-1990",
+      "title": "Applied Economic Research and State Planning at Ipea, 1964-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ipea-applied-economic-research-state-planning-brazil-1964-1990/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -212,10 +257,10 @@
       "erros": []
     },
     {
-      "slug": "river-wardens-english-pollution-incidents-angler-checks-bank-erosion",
-      "title": "English for River Wardens: Pollution Incidents, Angler Checks and Bank Erosion Reports",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/river-wardens-english-pollution-incidents-angler-checks-bank-erosion/",
+      "slug": "anatel-telecommunications-regulation-competition-brazil-1997-2010",
+      "title": "Telecommunications Regulation and Competition under Anatel in Brazil, 1997-2010",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/anatel-telecommunications-regulation-competition-brazil-1997-2010/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -227,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "field-ecologists-english-transect-briefings-species-uncertainty-landowner-access",
-      "title": "English for Field Ecologists: Transect Briefings, Species Uncertainty and Landowner Access",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/field-ecologists-english-transect-briefings-species-uncertainty-landowner-access/",
+      "slug": "furnas-hydroelectric-dams-regional-power-brazil-1957-1990",
+      "title": "Hydroelectric Dams and Regional Power under Furnas, 1957-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/furnas-hydroelectric-dams-regional-power-brazil-1957-1990/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -242,10 +287,10 @@
       "erros": []
     },
     {
-      "slug": "scholarship-interviewers-english-need-merit-evidence-probing-questions",
-      "title": "Scholarship Interviewers in English: Need, Merit and Evidence Probing Questions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/scholarship-interviewers-english-need-merit-evidence-probing-questions/",
+      "slug": "nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988",
+      "title": "Nuclear Fuel, Reactors and Industrial Ambition under Nuclebras, 1974-1988",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -257,10 +302,10 @@
       "erros": []
     },
     {
-      "slug": "driving-examiners-english-manoeuvre-briefings-fault-explanations-debriefs",
-      "title": "Driving Examiners in English: Manoeuvre Briefings, Fault Explanations and Test Debriefs",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/driving-examiners-english-manoeuvre-briefings-fault-explanations-debriefs/",
+      "slug": "sudam-amazon-development-incentives-planning-brazil-1966-2001",
+      "title": "Amazon Development Incentives and Planning under Sudam, 1966-2001",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sudam-amazon-development-incentives-planning-brazil-1966-2001/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +317,10 @@
       "erros": []
     },
     {
-      "slug": "music-examiners-english-aural-tests-sight-reading-marking-comments",
-      "title": "Music Examiners in English: Aural Tests, Sight-Reading Prompts and Marking Comments",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/music-examiners-english-aural-tests-sight-reading-marking-comments/",
+      "slug": "incra-colonisation-cadastre-land-conflict-brazil-1970-1985",
+      "title": "Colonisation, Cadastre and Land Conflict under Incra, 1970-1985",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/incra-colonisation-cadastre-land-conflict-brazil-1970-1985/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,10 +332,10 @@
       "erros": []
     },
     {
-      "slug": "prompt-caching-reuse-for-legal-document-summarisation-in-advice-centres",
-      "title": "Prompt caching reuse for legal document summarisation in advice centres",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/prompt-caching-reuse-for-legal-document-summarisation-in-advice-centres/",
+      "slug": "infraero-airports-runways-concessions-brazil-1973-2011",
+      "title": "Airports, Runways and Concessions under Infraero in Brazil, 1973-2011",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/infraero-airports-runways-concessions-brazil-1973-2011/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -302,10 +347,10 @@
       "erros": []
     },
     {
-      "slug": "school-counsellors-english-confidentiality-limits-risk-conversations-referrals",
-      "title": "School Counsellors in English: Confidentiality Limits, Risk Conversations and Referral Thresholds",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/school-counsellors-english-confidentiality-limits-risk-conversations-referrals/",
+      "slug": "serpro-federal-data-processing-tax-administration-brazil-1964-1990",
+      "title": "Federal Data Processing and Tax Administration under Serpro, 1964-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/serpro-federal-data-processing-tax-administration-brazil-1964-1990/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -317,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "university-admissions-tutors-english-contextual-offers-statements-interviews",
-      "title": "University Admissions Tutors in English: Contextual Offers, Personal Statements and Interviews",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/university-admissions-tutors-english-contextual-offers-statements-interviews/",
+      "slug": "ragusa-quarantine-maritime-statutes-adriatic-1377-1450",
+      "title": "Ragusa Quarantine Rules and Maritime Statutes in the Adriatic, 1377-1450",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ragusa-quarantine-maritime-statutes-adriatic-1377-1450/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -332,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "exam-invigilators-english-access-arrangements-escorts-malpractice-logs",
-      "title": "Exam Invigilators in English: Access Arrangements, Toilet Escorts and Malpractice Logs",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/exam-invigilators-english-access-arrangements-escorts-malpractice-logs/",
+      "slug": "longquan-celadon-kilns-export-trade-1100-1400",
+      "title": "Longquan Celadon Kilns and Maritime Export Trade, 1100-1400",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/longquan-celadon-kilns-export-trade-1100-1400/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -347,55 +392,10 @@
       "erros": []
     },
     {
-      "slug": "sen-coordinators-english-provision-maps-annual-reviews-family-meetings",
-      "title": "SEN Coordinators in English: Provision Maps, Annual Reviews and Family Meetings",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sen-coordinators-english-provision-maps-annual-reviews-family-meetings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dyslexia-assessors-english-phonological-profiles-timed-reading-reports",
-      "title": "Dyslexia Assessors in English: Phonological Profiles, Timed Reading and Diagnostic Reports",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/dyslexia-assessors-english-phonological-profiles-timed-reading-reports/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "accessibility-auditors-english-wcag-reports-severity-remediation",
-      "title": "Accessibility Auditors in English: WCAG Reports, Severity and Remediation",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/accessibility-auditors-english-wcag-reports-severity-remediation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-community-dietitians-food-access-meal-planning-group-sessions",
-      "title": "English for Community Dietitians: Food Access, Meal Planning and Group Sessions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-community-dietitians-food-access-meal-planning-group-sessions/",
+      "slug": "starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening",
+      "title": "Starch gelatinisation granule swelling in hot water pastes for sauce thickening",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
