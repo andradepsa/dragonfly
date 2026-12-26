@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:26:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:31:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22361
+- catalogo_total: 22373
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:26:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18915
+- restantes: 18919
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18915
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18919
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:26:12 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS washing-hands-thoroughly-before-preparing-baby-food
-- titulo: Washing hands thoroughly before preparing baby food
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/washing-hands-thoroughly-before-preparing-baby-food/
+### PASS tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946
+- titulo: Auditing the Republic: The Tribunal de Contas da União and Public Accounts in Brazil, 1893-1946
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946/
 - erro: nenhum
 
-### PASS correios-telegrafos-postal-telegraph-integration-brazil-1931-1960
-- titulo: Wires and Letters Together: Correios e Telégrafos and Communications Integration in Brazil, 1931-1960
+### PASS viking-age-york-urban-crafts-coinage-settlement
+- titulo: Viking Age York: Urban Crafts, Coinage and Scandinavian Settlement in England
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/correios-telegrafos-postal-telegraph-integration-brazil-1931-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/viking-age-york-urban-crafts-coinage-settlement/
 - erro: nenhum
 
-### PASS bndes-development-financing-industrialisation-brazil-1952-1964
-- titulo: Financing Industrialisation: BNDES and Long-Term Development Credit in Brazil, 1952-1964
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bndes-development-financing-industrialisation-brazil-1952-1964/
+### PASS magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes
+- titulo: Magnetar burst spectral evolution in soft gamma repeaters during active episodes
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes/
 - erro: nenhum
 
-### PASS sudene-northeast-development-planning-furtado-brazil-1959-1964
-- titulo: Planning Against Drought: Sudene and Northeast Development in Brazil, 1959-1964
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sudene-northeast-development-planning-furtado-brazil-1959-1964/
+### PASS rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations
+- titulo: Rate limiter token buckets for a parish council document portal during consultations
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations/
 - erro: nenhum
 
-### PASS petrobras-refining-distribution-monopoly-practice-1954-1964
-- titulo: Making the Monopoly Work: Petrobrás Refining and Distribution in Practice, 1954-1964
+### PASS mongol-yuan-census-taxation-household-registers
+- titulo: Mongol Census and Taxation in Yuan China: Household Registers and Imperial Rule
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/petrobras-refining-distribution-monopoly-practice-1954-1964/
+- url: https://andradepsa.github.io/dragonfly-history/articles/mongol-yuan-census-taxation-household-registers/
 - erro: nenhum
 
-### PASS banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960
-- titulo: Credit for the Countryside: Banco do Brasil, CREAI and Agricultural Finance, 1937-1960
+### PASS flemish-craft-guilds-cloth-cities-apprenticeship
+- titulo: Flemish Craft Guilds and Cloth Cities: Apprenticeship, Quality and Urban Power
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/flemish-craft-guilds-cloth-cities-apprenticeship/
 - erro: nenhum
 
-### PASS ibge-statistical-coordination-censuses-brazil-1936-1960
-- titulo: Counting a Nation: IBGE, Statistical Coordination and Censuses in Brazil, 1936-1960
+### PASS benedictine-monasteries-copyists-manuscripts-rule
+- titulo: Benedictine Monasteries and Copyists: Manuscripts, the Rule and Medieval Book Culture
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ibge-statistical-coordination-censuses-brazil-1936-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/benedictine-monasteries-copyists-manuscripts-rule/
 - erro: nenhum
 
-### PASS dasp-administrative-reform-merit-civil-service-brazil-1938-1945
-- titulo: Merit Against Patronage: DASP and Administrative Reform in Brazil, 1938-1945
+### PASS roman-roads-empire-mobility-milestones-stations
+- titulo: Roman Roads and Imperial Mobility: Milestones, Stations and Movement across the Empire
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dasp-administrative-reform-merit-civil-service-brazil-1938-1945/
+- url: https://andradepsa.github.io/dragonfly-history/articles/roman-roads-empire-mobility-milestones-stations/
 - erro: nenhum

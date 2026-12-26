@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:26:12 -03",
+  "gerado_em": "2026-12-26 12:31:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22361,
+    "catalogo_total": 22373,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18915
+    "restantes": 18919
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18915",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18919",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "washing-hands-thoroughly-before-preparing-baby-food",
-      "title": "Washing hands thoroughly before preparing baby food",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/washing-hands-thoroughly-before-preparing-baby-food/",
+      "slug": "tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946",
+      "title": "Auditing the Republic: The Tribunal de Contas da União and Public Accounts in Brazil, 1893-1946",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "correios-telegrafos-postal-telegraph-integration-brazil-1931-1960",
-      "title": "Wires and Letters Together: Correios e Telégrafos and Communications Integration in Brazil, 1931-1960",
+      "slug": "viking-age-york-urban-crafts-coinage-settlement",
+      "title": "Viking Age York: Urban Crafts, Coinage and Scandinavian Settlement in England",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/correios-telegrafos-postal-telegraph-integration-brazil-1931-1960/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/viking-age-york-urban-crafts-coinage-settlement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "bndes-development-financing-industrialisation-brazil-1952-1964",
-      "title": "Financing Industrialisation: BNDES and Long-Term Development Credit in Brazil, 1952-1964",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bndes-development-financing-industrialisation-brazil-1952-1964/",
+      "slug": "magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes",
+      "title": "Magnetar burst spectral evolution in soft gamma repeaters during active episodes",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "sudene-northeast-development-planning-furtado-brazil-1959-1964",
-      "title": "Planning Against Drought: Sudene and Northeast Development in Brazil, 1959-1964",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sudene-northeast-development-planning-furtado-brazil-1959-1964/",
+      "slug": "rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations",
+      "title": "Rate limiter token buckets for a parish council document portal during consultations",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "petrobras-refining-distribution-monopoly-practice-1954-1964",
-      "title": "Making the Monopoly Work: Petrobrás Refining and Distribution in Practice, 1954-1964",
+      "slug": "mongol-yuan-census-taxation-household-registers",
+      "title": "Mongol Census and Taxation in Yuan China: Household Registers and Imperial Rule",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/petrobras-refining-distribution-monopoly-practice-1954-1964/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mongol-yuan-census-taxation-household-registers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960",
-      "title": "Credit for the Countryside: Banco do Brasil, CREAI and Agricultural Finance, 1937-1960",
+      "slug": "flemish-craft-guilds-cloth-cities-apprenticeship",
+      "title": "Flemish Craft Guilds and Cloth Cities: Apprenticeship, Quality and Urban Power",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/flemish-craft-guilds-cloth-cities-apprenticeship/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "ibge-statistical-coordination-censuses-brazil-1936-1960",
-      "title": "Counting a Nation: IBGE, Statistical Coordination and Censuses in Brazil, 1936-1960",
+      "slug": "benedictine-monasteries-copyists-manuscripts-rule",
+      "title": "Benedictine Monasteries and Copyists: Manuscripts, the Rule and Medieval Book Culture",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ibge-statistical-coordination-censuses-brazil-1936-1960/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/benedictine-monasteries-copyists-manuscripts-rule/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "dasp-administrative-reform-merit-civil-service-brazil-1938-1945",
-      "title": "Merit Against Patronage: DASP and Administrative Reform in Brazil, 1938-1945",
+      "slug": "roman-roads-empire-mobility-milestones-stations",
+      "title": "Roman Roads and Imperial Mobility: Milestones, Stations and Movement across the Empire",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dasp-administrative-reform-merit-civil-service-brazil-1938-1945/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/roman-roads-empire-mobility-milestones-stations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
