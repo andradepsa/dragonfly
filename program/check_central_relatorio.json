@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 02:18:57 -03",
+  "gerado_em": "2026-12-26 02:40:39 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21230,
+    "catalogo_total": 21245,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 11,
     "falharam": 14,
-    "restantes": 18460
+    "restantes": 18464
   },
   "prova": {
-    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18460",
+    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18464",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -275,10 +275,10 @@
       ]
     },
     {
-      "slug": "superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils",
-      "title": "Superconducting magnet quench propagation velocity in niobium titanium coils",
+      "slug": "silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure",
+      "title": "Silicon strip tracker radiation damage leakage current after neutron exposure",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -290,10 +290,10 @@
       "erros": []
     },
     {
-      "slug": "hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube",
-      "title": "Hypercontractivity and Bonami Beckner bounds on the Boolean cube",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/",
+      "slug": "arquivo-publico-mineiro-provincial-paper-minas-1895-1970",
+      "title": "Arquivo Publico Mineiro and Provincial Paper in Minas Gerais, 1895-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -305,10 +305,10 @@
       "erros": []
     },
     {
-      "slug": "day-centre-english-older-adults-activities-transport-lunch",
-      "title": "Day Centre English for Older Adults: Activities, Transport and Lunch Choices",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/",
+      "slug": "carnegie-public-library-buildings-britain-america-1883-1929",
+      "title": "Carnegie Public Library Buildings in Britain and America, 1883-1929",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/carnegie-public-library-buildings-britain-america-1883-1929/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -320,10 +320,10 @@
       "erros": []
     },
     {
-      "slug": "detached-youth-work-english-street-outreach-trust-safeguarding",
-      "title": "Detached Youth Work in English: Street Outreach, Trust and Safeguarding Conversations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/",
+      "slug": "cassini-carte-de-france-triangulation-state-mapping-1669-1793",
+      "title": "The Carte de Cassini: Triangulation, Field Surveyors and the Mapping of France, 1669-1793",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -335,10 +335,10 @@
       "erros": []
     },
     {
-      "slug": "harm-reduction-outreach-english-needle-exchange-referrals",
-      "title": "Harm Reduction Outreach in English: Needle Exchange, Safer Use and Referral Offers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/",
+      "slug": "florence-flood-1966-rescue-books-archives",
+      "title": "Florence Flood of 1966 and the Rescue of Books and Archives",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/florence-flood-1966-rescue-books-archives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -350,10 +350,10 @@
       "erros": []
     },
     {
-      "slug": "home-care-workers-english-personal-care-meals-visit-notes",
-      "title": "English for Home Care Workers: Personal Care, Meal Support and Visit Notes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/",
+      "slug": "imperial-record-department-state-paper-india-1891-1947",
+      "title": "Imperial Record Department and State Paper in India, 1891-1947",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/imperial-record-department-state-paper-india-1891-1947/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -365,10 +365,10 @@
       "erros": []
     },
     {
-      "slug": "legal-aid-intake-interviews-english-eligibility-urgency-confidentiality",
-      "title": "Legal Aid Intake Interviews in English: Eligibility, Urgency and Confidential Advice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/",
+      "slug": "jefferson-books-library-of-congress-washington-1815-1897",
+      "title": "Jefferson Books and the Library of Congress in Washington, 1815-1897",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/jefferson-books-library-of-congress-washington-1815-1897/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,10 @@
       "erros": []
     },
     {
-      "slug": "sexual-health-clinic-reception-english-confidential-testing-results",
-      "title": "Sexual Health Clinic Reception in English: Confidential Check-In, Testing and Results",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/",
+      "slug": "la-condamine-peru-geodesic-mission-equator-1735-1744",
+      "title": "La Condamine in Peru: The Geodesic Mission to the Equator, 1735-1744",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/la-condamine-peru-geodesic-mission-equator-1735-1744/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "telephone-interpreting-community-clinics-english-turns-privacy",
-      "title": "Telephone Interpreting in Community Clinics: English Turn Management, Privacy and Accuracy",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/",
+      "slug": "maury-wind-current-charts-ocean-routes-1847-1861",
+      "title": "Matthew Fontaine Maury and the Wind and Current Charts: Data, Routes and Ocean Science, 1847-1861",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/maury-wind-current-charts-ocean-routes-1847-1861/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "voter-registration-help-desks-libraries-english-forms-deadlines",
-      "title": "Voter Registration Help Desks in Libraries: English Forms, Deadlines and Proof of Address",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/",
+      "slug": "museu-paulista-ipiranga-independence-memory-1890-1922",
+      "title": "Museu Paulista at Ipiranga and Independence Memory, 1890-1922",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/museu-paulista-ipiranga-independence-memory-1890-1922/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "writing-to-the-ombudsman-english-timelines-evidence-remedies",
-      "title": "Writing to the Ombudsman in English: Timelines, Evidence Bundles and Remedy Requests",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/",
+      "slug": "opening-vatican-apostolic-archive-scholars-1881-1925",
+      "title": "Opening the Vatican Apostolic Archive to Scholars, 1881-1925",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/opening-vatican-apostolic-archive-scholars-1881-1925/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

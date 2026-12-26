@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 02:18:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 02:40:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21230
+- catalogo_total: 21245
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 02:18:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 11
 - falharam: 14
-- restantes: 18460
+- restantes: 18464
 
 ## Prova
-- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18460
+- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18464
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -120,68 +120,68 @@ Data/hora: 2026-12-26 02:18:57 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
 
-### PASS superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils
-- titulo: Superconducting magnet quench propagation velocity in niobium titanium coils
+### PASS silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure
+- titulo: Silicon strip tracker radiation damage leakage current after neutron exposure
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure/
 - erro: nenhum
 
-### PASS hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube
-- titulo: Hypercontractivity and Bonami Beckner bounds on the Boolean cube
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/
+### PASS arquivo-publico-mineiro-provincial-paper-minas-1895-1970
+- titulo: Arquivo Publico Mineiro and Provincial Paper in Minas Gerais, 1895-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/
 - erro: nenhum
 
-### PASS day-centre-english-older-adults-activities-transport-lunch
-- titulo: Day Centre English for Older Adults: Activities, Transport and Lunch Choices
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/
+### PASS carnegie-public-library-buildings-britain-america-1883-1929
+- titulo: Carnegie Public Library Buildings in Britain and America, 1883-1929
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/carnegie-public-library-buildings-britain-america-1883-1929/
 - erro: nenhum
 
-### PASS detached-youth-work-english-street-outreach-trust-safeguarding
-- titulo: Detached Youth Work in English: Street Outreach, Trust and Safeguarding Conversations
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/
+### PASS cassini-carte-de-france-triangulation-state-mapping-1669-1793
+- titulo: The Carte de Cassini: Triangulation, Field Surveyors and the Mapping of France, 1669-1793
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/
 - erro: nenhum
 
-### PASS harm-reduction-outreach-english-needle-exchange-referrals
-- titulo: Harm Reduction Outreach in English: Needle Exchange, Safer Use and Referral Offers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/
+### PASS florence-flood-1966-rescue-books-archives
+- titulo: Florence Flood of 1966 and the Rescue of Books and Archives
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/florence-flood-1966-rescue-books-archives/
 - erro: nenhum
 
-### PASS home-care-workers-english-personal-care-meals-visit-notes
-- titulo: English for Home Care Workers: Personal Care, Meal Support and Visit Notes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/
+### PASS imperial-record-department-state-paper-india-1891-1947
+- titulo: Imperial Record Department and State Paper in India, 1891-1947
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/imperial-record-department-state-paper-india-1891-1947/
 - erro: nenhum
 
-### PASS legal-aid-intake-interviews-english-eligibility-urgency-confidentiality
-- titulo: Legal Aid Intake Interviews in English: Eligibility, Urgency and Confidential Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/
+### PASS jefferson-books-library-of-congress-washington-1815-1897
+- titulo: Jefferson Books and the Library of Congress in Washington, 1815-1897
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/jefferson-books-library-of-congress-washington-1815-1897/
 - erro: nenhum
 
-### PASS sexual-health-clinic-reception-english-confidential-testing-results
-- titulo: Sexual Health Clinic Reception in English: Confidential Check-In, Testing and Results
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/
+### PASS la-condamine-peru-geodesic-mission-equator-1735-1744
+- titulo: La Condamine in Peru: The Geodesic Mission to the Equator, 1735-1744
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/la-condamine-peru-geodesic-mission-equator-1735-1744/
 - erro: nenhum
 
-### PASS telephone-interpreting-community-clinics-english-turns-privacy
-- titulo: Telephone Interpreting in Community Clinics: English Turn Management, Privacy and Accuracy
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/
+### PASS maury-wind-current-charts-ocean-routes-1847-1861
+- titulo: Matthew Fontaine Maury and the Wind and Current Charts: Data, Routes and Ocean Science, 1847-1861
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/maury-wind-current-charts-ocean-routes-1847-1861/
 - erro: nenhum
 
-### PASS voter-registration-help-desks-libraries-english-forms-deadlines
-- titulo: Voter Registration Help Desks in Libraries: English Forms, Deadlines and Proof of Address
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/
+### PASS museu-paulista-ipiranga-independence-memory-1890-1922
+- titulo: Museu Paulista at Ipiranga and Independence Memory, 1890-1922
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/museu-paulista-ipiranga-independence-memory-1890-1922/
 - erro: nenhum
 
-### PASS writing-to-the-ombudsman-english-timelines-evidence-remedies
-- titulo: Writing to the Ombudsman in English: Timelines, Evidence Bundles and Remedy Requests
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/
+### PASS opening-vatican-apostolic-archive-scholars-1881-1925
+- titulo: Opening the Vatican Apostolic Archive to Scholars, 1881-1925
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/opening-vatican-apostolic-archive-scholars-1881-1925/
 - erro: nenhum
