@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 05:18:36 -03",
+  "gerado_em": "2026-12-26 05:39:49 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21391,
+    "catalogo_total": 21403,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18467
+    "restantes": 18469
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18467",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18469",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes",
-      "title": "CRISPR spacer acquisition by Cas1 Cas2 integrase complexes",
+      "slug": "noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater",
+      "title": "Noctiluca bioluminescence triggered by shear stress in seawater",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids",
-      "title": "Hematopoietic stem cell niche signals in bone marrow sinusoids",
+      "slug": "octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling",
+      "title": "Octopus sucker chemotactile sensing and arm autonomy in prey handling",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "honeybee-dance-calibration-through-optic-motion-and-odour-samples",
-      "title": "Honeybee dance calibration through optic motion and odour samples",
+      "slug": "parent-marked-methylation-dosage-control-at-imprinted-loci",
+      "title": "Parent marked methylation dosage control at imprinted loci",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "honeypot-ant-replete-workers-storing-nectar-in-arid-nests",
-      "title": "Honeypot ant replete workers storing nectar in arid nests",
+      "slug": "peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation",
+      "title": "Peacock mantis dactyl club mineral armour and impact cavitation",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "horseshoe-bat-doppler-compensation-during-echolocation-pursuit",
-      "title": "Horseshoe bat Doppler compensation during echolocation pursuit",
+      "slug": "physarum-plasmodium-network-growth-toward-oat-nutrient-sources",
+      "title": "Physarum plasmodium network growth toward oat nutrient sources",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection",
-      "title": "Legume root nodule leghemoglobin and nitrogenase oxygen protection",
+      "slug": "pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal",
+      "title": "PINK1 Parkin mitophagy tagging depolarized mitochondria for removal",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes",
-      "title": "Mimosa pudica leaf folding through pulvinus turgor changes",
+      "slug": "pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture",
+      "title": "Pitcher plant digestive enzyme secretion and insect nutrient capture",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation",
-      "title": "Mitochondrial heteroplasmy bottleneck during oocyte maturation",
+      "slug": "restriction-endonuclease-defence-systems-guarding-bacterial-genomes",
+      "title": "Restriction endonuclease defence systems guarding bacterial genomes",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge",
-      "title": "Mussel byssus thread adhesion on wet rock in wave surge",
+      "slug": "spider-dragline-silk-toughness-from-aligned-protein-nanocrystals",
+      "title": "Spider dragline silk toughness from aligned protein nanocrystals",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "natal-stream-odour-memory-guiding-adult-salmon-spawning-returns",
-      "title": "Natal stream odour memory guiding adult salmon spawning returns",
+      "slug": "synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity",
+      "title": "Synaptic vesicle recycling at presynaptic boutons during sustained activity",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

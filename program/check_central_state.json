@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 21391,
+  "catalog_total": 21403,
   "checked_total": 18621,
-  "failed": 15700,
-  "passed": 2921,
-  "remaining_never_checked": 2770,
-  "updated_at": "2026-12-26T08:18:36Z"
+  "failed": 15690,
+  "passed": 2931,
+  "remaining_never_checked": 2782,
+  "updated_at": "2026-12-26T08:39:49Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -53781,7 +53781,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57528,7 +57528,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -68331,7 +68331,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -82580,7 +82580,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91923,7 +91923,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -92174,7 +92174,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95675,7 +95675,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -131597,7 +131597,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -138677,15 +138677,13 @@
    "title": "TRPV1 Channels Transduce Noxious Heat and Capsaicin into Pain Signals"
   },
   "noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater": {
-   "central_url": "https://d-fly.pages.dev/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/"
-   ],
+   "errors": [],
    "fingerprint": "fea839d1b85f965e",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Noctiluca bioluminescence triggered by shear stress in seawater"
   },
   "noctiluca-scintillans-bioluminescent-blooms-coasts": {
@@ -140793,15 +140791,13 @@
    "title": "Octopus intelligence: distributed arms, dynamic camouflage and flexible learning"
   },
   "octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling": {
-   "central_url": "https://d-fly.pages.dev/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/"
-   ],
+   "errors": [],
    "fingerprint": "f0f75c8476b63218",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Octopus sucker chemotactile sensing and arm autonomy in prey handling"
   },
   "octopus-three-hearts-blue-blood-copper-review": {
@@ -146240,15 +146236,13 @@
    "title": "Parent Chat Admins: Message Rules, Conflict, School Rumours"
   },
   "parent-marked-methylation-dosage-control-at-imprinted-loci": {
-   "central_url": "https://d-fly.pages.dev/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/"
-   ],
+   "errors": [],
    "fingerprint": "8ec0102e93292b32",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parent marked methylation dosage control at imprinted loci"
   },
   "parent-temper-repair-bedtime-apology-children": {
@@ -147814,15 +147808,13 @@
    "title": "Canning Peaches near Pelotas: Colony Orchards, Tinplate and Seasonal Women Workers, 1920-1990"
   },
   "peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation": {
-   "central_url": "https://d-fly.pages.dev/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/"
-   ],
+   "errors": [],
    "fingerprint": "53d5401fea2bed7d",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peacock mantis dactyl club mineral armour and impact cavitation"
   },
   "peanut-seed-credit-and-rail-freight-queues-in-kaolack": {
@@ -151424,15 +151416,13 @@
    "title": "Phylogenetic Diversity Values Evolutionary History in Conservation Priorities"
   },
   "physarum-plasmodium-network-growth-toward-oat-nutrient-sources": {
-   "central_url": "https://d-fly.pages.dev/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/"
-   ],
+   "errors": [],
    "fingerprint": "76a9c9324cde7ee0",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Physarum plasmodium network growth toward oat nutrient sources"
   },
   "physarum-polycephalum-slime-mould-network-optimisation": {
@@ -152216,15 +152206,13 @@
    "title": "PINK1-Parkin mitophagy, mitochondrial quality control and neuronal vulnerability in Parkinson disease pathways"
   },
   "pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal": {
-   "central_url": "https://d-fly.pages.dev/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/"
-   ],
+   "errors": [],
    "fingerprint": "297c246f92e29211",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "PINK1 Parkin mitophagy tagging depolarized mitochondria for removal"
   },
   "piperazine-carbon-capture-solvent-nitrosamine-formation-and-wash-design": {
@@ -152312,15 +152300,13 @@
    "title": "Why an approaching ambulance siren sounds higher, then drops: pitch, loudness and pedestrian safety"
   },
   "pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture": {
-   "central_url": "https://d-fly.pages.dev/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/"
-   ],
+   "errors": [],
    "fingerprint": "0947572b44983c22",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pitcher plant digestive enzyme secretion and insect nutrient capture"
   },
   "pitcher-plant-traps-digesting-insects-in-acidic-fluid-pools": {
@@ -162843,7 +162829,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -168803,15 +168789,13 @@
    "title": "Restoring a wooden chopping board with oil and beeswax"
   },
   "restriction-endonuclease-defence-systems-guarding-bacterial-genomes": {
-   "central_url": "https://d-fly.pages.dev/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/"
-   ],
+   "errors": [],
    "fingerprint": "19f8f8d12073e6cc",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Restriction endonuclease defence systems guarding bacterial genomes"
   },
   "restrictor-analysis-of-if-clauses-and-modal-subordination": {
@@ -179644,7 +179628,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -184923,7 +184907,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -190169,15 +190153,13 @@
    "title": "Spider ballooning silk threads riding atmospheric electric gradients"
   },
   "spider-dragline-silk-toughness-from-aligned-protein-nanocrystals": {
-   "central_url": "https://d-fly.pages.dev/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/"
-   ],
+   "errors": [],
    "fingerprint": "15c8cbd65d0a00fb",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spider dragline silk toughness from aligned protein nanocrystals"
   },
   "spider-silk-webs-hunting-and-biomaterials": {
@@ -196993,15 +196975,13 @@
    "title": "Synanceia venom spines injecting toxins through dorsal grooves"
   },
   "synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity": {
-   "central_url": "https://d-fly.pages.dev/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/"
-   ],
+   "errors": [],
    "fingerprint": "7b8dd3d5a1423a2a",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Synaptic vesicle recycling at presynaptic boutons during sustained activity"
   },
   "synaptic-vesicle-snare-synaptotagmin-release": {
@@ -205128,7 +205108,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -209753,7 +209733,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -210366,7 +210346,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -211189,7 +211169,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T08:18:36Z",
+   "checked_at": "2026-12-26T08:39:49Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
