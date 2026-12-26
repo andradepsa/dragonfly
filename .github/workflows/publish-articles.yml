@@ -84,7 +84,7 @@ jobs:
           import json, pathlib
           p = pathlib.Path("latest-report.json")
           r = json.loads(p.read_text()) if p.exists() else {}
-          print("## Dragonfly automatic publishing")
+          print("## Dragonfly automatic publishing [CI Skip]")
           print(f"- approved: {len(r.get('approved', []))}")
           print(f"- rejected: {len(r.get('rejected', []))}")
           print(f"- deferred to next batch: {len(r.get('deferred', []))}")
@@ -105,7 +105,7 @@ jobs:
           git config user.email "actions@github.com"
           rm -f "$HOME/compilador/copia.txt"; echo "copia.txt removido antes de guardar a copia: arquivo efemero, nao vai na copia, o GitHub apaga a maquina"; git add -A
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
-          git commit -m "Dragonfly automatic publishing"
+          git commit -m "Dragonfly automatic publishing [CI Skip]"
           for i in 1 2 3; do
             git pull --rebase origin main && git push && exit 0
             sleep 20
