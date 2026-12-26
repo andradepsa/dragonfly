@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 03:09:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 03:18:35 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21257
+- catalogo_total: 21267
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -120,24 +120,6 @@ Data/hora: 2026-12-26 03:09:12 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
 
-### PASS quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980
-- titulo: Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/
-- erro: nenhum
-
-### PASS meiji-land-tax-conscription-state-building-japan-1873-1889
-- titulo: Land Tax, Conscription and State Building in Meiji Japan, 1873-1889
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/
-- erro: nenhum
-
-### PASS graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory
-- titulo: Graph minors and excluded grid theorems in Robertson Seymour theory
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/
-- erro: nenhum
-
 ### FAIL dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue
 - titulo: Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk
 - disciplina: Dragonfly Chemistry
@@ -145,44 +127,62 @@ Data/hora: 2026-12-26 03:09:12 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation
-- titulo: Dusty plasma crystal melting transition under laser heating perturbation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/
-- erro: nenhum
-
-### PASS indian-indentured-labour-mauritius-sugar-plantations-1834-1917
-- titulo: Indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/
-- erro: nenhum
-
-### PASS taiping-heavenly-kingdom-rebellion-qing-china-1851-1864
-- titulo: The Taiping Heavenly Kingdom, War and Social Reform in Qing China, 1851-1864
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/
-- erro: nenhum
-
-### PASS java-cultivation-system-forced-crops-colonial-revenue-1830-1870
-- titulo: Forced Crops, Village Labour and Colonial Revenue under the Java Cultivation System, 1830-1870
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/
-- erro: nenhum
-
-### PASS lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs
-- titulo: Lovasz theta number and Shannon capacity of pentagon graphs
+### PASS goemans-williamson-rounding-and-convex-bounds-for-max-cut
+- titulo: Goemans Williamson rounding and convex bounds for max cut
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/
 - erro: nenhum
 
-### PASS plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge
-- titulo: Plasma sheath potential drop near a biased electrode in argon discharge
+### PASS interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes
+- titulo: Interstellar dust polarization angle dispersion in molecular cloud envelopes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/
 - erro: nenhum
 
-### PASS sokoto-caliphate-jihad-state-building-west-africa-1804-1837
-- titulo: Jihad, Scholarship and State Building in the Sokoto Caliphate, 1804-1837
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/
+### PASS globular-cluster-mass-segregation-timescale-from-two-body-relaxation
+- titulo: Globular cluster mass segregation timescale from two body relaxation
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/
+- erro: nenhum
+
+### PASS ehrhart-series-and-h-star-vectors-of-lattice-polytopes
+- titulo: Ehrhart series and h star vectors of lattice polytopes
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/
+- erro: nenhum
+
+### PASS red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator
+- titulo: Red giant branch bump luminosity as a helium core mass indicator
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/
+- erro: nenhum
+
+### PASS columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations
+- titulo: Columnar compression dictionaries for smart meter readings stored by housing associations
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/
+- erro: nenhum
+
+### PASS hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials
+- titulo: Hodge theory in combinatorics and Kazhdan Lusztig polynomials
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/
+- erro: nenhum
+
+### PASS white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers
+- titulo: White dwarf asteroseismology mode trapping in hydrogen envelope layers
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/
+- erro: nenhum
+
+### PASS lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets
+- titulo: Lorentzian polynomials and log concavity for matroid basis sets
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/
+- erro: nenhum
+
+### PASS radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars
+- titulo: Radial velocity jitter from granulation noise in Sun like host stars
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/
 - erro: nenhum
