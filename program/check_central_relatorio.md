@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:22:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:26:12 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22357
+- catalogo_total: 22361
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:22:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18919
+- restantes: 18915
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18919
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18915
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:22:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS paris-agreement-2015-climate-diplomacy-nationally-determined-contributions
-- titulo: The Paris Agreement of 2015: Climate Diplomacy, Nationally Determined Contributions and Global Stocktakes
+### PASS washing-hands-thoroughly-before-preparing-baby-food
+- titulo: Washing hands thoroughly before preparing baby food
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/washing-hands-thoroughly-before-preparing-baby-food/
+- erro: nenhum
+
+### PASS correios-telegrafos-postal-telegraph-integration-brazil-1931-1960
+- titulo: Wires and Letters Together: Correios e Telégrafos and Communications Integration in Brazil, 1931-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/paris-agreement-2015-climate-diplomacy-nationally-determined-contributions/
+- url: https://andradepsa.github.io/dragonfly-history/articles/correios-telegrafos-postal-telegraph-integration-brazil-1931-1960/
 - erro: nenhum
 
-### PASS treaty-of-rome-1957-european-economic-community-common-market
-- titulo: The Treaty of Rome of 1957: The European Economic Community, the Common Market and Supranational Diplomacy
+### PASS bndes-development-financing-industrialisation-brazil-1952-1964
+- titulo: Financing Industrialisation: BNDES and Long-Term Development Credit in Brazil, 1952-1964
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-of-rome-1957-european-economic-community-common-market/
+- url: https://andradepsa.github.io/dragonfly-history/articles/bndes-development-financing-industrialisation-brazil-1952-1964/
 - erro: nenhum
 
-### PASS a-proposito-and-the-topic-that-arrives-carrying-a-memory
-- titulo: A proposito and the topic that arrives carrying a memory
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-proposito-and-the-topic-that-arrives-carrying-a-memory/
-- erro: nenhum
-
-### PASS srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour
-- titulo: Srivijaya port taxes and monk travellers at the Palembang harbour
+### PASS sudene-northeast-development-planning-furtado-brazil-1959-1964
+- titulo: Planning Against Drought: Sudene and Northeast Development in Brazil, 1959-1964
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour/
+- url: https://andradepsa.github.io/dragonfly-history/articles/sudene-northeast-development-planning-furtado-brazil-1959-1964/
 - erro: nenhum
 
-### PASS versailles-reparations-1919-war-guilt-payments-peace-settlement
-- titulo: The Treaty of Versailles and Reparations: War Guilt, Payments and the Fragile Peace Settlement of 1919
+### PASS petrobras-refining-distribution-monopoly-practice-1954-1964
+- titulo: Making the Monopoly Work: Petrobrás Refining and Distribution in Practice, 1954-1964
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/versailles-reparations-1919-war-guilt-payments-peace-settlement/
+- url: https://andradepsa.github.io/dragonfly-history/articles/petrobras-refining-distribution-monopoly-practice-1954-1964/
 - erro: nenhum
 
-### PASS justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964
-- titulo: Judging the Workplace: Justiça do Trabalho, Labour Courts and Corporatism in Brazil, 1941-1964
+### PASS banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960
+- titulo: Credit for the Countryside: Banco do Brasil, CREAI and Agricultural Finance, 1937-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964/
+- url: https://andradepsa.github.io/dragonfly-history/articles/banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960/
 - erro: nenhum
 
-### PASS discourse-marker-well-in-radio-phone-ins-about-bus-cuts
-- titulo: Discourse marker well in radio phone-ins about bus cuts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/discourse-marker-well-in-radio-phone-ins-about-bus-cuts/
+### PASS ibge-statistical-coordination-censuses-brazil-1936-1960
+- titulo: Counting a Nation: IBGE, Statistical Coordination and Censuses in Brazil, 1936-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ibge-statistical-coordination-censuses-brazil-1936-1960/
 - erro: nenhum
 
-### PASS pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging
-- titulo: Pulsar wind nebula torus expansion in young supernova remnants with X ray imaging
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging/
+### PASS dasp-administrative-reform-merit-civil-service-brazil-1938-1945
+- titulo: Merit Against Patronage: DASP and Administrative Reform in Brazil, 1938-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dasp-administrative-reform-merit-civil-service-brazil-1938-1945/
 - erro: nenhum

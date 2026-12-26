@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:22:13 -03",
+  "gerado_em": "2026-12-26 12:26:12 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22357,
+    "catalogo_total": 22361,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18919
+    "restantes": 18915
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18919",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18915",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,25 @@
       ]
     },
     {
-      "slug": "paris-agreement-2015-climate-diplomacy-nationally-determined-contributions",
-      "title": "The Paris Agreement of 2015: Climate Diplomacy, Nationally Determined Contributions and Global Stocktakes",
+      "slug": "washing-hands-thoroughly-before-preparing-baby-food",
+      "title": "Washing hands thoroughly before preparing baby food",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/washing-hands-thoroughly-before-preparing-baby-food/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "correios-telegrafos-postal-telegraph-integration-brazil-1931-1960",
+      "title": "Wires and Letters Together: Correios e Telégrafos and Communications Integration in Brazil, 1931-1960",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/paris-agreement-2015-climate-diplomacy-nationally-determined-contributions/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/correios-telegrafos-postal-telegraph-integration-brazil-1931-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "treaty-of-rome-1957-european-economic-community-common-market",
-      "title": "The Treaty of Rome of 1957: The European Economic Community, the Common Market and Supranational Diplomacy",
+      "slug": "bndes-development-financing-industrialisation-brazil-1952-1964",
+      "title": "Financing Industrialisation: BNDES and Long-Term Development Credit in Brazil, 1952-1964",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-of-rome-1957-european-economic-community-common-market/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bndes-development-financing-industrialisation-brazil-1952-1964/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,25 +374,10 @@
       "erros": []
     },
     {
-      "slug": "a-proposito-and-the-topic-that-arrives-carrying-a-memory",
-      "title": "A proposito and the topic that arrives carrying a memory",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-proposito-and-the-topic-that-arrives-carrying-a-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour",
-      "title": "Srivijaya port taxes and monk travellers at the Palembang harbour",
+      "slug": "sudene-northeast-development-planning-furtado-brazil-1959-1964",
+      "title": "Planning Against Drought: Sudene and Northeast Development in Brazil, 1959-1964",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sudene-northeast-development-planning-furtado-brazil-1959-1964/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "versailles-reparations-1919-war-guilt-payments-peace-settlement",
-      "title": "The Treaty of Versailles and Reparations: War Guilt, Payments and the Fragile Peace Settlement of 1919",
+      "slug": "petrobras-refining-distribution-monopoly-practice-1954-1964",
+      "title": "Making the Monopoly Work: Petrobrás Refining and Distribution in Practice, 1954-1964",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/versailles-reparations-1919-war-guilt-payments-peace-settlement/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/petrobras-refining-distribution-monopoly-practice-1954-1964/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964",
-      "title": "Judging the Workplace: Justiça do Trabalho, Labour Courts and Corporatism in Brazil, 1941-1964",
+      "slug": "banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960",
+      "title": "Credit for the Countryside: Banco do Brasil, CREAI and Agricultural Finance, 1937-1960",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "discourse-marker-well-in-radio-phone-ins-about-bus-cuts",
-      "title": "Discourse marker well in radio phone-ins about bus cuts",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/discourse-marker-well-in-radio-phone-ins-about-bus-cuts/",
+      "slug": "ibge-statistical-coordination-censuses-brazil-1936-1960",
+      "title": "Counting a Nation: IBGE, Statistical Coordination and Censuses in Brazil, 1936-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ibge-statistical-coordination-censuses-brazil-1936-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging",
-      "title": "Pulsar wind nebula torus expansion in young supernova remnants with X ray imaging",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging/",
+      "slug": "dasp-administrative-reform-merit-civil-service-brazil-1938-1945",
+      "title": "Merit Against Patronage: DASP and Administrative Reform in Brazil, 1938-1945",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/dasp-administrative-reform-merit-civil-service-brazil-1938-1945/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
