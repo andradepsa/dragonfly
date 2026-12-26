@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 10:46:28 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 10:54:30 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 10:46:28 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18939
+- restantes: 18931
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18939
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18931
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 10:46:28 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS write-ahead-log-group-commit-for-theatre-ticket-sales-bursts
-- titulo: Write ahead log group commit for theatre ticket sales bursts
+### PASS columnar-vectorised-execution-for-census-microdata-tabulation
+- titulo: Columnar vectorised execution for census microdata tabulation
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-group-commit-for-theatre-ticket-sales-bursts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-vectorised-execution-for-census-microdata-tabulation/
 - erro: nenhum
 
-### PASS gutter-clearing-quotations-english-downpipes-access
-- titulo: Gutter Clearing Quotations in English: Downpipes, Access Equipment and Debris Removal
+### PASS appliance-warranty-registration-english-serial-numbers-exclusions
+- titulo: Appliance Warranty Registration in English: Serial Numbers, Receipts and Exclusions
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/gutter-clearing-quotations-english-downpipes-access/
+- url: https://andradepsa.github.io/dragonfly-english/articles/appliance-warranty-registration-english-serial-numbers-exclusions/
 - erro: nenhum
 
-### PASS bleeding-radiators-english-bleed-keys-pressure-gauges
-- titulo: Bleeding Radiators in English: Bleed Keys, Pressure Gauges and Cold Spots
+### PASS drill-bit-selection-charts-english-masonry-timber-metal
+- titulo: Drill Bit Selection Charts in English: Masonry, Timber, Metal and Speed Settings
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bleeding-radiators-english-bleed-keys-pressure-gauges/
+- url: https://andradepsa.github.io/dragonfly-english/articles/drill-bit-selection-charts-english-masonry-timber-metal/
 - erro: nenhum
 
-### PASS pest-control-notices-english-bait-stations-reentry
-- titulo: Pest Control Notices in English: Bait Stations, Re-entry Times and Pet Safety
+### PASS washing-machine-filter-cleaning-english-drain-hoses-lint
+- titulo: Washing Machine Filter Cleaning in English: Drain Hoses, Lint and Flood Prevention
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pest-control-notices-english-bait-stations-reentry/
+- url: https://andradepsa.github.io/dragonfly-english/articles/washing-machine-filter-cleaning-english-drain-hoses-lint/
 - erro: nenhum
 
-### PASS draught-proofing-windows-english-seals-condensation
-- titulo: Draught Proofing Windows in English: Seals, Condensation and Winter Heat Loss
+### PASS paint-tin-labels-english-ventilation-recoat-storage
+- titulo: Paint Tin Labels in English: Ventilation, Recoat Times and Safe Storage
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/draught-proofing-windows-english-seals-condensation/
+- url: https://andradepsa.github.io/dragonfly-english/articles/paint-tin-labels-english-ventilation-recoat-storage/
 - erro: nenhum
 
-### PASS circuit-breaker-labels-english-tripped-switches-reset
-- titulo: Circuit Breaker Labels in English: Tripped Switches, Resetting and Fault Finding
+### PASS ladder-safety-labels-english-rung-warnings-angles-contact
+- titulo: Ladder Safety Labels in English: Rung Warnings, Angles and Three Points of Contact
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/circuit-breaker-labels-english-tripped-switches-reset/
+- url: https://andradepsa.github.io/dragonfly-english/articles/ladder-safety-labels-english-rung-warnings-angles-contact/
 - erro: nenhum
 
-### PASS revising-vocabulary-with-paper-cards-on-a-bus-journey
-- titulo: Revising vocabulary with paper cards on a bus journey
+### PASS counting-cross-stitch-squares-on-evenweave-linen-fabric
+- titulo: Counting cross stitch squares on evenweave linen fabric
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/revising-vocabulary-with-paper-cards-on-a-bus-journey/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/counting-cross-stitch-squares-on-evenweave-linen-fabric/
 - erro: nenhum
 
-### PASS rinsing-a-wetsuit-and-drying-it-inside-out-in-shade
-- titulo: Rinsing a wetsuit and drying it inside out in shade
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rinsing-a-wetsuit-and-drying-it-inside-out-in-shade/
+### PASS hnsw-vector-indexing-for-legal-aid-document-search
+- titulo: HNSW vector indexing for legal aid document search
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hnsw-vector-indexing-for-legal-aid-document-search/
 - erro: nenhum
