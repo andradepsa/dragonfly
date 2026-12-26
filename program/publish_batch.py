@@ -40,22 +40,28 @@ def similarity_errors(a,known,exclude_slug=None):
     """known: _prepared() index (a plain list is prepared on the fly).
     exclude_slug: controlled republish of that same paper only."""
     if isinstance(known,list): known=_prepared(known)
-    errors=[]; toks=set(norm(a.get("title",""))); fp=normalize_fingerprint(fingerprint(a))
+    errors=[]; _STOP=set("the a an and or of to in for on with as by is are from at".split()); toks=set(norm(a.get("title","")))-_STOP; fp=normalize_fingerprint(fingerprint(a))
     cand=set(known["slug"].get(a.get("slug"),[]))
     for t in toks: cand.update(known["tok"].get(t,[]))
     for h in fp: cand.update(known["fp"].get(h,[]))
     for i in sorted(cand):
-        info,t2,fp2=known["rows"][i]
+        info,t2,fp2=known["rows"][i]; t2=t2-_STOP
         if exclude_slug and info.get("slug")==exclude_slug: continue
         if a.get("slug")==info.get("slug"):
             errors.append(f"duplicate slug {a.get('slug')!r} (already published or in this batch as '{info.get('title')}'); use a different slug/topic or controlled republish with republish=true and the same code")
         _tov=len(toks&t2)/max(1,min(len(toks),len(t2))) if toks and t2 else 0
         _tov2=len(toks&t2)/max(1,len(toks|t2)) if toks and t2 else 0
-        if toks and t2 and (_tov>=0.5 or _tov2>=0.5):
-            errors.append(f"title too similar to published '{info.get('slug')}' (title word overlap {_tov:.0%}/{_tov2:.0%}, must be under 50%; shared words: {sorted(toks&t2)}); choose a genuinely different topic/title, do not rename a repeated paper")
+        if toks and t2 and (_tov>=0.4 or _tov2>=0.4):
+            errors.append(f"theme already published or too similar to published '{info.get('slug')}' title {info.get('title')!r} (title word overlap {_tov:.0%}/{_tov2:.0%}, must be under 40%; shared words: {sorted(toks&t2)}); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper")
         _as=sim(fp,fp2) if fp else 0
         if fp and _as>=0.5:
-            errors.append(f"abstract too similar to published '{info.get('slug')}' (abstract similarity {_as:.2f}, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper")
+            errors.append(f"abstract too similar to published '{info.get('slug')}' (abstract similarity {_as:.2f}, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper")
+    _prefix = norm(a.get("title", ""))[:2]
+    if len(_prefix) == 2 and not exclude_slug:
+        _series = [info.get("slug") for info, t2, fp2 in known["rows"]
+                   if norm(info.get("title", ""))[:2] == _prefix]
+        if len(_series) >= 2:
+            errors.append(f"repeated series theme: title starts with {' '.join(_prefix)!r} like {len(_series)} already published in this discipline {_series[:3]}; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series")
     return errors
 def _write_json(path,obj,**kw):
     """Atomic: a crash mid-write never corrupts registry/articles/report."""
