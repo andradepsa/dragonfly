@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 04:16:14 -03",
+  "gerado_em": "2026-12-26 04:22:54 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21303,
+    "catalogo_total": 21304,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18439
+    "restantes": 18430
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18439",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18430",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank",
-      "title": "Sand ripple wavelength selection under oscillatory water motion in a wave tank",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank/",
+      "slug": "getulio-vargas-suicide-letter-crisis-brazil-1954",
+      "title": "The Letter Read after Death: Getulio Vargas and the Crisis of 1954",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/getulio-vargas-suicide-letter-crisis-brazil-1954/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,70 @@
       "erros": []
     },
     {
-      "slug": "stochastic-block-models-and-kesten-stigum-threshold-for-communities",
-      "title": "Stochastic block models and Kesten Stigum threshold for communities",
+      "slug": "droplet-coalescence-bridge-growth-between-approaching-viscous-spheres",
+      "title": "Droplet coalescence bridge growth between approaching viscous spheres",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/droplet-coalescence-bridge-growth-between-approaching-viscous-spheres/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks",
+      "title": "Texture streaming budgets for heritage site walkthroughs on classroom chromebooks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963",
+      "title": "A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "institutional-act-five-ai5-repression-brazil-1968-1978",
+      "title": "Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/institutional-act-five-ai5-repression-brazil-1968-1978/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tomas-stein-restriction-and-extension-estimates-on-the-paraboloid",
+      "title": "Tomas Stein restriction and extension estimates on the paraboloid",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-block-models-and-kesten-stigum-threshold-for-communities/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tomas-stein-restriction-and-extension-estimates-on-the-paraboloid/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity",
-      "title": "Granular avalanche repose angle dependence on grain shape and humidity",
+      "slug": "taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders",
+      "title": "Taylor Couette vortex wavelength under counter rotation of concentric cylinders",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,25 +398,10 @@
       "erros": []
     },
     {
-      "slug": "atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane",
-      "title": "Atlas cedar forest snowpack and spring flow near Ifrane",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "landless-workers-movement-encampments-brazil-1984-1999",
-      "title": "Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999",
+      "slug": "tropicalia-electric-guitars-festival-stage-brazil-1967-1969",
+      "title": "Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/landless-workers-movement-encampments-brazil-1984-1999/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tropicalia-electric-guitars-festival-stage-brazil-1967-1969/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,40 +413,10 @@
       "erros": []
     },
     {
-      "slug": "decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves",
-      "title": "Decoupling bounds and Vinogradov mean value estimates for curves",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning",
-      "title": "Capillary rise hysteresis in a vertical glass tube with contact angle pinning",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "constituent-assembly-popular-amendments-brazil-1987-1988",
-      "title": "Writing Rights in Public: Constituent Assembly Amendments, 1987-1988",
+      "slug": "bossa-nova-apartment-records-rio-youth-culture-1958-1964",
+      "title": "Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/constituent-assembly-popular-amendments-brazil-1987-1988/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bossa-nova-apartment-records-rio-youth-culture-1958-1964/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,25 +428,10 @@
       "erros": []
     },
     {
-      "slug": "collor-impeachment-street-protests-brazil-1992",
-      "title": "Painted Faces in the Streets: Collor Impeachment and Protest, 1992",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/collor-impeachment-street-protests-brazil-1992/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "plano-real-stabilisation-inflation-brazil-1994-1999",
-      "title": "Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/plano-real-stabilisation-inflation-brazil-1994-1999/",
+      "slug": "train-conductors-ticket-checks-discretion-toward-fare-evaders",
+      "title": "Train Conductors: Ticket Checks, Discretion toward Fare Evaders",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/train-conductors-ticket-checks-discretion-toward-fare-evaders/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

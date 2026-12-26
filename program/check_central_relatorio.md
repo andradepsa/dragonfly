@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 04:16:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 04:22:54 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21303
+- catalogo_total: 21304
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 04:16:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18439
+- restantes: 18430
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18439
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18430
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 04:16:14 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank
-- titulo: Sand ripple wavelength selection under oscillatory water motion in a wave tank
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank/
+### PASS getulio-vargas-suicide-letter-crisis-brazil-1954
+- titulo: The Letter Read after Death: Getulio Vargas and the Crisis of 1954
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/getulio-vargas-suicide-letter-crisis-brazil-1954/
 - erro: nenhum
 
-### PASS stochastic-block-models-and-kesten-stigum-threshold-for-communities
-- titulo: Stochastic block models and Kesten Stigum threshold for communities
+### PASS droplet-coalescence-bridge-growth-between-approaching-viscous-spheres
+- titulo: Droplet coalescence bridge growth between approaching viscous spheres
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/droplet-coalescence-bridge-growth-between-approaching-viscous-spheres/
+- erro: nenhum
+
+### PASS texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks
+- titulo: Texture streaming budgets for heritage site walkthroughs on classroom chromebooks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks/
+- erro: nenhum
+
+### PASS janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963
+- titulo: A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963/
+- erro: nenhum
+
+### PASS institutional-act-five-ai5-repression-brazil-1968-1978
+- titulo: Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/institutional-act-five-ai5-repression-brazil-1968-1978/
+- erro: nenhum
+
+### PASS tomas-stein-restriction-and-extension-estimates-on-the-paraboloid
+- titulo: Tomas Stein restriction and extension estimates on the paraboloid
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-block-models-and-kesten-stigum-threshold-for-communities/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tomas-stein-restriction-and-extension-estimates-on-the-paraboloid/
 - erro: nenhum
 
-### PASS granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity
-- titulo: Granular avalanche repose angle dependence on grain shape and humidity
+### PASS taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders
+- titulo: Taylor Couette vortex wavelength under counter rotation of concentric cylinders
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders/
 - erro: nenhum
 
-### PASS atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane
-- titulo: Atlas cedar forest snowpack and spring flow near Ifrane
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane/
-- erro: nenhum
-
-### PASS landless-workers-movement-encampments-brazil-1984-1999
-- titulo: Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999
+### PASS tropicalia-electric-guitars-festival-stage-brazil-1967-1969
+- titulo: Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/landless-workers-movement-encampments-brazil-1984-1999/
+- url: https://andradepsa.github.io/dragonfly-history/articles/tropicalia-electric-guitars-festival-stage-brazil-1967-1969/
 - erro: nenhum
 
-### PASS decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves
-- titulo: Decoupling bounds and Vinogradov mean value estimates for curves
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves/
-- erro: nenhum
-
-### PASS capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning
-- titulo: Capillary rise hysteresis in a vertical glass tube with contact angle pinning
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning/
-- erro: nenhum
-
-### PASS constituent-assembly-popular-amendments-brazil-1987-1988
-- titulo: Writing Rights in Public: Constituent Assembly Amendments, 1987-1988
+### PASS bossa-nova-apartment-records-rio-youth-culture-1958-1964
+- titulo: Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/constituent-assembly-popular-amendments-brazil-1987-1988/
+- url: https://andradepsa.github.io/dragonfly-history/articles/bossa-nova-apartment-records-rio-youth-culture-1958-1964/
 - erro: nenhum
 
-### PASS collor-impeachment-street-protests-brazil-1992
-- titulo: Painted Faces in the Streets: Collor Impeachment and Protest, 1992
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/collor-impeachment-street-protests-brazil-1992/
-- erro: nenhum
-
-### PASS plano-real-stabilisation-inflation-brazil-1994-1999
-- titulo: Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/plano-real-stabilisation-inflation-brazil-1994-1999/
+### PASS train-conductors-ticket-checks-discretion-toward-fare-evaders
+- titulo: Train Conductors: Ticket Checks, Discretion toward Fare Evaders
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/train-conductors-ticket-checks-discretion-toward-fare-evaders/
 - erro: nenhum
