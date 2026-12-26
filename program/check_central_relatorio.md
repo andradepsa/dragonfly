@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 00:50:23 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 01:09:22 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21181
+- catalogo_total: 21183
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 00:50:23 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 12
 - falharam: 13
-- restantes: 18479
+- restantes: 18469
 
 ## Prova
-- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18479
+- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18469
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -113,74 +113,74 @@ Data/hora: 2026-12-26 00:50:23 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton
-- titulo: Chaetognath grasping spines snapping shut around copepod prey in plankton
+### PASS mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments
+- titulo: Mycobacterium waxy envelope resisting macrophage killing inside phagosome compartments
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments/
 - erro: nenhum
 
-### PASS tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces
-- titulo: Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces
+### PASS natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans
+- titulo: Natto fermentation producing sticky polyglutamate threads around cooked soybeans
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans/
 - erro: nenhum
 
-### PASS sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba
-- titulo: Sundarbans mangrove creek erosion and embankment breaches near Gosaba
+### PASS entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents
+- titulo: Entoproct stalked sieve grazers bending calyx crowns toward food currents
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents/
+- erro: nenhum
+
+### PASS pangolin-keratin-scale-armour-rolling-defence-against-large-predators
+- titulo: Pangolin keratin scale armour rolling defence against large predators
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pangolin-keratin-scale-armour-rolling-defence-against-large-predators/
+- erro: nenhum
+
+### PASS funeral-societies-burial-costs-workers-brazil-1890-1940
+- titulo: Funeral Societies and Burial Costs among Workers in Brazil, 1890-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/funeral-societies-burial-costs-workers-brazil-1890-1940/
+- erro: nenhum
+
+### PASS namibia-independence-1990-untag-south-africa-occupation-decolonization
+- titulo: Namibia Independence in 1990: UNTAG, South African Occupation and Decolonization
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/namibia-independence-1990-untag-south-africa-occupation-decolonization/
+- erro: nenhum
+
+### PASS falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory
+- titulo: The Falklands War of 1982: Argentina, Britain and South Atlantic Sovereignty
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory/
+- erro: nenhum
+
+### PASS human-genome-project-1990-2003-public-private-sequencing-race-ethics
+- titulo: The Human Genome Project, 1990-2003: Public-Private Sequencing Race and Ethics
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/human-genome-project-1990-2003-public-private-sequencing-race-ethics/
+- erro: nenhum
+
+### PASS stockholm-conference-1972-human-environment-unep-global-governance
+- titulo: The Stockholm Conference of 1972: Human Environment, UNEP and Global Governance
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/stockholm-conference-1972-human-environment-unep-global-governance/
+- erro: nenhum
+
+### PASS e-values-and-anytime-valid-inference-under-optional-stopping
+- titulo: E values and anytime valid inference under optional stopping
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/e-values-and-anytime-valid-inference-under-optional-stopping/
+- erro: nenhum
+
+### PASS asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves
+- titulo: Asteroid regolith thermal inertia from diurnal infrared brightness curves
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves/
+- erro: nenhum
+
+### PASS great-slave-lake-ice-breakup-and-barge-landings-at-hay-river
+- titulo: Great Slave Lake ice breakup and barge landings at Hay River
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/
-- erro: nenhum
-
-### PASS euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light
-- titulo: Euglena stigma shading photoreceptor to steer swimming toward light
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/
-- erro: nenhum
-
-### PASS ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions
-- titulo: Ribbon worm proboscis eversion wrapping prey with sticky toxic secretions
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/
-- erro: nenhum
-
-### PASS peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows
-- titulo: Peanut worm introvert retraction pulling feeding tentacles into sediment burrows
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/
-- erro: nenhum
-
-### PASS stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores
-- titulo: Stinkhorn gleba scent drawing insects that disperse sticky spores
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/
-- erro: nenhum
-
-### PASS motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks
-- titulo: Motion planning roadmaps for library book retrieval robots between narrow stacks
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/
-- erro: nenhum
-
-### PASS loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments
-- titulo: Loriciferan corset animals enduring anoxic hypersaline deep basin sediments
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/
-- erro: nenhum
-
-### PASS magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines
-- titulo: Magnetotactic bacteria aligning magnetosome chains with geomagnetic plot lines
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/
-- erro: nenhum
-
-### PASS priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows
-- titulo: Priapulid introvert scalids scraping detritus inside cold mud burrows
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/
-- erro: nenhum
-
-### PASS gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses
-- titulo: Gastrotrich adhesive tubes anchoring microscopic bodies against stream current pulses
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/great-slave-lake-ice-breakup-and-barge-landings-at-hay-river/
 - erro: nenhum

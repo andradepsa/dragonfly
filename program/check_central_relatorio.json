@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:50:23 -03",
+  "gerado_em": "2026-12-26 01:09:22 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21181,
+    "catalogo_total": 21183,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18479
+    "restantes": 18469
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18479",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18469",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,10 +257,10 @@
       ]
     },
     {
-      "slug": "chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton",
-      "title": "Chaetognath grasping spines snapping shut around copepod prey in plankton",
+      "slug": "mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments",
+      "title": "Mycobacterium waxy envelope resisting macrophage killing inside phagosome compartments",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces",
-      "title": "Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces",
+      "slug": "natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans",
+      "title": "Natto fermentation producing sticky polyglutamate threads around cooked soybeans",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,145 +287,145 @@
       "erros": []
     },
     {
-      "slug": "sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba",
-      "title": "Sundarbans mangrove creek erosion and embankment breaches near Gosaba",
+      "slug": "entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents",
+      "title": "Entoproct stalked sieve grazers bending calyx crowns toward food currents",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pangolin-keratin-scale-armour-rolling-defence-against-large-predators",
+      "title": "Pangolin keratin scale armour rolling defence against large predators",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pangolin-keratin-scale-armour-rolling-defence-against-large-predators/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "funeral-societies-burial-costs-workers-brazil-1890-1940",
+      "title": "Funeral Societies and Burial Costs among Workers in Brazil, 1890-1940",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/funeral-societies-burial-costs-workers-brazil-1890-1940/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "namibia-independence-1990-untag-south-africa-occupation-decolonization",
+      "title": "Namibia Independence in 1990: UNTAG, South African Occupation and Decolonization",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/namibia-independence-1990-untag-south-africa-occupation-decolonization/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory",
+      "title": "The Falklands War of 1982: Argentina, Britain and South Atlantic Sovereignty",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "human-genome-project-1990-2003-public-private-sequencing-race-ethics",
+      "title": "The Human Genome Project, 1990-2003: Public-Private Sequencing Race and Ethics",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/human-genome-project-1990-2003-public-private-sequencing-race-ethics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stockholm-conference-1972-human-environment-unep-global-governance",
+      "title": "The Stockholm Conference of 1972: Human Environment, UNEP and Global Governance",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/stockholm-conference-1972-human-environment-unep-global-governance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "e-values-and-anytime-valid-inference-under-optional-stopping",
+      "title": "E values and anytime valid inference under optional stopping",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/e-values-and-anytime-valid-inference-under-optional-stopping/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves",
+      "title": "Asteroid regolith thermal inertia from diurnal infrared brightness curves",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "great-slave-lake-ice-breakup-and-barge-landings-at-hay-river",
+      "title": "Great Slave Lake ice breakup and barge landings at Hay River",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light",
-      "title": "Euglena stigma shading photoreceptor to steer swimming toward light",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions",
-      "title": "Ribbon worm proboscis eversion wrapping prey with sticky toxic secretions",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows",
-      "title": "Peanut worm introvert retraction pulling feeding tentacles into sediment burrows",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores",
-      "title": "Stinkhorn gleba scent drawing insects that disperse sticky spores",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks",
-      "title": "Motion planning roadmaps for library book retrieval robots between narrow stacks",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments",
-      "title": "Loriciferan corset animals enduring anoxic hypersaline deep basin sediments",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines",
-      "title": "Magnetotactic bacteria aligning magnetosome chains with geomagnetic plot lines",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows",
-      "title": "Priapulid introvert scalids scraping detritus inside cold mud burrows",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses",
-      "title": "Gastrotrich adhesive tubes anchoring microscopic bodies against stream current pulses",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/great-slave-lake-ice-breakup-and-barge-landings-at-hay-river/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
