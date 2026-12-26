@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 21:37:14 -03",
+  "gerado_em": "2026-12-25 21:44:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20679,
+    "catalogo_total": 20700,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18549
+    "restantes": 18548
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18549",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18548",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,10 +77,115 @@
       ]
     },
     {
-      "slug": "weather-observers-english-synoptic-logs-cloud-codes-instrument-faults",
-      "title": "English for Weather Observers: Synoptic Logs, Cloud Codes and Instrument Fault Reports",
+      "slug": "full-time-schools-rio-darcy-ribeiro-cieps-1982-1994",
+      "title": "Full-Time Schools in Rio de Janeiro: Darcy Ribeiro and the CIEPs, 1982-1994",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/full-time-schools-rio-darcy-ribeiro-cieps-1982-1994/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000",
+      "title": "Offerings to Iemanja: Fishers, Candomble and the February Festival in Salvador, 1920-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "base-ecclesial-communities-liberation-theology-brazil-1964-1985",
+      "title": "Base Ecclesial Communities and Liberation Theology in Brazil, 1964-1985",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/base-ecclesial-communities-liberation-theology-brazil-1964-1985/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clube-esquina-friendship-roads-minas-song-1963-1972",
+      "title": "Clube da Esquina: Friendship, Roads and Minas Gerais Song, 1963-1972",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/clube-esquina-friendship-roads-minas-song-1963-1972/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "small-language-model-routing-for-council-enquiry-triage-between-departments",
+      "title": "Small language model routing for council enquiry triage between departments",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/small-language-model-routing-for-council-enquiry-triage-between-departments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971",
+      "title": "Teatro de Arena and Forum Theatre: Collective Creation under Dictatorship, 1953-1971",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "password-manager-vault-sharing-for-small-accountancy-teams-handling-client-logins",
+      "title": "Password manager vault sharing for small accountancy teams handling client logins",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/password-manager-vault-sharing-for-small-accountancy-teams-handling-client-logins/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "language-test-raters-english-benchmark-scripts-severity-drift-adjudication",
+      "title": "Language Test Raters in English: Benchmark Scripts, Severity Drift and Adjudication Notes",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/weather-observers-english-synoptic-logs-cloud-codes-instrument-faults/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-test-raters-english-benchmark-scripts-severity-drift-adjudication/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -92,10 +197,100 @@
       "erros": []
     },
     {
-      "slug": "join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers",
-      "title": "Join ordering heuristics for genealogy record linkage across parish registers",
+      "slug": "coastguard-coordinators-english-mayday-relays-search-patterns-casualty-counts",
+      "title": "English for Coastguard Coordinators: Mayday Relays, Search Patterns and Casualty Counts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/coastguard-coordinators-english-mayday-relays-search-patterns-casualty-counts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "river-wardens-english-pollution-incidents-angler-checks-bank-erosion",
+      "title": "English for River Wardens: Pollution Incidents, Angler Checks and Bank Erosion Reports",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/river-wardens-english-pollution-incidents-angler-checks-bank-erosion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "field-ecologists-english-transect-briefings-species-uncertainty-landowner-access",
+      "title": "English for Field Ecologists: Transect Briefings, Species Uncertainty and Landowner Access",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/field-ecologists-english-transect-briefings-species-uncertainty-landowner-access/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "scholarship-interviewers-english-need-merit-evidence-probing-questions",
+      "title": "Scholarship Interviewers in English: Need, Merit and Evidence Probing Questions",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/scholarship-interviewers-english-need-merit-evidence-probing-questions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "driving-examiners-english-manoeuvre-briefings-fault-explanations-debriefs",
+      "title": "Driving Examiners in English: Manoeuvre Briefings, Fault Explanations and Test Debriefs",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/driving-examiners-english-manoeuvre-briefings-fault-explanations-debriefs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "music-examiners-english-aural-tests-sight-reading-marking-comments",
+      "title": "Music Examiners in English: Aural Tests, Sight-Reading Prompts and Marking Comments",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/music-examiners-english-aural-tests-sight-reading-marking-comments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "prompt-caching-reuse-for-legal-document-summarisation-in-advice-centres",
+      "title": "Prompt caching reuse for legal document summarisation in advice centres",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/prompt-caching-reuse-for-legal-document-summarisation-in-advice-centres/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -107,10 +302,10 @@
       "erros": []
     },
     {
-      "slug": "embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue",
-      "title": "Embedding drift alarms for product search in a cooperative grocery catalogue",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue/",
+      "slug": "school-counsellors-english-confidentiality-limits-risk-conversations-referrals",
+      "title": "School Counsellors in English: Confidentiality Limits, Risk Conversations and Referral Thresholds",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/school-counsellors-english-confidentiality-limits-risk-conversations-referrals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -122,10 +317,10 @@
       "erros": []
     },
     {
-      "slug": "varig-airline-national-carrier-aviation-brazil-1927-1990",
-      "title": "VARIG and the Making of a National Carrier: Commercial Aviation in Brazil, 1927-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/varig-airline-national-carrier-aviation-brazil-1927-1990/",
+      "slug": "university-admissions-tutors-english-contextual-offers-statements-interviews",
+      "title": "University Admissions Tutors in English: Contextual Offers, Personal Statements and Interviews",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/university-admissions-tutors-english-contextual-offers-statements-interviews/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -137,10 +332,10 @@
       "erros": []
     },
     {
-      "slug": "tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984",
-      "title": "The Tucurui Dam on the Tocantins River: Aluminium, Displacement and Amazonian Power, 1974-1984",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984/",
+      "slug": "exam-invigilators-english-access-arrangements-escorts-malpractice-logs",
+      "title": "Exam Invigilators in English: Access Arrangements, Toilet Escorts and Malpractice Logs",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/exam-invigilators-english-access-arrangements-escorts-malpractice-logs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -152,10 +347,10 @@
       "erros": []
     },
     {
-      "slug": "sorocabana-railway-coffee-cotton-interior-brazil-1907-1971",
-      "title": "The Sorocabana Railway, Coffee and Cotton: Regional Transport in the Brazilian Interior, 1907-1971",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sorocabana-railway-coffee-cotton-interior-brazil-1907-1971/",
+      "slug": "sen-coordinators-english-provision-maps-annual-reviews-family-meetings",
+      "title": "SEN Coordinators in English: Provision Maps, Annual Reviews and Family Meetings",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/sen-coordinators-english-provision-maps-annual-reviews-family-meetings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -167,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "noroeste-railway-bauru-corumba-frontier-brazil-1905-1955",
-      "title": "The Noroeste Railway from Bauru to Corumba: Frontier Integration and Cattle Frontiers, 1905-1955",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/noroeste-railway-bauru-corumba-frontier-brazil-1905-1955/",
+      "slug": "dyslexia-assessors-english-phonological-profiles-timed-reading-reports",
+      "title": "Dyslexia Assessors in English: Phonological Profiles, Timed Reading and Diagnostic Reports",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dyslexia-assessors-english-phonological-profiles-timed-reading-reports/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -182,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "bessemer-converter-steel-production-sheffield-railways-1856-1880",
-      "title": "Bessemer Converter, Cheap Steel and the Remaking of Railways and Industry, 1856-1880",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bessemer-converter-steel-production-sheffield-railways-1856-1880/",
+      "slug": "accessibility-auditors-english-wcag-reports-severity-remediation",
+      "title": "Accessibility Auditors in English: WCAG Reports, Severity and Remediation",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/accessibility-auditors-english-wcag-reports-severity-remediation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -197,205 +392,10 @@
       "erros": []
     },
     {
-      "slug": "atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866",
-      "title": "Atlantic Submarine Telegraph Cable from Valentia to Newfoundland, 1857-1866",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023",
-      "title": "Bhopal Gas Disaster, Methyl Isocyanate and Union Carbide Accountability, 1984-2023",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cochlear-implant-melbourne-graeme-clark-hearing-1978-2000",
-      "title": "Cochlear Implant in Melbourne, Graeme Clark and the Restoration of Hearing, 1978-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cochlear-implant-melbourne-graeme-clark-hearing-1978-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003",
-      "title": "Magnetic Resonance Imaging, Lauterbur and Mansfield, and the Remaking of Hospital Diagnosis, 1973-2003",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "transparency-log-monitoring-for-council-service-domains-after-registrar-changes",
-      "title": "Transparency log monitoring for council service domains after registrar changes",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-monitoring-for-council-service-domains-after-registrar-changes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020",
-      "title": "Radiocarbon Dating, Willard Libby and the Remaking of Archaeological Chronology, 1949-2020",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "leaded-petrol-clair-patterson-lead-contamination-1953-2021",
-      "title": "Leaded Petrol, Clair Patterson and the Fight against Lead Contamination, 1953-2021",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/leaded-petrol-clair-patterson-lead-contamination-1953-2021/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voyager-spacecraft-grand-tour-outer-planets-1977-1989",
-      "title": "Voyager Spacecraft and the Grand Tour of the Outer Planets, 1977-1989",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/voyager-spacecraft-grand-tour-outer-planets-1977-1989/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mendel-pea-experiments-heredity-brno-genetics-1856-1900",
-      "title": "Mendel Pea Experiments and the Delayed Birth of Genetics in Brno, 1856-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mendel-pea-experiments-heredity-brno-genetics-1856-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brazil-mexico-1970-televised-football-dictatorship-national-joy",
-      "title": "Brazil at Mexico 1970: Televised Football, Dictatorship and National Joy",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brazil-mexico-1970-televised-football-dictatorship-national-joy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "professional-football-brazil-labour-race-1933-turning-point",
-      "title": "Professional Football in Brazil: Labour, Race and the 1933 Turning Point",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/professional-football-brazil-labour-race-1933-turning-point/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "revista-realidade-photojournalism-middle-class-brazil-1966-1976",
-      "title": "Revista Realidade: Photojournalism and the Brazilian Middle Class, 1966-1976",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/revista-realidade-photojournalism-middle-class-brazil-1966-1976/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ultima-hora-samuel-wainer-popular-newspaper-politics-1951-1971",
-      "title": "Ultima Hora and Samuel Wainer: Popular Newspaper Politics in Brazil, 1951-1971",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ultima-hora-samuel-wainer-popular-newspaper-politics-1951-1971/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "creating-enem-national-examination-school-reform-university-access-1998-2009",
-      "title": "Creating the ENEM: National Examination, School Reform and University Access, 1998-2009",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/creating-enem-national-examination-school-reform-university-access-1998-2009/",
+      "slug": "english-community-dietitians-food-access-meal-planning-group-sessions",
+      "title": "English for Community Dietitians: Food Access, Meal Planning and Group Sessions",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-community-dietitians-food-access-meal-planning-group-sessions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
