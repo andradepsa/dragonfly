@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:32:08 -03",
+  "gerado_em": "2026-12-26 07:35:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21624,
+    "catalogo_total": 21671,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18560
+    "restantes": 18597
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18560",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18597",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling",
-      "title": "Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/",
+      "slug": "scarifying-a-tired-lawn-and-overseeding-bare-patches",
+      "title": "Scarifying a tired lawn and overseeding bare patches",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/scarifying-a-tired-lawn-and-overseeding-bare-patches/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte",
-      "title": "Agnes Grey and governess lessons in houses that ignore her in Anne Bronte",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/",
+      "slug": "malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain",
+      "title": "Malaya Merdeka in 1957: The Alliance, Tunku Abdul Rahman and Emergency Communal Bargain",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania",
-      "title": "Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/",
+      "slug": "fiji-independence-1970-mara-indigenous-indofijian-sugar-politics",
+      "title": "Fiji Independence in 1970: Ratu Mara, Indigenous Paramountcy and Indo-Fijian Sugar Politics",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fiji-independence-1970-mara-indigenous-indofijian-sugar-politics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,25 +338,10 @@
       "erros": []
     },
     {
-      "slug": "shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte",
-      "title": "Shirley Keeldar and mill workers marching through Yorkshire lanes in Bronte",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes",
-      "title": "Upwind donor cell transport and numerical viscosity in advection schemes",
+      "slug": "lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design",
+      "title": "Lax equivalence theorem linking consistency and stability in scheme design",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +353,70 @@
       "erros": []
     },
     {
-      "slug": "requerimento-and-the-formal-request-that-knocks-on-an-office-door",
-      "title": "Requerimento and the formal request that knocks on an office door",
+      "slug": "comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder",
+      "title": "Comparative deletion in advertisements claiming cleaner laundry with less powder",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum",
+      "title": "Wadden Sea salt marsh accretion and dike forelands near Husum",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kenya-independence-1963-mau-mau-land-settler-emergency",
+      "title": "Kenya Independence in 1963: Mau Mau, Land Alienation and the Settler Emergency",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kenya-independence-1963-mau-mau-land-settler-emergency/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences",
+      "title": "Rellich compactness embeddings and strong convergence of bounded Sobolev sequences",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anafora-textual-and-the-pronoun-that-points-backward-to-a-name",
+      "title": "Anafora textual and the pronoun that points backward to a name",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/anafora-textual-and-the-pronoun-that-points-backward-to-a-name/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,55 +428,10 @@
       "erros": []
     },
     {
-      "slug": "maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot",
-      "title": "Maggie Tulliver and river water rising over St Ogg town in Eliot",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "western-samoa-independence-1962-matai-mau-new-zealand-trusteeship",
-      "title": "Western Samoa Independence in 1962: Matai Authority, the Mau Movement and New Zealand Trusteeship",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "senegal-independence-1960-senghor-negritude-mali-federation-france",
-      "title": "Senegal Independence in 1960: Senghor, Negritude, the Mali Federation and France",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes",
-      "title": "Courant number restrictions and domain dependence in explicit wave schemes",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/",
+      "slug": "article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns",
+      "title": "Article omission in newspaper headlines reporting storms over coastal towns",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

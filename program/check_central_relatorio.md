@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:32:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:35:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21624
+- catalogo_total: 21671
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 07:32:08 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18560
+- restantes: 18597
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18560
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18597
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 07:32:08 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling
-- titulo: Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/
+### PASS scarifying-a-tired-lawn-and-overseeding-bare-patches
+- titulo: Scarifying a tired lawn and overseeding bare patches
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/scarifying-a-tired-lawn-and-overseeding-bare-patches/
 - erro: nenhum
 
-### PASS agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte
-- titulo: Agnes Grey and governess lessons in houses that ignore her in Anne Bronte
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/
+### PASS malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain
+- titulo: Malaya Merdeka in 1957: The Alliance, Tunku Abdul Rahman and Emergency Communal Bargain
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain/
 - erro: nenhum
 
-### PASS selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania
-- titulo: Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/
+### PASS fiji-independence-1970-mara-indigenous-indofijian-sugar-politics
+- titulo: Fiji Independence in 1970: Ratu Mara, Indigenous Paramountcy and Indo-Fijian Sugar Politics
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/fiji-independence-1970-mara-indigenous-indofijian-sugar-politics/
 - erro: nenhum
 
-### PASS shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte
-- titulo: Shirley Keeldar and mill workers marching through Yorkshire lanes in Bronte
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/
-- erro: nenhum
-
-### PASS upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes
-- titulo: Upwind donor cell transport and numerical viscosity in advection schemes
+### PASS lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design
+- titulo: Lax equivalence theorem linking consistency and stability in scheme design
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design/
 - erro: nenhum
 
-### PASS requerimento-and-the-formal-request-that-knocks-on-an-office-door
-- titulo: Requerimento and the formal request that knocks on an office door
+### PASS comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder
+- titulo: Comparative deletion in advertisements claiming cleaner laundry with less powder
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder/
+- erro: nenhum
+
+### PASS wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum
+- titulo: Wadden Sea salt marsh accretion and dike forelands near Husum
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum/
+- erro: nenhum
+
+### PASS kenya-independence-1963-mau-mau-land-settler-emergency
+- titulo: Kenya Independence in 1963: Mau Mau, Land Alienation and the Settler Emergency
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kenya-independence-1963-mau-mau-land-settler-emergency/
+- erro: nenhum
+
+### PASS rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences
+- titulo: Rellich compactness embeddings and strong convergence of bounded Sobolev sequences
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences/
+- erro: nenhum
+
+### PASS anafora-textual-and-the-pronoun-that-points-backward-to-a-name
+- titulo: Anafora textual and the pronoun that points backward to a name
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/anafora-textual-and-the-pronoun-that-points-backward-to-a-name/
 - erro: nenhum
 
-### PASS maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot
-- titulo: Maggie Tulliver and river water rising over St Ogg town in Eliot
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/
-- erro: nenhum
-
-### PASS western-samoa-independence-1962-matai-mau-new-zealand-trusteeship
-- titulo: Western Samoa Independence in 1962: Matai Authority, the Mau Movement and New Zealand Trusteeship
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/
-- erro: nenhum
-
-### PASS senegal-independence-1960-senghor-negritude-mali-federation-france
-- titulo: Senegal Independence in 1960: Senghor, Negritude, the Mali Federation and France
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/
-- erro: nenhum
-
-### PASS courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes
-- titulo: Courant number restrictions and domain dependence in explicit wave schemes
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/
+### PASS article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns
+- titulo: Article omission in newspaper headlines reporting storms over coastal towns
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns/
 - erro: nenhum
