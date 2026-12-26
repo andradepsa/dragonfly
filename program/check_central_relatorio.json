@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 13:36:06 -03",
+  "gerado_em": "2026-12-26 13:42:11 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22541,
+    "catalogo_total": 22569,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18991
+    "restantes": 19011
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18991",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19011",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "huffman-code-length-limits-for-weather-buoy-telemetry-sent-by-satellite-burst",
-      "title": "entropy code length limits for weather buoy telemetry sent by satellite burst",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-code-length-limits-for-weather-buoy-telemetry-sent-by-satellite-burst/",
+      "slug": "sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930",
+      "title": "From Engenho to Usina: Sugar Workers and Mill Discipline in Pernambuco, 1870-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "antiferromagnetic-resonance-modes-in-hematite-crystals-near-the-morin-transition",
-      "title": "Antiferromagnetic resonance modes in hematite crystals near the Morin transition",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/antiferromagnetic-resonance-modes-in-hematite-crystals-near-the-morin-transition/",
+      "slug": "vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900",
+      "title": "Vaqueiros of the Sertao: Cattle Herders, Drought and Customary Rights in Brazil, 1700-1900",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,25 +359,10 @@
       "erros": []
     },
     {
-      "slug": "acima-de-tudo-and-the-value-that-outranks-convenience",
-      "title": "Acima de tudo and the value that outranks convenience",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/acima-de-tudo-and-the-value-that-outranks-convenience/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "elliptical-answers-in-market-haggling-over-crates-of-oranges",
-      "title": "Elliptical answers in market haggling over crates of oranges",
+      "slug": "cleft-sentences-assigning-credit-in-rowing-club-race-reports",
+      "title": "Cleft sentences assigning credit in rowing club race reports",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/elliptical-answers-in-market-haggling-over-crates-of-oranges/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cleft-sentences-assigning-credit-in-rowing-club-race-reports/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +374,40 @@
       "erros": []
     },
     {
-      "slug": "skyrmion-lattice-melting-in-copper-oxyselenide-crystals-under-tilted-tuning",
-      "title": "Skyrmion lattice melting in copper oxyselenide crystals under tilted tuning",
+      "slug": "italian-colonos-coffee-estates-family-labor-brazil-1886-1930",
+      "title": "Italian Immigrant Colonos and Family Labor on Brazilian Coffee Estates, 1886-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/italian-colonos-coffee-estates-family-labor-brazil-1886-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "logo-que-and-the-door-opened-the-moment-the-bell-rang",
+      "title": "Logo que and the door opened the moment the bell rang",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/logo-que-and-the-door-opened-the-moment-the-bell-rang/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage",
+      "title": "Trion binding energy trends in doped monolayer molybdenum disulphide under gate voltage",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/skyrmion-lattice-melting-in-copper-oxyselenide-crystals-under-tilted-tuning/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "grooming-a-long-haired-cat-and-easing-out-felted-mats",
-      "title": "Grooming a long haired cat and easing out felted mats",
+      "slug": "pitching-a-tent-on-sloping-ground-in-steady-rain",
+      "title": "Pitching a tent on sloping ground in steady rain",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/grooming-a-long-haired-cat-and-easing-out-felted-mats/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pitching-a-tent-on-sloping-ground-in-steady-rain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "meeiros-sharecropping-families-central-brazil-1930-1970",
-      "title": "Meeiros and the Half Share: Sharecropping Families and Patronage in Central Brazil, 1930-1970",
+      "slug": "basque-cod-fisheries-newfoundland-atlantic-1500-1713",
+      "title": "Basque Cod Fisheries and Atlantic Markets from Newfoundland, 1500-1713",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/meeiros-sharecropping-families-central-brazil-1930-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "posseiros-squatter-farmers-land-conflict-frontier-brazil-1940-1985",
-      "title": "Posseiros on the Frontier: Squatter Farmers, Land Conflict and State Colonization in Brazil, 1940-1985",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/posseiros-squatter-farmers-land-conflict-frontier-brazil-1940-1985/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/basque-cod-fisheries-newfoundland-atlantic-1500-1713/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

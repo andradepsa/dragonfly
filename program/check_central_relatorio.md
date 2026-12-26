@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:36:06 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:42:11 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22541
+- catalogo_total: 22569
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:36:06 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18991
+- restantes: 19011
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18991
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19011
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:36:06 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS huffman-code-length-limits-for-weather-buoy-telemetry-sent-by-satellite-burst
-- titulo: entropy code length limits for weather buoy telemetry sent by satellite burst
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-code-length-limits-for-weather-buoy-telemetry-sent-by-satellite-burst/
+### PASS sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930
+- titulo: From Engenho to Usina: Sugar Workers and Mill Discipline in Pernambuco, 1870-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930/
 - erro: nenhum
 
-### PASS antiferromagnetic-resonance-modes-in-hematite-crystals-near-the-morin-transition
-- titulo: Antiferromagnetic resonance modes in hematite crystals near the Morin transition
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/antiferromagnetic-resonance-modes-in-hematite-crystals-near-the-morin-transition/
+### PASS vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900
+- titulo: Vaqueiros of the Sertao: Cattle Herders, Drought and Customary Rights in Brazil, 1700-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900/
 - erro: nenhum
 
-### PASS acima-de-tudo-and-the-value-that-outranks-convenience
-- titulo: Acima de tudo and the value that outranks convenience
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/acima-de-tudo-and-the-value-that-outranks-convenience/
-- erro: nenhum
-
-### PASS elliptical-answers-in-market-haggling-over-crates-of-oranges
-- titulo: Elliptical answers in market haggling over crates of oranges
+### PASS cleft-sentences-assigning-credit-in-rowing-club-race-reports
+- titulo: Cleft sentences assigning credit in rowing club race reports
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/elliptical-answers-in-market-haggling-over-crates-of-oranges/
+- url: https://andradepsa.github.io/dragonfly-english/articles/cleft-sentences-assigning-credit-in-rowing-club-race-reports/
 - erro: nenhum
 
-### PASS skyrmion-lattice-melting-in-copper-oxyselenide-crystals-under-tilted-tuning
-- titulo: Skyrmion lattice melting in copper oxyselenide crystals under tilted tuning
+### PASS italian-colonos-coffee-estates-family-labor-brazil-1886-1930
+- titulo: Italian Immigrant Colonos and Family Labor on Brazilian Coffee Estates, 1886-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/italian-colonos-coffee-estates-family-labor-brazil-1886-1930/
+- erro: nenhum
+
+### PASS logo-que-and-the-door-opened-the-moment-the-bell-rang
+- titulo: Logo que and the door opened the moment the bell rang
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/logo-que-and-the-door-opened-the-moment-the-bell-rang/
+- erro: nenhum
+
+### PASS trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage
+- titulo: Trion binding energy trends in doped monolayer molybdenum disulphide under gate voltage
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/skyrmion-lattice-melting-in-copper-oxyselenide-crystals-under-tilted-tuning/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage/
 - erro: nenhum
 
-### PASS grooming-a-long-haired-cat-and-easing-out-felted-mats
-- titulo: Grooming a long haired cat and easing out felted mats
+### PASS pitching-a-tent-on-sloping-ground-in-steady-rain
+- titulo: Pitching a tent on sloping ground in steady rain
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/grooming-a-long-haired-cat-and-easing-out-felted-mats/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pitching-a-tent-on-sloping-ground-in-steady-rain/
 - erro: nenhum
 
-### PASS meeiros-sharecropping-families-central-brazil-1930-1970
-- titulo: Meeiros and the Half Share: Sharecropping Families and Patronage in Central Brazil, 1930-1970
+### PASS basque-cod-fisheries-newfoundland-atlantic-1500-1713
+- titulo: Basque Cod Fisheries and Atlantic Markets from Newfoundland, 1500-1713
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/meeiros-sharecropping-families-central-brazil-1930-1970/
-- erro: nenhum
-
-### PASS posseiros-squatter-farmers-land-conflict-frontier-brazil-1940-1985
-- titulo: Posseiros on the Frontier: Squatter Farmers, Land Conflict and State Colonization in Brazil, 1940-1985
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/posseiros-squatter-farmers-land-conflict-frontier-brazil-1940-1985/
+- url: https://andradepsa.github.io/dragonfly-history/articles/basque-cod-fisheries-newfoundland-atlantic-1500-1713/
 - erro: nenhum

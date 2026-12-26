@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22541,
+  "catalog_total": 22569,
   "checked_total": 18621,
-  "failed": 15076,
-  "passed": 3545,
-  "remaining_never_checked": 3920,
-  "updated_at": "2026-12-26T16:36:06Z"
+  "failed": 15068,
+  "passed": 3553,
+  "remaining_never_checked": 3948,
+  "updated_at": "2026-12-26T16:42:11Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -23773,15 +23773,13 @@
    "title": "Two-point and three-point baskets in a neighbourhood tournament: equations, expected value and variance"
   },
   "basque-cod-fisheries-newfoundland-atlantic-1500-1713": {
-   "central_url": "https://d-fly.pages.dev/articles/basque-cod-fisheries-newfoundland-atlantic-1500-1713/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/basque-cod-fisheries-newfoundland-atlantic-1500-1713/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/basque-cod-fisheries-newfoundland-atlantic-1500-1713/"
-   ],
+   "errors": [],
    "fingerprint": "422266beabb3e18e",
    "published_at": "2026-12-23T10:14:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Basque Cod Fisheries and Atlantic Markets from Newfoundland, 1500-1713"
   },
   "basque-nationalism-and-carlist-wars": {
@@ -47416,15 +47414,13 @@
    "title": "Cleft it constructions in obituaries that single out one decisive act"
   },
   "cleft-sentences-assigning-credit-in-rowing-club-race-reports": {
-   "central_url": "https://d-fly.pages.dev/articles/cleft-sentences-assigning-credit-in-rowing-club-race-reports/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cleft-sentences-assigning-credit-in-rowing-club-race-reports/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cleft-sentences-assigning-credit-in-rowing-club-race-reports/"
-   ],
+   "errors": [],
    "fingerprint": "d3da5dc30d1f34e0",
    "published_at": "2026-12-23T10:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cleft sentences assigning credit in rowing club race reports"
   },
   "cleft-sentences-e-que-focus-brazilian-portuguese": {
@@ -53515,7 +53511,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57234,7 +57230,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -67969,7 +67965,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -82136,7 +82132,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91451,7 +91447,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91702,7 +91698,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95191,7 +95187,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -108711,15 +108707,13 @@
    "title": "Itaipu Transmission Lines and the Integration of Brazilian Electricity, 1974-1991"
   },
   "italian-colonos-coffee-estates-family-labor-brazil-1886-1930": {
-   "central_url": "https://d-fly.pages.dev/articles/italian-colonos-coffee-estates-family-labor-brazil-1886-1930/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/italian-colonos-coffee-estates-family-labor-brazil-1886-1930/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/italian-colonos-coffee-estates-family-labor-brazil-1886-1930/"
-   ],
+   "errors": [],
    "fingerprint": "8a1597377f8ab24b",
    "published_at": "2026-12-23T10:15:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Italian Immigrant Colonos and Family Labor on Brazilian Coffee Estates, 1886-1930"
   },
   "italian-immigration-to-sao-paulo": {
@@ -120136,15 +120130,13 @@
    "title": "Logo mais and the near future promised without a clock"
   },
   "logo-que-and-the-door-opened-the-moment-the-bell-rang": {
-   "central_url": "https://d-fly.pages.dev/articles/logo-que-and-the-door-opened-the-moment-the-bell-rang/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/logo-que-and-the-door-opened-the-moment-the-bell-rang/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/logo-que-and-the-door-opened-the-moment-the-bell-rang/"
-   ],
+   "errors": [],
    "fingerprint": "3e76484421b5acd4",
    "published_at": "2026-12-23T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Logo que and the door opened the moment the bell rang"
   },
   "logo-soon-therefore-polysemy": {
@@ -130905,7 +130897,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -151520,15 +151512,13 @@
    "title": "Pitcher plant traps digesting insects in acidic fluid pools"
   },
   "pitching-a-tent-on-sloping-ground-in-steady-rain": {
-   "central_url": "https://d-fly.pages.dev/articles/pitching-a-tent-on-sloping-ground-in-steady-rain/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pitching-a-tent-on-sloping-ground-in-steady-rain/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/pitching-a-tent-on-sloping-ground-in-steady-rain/"
-   ],
+   "errors": [],
    "fingerprint": "09e3f5854a0db8f1",
    "published_at": "2026-12-23T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pitching a tent on sloping ground in steady rain"
   },
   "pitman-theorem-and-path-transformations-of-brownian-motion-with-drift": {
@@ -161959,7 +161949,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -174564,7 +174554,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -178685,7 +178675,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180464,7 +180454,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -183927,7 +183917,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -194291,15 +194281,13 @@
    "title": "Sugar glider patagium gliding between eucalypt crowns"
   },
   "sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930": {
-   "central_url": "https://d-fly.pages.dev/articles/sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930/"
-   ],
+   "errors": [],
    "fingerprint": "fe0382dc74b23e40",
    "published_at": "2026-12-23T10:16:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Engenho to Usina: Sugar Workers and Mill Discipline in Pernambuco, 1870-1930"
   },
   "sugar-perception-balancing-acidity-in-a-long-simmered-tomato-sauce": {
@@ -203990,7 +203978,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -205052,15 +205040,13 @@
    "title": "Trio Eletrico Trucks and Axe Carnival Music in Salvador, 1950-2000"
   },
   "trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage": {
-   "central_url": "https://d-fly.pages.dev/articles/trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage/"
-   ],
+   "errors": [],
    "fingerprint": "0d1a5ea135afb250",
    "published_at": "2026-12-23T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trion binding energy trends in doped monolayer molybdenum disulphide under gate voltage"
   },
   "tripe-dressers-offal-shops-and-the-cheap-dinners-of-working-streets": {
@@ -208432,15 +208418,13 @@
    "title": "Vanuatu pig tusk wealth grades and nakamal levies near Port Vila"
   },
   "vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900": {
-   "central_url": "https://d-fly.pages.dev/articles/vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900/",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900/"
-   ],
+   "errors": [],
    "fingerprint": "a4665b09ec1727e3",
    "published_at": "2026-12-23T10:16:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vaqueiros of the Sertao: Cattle Herders, Drought and Customary Rights in Brazil, 1700-1900"
   },
   "vaquita-porpoise-gillnet-bycatch-and-extinction-risk": {
@@ -208571,7 +208555,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209176,7 +209160,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -209995,7 +209979,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T16:36:06Z",
+   "checked_at": "2026-12-26T16:42:11Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
