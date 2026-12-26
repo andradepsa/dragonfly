@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:53:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:59:23 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22602
+- catalogo_total: 22635
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:53:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19028
+- restantes: 19053
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19028
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19053
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:53:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS phonon-softening-anomalies-in-charge-ordered-tantalum-disulphide-commensurate-phases
-- titulo: Phonon softening anomalies in charge ordered tantalum disulphide commensurate phases
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/phonon-softening-anomalies-in-charge-ordered-tantalum-disulphide-commensurate-phases/
-- erro: nenhum
-
-### PASS discord-moderators-handling-raids-english-warnings-slowmode-member-safety
-- titulo: Discord Moderators Handling Raids: English Warnings, Slowmode and Member Safety
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/discord-moderators-handling-raids-english-warnings-slowmode-member-safety/
-- erro: nenhum
-
-### PASS podcast-editors-cutting-silence-english-pacing-breath-narrative-clarity
-- titulo: Podcast Editors Cutting Silence: English Pacing, Breath and Narrative Clarity
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/podcast-editors-cutting-silence-english-pacing-breath-narrative-clarity/
-- erro: nenhum
-
-### PASS live-streamers-reading-chat-aloud-english-address-repair-loyalty
-- titulo: Live Streamers Reading Chat Aloud: English Address, Repair and Audience Loyalty
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/live-streamers-reading-chat-aloud-english-address-repair-loyalty/
-- erro: nenhum
-
-### PASS goldsmiths-english-alloy-choices-soldering-safety-hallmarking
-- titulo: English for Goldsmiths: Alloy Choices, Soldering Safety and Hallmarking
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/goldsmiths-english-alloy-choices-soldering-safety-hallmarking/
-- erro: nenhum
-
-### PASS hand-bookbinders-english-binding-structures-repairs-edition-orders
-- titulo: English for Hand Bookbinders: Binding Structures, Repairs and Edition Orders
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hand-bookbinders-english-binding-structures-repairs-edition-orders/
-- erro: nenhum
-
-### PASS gerund-subjects-in-workshop-safety-notices-pinned-above-lathes
-- titulo: Gerund subjects in workshop safety notices pinned above lathes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/gerund-subjects-in-workshop-safety-notices-pinned-above-lathes/
-- erro: nenhum
-
-### PASS using-a-compass-bearing-to-cross-a-misty-moor
-- titulo: Using a compass bearing to cross a misty moor
+### PASS fitting-a-child-seat-and-checking-harness-strap-tension
+- titulo: installing a child seat and checking harness strap tension
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/using-a-compass-bearing-to-cross-a-misty-moor/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-a-child-seat-and-checking-harness-strap-tension/
+- erro: nenhum
+
+### PASS theatre-set-designers-english-models-budgets-technical-rehearsals
+- titulo: English for Theatre Set Designers: Models, Budgets and Technical Rehearsals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/theatre-set-designers-english-models-budgets-technical-rehearsals/
+- erro: nenhum
+
+### PASS editorial-illustrators-english-briefs-roughs-licensing-conversations
+- titulo: English for Editorial Illustrators: Briefs, Roughs and Licensing Conversations
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/editorial-illustrators-english-briefs-roughs-licensing-conversations/
+- erro: nenhum
+
+### PASS wedding-photographers-english-timelines-family-groups-album-delivery
+- titulo: English for Wedding Photographers: Timelines, Family Groups and Album Delivery
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/wedding-photographers-english-timelines-family-groups-album-delivery/
+- erro: nenhum
+
+### PASS studio-potters-english-glaze-choices-kiln-schedules-commissions
+- titulo: English for Studio Potters: Glaze Choices, Kiln Schedules and Commission Briefs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/studio-potters-english-glaze-choices-kiln-schedules-commissions/
+- erro: nenhum
+
+### PASS luthiers-english-violin-setup-sound-adjustment-repair-estimates
+- titulo: English for Luthiers: Violin Setup, Sound Adjustment and Repair Estimates
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/luthiers-english-violin-setup-sound-adjustment-repair-estimates/
+- erro: nenhum
+
+### PASS axion-insulator-response-in-manganese-bismuth-telluride-septuple-layer-stacks
+- titulo: Axion insulator response in manganese bismuth telluride septuple layer stacks
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/axion-insulator-response-in-manganese-bismuth-telluride-septuple-layer-stacks/
+- erro: nenhum
+
+### PASS art-conservators-english-condition-reports-treatment-proposals-consent
+- titulo: English for Art Conservators: Condition Reports, Treatment Proposals and Client Consent
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/art-conservators-english-condition-reports-treatment-proposals-consent/
 - erro: nenhum
