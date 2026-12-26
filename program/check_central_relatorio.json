@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:37:07 -03",
+  "gerado_em": "2026-12-26 09:42:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22096,
+    "catalogo_total": 22114,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18858
+    "restantes": 18868
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18858",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18868",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,85 @@
       ]
     },
     {
-      "slug": "bloom-cache-admission-screening-for-a-regional-news-content-cache",
-      "title": "Bloom cache admission screening for a regional news content cache",
+      "slug": "lloyd-brasileiro-state-shipping-coastal-trade-1890-1945",
+      "title": "Lloyd Brasileiro and State Shipping in Coastal Trade, 1890-1945",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lloyd-brasileiro-state-shipping-coastal-trade-1890-1945/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "provincial-treasuries-fiscal-federalism-brazil-1834-1889",
+      "title": "Provincial Treasuries and Fiscal Federalism in Brazil, 1834-1889",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/provincial-treasuries-fiscal-federalism-brazil-1834-1889/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sempre-que-and-the-bell-that-gathers-children-from-the-yard",
+      "title": "Sempre que and the bell that gathers children from the yard",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sempre-que-and-the-bell-that-gathers-children-from-the-yard/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parabens-and-the-birthday-greeting-sung-across-a-crowded-yard",
+      "title": "Parabens and the birthday greeting sung across a crowded yard",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/parabens-and-the-birthday-greeting-sung-across-a-crowded-yard/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "storing-medicines-in-a-locked-box-beyond-child-reach",
+      "title": "Storing medicines in a locked box beyond child reach",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/storing-medicines-in-a-locked-box-beyond-child-reach/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reproducible-builds-for-community-radio-transmitter-software",
+      "title": "Reproducible builds for community radio transmitter software",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-cache-admission-screening-for-a-regional-news-content-cache/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reproducible-builds-for-community-radio-transmitter-software/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,40 +419,10 @@
       "erros": []
     },
     {
-      "slug": "vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964",
-      "title": "Vale do Rio Doce and State Mining of Iron Ore in Brazil, 1942-1964",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cexim-export-import-controls-trade-brazil-1941-1953",
-      "title": "CEXIM and Export-Import Controls in Brazil, 1941-1953",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cexim-export-import-controls-trade-brazil-1941-1953/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "minimum-cost-network-scheduling-for-rural-school-bus-routes",
-      "title": "Minimum cost network scheduling for rural school bus routes",
+      "slug": "scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops",
+      "title": "Scene graph pruning for warehouse digital twins rendered on modest laptops",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cost-network-scheduling-for-rural-school-bus-routes/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,55 +434,10 @@
       "erros": []
     },
     {
-      "slug": "national-coffee-department-defence-policy-brazil-1933-1946",
-      "title": "The National Coffee Department and Price Defence in Brazil, 1933-1946",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/national-coffee-department-defence-policy-brazil-1933-1946/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sugar-alcohol-institute-regulation-brazil-1933-1964",
-      "title": "The Sugar and Alcohol Institute and Sector Regulation in Brazil, 1933-1964",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sugar-alcohol-institute-regulation-brazil-1933-1964/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "walden-and-pond-ice-measured-through-winter-solitude-in-thoreau",
-      "title": "Walden and pond ice measured through winter solitude in Thoreau",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/walden-and-pond-ice-measured-through-winter-solitude-in-thoreau/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-star-evacuation-routing-for-a-multi-building-school-campus",
-      "title": "A star evacuation routing for a multi building school campus",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/a-star-evacuation-routing-for-a-multi-building-school-campus/",
+      "slug": "railway-signallers-handing-over-a-busy-junction-at-dawn",
+      "title": "Railway signallers handing over a busy junction at dawn",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/railway-signallers-handing-over-a-busy-junction-at-dawn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

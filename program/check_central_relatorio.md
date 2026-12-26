@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:37:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:42:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22096
+- catalogo_total: 22114
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:37:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18858
+- restantes: 18868
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18858
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18868
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:37:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS bloom-cache-admission-screening-for-a-regional-news-content-cache
-- titulo: Bloom cache admission screening for a regional news content cache
+### PASS lloyd-brasileiro-state-shipping-coastal-trade-1890-1945
+- titulo: Lloyd Brasileiro and State Shipping in Coastal Trade, 1890-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lloyd-brasileiro-state-shipping-coastal-trade-1890-1945/
+- erro: nenhum
+
+### PASS provincial-treasuries-fiscal-federalism-brazil-1834-1889
+- titulo: Provincial Treasuries and Fiscal Federalism in Brazil, 1834-1889
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/provincial-treasuries-fiscal-federalism-brazil-1834-1889/
+- erro: nenhum
+
+### PASS sempre-que-and-the-bell-that-gathers-children-from-the-yard
+- titulo: Sempre que and the bell that gathers children from the yard
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sempre-que-and-the-bell-that-gathers-children-from-the-yard/
+- erro: nenhum
+
+### PASS parabens-and-the-birthday-greeting-sung-across-a-crowded-yard
+- titulo: Parabens and the birthday greeting sung across a crowded yard
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/parabens-and-the-birthday-greeting-sung-across-a-crowded-yard/
+- erro: nenhum
+
+### PASS storing-medicines-in-a-locked-box-beyond-child-reach
+- titulo: Storing medicines in a locked box beyond child reach
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/storing-medicines-in-a-locked-box-beyond-child-reach/
+- erro: nenhum
+
+### PASS reproducible-builds-for-community-radio-transmitter-software
+- titulo: Reproducible builds for community radio transmitter software
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-cache-admission-screening-for-a-regional-news-content-cache/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/reproducible-builds-for-community-radio-transmitter-software/
 - erro: nenhum
 
-### PASS vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964
-- titulo: Vale do Rio Doce and State Mining of Iron Ore in Brazil, 1942-1964
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964/
-- erro: nenhum
-
-### PASS cexim-export-import-controls-trade-brazil-1941-1953
-- titulo: CEXIM and Export-Import Controls in Brazil, 1941-1953
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cexim-export-import-controls-trade-brazil-1941-1953/
-- erro: nenhum
-
-### PASS minimum-cost-network-scheduling-for-rural-school-bus-routes
-- titulo: Minimum cost network scheduling for rural school bus routes
+### PASS scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops
+- titulo: Scene graph pruning for warehouse digital twins rendered on modest laptops
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cost-network-scheduling-for-rural-school-bus-routes/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops/
 - erro: nenhum
 
-### PASS national-coffee-department-defence-policy-brazil-1933-1946
-- titulo: The National Coffee Department and Price Defence in Brazil, 1933-1946
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/national-coffee-department-defence-policy-brazil-1933-1946/
-- erro: nenhum
-
-### PASS sugar-alcohol-institute-regulation-brazil-1933-1964
-- titulo: The Sugar and Alcohol Institute and Sector Regulation in Brazil, 1933-1964
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sugar-alcohol-institute-regulation-brazil-1933-1964/
-- erro: nenhum
-
-### PASS walden-and-pond-ice-measured-through-winter-solitude-in-thoreau
-- titulo: Walden and pond ice measured through winter solitude in Thoreau
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/walden-and-pond-ice-measured-through-winter-solitude-in-thoreau/
-- erro: nenhum
-
-### PASS a-star-evacuation-routing-for-a-multi-building-school-campus
-- titulo: A star evacuation routing for a multi building school campus
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/a-star-evacuation-routing-for-a-multi-building-school-campus/
+### PASS railway-signallers-handing-over-a-busy-junction-at-dawn
+- titulo: Railway signallers handing over a busy junction at dawn
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/railway-signallers-handing-over-a-busy-junction-at-dawn/
 - erro: nenhum
