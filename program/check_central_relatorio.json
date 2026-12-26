@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 08:15:00 -03",
+  "gerado_em": "2026-12-26 08:22:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21803,
+    "catalogo_total": 21823,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18669
+    "restantes": 18681
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18669",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18681",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,85 +329,10 @@
       ]
     },
     {
-      "slug": "andar-com-gerundio-and-the-habit-reported-as-ongoing-weather",
-      "title": "Andar com gerundio and the habit reported as ongoing weather",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/andar-com-gerundio-and-the-habit-reported-as-ongoing-weather/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "negative-concord-in-blues-verses-sung-in-delta-juke-joints",
-      "title": "Negative concord in blues verses sung in Delta juke joints",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/negative-concord-in-blues-verses-sung-in-delta-juke-joints/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heck-coupling-of-iodobenzene-with-methyl-acrylate-under-palladium-and-triethylamine-conditions",
-      "title": "Heck coupling of iodobenzene with methyl acrylate under palladium and triethylamine conditions",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/heck-coupling-of-iodobenzene-with-methyl-acrylate-under-palladium-and-triethylamine-conditions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trimming-dog-nails-without-cutting-the-quick",
-      "title": "Trimming dog nails without cutting the quick",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-dog-nails-without-cutting-the-quick/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "finding-the-mains-stopcock-before-a-burst-pipe-emergency",
-      "title": "locating the mains stopcock before a burst pipe emergency",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/finding-the-mains-stopcock-before-a-burst-pipe-emergency/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "picard-iteration-contraction-constants-for-integral-equations-on-short-intervals",
-      "title": "Picard iteration contraction constants for integral equations on short intervals",
+      "slug": "secant-method-order-and-memory-in-derivative-free-root-search",
+      "title": "Secant method order and memory in derivative free root search",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/picard-iteration-contraction-constants-for-integral-equations-on-short-intervals/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/secant-method-order-and-memory-in-derivative-free-root-search/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "pied-piping-in-legal-letters-about-boundaries-between-neighbouring-gardens",
-      "title": "Pied piping in legal letters about boundaries between neighbouring gardens",
+      "slug": "resumptive-pronouns-in-tenants-meetings-about-repairs-nobody-schedules",
+      "title": "Resumptive pronouns in tenants meetings about repairs nobody schedules",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pied-piping-in-legal-letters-about-boundaries-between-neighbouring-gardens/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/resumptive-pronouns-in-tenants-meetings-about-repairs-nobody-schedules/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +359,85 @@
       "erros": []
     },
     {
-      "slug": "asthma-inhaler-technique-english-spacers-triggers-action-plans",
-      "title": "Asthma Inhaler Technique in English: Spacers, Triggers and Action Plans",
+      "slug": "bisection-bracketing-guarantees-and-interval-halving-rates-for-scalar-equations",
+      "title": "Bisection bracketing guarantees and interval halving rates for scalar equations",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bisection-bracketing-guarantees-and-interval-halving-rates-for-scalar-equations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ficar-pronto-and-the-soup-that-announces-itself-from-the-stove",
+      "title": "Ficar pronto and the soup that announces itself from the stove",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ficar-pronto-and-the-soup-that-announces-itself-from-the-stove/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "absolute-constructions-in-travel-writing-about-dawn-over-desert-roads",
+      "title": "Absolute constructions in travel writing about dawn over desert roads",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/asthma-inhaler-technique-english-spacers-triggers-action-plans/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/absolute-constructions-in-travel-writing-about-dawn-over-desert-roads/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "memory-allocator-segregation-for-point-of-sale-terminals-running-all-day-shifts",
+      "title": "Memory allocator segregation for point of sale terminals running all day shifts",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/memory-allocator-segregation-for-point-of-sale-terminals-running-all-day-shifts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "small-clauses-in-art-reviews-describing-portraits-as-restless-and-unresolved",
+      "title": "Small clauses in art reviews describing portraits as restless and unresolved",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/small-clauses-in-art-reviews-describing-portraits-as-restless-and-unresolved/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "library-storytellers-holding-toddler-attention-on-carpet-squares",
+      "title": "Library storytellers holding toddler attention on carpet squares",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/library-storytellers-holding-toddler-attention-on-carpet-squares/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
