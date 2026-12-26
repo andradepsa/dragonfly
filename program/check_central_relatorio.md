@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:16:22 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:22:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22353
+- catalogo_total: 22357
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:16:22 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18923
+- restantes: 18919
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18923
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18919
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:16:22 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS inclusive-and-the-guest-list-that-stretches-to-the-neighbours
-- titulo: Inclusive and the guest list that stretches to the neighbours
+### PASS paris-agreement-2015-climate-diplomacy-nationally-determined-contributions
+- titulo: The Paris Agreement of 2015: Climate Diplomacy, Nationally Determined Contributions and Global Stocktakes
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/paris-agreement-2015-climate-diplomacy-nationally-determined-contributions/
+- erro: nenhum
+
+### PASS treaty-of-rome-1957-european-economic-community-common-market
+- titulo: The Treaty of Rome of 1957: The European Economic Community, the Common Market and Supranational Diplomacy
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-of-rome-1957-european-economic-community-common-market/
+- erro: nenhum
+
+### PASS a-proposito-and-the-topic-that-arrives-carrying-a-memory
+- titulo: A proposito and the topic that arrives carrying a memory
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/inclusive-and-the-guest-list-that-stretches-to-the-neighbours/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-proposito-and-the-topic-that-arrives-carrying-a-memory/
 - erro: nenhum
 
-### PASS appositive-noun-phrases-in-museum-labels-beside-maritime-paintings
-- titulo: Appositive noun phrases in museum labels beside maritime paintings
+### PASS srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour
+- titulo: Srivijaya port taxes and monk travellers at the Palembang harbour
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour/
+- erro: nenhum
+
+### PASS versailles-reparations-1919-war-guilt-payments-peace-settlement
+- titulo: The Treaty of Versailles and Reparations: War Guilt, Payments and the Fragile Peace Settlement of 1919
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/versailles-reparations-1919-war-guilt-payments-peace-settlement/
+- erro: nenhum
+
+### PASS justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964
+- titulo: Judging the Workplace: Justiça do Trabalho, Labour Courts and Corporatism in Brazil, 1941-1964
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964/
+- erro: nenhum
+
+### PASS discourse-marker-well-in-radio-phone-ins-about-bus-cuts
+- titulo: Discourse marker well in radio phone-ins about bus cuts
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/appositive-noun-phrases-in-museum-labels-beside-maritime-paintings/
+- url: https://andradepsa.github.io/dragonfly-english/articles/discourse-marker-well-in-radio-phone-ins-about-bus-cuts/
 - erro: nenhum
 
-### PASS exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters
-- titulo: Exoplanet cloud deck altitudes from transmission spectra of hot Jupiters
+### PASS pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging
+- titulo: Pulsar wind nebula torus expansion in young supernova remnants with X ray imaging
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters/
-- erro: nenhum
-
-### PASS refuse-collectors-learning-household-routines-along-a-weekly-round
-- titulo: Refuse collectors learning household routines along a weekly round
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/refuse-collectors-learning-household-routines-along-a-weekly-round/
-- erro: nenhum
-
-### PASS white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups
-- titulo: White dwarf crystallization ages from Gaia colour magnitude diagram pileups
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups/
-- erro: nenhum
-
-### PASS conditional-perfect-excuses-in-school-absence-notes-written-by-parents
-- titulo: Conditional perfect excuses in school absence notes written by parents
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/conditional-perfect-excuses-in-school-absence-notes-written-by-parents/
-- erro: nenhum
-
-### PASS core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations
-- titulo: Core collapse supernova shock revival by neutrino heating in three dimensional simulations
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations/
-- erro: nenhum
-
-### PASS candling-backyard-eggs-to-check-embryo-development
-- titulo: Candling backyard eggs to check embryo development
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/candling-backyard-eggs-to-check-embryo-development/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging/
 - erro: nenhum

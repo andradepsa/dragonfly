@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:16:22 -03",
+  "gerado_em": "2026-12-26 12:22:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22353,
+    "catalogo_total": 22357,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18923
+    "restantes": 18919
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18923",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18919",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,40 @@
       ]
     },
     {
-      "slug": "inclusive-and-the-guest-list-that-stretches-to-the-neighbours",
-      "title": "Inclusive and the guest list that stretches to the neighbours",
+      "slug": "paris-agreement-2015-climate-diplomacy-nationally-determined-contributions",
+      "title": "The Paris Agreement of 2015: Climate Diplomacy, Nationally Determined Contributions and Global Stocktakes",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/paris-agreement-2015-climate-diplomacy-nationally-determined-contributions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "treaty-of-rome-1957-european-economic-community-common-market",
+      "title": "The Treaty of Rome of 1957: The European Economic Community, the Common Market and Supranational Diplomacy",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-of-rome-1957-european-economic-community-common-market/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-proposito-and-the-topic-that-arrives-carrying-a-memory",
+      "title": "A proposito and the topic that arrives carrying a memory",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/inclusive-and-the-guest-list-that-stretches-to-the-neighbours/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-proposito-and-the-topic-that-arrives-carrying-a-memory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +374,55 @@
       "erros": []
     },
     {
-      "slug": "appositive-noun-phrases-in-museum-labels-beside-maritime-paintings",
-      "title": "Appositive noun phrases in museum labels beside maritime paintings",
+      "slug": "srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour",
+      "title": "Srivijaya port taxes and monk travellers at the Palembang harbour",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/srivijaya-port-taxes-and-monk-travellers-at-the-palembang-harbour/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "versailles-reparations-1919-war-guilt-payments-peace-settlement",
+      "title": "The Treaty of Versailles and Reparations: War Guilt, Payments and the Fragile Peace Settlement of 1919",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/versailles-reparations-1919-war-guilt-payments-peace-settlement/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964",
+      "title": "Judging the Workplace: Justiça do Trabalho, Labour Courts and Corporatism in Brazil, 1941-1964",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/justica-do-trabalho-labour-courts-corporatism-brazil-1941-1964/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "discourse-marker-well-in-radio-phone-ins-about-bus-cuts",
+      "title": "Discourse marker well in radio phone-ins about bus cuts",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/appositive-noun-phrases-in-museum-labels-beside-maritime-paintings/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/discourse-marker-well-in-radio-phone-ins-about-bus-cuts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,85 +434,10 @@
       "erros": []
     },
     {
-      "slug": "exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters",
-      "title": "Exoplanet cloud deck altitudes from transmission spectra of hot Jupiters",
+      "slug": "pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging",
+      "title": "Pulsar wind nebula torus expansion in young supernova remnants with X ray imaging",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "refuse-collectors-learning-household-routines-along-a-weekly-round",
-      "title": "Refuse collectors learning household routines along a weekly round",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/refuse-collectors-learning-household-routines-along-a-weekly-round/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups",
-      "title": "White dwarf crystallization ages from Gaia colour magnitude diagram pileups",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "conditional-perfect-excuses-in-school-absence-notes-written-by-parents",
-      "title": "Conditional perfect excuses in school absence notes written by parents",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/conditional-perfect-excuses-in-school-absence-notes-written-by-parents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations",
-      "title": "Core collapse supernova shock revival by neutrino heating in three dimensional simulations",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "candling-backyard-eggs-to-check-embryo-development",
-      "title": "Candling backyard eggs to check embryo development",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/candling-backyard-eggs-to-check-embryo-development/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
