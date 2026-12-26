@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 22:35:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 22:41:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20835
+- catalogo_total: 20854
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 22:35:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 22
 - falharam: 3
-- restantes: 18485
+- restantes: 18482
 
 ## Prova
-- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18485
+- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18482
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -43,134 +43,134 @@ Data/hora: 2026-12-25 22:35:16 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7312/m
 - erro: malformed DOI: 10.7312/m
 
-### PASS gas-chromatography-retention-behaviour-of-homologous-alkanes-on-nonpolar-stationary-phases
-- titulo: Gas chromatography retention behaviour of homologous alkanes on nonpolar stationary phases
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gas-chromatography-retention-behaviour-of-homologous-alkanes-on-nonpolar-stationary-phases/
+### PASS surat-customs-brokers-mughal-port-trade-1572-1680
+- titulo: Surat Customs Brokers and Mughal Port Trade, 1572-1680
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/surat-customs-brokers-mughal-port-trade-1572-1680/
 - erro: nenhum
 
-### PASS shard-rebalancing-throttles-for-municipal-archive-search-clusters-during-ingest
-- titulo: Shard rebalancing throttles for municipal archive search clusters during ingest
+### PASS iodometric-titration-of-copper-sulfate-using-potassium-iodide-and-thiosulfate-endpoint-detection
+- titulo: Iodometric titration of copper sulfate using potassium iodide and thiosulfate endpoint detection
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/iodometric-titration-of-copper-sulfate-using-potassium-iodide-and-thiosulfate-endpoint-detection/
+- erro: nenhum
+
+### PASS hawaiian-ahupuaa-land-divisions-and-fishpond-labour-at-heeia
+- titulo: Hawaiian ahupuaa land divisions and fishpond labour at Heeia
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/hawaiian-ahupuaa-land-divisions-and-fishpond-labour-at-heeia/
+- erro: nenhum
+
+### PASS municipal-traffic-inspectors-bus-stop-regulation-brazil-1920-1980
+- titulo: Municipal Traffic Inspectors and Bus Stop Regulation in Brazil, 1920-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/municipal-traffic-inspectors-bus-stop-regulation-brazil-1920-1980/
+- erro: nenhum
+
+### PASS suburban-station-telegraph-operators-train-orders-brazil-1870-1960
+- titulo: Suburban Station Telegraph Operators and Train Orders in Brazil, 1870-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/suburban-station-telegraph-operators-train-orders-brazil-1870-1960/
+- erro: nenhum
+
+### PASS tram-depot-night-watchmen-car-cleaners-brazil-1890-1965
+- titulo: Tram Depot Night Watchmen and Car Cleaners in Brazil, 1890-1965
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tram-depot-night-watchmen-car-cleaners-brazil-1890-1965/
+- erro: nenhum
+
+### PASS bus-terminal-announcers-luggage-clerks-brazil-1940-1990
+- titulo: Bus Terminal Announcers and Luggage Clerks in Brazil, 1940-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bus-terminal-announcers-luggage-clerks-brazil-1940-1990/
+- erro: nenhum
+
+### PASS alkaline-hydrolysis-kinetics-of-ethyl-acetate-with-sodium-hydroxide-in-aqueous-solution
+- titulo: Alkaline hydrolysis kinetics of ethyl acetate with sodium hydroxide in aqueous solution
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-kinetics-of-ethyl-acetate-with-sodium-hydroxide-in-aqueous-solution/
+- erro: nenhum
+
+### PASS two-phase-locking-deadlock-detection-in-parcel-depot-sorting-control
+- titulo: Two phase locking deadlock detection in parcel depot sorting control
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/shard-rebalancing-throttles-for-municipal-archive-search-clusters-during-ingest/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/two-phase-locking-deadlock-detection-in-parcel-depot-sorting-control/
 - erro: nenhum
 
-### PASS chromatographic-separation-of-plant-pigments-on-silica-gel-columns-with-acetone-eluents
-- titulo: Chromatographic separation of plant pigments on silica gel columns with acetone eluents
+### PASS taxi-stand-telephone-attendants-night-dispatch-brazil-1930-1980
+- titulo: Taxi Stand Telephone Attendants and Night Dispatch in Brazil, 1930-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/taxi-stand-telephone-attendants-night-dispatch-brazil-1930-1980/
+- erro: nenhum
+
+### PASS trolleybus-drivers-overhead-wire-crews-brazil-1949-1990
+- titulo: Trolleybus Drivers and Overhead Wire Crews in Brazil, 1949-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/trolleybus-drivers-overhead-wire-crews-brazil-1949-1990/
+- erro: nenhum
+
+### PASS ferry-ticket-sellers-pier-queues-brazilian-port-cities-1860-1970
+- titulo: Ferry Ticket Sellers and Pier Queues in Brazilian Port Cities, 1860-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ferry-ticket-sellers-pier-queues-brazilian-port-cities-1860-1970/
+- erro: nenhum
+
+### PASS suburban-railway-ticket-inspectors-fare-evasion-brazil-1900-1975
+- titulo: Suburban Railway Ticket Inspectors and Fare Evasion in Brazil, 1900-1975
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/suburban-railway-ticket-inspectors-fare-evasion-brazil-1900-1975/
+- erro: nenhum
+
+### PASS methanolysis-of-soybean-triglycerides-with-methanol-over-potassium-hydroxide-catalyst
+- titulo: Methanolysis of soybean triglycerides with methanol over potassium hydroxide catalyst
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chromatographic-separation-of-plant-pigments-on-silica-gel-columns-with-acetone-eluents/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methanolysis-of-soybean-triglycerides-with-methanol-over-potassium-hydroxide-catalyst/
 - erro: nenhum
 
-### PASS hanging-a-gallery-wall-of-picture-frames-in-a-hallway
-- titulo: Hanging a gallery wall of picture frames in a hallway
+### PASS horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910
+- titulo: Horse Omnibus Drivers and Stable Hands in Brazilian Capitals, 1850-1910
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910/
+- erro: nenhum
+
+### PASS williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent
+- titulo: Williamson ether synthesis from sodium phenoxide and ethyl bromide in ethanol solvent
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent/
+- erro: nenhum
+
+### PASS claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature
+- titulo: Claisen rearrangement of allyl phenyl ether upon heating neat at high temperature
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature/
+- erro: nenhum
+
+### PASS blanching-green-beans-before-freezing-them-in-bags
+- titulo: Blanching green beans before freezing them in bags
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-gallery-wall-of-picture-frames-in-a-hallway/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/blanching-green-beans-before-freezing-them-in-bags/
 - erro: nenhum
 
-### PASS transistor-radios-battery-listening-rural-brazil-1955-1985
-- titulo: Transistor Radios and Battery Listening in Rural Brazil, 1955-1985
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/transistor-radios-battery-listening-rural-brazil-1955-1985/
-- erro: nenhum
-
-### PASS embrafilme-state-finance-brazilian-film-distribution-1969-1990
-- titulo: Embrafilme State Finance and Brazilian Film Distribution, 1969-1990
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/embrafilme-state-finance-brazilian-film-distribution-1969-1990/
-- erro: nenhum
-
-### PASS spectrophotometric-assay-of-iron-thiocyanate-colour-intensity-across-concentration-series
-- titulo: Spectrophotometric assay of iron thiocyanate colour intensity across concentration series
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/spectrophotometric-assay-of-iron-thiocyanate-colour-intensity-across-concentration-series/
-- erro: nenhum
-
-### PASS o-pasquim-satire-alternative-journalism-dictatorship-1969-1991
-- titulo: O Pasquim Satire and Alternative Journalism under Dictatorship, 1969-1991
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/o-pasquim-satire-alternative-journalism-dictatorship-1969-1991/
-- erro: nenhum
-
-### PASS trio-eletrico-trucks-axe-carnival-music-salvador-1950-2000
-- titulo: Trio Eletrico Trucks and Axe Carnival Music in Salvador, 1950-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/trio-eletrico-trucks-axe-carnival-music-salvador-1950-2000/
-- erro: nenhum
-
-### PASS tambor-de-crioula-drummers-circle-dance-maranhao-1900-2000
-- titulo: Tambor de Crioula Drummers and Circle Dance in Maranhao, 1900-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tambor-de-crioula-drummers-circle-dance-maranhao-1900-2000/
-- erro: nenhum
-
-### PASS potentiometric-titration-curves-for-polyprotic-acids-measured-with-glass-electrode-assemblies
-- titulo: Potentiometric titration curves for polyprotic acids measured with glass electrode assemblies
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/potentiometric-titration-curves-for-polyprotic-acids-measured-with-glass-electrode-assemblies/
-- erro: nenhum
-
-### PASS ecn-marking-thresholds-for-dormitory-video-calls-on-shared-uplinks
-- titulo: ECN marking thresholds for dormitory video calls on shared uplinks
+### PASS anycast-catchment-shifts-for-public-weather-warning-pages-during-storms
+- titulo: Anycast catchment shifts for public weather warning pages during storms
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ecn-marking-thresholds-for-dormitory-video-calls-on-shared-uplinks/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/anycast-catchment-shifts-for-public-weather-warning-pages-during-storms/
 - erro: nenhum
 
-### PASS veracruz-fleet-fairs-silver-cochineal-1560-1770
-- titulo: Veracruz Fleet Fairs, Silver and Cochineal, 1560-1770
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/veracruz-fleet-fairs-silver-cochineal-1560-1770/
-- erro: nenhum
-
-### PASS gravimetric-determination-of-sulfate-as-barium-sulfate-precipitate-from-mine-drainage-samples
-- titulo: Gravimetric determination of sulfate as barium sulfate precipitate from mine drainage samples
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gravimetric-determination-of-sulfate-as-barium-sulfate-precipitate-from-mine-drainage-samples/
-- erro: nenhum
-
-### PASS folding-dumpling-wrappers-around-a-cabbage-filling
-- titulo: Folding dumpling wrappers around a cabbage filling
+### PASS rolling-fresh-pasta-dough-through-a-hand-crank-machine
+- titulo: Rolling fresh pasta dough through a hand crank machine
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/folding-dumpling-wrappers-around-a-cabbage-filling/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rolling-fresh-pasta-dough-through-a-hand-crank-machine/
 - erro: nenhum
 
-### PASS zone-map-pruning-for-solar-generation-archives-queried-by-season
-- titulo: Zone map pruning for solar generation archives queried by season
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/zone-map-pruning-for-solar-generation-archives-queried-by-season/
+### PASS grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues
+- titulo: Grain Elevator Tickets in English: Moisture Readings, Dockage and Lorry Queues
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues/
 - erro: nenhum
 
-### PASS benin-city-brass-ivory-atlantic-diplomacy-1485-1700
-- titulo: Benin City Brass, Ivory and Atlantic Diplomacy, 1485-1700
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/benin-city-brass-ivory-atlantic-diplomacy-1485-1700/
-- erro: nenhum
-
-### PASS lyon-silk-workshops-fair-credit-1463-1620
-- titulo: Lyon Silk Workshops, Fairs and Credit, 1463-1620
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lyon-silk-workshops-fair-credit-1463-1620/
-- erro: nenhum
-
-### PASS amsterdam-exchange-bank-payments-1609-1795
-- titulo: Amsterdam Exchange Bank and Global Payments, 1609-1795
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/amsterdam-exchange-bank-payments-1609-1795/
-- erro: nenhum
-
-### PASS clarifying-butter-by-skimming-milk-solids-from-the-surface
-- titulo: Clarifying butter by skimming milk solids from the surface
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/clarifying-butter-by-skimming-milk-solids-from-the-surface/
-- erro: nenhum
-
-### PASS hormuz-customs-pearls-horses-gulf-trade-1507-1622
-- titulo: Hormuz Customs, Pearls and Horses in Gulf Trade, 1507-1622
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hormuz-customs-pearls-horses-gulf-trade-1507-1622/
-- erro: nenhum
-
-### PASS quanzhou-maritime-customs-song-yuan-trade-1087-1368
-- titulo: Quanzhou Maritime Customs and Song-Yuan Ocean Trade, 1087-1368
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/quanzhou-maritime-customs-song-yuan-trade-1087-1368/
+### PASS farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils
+- titulo: Farmers Market Allergen Signs in English: Nuts, Eggs, Milk and Shared Utensils
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils/
 - erro: nenhum
