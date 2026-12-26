@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 21:55:25 -03",
+  "gerado_em": "2026-12-25 22:01:56 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20715,
+    "catalogo_total": 20760,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18519
+    "restantes": 18542
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18519",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18542",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,10 +77,10 @@
       ]
     },
     {
-      "slug": "keeping-a-morning-journal-before-checking-any-messages",
-      "title": "Keeping a morning journal before checking any messages",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-morning-journal-before-checking-any-messages/",
+      "slug": "caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture",
+      "title": "Caramelisation of sucrose syrups and hydroxymethylfurfural generation during candy manufacture",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -92,25 +92,10 @@
       "erros": []
     },
     {
-      "slug": "clock-skew-bounds-for-distributed-auction-closing-across-regional-servers",
-      "title": "Clock skew bounds for distributed auction closing across regional servers",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/clock-skew-bounds-for-distributed-auction-closing-across-regional-servers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ile-ife-glass-beads-workshops-west-africa-1000-1400",
-      "title": "Ile-Ife Glass Bead Workshops and West African Exchange, 1000-1400",
+      "slug": "portuguese-factory-warehouses-and-pepper-contracts-at-cochin",
+      "title": "Portuguese factory warehouses and pepper contracts at Cochin",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ile-ife-glass-beads-workshops-west-africa-1000-1400/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/portuguese-factory-warehouses-and-pepper-contracts-at-cochin/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -122,235 +107,10 @@
       "erros": []
     },
     {
-      "slug": "english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing",
-      "title": "English for Cardiac Physiologists: ECG Recording, Monitoring and Exercise Testing",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages",
-      "title": "Casein precipitation at isoelectric point during yoghurt acid gel formation stages",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "exercising-at-home-with-looped-resistance-bands",
-      "title": "Exercising at home with looped resistance bands",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/exercising-at-home-with-looped-resistance-bands/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-respiratory-physiologists-spirometry-coaching-lung-function-reports",
-      "title": "English for Respiratory Physiologists: Spirometry Coaching and Lung Function Reports",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-respiratory-physiologists-spirometry-coaching-lung-function-reports/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling",
-      "title": "English for Audiologists: Hearing Tests, Hearing Aids and Tinnitus Counselling",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-prosthetists-orthotists-fitting-alignment-mobility-training",
-      "title": "English for Prosthetists and Orthotists: Fitting, Alignment and Mobility Training",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-prosthetists-orthotists-fitting-alignment-mobility-training/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-occupational-therapists-home-visits-daily-activities-equipment",
-      "title": "English for Occupational Therapists: Home Visits, Daily Activities and Equipment",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-occupational-therapists-home-visits-daily-activities-equipment/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-speech-language-therapists-swallowing-voice-communication-goals",
-      "title": "English for Speech-Language Therapists: Swallowing, Voice and Communication Goals",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-speech-language-therapists-swallowing-voice-communication-goals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-orthoptists-eye-movement-testing-vision-screening-referral",
-      "title": "English for Orthoptists: Eye Movement Testing, Vision Screening and Referral",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-orthoptists-eye-movement-testing-vision-screening-referral/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones",
-      "title": "Chlorophyll magnesium loss during blanching converting green pigments toward pheophytin tones",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trimming-rabbit-nails-with-small-animal-clippers",
-      "title": "Trimming rabbit nails with small animal clippers",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-rabbit-nails-with-small-animal-clippers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-podiatrists-foot-assessment-ulcer-prevention-advice",
-      "title": "English for Podiatrists: Foot Assessment, Ulcer Prevention and Patient Advice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-podiatrists-foot-assessment-ulcer-prevention-advice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cider-makers-english-orchard-blends-fermentation-tannin-balance",
-      "title": "Small-batch cider makers and English for orchard blends, fermentation and tannin balance",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cider-makers-english-orchard-blends-fermentation-tannin-balance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack",
-      "title": "Penicillin beta lactam ring opening under alkaline hydrolysis and enzyme attack",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brushing-a-dog-teeth-with-a-finger-brush-weekly",
-      "title": "Brushing a dog teeth with a finger brush weekly",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-dog-teeth-with-a-finger-brush-weekly/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "channel-width-selection-for-warehouse-scanners-among-metal-shelving",
-      "title": "Channel width selection for warehouse scanners among metal shelving",
+      "slug": "deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages",
+      "title": "Deferred replica delivery queues for clinic appointment records during link outages",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/channel-width-selection-for-warehouse-scanners-among-metal-shelving/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -362,10 +122,10 @@
       "erros": []
     },
     {
-      "slug": "aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges",
-      "title": "Aspirin hydrolysis rates in aqueous media with controlled acidity across storage temperature ranges",
+      "slug": "carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds",
+      "title": "Carbon black reinforcement mechanisms inside styrene butadiene rubber tyre compounds",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,10 +137,10 @@
       "erros": []
     },
     {
-      "slug": "training-a-puppy-to-recall-to-a-whistle-in-the-park",
-      "title": "Training a puppy to recall to a whistle in the park",
+      "slug": "glazing-a-handmade-ceramic-mug-before-kiln-firing",
+      "title": "Glazing a handmade ceramic mug before kiln firing",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-a-puppy-to-recall-to-a-whistle-in-the-park/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-a-handmade-ceramic-mug-before-kiln-firing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +152,250 @@
       "erros": []
     },
     {
-      "slug": "anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts",
-      "title": "Anthocyanin colour changes across acidity levels in red cabbage indicator extracts",
+      "slug": "hedeby-birka-emporia-baltic-trade-800-1050",
+      "title": "Hedeby and Birka as Baltic Emporia: Craft, Coinage and Exchange, 800-1050",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hedeby-birka-emporia-baltic-trade-800-1050/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "grand-canal-grain-transport-china-605-1279",
+      "title": "Grand Canal Grain Transport and Imperial Supply in China, 605-1279",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/grand-canal-grain-transport-china-605-1279/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marbling-paper-sheets-on-a-tray-of-thickened-water",
+      "title": "Marbling paper sheets on a tray of thickened water",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/marbling-paper-sheets-on-a-tray-of-thickened-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fabriano-paper-mills-watermarks-italy-1276-1450",
+      "title": "Fabriano Paper Mills, Watermarks and the Italian Book Trade, 1276-1450",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fabriano-paper-mills-watermarks-italy-1276-1450/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cistercian-granges-watermills-northern-england-1130-1400",
+      "title": "Cistercian Granges and Watermills in Northern England, 1130-1400",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cistercian-granges-watermills-northern-england-1130-1400/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps",
+      "title": "Aluminium anodising pore growth in sulfuric acid baths under controlled voltage ramps",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chinampa-raised-fields-lake-xochimilco-1300-1500",
+      "title": "Chinampa Raised Fields and Urban Food Supply at Lake Xochimilco, 1300-1500",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chinampa-raised-fields-lake-xochimilco-1300-1500/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970",
+      "title": "Shearing Gangs on the Border: Esquiladores, Wool Clips and Estancia Seasons in Rio Grande do Sul, 1900-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth",
+      "title": "Steel rust formation under chloride laden marine atmospheres and protective patina growth",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pinhao-araucaria-collectors-southern-forests-1900-1980",
+      "title": "Winter Pinhao Harvests: Araucaria Collectors, Forest Foods and Town Markets in the South, 1900-1980",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pinhao-araucaria-collectors-southern-forests-1900-1980/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "garimpeiros-alluvial-gold-goias-rivers-1960-1995",
+      "title": "Pans, Dredges and River Gold: Garimpeiros in Goias between Rush and Regulation, 1960-1995",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/garimpeiros-alluvial-gold-goias-rivers-1960-1995/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "baru-nut-collectors-cerrado-goias-commons-1950-2010",
+      "title": "Baru Nuts and Cerrado Commons: Collectors, Cattle Pastures and New Markets in Goias, 1950-2010",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/baru-nut-collectors-cerrado-goias-commons-1950-2010/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cashew-nut-processing-women-ceara-factories-1950-2000",
+      "title": "Shelling Cashews by Hand: Women Workers, Caustic Oil and Factory Discipline in Ceara, 1950-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cashew-nut-processing-women-ceara-factories-1950-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carnauba-wax-workers-piaui-palm-groves-1900-1970",
+      "title": "Powder from the Palm: Carnauba Wax Workers and Seasonal Labour in Piaui, 1900-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/carnauba-wax-workers-piaui-palm-groves-1900-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating",
+      "title": "Ceramic glaze melting behaviour of feldspar quartz kaolin mixtures during kiln heating",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "acai-climbers-peconha-floodplain-para-amapa-1900-2005",
+      "title": "Climbing for Acai: Peconha Harvesters, Floodplain Palms and River Markets in Para and Amapa, 1900-2005",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/acai-climbers-peconha-floodplain-para-amapa-1900-2005/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024",
+      "title": "Bell Laboratories Silicon Solar Cell and the Rise of Photovoltaic Power, 1954-2024",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
