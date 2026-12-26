@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 01:39:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 01:48:28 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21204
+- catalogo_total: 21214
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 01:39:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 11
 - falharam: 14
-- restantes: 18467
+- restantes: 18466
 
 ## Prova
-- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18467
+- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18466
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -120,68 +120,68 @@ Data/hora: 2026-12-26 01:39:17 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
 
-### PASS close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners
-- titulo: Close Reading Poetry in English: Syntax, Imagery and Line Breaks for Advanced Learners
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners/
-- erro: nenhum
-
-### PASS heegaard-homology-and-knot-genus-detection-through-grid-diagrams
-- titulo: Heegaard homology and knot genus detection through grid diagrams
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/heegaard-homology-and-knot-genus-detection-through-grid-diagrams/
-- erro: nenhum
-
-### PASS mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining
-- titulo: Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining/
-- erro: nenhum
-
-### PASS fukaya-categories-and-lagrangian-intersection-cohomology-rings
-- titulo: Fukaya categories and Lagrangian intersection cohomology rings
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fukaya-categories-and-lagrangian-intersection-cohomology-rings/
-- erro: nenhum
-
-### PASS altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures
-- titulo: Altermagnetic spin splitting torque in ruthenium dioxide heterostructures
+### PASS triboelectric-nanogenerator-output-charge-density-with-patterned-polymer-surfaces
+- titulo: Triboelectric nanogenerator output charge density with patterned polymer surfaces
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/triboelectric-nanogenerator-output-charge-density-with-patterned-polymer-surfaces/
 - erro: nenhum
 
-### PASS sleeper-train-english-berths-conductor-wake-up-breakfast
-- titulo: Sleeper Trains in English: Berths, Conductors and Wake-Up Breakfast
+### PASS carpathian-beech-forest-windthrow-gaps-and-deer-browsing-near-bieszczady
+- titulo: Carpathian beech forest windthrow gaps and deer browsing near Bieszczady
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/carpathian-beech-forest-windthrow-gaps-and-deer-browsing-near-bieszczady/
+- erro: nenhum
+
+### PASS hotel-housekeeping-english-requests-towels-privacy-timing
+- titulo: Hotel Housekeeping in English: Requests, Towels, Privacy and Timing
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sleeper-train-english-berths-conductor-wake-up-breakfast/
+- url: https://andradepsa.github.io/dragonfly-english/articles/hotel-housekeeping-english-requests-towels-privacy-timing/
 - erro: nenhum
 
-### PASS tourist-information-english-maps-opening-hours-accessible-routes
-- titulo: Tourist Information in English: Maps, Opening Hours and Accessible Routes
+### PASS adult-evening-english-classes-goals-work-family-schedules
+- titulo: Adult Evening English Classes: Goals, Work and Family Schedules
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tourist-information-english-maps-opening-hours-accessible-routes/
+- url: https://andradepsa.github.io/dragonfly-english/articles/adult-evening-english-classes-goals-work-family-schedules/
 - erro: nenhum
 
-### PASS post-office-english-parcels-customs-forms-tracking-numbers
-- titulo: Post Offices in English: Parcels, Customs Forms and Tracking Numbers
+### PASS information-gap-map-tasks-english-directions-speaking-pairs
+- titulo: Information-Gap Map Tasks in English: Directions for Speaking Pairs
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/post-office-english-parcels-customs-forms-tracking-numbers/
+- url: https://andradepsa.github.io/dragonfly-english/articles/information-gap-map-tasks-english-directions-speaking-pairs/
 - erro: nenhum
 
-### PASS mountain-hut-english-bunk-booking-meals-weather-checks
-- titulo: Mountain Huts in English: Bunk Booking, Meals and Weather Checks
+### PASS error-logs-english-self-editing-verb-tense-writers
+- titulo: Error Logs in English: Self-Editing Verb Tense for Writers
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/mountain-hut-english-bunk-booking-meals-weather-checks/
+- url: https://andradepsa.github.io/dragonfly-english/articles/error-logs-english-self-editing-verb-tense-writers/
 - erro: nenhum
 
-### PASS ski-lift-english-passes-rental-boots-piste-closures
-- titulo: Ski Lifts in English: Passes, Rental Boots and Piste Closures
+### PASS cloze-tests-english-reading-proficiency-rational-deletion
+- titulo: Cloze Tests in English: Rational Deletion for Reading Proficiency
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ski-lift-english-passes-rental-boots-piste-closures/
+- url: https://andradepsa.github.io/dragonfly-english/articles/cloze-tests-english-reading-proficiency-rational-deletion/
 - erro: nenhum
 
-### PASS gromov-witten-invariants-and-virtual-classes-of-stable-maps
-- titulo: Gromov Witten invariants and virtual classes of stable maps
+### PASS syz-conjecture-and-special-lagrangian-torus-calibrations
+- titulo: SYZ conjecture and special Lagrangian torus calibrations
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-witten-invariants-and-virtual-classes-of-stable-maps/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/syz-conjecture-and-special-lagrangian-torus-calibrations/
+- erro: nenhum
+
+### PASS dialogue-journals-english-teacher-response-adult-writers
+- titulo: Dialogue Journals in English: Teacher Response for Adult Writers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dialogue-journals-english-teacher-response-adult-writers/
+- erro: nenhum
+
+### PASS decodable-texts-english-phonics-sequence-beginning-readers
+- titulo: Decodable Texts in English: Matching Books to a Phonics Sequence
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/decodable-texts-english-phonics-sequence-beginning-readers/
+- erro: nenhum
+
+### PASS story-maps-english-retelling-narrative-young-learners
+- titulo: Story Maps in English: Retelling Narratives with Young Learners
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/story-maps-english-retelling-narrative-young-learners/
 - erro: nenhum

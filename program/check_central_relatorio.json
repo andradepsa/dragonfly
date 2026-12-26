@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 01:39:17 -03",
+  "gerado_em": "2026-12-26 01:48:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21204,
+    "catalogo_total": 21214,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 11,
     "falharam": 14,
-    "restantes": 18467
+    "restantes": 18466
   },
   "prova": {
-    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18467",
+    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18466",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -275,70 +275,10 @@
       ]
     },
     {
-      "slug": "close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners",
-      "title": "Close Reading Poetry in English: Syntax, Imagery and Line Breaks for Advanced Learners",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heegaard-homology-and-knot-genus-detection-through-grid-diagrams",
-      "title": "Heegaard homology and knot genus detection through grid diagrams",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/heegaard-homology-and-knot-genus-detection-through-grid-diagrams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining",
-      "title": "Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fukaya-categories-and-lagrangian-intersection-cohomology-rings",
-      "title": "Fukaya categories and Lagrangian intersection cohomology rings",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fukaya-categories-and-lagrangian-intersection-cohomology-rings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures",
-      "title": "Altermagnetic spin splitting torque in ruthenium dioxide heterostructures",
+      "slug": "triboelectric-nanogenerator-output-charge-density-with-patterned-polymer-surfaces",
+      "title": "Triboelectric nanogenerator output charge density with patterned polymer surfaces",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/triboelectric-nanogenerator-output-charge-density-with-patterned-polymer-surfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -350,10 +290,25 @@
       "erros": []
     },
     {
-      "slug": "sleeper-train-english-berths-conductor-wake-up-breakfast",
-      "title": "Sleeper Trains in English: Berths, Conductors and Wake-Up Breakfast",
+      "slug": "carpathian-beech-forest-windthrow-gaps-and-deer-browsing-near-bieszczady",
+      "title": "Carpathian beech forest windthrow gaps and deer browsing near Bieszczady",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/carpathian-beech-forest-windthrow-gaps-and-deer-browsing-near-bieszczady/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hotel-housekeeping-english-requests-towels-privacy-timing",
+      "title": "Hotel Housekeeping in English: Requests, Towels, Privacy and Timing",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sleeper-train-english-berths-conductor-wake-up-breakfast/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-housekeeping-english-requests-towels-privacy-timing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -365,10 +320,10 @@
       "erros": []
     },
     {
-      "slug": "tourist-information-english-maps-opening-hours-accessible-routes",
-      "title": "Tourist Information in English: Maps, Opening Hours and Accessible Routes",
+      "slug": "adult-evening-english-classes-goals-work-family-schedules",
+      "title": "Adult Evening English Classes: Goals, Work and Family Schedules",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tourist-information-english-maps-opening-hours-accessible-routes/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/adult-evening-english-classes-goals-work-family-schedules/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +335,10 @@
       "erros": []
     },
     {
-      "slug": "post-office-english-parcels-customs-forms-tracking-numbers",
-      "title": "Post Offices in English: Parcels, Customs Forms and Tracking Numbers",
+      "slug": "information-gap-map-tasks-english-directions-speaking-pairs",
+      "title": "Information-Gap Map Tasks in English: Directions for Speaking Pairs",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/post-office-english-parcels-customs-forms-tracking-numbers/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/information-gap-map-tasks-english-directions-speaking-pairs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +350,10 @@
       "erros": []
     },
     {
-      "slug": "mountain-hut-english-bunk-booking-meals-weather-checks",
-      "title": "Mountain Huts in English: Bunk Booking, Meals and Weather Checks",
+      "slug": "error-logs-english-self-editing-verb-tense-writers",
+      "title": "Error Logs in English: Self-Editing Verb Tense for Writers",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/mountain-hut-english-bunk-booking-meals-weather-checks/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/error-logs-english-self-editing-verb-tense-writers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +365,10 @@
       "erros": []
     },
     {
-      "slug": "ski-lift-english-passes-rental-boots-piste-closures",
-      "title": "Ski Lifts in English: Passes, Rental Boots and Piste Closures",
+      "slug": "cloze-tests-english-reading-proficiency-rational-deletion",
+      "title": "Cloze Tests in English: Rational Deletion for Reading Proficiency",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ski-lift-english-passes-rental-boots-piste-closures/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cloze-tests-english-reading-proficiency-rational-deletion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +380,55 @@
       "erros": []
     },
     {
-      "slug": "gromov-witten-invariants-and-virtual-classes-of-stable-maps",
-      "title": "Gromov Witten invariants and virtual classes of stable maps",
+      "slug": "syz-conjecture-and-special-lagrangian-torus-calibrations",
+      "title": "SYZ conjecture and special Lagrangian torus calibrations",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-witten-invariants-and-virtual-classes-of-stable-maps/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/syz-conjecture-and-special-lagrangian-torus-calibrations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dialogue-journals-english-teacher-response-adult-writers",
+      "title": "Dialogue Journals in English: Teacher Response for Adult Writers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dialogue-journals-english-teacher-response-adult-writers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "decodable-texts-english-phonics-sequence-beginning-readers",
+      "title": "Decodable Texts in English: Matching Books to a Phonics Sequence",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/decodable-texts-english-phonics-sequence-beginning-readers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "story-maps-english-retelling-narrative-young-learners",
+      "title": "Story Maps in English: Retelling Narratives with Young Learners",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/story-maps-english-retelling-narrative-young-learners/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
