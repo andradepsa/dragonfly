@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 08:22:13 -03",
+  "gerado_em": "2026-12-26 08:28:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21823,
+    "catalogo_total": 21869,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18681
+    "restantes": 18719
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18681",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18719",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "secant-method-order-and-memory-in-derivative-free-root-search",
-      "title": "Secant method order and memory in derivative free root search",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/secant-method-order-and-memory-in-derivative-free-root-search/",
+      "slug": "sharpening-a-chainsaw-chain-with-a-round-file-guide",
+      "title": "Sharpening a chainsaw chain with a round record guide",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-a-chainsaw-chain-with-a-round-file-guide/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,40 @@
       "erros": []
     },
     {
-      "slug": "resumptive-pronouns-in-tenants-meetings-about-repairs-nobody-schedules",
-      "title": "Resumptive pronouns in tenants meetings about repairs nobody schedules",
+      "slug": "territorial-songbird-boundary-defence-intrusion-response",
+      "title": "Territorial Song Advertises Ownership and Deters Rival Intrusion",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/territorial-songbird-boundary-defence-intrusion-response/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands",
+      "title": "Trapezoid rule error terms and Euler Maclaurin expansions for smooth integrands",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs",
+      "title": "Raising verbs and seeming subjects in committee minutes on delayed bridge repairs",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/resumptive-pronouns-in-tenants-meetings-about-repairs-nobody-schedules/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "bisection-bracketing-guarantees-and-interval-halving-rates-for-scalar-equations",
-      "title": "Bisection bracketing guarantees and interval halving rates for scalar equations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bisection-bracketing-guarantees-and-interval-halving-rates-for-scalar-equations/",
+      "slug": "cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals",
+      "title": "Cleaning a small aquarium tank without shocking its resident animals",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +404,25 @@
       "erros": []
     },
     {
-      "slug": "ficar-pronto-and-the-soup-that-announces-itself-from-the-stove",
-      "title": "Ficar pronto and the soup that announces itself from the stove",
+      "slug": "termite-gut-protist-cellulose-digestion-symbiosis",
+      "title": "Termite Gut Protists Digest Wood Cellulose for Their Hosts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/termite-gut-protist-cellulose-digestion-symbiosis/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "abrir-o-jogo-and-the-confession-that-clears-a-locker-room",
+      "title": "Abrir o jogo and the confession that clears a locker room",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ficar-pronto-and-the-soup-that-announces-itself-from-the-stove/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-o-jogo-and-the-confession-that-clears-a-locker-room/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,55 +434,10 @@
       "erros": []
     },
     {
-      "slug": "absolute-constructions-in-travel-writing-about-dawn-over-desert-roads",
-      "title": "Absolute constructions in travel writing about dawn over desert roads",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/absolute-constructions-in-travel-writing-about-dawn-over-desert-roads/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "memory-allocator-segregation-for-point-of-sale-terminals-running-all-day-shifts",
-      "title": "Memory allocator segregation for point of sale terminals running all day shifts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/memory-allocator-segregation-for-point-of-sale-terminals-running-all-day-shifts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "small-clauses-in-art-reviews-describing-portraits-as-restless-and-unresolved",
-      "title": "Small clauses in art reviews describing portraits as restless and unresolved",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/small-clauses-in-art-reviews-describing-portraits-as-restless-and-unresolved/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "library-storytellers-holding-toddler-attention-on-carpet-squares",
-      "title": "Library storytellers holding toddler attention on carpet squares",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/library-storytellers-holding-toddler-attention-on-carpet-squares/",
+      "slug": "estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn",
+      "title": "Estar com pressa and the hurry carried in the body at dawn",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

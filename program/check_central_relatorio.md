@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:22:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:28:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21823
+- catalogo_total: 21869
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:22:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18681
+- restantes: 18719
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18681
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18719
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:22:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS secant-method-order-and-memory-in-derivative-free-root-search
-- titulo: Secant method order and memory in derivative free root search
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/secant-method-order-and-memory-in-derivative-free-root-search/
+### PASS sharpening-a-chainsaw-chain-with-a-round-file-guide
+- titulo: Sharpening a chainsaw chain with a round record guide
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-a-chainsaw-chain-with-a-round-file-guide/
 - erro: nenhum
 
-### PASS resumptive-pronouns-in-tenants-meetings-about-repairs-nobody-schedules
-- titulo: Resumptive pronouns in tenants meetings about repairs nobody schedules
+### PASS territorial-songbird-boundary-defence-intrusion-response
+- titulo: Territorial Song Advertises Ownership and Deters Rival Intrusion
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/territorial-songbird-boundary-defence-intrusion-response/
+- erro: nenhum
+
+### PASS trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands
+- titulo: Trapezoid rule error terms and Euler Maclaurin expansions for smooth integrands
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands/
+- erro: nenhum
+
+### PASS raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs
+- titulo: Raising verbs and seeming subjects in committee minutes on delayed bridge repairs
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/resumptive-pronouns-in-tenants-meetings-about-repairs-nobody-schedules/
+- url: https://andradepsa.github.io/dragonfly-english/articles/raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs/
 - erro: nenhum
 
-### PASS bisection-bracketing-guarantees-and-interval-halving-rates-for-scalar-equations
-- titulo: Bisection bracketing guarantees and interval halving rates for scalar equations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bisection-bracketing-guarantees-and-interval-halving-rates-for-scalar-equations/
+### PASS cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals
+- titulo: Cleaning a small aquarium tank without shocking its resident animals
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals/
 - erro: nenhum
 
-### PASS ficar-pronto-and-the-soup-that-announces-itself-from-the-stove
-- titulo: Ficar pronto and the soup that announces itself from the stove
+### PASS termite-gut-protist-cellulose-digestion-symbiosis
+- titulo: Termite Gut Protists Digest Wood Cellulose for Their Hosts
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/termite-gut-protist-cellulose-digestion-symbiosis/
+- erro: nenhum
+
+### PASS abrir-o-jogo-and-the-confession-that-clears-a-locker-room
+- titulo: Abrir o jogo and the confession that clears a locker room
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ficar-pronto-and-the-soup-that-announces-itself-from-the-stove/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-o-jogo-and-the-confession-that-clears-a-locker-room/
 - erro: nenhum
 
-### PASS absolute-constructions-in-travel-writing-about-dawn-over-desert-roads
-- titulo: Absolute constructions in travel writing about dawn over desert roads
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/absolute-constructions-in-travel-writing-about-dawn-over-desert-roads/
-- erro: nenhum
-
-### PASS memory-allocator-segregation-for-point-of-sale-terminals-running-all-day-shifts
-- titulo: Memory allocator segregation for point of sale terminals running all day shifts
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/memory-allocator-segregation-for-point-of-sale-terminals-running-all-day-shifts/
-- erro: nenhum
-
-### PASS small-clauses-in-art-reviews-describing-portraits-as-restless-and-unresolved
-- titulo: Small clauses in art reviews describing portraits as restless and unresolved
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/small-clauses-in-art-reviews-describing-portraits-as-restless-and-unresolved/
-- erro: nenhum
-
-### PASS library-storytellers-holding-toddler-attention-on-carpet-squares
-- titulo: Library storytellers holding toddler attention on carpet squares
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/library-storytellers-holding-toddler-attention-on-carpet-squares/
+### PASS estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn
+- titulo: Estar com pressa and the hurry carried in the body at dawn
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn/
 - erro: nenhum
