@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 23:10:16 -03",
+  "gerado_em": "2026-12-25 23:18:00 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20918,
+    "catalogo_total": 20930,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 21,
-    "falharam": 4,
-    "restantes": 18436
+    "passaram": 18,
+    "falharam": 7,
+    "restantes": 18427
   },
   "prova": {
-    "resultado": "RESULT: 21/25 passed, 4 failed, remaining needing check: 18436",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 18427",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,81 +77,6 @@
       ]
     },
     {
-      "slug": "itaipu-transmission-lines-and-the-integration-of-brazilian-electricity-1974-1991",
-      "title": "Itaipu Transmission Lines and the Integration of Brazilian Electricity, 1974-1991",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/itaipu-transmission-lines-and-the-integration-of-brazilian-electricity-1974-1991/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-trans-amazonian-highway-after-1970-colonisation-roads-and-forest-frontiers",
-      "title": "The Trans-Amazonian Highway after 1970: Colonisation Roads and Forest Frontiers",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/the-trans-amazonian-highway-after-1970-colonisation-roads-and-forest-frontiers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "majapahit-ports-spice-trade-java-1293-1527",
-      "title": "Majapahit Ports and Spice Trade: Java Courts and Island Seas",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/majapahit-ports-spice-trade-java-1293-1527/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "carthage-harbours-trade-mediterranean-punic-city",
-      "title": "Carthage Harbours and Trade: A Punic City Between Africa and the Sea",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/carthage-harbours-trade-mediterranean-punic-city/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mycenaean-pylos-linear-b-palace-rations-scribes",
-      "title": "Mycenaean Pylos in Linear B: Palace Rations, Land and Scribes",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mycenaean-pylos-linear-b-palace-rations-scribes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "mohenjo-daro-drainage-wells-indus-city-life",
       "title": "Mohenjo-daro Drains and Wells: Indus City Life in Brick",
       "discipline": "Dragonfly History",
@@ -170,190 +95,10 @@
       ]
     },
     {
-      "slug": "teotihuacan-apartment-compounds-urban-neighbourhoods-mexico",
-      "title": "Teotihuacan Apartment Compounds: Neighbourhoods, Workshops and Urban Life",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/teotihuacan-apartment-compounds-urban-neighbourhoods-mexico/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "qanat-underground-channels-persian-plateau-water-sharing",
-      "title": "Qanat Underground Channels: Persian Plateau Water and Shared Maintenance",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/qanat-underground-channels-persian-plateau-water-sharing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "goryeo-celadon-kilns-court-taste-korea-1000-1300",
-      "title": "Goryeo Celadon Kilns: Court Taste, Inlay and Korean Ceramics",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/goryeo-celadon-kilns-court-taste-korea-1000-1300/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "delphi-oracle-pilgrims-consultations-ancient-greece",
-      "title": "Delphi Oracle and Pilgrims: Consultation, Ambiguity and Greek Cities",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/delphi-oracle-pilgrims-consultations-ancient-greece/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tropeiros-muleteers-roads-inns-interior-brazil-1700-1900",
-      "title": "Tropeiros and Mule Trains: Roads, Inns and Interior Trade",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tropeiros-muleteers-roads-inns-interior-brazil-1700-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "violeiros-viola-caipira-makers-players-brazil-1900-1980",
-      "title": "Violeiros and the Viola Caipira: Makers, Tunings and Rural Song",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/violeiros-viola-caipira-makers-players-brazil-1900-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cavalhada-festivals-goias-horsemen-moors-christians-brazil",
-      "title": "Cavalhada Festivals in Goias: Horsemen, Moors and Christians on Parade",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cavalhada-festivals-goias-horsemen-moors-christians-brazil/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lamplighters-gas-streets-brazilian-cities-1850-1930",
-      "title": "Lamplighters of Gas Streets: Night Rounds and the Making of Urban Light",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lamplighters-gas-streets-brazilian-cities-1850-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tang-dynasty-salt-commissioners-and-canal-grain-fleets-at-yangzhou",
-      "title": "Tang dynasty salt commissioners and canal grain fleets at Yangzhou",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tang-dynasty-salt-commissioners-and-canal-grain-fleets-at-yangzhou/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sagnac-effect-rotating-ring-interferometer-counterpropagating-beams-gyroscope",
-      "title": "The finish line moves: the Sagnac effect, rotating ring interferometers and optical gyroscopes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sagnac-effect-rotating-ring-interferometer-counterpropagating-beams-gyroscope/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves",
-      "title": "The Belousov-Zhabotinsky Reaction: Bromate, Malonic Acid, the Oregonator and Spiral Waves",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rajput-fort-granaries-and-water-tanks-at-chittorgarh",
-      "title": "Rajput fort granaries and water tanks at Chittorgarh",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rajput-fort-granaries-and-water-tanks-at-chittorgarh/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "allotment-compost-workshops-english-greens-browns-turning-heaps",
-      "title": "Allotment Compost Workshops in English: Greens, Browns and Turning Heaps",
+      "slug": "oil-refinery-control-rooms-english-alarm-floods-shift-logs",
+      "title": "Oil Refinery Control Rooms in English: Alarm Floods and Shift Logs",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/allotment-compost-workshops-english-greens-browns-turning-heaps/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/oil-refinery-control-rooms-english-alarm-floods-shift-logs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -365,10 +110,10 @@
       "erros": []
     },
     {
-      "slug": "english-bike-share-technicians-fault-reports-docking-battery-swaps",
-      "title": "English for Bike-Share Technicians: Fault Reports, Docking Failures and Battery Swaps",
+      "slug": "wind-turbine-technicians-english-blade-inspection-climb-safety",
+      "title": "Wind Turbine Technicians in English: Blade Inspection and Climb Safety",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-bike-share-technicians-fault-reports-docking-battery-swaps/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/wind-turbine-technicians-english-blade-inspection-climb-safety/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +125,10 @@
       "erros": []
     },
     {
-      "slug": "ship-bunkering-operations-english-fuel-delivery-notes-sampling",
-      "title": "Ship Bunkering Operations in English: Fuel Delivery Notes and Sampling",
+      "slug": "automotive-assembly-lines-english-torque-traceability-rework-tags",
+      "title": "Automotive Assembly Lines in English: Torque Traceability and Rework Tags",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ship-bunkering-operations-english-fuel-delivery-notes-sampling/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/automotive-assembly-lines-english-torque-traceability-rework-tags/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +140,274 @@
       "erros": []
     },
     {
-      "slug": "pharmaceutical-cleanrooms-english-gowning-deviations-batch-records",
-      "title": "Pharmaceutical Cleanrooms in English: Gowning, Deviations and Batch Records",
+      "slug": "wari-roadside-storehouses-and-maize-beer-feasting-at-pikillacta",
+      "title": "Wari roadside storehouses and maize beer feasting at Pikillacta",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/wari-roadside-storehouses-and-maize-beer-feasting-at-pikillacta/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "engraxates-shoeshine-boys-city-streets-brazil-1900-1970",
+      "title": "Engraxates on City Streets: Shoeshine Boys, Respectability and Street Childhood",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/engraxates-shoeshine-boys-city-streets-brazil-1900-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lavadeiras-washerwomen-rivers-urban-brazil-1850-1960",
+      "title": "Lavadeiras at Rivers and Fountains: Washerwomen, Linen and Urban Labour",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lavadeiras-washerwomen-rivers-urban-brazil-1850-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parteiras-rural-midwives-childbirth-brazil-1880-1970",
+      "title": "Parteiras and Rural Childbirth: Midwives, Knowledge and Medical Authority",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/parteiras-rural-midwives-childbirth-brazil-1880-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mascates-itinerant-peddlers-interior-brazil-1850-1950",
+      "title": "Mascates on Interior Roads: Itinerant Peddlers, Credit and Household Goods",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mascates-itinerant-peddlers-interior-brazil-1850-1950/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jangadeiros-raft-fishermen-ceara-coast-brazil-1880-1970",
+      "title": "Jangadeiros of the Ceara Coast: Raft Fishermen, Sail and Abolition Memory",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/jangadeiros-raft-fishermen-ceara-coast-brazil-1880-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning",
+      "title": "The Good Friday Agreement of 1998: Power-Sharing and Decommissioning in Northern Ireland",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.1353/s",
+        "malformed DOI: 10.1353/s"
+      ]
+    },
+    {
+      "slug": "oslo-accords-1993-israeli-palestinian-recognition-interim-self-government",
+      "title": "The Oslo Accords of 1993: Mutual Recognition and Interim Self-Government",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/oslo-accords-1993-israeli-palestinian-recognition-interim-self-government/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rwanda-unamir-1994-peacekeeping-failure-arusha-accords",
+      "title": "Rwanda and UNAMIR in 1994: The Arusha Accords and Peacekeeping Failure",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rwanda-unamir-1994-peacekeeping-failure-arusha-accords/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "atlantic-charter-1941-allied-war-aims-self-determination",
+      "title": "The Atlantic Charter of 1941: Allied War Aims and Self-Determination",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/atlantic-charter-1941-allied-war-aims-self-determination/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "external-debt-moratorium-brazil-1982-1987-creditor-negotiations",
+      "title": "External Debt and Moratorium in Brazil, 1982-1987: Creditor Negotiations",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/external-debt-moratorium-brazil-1982-1987-creditor-negotiations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "instruction-113-foreign-capital-industrialisation-brazil-1955-1961",
+      "title": "Instruction 113 and Foreign Capital: Industrialisation in Brazil, 1955-1961",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/instruction-113-foreign-capital-industrialisation-brazil-1955-1961/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "volta-redonda-steelworks-csn-state-industry-brazil-1941-1954",
+      "title": "Volta Redonda Steelworks: State Industry and the National Steel Company, 1941-1954",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/volta-redonda-steelworks-csn-state-industry-brazil-1941-1954/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "golden-law-1888-abolition-compensation-landowners-brazil",
+      "title": "The Golden Law of 1888: Abolition Without Compensation and the Fall of the Monarchy",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.1017/c",
+        "malformed DOI: 10.1017/c"
+      ]
+    },
+    {
+      "slug": "conversion-office-gold-exchange-brazil-1906-1914-currency-stabilisation",
+      "title": "The Conversion Office and Gold Exchange in Brazil, 1906-1914: Currency Stabilisation",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/conversion-office-gold-exchange-brazil-1906-1914-currency-stabilisation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "funding-loan-1898-brazilian-debt-rothschild-austerity-currency",
+      "title": "The Funding Loan of 1898: Brazilian Debt, Rothschild Credit and Austerity",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/funding-loan-1898-brazilian-debt-rothschild-austerity-currency/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vessel-traffic-service-operators-english-berthing-movements-tidal-windows",
+      "title": "Vessel Traffic Service Operators in English: Berthing Movements and Tidal Windows",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pharmaceutical-cleanrooms-english-gowning-deviations-batch-records/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.1049/i",
+        "malformed DOI: 10.1049/i"
+      ]
+    },
+    {
+      "slug": "missing-child-supermarket-english-announcements-search-coordination",
+      "title": "Missing Child Supermarket English: Announcements, Search Coordination and Reunion Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/missing-child-supermarket-english-announcements-search-coordination/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
