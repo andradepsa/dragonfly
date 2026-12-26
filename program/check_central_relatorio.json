@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 13:20:21 -03",
+  "gerado_em": "2026-12-26 13:25:26 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22496,
+    "catalogo_total": 20394,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18970
+    "restantes": 16933
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18970",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 16933",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources",
-      "title": "Photonic cluster state generation in silicon nitride microring comb sources",
+      "slug": "trapped-ion-motional-heating-rates-in-cryogenic-surface-electrode-traps",
+      "title": "Trapped ion motional heating rates in cryogenic surface electrode traps",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/trapped-ion-motional-heating-rates-in-cryogenic-surface-electrode-traps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,40 @@
       "erros": []
     },
     {
-      "slug": "civil-registration-certificates-english-births-marriages-deaths",
-      "title": "Civil Registration Certificates in English: Births, Marriages and Deaths",
+      "slug": "shinano-headmen-ledgers-and-domain-rice-levies",
+      "title": "Shinano headmen ledgers and domain rice levies",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/shinano-headmen-ledgers-and-domain-rice-levies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "feeding-garden-birds-fat-balls-during-a-hard-cold-snap",
+      "title": "Feeding garden birds fat balls during a hard cold snap",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/feeding-garden-birds-fat-balls-during-a-hard-cold-snap/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "channel-analysts-interpreting-retention-graphs-english-metrics-programming-choices",
+      "title": "Channel Analysts Interpreting Retention Graphs: English Metrics Talk and Programming Choices",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/civil-registration-certificates-english-births-marriages-deaths/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/channel-analysts-interpreting-retention-graphs-english-metrics-programming-choices/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +389,25 @@
       "erros": []
     },
     {
-      "slug": "competitive-examination-notices-public-posts-syllabus-appeals",
-      "title": "Competitive Examination Notices for Public Posts: Syllabus and Appeals",
+      "slug": "rydberg-atom-array-entanglement-generation-with-transversal-gate-sequences",
+      "title": "Rydberg atom array entanglement generation with transversal gate sequences",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-entanglement-generation-with-transversal-gate-sequences/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fact-checkers-rating-viral-claims-english-verdict-labels-evidence-corrections",
+      "title": "Fact Checkers Rating Viral Claims: English Verdict Labels, Evidence Trails and Corrections",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/competitive-examination-notices-public-posts-syllabus-appeals/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fact-checkers-rating-viral-claims-english-verdict-labels-evidence-corrections/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "condominium-meeting-minutes-english-motions-quorum-charges",
-      "title": "Condominium Meeting Minutes in English: Motions, Quorum and Charges",
+      "slug": "digital-accessibility-specialists-alt-text-english-image-description-screen-readers",
+      "title": "Digital Accessibility Specialists Writing Alt Text: English Image Description and Screen Readers",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/condominium-meeting-minutes-english-motions-quorum-charges/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/digital-accessibility-specialists-alt-text-english-image-description-screen-readers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,55 +434,10 @@
       "erros": []
     },
     {
-      "slug": "lasting-powers-attorney-english-capacity-safeguards-duties",
-      "title": "Lasting Powers of Attorney in English: Capacity, Safeguards and Duties",
+      "slug": "ux-writing-designers-naming-interface-actions-english-verbs-labels-completion",
+      "title": "UX Writing Designers Naming Interface Actions: English Verbs, Labels and Task Completion",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/lasting-powers-attorney-english-capacity-safeguards-duties/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks",
-      "title": "English for Astronomy Outreach Presenters: Telescope Nights, Light Pollution and Public Talks",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "conforme-and-the-plan-adjusted-as-the-river-rose",
-      "title": "Conforme and the plan adjusted as the river rose",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/conforme-and-the-plan-adjusted-as-the-river-rose/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "amount-words-grading-bakery-orders-placed-before-dawn-deliveries",
-      "title": "Amount words grading bakery orders placed before dawn deliveries",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/amount-words-grading-bakery-orders-placed-before-dawn-deliveries/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/ux-writing-designers-naming-interface-actions-english-verbs-labels-completion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

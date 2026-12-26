@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:20:21 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:25:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22496
+- catalogo_total: 20394
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:20:21 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18970
+- restantes: 16933
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18970
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 16933
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:20:21 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources
-- titulo: Photonic cluster state generation in silicon nitride microring comb sources
+### PASS trapped-ion-motional-heating-rates-in-cryogenic-surface-electrode-traps
+- titulo: Trapped ion motional heating rates in cryogenic surface electrode traps
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/trapped-ion-motional-heating-rates-in-cryogenic-surface-electrode-traps/
 - erro: nenhum
 
-### PASS civil-registration-certificates-english-births-marriages-deaths
-- titulo: Civil Registration Certificates in English: Births, Marriages and Deaths
+### PASS shinano-headmen-ledgers-and-domain-rice-levies
+- titulo: Shinano headmen ledgers and domain rice levies
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/shinano-headmen-ledgers-and-domain-rice-levies/
+- erro: nenhum
+
+### PASS feeding-garden-birds-fat-balls-during-a-hard-cold-snap
+- titulo: Feeding garden birds fat balls during a hard cold snap
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/feeding-garden-birds-fat-balls-during-a-hard-cold-snap/
+- erro: nenhum
+
+### PASS channel-analysts-interpreting-retention-graphs-english-metrics-programming-choices
+- titulo: Channel Analysts Interpreting Retention Graphs: English Metrics Talk and Programming Choices
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/civil-registration-certificates-english-births-marriages-deaths/
+- url: https://andradepsa.github.io/dragonfly-english/articles/channel-analysts-interpreting-retention-graphs-english-metrics-programming-choices/
 - erro: nenhum
 
-### PASS competitive-examination-notices-public-posts-syllabus-appeals
-- titulo: Competitive Examination Notices for Public Posts: Syllabus and Appeals
+### PASS rydberg-atom-array-entanglement-generation-with-transversal-gate-sequences
+- titulo: Rydberg atom array entanglement generation with transversal gate sequences
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-entanglement-generation-with-transversal-gate-sequences/
+- erro: nenhum
+
+### PASS fact-checkers-rating-viral-claims-english-verdict-labels-evidence-corrections
+- titulo: Fact Checkers Rating Viral Claims: English Verdict Labels, Evidence Trails and Corrections
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/competitive-examination-notices-public-posts-syllabus-appeals/
+- url: https://andradepsa.github.io/dragonfly-english/articles/fact-checkers-rating-viral-claims-english-verdict-labels-evidence-corrections/
 - erro: nenhum
 
-### PASS condominium-meeting-minutes-english-motions-quorum-charges
-- titulo: Condominium Meeting Minutes in English: Motions, Quorum and Charges
+### PASS digital-accessibility-specialists-alt-text-english-image-description-screen-readers
+- titulo: Digital Accessibility Specialists Writing Alt Text: English Image Description and Screen Readers
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/condominium-meeting-minutes-english-motions-quorum-charges/
+- url: https://andradepsa.github.io/dragonfly-english/articles/digital-accessibility-specialists-alt-text-english-image-description-screen-readers/
 - erro: nenhum
 
-### PASS lasting-powers-attorney-english-capacity-safeguards-duties
-- titulo: Lasting Powers of Attorney in English: Capacity, Safeguards and Duties
+### PASS ux-writing-designers-naming-interface-actions-english-verbs-labels-completion
+- titulo: UX Writing Designers Naming Interface Actions: English Verbs, Labels and Task Completion
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/lasting-powers-attorney-english-capacity-safeguards-duties/
-- erro: nenhum
-
-### PASS astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks
-- titulo: English for Astronomy Outreach Presenters: Telescope Nights, Light Pollution and Public Talks
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/astronomy-outreach-presenters-english-telescope-nights-light-pollution-public-talks/
-- erro: nenhum
-
-### PASS conforme-and-the-plan-adjusted-as-the-river-rose
-- titulo: Conforme and the plan adjusted as the river rose
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/conforme-and-the-plan-adjusted-as-the-river-rose/
-- erro: nenhum
-
-### PASS amount-words-grading-bakery-orders-placed-before-dawn-deliveries
-- titulo: Amount words grading bakery orders placed before dawn deliveries
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/amount-words-grading-bakery-orders-placed-before-dawn-deliveries/
+- url: https://andradepsa.github.io/dragonfly-english/articles/ux-writing-designers-naming-interface-actions-english-verbs-labels-completion/
 - erro: nenhum
