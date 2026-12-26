@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 06:59:49 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:06:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21496
+- catalogo_total: 21525
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 06:59:49 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18482
+- restantes: 18501
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18482
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18501
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 06:59:49 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison
-- titulo: The Bluest Eye and marigold seeds that refuse to grow in Morrison
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison/
-- erro: nenhum
-
-### PASS laying-turf-rolls-and-watering-seams-through-dry-weather
-- titulo: Laying turf rolls and watering seams through dry weather
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/laying-turf-rolls-and-watering-seams-through-dry-weather/
-- erro: nenhum
-
-### PASS butantan-snake-antivenom-vital-brazil-serum-1899-1945
-- titulo: Butantan Snake Antivenom and Vital Brazil Serum Science, 1899-1945
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/butantan-snake-antivenom-vital-brazil-serum-1899-1945/
-- erro: nenhum
-
-### PASS wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals
-- titulo: Wavelet threshold shrinkage and sparse representation of piecewise smooth signals
+### PASS boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves
+- titulo: Boundary integral layer potentials and jump relations across smooth curves
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves/
 - erro: nenhum
 
-### PASS antitese-and-the-opposed-pair-that-sharpens-a-proverb
-- titulo: Antitese and the opposed pair that sharpens a proverb
+### PASS homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops
+- titulo: Homomorphic tallying for union branch elections counted on borrowed laptops
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops/
+- erro: nenhum
+
+### PASS spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids
+- titulo: Spectral element quadrature lumping and diagonal mass matrices on tensor grids
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids/
+- erro: nenhum
+
+### PASS metafora-conceitual-and-time-spent-like-money-in-a-market
+- titulo: Metafora conceitual and time spent like money in a market
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/antitese-and-the-opposed-pair-that-sharpens-a-proverb/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/metafora-conceitual-and-time-spent-like-money-in-a-market/
 - erro: nenhum
 
-### PASS activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature
-- titulo: Activated carbon adsorption of phenol from wastewater under varied pH and temperature
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature/
+### PASS tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels
+- titulo: Tirinha and the comic strip that lands its joke in three panels
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels/
 - erro: nenhum
 
-### PASS altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley
-- titulo: Altai glacier retreat and moraine dam lakes above the Akkem valley
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley/
+### PASS amateur-astronomers-sharing-telescopes-at-a-dark-sky-park
+- titulo: Amateur astronomers sharing telescopes at a dark sky park
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/amateur-astronomers-sharing-telescopes-at-a-dark-sky-park/
 - erro: nenhum
 
-### PASS light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner
-- titulo: Light in August and a house burning behind Joanna Burden in Faulkner
+### PASS the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway
+- titulo: The Sun Also Rises and bullring rituals watched through wine and wounds in Hemingway
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway/
 - erro: nenhum
 
-### PASS fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums
-- titulo: Fast multipole translations and hierarchical box interactions in potential sums
+### PASS infusing-garlic-in-oil-with-acid-safety-precautions
+- titulo: Infusing garlic in oil with acid safety precautions
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/infusing-garlic-in-oil-with-acid-safety-precautions/
+- erro: nenhum
+
+### PASS discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges
+- titulo: Discontinuous Galerkin jump penalties and upwind traces on element edges
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges/
 - erro: nenhum
 
-### PASS cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination
-- titulo: Cellulose acetate membrane casting from acetone dopes for reverse osmosis desalination
+### PASS vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators
+- titulo: Vulcanization of natural rubber with sulfur accelerators and zinc oxide activators
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators/
 - erro: nenhum

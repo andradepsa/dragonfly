@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 06:59:49 -03",
+  "gerado_em": "2026-12-26 07:06:14 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21496,
+    "catalogo_total": 21525,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18482
+    "restantes": 18501
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18482",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18501",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,55 +293,10 @@
       ]
     },
     {
-      "slug": "the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison",
-      "title": "The Bluest Eye and marigold seeds that refuse to grow in Morrison",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "laying-turf-rolls-and-watering-seams-through-dry-weather",
-      "title": "Laying turf rolls and watering seams through dry weather",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laying-turf-rolls-and-watering-seams-through-dry-weather/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "butantan-snake-antivenom-vital-brazil-serum-1899-1945",
-      "title": "Butantan Snake Antivenom and Vital Brazil Serum Science, 1899-1945",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/butantan-snake-antivenom-vital-brazil-serum-1899-1945/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals",
-      "title": "Wavelet threshold shrinkage and sparse representation of piecewise smooth signals",
+      "slug": "boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves",
+      "title": "Boundary integral layer potentials and jump relations across smooth curves",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +308,40 @@
       "erros": []
     },
     {
-      "slug": "antitese-and-the-opposed-pair-that-sharpens-a-proverb",
-      "title": "Antitese and the opposed pair that sharpens a proverb",
+      "slug": "homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops",
+      "title": "Homomorphic tallying for union branch elections counted on borrowed laptops",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids",
+      "title": "Spectral element quadrature lumping and diagonal mass matrices on tensor grids",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "metafora-conceitual-and-time-spent-like-money-in-a-market",
+      "title": "Metafora conceitual and time spent like money in a market",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/antitese-and-the-opposed-pair-that-sharpens-a-proverb/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/metafora-conceitual-and-time-spent-like-money-in-a-market/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature",
-      "title": "Activated carbon adsorption of phenol from wastewater under varied pH and temperature",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature/",
+      "slug": "tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels",
+      "title": "Tirinha and the comic strip that lands its joke in three panels",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley",
-      "title": "Altai glacier retreat and moraine dam lakes above the Akkem valley",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley/",
+      "slug": "amateur-astronomers-sharing-telescopes-at-a-dark-sky-park",
+      "title": "Amateur astronomers sharing telescopes at a dark sky park",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/amateur-astronomers-sharing-telescopes-at-a-dark-sky-park/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner",
-      "title": "Light in August and a house burning behind Joanna Burden in Faulkner",
+      "slug": "the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway",
+      "title": "The Sun Also Rises and bullring rituals watched through wine and wounds in Hemingway",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +398,25 @@
       "erros": []
     },
     {
-      "slug": "fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums",
-      "title": "Fast multipole translations and hierarchical box interactions in potential sums",
+      "slug": "infusing-garlic-in-oil-with-acid-safety-precautions",
+      "title": "Infusing garlic in oil with acid safety precautions",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/infusing-garlic-in-oil-with-acid-safety-precautions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges",
+      "title": "Discontinuous Galerkin jump penalties and upwind traces on element edges",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination",
-      "title": "Cellulose acetate membrane casting from acetone dopes for reverse osmosis desalination",
+      "slug": "vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators",
+      "title": "Vulcanization of natural rubber with sulfur accelerators and zinc oxide activators",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
