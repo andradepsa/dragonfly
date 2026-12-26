@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 23:51:42 -03",
+  "gerado_em": "2026-12-26 00:00:03 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21047,
+    "catalogo_total": 21062,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18453
+    "restantes": 18456
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18453",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18456",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,10 +257,10 @@
       ]
     },
     {
-      "slug": "coronelismo-vote-herding-local-bosses-first-republic-brazil",
-      "title": "Coronelismo and Vote Herding: Local Bosses and Oligarchic Rule in First Republic Brazil",
+      "slug": "csn-steel-privatisation-industrial-policy-brazil-1993",
+      "title": "Privatising CSN Steel in Brazil: Industrial Policy and Volta Redonda, 1993",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/coronelismo-vote-herding-local-bosses-first-republic-brazil/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/csn-steel-privatisation-industrial-policy-brazil-1993/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "saraiva-law-1881-direct-elections-literacy-exclusion-brazil",
-      "title": "The Saraiva Law of 1881: Direct Elections and Literacy Exclusion in Imperial Brazil",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/saraiva-law-1881-direct-elections-literacy-exclusion-brazil/",
+      "slug": "marginalia-as-co-authorship-readers-annotations-and-the-second-life",
+      "title": "Marginalia as Co-authorship and the Second Life of Printed Poems",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/marginalia-as-co-authorship-readers-annotations-and-the-second-life/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,10 +287,10 @@
       "erros": []
     },
     {
-      "slug": "srivijaya-maritime-empire-straits-trade-buddhist-ports",
-      "title": "Srivijaya: Maritime Empire, Straits Trade and Buddhist Ports",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/srivijaya-maritime-empire-straits-trade-buddhist-ports/",
+      "slug": "deprecation-as-design-how-apis-age-break-and-teach-their-users-to",
+      "title": "Deprecation as Design: How APIs Age, Break, and Teach Their Users to Migrate",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deprecation-as-design-how-apis-age-break-and-teach-their-users-to/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -302,10 +302,10 @@
       "erros": []
     },
     {
-      "slug": "norman-motte-bailey-castles-england-conquest-1066-1100",
-      "title": "Norman Motte-and-Bailey Castles and the Conquest of England, 1066-1100",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/norman-motte-bailey-castles-england-conquest-1066-1100/",
+      "slug": "the-save-file-as-autobiography-player-traces-memory-cards-and-the",
+      "title": "The Save File as Autobiography: Player Traces, Memory Cards, and the Ethics of Reading Play Data",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/the-save-file-as-autobiography-player-traces-memory-cards-and-the/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -317,10 +317,10 @@
       "erros": []
     },
     {
-      "slug": "etruscan-tombs-metal-trade-central-italy-cities",
-      "title": "Etruscan Tombs, Metal Trade and the Cities of Central Italy",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/etruscan-tombs-metal-trade-central-italy-cities/",
+      "slug": "e-scooter-hire-english-riding-zones-helmets-parking-penalties",
+      "title": "E-Scooter Hire English: Riding Zones, Helmets and Parking Penalties",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/e-scooter-hire-english-riding-zones-helmets-parking-penalties/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -332,10 +332,10 @@
       "erros": []
     },
     {
-      "slug": "minoan-linear-a-script-palace-administration-crete",
-      "title": "Minoan Linear A: An Undeciphered Script and Palace Administration on Crete",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/minoan-linear-a-script-palace-administration-crete/",
+      "slug": "souvenir-shop-english-fragile-wrapping-tax-free-receipts",
+      "title": "Souvenir Shop English: Fragile Wrapping, Gifts and Tax-Free Receipts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/souvenir-shop-english-fragile-wrapping-tax-free-receipts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -347,10 +347,10 @@
       "erros": []
     },
     {
-      "slug": "assyrian-royal-annals-deportations-imperial-administration",
-      "title": "Assyrian Royal Annals, Deportations and Imperial Administration",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/assyrian-royal-annals-deportations-imperial-administration/",
+      "slug": "airport-lounge-english-entry-showers-departure-calls",
+      "title": "Airport Lounge English: Entry Rules, Showers and Departure Calls",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/airport-lounge-english-entry-showers-departure-calls/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -362,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "carthaginian-trade-colonies-western-mediterranean-ports",
-      "title": "Carthaginian Trade Colonies and Ports in the Western Mediterranean",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/carthaginian-trade-colonies-western-mediterranean-ports/",
+      "slug": "currency-exchange-counter-english-rates-commission-identification",
+      "title": "Currency Exchange Counter English: Rates, Commission and Identification Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/currency-exchange-counter-english-rates-commission-identification/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "spartan-agoge-education-helots-militarised-society",
-      "title": "The Spartan Agoge: Education, Helots and a Militarised Society",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/spartan-agoge-education-helots-militarised-society/",
+      "slug": "consulate-assistance-english-lost-passport-emergency-document",
+      "title": "Consulate Assistance in English: Lost Passports and Emergency Travel Documents",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/consulate-assistance-english-lost-passport-emergency-document/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +392,10 @@
       "erros": []
     },
     {
-      "slug": "itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984",
-      "title": "The Itaipu Dam: Brazil, Paraguay and Energy Diplomacy, 1973-1984",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984/",
+      "slug": "cable-car-gondola-english-wind-closures-summit-queues",
+      "title": "Cable Car and Gondola English: Wind Closures, Summit Queues and Last Descents",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cable-car-gondola-english-wind-closures-summit-queues/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +407,10 @@
       "erros": []
     },
     {
-      "slug": "proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985",
-      "title": "Proalcool in Brazil: Sugarcane Ethanol After the Oil Shock, 1975-1985",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985/",
+      "slug": "conference-panel-chairing-english-introductions-timing-questions",
+      "title": "Conference Panel Chairing in English: Introductions, Timing and Audience Questions",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/conference-panel-chairing-english-introductions-timing-questions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +422,10 @@
       "erros": []
     },
     {
-      "slug": "regency-period-brazil-regents-revolts-1831-1840",
-      "title": "The Regency Period in Brazil: Regents, Revolts and a Child Emperor, 1831-1840",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/regency-period-brazil-regents-revolts-1831-1840/",
+      "slug": "external-examiner-reports-english-standards-comparability",
+      "title": "External Examiner Reports in English: Standards, Comparability and Programme Judgement",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/external-examiner-reports-english-standards-comparability/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
