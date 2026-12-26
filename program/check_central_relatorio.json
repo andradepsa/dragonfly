@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 08:28:13 -03",
+  "gerado_em": "2026-12-26 08:36:29 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21869,
+    "catalogo_total": 21888,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18719
+    "restantes": 18730
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18719",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18730",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,55 +329,10 @@
       ]
     },
     {
-      "slug": "sharpening-a-chainsaw-chain-with-a-round-file-guide",
-      "title": "Sharpening a chainsaw chain with a round record guide",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-a-chainsaw-chain-with-a-round-file-guide/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "territorial-songbird-boundary-defence-intrusion-response",
-      "title": "Territorial Song Advertises Ownership and Deters Rival Intrusion",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/territorial-songbird-boundary-defence-intrusion-response/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands",
-      "title": "Trapezoid rule error terms and Euler Maclaurin expansions for smooth integrands",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs",
-      "title": "Raising verbs and seeming subjects in committee minutes on delayed bridge repairs",
+      "slug": "tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers",
+      "title": "Tough constructions in cookbook headnotes promising easy weeknight suppers",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals",
-      "title": "Cleaning a small aquarium tank without shocking its resident animals",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals/",
+      "slug": "cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution",
+      "title": "Cannizzaro disproportionation of benzaldehyde in concentrated potassium hydroxide solution",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "termite-gut-protist-cellulose-digestion-symbiosis",
-      "title": "Termite Gut Protists Digest Wood Cellulose for Their Hosts",
+      "slug": "synthetic-biology-genetic-circuit-design-principles",
+      "title": "Genetic Circuits Implement Logic and Memory in Living Cells",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/termite-gut-protist-cellulose-digestion-symbiosis/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/synthetic-biology-genetic-circuit-design-principles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "abrir-o-jogo-and-the-confession-that-clears-a-locker-room",
-      "title": "Abrir o jogo and the confession that clears a locker room",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-o-jogo-and-the-confession-that-clears-a-locker-room/",
+      "slug": "sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents",
+      "title": "Sandmeyer replacement of diazonium groups by chloride using copper chloride reagents",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +389,55 @@
       "erros": []
     },
     {
-      "slug": "estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn",
-      "title": "Estar com pressa and the hurry carried in the body at dawn",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn/",
+      "slug": "draught-proofing-a-front-door-with-brush-strip-seals",
+      "title": "Draught sealing a front door with brush strip seals",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/draught-proofing-a-front-door-with-brush-strip-seals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stem-cell-niche-want-signalling-intestinal-renewal",
+      "title": "Wnt Signalling from the Niche Maintains Intestinal Stem Cell Identity",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stem-cell-niche-want-signalling-intestinal-renewal/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices",
+      "title": "Jordan block chains and generalized eigenspaces for defective matrices",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal",
+      "title": "Fronting of adverbials in sports headlines after a late winning goal",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

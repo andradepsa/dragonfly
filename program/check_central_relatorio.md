@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:28:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:36:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21869
+- catalogo_total: 21888
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:28:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18719
+- restantes: 18730
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18719
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18730
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:28:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS sharpening-a-chainsaw-chain-with-a-round-file-guide
-- titulo: Sharpening a chainsaw chain with a round record guide
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-a-chainsaw-chain-with-a-round-file-guide/
-- erro: nenhum
-
-### PASS territorial-songbird-boundary-defence-intrusion-response
-- titulo: Territorial Song Advertises Ownership and Deters Rival Intrusion
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/territorial-songbird-boundary-defence-intrusion-response/
-- erro: nenhum
-
-### PASS trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands
-- titulo: Trapezoid rule error terms and Euler Maclaurin expansions for smooth integrands
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/trapezoid-rule-error-terms-and-euler-maclaurin-expansions-for-smooth-integrands/
-- erro: nenhum
-
-### PASS raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs
-- titulo: Raising verbs and seeming subjects in committee minutes on delayed bridge repairs
+### PASS tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers
+- titulo: Tough constructions in cookbook headnotes promising easy weeknight suppers
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/raising-verbs-and-seeming-subjects-in-committee-minutes-on-delayed-bridge-repairs/
+- url: https://andradepsa.github.io/dragonfly-english/articles/tough-constructions-in-cookbook-headnotes-promising-easy-weeknight-suppers/
 - erro: nenhum
 
-### PASS cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals
-- titulo: Cleaning a small aquarium tank without shocking its resident animals
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-small-aquarium-tank-without-shocking-its-resident-animals/
+### PASS cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution
+- titulo: Cannizzaro disproportionation of benzaldehyde in concentrated potassium hydroxide solution
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cannizzaro-disproportionation-of-benzaldehyde-in-concentrated-potassium-hydroxide-solution/
 - erro: nenhum
 
-### PASS termite-gut-protist-cellulose-digestion-symbiosis
-- titulo: Termite Gut Protists Digest Wood Cellulose for Their Hosts
+### PASS synthetic-biology-genetic-circuit-design-principles
+- titulo: Genetic Circuits Implement Logic and Memory in Living Cells
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/termite-gut-protist-cellulose-digestion-symbiosis/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/synthetic-biology-genetic-circuit-design-principles/
 - erro: nenhum
 
-### PASS abrir-o-jogo-and-the-confession-that-clears-a-locker-room
-- titulo: Abrir o jogo and the confession that clears a locker room
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-o-jogo-and-the-confession-that-clears-a-locker-room/
+### PASS sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents
+- titulo: Sandmeyer replacement of diazonium groups by chloride using copper chloride reagents
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sandmeyer-replacement-of-diazonium-groups-by-chloride-using-copper-chloride-reagents/
 - erro: nenhum
 
-### PASS estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn
-- titulo: Estar com pressa and the hurry carried in the body at dawn
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estar-com-pressa-and-the-hurry-carried-in-the-body-at-dawn/
+### PASS draught-proofing-a-front-door-with-brush-strip-seals
+- titulo: Draught sealing a front door with brush strip seals
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/draught-proofing-a-front-door-with-brush-strip-seals/
+- erro: nenhum
+
+### PASS stem-cell-niche-want-signalling-intestinal-renewal
+- titulo: Wnt Signalling from the Niche Maintains Intestinal Stem Cell Identity
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stem-cell-niche-want-signalling-intestinal-renewal/
+- erro: nenhum
+
+### PASS jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices
+- titulo: Jordan block chains and generalized eigenspaces for defective matrices
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices/
+- erro: nenhum
+
+### PASS fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal
+- titulo: Fronting of adverbials in sports headlines after a late winning goal
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/fronting-of-adverbials-in-sports-headlines-after-a-late-winning-goal/
 - erro: nenhum
