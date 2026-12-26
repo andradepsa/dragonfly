@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 03:18:35 -03",
+  "gerado_em": "2026-12-26 03:45:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21267,
+    "catalogo_total": 21272,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18443
+    "restantes": 18438
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18443",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18438",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,25 @@
       ]
     },
     {
-      "slug": "goemans-williamson-rounding-and-convex-bounds-for-max-cut",
-      "title": "Goemans Williamson rounding and convex bounds for max cut",
+      "slug": "kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta",
+      "title": "Kilonova colour evolution from lanthanide opacity in merger ejecta",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "markov-bases-and-toric-models-in-algebraic-statistics",
+      "title": "Markov bases and toric models in algebraic statistics",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes",
-      "title": "Interstellar dust polarization angle dispersion in molecular cloud envelopes",
+      "slug": "neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies",
+      "title": "Neutron imaging hydrogen distribution in fuel cell membrane assemblies",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,25 +338,10 @@
       "erros": []
     },
     {
-      "slug": "globular-cluster-mass-segregation-timescale-from-two-body-relaxation",
-      "title": "Globular cluster mass segregation timescale from two body relaxation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ehrhart-series-and-h-star-vectors-of-lattice-polytopes",
-      "title": "Ehrhart series and h star vectors of lattice polytopes",
+      "slug": "tensor-rank-uniqueness-and-kruskal-decomposition-bounds",
+      "title": "Tensor rank uniqueness and Kruskal decomposition bounds",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator",
-      "title": "Red giant branch bump luminosity as a helium core mass indicator",
+      "slug": "x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms",
+      "title": "X ray phase contrast imaging edge enhancement in breast tissue phantoms",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,40 @@
       "erros": []
     },
     {
-      "slug": "columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations",
-      "title": "Columnar compression dictionaries for smart meter readings stored by housing associations",
+      "slug": "phase-retrieval-and-convex-relaxation-with-random-masks",
+      "title": "Phase retrieval and convex relaxation with random masks",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths",
+      "title": "Terahertz time domain spectroscopy water vapour absorption line strengths",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures",
+      "title": "Simulated annealing restarts for exam timetable repair after room closures",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials",
-      "title": "Hodge theory in combinatorics and Kazhdan Lusztig polynomials",
+      "slug": "calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data",
+      "title": "Calderon inverse conductivity problem and uniqueness from boundary data",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,40 +428,10 @@
       "erros": []
     },
     {
-      "slug": "white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers",
-      "title": "White dwarf asteroseismology mode trapping in hydrogen envelope layers",
+      "slug": "optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity",
+      "title": "Optical frequency comb tooth linewidth transfer from a reference cavity",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets",
-      "title": "Lorentzian polynomials and log concavity for matroid basis sets",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars",
-      "title": "Radial velocity jitter from granulation noise in Sun like host stars",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

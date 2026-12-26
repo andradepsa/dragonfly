@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 03:18:35 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 03:45:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21267
+- catalogo_total: 21272
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 03:18:35 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18443
+- restantes: 18438
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18443
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18438
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 03:18:35 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS goemans-williamson-rounding-and-convex-bounds-for-max-cut
-- titulo: Goemans Williamson rounding and convex bounds for max cut
+### PASS kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta
+- titulo: Kilonova colour evolution from lanthanide opacity in merger ejecta
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/
+- erro: nenhum
+
+### PASS markov-bases-and-toric-models-in-algebraic-statistics
+- titulo: Markov bases and toric models in algebraic statistics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/
 - erro: nenhum
 
-### PASS interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes
-- titulo: Interstellar dust polarization angle dispersion in molecular cloud envelopes
+### PASS neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies
+- titulo: Neutron imaging hydrogen distribution in fuel cell membrane assemblies
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/
 - erro: nenhum
 
-### PASS globular-cluster-mass-segregation-timescale-from-two-body-relaxation
-- titulo: Globular cluster mass segregation timescale from two body relaxation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/
-- erro: nenhum
-
-### PASS ehrhart-series-and-h-star-vectors-of-lattice-polytopes
-- titulo: Ehrhart series and h star vectors of lattice polytopes
+### PASS tensor-rank-uniqueness-and-kruskal-decomposition-bounds
+- titulo: Tensor rank uniqueness and Kruskal decomposition bounds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/
 - erro: nenhum
 
-### PASS red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator
-- titulo: Red giant branch bump luminosity as a helium core mass indicator
+### PASS x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms
+- titulo: X ray phase contrast imaging edge enhancement in breast tissue phantoms
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/
 - erro: nenhum
 
-### PASS columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations
-- titulo: Columnar compression dictionaries for smart meter readings stored by housing associations
+### PASS phase-retrieval-and-convex-relaxation-with-random-masks
+- titulo: Phase retrieval and convex relaxation with random masks
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/
+- erro: nenhum
+
+### PASS terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths
+- titulo: Terahertz time domain spectroscopy water vapour absorption line strengths
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/
+- erro: nenhum
+
+### PASS simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures
+- titulo: Simulated annealing restarts for exam timetable repair after room closures
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/
 - erro: nenhum
 
-### PASS hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials
-- titulo: Hodge theory in combinatorics and Kazhdan Lusztig polynomials
+### PASS calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data
+- titulo: Calderon inverse conductivity problem and uniqueness from boundary data
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/
 - erro: nenhum
 
-### PASS white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers
-- titulo: White dwarf asteroseismology mode trapping in hydrogen envelope layers
+### PASS optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity
+- titulo: Optical frequency comb tooth linewidth transfer from a reference cavity
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/
-- erro: nenhum
-
-### PASS lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets
-- titulo: Lorentzian polynomials and log concavity for matroid basis sets
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/
-- erro: nenhum
-
-### PASS radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars
-- titulo: Radial velocity jitter from granulation noise in Sun like host stars
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/
 - erro: nenhum
