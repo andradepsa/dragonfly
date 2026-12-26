@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 22:48:56 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 22:53:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20866
+- catalogo_total: 20876
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 22:48:56 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 22
 - falharam: 3
-- restantes: 18472
+- restantes: 18460
 
 ## Prova
-- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18472
+- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18460
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -43,134 +43,134 @@ Data/hora: 2026-12-25 22:48:56 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7312/m
 - erro: malformed DOI: 10.7312/m
 
-### PASS egg-carton-labels-english-laying-dates-size-grades-cracked-shells
-- titulo: Egg Carton Labels in English: Laying Dates, Size Grades and Cracked Shells
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/egg-carton-labels-english-laying-dates-size-grades-cracked-shells/
-- erro: nenhum
-
-### PASS archive-deeds-of-gift-english-donor-restrictions-access
-- titulo: Deeds of Gift and English Donor Restrictions in Archives
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/archive-deeds-of-gift-english-donor-restrictions-access/
-- erro: nenhum
-
-### PASS suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst
-- titulo: Suzuki coupling of arylboronic acids with bromobenzene over palladium acetate catalyst
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst/
-- erro: nenhum
-
-### PASS zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi
-- titulo: Zulu cattle regiments and royal kraal grain pits at Ulundi
+### PASS dahomey-royal-palace-workshops-and-cowrie-tax-tallies-at-abomey
+- titulo: Dahomey royal palace workshops and cowrie tax tallies at Abomey
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi/
+- url: https://andradepsa.github.io/dragonfly-history/articles/dahomey-royal-palace-workshops-and-cowrie-tax-tallies-at-abomey/
 - erro: nenhum
 
-### PASS brewing-pour-over-coffee-with-a-paper-filter-cone
-- titulo: Brewing pour over coffee with a paper filter cone
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/brewing-pour-over-coffee-with-a-paper-filter-cone/
+### PASS dunedin-frozen-meat-voyage-refrigerated-shipping-1882
+- titulo: Dunedin Frozen Meat Voyage of 1882 and Refrigerated Shipping to London
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dunedin-frozen-meat-voyage-refrigerated-shipping-1882/
 - erro: nenhum
 
-### PASS friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride
-- titulo: Friedel Crafts acylation of anisole with acetyl chloride over aluminium chloride
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride/
+### PASS new-york-pneumatic-tube-mail-underground-1897-1945
+- titulo: New York Pneumatic Tube Mail and the Underground City of Letters, 1897-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/new-york-pneumatic-tube-mail-underground-1897-1945/
 - erro: nenhum
 
-### PASS drying-herb-bunches-upside-down-in-a-dark-cupboard
-- titulo: Drying herb bunches upside down in a dark cupboard
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-herb-bunches-upside-down-in-a-dark-cupboard/
+### PASS rotterdam-mechanised-grain-elevators-rhine-trade-1908-1939
+- titulo: Rotterdam Mechanised Grain Elevators and Rhine-Bound Wheat, 1908-1939
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rotterdam-mechanised-grain-elevators-rhine-trade-1908-1939/
 - erro: nenhum
 
-### PASS leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links
-- titulo: Leader election timeouts for tide gauge gateways on intermittent shore links
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links/
+### PASS singapore-entrepot-free-port-river-warehouses-1819-1869
+- titulo: Singapore Entrepot Trade and River Warehouses Under a Free Port, 1819-1869
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/singapore-entrepot-free-port-river-warehouses-1819-1869/
 - erro: nenhum
 
-### PASS septic-tank-emptying-english-desludging-access-covers-maintenance
-- titulo: Septic Tank Emptying in English: Desludging, Access Covers and Maintenance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/septic-tank-emptying-english-desludging-access-covers-maintenance/
+### PASS istanbul-grand-bazaar-rebuilding-after-1894-earthquake
+- titulo: Istanbul Grand Bazaar After the 1894 Earthquake: Repair, Rents and Retail Order
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/istanbul-grand-bazaar-rebuilding-after-1894-earthquake/
 - erro: nenhum
 
-### PASS dial-a-ride-english-booking-pickup-windows-escorts-shopping
-- titulo: Dial-a-Ride in English: Booking, Pickup Windows, Escorts and Shopping Trips
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dial-a-ride-english-booking-pickup-windows-escorts-shopping/
+### PASS london-billingsgate-fish-market-railway-fish-1875-1914
+- titulo: Billingsgate Fish Market and Railway Fish for Inland London, 1875-1914
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/london-billingsgate-fish-market-railway-fish-1875-1914/
 - erro: nenhum
 
-### PASS wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents
-- titulo: Wittig methylenation of cyclohexanone with methyltriphenylphosphonium ylide reagents
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents/
+### PASS antwerp-diamond-bourse-sorting-trade-1904-1940
+- titulo: Antwerp Diamond Bourse and the Sorting Trade Behind the Sparkle, 1904-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/antwerp-diamond-bourse-sorting-trade-1904-1940/
 - erro: nenhum
 
-### PASS making-yoghurt-in-a-thermos-flask-overnight
-- titulo: Making yoghurt in a thermos flask overnight
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-yoghurt-in-a-thermos-flask-overnight/
+### PASS leipzig-sample-fair-muster-messe-1895-1914
+- titulo: Leipzig Sample Fair and the Selling of Goods by Catalogue, 1895-1914
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/leipzig-sample-fair-muster-messe-1895-1914/
 - erro: nenhum
 
-### PASS shared-stairwell-cleaning-rotas-english-flats-fairness-notices
-- titulo: Shared Stairwell Cleaning Rotas in English: Flats, Fairness and Neighbour Notices
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/shared-stairwell-cleaning-rotas-english-flats-fairness-notices/
+### PASS dojima-rice-exchange-osaka-futures-trading-1730-1869
+- titulo: Dojima Rice Exchange in Osaka and the Invention of Futures Trading, 1730-1869
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dojima-rice-exchange-osaka-futures-trading-1730-1869/
 - erro: nenhum
 
-### PASS freezer-failure-english-power-cuts-refreezing-food-safety
-- titulo: Freezer Failure in English: Power Cuts, Refreezing Decisions and Food Safety
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/freezer-failure-english-power-cuts-refreezing-food-safety/
+### PASS hamburg-speicherstadt-free-port-warehouses-1883-1888
+- titulo: Hamburg Speicherstadt Warehouses and the Free Port Bargain, 1883-1888
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/hamburg-speicherstadt-free-port-warehouses-1883-1888/
 - erro: nenhum
 
-### PASS diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene
-- titulo: Diels Alder cycloaddition between butadiene and maleic anhydride in warm xylene
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene/
+### PASS goat-herding-milk-leather-dry-backlands-pernambuco-1800-1970
+- titulo: Goat Herding, Milk and Leather in the Dry Backlands of Pernambuco, 1800-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/goat-herding-milk-leather-dry-backlands-pernambuco-1800-1970/
 - erro: nenhum
 
-### PASS blind-cords-english-child-safety-cleats-rented-homes
-- titulo: Blind Cords in English: Child Safety, Cleats and Tensioners in Rented Homes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/blind-cords-english-child-safety-cleats-rented-homes/
+### PASS orange-groves-packing-houses-rio-de-janeiro-lowlands-1920-1970
+- titulo: Orange Groves and Packing Houses in the Rio de Janeiro Lowlands, 1920-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/orange-groves-packing-houses-rio-de-janeiro-lowlands-1920-1970/
 - erro: nenhum
 
-### PASS dosette-boxes-english-pharmacy-labels-missed-doses-carers
-- titulo: Dosette Boxes in English: Pharmacy Labels, Missed Doses and Carer Handovers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dosette-boxes-english-pharmacy-labels-missed-doses-carers/
+### PASS banana-groves-river-barges-ribeira-valley-1900-1970
+- titulo: Banana Groves, River Barges and Coastal Trade in the Ribeira Valley, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/banana-groves-river-barges-ribeira-valley-1900-1970/
 - erro: nenhum
 
-### PASS rental-e-scooters-english-pavement-parking-dropped-kerbs-warnings
-- titulo: Rental E-Scooters in English: Pavement Parking, Dropped Kerbs and Pedestrian Warnings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/rental-e-scooters-english-pavement-parking-dropped-kerbs-warnings/
+### PASS irrigated-rice-fields-milling-towns-southern-brazil-1900-1970
+- titulo: Irrigated Rice Fields and Milling Towns in Southern Brazil, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/irrigated-rice-fields-milling-towns-southern-brazil-1900-1970/
 - erro: nenhum
 
-### PASS aldol-condensation-of-acetone-with-benzaldehyde-under-dilute-sodium-hydroxide-catalysis
-- titulo: Aldol condensation of acetone with benzaldehyde under dilute sodium hydroxide catalysis
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-of-acetone-with-benzaldehyde-under-dilute-sodium-hydroxide-catalysis/
+### PASS tidal-fish-weirs-village-fisheries-maranhao-coast-1800-1970
+- titulo: Tidal Fish Weirs and Village Fisheries on the Maranhao Coast, 1800-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tidal-fish-weirs-village-fisheries-maranhao-coast-1800-1970/
 - erro: nenhum
 
-### PASS proofing-a-sourdough-starter-on-a-warm-kitchen-shelf
-- titulo: Proofing a sourdough starter on a warm kitchen shelf
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/proofing-a-sourdough-starter-on-a-warm-kitchen-shelf/
+### PASS small-rapadura-mills-sweetener-trade-brazilian-agreste-1850-1970
+- titulo: Small Rapadura Mills and the Sweetener Trade in the Brazilian Agreste, 1850-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/small-rapadura-mills-sweetener-trade-brazilian-agreste-1850-1970/
 - erro: nenhum
 
-### PASS worm-bins-english-bedding-feeding-scraps-harvesting-castings
-- titulo: Worm Bins in English: Bedding, Feeding Kitchen Scraps and Harvesting Castings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/worm-bins-english-bedding-feeding-scraps-harvesting-castings/
+### PASS qajar-qanat-shares-and-garden-tax-registers-near-kashan
+- titulo: Qajar qanat shares and garden tax registers near Kashan
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/qajar-qanat-shares-and-garden-tax-registers-near-kashan/
 - erro: nenhum
 
-### PASS microchip-cat-flaps-english-selective-entry-curfew-neighbours
-- titulo: Microchip Cat Flaps in English: Selective Entry, Curfew Timers and Neighbour Cats
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/microchip-cat-flaps-english-selective-entry-curfew-neighbours/
+### PASS monjolo-water-hammers-cornmeal-rural-minas-gerais-1750-1950
+- titulo: Monjolo Water Hammers and Cornmeal Production in Rural Minas Gerais, 1750-1950
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/monjolo-water-hammers-cornmeal-rural-minas-gerais-1750-1950/
+- erro: nenhum
+
+### PASS minas-cheese-ripening-rooms-dairy-trade-mantiqueira-1800-1960
+- titulo: Minas Cheese Ripening Rooms and Dairy Trade in the Mantiqueira Highlands, 1800-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/minas-cheese-ripening-rooms-dairy-trade-mantiqueira-1800-1960/
+- erro: nenhum
+
+### PASS unesco-world-heritage-convention-1972-sites-outstanding-value
+- titulo: The UNESCO World Heritage Convention of 1972: Sites of Outstanding Universal Value
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/unesco-world-heritage-convention-1972-sites-outstanding-value/
+- erro: nenhum
+
+### PASS genocide-convention-1948-prevention-punishment-lemkin
+- titulo: The Genocide Convention of 1948: Prevention, Punishment and the Work of Lemkin
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/genocide-convention-1948-prevention-punishment-lemkin/
 - erro: nenhum
