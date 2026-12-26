@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 10:54:30 -03",
+  "gerado_em": "2026-12-26 11:02:02 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18931
+    "restantes": 18923
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18931",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18923",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,85 @@
       ]
     },
     {
-      "slug": "columnar-vectorised-execution-for-census-microdata-tabulation",
-      "title": "Columnar vectorised execution for census microdata tabulation",
+      "slug": "storm-damage-reporting-english-fallen-trees-power-lines",
+      "title": "Storm Damage Reporting in English: Fallen Trees and Power Lines",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/storm-damage-reporting-english-fallen-trees-power-lines/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "repair-cafes-english-appliance-volunteers-spare-parts-safety",
+      "title": "Repair Cafes in English: Appliance Volunteers, Spare Parts and Safety",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/repair-cafes-english-appliance-volunteers-spare-parts-safety/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hedgerow-planting-volunteers-english-whips-guards-watering",
+      "title": "Hedgerow Planting by Volunteers in English: Whips, Guards and Watering",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hedgerow-planting-volunteers-english-whips-guards-watering/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "antigamente-and-the-street-remembered-before-the-asphalt-came",
+      "title": "Antigamente and the street remembered before the asphalt came",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/antigamente-and-the-street-remembered-before-the-asphalt-came/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "orlando-and-a-mock-biography-spanning-elizabethan-london-to-modern-department-stores-in-woolf",
+      "title": "Orlando and a mock biography spanning Elizabethan London to modern department stores in Woolf",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/orlando-and-a-mock-biography-spanning-elizabethan-london-to-modern-department-stores-in-woolf/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lsm-tree-compaction-tuning-for-weather-station-data-ingestion",
+      "title": "LSM tree compaction tuning for weather station data ingestion",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-vectorised-execution-for-census-microdata-tabulation/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-compaction-tuning-for-weather-station-data-ingestion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "appliance-warranty-registration-english-serial-numbers-exclusions",
-      "title": "Appliance Warranty Registration in English: Serial Numbers, Receipts and Exclusions",
+      "slug": "heatwave-warnings-english-cooling-centres-vulnerable-neighbours",
+      "title": "Heatwave Warnings in English: Cooling Centres and Vulnerable Neighbours",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/appliance-warranty-registration-english-serial-numbers-exclusions/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/heatwave-warnings-english-cooling-centres-vulnerable-neighbours/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,85 +434,10 @@
       "erros": []
     },
     {
-      "slug": "drill-bit-selection-charts-english-masonry-timber-metal",
-      "title": "Drill Bit Selection Charts in English: Masonry, Timber, Metal and Speed Settings",
+      "slug": "smart-home-setup-english-voice-assistants-household-accounts",
+      "title": "Smart Home Setup in English: Voice Assistants and Household Accounts",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/drill-bit-selection-charts-english-masonry-timber-metal/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "washing-machine-filter-cleaning-english-drain-hoses-lint",
-      "title": "Washing Machine Filter Cleaning in English: Drain Hoses, Lint and Flood Prevention",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/washing-machine-filter-cleaning-english-drain-hoses-lint/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paint-tin-labels-english-ventilation-recoat-storage",
-      "title": "Paint Tin Labels in English: Ventilation, Recoat Times and Safe Storage",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/paint-tin-labels-english-ventilation-recoat-storage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ladder-safety-labels-english-rung-warnings-angles-contact",
-      "title": "Ladder Safety Labels in English: Rung Warnings, Angles and Three Points of Contact",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ladder-safety-labels-english-rung-warnings-angles-contact/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "counting-cross-stitch-squares-on-evenweave-linen-fabric",
-      "title": "Counting cross stitch squares on evenweave linen fabric",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/counting-cross-stitch-squares-on-evenweave-linen-fabric/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hnsw-vector-indexing-for-legal-aid-document-search",
-      "title": "HNSW vector indexing for legal aid document search",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hnsw-vector-indexing-for-legal-aid-document-search/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/smart-home-setup-english-voice-assistants-household-accounts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

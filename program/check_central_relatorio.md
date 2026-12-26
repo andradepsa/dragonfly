@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 10:54:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:02:02 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 10:54:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18931
+- restantes: 18923
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18931
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18923
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 10:54:30 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS columnar-vectorised-execution-for-census-microdata-tabulation
-- titulo: Columnar vectorised execution for census microdata tabulation
+### PASS storm-damage-reporting-english-fallen-trees-power-lines
+- titulo: Storm Damage Reporting in English: Fallen Trees and Power Lines
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/storm-damage-reporting-english-fallen-trees-power-lines/
+- erro: nenhum
+
+### PASS repair-cafes-english-appliance-volunteers-spare-parts-safety
+- titulo: Repair Cafes in English: Appliance Volunteers, Spare Parts and Safety
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/repair-cafes-english-appliance-volunteers-spare-parts-safety/
+- erro: nenhum
+
+### PASS hedgerow-planting-volunteers-english-whips-guards-watering
+- titulo: Hedgerow Planting by Volunteers in English: Whips, Guards and Watering
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hedgerow-planting-volunteers-english-whips-guards-watering/
+- erro: nenhum
+
+### PASS antigamente-and-the-street-remembered-before-the-asphalt-came
+- titulo: Antigamente and the street remembered before the asphalt came
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/antigamente-and-the-street-remembered-before-the-asphalt-came/
+- erro: nenhum
+
+### PASS orlando-and-a-mock-biography-spanning-elizabethan-london-to-modern-department-stores-in-woolf
+- titulo: Orlando and a mock biography spanning Elizabethan London to modern department stores in Woolf
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/orlando-and-a-mock-biography-spanning-elizabethan-london-to-modern-department-stores-in-woolf/
+- erro: nenhum
+
+### PASS lsm-tree-compaction-tuning-for-weather-station-data-ingestion
+- titulo: LSM tree compaction tuning for weather station data ingestion
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-vectorised-execution-for-census-microdata-tabulation/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-compaction-tuning-for-weather-station-data-ingestion/
 - erro: nenhum
 
-### PASS appliance-warranty-registration-english-serial-numbers-exclusions
-- titulo: Appliance Warranty Registration in English: Serial Numbers, Receipts and Exclusions
+### PASS heatwave-warnings-english-cooling-centres-vulnerable-neighbours
+- titulo: Heatwave Warnings in English: Cooling Centres and Vulnerable Neighbours
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/appliance-warranty-registration-english-serial-numbers-exclusions/
+- url: https://andradepsa.github.io/dragonfly-english/articles/heatwave-warnings-english-cooling-centres-vulnerable-neighbours/
 - erro: nenhum
 
-### PASS drill-bit-selection-charts-english-masonry-timber-metal
-- titulo: Drill Bit Selection Charts in English: Masonry, Timber, Metal and Speed Settings
+### PASS smart-home-setup-english-voice-assistants-household-accounts
+- titulo: Smart Home Setup in English: Voice Assistants and Household Accounts
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/drill-bit-selection-charts-english-masonry-timber-metal/
-- erro: nenhum
-
-### PASS washing-machine-filter-cleaning-english-drain-hoses-lint
-- titulo: Washing Machine Filter Cleaning in English: Drain Hoses, Lint and Flood Prevention
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/washing-machine-filter-cleaning-english-drain-hoses-lint/
-- erro: nenhum
-
-### PASS paint-tin-labels-english-ventilation-recoat-storage
-- titulo: Paint Tin Labels in English: Ventilation, Recoat Times and Safe Storage
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/paint-tin-labels-english-ventilation-recoat-storage/
-- erro: nenhum
-
-### PASS ladder-safety-labels-english-rung-warnings-angles-contact
-- titulo: Ladder Safety Labels in English: Rung Warnings, Angles and Three Points of Contact
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ladder-safety-labels-english-rung-warnings-angles-contact/
-- erro: nenhum
-
-### PASS counting-cross-stitch-squares-on-evenweave-linen-fabric
-- titulo: Counting cross stitch squares on evenweave linen fabric
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/counting-cross-stitch-squares-on-evenweave-linen-fabric/
-- erro: nenhum
-
-### PASS hnsw-vector-indexing-for-legal-aid-document-search
-- titulo: HNSW vector indexing for legal aid document search
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hnsw-vector-indexing-for-legal-aid-document-search/
+- url: https://andradepsa.github.io/dragonfly-english/articles/smart-home-setup-english-voice-assistants-household-accounts/
 - erro: nenhum
