@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 04:39:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 04:48:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21350
+- catalogo_total: 21367
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 04:39:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18456
+- restantes: 18463
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18456
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18463
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 04:39:04 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS szemeredi-trotter-incidence-bounds-and-unit-distance-graphs
-- titulo: Szemeredi Trotter incidence bounds and unit distance graphs
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-incidence-bounds-and-unit-distance-graphs/
+### PASS multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles
+- titulo: Multipath TCP scheduling for ambulance tablets uploading scans from moving vehicles
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles/
 - erro: nenhum
 
-### PASS lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes
-- titulo: Lightning leader step length and charge transfer in negative cloud to ground strokes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes/
-- erro: nenhum
-
-### PASS church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822
-- titulo: Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822/
-- erro: nenhum
-
-### PASS town-councils-camaras-municipal-government-colonial-brazil-1549-1828
-- titulo: Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/town-councils-camaras-municipal-government-colonial-brazil-1549-1828/
-- erro: nenhum
-
-### PASS mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection
-- titulo: The Mpemba effect: supercooling, evaporation and convection in the race to freeze
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection/
-- erro: nenhum
-
-### PASS kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river
-- titulo: Kimberley gorge pools and dry season refugia on the Fitzroy river
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river/
-- erro: nenhum
-
-### PASS synagogue-guards-security-rituals-jewish-belonging-threat
-- titulo: Synagogue Guards: Security Rituals, Jewish Belonging, Threat
+### PASS street-party-organisers-road-closures-neighbours-meeting-last
+- titulo: Street Party Organisers: Road Closures, Neighbours meeting, Last
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/synagogue-guards-security-rituals-jewish-belonging-threat/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-party-organisers-road-closures-neighbours-meeting-last/
 - erro: nenhum
 
-### PASS freiman-ruzsa-structure-and-small-doubling-in-abelian-groups
-- titulo: Freiman Ruzsa structure and small doubling in abelian groups
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/freiman-ruzsa-structure-and-small-doubling-in-abelian-groups/
-- erro: nenhum
-
-### PASS gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals
-- titulo: Gravitational wave chirp mass measurement from binary neutron star inspiral signals
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals/
-- erro: nenhum
-
-### PASS sunday-lunches-recipe-inheritance-authority-women-cooks
-- titulo: Sunday Lunches: Recipe Inheritance, Authority, Women Cooks
+### PASS street-money-changers-exchange-rates-trust-without-written-receipts
+- titulo: Street Money Changers: Exchange Rates, Trust without Written Receipts
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/sunday-lunches-recipe-inheritance-authority-women-cooks/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-money-changers-exchange-rates-trust-without-written-receipts/
+- erro: nenhum
+
+### PASS selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces
+- titulo: Selberg trace formula and spectral counting on hyperbolic surfaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces/
+- erro: nenhum
+
+### PASS atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards
+- titulo: Atomic clock comparison between ytterbium and strontium lattice standards
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards/
+- erro: nenhum
+
+### PASS symmetric-square-lifts-and-langlands-functoriality-for-modular-forms
+- titulo: Symmetric square lifts and Langlands functoriality for modular forms
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/
+- erro: nenhum
+
+### PASS photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond
+- titulo: Photon antibunching from a single nitrogen vacancy centre in diamond
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/
+- erro: nenhum
+
+### PASS superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling
+- titulo: Superconducting qubit readout resonator Purcell decay under tunable coupling
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/
+- erro: nenhum
+
+### PASS galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry
+- titulo: Galois cohomology and norm residue symbols in arithmetic geometry
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/
+- erro: nenhum
+
+### PASS josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry
+- titulo: Josephson diode polarity in niobium germanium junctions with broken inversion symmetry
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/
 - erro: nenhum

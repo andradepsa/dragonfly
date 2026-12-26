@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 04:39:04 -03",
+  "gerado_em": "2026-12-26 04:48:33 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21350,
+    "catalogo_total": 21367,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18456
+    "restantes": 18463
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18456",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18463",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "szemeredi-trotter-incidence-bounds-and-unit-distance-graphs",
-      "title": "Szemeredi Trotter incidence bounds and unit distance graphs",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-incidence-bounds-and-unit-distance-graphs/",
+      "slug": "multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles",
+      "title": "Multipath TCP scheduling for ambulance tablets uploading scans from moving vehicles",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,85 +308,10 @@
       "erros": []
     },
     {
-      "slug": "lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes",
-      "title": "Lightning leader step length and charge transfer in negative cloud to ground strokes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822",
-      "title": "Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "town-councils-camaras-municipal-government-colonial-brazil-1549-1828",
-      "title": "Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/town-councils-camaras-municipal-government-colonial-brazil-1549-1828/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection",
-      "title": "The Mpemba effect: supercooling, evaporation and convection in the race to freeze",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river",
-      "title": "Kimberley gorge pools and dry season refugia on the Fitzroy river",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "synagogue-guards-security-rituals-jewish-belonging-threat",
-      "title": "Synagogue Guards: Security Rituals, Jewish Belonging, Threat",
+      "slug": "street-party-organisers-road-closures-neighbours-meeting-last",
+      "title": "Street Party Organisers: Road Closures, Neighbours meeting, Last",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/synagogue-guards-security-rituals-jewish-belonging-threat/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-party-organisers-road-closures-neighbours-meeting-last/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,40 +323,115 @@
       "erros": []
     },
     {
-      "slug": "freiman-ruzsa-structure-and-small-doubling-in-abelian-groups",
-      "title": "Freiman Ruzsa structure and small doubling in abelian groups",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/freiman-ruzsa-structure-and-small-doubling-in-abelian-groups/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals",
-      "title": "Gravitational wave chirp mass measurement from binary neutron star inspiral signals",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sunday-lunches-recipe-inheritance-authority-women-cooks",
-      "title": "Sunday Lunches: Recipe Inheritance, Authority, Women Cooks",
+      "slug": "street-money-changers-exchange-rates-trust-without-written-receipts",
+      "title": "Street Money Changers: Exchange Rates, Trust without Written Receipts",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/sunday-lunches-recipe-inheritance-authority-women-cooks/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-money-changers-exchange-rates-trust-without-written-receipts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces",
+      "title": "Selberg trace formula and spectral counting on hyperbolic surfaces",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards",
+      "title": "Atomic clock comparison between ytterbium and strontium lattice standards",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "symmetric-square-lifts-and-langlands-functoriality-for-modular-forms",
+      "title": "Symmetric square lifts and Langlands functoriality for modular forms",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond",
+      "title": "Photon antibunching from a single nitrogen vacancy centre in diamond",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling",
+      "title": "Superconducting qubit readout resonator Purcell decay under tunable coupling",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry",
+      "title": "Galois cohomology and norm residue symbols in arithmetic geometry",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry",
+      "title": "Josephson diode polarity in niobium germanium junctions with broken inversion symmetry",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
