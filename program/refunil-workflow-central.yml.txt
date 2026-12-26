@@ -1,65 +1,60 @@
-name: Refunil TOP17 publicados
-# Programa unico de reenvio/refunil (Paulo, 2026-12-26): a logica vive
-# so no repo central (program/refunil_publicados.py); cada disciplina
-# chama este workflow reutilizavel com um caller fino, no ritmo MMC.
-# Barrado sai em lote num commit so; aprovado fica; anti-loop em
-# refunil-estado.json no repo da disciplina. Token: o automatico do
-# Actions, contents:write so neste repo, nenhum token pessoal.
+# refunil TOP17 — workflow REUTILIZAVEL (central dragonfly). Preparado pela geral3, NAO ligado ainda.
+# Para ligar: copiar para .github/workflows/refunil-publicados.yml neste repo.
+# Uma rodada = UMA autorizacao (o commit deste workflow). Dentro da rodada ele refunila
+# ate 1000 publicados do repo da disciplina, um por um, com o programa unico.
+# SEM LOOP: nao chama a si mesmo, nao agenda nada. Para repetir, Paulo autoriza de novo
+# (botao Run workflow no repo da disciplina = 1 autorizacao por rodada).
+name: refunil-publicados (reutilizavel)
+
 on:
   workflow_call:
     inputs:
-      lote:
-        type: string
-        default: '1000'
+      limite:
+        description: "maximo de publicados refunilados nesta rodada"
+        required: false
+        type: number
+        default: 1000
+
 permissions:
   contents: write
+
 jobs:
   refunil:
-    concurrency:
-      group: dragonfly-refunil-${{ github.repository }}
-      cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout do repo da disciplina
+        uses: actions/checkout@v4
         with:
-          persist-credentials: true
-          ref: main
-      - name: Check out the single central pattern (fresh every run)
+          fetch-depth: 0
+
+      - name: Checkout da central (programa unico)
         uses: actions/checkout@v4
         with:
           repository: andradepsa/dragonfly
-          ref: main
-          path: .dragonfly-pattern
-      - uses: actions/setup-python@v5
+          path: _central
+
+      - name: Python
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - name: Refunil lote (aprovado fica, barrado sai em lote)
-        run: |
-          repo="${GITHUB_REPOSITORY##*/}"
-          python3 .dragonfly-pattern/program/refunil_publicados.py "$repo" "${{ inputs.lote }}" --aplicar --local "$GITHUB_WORKSPACE" | tee refunil-saida.txt
-          if [ "$(cat refunil-lote.txt)" != "0" ]; then
-            {
-              echo "## Refunil TOP17 $repo"
-              python3 -c "import json;d=json.load(open('refunil-relatorio.json'));print(f\"- lote {d['lote']} aprovados {d['aprovados']} barrados {d['barrados']} erros {d['erros_leitura']}\");print('- removidos:', len(d['aplicado']['removidos']))"
-            } >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - name: Regenerar vitrine (home, lista, sitemap, feed)
-        continue-on-error: true
+          python-version: "3.12"
+
+      - name: Refunilar publicados (lote unico, sem loop)
         env:
-          DRAGONFLY_ROOT: ${{ github.workspace }}
-        run: '[ "$(cat refunil-lote.txt)" != "0" ] && python3 .dragonfly-pattern/program/generate_showcase.py || true'
-      - name: Commit unico do lote
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          LIMITE: ${{ inputs.limite }}
         run: |
-          rm -rf .dragonfly-pattern refunil-saida.txt refunil-lote.txt
-          git config user.name "dragonfly-bot"
-          git config user.email "actions@github.com"
+          python3 _central/program/refunil_publicados.py --limite "$LIMITE" --sem-loop
+
+      - name: Commit dos refunilados (um commit so por rodada)
+        run: |
+          git config user.name "andradepsa"
+          git config user.email "andradepsageral2@gmail.com"
+          rm -rf _central
           git add -A
           if git diff --cached --quiet; then
-            echo "nada mudou neste lote"
-            exit 0
+            echo "nada mudou nesta rodada"
+          else
+            git commit -m "refunil TOP17: publicados refunilados (lote unico, sem loop)"
+            git push
           fi
-          msg=$(python3 -c "import json;d=json.load(open('refunil-relatorio.json'));print(f\"refunil TOP17 {d['repo']}: lote {d['lote']} aprovados {d['aprovados']} barrados removidos {len(d['aplicado']['removidos'])} [CI Skip]\")")
-          git commit -m "$msg"
-          git pull --rebase origin main
-          git push origin main
