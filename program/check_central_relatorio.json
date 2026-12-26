@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:26:45 -03",
+  "gerado_em": "2026-12-26 00:33:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21152,
+    "catalogo_total": 21170,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18486
+    "restantes": 18492
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18486",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18492",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,10 +257,10 @@
       ]
     },
     {
-      "slug": "orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads",
-      "title": "Orchid pollinia clipping onto visiting bees through viscidium glue pads",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads/",
+      "slug": "cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz",
+      "title": "Cordillera Blanca glacier lakes and debris flow channels above Huaraz",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +272,85 @@
       "erros": []
     },
     {
-      "slug": "content-defined-chunking-for-backup-deduplication-of-school-media-project-files",
-      "title": "Content based chunking for backup deduplication of school media project records",
+      "slug": "bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae",
+      "title": "Bryozoan avicularium snap jaws defending colony surfaces from settling larvae",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion",
+      "title": "Comb jelly ctene rows beating iridescent waves for jetless propulsion",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food",
+      "title": "Brachiopod pedicle anchoring shells while lophophore crowns sieve suspended food",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia",
+      "title": "Ginkgo motile sperm swimming through ovule liquid toward archegonia",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents",
+      "title": "Phoronid tube worms extending lophophore crowns into tidal feeding currents",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors",
+      "title": "Grammar fuzzing for railway signalling data records exchanged between contractors",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-for-backup-deduplication-of-school-media-project-files/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds",
-      "title": "Cleistogamous violet blooms self pollinating inside permanently closed buds",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds/",
+      "slug": "language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift",
+      "title": "Language-Exchange Tandem Chats in English: Correction Offers, Reciprocity and Topic Drift",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -302,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments",
-      "title": "Millipede ozopore glands secreting cyanide defence along body segments",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments/",
+      "slug": "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes",
+      "title": "Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -317,10 +392,10 @@
       "erros": []
     },
     {
-      "slug": "rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies",
-      "title": "corpse bloom carrion bloom heating and scent release attracting insects",
+      "slug": "acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles",
+      "title": "Acorn worm proboscis burrowing through mud while gill slits strain particles",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -332,10 +407,10 @@
       "erros": []
     },
     {
-      "slug": "duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage",
-      "title": "Duckweed turions sinking to pond bottoms for winter survival storage",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage/",
+      "slug": "fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette",
+      "title": "Fan Wiki Edit Summaries in English: Canon Disputes, Spoilers and Revision Etiquette",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -347,85 +422,10 @@
       "erros": []
     },
     {
-      "slug": "pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats",
-      "title": "Pseudoscorpion phoresy hitchhiking beneath beetle wing cases between habitats",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals",
-      "title": "Dauer larva arrest in Caenorhabditis under crowding pheromone signals",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow",
-      "title": "Tapeworm scolex hooks anchoring strobila against intestinal peristalsis current",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds",
-      "title": "Vampire bat draculin anticoagulant prolonging blood current from small wounds",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming",
-      "title": "Freshwater sponge gemmules overwintering inside pond sediment until spring warming",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers",
-      "title": "Syncytin retroviral envelope proteins fusing placental syncytiotrophoblast cell layers",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers/",
+      "slug": "playlist-descriptions-english-sequencing-mood-transitions-listener-invitations",
+      "title": "Playlist Descriptions in English: Sequencing, Mood Transitions and Listener Invitations",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
