@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 06:27:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 06:37:56 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21434
+- catalogo_total: 21454
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 06:27:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18460
+- restantes: 18470
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18460
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18470
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 06:27:33 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics
-- titulo: Importance sampling weight degeneracy and proposal tail heaviness diagnostics
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/
+### PASS bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800
+- titulo: Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800/
 - erro: nenhum
 
-### PASS cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management
-- titulo: Cadmium transfer into rice grain under alternate wetting drying paddy management
+### PASS whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820
+- titulo: Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820/
+- erro: nenhum
+
+### PASS logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance
+- titulo: Logistic regression Newton steps and Hessian conditioning under class imbalance
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance/
+- erro: nenhum
+
+### PASS chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter
+- titulo: Chlorination of drinking water and trihalomethane formation from natural organic matter
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter/
 - erro: nenhum
 
-### PASS preconceito-linguistico-and-the-accent-judged-before-the-argument
-- titulo: Preconceito linguistico and the accent judged before the argument
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/preconceito-linguistico-and-the-accent-judged-before-the-argument/
+### PASS a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov
+- titulo: A Hero of Our Time and a duel staged above a Caucasus ravine in Lermontov
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov/
 - erro: nenhum
 
-### PASS methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions
-- titulo: Methylmercury production in anoxic wetland pore waters under sulfate rich conditions
+### PASS cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820
+- titulo: Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820/
+- erro: nenhum
+
+### PASS brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534
+- titulo: Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534/
+- erro: nenhum
+
+### PASS support-vector-margins-and-hinge-loss-geometry-for-separable-data
+- titulo: Support vector margins and hinge loss geometry for separable data
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/
+- erro: nenhum
+
+### PASS photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers
+- titulo: Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers/
 - erro: nenhum
 
-### PASS gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains
-- titulo: Gibbs sampling mixing times and conductance bottlenecks in Markov chains
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains/
-- erro: nenhum
-
-### PASS the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov
-- titulo: The Seagull and a dead bird laid before Nina beside a country lake in Chekhov
+### PASS fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev
+- titulo: Fathers and Sons and nihilist arguments across a country estate in Turgenev
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov/
-- erro: nenhum
-
-### PASS building-a-raised-bed-from-reclaimed-scaffold-boards
-- titulo: Building a raised bed from reclaimed staging boards
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/building-a-raised-bed-from-reclaimed-scaffold-boards/
-- erro: nenhum
-
-### PASS expectation-maximization-monotonicity-and-latent-variable-lower-bounds
-- titulo: Expectation maximization monotonicity and latent variable lower bounds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/expectation-maximization-monotonicity-and-latent-variable-lower-bounds/
-- erro: nenhum
-
-### PASS kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk
-- titulo: Kamchatka volcanic ash fall and salmon river turbidity near Petropavlovsk
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk/
-- erro: nenhum
-
-### PASS three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov
-- titulo: Three Sisters and a Moscow dream deferred through provincial winters in Chekhov
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev/
 - erro: nenhum
