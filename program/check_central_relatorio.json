@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:16:17 -03",
+  "gerado_em": "2026-12-26 00:20:22 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21098,
+    "catalogo_total": 21115,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18456
+    "restantes": 18461
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18456",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18461",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,10 +257,10 @@
       ]
     },
     {
-      "slug": "congo-crisis-1960-1965-lumumba-katanga-un-intervention",
-      "title": "The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/",
+      "slug": "bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows",
+      "title": "Bloodworm haemoglobin storing oxygen within anoxic pond sediment burrows",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "nato-founding-1949-washington-treaty-article-five-alliance",
-      "title": "Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/",
+      "slug": "hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts",
+      "title": "Hoatzin crop fermentation digesting leaves with foregut microbial symbionts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,10 +287,10 @@
       "erros": []
     },
     {
-      "slug": "united-nations-founding-1945-san-francisco-charter-veto",
-      "title": "Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/",
+      "slug": "cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms",
+      "title": "Cricket stridulation record and scraper producing pulsed calling song rhythms",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -302,10 +302,10 @@
       "erros": []
     },
     {
-      "slug": "tokyo-war-crimes-tribunal-1946-1948-justice-empire",
-      "title": "The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/",
+      "slug": "medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics",
+      "title": "Medicinal leech crop storage and hirudin anticoagulant feeding mechanics",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -317,10 +317,10 @@
       "erros": []
     },
     {
-      "slug": "yalta-conference-1945-allied-diplomacy-poland-germany",
-      "title": "The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/",
+      "slug": "megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing",
+      "title": "Megapode mound incubation using compost heat regulated by bill probing",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -332,25 +332,10 @@
       "erros": []
     },
     {
-      "slug": "battle-of-the-somme-1916-attrition-artillery-infantry-memory",
-      "title": "The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree",
-      "title": "Lake Eyre filling cycles and pelican breeding islands near Marree",
+      "slug": "pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie",
+      "title": "Pyrenees transhumance passes and alpine pasture tenure near Gavarnie",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -362,40 +347,10 @@
       "erros": []
     },
     {
-      "slug": "adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings",
-      "title": "Adaptive sampling intervals for river level gauges during sudden surge warnings",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "black-sea-anoxic-deep-water-and-mussel-beds-off-varna",
-      "title": "Black Sea anoxic deep water and mussel beds off Varna",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres",
-      "title": "insect haltere gyroscopic organs sensing body rotation during aerial manoeuvres",
+      "slug": "limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock",
+      "title": "Limpet homing scars guiding radula grazing routes across intertidal rock",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter",
-      "title": "Kiwi bill tip nostrils scenting earthworms beneath forest leaf litter",
+      "slug": "scallop-mantle-mirror-eyes-forming-images-along-shell-margins",
+      "title": "Scallop mantle mirror eyes forming images along shell margins",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scallop-mantle-mirror-eyes-forming-images-along-shell-margins/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +377,55 @@
       "erros": []
     },
     {
-      "slug": "beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding",
-      "title": "Beetle elytra locking over folded hindwings before explosive departure unfolding",
+      "slug": "hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues",
+      "title": "Hermit crab vacancy chains exchanging shells in size ordered queues",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control",
+      "title": "Pigeon crop milk secretion feeding squabs under prolactin hormonal control",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth",
+      "title": "Calanus copepod lipid sacs fuelling overwintering diapause at depth",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment",
+      "title": "Daphnia ephippial eggs hatching after decades buried in lake sediment",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

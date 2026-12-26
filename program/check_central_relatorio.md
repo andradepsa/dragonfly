@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 00:16:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 00:20:22 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21098
+- catalogo_total: 21115
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 00:16:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 12
 - falharam: 13
-- restantes: 18456
+- restantes: 18461
 
 ## Prova
-- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18456
+- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18461
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -113,74 +113,74 @@ Data/hora: 2026-12-26 00:16:17 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS congo-crisis-1960-1965-lumumba-katanga-un-intervention
-- titulo: The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/
+### PASS bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows
+- titulo: Bloodworm haemoglobin storing oxygen within anoxic pond sediment burrows
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows/
 - erro: nenhum
 
-### PASS nato-founding-1949-washington-treaty-article-five-alliance
-- titulo: Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/
+### PASS hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts
+- titulo: Hoatzin crop fermentation digesting leaves with foregut microbial symbionts
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts/
 - erro: nenhum
 
-### PASS united-nations-founding-1945-san-francisco-charter-veto
-- titulo: Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/
+### PASS cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms
+- titulo: Cricket stridulation record and scraper producing pulsed calling song rhythms
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms/
 - erro: nenhum
 
-### PASS tokyo-war-crimes-tribunal-1946-1948-justice-empire
-- titulo: The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/
+### PASS medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics
+- titulo: Medicinal leech crop storage and hirudin anticoagulant feeding mechanics
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics/
 - erro: nenhum
 
-### PASS yalta-conference-1945-allied-diplomacy-poland-germany
-- titulo: The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/
+### PASS megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing
+- titulo: Megapode mound incubation using compost heat regulated by bill probing
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing/
 - erro: nenhum
 
-### PASS battle-of-the-somme-1916-attrition-artillery-infantry-memory
-- titulo: The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/
-- erro: nenhum
-
-### PASS lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree
-- titulo: Lake Eyre filling cycles and pelican breeding islands near Marree
+### PASS pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie
+- titulo: Pyrenees transhumance passes and alpine pasture tenure near Gavarnie
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie/
 - erro: nenhum
 
-### PASS adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings
-- titulo: Adaptive sampling intervals for river level gauges during sudden surge warnings
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/
-- erro: nenhum
-
-### PASS black-sea-anoxic-deep-water-and-mussel-beds-off-varna
-- titulo: Black Sea anoxic deep water and mussel beds off Varna
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/
-- erro: nenhum
-
-### PASS fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres
-- titulo: insect haltere gyroscopic organs sensing body rotation during aerial manoeuvres
+### PASS limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock
+- titulo: Limpet homing scars guiding radula grazing routes across intertidal rock
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock/
 - erro: nenhum
 
-### PASS kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter
-- titulo: Kiwi bill tip nostrils scenting earthworms beneath forest leaf litter
+### PASS scallop-mantle-mirror-eyes-forming-images-along-shell-margins
+- titulo: Scallop mantle mirror eyes forming images along shell margins
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/scallop-mantle-mirror-eyes-forming-images-along-shell-margins/
 - erro: nenhum
 
-### PASS beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding
-- titulo: Beetle elytra locking over folded hindwings before explosive departure unfolding
+### PASS hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues
+- titulo: Hermit crab vacancy chains exchanging shells in size ordered queues
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues/
+- erro: nenhum
+
+### PASS pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control
+- titulo: Pigeon crop milk secretion feeding squabs under prolactin hormonal control
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control/
+- erro: nenhum
+
+### PASS calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth
+- titulo: Calanus copepod lipid sacs fuelling overwintering diapause at depth
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth/
+- erro: nenhum
+
+### PASS daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment
+- titulo: Daphnia ephippial eggs hatching after decades buried in lake sediment
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment/
 - erro: nenhum
