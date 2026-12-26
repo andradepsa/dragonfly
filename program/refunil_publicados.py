@@ -70,6 +70,7 @@ def aviso_html(r):
             "after re-screening under the current Dragonfly quality funnel "
             "(TOP 17). This identifier page is kept so existing citations "
             "resolve to this notice instead of a broken link.</p>"
+            f"<p>Reason: {html.escape('; '.join(r.get('erros', []))[:300])}</p>"
             "</body></html>\n")
 
 def aplicar_local(root, repo, resultado, estado, novos=()):
