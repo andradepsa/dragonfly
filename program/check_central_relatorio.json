@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:33:45 -03",
+  "gerado_em": "2026-12-26 00:43:11 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21170,
+    "catalogo_total": 21173,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18492
+    "restantes": 18483
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18492",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18483",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,115 +257,10 @@
       ]
     },
     {
-      "slug": "cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz",
-      "title": "Cordillera Blanca glacier lakes and debris flow channels above Huaraz",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae",
-      "title": "Bryozoan avicularium snap jaws defending colony surfaces from settling larvae",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion",
-      "title": "Comb jelly ctene rows beating iridescent waves for jetless propulsion",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food",
-      "title": "Brachiopod pedicle anchoring shells while lophophore crowns sieve suspended food",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia",
-      "title": "Ginkgo motile sperm swimming through ovule liquid toward archegonia",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents",
-      "title": "Phoronid tube worms extending lophophore crowns into tidal feeding currents",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors",
-      "title": "Grammar fuzzing for railway signalling data records exchanged between contractors",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift",
-      "title": "Language-Exchange Tandem Chats in English: Correction Offers, Reciprocity and Topic Drift",
+      "slug": "ebook-annotations-english-highlight-sharing-margin-notes-reading-circles",
+      "title": "E-Book Annotations in English: Highlight Sharing, Margin Notes and Reading Circles",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes",
-      "title": "Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/",
+      "slug": "podcast-show-notes-english-timestamps-chapter-labels-link-trails",
+      "title": "Podcast Show Notes in English: Timestamps, Chapter Labels and Link Trails",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +287,40 @@
       "erros": []
     },
     {
-      "slug": "acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles",
-      "title": "Acorn worm proboscis burrowing through mud while gill slits strain particles",
+      "slug": "reaction-stickers-english-chats-stance-timing-playful-ambiguity",
+      "title": "Reaction Stickers in English Chats: Stance, Timing and Playful Ambiguity",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute",
+      "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding",
+      "title": "Lancelet oral cirri screening sand grains during burrowed sieve feeding",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +332,10 @@
       "erros": []
     },
     {
-      "slug": "fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette",
-      "title": "Fan Wiki Edit Summaries in English: Canon Disputes, Spoilers and Revision Etiquette",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/",
+      "slug": "moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts",
+      "title": "Moss peristome teeth metering spore release during drying wind gusts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +347,85 @@
       "erros": []
     },
     {
-      "slug": "playlist-descriptions-english-sequencing-mood-transitions-listener-invitations",
-      "title": "Playlist Descriptions in English: Sequencing, Mood Transitions and Listener Invitations",
+      "slug": "autocomplete-suggestions-english-search-query-completion-bias-correction",
+      "title": "Autocomplete Suggestions in English Search: Query Completion, Bias and Self-Correction",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "paywall-prompts-english-news-apps-metering-trials-refusal-routes",
+      "title": "Paywall Prompts in English News Apps: Metering, Trial Offers and Refusal Routes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hashtag-chains-english-posts-topic-stacking-search-paths-fatigue",
+      "title": "Hashtag Chains in English Posts: Topic Stacking, Search Paths and Reader Fatigue",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "duet-stitch-videos-english-quoted-speech-alignment-reply-timing",
+      "title": "Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells",
+      "title": "Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection",
+      "title": "Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

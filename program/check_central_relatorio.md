@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 00:33:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 00:43:11 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21170
+- catalogo_total: 21173
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 00:33:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 12
 - falharam: 13
-- restantes: 18492
+- restantes: 18483
 
 ## Prova
-- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18492
+- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18483
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -113,74 +113,74 @@ Data/hora: 2026-12-26 00:33:45 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz
-- titulo: Cordillera Blanca glacier lakes and debris flow channels above Huaraz
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz/
-- erro: nenhum
-
-### PASS bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae
-- titulo: Bryozoan avicularium snap jaws defending colony surfaces from settling larvae
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae/
-- erro: nenhum
-
-### PASS comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion
-- titulo: Comb jelly ctene rows beating iridescent waves for jetless propulsion
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion/
-- erro: nenhum
-
-### PASS brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food
-- titulo: Brachiopod pedicle anchoring shells while lophophore crowns sieve suspended food
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/
-- erro: nenhum
-
-### PASS ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia
-- titulo: Ginkgo motile sperm swimming through ovule liquid toward archegonia
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/
-- erro: nenhum
-
-### PASS phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents
-- titulo: Phoronid tube worms extending lophophore crowns into tidal feeding currents
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/
-- erro: nenhum
-
-### PASS grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors
-- titulo: Grammar fuzzing for railway signalling data records exchanged between contractors
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/
-- erro: nenhum
-
-### PASS language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift
-- titulo: Language-Exchange Tandem Chats in English: Correction Offers, Reciprocity and Topic Drift
+### PASS ebook-annotations-english-highlight-sharing-margin-notes-reading-circles
+- titulo: E-Book Annotations in English: Highlight Sharing, Margin Notes and Reading Circles
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/
+- url: https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/
 - erro: nenhum
 
-### PASS chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes
-- titulo: Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/
+### PASS podcast-show-notes-english-timestamps-chapter-labels-link-trails
+- titulo: Podcast Show Notes in English: Timestamps, Chapter Labels and Link Trails
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/
 - erro: nenhum
 
-### PASS acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles
-- titulo: Acorn worm proboscis burrowing through mud while gill slits strain particles
+### PASS reaction-stickers-english-chats-stance-timing-playful-ambiguity
+- titulo: Reaction Stickers in English Chats: Stance, Timing and Playful Ambiguity
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/
+- erro: nenhum
+
+### PASS aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute
+- titulo: Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/
+- erro: nenhum
+
+### PASS lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding
+- titulo: Lancelet oral cirri screening sand grains during burrowed sieve feeding
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/
 - erro: nenhum
 
-### PASS fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette
-- titulo: Fan Wiki Edit Summaries in English: Canon Disputes, Spoilers and Revision Etiquette
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/
+### PASS moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts
+- titulo: Moss peristome teeth metering spore release during drying wind gusts
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/
 - erro: nenhum
 
-### PASS playlist-descriptions-english-sequencing-mood-transitions-listener-invitations
-- titulo: Playlist Descriptions in English: Sequencing, Mood Transitions and Listener Invitations
+### PASS autocomplete-suggestions-english-search-query-completion-bias-correction
+- titulo: Autocomplete Suggestions in English Search: Query Completion, Bias and Self-Correction
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/
+- url: https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/
+- erro: nenhum
+
+### PASS paywall-prompts-english-news-apps-metering-trials-refusal-routes
+- titulo: Paywall Prompts in English News Apps: Metering, Trial Offers and Refusal Routes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/
+- erro: nenhum
+
+### PASS hashtag-chains-english-posts-topic-stacking-search-paths-fatigue
+- titulo: Hashtag Chains in English Posts: Topic Stacking, Search Paths and Reader Fatigue
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/
+- erro: nenhum
+
+### PASS duet-stitch-videos-english-quoted-speech-alignment-reply-timing
+- titulo: Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/
+- erro: nenhum
+
+### PASS lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells
+- titulo: Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/
+- erro: nenhum
+
+### PASS bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection
+- titulo: Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/
 - erro: nenhum
