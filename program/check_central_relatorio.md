@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:04:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:16:22 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22343
+- catalogo_total: 22353
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:04:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18921
+- restantes: 18923
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18921
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18923
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:04:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS no-lugar-de-and-the-substitute-who-keeps-a-class-running
-- titulo: No lugar de and the substitute who keeps a class running
+### PASS inclusive-and-the-guest-list-that-stretches-to-the-neighbours
+- titulo: Inclusive and the guest list that stretches to the neighbours
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/no-lugar-de-and-the-substitute-who-keeps-a-class-running/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/inclusive-and-the-guest-list-that-stretches-to-the-neighbours/
 - erro: nenhum
 
-### PASS sobretudo-and-the-value-placed-above-the-others-at-supper
-- titulo: Sobretudo and the value placed above the others at supper
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sobretudo-and-the-value-placed-above-the-others-at-supper/
-- erro: nenhum
-
-### PASS client-discovery-calls-english-needs-budget-timeline
-- titulo: Client Discovery Calls in English: Needs, Budget and Timeline
+### PASS appositive-noun-phrases-in-museum-labels-beside-maritime-paintings
+- titulo: Appositive noun phrases in museum labels beside maritime paintings
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/client-discovery-calls-english-needs-budget-timeline/
+- url: https://andradepsa.github.io/dragonfly-english/articles/appositive-noun-phrases-in-museum-labels-beside-maritime-paintings/
 - erro: nenhum
 
-### PASS heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts
-- titulo: Heliospheric current sheet crossings and suprathermal electron strahl dropouts
+### PASS exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters
+- titulo: Exoplanet cloud deck altitudes from transmission spectra of hot Jupiters
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters/
 - erro: nenhum
 
-### PASS serial-verb-like-sequences-in-playground-retellings-of-chase-games
-- titulo: Serial verb like sequences in playground retellings of chase games
+### PASS refuse-collectors-learning-household-routines-along-a-weekly-round
+- titulo: Refuse collectors learning household routines along a weekly round
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/refuse-collectors-learning-household-routines-along-a-weekly-round/
+- erro: nenhum
+
+### PASS white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups
+- titulo: White dwarf crystallization ages from Gaia colour magnitude diagram pileups
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups/
+- erro: nenhum
+
+### PASS conditional-perfect-excuses-in-school-absence-notes-written-by-parents
+- titulo: Conditional perfect excuses in school absence notes written by parents
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/serial-verb-like-sequences-in-playground-retellings-of-chase-games/
+- url: https://andradepsa.github.io/dragonfly-english/articles/conditional-perfect-excuses-in-school-absence-notes-written-by-parents/
 - erro: nenhum
 
-### PASS coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams
-- titulo: Coronal mass ejection propagation drag in ambient solar wind streams
+### PASS core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations
+- titulo: Core collapse supernova shock revival by neutrino heating in three dimensional simulations
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations/
 - erro: nenhum
 
-### PASS brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability
-- titulo: Brown dwarf auroral radio emission from electron cyclotron maser instability
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability/
-- erro: nenhum
-
-### PASS genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints
-- titulo: Genetic algorithm seeding for allotment plot layout under shade constraints
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints/
+### PASS candling-backyard-eggs-to-check-embryo-development
+- titulo: Candling backyard eggs to check embryo development
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/candling-backyard-eggs-to-check-embryo-development/
 - erro: nenhum

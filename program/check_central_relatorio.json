@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:04:07 -03",
+  "gerado_em": "2026-12-26 12:16:22 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22343,
+    "catalogo_total": 22353,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18921
+    "restantes": 18923
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18921",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18923",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "no-lugar-de-and-the-substitute-who-keeps-a-class-running",
-      "title": "No lugar de and the substitute who keeps a class running",
+      "slug": "inclusive-and-the-guest-list-that-stretches-to-the-neighbours",
+      "title": "Inclusive and the guest list that stretches to the neighbours",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/no-lugar-de-and-the-substitute-who-keeps-a-class-running/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/inclusive-and-the-guest-list-that-stretches-to-the-neighbours/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,25 +344,10 @@
       "erros": []
     },
     {
-      "slug": "sobretudo-and-the-value-placed-above-the-others-at-supper",
-      "title": "Sobretudo and the value placed above the others at supper",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sobretudo-and-the-value-placed-above-the-others-at-supper/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "client-discovery-calls-english-needs-budget-timeline",
-      "title": "Client Discovery Calls in English: Needs, Budget and Timeline",
+      "slug": "appositive-noun-phrases-in-museum-labels-beside-maritime-paintings",
+      "title": "Appositive noun phrases in museum labels beside maritime paintings",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/client-discovery-calls-english-needs-budget-timeline/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/appositive-noun-phrases-in-museum-labels-beside-maritime-paintings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts",
-      "title": "Heliospheric current sheet crossings and suprathermal electron strahl dropouts",
+      "slug": "exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters",
+      "title": "Exoplanet cloud deck altitudes from transmission spectra of hot Jupiters",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-cloud-deck-altitudes-from-transmission-spectra-of-hot-jupiters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +374,40 @@
       "erros": []
     },
     {
-      "slug": "serial-verb-like-sequences-in-playground-retellings-of-chase-games",
-      "title": "Serial verb like sequences in playground retellings of chase games",
+      "slug": "refuse-collectors-learning-household-routines-along-a-weekly-round",
+      "title": "Refuse collectors learning household routines along a weekly round",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/refuse-collectors-learning-household-routines-along-a-weekly-round/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups",
+      "title": "White dwarf crystallization ages from Gaia colour magnitude diagram pileups",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-ages-from-gaia-colour-magnitude-diagram-pileups/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "conditional-perfect-excuses-in-school-absence-notes-written-by-parents",
+      "title": "Conditional perfect excuses in school absence notes written by parents",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/serial-verb-like-sequences-in-playground-retellings-of-chase-games/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/conditional-perfect-excuses-in-school-absence-notes-written-by-parents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams",
-      "title": "Coronal mass ejection propagation drag in ambient solar wind streams",
+      "slug": "core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations",
+      "title": "Core collapse supernova shock revival by neutrino heating in three dimensional simulations",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/core-collapse-supernova-shock-revival-by-neutrino-heating-in-three-dimensional-simulations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability",
-      "title": "Brown dwarf auroral radio emission from electron cyclotron maser instability",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints",
-      "title": "Genetic algorithm seeding for allotment plot layout under shade constraints",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints/",
+      "slug": "candling-backyard-eggs-to-check-embryo-development",
+      "title": "Candling backyard eggs to check embryo development",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/candling-backyard-eggs-to-check-embryo-development/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
