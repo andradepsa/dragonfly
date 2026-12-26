@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:31:15 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:35:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22373
+- catalogo_total: 22415
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:31:15 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18919
+- restantes: 18953
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18919
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18953
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:31:15 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946
-- titulo: Auditing the Republic: The Tribunal de Contas da União and Public Accounts in Brazil, 1893-1946
+### PASS library-of-alexandria-ptolemaic-scholarship-scrolls-museum
+- titulo: The Library of Alexandria: Ptolemaic Scholarship, Scrolls and the Museum in Egypt
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946/
+- url: https://andradepsa.github.io/dragonfly-history/articles/library-of-alexandria-ptolemaic-scholarship-scrolls-museum/
 - erro: nenhum
 
-### PASS viking-age-york-urban-crafts-coinage-settlement
-- titulo: Viking Age York: Urban Crafts, Coinage and Scandinavian Settlement in England
+### PASS cuneiform-scribes-mesopotamia-tablets-training-archives
+- titulo: Cuneiform Scribes in Mesopotamia: Tablets, Training and Archives of the Ancient Near East
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/viking-age-york-urban-crafts-coinage-settlement/
+- url: https://andradepsa.github.io/dragonfly-history/articles/cuneiform-scribes-mesopotamia-tablets-training-archives/
 - erro: nenhum
 
-### PASS magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes
-- titulo: Magnetar burst spectral evolution in soft gamma repeaters during active episodes
+### PASS pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals
+- titulo: Pronouns with self endings in dance studio corrections during rehearsals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals/
+- erro: nenhum
+
+### PASS gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms
+- titulo: Gravitational wave memory signatures in binary black hole merger waveforms
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms/
 - erro: nenhum
 
-### PASS rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations
-- titulo: Rate limiter token buckets for a parish council document portal during consultations
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations/
+### PASS performance-appraisal-english-goal-review-development-plans
+- titulo: Performance Appraisals in English: Goal Reviews and Development Plans
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/performance-appraisal-english-goal-review-development-plans/
 - erro: nenhum
 
-### PASS mongol-yuan-census-taxation-household-registers
-- titulo: Mongol Census and Taxation in Yuan China: Household Registers and Imperial Rule
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mongol-yuan-census-taxation-household-registers/
+### PASS em-torno-de-and-conversation-circling-a-kitchen-table
+- titulo: Em torno de and conversation circling a kitchen table
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-torno-de-and-conversation-circling-a-kitchen-table/
 - erro: nenhum
 
-### PASS flemish-craft-guilds-cloth-cities-apprenticeship
-- titulo: Flemish Craft Guilds and Cloth Cities: Apprenticeship, Quality and Urban Power
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/flemish-craft-guilds-cloth-cities-apprenticeship/
+### PASS stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries
+- titulo: Stochastic gravitational wave background anisotropy from supermassive black hole binaries
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries/
 - erro: nenhum
 
-### PASS benedictine-monasteries-copyists-manuscripts-rule
-- titulo: Benedictine Monasteries and Copyists: Manuscripts, the Rule and Medieval Book Culture
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/benedictine-monasteries-copyists-manuscripts-rule/
-- erro: nenhum
-
-### PASS roman-roads-empire-mobility-milestones-stations
-- titulo: Roman Roads and Imperial Mobility: Milestones, Stations and Movement across the Empire
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/roman-roads-empire-mobility-milestones-stations/
+### PASS training-sweet-peas-up-a-wigwam-of-hazel-rods
+- titulo: Training sweet peas up a wigwam of hazel rods
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-sweet-peas-up-a-wigwam-of-hazel-rods/
 - erro: nenhum

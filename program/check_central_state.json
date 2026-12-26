@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22373,
+  "catalog_total": 22415,
   "checked_total": 18621,
-  "failed": 15172,
-  "passed": 3449,
-  "remaining_never_checked": 3752,
-  "updated_at": "2026-12-26T15:31:15Z"
+  "failed": 15164,
+  "passed": 3457,
+  "remaining_never_checked": 3794,
+  "updated_at": "2026-12-26T15:35:38Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -53563,7 +53563,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57282,7 +57282,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -58358,15 +58358,13 @@
    "title": "Anyone Lived in a Pretty How Town: Cummings and Ballad Syntax"
   },
   "cuneiform-scribes-mesopotamia-tablets-training-archives": {
-   "central_url": "https://d-fly.pages.dev/articles/cuneiform-scribes-mesopotamia-tablets-training-archives/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cuneiform-scribes-mesopotamia-tablets-training-archives/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cuneiform-scribes-mesopotamia-tablets-training-archives/"
-   ],
+   "errors": [],
    "fingerprint": "dc21633bccc94d7f",
    "published_at": "2026-12-23T10:46:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cuneiform Scribes in Mesopotamia: Tablets, Training and Archives of the Ancient Near East"
   },
   "cup-anemometer-rotor-overspeeding-in-gusty-rooftop-wind": {
@@ -68033,7 +68031,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -72303,15 +72301,13 @@
    "title": "Em tese beside na pratica and the gap between rule and routine"
   },
   "em-torno-de-and-conversation-circling-a-kitchen-table": {
-   "central_url": "https://d-fly.pages.dev/articles/em-torno-de-and-conversation-circling-a-kitchen-table/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-torno-de-and-conversation-circling-a-kitchen-table/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/em-torno-de-and-conversation-circling-a-kitchen-table/"
-   ],
+   "errors": [],
    "fingerprint": "60afe0bf000a0048",
    "published_at": "2026-12-23T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em torno de and conversation circling a kitchen table"
   },
   "em-troca-de-and-the-exchange-frame-balancing-favour-against-favour": {
@@ -82214,7 +82210,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91537,7 +91533,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91788,7 +91784,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -93214,15 +93210,13 @@
    "title": "Gravitational wave interferometer arm cavity finesse and mirror thermal noise"
   },
   "gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms": {
-   "central_url": "https://d-fly.pages.dev/articles/gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms/"
-   ],
+   "errors": [],
    "fingerprint": "8ef44e582d414d5f",
    "published_at": "2026-12-23T10:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gravitational wave memory signatures in binary black hole merger waveforms"
   },
   "gravitational-wave-ringdown-modes-from-perturbed-kerr-black-holes": {
@@ -95281,7 +95275,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -117698,15 +117692,13 @@
    "title": "Library mobile van routes and the villages visited only on Tuesdays"
   },
   "library-of-alexandria-ptolemaic-scholarship-scrolls-museum": {
-   "central_url": "https://d-fly.pages.dev/articles/library-of-alexandria-ptolemaic-scholarship-scrolls-museum/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/library-of-alexandria-ptolemaic-scholarship-scrolls-museum/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/library-of-alexandria-ptolemaic-scholarship-scrolls-museum/"
-   ],
+   "errors": [],
    "fingerprint": "cba3ba4380e1dfd1",
    "published_at": "2026-12-23T10:46:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Library of Alexandria: Ptolemaic Scholarship, Scrolls and the Museum in Egypt"
   },
   "library-overdue-fines-caps-borrowing-behavior": {
@@ -131023,7 +131015,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -148176,15 +148168,13 @@
    "title": "Performance analytics and expected value models: Gold leads, objective conversion and draft ratings"
   },
   "performance-appraisal-english-goal-review-development-plans": {
-   "central_url": "https://d-fly.pages.dev/articles/performance-appraisal-english-goal-review-development-plans/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/performance-appraisal-english-goal-review-development-plans/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/performance-appraisal-english-goal-review-development-plans/"
-   ],
+   "errors": [],
    "fingerprint": "da02b3b3c7a09543",
    "published_at": "2026-12-23T10:45:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Performance Appraisals in English: Goal Reviews and Development Plans"
   },
   "perfume-advertisement-adjectives-lightness-brightness": {
@@ -158356,15 +158346,13 @@
    "title": "Pronoun reference chains in Brazilian news reports"
   },
   "pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals": {
-   "central_url": "https://d-fly.pages.dev/articles/pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals/"
-   ],
+   "errors": [],
    "fingerprint": "4dbe5a79bda1d3fe",
    "published_at": "2026-12-23T10:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pronouns with self endings in dance studio corrections during rehearsals"
   },
   "proof-by-contradiction-constructive-objections": {
@@ -162115,7 +162103,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -174732,7 +174720,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -178853,7 +178841,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180634,7 +180622,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -184103,7 +184091,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -192093,15 +192081,13 @@
    "title": "Stochastic block models and Kesten Stigum threshold for communities"
   },
   "stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries": {
-   "central_url": "https://d-fly.pages.dev/articles/stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries/"
-   ],
+   "errors": [],
    "fingerprint": "7f15e5446b024530",
    "published_at": "2026-12-23T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stochastic gravitational wave background anisotropy from supermassive black hole binaries"
   },
   "stochastic-localization-and-kls-bounds-for-log-concave-measures": {
@@ -204003,15 +203989,13 @@
    "title": "Training a young horse to accept a saddle blanket and girth"
   },
   "training-sweet-peas-up-a-wigwam-of-hazel-rods": {
-   "central_url": "https://d-fly.pages.dev/articles/training-sweet-peas-up-a-wigwam-of-hazel-rods/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-sweet-peas-up-a-wigwam-of-hazel-rods/",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/training-sweet-peas-up-a-wigwam-of-hazel-rods/"
-   ],
+   "errors": [],
    "fingerprint": "98ee7e640c0a0f33",
    "published_at": "2026-12-23T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Training sweet peas up a wigwam of hazel rods"
   },
   "training-tomato-vines-up-string-trellises-and-removing-side-shoots": {
@@ -204176,7 +204160,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -208763,7 +208747,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209368,7 +209352,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -210187,7 +210171,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T15:31:15Z",
+   "checked_at": "2026-12-26T15:35:38Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",

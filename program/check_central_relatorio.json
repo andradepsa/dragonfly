@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:31:15 -03",
+  "gerado_em": "2026-12-26 12:35:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22373,
+    "catalogo_total": 22415,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18919
+    "restantes": 18953
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18919",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18953",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946",
-      "title": "Auditing the Republic: The Tribunal de Contas da União and Public Accounts in Brazil, 1893-1946",
+      "slug": "library-of-alexandria-ptolemaic-scholarship-scrolls-museum",
+      "title": "The Library of Alexandria: Ptolemaic Scholarship, Scrolls and the Museum in Egypt",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/library-of-alexandria-ptolemaic-scholarship-scrolls-museum/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "viking-age-york-urban-crafts-coinage-settlement",
-      "title": "Viking Age York: Urban Crafts, Coinage and Scandinavian Settlement in England",
+      "slug": "cuneiform-scribes-mesopotamia-tablets-training-archives",
+      "title": "Cuneiform Scribes in Mesopotamia: Tablets, Training and Archives of the Ancient Near East",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/viking-age-york-urban-crafts-coinage-settlement/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cuneiform-scribes-mesopotamia-tablets-training-archives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,25 @@
       "erros": []
     },
     {
-      "slug": "magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes",
-      "title": "Magnetar burst spectral evolution in soft gamma repeaters during active episodes",
+      "slug": "pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals",
+      "title": "Pronouns with self endings in dance studio corrections during rehearsals",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms",
+      "title": "Gravitational wave memory signatures in binary black hole merger waveforms",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetar-burst-spectral-evolution-in-soft-gamma-repeaters-during-active-episodes/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations",
-      "title": "Rate limiter token buckets for a parish council document portal during consultations",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiter-token-buckets-for-a-parish-council-document-portal-during-consultations/",
+      "slug": "performance-appraisal-english-goal-review-development-plans",
+      "title": "Performance Appraisals in English: Goal Reviews and Development Plans",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/performance-appraisal-english-goal-review-development-plans/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "mongol-yuan-census-taxation-household-registers",
-      "title": "Mongol Census and Taxation in Yuan China: Household Registers and Imperial Rule",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mongol-yuan-census-taxation-household-registers/",
+      "slug": "em-torno-de-and-conversation-circling-a-kitchen-table",
+      "title": "Em torno de and conversation circling a kitchen table",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-torno-de-and-conversation-circling-a-kitchen-table/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "flemish-craft-guilds-cloth-cities-apprenticeship",
-      "title": "Flemish Craft Guilds and Cloth Cities: Apprenticeship, Quality and Urban Power",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/flemish-craft-guilds-cloth-cities-apprenticeship/",
+      "slug": "stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries",
+      "title": "Stochastic gravitational wave background anisotropy from supermassive black hole binaries",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "benedictine-monasteries-copyists-manuscripts-rule",
-      "title": "Benedictine Monasteries and Copyists: Manuscripts, the Rule and Medieval Book Culture",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/benedictine-monasteries-copyists-manuscripts-rule/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roman-roads-empire-mobility-milestones-stations",
-      "title": "Roman Roads and Imperial Mobility: Milestones, Stations and Movement across the Empire",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/roman-roads-empire-mobility-milestones-stations/",
+      "slug": "training-sweet-peas-up-a-wigwam-of-hazel-rods",
+      "title": "Training sweet peas up a wigwam of hazel rods",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-sweet-peas-up-a-wigwam-of-hazel-rods/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
