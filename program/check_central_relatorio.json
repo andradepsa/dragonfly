@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 23:45:12 -03",
+  "gerado_em": "2026-12-25 23:51:42 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21037,
+    "catalogo_total": 21047,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18455
+    "restantes": 18453
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18455",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18453",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,100 +257,10 @@
       ]
     },
     {
-      "slug": "lightning-safety-english-outdoor-events-suspension-resumption",
-      "title": "Lightning Safety in English: Suspending and Resuming Outdoor Events",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/lightning-safety-english-outdoor-events-suspension-resumption/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "child-benefit-claims-online-english-eligibility-renewals-overpayments",
-      "title": "Claiming Child Benefit Online in English: Eligibility, Renewals and Overpayments",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/child-benefit-claims-online-english-eligibility-renewals-overpayments/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "online-birth-registration-english-certificates-corrections-registrar-appointments",
-      "title": "Registering a Birth Online in English: Certificates, Corrections and Registrar Appointments",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/online-birth-registration-english-certificates-corrections-registrar-appointments/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "caucasus-mud-volcanoes-and-badland-gullies-near-gobustan",
-      "title": "Caucasus mud volcanoes and badland gullies near Gobustan",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/caucasus-mud-volcanoes-and-badland-gullies-near-gobustan/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "budget-variance-explanations-english-forecasts-assumptions-corrective-actions",
-      "title": "Budget Variance Explanations in English: Forecasts, Assumptions and Corrective Actions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/budget-variance-explanations-english-forecasts-assumptions-corrective-actions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "motorway-toll-plaza-english-payment-lanes-receipts",
-      "title": "Motorway Toll Plaza English: Payment Lanes, Receipts and Wrong-Lane Help",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/motorway-toll-plaza-english-payment-lanes-receipts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "degola-credential-verification-congress-elections-brazil-1894-1930",
-      "title": "Degola and Credential Verification: Congress Certifying Elections in Brazil, 1894-1930",
+      "slug": "coronelismo-vote-herding-local-bosses-first-republic-brazil",
+      "title": "Coronelismo and Vote Herding: Local Bosses and Oligarchic Rule in First Republic Brazil",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/degola-credential-verification-congress-elections-brazil-1894-1930/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/coronelismo-vote-herding-local-bosses-first-republic-brazil/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -362,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "amnesty-law-1979-exiles-return-impunity-brazil",
-      "title": "The 1979 Amnesty Law in Brazil: Returning Exiles, Political Opening and Impunity",
+      "slug": "saraiva-law-1881-direct-elections-literacy-exclusion-brazil",
+      "title": "The Saraiva Law of 1881: Direct Elections and Literacy Exclusion in Imperial Brazil",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/amnesty-law-1979-exiles-return-impunity-brazil/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/saraiva-law-1881-direct-elections-literacy-exclusion-brazil/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,10 +287,10 @@
       "erros": []
     },
     {
-      "slug": "cabanagem-revolt-para-amazon-popular-rule-1835-1840",
-      "title": "The Cabanagem in Para, 1835-1840: Amazonian Rebellion and the Fragility of Imperial Rule",
+      "slug": "srivijaya-maritime-empire-straits-trade-buddhist-ports",
+      "title": "Srivijaya: Maritime Empire, Straits Trade and Buddhist Ports",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cabanagem-revolt-para-amazon-popular-rule-1835-1840/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/srivijaya-maritime-empire-straits-trade-buddhist-ports/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +302,10 @@
       "erros": []
     },
     {
-      "slug": "praieira-revolt-pernambuco-liberals-popular-politics-1848-1850",
-      "title": "The Praieira Revolt in Pernambuco, 1848-1850: Liberals, Artisans and Popular Politics",
+      "slug": "norman-motte-bailey-castles-england-conquest-1066-1100",
+      "title": "Norman Motte-and-Bailey Castles and the Conquest of England, 1066-1100",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/praieira-revolt-pernambuco-liberals-popular-politics-1848-1850/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/norman-motte-bailey-castles-england-conquest-1066-1100/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,25 +317,115 @@
       "erros": []
     },
     {
-      "slug": "torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island",
-      "title": "Torres Strait seagrass meadows and dugong grazing trails near Thursday Island",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "integralist-action-green-shirts-fascism-brazil-1932-1937",
-      "title": "Green Shirts and the Sigma: Brazilian Integralist Action and Fascist Mobilisation, 1932-1937",
+      "slug": "etruscan-tombs-metal-trade-central-italy-cities",
+      "title": "Etruscan Tombs, Metal Trade and the Cities of Central Italy",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/integralist-action-green-shirts-fascism-brazil-1932-1937/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/etruscan-tombs-metal-trade-central-italy-cities/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "minoan-linear-a-script-palace-administration-crete",
+      "title": "Minoan Linear A: An Undeciphered Script and Palace Administration on Crete",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/minoan-linear-a-script-palace-administration-crete/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "assyrian-royal-annals-deportations-imperial-administration",
+      "title": "Assyrian Royal Annals, Deportations and Imperial Administration",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/assyrian-royal-annals-deportations-imperial-administration/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carthaginian-trade-colonies-western-mediterranean-ports",
+      "title": "Carthaginian Trade Colonies and Ports in the Western Mediterranean",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/carthaginian-trade-colonies-western-mediterranean-ports/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spartan-agoge-education-helots-militarised-society",
+      "title": "The Spartan Agoge: Education, Helots and a Militarised Society",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/spartan-agoge-education-helots-militarised-society/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984",
+      "title": "The Itaipu Dam: Brazil, Paraguay and Energy Diplomacy, 1973-1984",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985",
+      "title": "Proalcool in Brazil: Sugarcane Ethanol After the Oil Shock, 1975-1985",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "regency-period-brazil-regents-revolts-1831-1840",
+      "title": "The Regency Period in Brazil: Regents, Revolts and a Child Emperor, 1831-1840",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/regency-period-brazil-regents-revolts-1831-1840/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

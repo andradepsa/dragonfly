@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 23:45:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 23:51:42 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21037
+- catalogo_total: 21047
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 23:45:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 12
 - falharam: 13
-- restantes: 18455
+- restantes: 18453
 
 ## Prova
-- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18455
+- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18453
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -113,74 +113,74 @@ Data/hora: 2026-12-25 23:45:12 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS lightning-safety-english-outdoor-events-suspension-resumption
-- titulo: Lightning Safety in English: Suspending and Resuming Outdoor Events
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/lightning-safety-english-outdoor-events-suspension-resumption/
-- erro: nenhum
-
-### PASS child-benefit-claims-online-english-eligibility-renewals-overpayments
-- titulo: Claiming Child Benefit Online in English: Eligibility, Renewals and Overpayments
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/child-benefit-claims-online-english-eligibility-renewals-overpayments/
-- erro: nenhum
-
-### PASS online-birth-registration-english-certificates-corrections-registrar-appointments
-- titulo: Registering a Birth Online in English: Certificates, Corrections and Registrar Appointments
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/online-birth-registration-english-certificates-corrections-registrar-appointments/
-- erro: nenhum
-
-### PASS caucasus-mud-volcanoes-and-badland-gullies-near-gobustan
-- titulo: Caucasus mud volcanoes and badland gullies near Gobustan
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/caucasus-mud-volcanoes-and-badland-gullies-near-gobustan/
-- erro: nenhum
-
-### PASS budget-variance-explanations-english-forecasts-assumptions-corrective-actions
-- titulo: Budget Variance Explanations in English: Forecasts, Assumptions and Corrective Actions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/budget-variance-explanations-english-forecasts-assumptions-corrective-actions/
-- erro: nenhum
-
-### PASS motorway-toll-plaza-english-payment-lanes-receipts
-- titulo: Motorway Toll Plaza English: Payment Lanes, Receipts and Wrong-Lane Help
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/motorway-toll-plaza-english-payment-lanes-receipts/
-- erro: nenhum
-
-### PASS degola-credential-verification-congress-elections-brazil-1894-1930
-- titulo: Degola and Credential Verification: Congress Certifying Elections in Brazil, 1894-1930
+### PASS coronelismo-vote-herding-local-bosses-first-republic-brazil
+- titulo: Coronelismo and Vote Herding: Local Bosses and Oligarchic Rule in First Republic Brazil
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/degola-credential-verification-congress-elections-brazil-1894-1930/
+- url: https://andradepsa.github.io/dragonfly-history/articles/coronelismo-vote-herding-local-bosses-first-republic-brazil/
 - erro: nenhum
 
-### PASS amnesty-law-1979-exiles-return-impunity-brazil
-- titulo: The 1979 Amnesty Law in Brazil: Returning Exiles, Political Opening and Impunity
+### PASS saraiva-law-1881-direct-elections-literacy-exclusion-brazil
+- titulo: The Saraiva Law of 1881: Direct Elections and Literacy Exclusion in Imperial Brazil
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/amnesty-law-1979-exiles-return-impunity-brazil/
+- url: https://andradepsa.github.io/dragonfly-history/articles/saraiva-law-1881-direct-elections-literacy-exclusion-brazil/
 - erro: nenhum
 
-### PASS cabanagem-revolt-para-amazon-popular-rule-1835-1840
-- titulo: The Cabanagem in Para, 1835-1840: Amazonian Rebellion and the Fragility of Imperial Rule
+### PASS srivijaya-maritime-empire-straits-trade-buddhist-ports
+- titulo: Srivijaya: Maritime Empire, Straits Trade and Buddhist Ports
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cabanagem-revolt-para-amazon-popular-rule-1835-1840/
+- url: https://andradepsa.github.io/dragonfly-history/articles/srivijaya-maritime-empire-straits-trade-buddhist-ports/
 - erro: nenhum
 
-### PASS praieira-revolt-pernambuco-liberals-popular-politics-1848-1850
-- titulo: The Praieira Revolt in Pernambuco, 1848-1850: Liberals, Artisans and Popular Politics
+### PASS norman-motte-bailey-castles-england-conquest-1066-1100
+- titulo: Norman Motte-and-Bailey Castles and the Conquest of England, 1066-1100
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/praieira-revolt-pernambuco-liberals-popular-politics-1848-1850/
+- url: https://andradepsa.github.io/dragonfly-history/articles/norman-motte-bailey-castles-england-conquest-1066-1100/
 - erro: nenhum
 
-### PASS torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island
-- titulo: Torres Strait seagrass meadows and dugong grazing trails near Thursday Island
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island/
-- erro: nenhum
-
-### PASS integralist-action-green-shirts-fascism-brazil-1932-1937
-- titulo: Green Shirts and the Sigma: Brazilian Integralist Action and Fascist Mobilisation, 1932-1937
+### PASS etruscan-tombs-metal-trade-central-italy-cities
+- titulo: Etruscan Tombs, Metal Trade and the Cities of Central Italy
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/integralist-action-green-shirts-fascism-brazil-1932-1937/
+- url: https://andradepsa.github.io/dragonfly-history/articles/etruscan-tombs-metal-trade-central-italy-cities/
+- erro: nenhum
+
+### PASS minoan-linear-a-script-palace-administration-crete
+- titulo: Minoan Linear A: An Undeciphered Script and Palace Administration on Crete
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/minoan-linear-a-script-palace-administration-crete/
+- erro: nenhum
+
+### PASS assyrian-royal-annals-deportations-imperial-administration
+- titulo: Assyrian Royal Annals, Deportations and Imperial Administration
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/assyrian-royal-annals-deportations-imperial-administration/
+- erro: nenhum
+
+### PASS carthaginian-trade-colonies-western-mediterranean-ports
+- titulo: Carthaginian Trade Colonies and Ports in the Western Mediterranean
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/carthaginian-trade-colonies-western-mediterranean-ports/
+- erro: nenhum
+
+### PASS spartan-agoge-education-helots-militarised-society
+- titulo: The Spartan Agoge: Education, Helots and a Militarised Society
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/spartan-agoge-education-helots-militarised-society/
+- erro: nenhum
+
+### PASS itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984
+- titulo: The Itaipu Dam: Brazil, Paraguay and Energy Diplomacy, 1973-1984
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984/
+- erro: nenhum
+
+### PASS proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985
+- titulo: Proalcool in Brazil: Sugarcane Ethanol After the Oil Shock, 1975-1985
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985/
+- erro: nenhum
+
+### PASS regency-period-brazil-regents-revolts-1831-1840
+- titulo: The Regency Period in Brazil: Regents, Revolts and a Child Emperor, 1831-1840
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/regency-period-brazil-regents-revolts-1831-1840/
 - erro: nenhum
