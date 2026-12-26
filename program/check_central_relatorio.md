@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:45:58 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:53:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22571
+- catalogo_total: 22602
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:45:58 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19005
+- restantes: 19028
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19005
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19028
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:45:58 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission
-- titulo: Mandative subjunctive clauses in hospital consent forms signed at admission
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission/
-- erro: nenhum
-
-### PASS skimming-chilled-stock-and-lifting-the-solid-fat-cap
-- titulo: Skimming chilled stock and lifting the solid fat cap
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/skimming-chilled-stock-and-lifting-the-solid-fat-cap/
-- erro: nenhum
-
-### PASS zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality
-- titulo: Zero energy band magnetism in rhombohedral graphene multilayers near neutrality
+### PASS phonon-softening-anomalies-in-charge-ordered-tantalum-disulphide-commensurate-phases
+- titulo: Phonon softening anomalies in charge ordered tantalum disulphide commensurate phases
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/phonon-softening-anomalies-in-charge-ordered-tantalum-disulphide-commensurate-phases/
 - erro: nenhum
 
-### PASS gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration
-- titulo: Gossip membership dissemination for village hall sensor nodes after power restoration
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration/
+### PASS discord-moderators-handling-raids-english-warnings-slowmode-member-safety
+- titulo: Discord Moderators Handling Raids: English Warnings, Slowmode and Member Safety
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/discord-moderators-handling-raids-english-warnings-slowmode-member-safety/
 - erro: nenhum
 
-### PASS allotment-holders-trading-seeds-across-a-communal-garden-fence
-- titulo: Allotment holders trading seeds across a communal garden fence
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/allotment-holders-trading-seeds-across-a-communal-garden-fence/
+### PASS podcast-editors-cutting-silence-english-pacing-breath-narrative-clarity
+- titulo: Podcast Editors Cutting Silence: English Pacing, Breath and Narrative Clarity
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/podcast-editors-cutting-silence-english-pacing-breath-narrative-clarity/
 - erro: nenhum
 
-### PASS grain-elevator-operators-wheat-ports-brazil-1900-1970
-- titulo: Grain Elevator Operators, Imported Wheat and Silo Work in Brazilian Ports, 1900-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/grain-elevator-operators-wheat-ports-brazil-1900-1970/
+### PASS live-streamers-reading-chat-aloud-english-address-repair-loyalty
+- titulo: Live Streamers Reading Chat Aloud: English Address, Repair and Audience Loyalty
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/live-streamers-reading-chat-aloud-english-address-repair-loyalty/
 - erro: nenhum
 
-### PASS reservoir-dam-caretakers-drought-northeast-brazil-1900-1970
-- titulo: Reservoir Dam Caretakers and Drought Relief in Northeastern Brazil, 1900-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/reservoir-dam-caretakers-drought-northeast-brazil-1900-1970/
+### PASS goldsmiths-english-alloy-choices-soldering-safety-hallmarking
+- titulo: English for Goldsmiths: Alloy Choices, Soldering Safety and Hallmarking
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/goldsmiths-english-alloy-choices-soldering-safety-hallmarking/
 - erro: nenhum
 
-### PASS bridge-toll-collectors-river-crossings-brazil-1880-1960
-- titulo: Bridge Toll Collectors and River Crossings in Brazil, 1880-1960: Cash, Carts and Contested Passage
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bridge-toll-collectors-river-crossings-brazil-1880-1960/
+### PASS hand-bookbinders-english-binding-structures-repairs-edition-orders
+- titulo: English for Hand Bookbinders: Binding Structures, Repairs and Edition Orders
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hand-bookbinders-english-binding-structures-repairs-edition-orders/
+- erro: nenhum
+
+### PASS gerund-subjects-in-workshop-safety-notices-pinned-above-lathes
+- titulo: Gerund subjects in workshop safety notices pinned above lathes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/gerund-subjects-in-workshop-safety-notices-pinned-above-lathes/
+- erro: nenhum
+
+### PASS using-a-compass-bearing-to-cross-a-misty-moor
+- titulo: Using a compass bearing to cross a misty moor
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/using-a-compass-bearing-to-cross-a-misty-moor/
 - erro: nenhum
