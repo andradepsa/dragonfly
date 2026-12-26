@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 10:13:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 10:20:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22187
+- catalogo_total: 22209
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 10:13:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18901
+- restantes: 18915
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18901
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18915
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -119,6 +119,7 @@ Data/hora: 2026-12-26 10:13:01 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
+- erro: broken link/asset HTTP 503: https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/article.pdf
 
 ### FAIL dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue
 - titulo: Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk
@@ -126,6 +127,7 @@ Data/hora: 2026-12-26 10:13:01 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
+- erro: broken link/asset HTTP 503: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/article.pdf
 
 ### FAIL sao-francisco-river-irrigation-settlements-1948-1988
 - titulo: Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988
@@ -141,50 +143,50 @@ Data/hora: 2026-12-26 10:13:01 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS knowledge-distillation-for-animal-camera-trap-labelling
-- titulo: Knowledge distillation for animal camera trap labelling
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/knowledge-distillation-for-animal-camera-trap-labelling/
-- erro: nenhum
-
-### PASS hand-signals-calls-english-group-cycling-rides-road-safety
-- titulo: Hand Signals and Calls in English for Group Cycling Rides: Hazards, Rotation and Road Safety
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hand-signals-calls-english-group-cycling-rides-road-safety/
-- erro: nenhum
-
-### PASS marathon-pacemaker-communication-english-split-calls-crowds
-- titulo: Marathon Pacemaker Communication in English: Split Calls, Crowd Noise and Group Cohesion
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/marathon-pacemaker-communication-english-split-calls-crowds/
-- erro: nenhum
-
-### PASS open-water-swimming-safety-briefings-english-race-starts
-- titulo: Open Water Swimming Safety Briefings in English before Race Starts: Currents, Buoys and Rescue Signals
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/open-water-swimming-safety-briefings-english-race-starts/
-- erro: nenhum
-
-### PASS cutting-hair-at-home-with-clippers-and-graded-guards
-- titulo: Cutting hair at home with clippers and graded guards
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-hair-at-home-with-clippers-and-graded-guards/
-- erro: nenhum
-
-### PASS index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places
-- titulo: Index selection for archive catalogue searches mixing names dates and places
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places/
-- erro: nenhum
-
-### PASS spotting-commands-english-strength-training-gym-safety
-- titulo: Spotting Commands in English for Strength Training: Bar Path, Rack Safety and Partner Trust
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/spotting-commands-english-strength-training-gym-safety/
-- erro: nenhum
-
-### PASS a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony
-- titulo: A vontade and ease at a table where nobody stands on ceremony
+### PASS e-preciso-and-the-documents-gathered-before-the-office-opens
+- titulo: E preciso and the documents gathered before the office opens
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/e-preciso-and-the-documents-gathered-before-the-office-opens/
+- erro: nenhum
+
+### PASS the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer
+- titulo: The Odyssey and scar recognition on a returning hero in Homer
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer/
+- erro: nenhum
+
+### PASS active-learning-triage-for-herbarium-specimen-label-transcription
+- titulo: Active learning triage for herbarium specimen label transcription
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-triage-for-herbarium-specimen-label-transcription/
+- erro: nenhum
+
+### PASS spotting-a-scam-message-that-asks-for-bank-codes
+- titulo: Spotting a scam message that asks for bank codes
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/spotting-a-scam-message-that-asks-for-bank-codes/
+- erro: nenhum
+
+### PASS othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare
+- titulo: Othello and a handkerchief turned into false evidence in Shakespeare
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare/
+- erro: nenhum
+
+### PASS nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed
+- titulo: Nao adianta and the umbrella opened after the rain has passed
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed/
+- erro: nenhum
+
+### PASS stripping-old-paint-from-a-panel-door-with-a-heat-gun
+- titulo: Stripping old paint from a panel door with a heat gun
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stripping-old-paint-from-a-panel-door-with-a-heat-gun/
+- erro: nenhum
+
+### PASS tls-session-resumption-tickets-for-a-rural-banking-application
+- titulo: TLS session resumption tickets for a rural banking application
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-resumption-tickets-for-a-rural-banking-application/
 - erro: nenhum

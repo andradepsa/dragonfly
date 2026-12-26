@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 10:13:01 -03",
+  "gerado_em": "2026-12-26 10:20:40 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22187,
+    "catalogo_total": 22209,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18901
+    "restantes": 18915
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18901",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18915",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -263,15 +263,16 @@
       "url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
       "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
+        "pagina": "FAIL",
         "json": "PASS",
-        "pdf": "PASS",
+        "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "malformed DOI: 10.1525/j",
-        "malformed DOI: 10.1525/j"
+        "malformed DOI: 10.1525/j",
+        "broken link/asset HTTP 503: https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/article.pdf"
       ]
     },
     {
@@ -281,15 +282,16 @@
       "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
       "status": "FAIL",
       "categorias": {
-        "pagina": "PASS",
+        "pagina": "FAIL",
         "json": "PASS",
-        "pdf": "PASS",
+        "pdf": "FAIL",
         "latex": "PASS",
         "indexador": "PASS"
       },
       "erros": [
         "malformed DOI: 10.1194/j",
-        "malformed DOI: 10.1194/j"
+        "malformed DOI: 10.1194/j",
+        "broken link/asset HTTP 503: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/article.pdf"
       ]
     },
     {
@@ -329,115 +331,115 @@
       ]
     },
     {
-      "slug": "knowledge-distillation-for-animal-camera-trap-labelling",
-      "title": "Knowledge distillation for animal camera trap labelling",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/knowledge-distillation-for-animal-camera-trap-labelling/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hand-signals-calls-english-group-cycling-rides-road-safety",
-      "title": "Hand Signals and Calls in English for Group Cycling Rides: Hazards, Rotation and Road Safety",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hand-signals-calls-english-group-cycling-rides-road-safety/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "marathon-pacemaker-communication-english-split-calls-crowds",
-      "title": "Marathon Pacemaker Communication in English: Split Calls, Crowd Noise and Group Cohesion",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/marathon-pacemaker-communication-english-split-calls-crowds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "open-water-swimming-safety-briefings-english-race-starts",
-      "title": "Open Water Swimming Safety Briefings in English before Race Starts: Currents, Buoys and Rescue Signals",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/open-water-swimming-safety-briefings-english-race-starts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cutting-hair-at-home-with-clippers-and-graded-guards",
-      "title": "Cutting hair at home with clippers and graded guards",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-hair-at-home-with-clippers-and-graded-guards/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places",
-      "title": "Index selection for archive catalogue searches mixing names dates and places",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spotting-commands-english-strength-training-gym-safety",
-      "title": "Spotting Commands in English for Strength Training: Bar Path, Rack Safety and Partner Trust",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/spotting-commands-english-strength-training-gym-safety/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony",
-      "title": "A vontade and ease at a table where nobody stands on ceremony",
+      "slug": "e-preciso-and-the-documents-gathered-before-the-office-opens",
+      "title": "E preciso and the documents gathered before the office opens",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-vontade-and-ease-at-a-table-where-nobody-stands-on-ceremony/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/e-preciso-and-the-documents-gathered-before-the-office-opens/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer",
+      "title": "The Odyssey and scar recognition on a returning hero in Homer",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "active-learning-triage-for-herbarium-specimen-label-transcription",
+      "title": "Active learning triage for herbarium specimen label transcription",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-triage-for-herbarium-specimen-label-transcription/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spotting-a-scam-message-that-asks-for-bank-codes",
+      "title": "Spotting a scam message that asks for bank codes",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/spotting-a-scam-message-that-asks-for-bank-codes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare",
+      "title": "Othello and a handkerchief turned into false evidence in Shakespeare",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed",
+      "title": "Nao adianta and the umbrella opened after the rain has passed",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stripping-old-paint-from-a-panel-door-with-a-heat-gun",
+      "title": "Stripping old paint from a panel door with a heat gun",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stripping-old-paint-from-a-panel-door-with-a-heat-gun/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tls-session-resumption-tickets-for-a-rural-banking-application",
+      "title": "TLS session resumption tickets for a rural banking application",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-resumption-tickets-for-a-rural-banking-application/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

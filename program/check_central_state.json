@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22187,
+  "catalog_total": 22209,
   "checked_total": 18621,
-  "failed": 15340,
-  "passed": 3281,
-  "remaining_never_checked": 3566,
-  "updated_at": "2026-12-26T13:13:01Z"
+  "failed": 15332,
+  "passed": 3289,
+  "remaining_never_checked": 3588,
+  "updated_at": "2026-12-26T13:20:40Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -4725,15 +4725,13 @@
    "title": "Active learning queries choosing which herbarium sheets to annotate next"
   },
   "active-learning-triage-for-herbarium-specimen-label-transcription": {
-   "central_url": "https://d-fly.pages.dev/articles/active-learning-triage-for-herbarium-specimen-label-transcription/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-triage-for-herbarium-specimen-label-transcription/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/active-learning-triage-for-herbarium-specimen-label-transcription/"
-   ],
+   "errors": [],
    "fingerprint": "bb417904618c10e4",
    "published_at": "2026-12-23T11:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Active learning triage for herbarium specimen label transcription"
   },
   "active-queue-management-codel-design-tradeoffs-decision-criteria": {
@@ -53641,7 +53639,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57372,7 +57370,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -68137,11 +68135,12 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
-    "malformed DOI: 10.1194/j"
+    "malformed DOI: 10.1194/j",
+    "broken link/asset HTTP 503: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/article.pdf"
    ],
    "fingerprint": "95f3d689ec7c75a7",
    "published_at": "2026-12-23T13:40:00Z",
@@ -69255,15 +69254,13 @@
    "title": "E olhe la and the ten coins counted with luck"
   },
   "e-preciso-and-the-documents-gathered-before-the-office-opens": {
-   "central_url": "https://d-fly.pages.dev/articles/e-preciso-and-the-documents-gathered-before-the-office-opens/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/e-preciso-and-the-documents-gathered-before-the-office-opens/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/e-preciso-and-the-documents-gathered-before-the-office-opens/"
-   ],
+   "errors": [],
    "fingerprint": "e5b29142df10a75e",
    "published_at": "2026-12-23T11:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "E preciso and the documents gathered before the office opens"
   },
   "e-scooter-hire-english-riding-zones-helmets-parking-penalties": {
@@ -82334,7 +82331,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91665,7 +91662,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91916,7 +91913,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95411,7 +95408,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -131211,7 +131208,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -135197,15 +135194,13 @@
    "title": "Nansen Passports and Refugee Legal Identity in Interwar Europe and the Americas"
   },
   "nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed": {
-   "central_url": "https://d-fly.pages.dev/articles/nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/nao-adianta-and-the-umbrella-opened-after-the-rain-has-passed/"
-   ],
+   "errors": [],
    "fingerprint": "5b1f23666109a88d",
    "published_at": "2026-12-23T11:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nao adianta and the umbrella opened after the rain has passed"
   },
   "nao-faca-beside-faz-nao-in-negative-commands-across-regions": {
@@ -143490,15 +143485,13 @@
    "title": "Ostwald oxidation of ammonia over platinum gauze toward nitric acid"
   },
   "othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare": {
-   "central_url": "https://d-fly.pages.dev/articles/othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/othello-and-a-handkerchief-turned-into-false-evidence-in-shakespeare/"
-   ],
+   "errors": [],
    "fingerprint": "3b2b461ca3935277",
    "published_at": "2026-12-23T11:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Othello and a handkerchief turned into false evidence in Shakespeare"
   },
   "othello-handkerchief-jealousy-and-iago-whispered-poison-in-venice": {
@@ -162351,7 +162344,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -174986,7 +174979,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -179109,7 +179102,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180894,7 +180887,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -184365,7 +184358,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -190527,15 +190520,13 @@
    "title": "Spotted wobbegong (Orectolobus maculatus): carpet camouflage ambush and reef site fidelity in eastern and southern Australia"
   },
   "spotting-a-scam-message-that-asks-for-bank-codes": {
-   "central_url": "https://d-fly.pages.dev/articles/spotting-a-scam-message-that-asks-for-bank-codes/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/spotting-a-scam-message-that-asks-for-bank-codes/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/spotting-a-scam-message-that-asks-for-bank-codes/"
-   ],
+   "errors": [],
    "fingerprint": "47718c0a14552251",
    "published_at": "2026-12-23T11:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spotting a scam message that asks for bank codes"
   },
   "spotting-commands-english-strength-training-gym-safety": {
@@ -193757,15 +193748,13 @@
    "title": "Stripe order melting in lanthanum barium copper oxide near one eighth doping"
   },
   "stripping-old-paint-from-a-panel-door-with-a-heat-gun": {
-   "central_url": "https://d-fly.pages.dev/articles/stripping-old-paint-from-a-panel-door-with-a-heat-gun/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stripping-old-paint-from-a-panel-door-with-a-heat-gun/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/stripping-old-paint-from-a-panel-door-with-a-heat-gun/"
-   ],
+   "errors": [],
    "fingerprint": "76e72d6a67f8964b",
    "published_at": "2026-12-23T11:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stripping old paint from a panel door with a heat gun"
   },
   "strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint": {
@@ -200643,15 +200632,13 @@
    "title": "The notary stamp on a copied document and the signature witnessed in person"
   },
   "the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer": {
-   "central_url": "https://d-fly.pages.dev/articles/the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer/"
-   ],
+   "errors": [],
    "fingerprint": "2b36951128a659da",
    "published_at": "2026-12-23T11:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Odyssey and scar recognition on a returning hero in Homer"
   },
   "the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide": {
@@ -203015,15 +203002,13 @@
    "title": "TLR4 sensing of lipopolysaccharide and macrophage activation programmes"
   },
   "tls-session-resumption-tickets-for-a-rural-banking-application": {
-   "central_url": "https://d-fly.pages.dev/articles/tls-session-resumption-tickets-for-a-rural-banking-application/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-resumption-tickets-for-a-rural-banking-application/",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/tls-session-resumption-tickets-for-a-rural-banking-application/"
-   ],
+   "errors": [],
    "fingerprint": "e232f5e3772f5351",
    "published_at": "2026-12-23T11:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "TLS session resumption tickets for a rural banking application"
   },
   "tls-session-ticket-rotation-for-bus-stop-display-controller-fleets": {
@@ -204470,11 +204455,12 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
-    "malformed DOI: 10.1525/j"
+    "malformed DOI: 10.1525/j",
+    "broken link/asset HTTP 503: https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/article.pdf"
    ],
    "fingerprint": "1f879e59847126b4",
    "published_at": "2026-12-23T13:55:09Z",
@@ -209075,7 +209061,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209684,7 +209670,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -210505,7 +210491,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T13:13:01Z",
+   "checked_at": "2026-12-26T13:20:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
