@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 13:59:23 -03",
+  "gerado_em": "2026-12-26 14:04:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22635,
+    "catalogo_total": 22669,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19053
+    "restantes": 19079
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19053",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19079",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "fitting-a-child-seat-and-checking-harness-strap-tension",
-      "title": "installing a child seat and checking harness strap tension",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-a-child-seat-and-checking-harness-strap-tension/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "theatre-set-designers-english-models-budgets-technical-rehearsals",
-      "title": "English for Theatre Set Designers: Models, Budgets and Technical Rehearsals",
+      "slug": "master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions",
+      "title": "Master Brewers English: Fermentation Control, Sensory Panels and Batch Release Decisions",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/theatre-set-designers-english-models-budgets-technical-rehearsals/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "editorial-illustrators-english-briefs-roughs-licensing-conversations",
-      "title": "English for Editorial Illustrators: Briefs, Roughs and Licensing Conversations",
+      "slug": "farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims",
+      "title": "Farmstead Cheesemakers English: Milk Quality, Aging Rooms and Protected Name Claims",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/editorial-illustrators-english-briefs-roughs-licensing-conversations/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "wedding-photographers-english-timelines-family-groups-album-delivery",
-      "title": "English for Wedding Photographers: Timelines, Family Groups and Album Delivery",
+      "slug": "patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs",
+      "title": "Patisserie Chefs English: Sugar Stages, Laminated Dough and Celebration Cake Briefs",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/wedding-photographers-english-timelines-family-groups-album-delivery/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "studio-potters-english-glaze-choices-kiln-schedules-commissions",
-      "title": "English for Studio Potters: Glaze Choices, Kiln Schedules and Commission Briefs",
+      "slug": "banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service",
+      "title": "Banquet Servers English: Event Timelines, Dietary Flags and Coordinated Table Service",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/studio-potters-english-glaze-choices-kiln-schedules-commissions/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "luthiers-english-violin-setup-sound-adjustment-repair-estimates",
-      "title": "English for Luthiers: Violin Setup, Sound Adjustment and Repair Estimates",
+      "slug": "restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings",
+      "title": "Restaurant Health Inspectors English: Evidence Wording, Corrective Deadlines and Fair Hearings",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/luthiers-english-violin-setup-sound-adjustment-repair-estimates/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +404,40 @@
       "erros": []
     },
     {
-      "slug": "axion-insulator-response-in-manganese-bismuth-telluride-septuple-layer-stacks",
-      "title": "Axion insulator response in manganese bismuth telluride septuple layer stacks",
+      "slug": "craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice",
+      "title": "Craft Butchers English: Cut Selection, Traceability Questions and Safe Storage Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reported-speech-backshift-in-courtroom-summaries-read-to-jurors",
+      "title": "Reported speech backshift in courtroom summaries read to jurors",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/reported-speech-backshift-in-courtroom-summaries-read-to-jurors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces",
+      "title": "Nodal line semimetal drumhead states in zirconium silicon sulphide surfaces",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/axion-insulator-response-in-manganese-bismuth-telluride-septuple-layer-stacks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "art-conservators-english-condition-reports-treatment-proposals-consent",
-      "title": "English for Art Conservators: Condition Reports, Treatment Proposals and Client Consent",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/art-conservators-english-condition-reports-treatment-proposals-consent/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:59:23 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:04:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22635
+- catalogo_total: 22669
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:59:23 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19053
+- restantes: 19079
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19053
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19079
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:59:23 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS fitting-a-child-seat-and-checking-harness-strap-tension
-- titulo: installing a child seat and checking harness strap tension
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-a-child-seat-and-checking-harness-strap-tension/
-- erro: nenhum
-
-### PASS theatre-set-designers-english-models-budgets-technical-rehearsals
-- titulo: English for Theatre Set Designers: Models, Budgets and Technical Rehearsals
+### PASS master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions
+- titulo: Master Brewers English: Fermentation Control, Sensory Panels and Batch Release Decisions
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/theatre-set-designers-english-models-budgets-technical-rehearsals/
+- url: https://andradepsa.github.io/dragonfly-english/articles/master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions/
 - erro: nenhum
 
-### PASS editorial-illustrators-english-briefs-roughs-licensing-conversations
-- titulo: English for Editorial Illustrators: Briefs, Roughs and Licensing Conversations
+### PASS farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims
+- titulo: Farmstead Cheesemakers English: Milk Quality, Aging Rooms and Protected Name Claims
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/editorial-illustrators-english-briefs-roughs-licensing-conversations/
+- url: https://andradepsa.github.io/dragonfly-english/articles/farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims/
 - erro: nenhum
 
-### PASS wedding-photographers-english-timelines-family-groups-album-delivery
-- titulo: English for Wedding Photographers: Timelines, Family Groups and Album Delivery
+### PASS patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs
+- titulo: Patisserie Chefs English: Sugar Stages, Laminated Dough and Celebration Cake Briefs
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/wedding-photographers-english-timelines-family-groups-album-delivery/
+- url: https://andradepsa.github.io/dragonfly-english/articles/patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs/
 - erro: nenhum
 
-### PASS studio-potters-english-glaze-choices-kiln-schedules-commissions
-- titulo: English for Studio Potters: Glaze Choices, Kiln Schedules and Commission Briefs
+### PASS banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service
+- titulo: Banquet Servers English: Event Timelines, Dietary Flags and Coordinated Table Service
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/studio-potters-english-glaze-choices-kiln-schedules-commissions/
+- url: https://andradepsa.github.io/dragonfly-english/articles/banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service/
 - erro: nenhum
 
-### PASS luthiers-english-violin-setup-sound-adjustment-repair-estimates
-- titulo: English for Luthiers: Violin Setup, Sound Adjustment and Repair Estimates
+### PASS restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings
+- titulo: Restaurant Health Inspectors English: Evidence Wording, Corrective Deadlines and Fair Hearings
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/luthiers-english-violin-setup-sound-adjustment-repair-estimates/
+- url: https://andradepsa.github.io/dragonfly-english/articles/restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings/
 - erro: nenhum
 
-### PASS axion-insulator-response-in-manganese-bismuth-telluride-septuple-layer-stacks
-- titulo: Axion insulator response in manganese bismuth telluride septuple layer stacks
+### PASS craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice
+- titulo: Craft Butchers English: Cut Selection, Traceability Questions and Safe Storage Advice
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice/
+- erro: nenhum
+
+### PASS reported-speech-backshift-in-courtroom-summaries-read-to-jurors
+- titulo: Reported speech backshift in courtroom summaries read to jurors
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/reported-speech-backshift-in-courtroom-summaries-read-to-jurors/
+- erro: nenhum
+
+### PASS nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces
+- titulo: Nodal line semimetal drumhead states in zirconium silicon sulphide surfaces
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/axion-insulator-response-in-manganese-bismuth-telluride-septuple-layer-stacks/
-- erro: nenhum
-
-### PASS art-conservators-english-condition-reports-treatment-proposals-consent
-- titulo: English for Art Conservators: Condition Reports, Treatment Proposals and Client Consent
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/art-conservators-english-condition-reports-treatment-proposals-consent/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces/
 - erro: nenhum
