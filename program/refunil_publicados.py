@@ -118,6 +118,13 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
         h["estado"] = "novo_fora_refunil"
         h["motivos"].append({"quando": agora, "veredito": "novo",
                               "motivo": "publicado apos correcao, fora do refunil"})
+    # Historico tambem no proprio paper (pasta do artigo).
+    for slug, h in hist.items():
+        d = root / "articles" / slug
+        if d.exists():
+            (d / "refunil-historico.json").write_text(
+                json.dumps({"slug": slug, **h}, ensure_ascii=False, indent=1),
+                encoding="utf-8")
     estado.setdefault("removidos", [])
     for s in removidos:
         if s not in estado["removidos"]:
