@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:50:10 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:59:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21967
+- catalogo_total: 21988
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:50:10 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18785
+- restantes: 18798
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18785
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18798
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:50:10 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene
-- titulo: Acid catalysed ester synthesis from benzoic acid and methanol in heated toluene
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene/
-- erro: nenhum
-
-### PASS feeding-a-neighbour-cat-while-owners-travel-abroad
-- titulo: Feeding a neighbour cat while owners travel abroad
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/feeding-a-neighbour-cat-while-owners-travel-abroad/
-- erro: nenhum
-
-### PASS suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings
-- titulo: ending array construction for chant melody corpora encoded as interval strings
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings/
-- erro: nenhum
-
-### PASS recife-port-modernisation-reef-dredging-1909-1926
-- titulo: Cutting through the Reef: Port Modernisation, Dredging and Sugar Logistics at Recife, 1909-1926
+### PASS uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879
+- titulo: Macadam, Tolls and Stagecoaches: The Uniao e Industria Road between Petropolis and Juiz de Fora, 1856-1879
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/recife-port-modernisation-reef-dredging-1909-1926/
+- url: https://andradepsa.github.io/dragonfly-history/articles/uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879/
 - erro: nenhum
 
-### PASS paranagua-curitiba-railway-serra-do-mar-1880-1900
-- titulo: Iron across the Escarpment: Building the Paranagua-Curitiba Railway through the Serra do Mar, 1880-1900
+### PASS wunderlich-clinical-thermometry-fever-charts-1868
+- titulo: Wunderlich, Clinical Thermometry and Fever Charts, 1868
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/paranagua-curitiba-railway-serra-do-mar-1880-1900/
+- url: https://andradepsa.github.io/dragonfly-history/articles/wunderlich-clinical-thermometry-fever-charts-1868/
 - erro: nenhum
 
-### PASS amazon-steam-navigation-concession-belem-manaus-1852-1872
-- titulo: Steam on the Main Stem: The Amazon Navigation Concession between Belem and Manaus, 1852-1872
+### PASS einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924
+- titulo: Einthoven and the Electrocardiograph in Leiden, 1903-1924
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/amazon-steam-navigation-concession-belem-manaus-1852-1872/
+- url: https://andradepsa.github.io/dragonfly-history/articles/einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924/
 - erro: nenhum
 
-### PASS chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation
-- titulo: Chebyshev node clustering and Runge phenomenon in polynomial interpolation
+### PASS laennec-stethoscope-auscultation-paris-1816-1819
+- titulo: Laennec, the Stethoscope and Auscultation in Paris, 1816-1819
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/laennec-stethoscope-auscultation-paris-1816-1819/
+- erro: nenhum
+
+### PASS snow-cover-insulation-subnivean-ecology-winter
+- titulo: Snowpack Insulates Subnivean Spaces Sheltering Small Mammals Through Winter
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/snow-cover-insulation-subnivean-ecology-winter/
+- erro: nenhum
+
+### PASS lister-antiseptic-surgery-carbolic-glasgow-1867
+- titulo: Lister and Antiseptic Surgery with Carbolic Acid, Glasgow 1867
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lister-antiseptic-surgery-carbolic-glasgow-1867/
+- erro: nenhum
+
+### PASS fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals
+- titulo: Fourier series Gibbs overshoot near jump discontinuities on periodic intervals
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals/
 - erro: nenhum
 
-### PASS stacking-split-firewood-under-a-ventilated-rain-cover
-- titulo: Stacking split logs under a ventilated rain cover
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stacking-split-firewood-under-a-ventilated-rain-cover/
+### PASS weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise
+- titulo: Weak forms of auxiliaries in cockpit checklists read over engine noise
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise/
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 08:50:10 -03",
+  "gerado_em": "2026-12-26 08:59:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21967,
+    "catalogo_total": 21988,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18785
+    "restantes": 18798
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18785",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18798",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,55 +329,10 @@
       ]
     },
     {
-      "slug": "acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene",
-      "title": "Acid catalysed ester synthesis from benzoic acid and methanol in heated toluene",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "feeding-a-neighbour-cat-while-owners-travel-abroad",
-      "title": "Feeding a neighbour cat while owners travel abroad",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/feeding-a-neighbour-cat-while-owners-travel-abroad/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings",
-      "title": "ending array construction for chant melody corpora encoded as interval strings",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "recife-port-modernisation-reef-dredging-1909-1926",
-      "title": "Cutting through the Reef: Port Modernisation, Dredging and Sugar Logistics at Recife, 1909-1926",
+      "slug": "uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879",
+      "title": "Macadam, Tolls and Stagecoaches: The Uniao e Industria Road between Petropolis and Juiz de Fora, 1856-1879",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/recife-port-modernisation-reef-dredging-1909-1926/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "paranagua-curitiba-railway-serra-do-mar-1880-1900",
-      "title": "Iron across the Escarpment: Building the Paranagua-Curitiba Railway through the Serra do Mar, 1880-1900",
+      "slug": "wunderlich-clinical-thermometry-fever-charts-1868",
+      "title": "Wunderlich, Clinical Thermometry and Fever Charts, 1868",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/paranagua-curitiba-railway-serra-do-mar-1880-1900/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/wunderlich-clinical-thermometry-fever-charts-1868/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "amazon-steam-navigation-concession-belem-manaus-1852-1872",
-      "title": "Steam on the Main Stem: The Amazon Navigation Concession between Belem and Manaus, 1852-1872",
+      "slug": "einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924",
+      "title": "Einthoven and the Electrocardiograph in Leiden, 1903-1924",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/amazon-steam-navigation-concession-belem-manaus-1852-1872/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/einthoven-electrocardiograph-string-galvanometer-leiden-1903-1924/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +374,55 @@
       "erros": []
     },
     {
-      "slug": "chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation",
-      "title": "Chebyshev node clustering and Runge phenomenon in polynomial interpolation",
+      "slug": "laennec-stethoscope-auscultation-paris-1816-1819",
+      "title": "Laennec, the Stethoscope and Auscultation in Paris, 1816-1819",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/laennec-stethoscope-auscultation-paris-1816-1819/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "snow-cover-insulation-subnivean-ecology-winter",
+      "title": "Snowpack Insulates Subnivean Spaces Sheltering Small Mammals Through Winter",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snow-cover-insulation-subnivean-ecology-winter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lister-antiseptic-surgery-carbolic-glasgow-1867",
+      "title": "Lister and Antiseptic Surgery with Carbolic Acid, Glasgow 1867",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lister-antiseptic-surgery-carbolic-glasgow-1867/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals",
+      "title": "Fourier series Gibbs overshoot near jump discontinuities on periodic intervals",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-overshoot-near-jump-discontinuities-on-periodic-intervals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "stacking-split-firewood-under-a-ventilated-rain-cover",
-      "title": "Stacking split logs under a ventilated rain cover",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stacking-split-firewood-under-a-ventilated-rain-cover/",
+      "slug": "weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise",
+      "title": "Weak forms of auxiliaries in cockpit checklists read over engine noise",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/weak-forms-of-auxiliaries-in-cockpit-checklists-read-over-engine-noise/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
