@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 02:11:18 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 02:18:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 02:11:18 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 11
 - falharam: 14
-- restantes: 18471
+- restantes: 18460
 
 ## Prova
-- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18471
+- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18460
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -120,68 +120,68 @@ Data/hora: 2026-12-26 02:11:18 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
 
-### PASS stochastic-localization-and-kls-bounds-for-log-concave-measures
-- titulo: Stochastic localization and KLS bounds for log concave measures
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-localization-and-kls-bounds-for-log-concave-measures/
+### PASS superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils
+- titulo: Superconducting magnet quench propagation velocity in niobium titanium coils
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/
 - erro: nenhum
 
-### PASS anchor-handling-english-offshore-vessels-wire-tension-clearance
-- titulo: Anchor Handling English on Offshore Vessels: Stern Roller Work, Wire Tension and Deck Clearance
+### PASS hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube
+- titulo: Hypercontractivity and Bonami Beckner bounds on the Boolean cube
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/
+- erro: nenhum
+
+### PASS day-centre-english-older-adults-activities-transport-lunch
+- titulo: Day Centre English for Older Adults: Activities, Transport and Lunch Choices
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/anchor-handling-english-offshore-vessels-wire-tension-clearance/
+- url: https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/
 - erro: nenhum
 
-### PASS operating-system-page-colouring-for-shared-lab-machines-running-student-containers
-- titulo: Operating system page colouring for shared lab machines running student containers
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/operating-system-page-colouring-for-shared-lab-machines-running-student-containers/
-- erro: nenhum
-
-### PASS think-aloud-modelling-english-inference-primary-reading
-- titulo: Think-Aloud Modelling in English: Teaching Inference in Primary Reading
+### PASS detached-youth-work-english-street-outreach-trust-safeguarding
+- titulo: Detached Youth Work in English: Street Outreach, Trust and Safeguarding Conversations
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/think-aloud-modelling-english-inference-primary-reading/
+- url: https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/
 - erro: nenhum
 
-### PASS santalo-inequality-and-mahler-volume-conjecture-for-polar-bodies
-- titulo: Santalo inequality and Mahler volume conjecture for polar bodies
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/santalo-inequality-and-mahler-volume-conjecture-for-polar-bodies/
+### PASS harm-reduction-outreach-english-needle-exchange-referrals
+- titulo: Harm Reduction Outreach in English: Needle Exchange, Safer Use and Referral Offers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/
 - erro: nenhum
 
-### PASS lithium-ion-battery-anode-swelling-stress-measured-by-substrate-curvature
-- titulo: Lithium ion battery anode swelling stress measured by substrate curvature
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/lithium-ion-battery-anode-swelling-stress-measured-by-substrate-curvature/
+### PASS home-care-workers-english-personal-care-meals-visit-notes
+- titulo: English for Home Care Workers: Personal Care, Meal Support and Visit Notes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/
 - erro: nenhum
 
-### PASS copied-covariates-and-controlled-variable-selection-under-error-rates
-- titulo: Copied covariates and controlled variable selection under error rates
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/copied-covariates-and-controlled-variable-selection-under-error-rates/
+### PASS legal-aid-intake-interviews-english-eligibility-urgency-confidentiality
+- titulo: Legal Aid Intake Interviews in English: Eligibility, Urgency and Confidential Advice
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/
 - erro: nenhum
 
-### PASS organic-photovoltaic-charge-extraction-delay-under-pulsed-illumination
-- titulo: Organic photovoltaic charge extraction delay under pulsed illumination
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/organic-photovoltaic-charge-extraction-delay-under-pulsed-illumination/
+### PASS sexual-health-clinic-reception-english-confidential-testing-results
+- titulo: Sexual Health Clinic Reception in English: Confidential Check-In, Testing and Results
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/
 - erro: nenhum
 
-### PASS dvoretzky-theorem-and-spherical-sections-of-convex-bodies
-- titulo: Dvoretzky theorem and spherical sections of convex bodies
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dvoretzky-theorem-and-spherical-sections-of-convex-bodies/
+### PASS telephone-interpreting-community-clinics-english-turns-privacy
+- titulo: Telephone Interpreting in Community Clinics: English Turn Management, Privacy and Accuracy
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/
 - erro: nenhum
 
-### PASS cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels
-- titulo: Cryogenic heat load from multilayer insulation blanket seams in vacuum vessels
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels/
+### PASS voter-registration-help-desks-libraries-english-forms-deadlines
+- titulo: Voter Registration Help Desks in Libraries: English Forms, Deadlines and Proof of Address
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/
 - erro: nenhum
 
-### PASS gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities
-- titulo: Gaussian isoperimetry and Borell Sudakov Tsirelson inequalities
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities/
+### PASS writing-to-the-ombudsman-english-timelines-evidence-remedies
+- titulo: Writing to the Ombudsman in English: Timelines, Evidence Bundles and Remedy Requests
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/
 - erro: nenhum

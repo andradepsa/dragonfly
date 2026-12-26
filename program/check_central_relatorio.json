@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 02:11:18 -03",
+  "gerado_em": "2026-12-26 02:18:57 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 11,
     "falharam": 14,
-    "restantes": 18471
+    "restantes": 18460
   },
   "prova": {
-    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18471",
+    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18460",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -275,10 +275,10 @@
       ]
     },
     {
-      "slug": "stochastic-localization-and-kls-bounds-for-log-concave-measures",
-      "title": "Stochastic localization and KLS bounds for log concave measures",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-localization-and-kls-bounds-for-log-concave-measures/",
+      "slug": "superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils",
+      "title": "Superconducting magnet quench propagation velocity in niobium titanium coils",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -290,10 +290,25 @@
       "erros": []
     },
     {
-      "slug": "anchor-handling-english-offshore-vessels-wire-tension-clearance",
-      "title": "Anchor Handling English on Offshore Vessels: Stern Roller Work, Wire Tension and Deck Clearance",
+      "slug": "hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube",
+      "title": "Hypercontractivity and Bonami Beckner bounds on the Boolean cube",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "day-centre-english-older-adults-activities-transport-lunch",
+      "title": "Day Centre English for Older Adults: Activities, Transport and Lunch Choices",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/anchor-handling-english-offshore-vessels-wire-tension-clearance/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -305,25 +320,10 @@
       "erros": []
     },
     {
-      "slug": "operating-system-page-colouring-for-shared-lab-machines-running-student-containers",
-      "title": "Operating system page colouring for shared lab machines running student containers",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/operating-system-page-colouring-for-shared-lab-machines-running-student-containers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "think-aloud-modelling-english-inference-primary-reading",
-      "title": "Think-Aloud Modelling in English: Teaching Inference in Primary Reading",
+      "slug": "detached-youth-work-english-street-outreach-trust-safeguarding",
+      "title": "Detached Youth Work in English: Street Outreach, Trust and Safeguarding Conversations",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/think-aloud-modelling-english-inference-primary-reading/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -335,10 +335,10 @@
       "erros": []
     },
     {
-      "slug": "santalo-inequality-and-mahler-volume-conjecture-for-polar-bodies",
-      "title": "Santalo inequality and Mahler volume conjecture for polar bodies",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/santalo-inequality-and-mahler-volume-conjecture-for-polar-bodies/",
+      "slug": "harm-reduction-outreach-english-needle-exchange-referrals",
+      "title": "Harm Reduction Outreach in English: Needle Exchange, Safer Use and Referral Offers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -350,10 +350,10 @@
       "erros": []
     },
     {
-      "slug": "lithium-ion-battery-anode-swelling-stress-measured-by-substrate-curvature",
-      "title": "Lithium ion battery anode swelling stress measured by substrate curvature",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lithium-ion-battery-anode-swelling-stress-measured-by-substrate-curvature/",
+      "slug": "home-care-workers-english-personal-care-meals-visit-notes",
+      "title": "English for Home Care Workers: Personal Care, Meal Support and Visit Notes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -365,10 +365,10 @@
       "erros": []
     },
     {
-      "slug": "copied-covariates-and-controlled-variable-selection-under-error-rates",
-      "title": "Copied covariates and controlled variable selection under error rates",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/copied-covariates-and-controlled-variable-selection-under-error-rates/",
+      "slug": "legal-aid-intake-interviews-english-eligibility-urgency-confidentiality",
+      "title": "Legal Aid Intake Interviews in English: Eligibility, Urgency and Confidential Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,10 @@
       "erros": []
     },
     {
-      "slug": "organic-photovoltaic-charge-extraction-delay-under-pulsed-illumination",
-      "title": "Organic photovoltaic charge extraction delay under pulsed illumination",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/organic-photovoltaic-charge-extraction-delay-under-pulsed-illumination/",
+      "slug": "sexual-health-clinic-reception-english-confidential-testing-results",
+      "title": "Sexual Health Clinic Reception in English: Confidential Check-In, Testing and Results",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "dvoretzky-theorem-and-spherical-sections-of-convex-bodies",
-      "title": "Dvoretzky theorem and spherical sections of convex bodies",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dvoretzky-theorem-and-spherical-sections-of-convex-bodies/",
+      "slug": "telephone-interpreting-community-clinics-english-turns-privacy",
+      "title": "Telephone Interpreting in Community Clinics: English Turn Management, Privacy and Accuracy",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels",
-      "title": "Cryogenic heat load from multilayer insulation blanket seams in vacuum vessels",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels/",
+      "slug": "voter-registration-help-desks-libraries-english-forms-deadlines",
+      "title": "Voter Registration Help Desks in Libraries: English Forms, Deadlines and Proof of Address",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities",
-      "title": "Gaussian isoperimetry and Borell Sudakov Tsirelson inequalities",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities/",
+      "slug": "writing-to-the-ombudsman-english-timelines-evidence-remedies",
+      "title": "Writing to the Ombudsman in English: Timelines, Evidence Bundles and Remedy Requests",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
