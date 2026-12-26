@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:58:57 -03",
+  "gerado_em": "2026-12-26 10:07:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22144,
+    "catalogo_total": 22175,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18874
+    "restantes": 18897
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18874",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18897",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,100 +329,10 @@
       ]
     },
     {
-      "slug": "property-based-testing-for-payment-rounding-in-a-billing-engine",
-      "title": "Property based testing for payment rounding in a billing engine",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-for-payment-rounding-in-a-billing-engine/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "retransmission-timers-for-lorry-telematics-crossing-rural-not-spots-on-delivery-rounds",
-      "title": "Retransmission timers for lorry telematics crossing rural not spots on delivery rounds",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/retransmission-timers-for-lorry-telematics-crossing-rural-not-spots-on-delivery-rounds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lifeguards-scanning-lanes-at-a-crowded-municipal-pool",
-      "title": "Lifeguards scanning lanes at a crowded municipal pool",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lifeguards-scanning-lanes-at-a-crowded-municipal-pool/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "incremental-compilation-caching-for-a-monorepo-of-teaching-tools",
-      "title": "Incremental compilation caching for a monorepo of teaching tools",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-compilation-caching-for-a-monorepo-of-teaching-tools/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "de-proposito-and-the-foul-that-everyone-saw-was-intended",
-      "title": "De proposito and the foul that everyone saw was intended",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-proposito-and-the-foul-that-everyone-saw-was-intended/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "don-quixote-and-inn-yards-mistaken-for-castles-in-cervantes",
-      "title": "Don Quixote and inn yards mistaken for castles in Cervantes",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/don-quixote-and-inn-yards-mistaken-for-castles-in-cervantes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "theatre-audio-description-english-blind-audiences-live-performance",
-      "title": "Theatre Audio Description in English: Blind Audiences, Live Timing and Verbal Scenography",
+      "slug": "art-criticism-english-exhibition-reviews-evidence-comparison-verdict",
+      "title": "Art Criticism in English: Exhibition Reviews, Evidence, Comparison and the Earned Verdict",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/theatre-audio-description-english-blind-audiences-live-performance/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/art-criticism-english-exhibition-reviews-evidence-comparison-verdict/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +344,100 @@
       "erros": []
     },
     {
-      "slug": "film-colour-grading-notes-english-directors-cinematographers-dailies",
-      "title": "Film Colour Grading Notes in English: Directors, Cinematographers and the Evidence of Dailies",
+      "slug": "stringing-a-recurve-bow-and-setting-brace-height",
+      "title": "Stringing a recurve bow and setting brace height",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stringing-a-recurve-bow-and-setting-brace-height/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "drift-detection-for-payment-fraud-models-under-seasonal-change",
+      "title": "Drift detection for payment fraud models under seasonal change",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/drift-detection-for-payment-fraud-models-under-seasonal-change/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photojournalism-caption-verification-english-wire-desks-date-place",
+      "title": "Photojournalism Caption Verification in English: Wire Desks, Date, Place and Context",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/film-colour-grading-notes-english-directors-cinematographers-dailies/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/photojournalism-caption-verification-english-wire-desks-date-place/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stage-managers-prompt-book-english-cue-calling-theatre-backstage",
+      "title": "Stage Managers and the Prompt Book in English: Cue Calling, Safety and Backstage Trust",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/stage-managers-prompt-book-english-cue-calling-theatre-backstage/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "contextual-bandits-for-hint-selection-in-algebra-tutoring-software",
+      "title": "Contextual bandits for hint selection in algebra tutoring software",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/contextual-bandits-for-hint-selection-in-algebra-tutoring-software/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cheesemongers-english-ripening-rind-care-guided-tasting-retail",
+      "title": "Cheesemongers English: Ripening, Rind Care and Guided Tasting for Retail Customers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cheesemongers-english-ripening-rind-care-guided-tasting-retail/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "orienteering-map-briefings-english-forest-navigation-events",
+      "title": "Orienteering Map Briefings in English for Forest Events: Contours, Control Descriptions and Route Choice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/orienteering-map-briefings-english-forest-navigation-events/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

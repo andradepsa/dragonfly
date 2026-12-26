@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:58:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 10:07:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22144
+- catalogo_total: 22175
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:58:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18874
+- restantes: 18897
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18874
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18897
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:58:57 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS property-based-testing-for-payment-rounding-in-a-billing-engine
-- titulo: Property based testing for payment rounding in a billing engine
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-for-payment-rounding-in-a-billing-engine/
-- erro: nenhum
-
-### PASS retransmission-timers-for-lorry-telematics-crossing-rural-not-spots-on-delivery-rounds
-- titulo: Retransmission timers for lorry telematics crossing rural not spots on delivery rounds
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/retransmission-timers-for-lorry-telematics-crossing-rural-not-spots-on-delivery-rounds/
-- erro: nenhum
-
-### PASS lifeguards-scanning-lanes-at-a-crowded-municipal-pool
-- titulo: Lifeguards scanning lanes at a crowded municipal pool
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lifeguards-scanning-lanes-at-a-crowded-municipal-pool/
-- erro: nenhum
-
-### PASS incremental-compilation-caching-for-a-monorepo-of-teaching-tools
-- titulo: Incremental compilation caching for a monorepo of teaching tools
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-compilation-caching-for-a-monorepo-of-teaching-tools/
-- erro: nenhum
-
-### PASS de-proposito-and-the-foul-that-everyone-saw-was-intended
-- titulo: De proposito and the foul that everyone saw was intended
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-proposito-and-the-foul-that-everyone-saw-was-intended/
-- erro: nenhum
-
-### PASS don-quixote-and-inn-yards-mistaken-for-castles-in-cervantes
-- titulo: Don Quixote and inn yards mistaken for castles in Cervantes
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/don-quixote-and-inn-yards-mistaken-for-castles-in-cervantes/
-- erro: nenhum
-
-### PASS theatre-audio-description-english-blind-audiences-live-performance
-- titulo: Theatre Audio Description in English: Blind Audiences, Live Timing and Verbal Scenography
+### PASS art-criticism-english-exhibition-reviews-evidence-comparison-verdict
+- titulo: Art Criticism in English: Exhibition Reviews, Evidence, Comparison and the Earned Verdict
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/theatre-audio-description-english-blind-audiences-live-performance/
+- url: https://andradepsa.github.io/dragonfly-english/articles/art-criticism-english-exhibition-reviews-evidence-comparison-verdict/
 - erro: nenhum
 
-### PASS film-colour-grading-notes-english-directors-cinematographers-dailies
-- titulo: Film Colour Grading Notes in English: Directors, Cinematographers and the Evidence of Dailies
+### PASS stringing-a-recurve-bow-and-setting-brace-height
+- titulo: Stringing a recurve bow and setting brace height
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stringing-a-recurve-bow-and-setting-brace-height/
+- erro: nenhum
+
+### PASS drift-detection-for-payment-fraud-models-under-seasonal-change
+- titulo: Drift detection for payment fraud models under seasonal change
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/drift-detection-for-payment-fraud-models-under-seasonal-change/
+- erro: nenhum
+
+### PASS photojournalism-caption-verification-english-wire-desks-date-place
+- titulo: Photojournalism Caption Verification in English: Wire Desks, Date, Place and Context
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/film-colour-grading-notes-english-directors-cinematographers-dailies/
+- url: https://andradepsa.github.io/dragonfly-english/articles/photojournalism-caption-verification-english-wire-desks-date-place/
+- erro: nenhum
+
+### PASS stage-managers-prompt-book-english-cue-calling-theatre-backstage
+- titulo: Stage Managers and the Prompt Book in English: Cue Calling, Safety and Backstage Trust
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/stage-managers-prompt-book-english-cue-calling-theatre-backstage/
+- erro: nenhum
+
+### PASS contextual-bandits-for-hint-selection-in-algebra-tutoring-software
+- titulo: Contextual bandits for hint selection in algebra tutoring software
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/contextual-bandits-for-hint-selection-in-algebra-tutoring-software/
+- erro: nenhum
+
+### PASS cheesemongers-english-ripening-rind-care-guided-tasting-retail
+- titulo: Cheesemongers English: Ripening, Rind Care and Guided Tasting for Retail Customers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cheesemongers-english-ripening-rind-care-guided-tasting-retail/
+- erro: nenhum
+
+### PASS orienteering-map-briefings-english-forest-navigation-events
+- titulo: Orienteering Map Briefings in English for Forest Events: Contours, Control Descriptions and Route Choice
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/orienteering-map-briefings-english-forest-navigation-events/
 - erro: nenhum
