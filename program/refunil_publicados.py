@@ -103,6 +103,21 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
     for s in novos:
         if s not in estado[repo]:
             estado[repo].append(s)
+    # Historico completo por paper: tentativas, motivo e estado.
+    import datetime
+    hist = estado.setdefault("historico", {})
+    agora = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    for r in resultado:
+        h = hist.setdefault(r["slug"], {"tentativas": 0, "motivos": [], "estado": ""})
+        h["tentativas"] += 1
+        h["motivos"].append({"quando": agora, "veredito": r["veredito"],
+                              "motivo": "; ".join(r.get("erros", [])) or r.get("motivo","")})
+        h["estado"] = "removido" if r["slug"] in removidos else r["veredito"]
+    for s in novos:
+        h = hist.setdefault(s, {"tentativas": 0, "motivos": [], "estado": ""})
+        h["estado"] = "novo_fora_refunil"
+        h["motivos"].append({"quando": agora, "veredito": "novo",
+                              "motivo": "publicado apos correcao, fora do refunil"})
     estado.setdefault("removidos", [])
     for s in removidos:
         if s not in estado["removidos"]:
