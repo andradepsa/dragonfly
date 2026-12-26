@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:04:15 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:14:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22669
+- catalogo_total: 22685
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:04:15 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19079
+- restantes: 19087
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19079
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19087
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:04:15 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions
-- titulo: Master Brewers English: Fermentation Control, Sensory Panels and Batch Release Decisions
+### PASS artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders
+- titulo: Artisan Bakers English: Fermentation Timing, Flour Variability and Wholesale Orders
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions/
+- url: https://andradepsa.github.io/dragonfly-english/articles/artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders/
 - erro: nenhum
 
-### PASS farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims
-- titulo: Farmstead Cheesemakers English: Milk Quality, Aging Rooms and Protected Name Claims
+### PASS specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication
+- titulo: Specialty Baristas English: Extraction Diagnosis, Milk Texture and Queue Communication
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims/
+- url: https://andradepsa.github.io/dragonfly-english/articles/specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication/
 - erro: nenhum
 
-### PASS patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs
-- titulo: Patisserie Chefs English: Sugar Stages, Laminated Dough and Celebration Cake Briefs
+### PASS cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice
+- titulo: Cellar Sommeliers English: Fault Detection, Decanting Choices and Honest Bottle Advice
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs/
+- url: https://andradepsa.github.io/dragonfly-english/articles/cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice/
 - erro: nenhum
 
-### PASS banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service
-- titulo: Banquet Servers English: Event Timelines, Dietary Flags and Coordinated Table Service
+### PASS industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers
+- titulo: Industrial Kitchen Chefs English: Brigade Orders, Allergen Escalation and Shift Handovers
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service/
+- url: https://andradepsa.github.io/dragonfly-english/articles/industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers/
 - erro: nenhum
 
-### PASS restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings
-- titulo: Restaurant Health Inspectors English: Evidence Wording, Corrective Deadlines and Fair Hearings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings/
-- erro: nenhum
-
-### PASS craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice
-- titulo: Craft Butchers English: Cut Selection, Traceability Questions and Safe Storage Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice/
-- erro: nenhum
-
-### PASS reported-speech-backshift-in-courtroom-summaries-read-to-jurors
-- titulo: Reported speech backshift in courtroom summaries read to jurors
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/reported-speech-backshift-in-courtroom-summaries-read-to-jurors/
-- erro: nenhum
-
-### PASS nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces
-- titulo: Nodal line semimetal drumhead states in zirconium silicon sulphide surfaces
+### PASS weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases
+- titulo: Weyl node separation in tantalum arsenide crystals from quantum oscillation phases
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases/
+- erro: nenhum
+
+### PASS dividing-overgrown-hostas-in-shaded-beds-during-early-spring
+- titulo: Dividing overgrown hostas in shaded beds during early spring
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-overgrown-hostas-in-shaded-beds-during-early-spring/
+- erro: nenhum
+
+### PASS no-entanto-and-the-turn-that-resists-an-easy-conclusion
+- titulo: No entanto and the turn that resists an easy conclusion
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/no-entanto-and-the-turn-that-resists-an-easy-conclusion/
+- erro: nenhum
+
+### PASS present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls
+- titulo: Present perfect continuous complaints in tenant letters about damp walls
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls/
 - erro: nenhum

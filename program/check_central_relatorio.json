@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 14:04:15 -03",
+  "gerado_em": "2026-12-26 14:14:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22669,
+    "catalogo_total": 22685,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19079
+    "restantes": 19087
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19079",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19087",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions",
-      "title": "Master Brewers English: Fermentation Control, Sensory Panels and Batch Release Decisions",
+      "slug": "artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders",
+      "title": "Artisan Bakers English: Fermentation Timing, Flour Variability and Wholesale Orders",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/master-brewers-english-fermentation-control-sensory-panels-batch-release-decisions/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims",
-      "title": "Farmstead Cheesemakers English: Milk Quality, Aging Rooms and Protected Name Claims",
+      "slug": "specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication",
+      "title": "Specialty Baristas English: Extraction Diagnosis, Milk Texture and Queue Communication",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/farmstead-cheesemakers-english-milk-quality-aging-rooms-protected-name-claims/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/specialty-baristas-english-extraction-diagnosis-milk-texture-queue-communication/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs",
-      "title": "Patisserie Chefs English: Sugar Stages, Laminated Dough and Celebration Cake Briefs",
+      "slug": "cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice",
+      "title": "Cellar Sommeliers English: Fault Detection, Decanting Choices and Honest Bottle Advice",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/patisserie-chefs-english-sugar-stages-laminated-dough-celebration-cake-briefs/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cellar-sommeliers-english-fault-detection-decanting-choices-honest-bottle-advice/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service",
-      "title": "Banquet Servers English: Event Timelines, Dietary Flags and Coordinated Table Service",
+      "slug": "industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers",
+      "title": "Industrial Kitchen Chefs English: Brigade Orders, Allergen Escalation and Shift Handovers",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/banquet-servers-english-event-timelines-dietary-flags-coordinated-table-service/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/industrial-kitchen-chefs-english-brigade-orders-allergen-escalation-shift-handovers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,55 +389,55 @@
       "erros": []
     },
     {
-      "slug": "restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings",
-      "title": "Restaurant Health Inspectors English: Evidence Wording, Corrective Deadlines and Fair Hearings",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice",
-      "title": "Craft Butchers English: Cut Selection, Traceability Questions and Safe Storage Advice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/craft-butchers-english-cut-selection-traceability-questions-safe-storage-advice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reported-speech-backshift-in-courtroom-summaries-read-to-jurors",
-      "title": "Reported speech backshift in courtroom summaries read to jurors",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/reported-speech-backshift-in-courtroom-summaries-read-to-jurors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces",
-      "title": "Nodal line semimetal drumhead states in zirconium silicon sulphide surfaces",
+      "slug": "weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases",
+      "title": "Weyl node separation in tantalum arsenide crystals from quantum oscillation phases",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nodal-line-semimetal-drumhead-states-in-zirconium-silicon-sulphide-surfaces/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/weyl-node-separation-in-tantalum-arsenide-crystals-from-quantum-oscillation-phases/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dividing-overgrown-hostas-in-shaded-beds-during-early-spring",
+      "title": "Dividing overgrown hostas in shaded beds during early spring",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-overgrown-hostas-in-shaded-beds-during-early-spring/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "no-entanto-and-the-turn-that-resists-an-easy-conclusion",
+      "title": "No entanto and the turn that resists an easy conclusion",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/no-entanto-and-the-turn-that-resists-an-easy-conclusion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls",
+      "title": "Present perfect continuous complaints in tenant letters about damp walls",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/present-perfect-continuous-complaints-in-tenant-letters-about-damp-walls/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
