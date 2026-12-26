@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 00:11:31 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 00:16:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21086
+- catalogo_total: 21098
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -113,74 +113,74 @@ Data/hora: 2026-12-26 00:11:31 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS contestado-war-brazil-railway-land-millenarian-1912-1916
-- titulo: The Contestado War in Brazil: Railways, Land and Millenarian Hope, 1912-1916
+### PASS congo-crisis-1960-1965-lumumba-katanga-un-intervention
+- titulo: The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/contestado-war-brazil-railway-land-millenarian-1912-1916/
+- url: https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/
 - erro: nenhum
 
-### PASS hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri
-- titulo: Hokkaido drift ice arrival and scallop grounds near Abashiri
+### PASS nato-founding-1949-washington-treaty-article-five-alliance
+- titulo: Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/
+- erro: nenhum
+
+### PASS united-nations-founding-1945-san-francisco-charter-veto
+- titulo: Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/
+- erro: nenhum
+
+### PASS tokyo-war-crimes-tribunal-1946-1948-justice-empire
+- titulo: The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/
+- erro: nenhum
+
+### PASS yalta-conference-1945-allied-diplomacy-poland-germany
+- titulo: The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/
+- erro: nenhum
+
+### PASS battle-of-the-somme-1916-attrition-artillery-infantry-memory
+- titulo: The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/
+- erro: nenhum
+
+### PASS lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree
+- titulo: Lake Eyre filling cycles and pelican breeding islands near Marree
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/
 - erro: nenhum
 
-### PASS world-wide-web-cern-1989-1993-hypertext-open-release
-- titulo: The World Wide Web at CERN, 1989-1993: Hypertext, Browsers and the Decision to Give It Away
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/world-wide-web-cern-1989-1993-hypertext-open-release/
-- erro: nenhum
-
-### PASS arpanet-1969-packet-switching-networks-internet-origins
-- titulo: ARPANET in 1969: Packet Switching, Interface Processors and the Origins of the Internet
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/arpanet-1969-packet-switching-networks-internet-origins/
-- erro: nenhum
-
-### PASS apollo-11-moon-landing-1969-guidance-computer-cold-war
-- titulo: Apollo 11 and the Moon Landing in 1969: Guidance Computers, Risk and Cold War Prestige
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/apollo-11-moon-landing-1969-guidance-computer-cold-war/
-- erro: nenhum
-
-### PASS dna-double-helix-1953-franklin-photo-51-credit
-- titulo: The DNA Double Helix in 1953: Photo 51, Model Building and the Politics of Credit
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dna-double-helix-1953-franklin-photo-51-credit/
-- erro: nenhum
-
-### PASS manhattan-project-los-alamos-atomic-bomb-science-state
-- titulo: The Manhattan Project and Los Alamos: Atomic Science, Secrecy and the Wartime State
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manhattan-project-los-alamos-atomic-bomb-science-state/
-- erro: nenhum
-
-### PASS chain-home-radar-britain-1935-1940-air-defence-system
-- titulo: Chain Home Radar in Britain, 1935-1940: Air Defence as a System of Sensors and Control
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chain-home-radar-britain-1935-1940-air-defence-system/
-- erro: nenhum
-
-### PASS bletchley-park-enigma-codebreaking-ultra-intelligence-war
-- titulo: Bletchley Park and Enigma: Codebreaking, Ultra Intelligence and Secrecy in the Second World War
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bletchley-park-enigma-codebreaking-ultra-intelligence-war/
-- erro: nenhum
-
-### PASS incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers
-- titulo: Incremental view maintenance for theatre box tower availability boards in foyers
+### PASS adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings
+- titulo: Adaptive sampling intervals for river level gauges during sudden surge warnings
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/
 - erro: nenhum
 
-### PASS lancaster-house-agreement-1979-rhodesia-zimbabwe-transition
-- titulo: The Lancaster House Agreement of 1979: Rhodesia, Zimbabwe and Negotiated Decolonisation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lancaster-house-agreement-1979-rhodesia-zimbabwe-transition/
+### PASS black-sea-anoxic-deep-water-and-mussel-beds-off-varna
+- titulo: Black Sea anoxic deep water and mussel beds off Varna
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/
 - erro: nenhum
 
-### PASS tet-offensive-1968-vietnam-war-television-credibility
-- titulo: The Tet Offensive of 1968: Urban Battle, Television and the Credibility Gap in Vietnam
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/
+### PASS fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres
+- titulo: insect haltere gyroscopic organs sensing body rotation during aerial manoeuvres
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres/
+- erro: nenhum
+
+### PASS kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter
+- titulo: Kiwi bill tip nostrils scenting earthworms beneath forest leaf litter
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter/
+- erro: nenhum
+
+### PASS beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding
+- titulo: Beetle elytra locking over folded hindwings before explosive departure unfolding
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding/
 - erro: nenhum

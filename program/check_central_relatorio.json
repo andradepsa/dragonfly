@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:11:31 -03",
+  "gerado_em": "2026-12-26 00:16:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21086,
+    "catalogo_total": 21098,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -257,10 +257,10 @@
       ]
     },
     {
-      "slug": "contestado-war-brazil-railway-land-millenarian-1912-1916",
-      "title": "The Contestado War in Brazil: Railways, Land and Millenarian Hope, 1912-1916",
+      "slug": "congo-crisis-1960-1965-lumumba-katanga-un-intervention",
+      "title": "The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/contestado-war-brazil-railway-land-millenarian-1912-1916/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +272,85 @@
       "erros": []
     },
     {
-      "slug": "hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri",
-      "title": "Hokkaido drift ice arrival and scallop grounds near Abashiri",
+      "slug": "nato-founding-1949-washington-treaty-article-five-alliance",
+      "title": "Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "united-nations-founding-1945-san-francisco-charter-veto",
+      "title": "Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tokyo-war-crimes-tribunal-1946-1948-justice-empire",
+      "title": "The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "yalta-conference-1945-allied-diplomacy-poland-germany",
+      "title": "The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "battle-of-the-somme-1916-attrition-artillery-infantry-memory",
+      "title": "The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree",
+      "title": "Lake Eyre filling cycles and pelican breeding islands near Marree",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,115 +362,10 @@
       "erros": []
     },
     {
-      "slug": "world-wide-web-cern-1989-1993-hypertext-open-release",
-      "title": "The World Wide Web at CERN, 1989-1993: Hypertext, Browsers and the Decision to Give It Away",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/world-wide-web-cern-1989-1993-hypertext-open-release/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arpanet-1969-packet-switching-networks-internet-origins",
-      "title": "ARPANET in 1969: Packet Switching, Interface Processors and the Origins of the Internet",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/arpanet-1969-packet-switching-networks-internet-origins/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "apollo-11-moon-landing-1969-guidance-computer-cold-war",
-      "title": "Apollo 11 and the Moon Landing in 1969: Guidance Computers, Risk and Cold War Prestige",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/apollo-11-moon-landing-1969-guidance-computer-cold-war/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dna-double-helix-1953-franklin-photo-51-credit",
-      "title": "The DNA Double Helix in 1953: Photo 51, Model Building and the Politics of Credit",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dna-double-helix-1953-franklin-photo-51-credit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manhattan-project-los-alamos-atomic-bomb-science-state",
-      "title": "The Manhattan Project and Los Alamos: Atomic Science, Secrecy and the Wartime State",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/manhattan-project-los-alamos-atomic-bomb-science-state/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chain-home-radar-britain-1935-1940-air-defence-system",
-      "title": "Chain Home Radar in Britain, 1935-1940: Air Defence as a System of Sensors and Control",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chain-home-radar-britain-1935-1940-air-defence-system/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bletchley-park-enigma-codebreaking-ultra-intelligence-war",
-      "title": "Bletchley Park and Enigma: Codebreaking, Ultra Intelligence and Secrecy in the Second World War",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bletchley-park-enigma-codebreaking-ultra-intelligence-war/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers",
-      "title": "Incremental view maintenance for theatre box tower availability boards in foyers",
+      "slug": "adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings",
+      "title": "Adaptive sampling intervals for river level gauges during sudden surge warnings",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "lancaster-house-agreement-1979-rhodesia-zimbabwe-transition",
-      "title": "The Lancaster House Agreement of 1979: Rhodesia, Zimbabwe and Negotiated Decolonisation",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lancaster-house-agreement-1979-rhodesia-zimbabwe-transition/",
+      "slug": "black-sea-anoxic-deep-water-and-mussel-beds-off-varna",
+      "title": "Black Sea anoxic deep water and mussel beds off Varna",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +392,40 @@
       "erros": []
     },
     {
-      "slug": "tet-offensive-1968-vietnam-war-television-credibility",
-      "title": "The Tet Offensive of 1968: Urban Battle, Television and the Credibility Gap in Vietnam",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/",
+      "slug": "fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres",
+      "title": "insect haltere gyroscopic organs sensing body rotation during aerial manoeuvres",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter",
+      "title": "Kiwi bill tip nostrils scenting earthworms beneath forest leaf litter",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding",
+      "title": "Beetle elytra locking over folded hindwings before explosive departure unfolding",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
