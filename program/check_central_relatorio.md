@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:08:42 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:15:02 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22009
+- catalogo_total: 22025
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:08:42 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18803
+- restantes: 18811
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18803
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18811
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:08:42 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS koch-tuberculosis-bacillus-berlin-bacteriology-1882
-- titulo: Koch and the Tuberculosis Bacillus in Berlin, 1882
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/koch-tuberculosis-bacillus-berlin-bacteriology-1882/
+### PASS bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems
+- titulo: BDF multistep formulas and variable order stepping for decay problems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems/
 - erro: nenhum
 
-### PASS shark-apex-predator-mesopredator-release-effects
-- titulo: Shark Removal Releases Mesopredators Reshaping Coastal Food Webs
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/shark-apex-predator-mesopredator-release-effects/
+### PASS levar-a-serio-and-the-joke-that-landed-as-a-promise
+- titulo: Levar a serio and the joke that landed as a promise
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/levar-a-serio-and-the-joke-that-landed-as-a-promise/
 - erro: nenhum
 
-### PASS lavoisier-oxygen-chemistry-paris-1772-1789
-- titulo: Lavoisier and the Oxygen Revolution in Chemistry, Paris 1772-1789
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lavoisier-oxygen-chemistry-paris-1772-1789/
+### PASS levar-em-conta-and-the-budget-that-remembers-the-rent-first
+- titulo: Levar em conta and the budget that remembers the rent first
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/levar-em-conta-and-the-budget-that-remembers-the-rent-first/
 - erro: nenhum
 
-### PASS oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs
-- titulo: Oxford commas in wills read aloud by solicitors to quarrelling heirs
+### PASS adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end
+- titulo: Adverbs placed inside to verb phrases in mission statements drafted by charity trustees at year end
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs/
+- url: https://andradepsa.github.io/dragonfly-english/articles/adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end/
 - erro: nenhum
 
-### PASS palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity
-- titulo: Palladium on carbon hydrogenation of cinnamaldehyde toward hydrocinnamaldehyde selectivity
+### PASS steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking
+- titulo: Steam dealumination of zeolite Y and mesopore acidity in vacuum gas oil cracking
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking/
 - erro: nenhum
 
-### PASS guarantor-reference-checks-english-first-time-renters-abroad
-- titulo: Guarantor and Reference Checks in English for First-Time Renters Abroad
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/guarantor-reference-checks-english-first-time-renters-abroad/
+### PASS faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn
+- titulo: Faroe fjord tidal races and salmon cage moorings near Torshavn
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn/
 - erro: nenhum
 
-### PASS semelparity-salmon-reproductive-suicide-evolution
-- titulo: Semelparity Evolves When Adult Survival Prospects Are Poor
+### PASS walking-an-elderly-neighbour-dog-during-icy-weather
+- titulo: Walking an elderly neighbour dog during icy weather
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/walking-an-elderly-neighbour-dog-during-icy-weather/
+- erro: nenhum
+
+### PASS seed-dormancy-germination-cues
+- titulo: Seed Dormancy Germination Cues and Soil Seed Banks
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/semelparity-salmon-reproductive-suicide-evolution/
-- erro: nenhum
-
-### PASS value-added-tax-invoices-english-rates-exemptions-small-businesses
-- titulo: Value Added Tax Invoices in English: Rates, Exemptions and Small Businesses
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/value-added-tax-invoices-english-rates-exemptions-small-businesses/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/seed-dormancy-germination-cues/
 - erro: nenhum

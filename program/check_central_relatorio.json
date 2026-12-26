@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:08:42 -03",
+  "gerado_em": "2026-12-26 09:15:02 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22009,
+    "catalogo_total": 22025,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18803
+    "restantes": 18811
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18803",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18811",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "koch-tuberculosis-bacillus-berlin-bacteriology-1882",
-      "title": "Koch and the Tuberculosis Bacillus in Berlin, 1882",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/koch-tuberculosis-bacillus-berlin-bacteriology-1882/",
+      "slug": "bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems",
+      "title": "BDF multistep formulas and variable order stepping for decay problems",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "shark-apex-predator-mesopredator-release-effects",
-      "title": "Shark Removal Releases Mesopredators Reshaping Coastal Food Webs",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shark-apex-predator-mesopredator-release-effects/",
+      "slug": "levar-a-serio-and-the-joke-that-landed-as-a-promise",
+      "title": "Levar a serio and the joke that landed as a promise",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/levar-a-serio-and-the-joke-that-landed-as-a-promise/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "lavoisier-oxygen-chemistry-paris-1772-1789",
-      "title": "Lavoisier and the Oxygen Revolution in Chemistry, Paris 1772-1789",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lavoisier-oxygen-chemistry-paris-1772-1789/",
+      "slug": "levar-em-conta-and-the-budget-that-remembers-the-rent-first",
+      "title": "Levar em conta and the budget that remembers the rent first",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/levar-em-conta-and-the-budget-that-remembers-the-rent-first/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs",
-      "title": "Oxford commas in wills read aloud by solicitors to quarrelling heirs",
+      "slug": "adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end",
+      "title": "Adverbs placed inside to verb phrases in mission statements drafted by charity trustees at year end",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity",
-      "title": "Palladium on carbon hydrogenation of cinnamaldehyde toward hydrocinnamaldehyde selectivity",
+      "slug": "steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking",
+      "title": "Steam dealumination of zeolite Y and mesopore acidity in vacuum gas oil cracking",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "guarantor-reference-checks-english-first-time-renters-abroad",
-      "title": "Guarantor and Reference Checks in English for First-Time Renters Abroad",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/guarantor-reference-checks-english-first-time-renters-abroad/",
+      "slug": "faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn",
+      "title": "Faroe fjord tidal races and salmon cage moorings near Torshavn",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +419,25 @@
       "erros": []
     },
     {
-      "slug": "semelparity-salmon-reproductive-suicide-evolution",
-      "title": "Semelparity Evolves When Adult Survival Prospects Are Poor",
+      "slug": "walking-an-elderly-neighbour-dog-during-icy-weather",
+      "title": "Walking an elderly neighbour dog during icy weather",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/walking-an-elderly-neighbour-dog-during-icy-weather/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seed-dormancy-germination-cues",
+      "title": "Seed Dormancy Germination Cues and Soil Seed Banks",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/semelparity-salmon-reproductive-suicide-evolution/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "value-added-tax-invoices-english-rates-exemptions-small-businesses",
-      "title": "Value Added Tax Invoices in English: Rates, Exemptions and Small Businesses",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/value-added-tax-invoices-english-rates-exemptions-small-businesses/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dormancy-germination-cues/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
