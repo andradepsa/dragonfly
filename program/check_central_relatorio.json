@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:10:26 -03",
+  "gerado_em": "2026-12-26 07:18:57 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21530,
+    "catalogo_total": 21546,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18496
+    "restantes": 18502
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18496",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18502",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck",
-      "title": "East of Eden and timshel spoken over a dying father in Steinbeck",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck/",
+      "slug": "lecture-signposting-english-first-however-finally-listening-notes",
+      "title": "Lecture Signposting in English: First, However and Finally as Listening Cues for Student Notes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,25 @@
       "erros": []
     },
     {
-      "slug": "mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions",
-      "title": "Mixed methods saddle point structure and inf sup stability conditions",
+      "slug": "exam-command-words-english-analyse-evaluate-compare-answer-planning",
+      "title": "Exam Command Words in English: Analyse, Evaluate and Compare in Timed Answer Planning",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates",
+      "title": "Domain decomposition Schwarz iterations and overlap width in convergence rates",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant",
-      "title": "Emulsion polymerization of methyl methacrylate stabilized by sodium dodecyl sulfate surfactant",
+      "slug": "polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands",
+      "title": "Polymerization of styrene by atom transfer radical methods with copper bromide ligands",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +353,25 @@
       "erros": []
     },
     {
-      "slug": "the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence",
-      "title": "The Rainbow and cathedral arches measuring Brangwen generations in Lawrence",
+      "slug": "pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone",
+      "title": "Pantanal flood pulse and cattle refuge mounds near Pocone",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford",
+      "title": "The Good Soldier and a narrator retelling betrayals in spa hotels in Madox Ford",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "bluetooth-pairing-english-headphones-speakers-failed-connections",
-      "title": "Bluetooth Pairing in English: Headphones, Speakers and Failed Connections",
+      "slug": "seminar-discussion-english-turn-taking-interruption-yielding-university",
+      "title": "Seminar Discussion in English: Turn-Taking, Polite Interruption and Yielding the Floor at University",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bluetooth-pairing-english-headphones-speakers-failed-connections/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "esim-activation-english-qr-codes-carrier-switching-travel-data",
-      "title": "eSIM Activation in English: QR Codes, Carrier Switching and Travel Data",
+      "slug": "dictation-tests-english-spelling-punctuation-listening-school-learners",
+      "title": "Dictation Tests in English Classes: Spelling, Punctuation and Listening Checks for School Learners",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/esim-activation-english-qr-codes-carrier-switching-travel-data/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "eufemismo-and-the-softened-word-at-a-hospital-door",
-      "title": "Eufemismo and the softened word at a hospital door",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/eufemismo-and-the-softened-word-at-a-hospital-door/",
+      "slug": "episode-recap-narration-english-previously-memory-serial-television",
+      "title": "Episode Recap Narration in English: Previously On, Memory and Serial Television Storytelling",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,40 +428,10 @@
       "erros": []
     },
     {
-      "slug": "ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains",
-      "title": "Ring opening polymerization of lactide with tin octoate toward polylactic acid chains",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence",
-      "title": "Women in Love and wrestling beside a library hearth in Lawrence",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "edging-lawn-borders-with-a-half-moon-iron-tool",
-      "title": "Edging lawn borders with a half moon iron tool",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/edging-lawn-borders-with-a-half-moon-iron-tool/",
+      "slug": "preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers",
+      "title": "Preconditioned conjugate gradients and clustering of spectra in elliptic solvers",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:10:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:18:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21530
+- catalogo_total: 21546
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 07:10:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18496
+- restantes: 18502
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18496
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18502
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 07:10:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck
-- titulo: East of Eden and timshel spoken over a dying father in Steinbeck
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck/
+### PASS lecture-signposting-english-first-however-finally-listening-notes
+- titulo: Lecture Signposting in English: First, However and Finally as Listening Cues for Student Notes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/
 - erro: nenhum
 
-### PASS mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions
-- titulo: Mixed methods saddle point structure and inf sup stability conditions
+### PASS exam-command-words-english-analyse-evaluate-compare-answer-planning
+- titulo: Exam Command Words in English: Analyse, Evaluate and Compare in Timed Answer Planning
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/
+- erro: nenhum
+
+### PASS domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates
+- titulo: Domain decomposition Schwarz iterations and overlap width in convergence rates
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/
 - erro: nenhum
 
-### PASS emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant
-- titulo: Emulsion polymerization of methyl methacrylate stabilized by sodium dodecyl sulfate surfactant
+### PASS polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands
+- titulo: Polymerization of styrene by atom transfer radical methods with copper bromide ligands
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/
 - erro: nenhum
 
-### PASS the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence
-- titulo: The Rainbow and cathedral arches measuring Brangwen generations in Lawrence
+### PASS pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone
+- titulo: Pantanal flood pulse and cattle refuge mounds near Pocone
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/
+- erro: nenhum
+
+### PASS the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford
+- titulo: The Good Soldier and a narrator retelling betrayals in spa hotels in Madox Ford
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/
 - erro: nenhum
 
-### PASS bluetooth-pairing-english-headphones-speakers-failed-connections
-- titulo: Bluetooth Pairing in English: Headphones, Speakers and Failed Connections
+### PASS seminar-discussion-english-turn-taking-interruption-yielding-university
+- titulo: Seminar Discussion in English: Turn-Taking, Polite Interruption and Yielding the Floor at University
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bluetooth-pairing-english-headphones-speakers-failed-connections/
+- url: https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/
 - erro: nenhum
 
-### PASS esim-activation-english-qr-codes-carrier-switching-travel-data
-- titulo: eSIM Activation in English: QR Codes, Carrier Switching and Travel Data
+### PASS dictation-tests-english-spelling-punctuation-listening-school-learners
+- titulo: Dictation Tests in English Classes: Spelling, Punctuation and Listening Checks for School Learners
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/esim-activation-english-qr-codes-carrier-switching-travel-data/
+- url: https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/
 - erro: nenhum
 
-### PASS eufemismo-and-the-softened-word-at-a-hospital-door
-- titulo: Eufemismo and the softened word at a hospital door
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/eufemismo-and-the-softened-word-at-a-hospital-door/
+### PASS episode-recap-narration-english-previously-memory-serial-television
+- titulo: Episode Recap Narration in English: Previously On, Memory and Serial Television Storytelling
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/
 - erro: nenhum
 
-### PASS ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains
-- titulo: Ring opening polymerization of lactide with tin octoate toward polylactic acid chains
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains/
-- erro: nenhum
-
-### PASS women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence
-- titulo: Women in Love and wrestling beside a library hearth in Lawrence
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence/
-- erro: nenhum
-
-### PASS edging-lawn-borders-with-a-half-moon-iron-tool
-- titulo: Edging lawn borders with a half moon iron tool
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/edging-lawn-borders-with-a-half-moon-iron-tool/
+### PASS preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers
+- titulo: Preconditioned conjugate gradients and clustering of spectra in elliptic solvers
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/
 - erro: nenhum
