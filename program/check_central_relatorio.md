@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:05:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:10:50 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22479
+- catalogo_total: 22485
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:05:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18977
+- restantes: 18975
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18977
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18975
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:05:16 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS adverbial-participle-clauses-in-beekeeping-journals-through-winter
-- titulo: Adverbial participle clauses in beekeeping journals through winter
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/adverbial-participle-clauses-in-beekeeping-journals-through-winter/
-- erro: nenhum
-
-### PASS optical-clock-comparison-uncertainty-in-aluminium-ion-quantum-logic-spectroscopy
-- titulo: Optical clock comparison uncertainty in aluminium ion quantum logic spectroscopy
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-clock-comparison-uncertainty-in-aluminium-ion-quantum-logic-spectroscopy/
-- erro: nenhum
-
-### PASS northwest-passage-searches-franklin-arctic-1818-1859
-- titulo: Searching for the Northwest Passage: Franklin, Ice and Inuit Knowledge, 1818-1859
+### PASS quebradeiras-babassu-coconut-breakers-maranhao-1970-2010
+- titulo: Quebradeiras de Babassu: Women Coconut Breakers, Common Groves and Land Rights in Maranhao, 1970-2010
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/northwest-passage-searches-franklin-arctic-1818-1859/
+- url: https://andradepsa.github.io/dragonfly-history/articles/quebradeiras-babassu-coconut-breakers-maranhao-1970-2010/
 - erro: nenhum
 
-### PASS dentro-de-and-deadlines-contained-in-a-small-envelope-of-time
-- titulo: Dentro de and deadlines contained in a small envelope of time
+### PASS german-smallholders-southern-brazil-colonies-farms-1824-1940
+- titulo: German-Speaking Smallholders in Southern Brazil: Colony Lots, Mixed Farming and Schools, 1824-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/german-smallholders-southern-brazil-colonies-farms-1824-1940/
+- erro: nenhum
+
+### PASS raman-cooling-limits-in-caesium-atoms-trapped-inside-hollow-core-waveguides
+- titulo: Raman cooling limits in caesium atoms trapped inside hollow core waveguides
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-cooling-limits-in-caesium-atoms-trapped-inside-hollow-core-waveguides/
+- erro: nenhum
+
+### PASS feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980
+- titulo: Feiras Livres and Rural Exchange: Weekly Markets, Credit and Foodways in Northeast Brazil, 1900-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980/
+- erro: nenhum
+
+### PASS rendeiras-women-lacemakers-northeast-coast-brazil-1880-1970
+- titulo: Rendeiras at the Pillow: Women Lacemakers, Household Income and Coastal Markets in Brazil, 1880-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rendeiras-women-lacemakers-northeast-coast-brazil-1880-1970/
+- erro: nenhum
+
+### PASS building-a-hedgehog-house-beneath-a-quiet-garden-hedge
+- titulo: Building a hedgehog house beneath a quiet garden hedge
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/building-a-hedgehog-house-beneath-a-quiet-garden-hedge/
+- erro: nenhum
+
+### PASS debaixo-de-and-shelter-under-a-leaking-roof-edge
+- titulo: Debaixo de and shelter under a leaking roof edge
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dentro-de-and-deadlines-contained-in-a-small-envelope-of-time/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/debaixo-de-and-shelter-under-a-leaking-roof-edge/
 - erro: nenhum
 
-### PASS atom-interferometer-phase-noise-from-gravity-gradient-compensation-masses
-- titulo: Atom interferometer phase noise from gravity gradient compensation masses
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-noise-from-gravity-gradient-compensation-masses/
-- erro: nenhum
-
-### PASS umayyad-desert-castles-and-estate-irrigation-near-amman
-- titulo: Umayyad desert castles and estate irrigation near Amman
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/umayyad-desert-castles-and-estate-irrigation-near-amman/
-- erro: nenhum
-
-### PASS choir-singers-covering-absent-voices-during-weekly-rehearsal
-- titulo: Choir singers covering absent voices during weekly rehearsal
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/choir-singers-covering-absent-voices-during-weekly-rehearsal/
-- erro: nenhum
-
-### PASS portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500
-- titulo: Portolan Charts and Rhumb Lines: Pilot Knowledge in the Mediterranean, 1300-1500
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500/
+### PASS future-in-the-past-narration-in-railway-timetable-memoirs
+- titulo: Future in the past narration in railway timetable memoirs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/future-in-the-past-narration-in-railway-timetable-memoirs/
 - erro: nenhum
