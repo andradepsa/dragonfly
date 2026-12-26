@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 11:18:48 -03",
+  "gerado_em": "2026-12-26 11:28:00 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22291,
+    "catalogo_total": 22303,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18925
+    "restantes": 18929
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18925",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18929",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "consistent-hashing-with-bounded-loads-for-an-exam-results-cache",
-      "title": "Consistent hashing with bounded loads for an exam results cache",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-with-bounded-loads-for-an-exam-results-cache/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020",
-      "title": "Amazon Deforestation, Satellite Monitoring and INPE Systems, 1988-2020",
+      "slug": "quilombola-land-titling-article-68-decree-4887-brazil",
+      "title": "Titling Quilombola Land: Article 68, Decree 4,887 and the Slow Geography of Recognition",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/quilombola-land-titling-article-68-decree-4887-brazil/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "edward-jenner-cowpox-vaccination-gloucestershire-1796-1800",
-      "title": "Edward Jenner, Cowpox and the Beginnings of Vaccination, 1796-1800",
+      "slug": "frente-negra-brasileira-sao-paulo-1931-1937-black-politics",
+      "title": "The Frente Negra Brasileira in the Paulista Capital, 1931-1937: Black Politics before the Estado Novo",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/edward-jenner-cowpox-vaccination-gloucestershire-1796-1800/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/frente-negra-brasileira-sao-paulo-1931-1937-black-politics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,25 +359,10 @@
       "erros": []
     },
     {
-      "slug": "tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940",
-      "title": "Tuberculosis Sanatoria, Mountain Air and the Rest Cure, 1854-1940",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "breathing-slowly-to-calm-nerves-before-an-oral-exam",
-      "title": "Breathing slowly to calm nerves before an oral exam",
+      "slug": "comparing-household-energy-tariffs-against-actual-meter-readings",
+      "title": "Comparing household energy duties against actual meter readings",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/breathing-slowly-to-calm-nerves-before-an-oral-exam/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/comparing-household-energy-tariffs-against-actual-meter-readings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations",
-      "title": "CRDT text merging for shared laboratory notebooks at remote stations",
+      "slug": "raft-leader-leases-for-a-municipal-appointment-booking-ledger",
+      "title": "Raft leader leases for a municipal appointment booking ledger",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-leader-leases-for-a-municipal-appointment-booking-ledger/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "john-snow-broad-street-pump-cholera-london-1854-mapping",
-      "title": "John Snow, the Broad Street Pump and Cholera Mapping in London, 1854",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/john-snow-broad-street-pump-cholera-london-1854-mapping/",
+      "slug": "chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn",
+      "title": "Chord ring stabilisation for a neighbourhood record sharing mesh after node churn",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +404,40 @@
       "erros": []
     },
     {
-      "slug": "law-10639-afro-brazilian-indigenous-history-schools-curriculum",
-      "title": "Law 10,639 and the Curriculum: Afro-Brazilian and Indigenous History in Brazilian Schools",
+      "slug": "indian-statute-1973-tutelage-funai-indigenous-rights-brazil",
+      "title": "The Indian Statute of 1973: Tutelage, FUNAI and the Long Road to Indigenous Rights in Brazil",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/law-10639-afro-brazilian-indigenous-history-schools-curriculum/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/indian-statute-1973-tutelage-funai-indigenous-rights-brazil/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "candomble-terreiros-persecution-bahia-police-1890-1940",
+      "title": "Persecuting the Terreiros: Candomblé, Police Raids and Religious Freedom in Bahia, 1890-1940",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/candomble-terreiros-persecution-bahia-police-1890-1940/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "maracatu-nacao-recife-carnival-black-court-heritage",
+      "title": "Maracatu Nação in Recife: Black Courts, Drums and Carnival Heritage in Pernambuco",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/maracatu-nacao-recife-carnival-black-court-heritage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

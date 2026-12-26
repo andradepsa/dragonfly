@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:18:48 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:28:00 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22291
+- catalogo_total: 22303
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:18:48 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18925
+- restantes: 18929
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18925
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18929
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:18:48 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS consistent-hashing-with-bounded-loads-for-an-exam-results-cache
-- titulo: Consistent hashing with bounded loads for an exam results cache
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-with-bounded-loads-for-an-exam-results-cache/
-- erro: nenhum
-
-### PASS amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020
-- titulo: Amazon Deforestation, Satellite Monitoring and INPE Systems, 1988-2020
+### PASS quilombola-land-titling-article-68-decree-4887-brazil
+- titulo: Titling Quilombola Land: Article 68, Decree 4,887 and the Slow Geography of Recognition
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020/
+- url: https://andradepsa.github.io/dragonfly-history/articles/quilombola-land-titling-article-68-decree-4887-brazil/
 - erro: nenhum
 
-### PASS edward-jenner-cowpox-vaccination-gloucestershire-1796-1800
-- titulo: Edward Jenner, Cowpox and the Beginnings of Vaccination, 1796-1800
+### PASS frente-negra-brasileira-sao-paulo-1931-1937-black-politics
+- titulo: The Frente Negra Brasileira in the Paulista Capital, 1931-1937: Black Politics before the Estado Novo
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/edward-jenner-cowpox-vaccination-gloucestershire-1796-1800/
+- url: https://andradepsa.github.io/dragonfly-history/articles/frente-negra-brasileira-sao-paulo-1931-1937-black-politics/
 - erro: nenhum
 
-### PASS tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940
-- titulo: Tuberculosis Sanatoria, Mountain Air and the Rest Cure, 1854-1940
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940/
-- erro: nenhum
-
-### PASS breathing-slowly-to-calm-nerves-before-an-oral-exam
-- titulo: Breathing slowly to calm nerves before an oral exam
+### PASS comparing-household-energy-tariffs-against-actual-meter-readings
+- titulo: Comparing household energy duties against actual meter readings
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/breathing-slowly-to-calm-nerves-before-an-oral-exam/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/comparing-household-energy-tariffs-against-actual-meter-readings/
 - erro: nenhum
 
-### PASS crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations
-- titulo: CRDT text merging for shared laboratory notebooks at remote stations
+### PASS raft-leader-leases-for-a-municipal-appointment-booking-ledger
+- titulo: Raft leader leases for a municipal appointment booking ledger
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-leader-leases-for-a-municipal-appointment-booking-ledger/
 - erro: nenhum
 
-### PASS john-snow-broad-street-pump-cholera-london-1854-mapping
-- titulo: John Snow, the Broad Street Pump and Cholera Mapping in London, 1854
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/john-snow-broad-street-pump-cholera-london-1854-mapping/
+### PASS chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn
+- titulo: Chord ring stabilisation for a neighbourhood record sharing mesh after node churn
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn/
 - erro: nenhum
 
-### PASS law-10639-afro-brazilian-indigenous-history-schools-curriculum
-- titulo: Law 10,639 and the Curriculum: Afro-Brazilian and Indigenous History in Brazilian Schools
+### PASS indian-statute-1973-tutelage-funai-indigenous-rights-brazil
+- titulo: The Indian Statute of 1973: Tutelage, FUNAI and the Long Road to Indigenous Rights in Brazil
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/law-10639-afro-brazilian-indigenous-history-schools-curriculum/
+- url: https://andradepsa.github.io/dragonfly-history/articles/indian-statute-1973-tutelage-funai-indigenous-rights-brazil/
+- erro: nenhum
+
+### PASS candomble-terreiros-persecution-bahia-police-1890-1940
+- titulo: Persecuting the Terreiros: Candomblé, Police Raids and Religious Freedom in Bahia, 1890-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/candomble-terreiros-persecution-bahia-police-1890-1940/
+- erro: nenhum
+
+### PASS maracatu-nacao-recife-carnival-black-court-heritage
+- titulo: Maracatu Nação in Recife: Black Courts, Drums and Carnival Heritage in Pernambuco
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/maracatu-nacao-recife-carnival-black-court-heritage/
 - erro: nenhum
