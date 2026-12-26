@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 06:19:06 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 06:27:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21429
+- catalogo_total: 21434
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 06:19:06 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18465
+- restantes: 18460
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18465
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18460
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 06:19:06 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS benjamini-hochberg-false-discovery-control-under-dependent-test-statistics
-- titulo: Benjamini Hochberg false discovery control under dependent test statistics
+### PASS importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics
+- titulo: Importance sampling weight degeneracy and proposal tail heaviness diagnostics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/
 - erro: nenhum
 
-### PASS anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery
-- titulo: Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery
+### PASS cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management
+- titulo: Cadmium transfer into rice grain under alternate wetting drying paddy management
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management/
 - erro: nenhum
 
-### PASS the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter
-- titulo: The Birthday Party and two strangers arriving at a seaside boarding house in Pinter
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter/
-- erro: nenhum
-
-### PASS vocativo-and-the-name-called-across-a-noisy-playground
-- titulo: Vocativo and the name called across a noisy playground
+### PASS preconceito-linguistico-and-the-accent-judged-before-the-argument
+- titulo: Preconceito linguistico and the accent judged before the argument
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vocativo-and-the-name-called-across-a-noisy-playground/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/preconceito-linguistico-and-the-accent-judged-before-the-argument/
 - erro: nenhum
 
-### PASS peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen
-- titulo: Peer Gynt and an onion peeled layer by layer on the moor in Ibsen
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen/
+### PASS methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions
+- titulo: Methylmercury production in anoxic wetland pore waters under sulfate rich conditions
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions/
 - erro: nenhum
 
-### PASS log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings
-- titulo: Log structured merge tiering for air quality sensors writing minute readings
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings/
-- erro: nenhum
-
-### PASS studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation
-- titulo: Studentised bootstrap pivots and coverage order improvements for interval estimation
+### PASS gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains
+- titulo: Gibbs sampling mixing times and conductance bottlenecks in Markov chains
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains/
 - erro: nenhum
 
-### PASS exam-invigilators-patrolling-rows-inside-a-silent-sports-hall
-- titulo: Exam invigilators patrolling rows inside a silent sports hall
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/exam-invigilators-patrolling-rows-inside-a-silent-sports-hall/
-- erro: nenhum
-
-### PASS the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen
-- titulo: The Wild Duck and an attic loft where a wounded bird hides in Ibsen
+### PASS the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov
+- titulo: The Seagull and a dead bird laid before Nina beside a country lake in Chekhov
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov/
 - erro: nenhum
 
-### PASS steaming-dumplings-in-bamboo-baskets-over-simmering-water
-- titulo: Steaming dumplings in bamboo baskets over simmering water
+### PASS building-a-raised-bed-from-reclaimed-scaffold-boards
+- titulo: Building a raised bed from reclaimed staging boards
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/steaming-dumplings-in-bamboo-baskets-over-simmering-water/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/building-a-raised-bed-from-reclaimed-scaffold-boards/
+- erro: nenhum
+
+### PASS expectation-maximization-monotonicity-and-latent-variable-lower-bounds
+- titulo: Expectation maximization monotonicity and latent variable lower bounds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/expectation-maximization-monotonicity-and-latent-variable-lower-bounds/
+- erro: nenhum
+
+### PASS kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk
+- titulo: Kamchatka volcanic ash fall and salmon river turbidity near Petropavlovsk
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk/
+- erro: nenhum
+
+### PASS three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov
+- titulo: Three Sisters and a Moscow dream deferred through provincial winters in Chekhov
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov/
 - erro: nenhum
