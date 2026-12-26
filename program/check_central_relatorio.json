@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 01:18:59 -03",
+  "gerado_em": "2026-12-26 01:39:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21194,
+    "catalogo_total": 21204,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 11,
     "falharam": 14,
-    "restantes": 18468
+    "restantes": 18467
   },
   "prova": {
-    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18468",
+    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18467",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,111 +257,6 @@
       ]
     },
     {
-      "slug": "lasry-lions-master-equation-and-large-population-game-equilibria",
-      "title": "Lasry Lions master equation and large population game equilibria",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lasry-lions-master-equation-and-large-population-game-equilibria/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "comet-coma-water-production-rate-from-hydroxyl-radio-emission-mapping",
-      "title": "Comet coma water production rate from hydroxyl radio emission mapping",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/comet-coma-water-production-rate-from-hydroxyl-radio-emission-mapping/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "partial-regularity-criteria-for-suitable-navier-stokes-solutions",
-      "title": "Partial regularity criteria for suitable Navier Stokes solutions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/partial-regularity-criteria-for-suitable-navier-stokes-solutions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "diamond-magnetometry-sensitivity-under-green-pump-power-saturation",
-      "title": "Diamond magnetometry sensitivity under green pump power saturation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/diamond-magnetometry-sensitivity-under-green-pump-power-saturation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zero-shot-retrieval-of-oral-history-clips-by-spoken-place-names-in-dialect",
-      "title": "Zero shot retrieval of oral history clips by spoken place names in dialect",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/zero-shot-retrieval-of-oral-history-clips-by-spoken-place-names-in-dialect/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "onsager-conjecture-and-convex-integration-for-euler-equations",
-      "title": "Onsager conjecture and convex integration for Euler equations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/onsager-conjecture-and-convex-integration-for-euler-equations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "circular-hydraulic-jump-kitchen-sink-surface-tension-gravity",
-      "title": "The ring in the kitchen sink: circular hydraulic jump, surface tension and the limits of gravity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/circular-hydraulic-jump-kitchen-sink-surface-tension-gravity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "transcribing-breath-punctuation-pause-and-the-remaking-of-oral",
       "title": "Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page",
       "discipline": "Dragonfly Literature",
@@ -380,10 +275,10 @@
       ]
     },
     {
-      "slug": "silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and",
-      "title": "Silent Failures in Executable Heritage: Emulation Fidelity, Bit Rot, and Evidentiary Standards for Software Preservation",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and/",
+      "slug": "close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners",
+      "title": "Close Reading Poetry in English: Syntax, Imagery and Line Breaks for Advanced Learners",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,25 +290,10 @@
       "erros": []
     },
     {
-      "slug": "reading-the-patch-notes-version-histories-as-primary-sources-for-the",
-      "title": "Reading the Patch Notes: Version Histories as Primary Sources for the Historiography of Digital Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-patch-notes-version-histories-as-primary-sources-for-the/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rasmussen-s-invariant-and-slice-genus-bounds-for-knots",
-      "title": "Rasmussen s invariant and slice genus bounds for knots",
+      "slug": "heegaard-homology-and-knot-genus-detection-through-grid-diagrams",
+      "title": "Heegaard homology and knot genus detection through grid diagrams",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rasmussen-s-invariant-and-slice-genus-bounds-for-knots/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/heegaard-homology-and-knot-genus-detection-through-grid-diagrams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +305,130 @@
       "erros": []
     },
     {
-      "slug": "quantum-anomalous-hall-quantization-in-magnetically-doped-bismuth-telluride-layers",
-      "title": "Quantum anomalous Hall quantization in magnetically doped bismuth telluride layers",
+      "slug": "mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining",
+      "title": "Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fukaya-categories-and-lagrangian-intersection-cohomology-rings",
+      "title": "Fukaya categories and Lagrangian intersection cohomology rings",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fukaya-categories-and-lagrangian-intersection-cohomology-rings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures",
+      "title": "Altermagnetic spin splitting torque in ruthenium dioxide heterostructures",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-anomalous-hall-quantization-in-magnetically-doped-bismuth-telluride-layers/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sleeper-train-english-berths-conductor-wake-up-breakfast",
+      "title": "Sleeper Trains in English: Berths, Conductors and Wake-Up Breakfast",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/sleeper-train-english-berths-conductor-wake-up-breakfast/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tourist-information-english-maps-opening-hours-accessible-routes",
+      "title": "Tourist Information in English: Maps, Opening Hours and Accessible Routes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/tourist-information-english-maps-opening-hours-accessible-routes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "post-office-english-parcels-customs-forms-tracking-numbers",
+      "title": "Post Offices in English: Parcels, Customs Forms and Tracking Numbers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/post-office-english-parcels-customs-forms-tracking-numbers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mountain-hut-english-bunk-booking-meals-weather-checks",
+      "title": "Mountain Huts in English: Bunk Booking, Meals and Weather Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mountain-hut-english-bunk-booking-meals-weather-checks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ski-lift-english-passes-rental-boots-piste-closures",
+      "title": "Ski Lifts in English: Passes, Rental Boots and Piste Closures",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/ski-lift-english-passes-rental-boots-piste-closures/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gromov-witten-invariants-and-virtual-classes-of-stable-maps",
+      "title": "Gromov Witten invariants and virtual classes of stable maps",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-witten-invariants-and-virtual-classes-of-stable-maps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
