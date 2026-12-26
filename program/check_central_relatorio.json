@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:43:11 -03",
+  "gerado_em": "2026-12-26 00:50:23 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21173,
+    "catalogo_total": 21181,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18483
+    "restantes": 18479
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18483",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18479",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,70 +257,10 @@
       ]
     },
     {
-      "slug": "ebook-annotations-english-highlight-sharing-margin-notes-reading-circles",
-      "title": "E-Book Annotations in English: Highlight Sharing, Margin Notes and Reading Circles",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "podcast-show-notes-english-timestamps-chapter-labels-link-trails",
-      "title": "Podcast Show Notes in English: Timestamps, Chapter Labels and Link Trails",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reaction-stickers-english-chats-stance-timing-playful-ambiguity",
-      "title": "Reaction Stickers in English Chats: Stance, Timing and Playful Ambiguity",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute",
-      "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding",
-      "title": "Lancelet oral cirri screening sand grains during burrowed sieve feeding",
+      "slug": "chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton",
+      "title": "Chaetognath grasping spines snapping shut around copepod prey in plankton",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -332,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts",
-      "title": "Moss peristome teeth metering spore release during drying wind gusts",
+      "slug": "tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces",
+      "title": "Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -347,10 +287,10 @@
       "erros": []
     },
     {
-      "slug": "autocomplete-suggestions-english-search-query-completion-bias-correction",
-      "title": "Autocomplete Suggestions in English Search: Query Completion, Bias and Self-Correction",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/",
+      "slug": "sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba",
+      "title": "Sundarbans mangrove creek erosion and embankment breaches near Gosaba",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -362,55 +302,10 @@
       "erros": []
     },
     {
-      "slug": "paywall-prompts-english-news-apps-metering-trials-refusal-routes",
-      "title": "Paywall Prompts in English News Apps: Metering, Trial Offers and Refusal Routes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hashtag-chains-english-posts-topic-stacking-search-paths-fatigue",
-      "title": "Hashtag Chains in English Posts: Topic Stacking, Search Paths and Reader Fatigue",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "duet-stitch-videos-english-quoted-speech-alignment-reply-timing",
-      "title": "Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells",
-      "title": "Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells",
+      "slug": "euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light",
+      "title": "Euglena stigma shading photoreceptor to steer swimming toward light",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +317,115 @@
       "erros": []
     },
     {
-      "slug": "bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection",
-      "title": "Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/",
+      "slug": "ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions",
+      "title": "Ribbon worm proboscis eversion wrapping prey with sticky toxic secretions",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows",
+      "title": "Peanut worm introvert retraction pulling feeding tentacles into sediment burrows",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores",
+      "title": "Stinkhorn gleba scent drawing insects that disperse sticky spores",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks",
+      "title": "Motion planning roadmaps for library book retrieval robots between narrow stacks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments",
+      "title": "Loriciferan corset animals enduring anoxic hypersaline deep basin sediments",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines",
+      "title": "Magnetotactic bacteria aligning magnetosome chains with geomagnetic plot lines",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows",
+      "title": "Priapulid introvert scalids scraping detritus inside cold mud burrows",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses",
+      "title": "Gastrotrich adhesive tubes anchoring microscopic bodies against stream current pulses",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

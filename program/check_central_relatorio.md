@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 00:43:11 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 00:50:23 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21173
+- catalogo_total: 21181
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 00:43:11 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 12
 - falharam: 13
-- restantes: 18483
+- restantes: 18479
 
 ## Prova
-- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18483
+- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18479
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -113,74 +113,74 @@ Data/hora: 2026-12-26 00:43:11 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS ebook-annotations-english-highlight-sharing-margin-notes-reading-circles
-- titulo: E-Book Annotations in English: Highlight Sharing, Margin Notes and Reading Circles
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/
-- erro: nenhum
-
-### PASS podcast-show-notes-english-timestamps-chapter-labels-link-trails
-- titulo: Podcast Show Notes in English: Timestamps, Chapter Labels and Link Trails
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/
-- erro: nenhum
-
-### PASS reaction-stickers-english-chats-stance-timing-playful-ambiguity
-- titulo: Reaction Stickers in English Chats: Stance, Timing and Playful Ambiguity
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/
-- erro: nenhum
-
-### PASS aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute
-- titulo: Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/
-- erro: nenhum
-
-### PASS lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding
-- titulo: Lancelet oral cirri screening sand grains during burrowed sieve feeding
+### PASS chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton
+- titulo: Chaetognath grasping spines snapping shut around copepod prey in plankton
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/
 - erro: nenhum
 
-### PASS moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts
-- titulo: Moss peristome teeth metering spore release during drying wind gusts
+### PASS tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces
+- titulo: Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/
 - erro: nenhum
 
-### PASS autocomplete-suggestions-english-search-query-completion-bias-correction
-- titulo: Autocomplete Suggestions in English Search: Query Completion, Bias and Self-Correction
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/
+### PASS sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba
+- titulo: Sundarbans mangrove creek erosion and embankment breaches near Gosaba
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/
 - erro: nenhum
 
-### PASS paywall-prompts-english-news-apps-metering-trials-refusal-routes
-- titulo: Paywall Prompts in English News Apps: Metering, Trial Offers and Refusal Routes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/
-- erro: nenhum
-
-### PASS hashtag-chains-english-posts-topic-stacking-search-paths-fatigue
-- titulo: Hashtag Chains in English Posts: Topic Stacking, Search Paths and Reader Fatigue
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/
-- erro: nenhum
-
-### PASS duet-stitch-videos-english-quoted-speech-alignment-reply-timing
-- titulo: Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/
-- erro: nenhum
-
-### PASS lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells
-- titulo: Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells
+### PASS euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light
+- titulo: Euglena stigma shading photoreceptor to steer swimming toward light
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/
 - erro: nenhum
 
-### PASS bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection
-- titulo: Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/
+### PASS ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions
+- titulo: Ribbon worm proboscis eversion wrapping prey with sticky toxic secretions
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/
+- erro: nenhum
+
+### PASS peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows
+- titulo: Peanut worm introvert retraction pulling feeding tentacles into sediment burrows
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/
+- erro: nenhum
+
+### PASS stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores
+- titulo: Stinkhorn gleba scent drawing insects that disperse sticky spores
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/
+- erro: nenhum
+
+### PASS motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks
+- titulo: Motion planning roadmaps for library book retrieval robots between narrow stacks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/
+- erro: nenhum
+
+### PASS loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments
+- titulo: Loriciferan corset animals enduring anoxic hypersaline deep basin sediments
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/
+- erro: nenhum
+
+### PASS magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines
+- titulo: Magnetotactic bacteria aligning magnetosome chains with geomagnetic plot lines
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/
+- erro: nenhum
+
+### PASS priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows
+- titulo: Priapulid introvert scalids scraping detritus inside cold mud burrows
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/
+- erro: nenhum
+
+### PASS gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses
+- titulo: Gastrotrich adhesive tubes anchoring microscopic bodies against stream current pulses
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/
 - erro: nenhum
