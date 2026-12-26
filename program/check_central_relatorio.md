@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:07:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:11:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22272
+- catalogo_total: 22278
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:07:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18922
+- restantes: 18920
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18922
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18920
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:07:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS fencing-tokens-for-warehouse-robot-task-leases-after-pauses
-- titulo: Fencing tokens for warehouse robot task leases after pauses
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/fencing-tokens-for-warehouse-robot-task-leases-after-pauses/
-- erro: nenhum
-
-### PASS online-marketplace-messages-english-scam-payment-confirmation
-- titulo: Online Marketplace Messages in English: Scams and Payment Confirmation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/online-marketplace-messages-english-scam-payment-confirmation/
-- erro: nenhum
-
-### PASS mrs-dalloway-and-clarissa-buying-roses-while-septimus-hears-sparrows-in-woolf
-- titulo: Mrs Dalloway and Clarissa buying roses while Septimus hears sparrows in Woolf
+### PASS ulysses-and-breakfast-kidneys-that-anchor-a-wandering-day-in-joyce
+- titulo: Ulysses and breakfast kidneys that anchor a wandering day in Joyce
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/mrs-dalloway-and-clarissa-buying-roses-while-septimus-hears-sparrows-in-woolf/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/ulysses-and-breakfast-kidneys-that-anchor-a-wandering-day-in-joyce/
 - erro: nenhum
 
-### PASS appealing-a-parking-ticket-with-dated-photographic-evidence
-- titulo: Appealing a parking ticket with dated photographic evidence
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/appealing-a-parking-ticket-with-dated-photographic-evidence/
-- erro: nenhum
-
-### PASS vector-clock-causality-tracking-for-disconnected-clinic-record-sync
-- titulo: Vector clock causality tracking for disconnected clinic record sync
+### PASS merkle-tree-audit-logs-for-municipal-building-permit-decisions
+- titulo: Merkle tree audit logs for municipal building permit decisions
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-causality-tracking-for-disconnected-clinic-record-sync/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-audit-logs-for-municipal-building-permit-decisions/
 - erro: nenhum
 
-### PASS bytecode-verification-for-washing-machine-controller-updates-delivered-by-usb-stick
-- titulo: Bytecode checking for washing machine controller updates delivered by USB stick
+### PASS saga-compensation-for-airline-rebooking-across-partner-carriers
+- titulo: Saga compensation for airline rebooking across partner carriers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bytecode-verification-for-washing-machine-controller-updates-delivered-by-usb-stick/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/saga-compensation-for-airline-rebooking-across-partner-carriers/
 - erro: nenhum
 
-### PASS faz-tempo-and-the-friendship-measured-in-decades-of-letters
-- titulo: Faz tempo and the friendship measured in decades of letters
+### PASS ha-pouco-and-the-visitor-who-left-moments-before-the-call
+- titulo: Ha pouco and the visitor who left moments before the call
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/faz-tempo-and-the-friendship-measured-in-decades-of-letters/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ha-pouco-and-the-visitor-who-left-moments-before-the-call/
 - erro: nenhum
 
-### PASS night-shelter-volunteers-allocating-beds-on-bitter-winter-evenings
-- titulo: Night shelter volunteers allocating beds on bitter winter evenings
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/night-shelter-volunteers-allocating-beds-on-bitter-winter-evenings/
+### PASS embossing-paper-cards-with-a-brass-stencil-and-stylus
+- titulo: Embossing paper cards with a brass stencil and stylus
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/embossing-paper-cards-with-a-brass-stencil-and-stylus/
+- erro: nenhum
+
+### PASS gossip-membership-detection-forsolar-microgrid-controllers
+- titulo: Gossip membership detection forsolar microgrid controllers
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-detection-forsolar-microgrid-controllers/
+- erro: nenhum
+
+### PASS drinking-water-chlorination-jersey-city-1908-leal-fuller
+- titulo: Drinking Water Chlorination in Jersey City, 1908: Leal and Fuller
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/drinking-water-chlorination-jersey-city-1908-leal-fuller/
+- erro: nenhum
+
+### PASS plague-marseille-1720-grand-saint-antoine-quarantine-provence
+- titulo: The Plague of Marseille in 1720, Quarantine and Provence
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/plague-marseille-1720-grand-saint-antoine-quarantine-provence/
 - erro: nenhum
