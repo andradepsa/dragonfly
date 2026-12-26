@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 04:09:18 -03",
+  "gerado_em": "2026-12-26 04:16:14 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21289,
+    "catalogo_total": 21303,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18435
+    "restantes": 18439
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18435",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18439",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,55 @@
       ]
     },
     {
-      "slug": "tasmanian-kelp-forests-and-canopy-loss-near-maria-island",
-      "title": "Tasmanian kelp forests and canopy loss near Maria Island",
+      "slug": "sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank",
+      "title": "Sand ripple wavelength selection under oscillatory water motion in a wave tank",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stochastic-block-models-and-kesten-stigum-threshold-for-communities",
+      "title": "Stochastic block models and Kesten Stigum threshold for communities",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-block-models-and-kesten-stigum-threshold-for-communities/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity",
+      "title": "Granular avalanche repose angle dependence on grain shape and humidity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane",
+      "title": "Atlas cedar forest snowpack and spring flow near Ifrane",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +353,25 @@
       "erros": []
     },
     {
-      "slug": "local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices",
-      "title": "Local semicircle laws and eigenvector delocalisation in Wigner matrices",
+      "slug": "landless-workers-movement-encampments-brazil-1984-1999",
+      "title": "Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/landless-workers-movement-encampments-brazil-1984-1999/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves",
+      "title": "Decoupling bounds and Vinogradov mean value estimates for curves",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover",
-      "title": "Thermoacoustic onset temperature ratio in a standing wave prime mover",
+      "slug": "capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning",
+      "title": "Capillary rise hysteresis in a vertical glass tube with contact angle pinning",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands",
-      "title": "Ultrasonic attenuation in trabecular bone samples across diagnostic bands",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/",
+      "slug": "constituent-assembly-popular-amendments-brazil-1987-1988",
+      "title": "Writing Rights in Public: Constituent Assembly Amendments, 1987-1988",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/constituent-assembly-popular-amendments-brazil-1987-1988/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening",
-      "title": "Runtime attestation for ballot scanner embedded code before polling station opening",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/",
+      "slug": "collor-impeachment-street-protests-brazil-1992",
+      "title": "Painted Faces in the Streets: Collor Impeachment and Protest, 1992",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/collor-impeachment-street-protests-brazil-1992/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,70 +428,10 @@
       "erros": []
     },
     {
-      "slug": "acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall",
-      "title": "Acoustic streaming velocity around an oscillating microbubble near a wall",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms",
-      "title": "A2 conjecture and Bellman functions for dyadic martingale transforms",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall",
-      "title": "Cavitation bubble collapse jet speed near a rigid boundary wall",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column",
-      "title": "Bubble plume entrainment rate in a deep water gas release column",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "carleson-pointwise-convergence-and-maximal-partial-sum-operators",
-      "title": "Carleson pointwise convergence and maximal partial sum operators",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-pointwise-convergence-and-maximal-partial-sum-operators/",
+      "slug": "plano-real-stabilisation-inflation-brazil-1994-1999",
+      "title": "Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/plano-real-stabilisation-inflation-brazil-1994-1999/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

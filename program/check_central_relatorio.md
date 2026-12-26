@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 04:09:18 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 04:16:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21289
+- catalogo_total: 21303
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 04:09:18 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18435
+- restantes: 18439
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18435
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18439
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 04:09:18 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS tasmanian-kelp-forests-and-canopy-loss-near-maria-island
-- titulo: Tasmanian kelp forests and canopy loss near Maria Island
+### PASS sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank
+- titulo: Sand ripple wavelength selection under oscillatory water motion in a wave tank
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank/
+- erro: nenhum
+
+### PASS stochastic-block-models-and-kesten-stigum-threshold-for-communities
+- titulo: Stochastic block models and Kesten Stigum threshold for communities
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-block-models-and-kesten-stigum-threshold-for-communities/
+- erro: nenhum
+
+### PASS granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity
+- titulo: Granular avalanche repose angle dependence on grain shape and humidity
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity/
+- erro: nenhum
+
+### PASS atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane
+- titulo: Atlas cedar forest snowpack and spring flow near Ifrane
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane/
 - erro: nenhum
 
-### PASS local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices
-- titulo: Local semicircle laws and eigenvector delocalisation in Wigner matrices
+### PASS landless-workers-movement-encampments-brazil-1984-1999
+- titulo: Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/landless-workers-movement-encampments-brazil-1984-1999/
+- erro: nenhum
+
+### PASS decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves
+- titulo: Decoupling bounds and Vinogradov mean value estimates for curves
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves/
 - erro: nenhum
 
-### PASS thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover
-- titulo: Thermoacoustic onset temperature ratio in a standing wave prime mover
+### PASS capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning
+- titulo: Capillary rise hysteresis in a vertical glass tube with contact angle pinning
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning/
 - erro: nenhum
 
-### PASS ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands
-- titulo: Ultrasonic attenuation in trabecular bone samples across diagnostic bands
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/
+### PASS constituent-assembly-popular-amendments-brazil-1987-1988
+- titulo: Writing Rights in Public: Constituent Assembly Amendments, 1987-1988
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/constituent-assembly-popular-amendments-brazil-1987-1988/
 - erro: nenhum
 
-### PASS runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening
-- titulo: Runtime attestation for ballot scanner embedded code before polling station opening
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/
+### PASS collor-impeachment-street-protests-brazil-1992
+- titulo: Painted Faces in the Streets: Collor Impeachment and Protest, 1992
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/collor-impeachment-street-protests-brazil-1992/
 - erro: nenhum
 
-### PASS acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall
-- titulo: Acoustic streaming velocity around an oscillating microbubble near a wall
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/
-- erro: nenhum
-
-### PASS a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms
-- titulo: A2 conjecture and Bellman functions for dyadic martingale transforms
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/
-- erro: nenhum
-
-### PASS cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall
-- titulo: Cavitation bubble collapse jet speed near a rigid boundary wall
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/
-- erro: nenhum
-
-### PASS bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column
-- titulo: Bubble plume entrainment rate in a deep water gas release column
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/
-- erro: nenhum
-
-### PASS carleson-pointwise-convergence-and-maximal-partial-sum-operators
-- titulo: Carleson pointwise convergence and maximal partial sum operators
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-pointwise-convergence-and-maximal-partial-sum-operators/
+### PASS plano-real-stabilisation-inflation-brazil-1994-1999
+- titulo: Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/plano-real-stabilisation-inflation-brazil-1994-1999/
 - erro: nenhum
