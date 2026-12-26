@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 20:53:43 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 21:02:54 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20547
+- catalogo_total: 20557
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 20:53:43 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 23
 - falharam: 2
-- restantes: 18574
+- restantes: 18561
 
 ## Prova
-- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 18574
+- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 18561
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -36,140 +36,140 @@ Data/hora: 2026-12-25 20:53:43 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1075/i
 - erro: malformed DOI: 10.1075/i
 
-### PASS relative-trace-formulas-and-period-integrals-over-reductive-groups
-- titulo: Relative trace formulas and period integrals over reductive groups
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/relative-trace-formulas-and-period-integrals-over-reductive-groups/
+### PASS berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945
+- titulo: The Berkeley Cyclotron: Lawrence, Accelerators and the Making of Big Science, 1929-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945/
 - erro: nenhum
 
-### PASS yun-springer-theory-and-global-gan-gross-prasad-conjectures
-- titulo: Yun Springer theory and global Gan Gross Prasad conjectures
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/yun-springer-theory-and-global-gan-gross-prasad-conjectures/
+### PASS drosophila-fly-room-morgan-genetics-columbia-1908-1935
+- titulo: The Drosophila Fly Room: Morgan, Mutation and Genetics at Columbia, 1908-1935
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/drosophila-fly-room-morgan-genetics-columbia-1908-1935/
 - erro: nenhum
 
-### PASS hitchin-system-geometry-and-support-theorems-over-unitary-groups
-- titulo: Hitchin system geometry and support theorems over unitary groups
+### PASS morita-traces-and-johnson-cokernel-computations-for-torelli-groups
+- titulo: Morita traces and Johnson cokernel computations for Torelli groups
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hitchin-system-geometry-and-support-theorems-over-unitary-groups/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/morita-traces-and-johnson-cokernel-computations-for-torelli-groups/
 - erro: nenhum
 
-### PASS tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences
-- titulo: Tabu search neighbourhoods for nurse roster repair after sickness absences
+### PASS sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960
+- titulo: Sacristans and Parish Churches: Ritual Labour, Keys and Devotion in Brazil, 1800-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960/
+- erro: nenhum
+
+### PASS tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970
+- titulo: Tile Makers and Clay Roofs: Kilns, Moulds and Townscapes in Brazil, 1800-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970/
+- erro: nenhum
+
+### PASS chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960
+- titulo: Chair Caners and Rattan Seats: Repair, Workshops and Domestic Furniture in Brazil, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960/
+- erro: nenhum
+
+### PASS birman-exact-sequence-and-point-pushing-maps-on-surfaces
+- titulo: Birman exact sequence and point pushing maps on surfaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/birman-exact-sequence-and-point-pushing-maps-on-surfaces/
+- erro: nenhum
+
+### PASS stevedores-estivadores-docks-cargo-gangs-brazil-1880-1960
+- titulo: Stevedores and Dock Gangs: Cargo, Unions and Port Cities in Brazil, 1880-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/stevedores-estivadores-docks-cargo-gangs-brazil-1880-1960/
+- erro: nenhum
+
+### PASS canoe-builders-carpenters-river-transport-brazil-1800-1970
+- titulo: Canoe Builders and River Carpenters: Dugouts, Planks and Transport in Brazil, 1800-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/canoe-builders-carpenters-river-transport-brazil-1800-1970/
+- erro: nenhum
+
+### PASS piano-tuners-afinadores-salons-conservatories-brazil-1850-1960
+- titulo: Piano Tuners and Salons: Tuning Forks, Conservatories and Domestic Music in Brazil, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/piano-tuners-afinadores-salons-conservatories-brazil-1850-1960/
+- erro: nenhum
+
+### PASS embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960
+- titulo: Embroiderers and Needlework: Trousseaus, Convents and Piece Rates in Brazil, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960/
+- erro: nenhum
+
+### PASS mapping-class-group-actions-and-curve-complex-hyperbolicity
+- titulo: Mapping class group actions and curve complex hyperbolicity
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mapping-class-group-actions-and-curve-complex-hyperbolicity/
+- erro: nenhum
+
+### PASS memory-mapped-journal-replay-for-bakery-till-systems-after-power-cuts
+- titulo: Memory mapped journal replay for bakery till systems after power cuts
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/memory-mapped-journal-replay-for-bakery-till-systems-after-power-cuts/
 - erro: nenhum
 
-### PASS arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals
-- titulo: Arthur trace formula and endoscopic transfer of orbital integrals
+### PASS efta-stockholm-convention-1960-free-trade-seven
+- titulo: EFTA and the Stockholm Convention of 1960 in a Divided Europe
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/efta-stockholm-convention-1960-free-trade-seven/
+- erro: nenhum
+
+### PASS teichmuller-geodesics-and-weil-petersson-curvature-bounds
+- titulo: Teichmuller geodesics and Weil Petersson curvature bounds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/teichmuller-geodesics-and-weil-petersson-curvature-bounds/
 - erro: nenhum
 
-### PASS matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces
-- titulo: Matsushima formula and Betti numbers of locally symmetric spaces
+### PASS thurston-geometrization-and-dehn-surgery-on-knot-complements
+- titulo: Thurston geometrization and Dehn surgery on knot complements
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/thurston-geometrization-and-dehn-surgery-on-knot-complements/
 - erro: nenhum
 
-### PASS taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations
-- titulo: Taylor Wiles patching and modularity lifting theorems for Galois representations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations/
-- erro: nenhum
-
-### PASS breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases
-- titulo: Breuil Mezard cycles and Serre weight conjectures in mod p cases
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases/
-- erro: nenhum
-
-### PASS fontaine-mazur-geometry-and-p-adic-galois-representations
-- titulo: Fontaine Mazur geometry and p adic Galois representations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fontaine-mazur-geometry-and-p-adic-galois-representations/
-- erro: nenhum
-
-### PASS bloch-kato-exponential-maps-and-tamagawa-number-conjectures
-- titulo: Bloch Kato exponential maps and Tamagawa number conjectures
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bloch-kato-exponential-maps-and-tamagawa-number-conjectures/
-- erro: nenhum
-
-### PASS beilinson-conjectures-and-special-l-values-at-integer-points
-- titulo: Beilinson conjectures and special L values at integer points
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/beilinson-conjectures-and-special-l-values-at-integer-points/
-- erro: nenhum
-
-### PASS borel-regulator-maps-and-k-groups-of-number-rings
-- titulo: Borel regulator maps and K groups of number rings
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/borel-regulator-maps-and-k-groups-of-number-rings/
-- erro: nenhum
-
-### PASS novikov-conjecture-and-higher-signatures-under-homotopy-equivalence
-- titulo: Novikov conjecture and higher signatures under homotopy equivalence
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-conjecture-and-higher-signatures-under-homotopy-equivalence/
-- erro: nenhum
-
-### PASS thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service
-- titulo: Thread pool sizing for image thumbnail workers in a school photo service
+### PASS dijkstra-heap-variants-for-wheelchair-route-planning-across-hilly-towns
+- titulo: Dijkstra heap variants for wheelchair route planning across hilly towns
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dijkstra-heap-variants-for-wheelchair-route-planning-across-hilly-towns/
 - erro: nenhum
 
-### PASS pcr-mullis-amplification-molecular-biology-1983-1993
-- titulo: PCR and Mullis: Amplifying DNA and Remaking Molecular Biology, 1983-1993
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pcr-mullis-amplification-molecular-biology-1983-1993/
-- erro: nenhum
-
-### PASS ocean-drilling-glomar-challenger-plate-tectonics-1968-1983
-- titulo: Ocean Drilling and Glomar Challenger: Sediments, Ages and Plate Tectonics, 1968-1983
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ocean-drilling-glomar-challenger-plate-tectonics-1968-1983/
-- erro: nenhum
-
-### PASS arxiv-ginsparg-preprint-physics-communication-1991-2010
-- titulo: arXiv and Ginsparg: Preprints and the Transformation of Physics Communication, 1991-2010
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/arxiv-ginsparg-preprint-physics-communication-1991-2010/
-- erro: nenhum
-
-### PASS fortran-backus-compiler-scientific-computing-1954-1966
-- titulo: FORTRAN and Backus: The Compiler and Scientific Computing, 1954-1966
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fortran-backus-compiler-scientific-computing-1954-1966/
-- erro: nenhum
-
-### PASS fibre-optics-kao-glass-transparency-telecommunications-1966-1988
-- titulo: Fibre Optics and Kao: Glass Transparency and the Telecommunications Revolution, 1966-1988
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fibre-optics-kao-glass-transparency-telecommunications-1966-1988/
-- erro: nenhum
-
-### PASS kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups
-- titulo: Kontsevich graph homology and stable cohomology of automorphism groups
+### PASS gromov-hyperbolic-groups-and-boundary-homeomorphisms-under-quasi-isometry
+- titulo: Gromov hyperbolic groups and boundary homeomorphisms under quasi isometry
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-hyperbolic-groups-and-boundary-homeomorphisms-under-quasi-isometry/
 - erro: nenhum
 
-### PASS graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules
-- titulo: Graph colouring heuristics for examination seating plans under distancing rules
+### PASS margulis-superrigidity-and-arithmeticity-of-higher-rank-lattices
+- titulo: Margulis superrigidity and arithmeticity of higher rank lattices
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-superrigidity-and-arithmeticity-of-higher-rank-lattices/
+- erro: nenhum
+
+### PASS analytical-chemists-english-method-validation-detection-limits
+- titulo: English for Analytical Chemists: Method Validation, Detection Limits and Laboratory Reports
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/analytical-chemists-english-method-validation-detection-limits/
+- erro: nenhum
+
+### PASS lindenstrauss-entropy-and-measure-rigidity-under-diagonal-actions
+- titulo: Lindenstrauss entropy and measure rigidity under diagonal actions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lindenstrauss-entropy-and-measure-rigidity-under-diagonal-actions/
+- erro: nenhum
+
+### PASS data-augmentation-limits-for-rare-bat-echolocation-recognition-in-cave-entrance-surveys
+- titulo: Data augmentation limits for rare bat echolocation recognition in cave entrance surveys
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/data-augmentation-limits-for-rare-bat-echolocation-recognition-in-cave-entrance-surveys/
 - erro: nenhum
 
-### PASS xerography-carlson-haloid-photocopying-office-1938-1960
-- titulo: Xerography and the Photocopier: Carlson, Haloid and the Office, 1938-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/xerography-carlson-haloid-photocopying-office-1938-1960/
-- erro: nenhum
-
-### PASS jodrell-bank-lovell-radio-astronomy-telescope-1945-1960
-- titulo: Jodrell Bank and Lovell: Radio Astronomy, Wartime Radar and a Giant Telescope, 1945-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jodrell-bank-lovell-radio-astronomy-telescope-1945-1960/
+### PASS shark-sighting-beach-notices-english-closures-patrol-drones-reopening
+- titulo: Shark Sighting Beach Notices in English: Closures, Patrol Drones and Reopening Criteria
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/shark-sighting-beach-notices-english-closures-patrol-drones-reopening/
 - erro: nenhum

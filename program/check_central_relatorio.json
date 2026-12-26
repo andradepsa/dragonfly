@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 20:53:43 -03",
+  "gerado_em": "2026-12-25 21:02:54 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20547,
+    "catalogo_total": 20557,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 23,
     "falharam": 2,
-    "restantes": 18574
+    "restantes": 18561
   },
   "prova": {
-    "resultado": "RESULT: 23/25 passed, 2 failed, remaining needing check: 18574",
+    "resultado": "RESULT: 23/25 passed, 2 failed, remaining needing check: 18561",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -59,10 +59,10 @@
       ]
     },
     {
-      "slug": "relative-trace-formulas-and-period-integrals-over-reductive-groups",
-      "title": "Relative trace formulas and period integrals over reductive groups",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/relative-trace-formulas-and-period-integrals-over-reductive-groups/",
+      "slug": "berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945",
+      "title": "The Berkeley Cyclotron: Lawrence, Accelerators and the Making of Big Science, 1929-1945",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -74,10 +74,10 @@
       "erros": []
     },
     {
-      "slug": "yun-springer-theory-and-global-gan-gross-prasad-conjectures",
-      "title": "Yun Springer theory and global Gan Gross Prasad conjectures",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/yun-springer-theory-and-global-gan-gross-prasad-conjectures/",
+      "slug": "drosophila-fly-room-morgan-genetics-columbia-1908-1935",
+      "title": "The Drosophila Fly Room: Morgan, Mutation and Genetics at Columbia, 1908-1935",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/drosophila-fly-room-morgan-genetics-columbia-1908-1935/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -89,10 +89,10 @@
       "erros": []
     },
     {
-      "slug": "hitchin-system-geometry-and-support-theorems-over-unitary-groups",
-      "title": "Hitchin system geometry and support theorems over unitary groups",
+      "slug": "morita-traces-and-johnson-cokernel-computations-for-torelli-groups",
+      "title": "Morita traces and Johnson cokernel computations for Torelli groups",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hitchin-system-geometry-and-support-theorems-over-unitary-groups/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/morita-traces-and-johnson-cokernel-computations-for-torelli-groups/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -104,10 +104,145 @@
       "erros": []
     },
     {
-      "slug": "tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences",
-      "title": "Tabu search neighbourhoods for nurse roster repair after sickness absences",
+      "slug": "sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960",
+      "title": "Sacristans and Parish Churches: Ritual Labour, Keys and Devotion in Brazil, 1800-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970",
+      "title": "Tile Makers and Clay Roofs: Kilns, Moulds and Townscapes in Brazil, 1800-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960",
+      "title": "Chair Caners and Rattan Seats: Repair, Workshops and Domestic Furniture in Brazil, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "birman-exact-sequence-and-point-pushing-maps-on-surfaces",
+      "title": "Birman exact sequence and point pushing maps on surfaces",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/birman-exact-sequence-and-point-pushing-maps-on-surfaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stevedores-estivadores-docks-cargo-gangs-brazil-1880-1960",
+      "title": "Stevedores and Dock Gangs: Cargo, Unions and Port Cities in Brazil, 1880-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/stevedores-estivadores-docks-cargo-gangs-brazil-1880-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "canoe-builders-carpenters-river-transport-brazil-1800-1970",
+      "title": "Canoe Builders and River Carpenters: Dugouts, Planks and Transport in Brazil, 1800-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/canoe-builders-carpenters-river-transport-brazil-1800-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "piano-tuners-afinadores-salons-conservatories-brazil-1850-1960",
+      "title": "Piano Tuners and Salons: Tuning Forks, Conservatories and Domestic Music in Brazil, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/piano-tuners-afinadores-salons-conservatories-brazil-1850-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960",
+      "title": "Embroiderers and Needlework: Trousseaus, Convents and Piece Rates in Brazil, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mapping-class-group-actions-and-curve-complex-hyperbolicity",
+      "title": "Mapping class group actions and curve complex hyperbolicity",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mapping-class-group-actions-and-curve-complex-hyperbolicity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "memory-mapped-journal-replay-for-bakery-till-systems-after-power-cuts",
+      "title": "Memory mapped journal replay for bakery till systems after power cuts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/memory-mapped-journal-replay-for-bakery-till-systems-after-power-cuts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -119,10 +254,25 @@
       "erros": []
     },
     {
-      "slug": "arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals",
-      "title": "Arthur trace formula and endoscopic transfer of orbital integrals",
+      "slug": "efta-stockholm-convention-1960-free-trade-seven",
+      "title": "EFTA and the Stockholm Convention of 1960 in a Divided Europe",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/efta-stockholm-convention-1960-free-trade-seven/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "teichmuller-geodesics-and-weil-petersson-curvature-bounds",
+      "title": "Teichmuller geodesics and Weil Petersson curvature bounds",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/teichmuller-geodesics-and-weil-petersson-curvature-bounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -134,10 +284,10 @@
       "erros": []
     },
     {
-      "slug": "matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces",
-      "title": "Matsushima formula and Betti numbers of locally symmetric spaces",
+      "slug": "thurston-geometrization-and-dehn-surgery-on-knot-complements",
+      "title": "Thurston geometrization and Dehn surgery on knot complements",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/thurston-geometrization-and-dehn-surgery-on-knot-complements/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -149,115 +299,10 @@
       "erros": []
     },
     {
-      "slug": "taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations",
-      "title": "Taylor Wiles patching and modularity lifting theorems for Galois representations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases",
-      "title": "Breuil Mezard cycles and Serre weight conjectures in mod p cases",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fontaine-mazur-geometry-and-p-adic-galois-representations",
-      "title": "Fontaine Mazur geometry and p adic Galois representations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fontaine-mazur-geometry-and-p-adic-galois-representations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bloch-kato-exponential-maps-and-tamagawa-number-conjectures",
-      "title": "Bloch Kato exponential maps and Tamagawa number conjectures",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bloch-kato-exponential-maps-and-tamagawa-number-conjectures/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "beilinson-conjectures-and-special-l-values-at-integer-points",
-      "title": "Beilinson conjectures and special L values at integer points",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/beilinson-conjectures-and-special-l-values-at-integer-points/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "borel-regulator-maps-and-k-groups-of-number-rings",
-      "title": "Borel regulator maps and K groups of number rings",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/borel-regulator-maps-and-k-groups-of-number-rings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "novikov-conjecture-and-higher-signatures-under-homotopy-equivalence",
-      "title": "Novikov conjecture and higher signatures under homotopy equivalence",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-conjecture-and-higher-signatures-under-homotopy-equivalence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service",
-      "title": "Thread pool sizing for image thumbnail workers in a school photo service",
+      "slug": "dijkstra-heap-variants-for-wheelchair-route-planning-across-hilly-towns",
+      "title": "Dijkstra heap variants for wheelchair route planning across hilly towns",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dijkstra-heap-variants-for-wheelchair-route-planning-across-hilly-towns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -269,85 +314,10 @@
       "erros": []
     },
     {
-      "slug": "pcr-mullis-amplification-molecular-biology-1983-1993",
-      "title": "PCR and Mullis: Amplifying DNA and Remaking Molecular Biology, 1983-1993",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pcr-mullis-amplification-molecular-biology-1983-1993/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ocean-drilling-glomar-challenger-plate-tectonics-1968-1983",
-      "title": "Ocean Drilling and Glomar Challenger: Sediments, Ages and Plate Tectonics, 1968-1983",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ocean-drilling-glomar-challenger-plate-tectonics-1968-1983/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arxiv-ginsparg-preprint-physics-communication-1991-2010",
-      "title": "arXiv and Ginsparg: Preprints and the Transformation of Physics Communication, 1991-2010",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/arxiv-ginsparg-preprint-physics-communication-1991-2010/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fortran-backus-compiler-scientific-computing-1954-1966",
-      "title": "FORTRAN and Backus: The Compiler and Scientific Computing, 1954-1966",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fortran-backus-compiler-scientific-computing-1954-1966/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fibre-optics-kao-glass-transparency-telecommunications-1966-1988",
-      "title": "Fibre Optics and Kao: Glass Transparency and the Telecommunications Revolution, 1966-1988",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fibre-optics-kao-glass-transparency-telecommunications-1966-1988/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups",
-      "title": "Kontsevich graph homology and stable cohomology of automorphism groups",
+      "slug": "gromov-hyperbolic-groups-and-boundary-homeomorphisms-under-quasi-isometry",
+      "title": "Gromov hyperbolic groups and boundary homeomorphisms under quasi isometry",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-hyperbolic-groups-and-boundary-homeomorphisms-under-quasi-isometry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +329,55 @@
       "erros": []
     },
     {
-      "slug": "graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules",
-      "title": "Graph colouring heuristics for examination seating plans under distancing rules",
+      "slug": "margulis-superrigidity-and-arithmeticity-of-higher-rank-lattices",
+      "title": "Margulis superrigidity and arithmeticity of higher rank lattices",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-superrigidity-and-arithmeticity-of-higher-rank-lattices/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "analytical-chemists-english-method-validation-detection-limits",
+      "title": "English for Analytical Chemists: Method Validation, Detection Limits and Laboratory Reports",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/analytical-chemists-english-method-validation-detection-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lindenstrauss-entropy-and-measure-rigidity-under-diagonal-actions",
+      "title": "Lindenstrauss entropy and measure rigidity under diagonal actions",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lindenstrauss-entropy-and-measure-rigidity-under-diagonal-actions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "data-augmentation-limits-for-rare-bat-echolocation-recognition-in-cave-entrance-surveys",
+      "title": "Data augmentation limits for rare bat echolocation recognition in cave entrance surveys",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/data-augmentation-limits-for-rare-bat-echolocation-recognition-in-cave-entrance-surveys/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,25 +389,10 @@
       "erros": []
     },
     {
-      "slug": "xerography-carlson-haloid-photocopying-office-1938-1960",
-      "title": "Xerography and the Photocopier: Carlson, Haloid and the Office, 1938-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/xerography-carlson-haloid-photocopying-office-1938-1960/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jodrell-bank-lovell-radio-astronomy-telescope-1945-1960",
-      "title": "Jodrell Bank and Lovell: Radio Astronomy, Wartime Radar and a Giant Telescope, 1945-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/jodrell-bank-lovell-radio-astronomy-telescope-1945-1960/",
+      "slug": "shark-sighting-beach-notices-english-closures-patrol-drones-reopening",
+      "title": "Shark Sighting Beach Notices in English: Closures, Patrol Drones and Reopening Criteria",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/shark-sighting-beach-notices-english-closures-patrol-drones-reopening/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
