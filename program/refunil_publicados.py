@@ -131,9 +131,21 @@ def main():
         if "--local" in sys.argv:
             local = pathlib.Path(sys.argv[sys.argv.index("--local") + 1]).resolve()
     if local:
-        arts = json.loads((local / "articles.json").read_text(encoding="utf-8"))
-        reg = json.loads((local / "identifier-registry.json")
-                         .read_text(encoding="utf-8"))["articles"]
+        # Caminho real do indice na raiz da disciplina; se articles.json
+        # faltar, usa identifier-registry.json / articles-index (shards).
+        reg_p = local / "identifier-registry.json"
+        reg = (json.loads(reg_p.read_text(encoding="utf-8"))["articles"]
+               if reg_p.exists() else {})
+        if (local / "articles.json").exists():
+            arts = json.loads((local / "articles.json").read_text(encoding="utf-8"))
+        elif reg:
+            arts = list(reg.values())
+        else:
+            idx = json.loads((local / "articles-index.json").read_text(encoding="utf-8"))
+            arts = []
+            for shard in idx.get("shards", []):
+                arts += json.loads((local / shard).read_text(encoding="utf-8"))
+            reg = {a["slug"]: a for a in arts}
         estado_p = local / "refunil-estado.json"
     else:
         raw = f"https://raw.githubusercontent.com/andradepsa/{repo}/main"
