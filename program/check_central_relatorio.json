@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 22:31:34 -03",
+  "gerado_em": "2026-12-25 22:35:16 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20816,
+    "catalogo_total": 20835,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18488
+    "restantes": 18485
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18488",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18485",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,25 +77,10 @@
       ]
     },
     {
-      "slug": "spoiler-tags-content-warnings-english-online-communities",
-      "title": "Spoiler Tags and Content Warnings in English Online Communities",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/spoiler-tags-content-warnings-english-online-communities/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions",
-      "title": "Electroplating copper onto steel substrates from acidic copper sulfate bath solutions",
+      "slug": "gas-chromatography-retention-behaviour-of-homologous-alkanes-on-nonpolar-stationary-phases",
+      "title": "Gas chromatography retention behaviour of homologous alkanes on nonpolar stationary phases",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gas-chromatography-retention-behaviour-of-homologous-alkanes-on-nonpolar-stationary-phases/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -107,40 +92,10 @@
       "erros": []
     },
     {
-      "slug": "conclusion-sections-english-university-essays-synthesis-implications",
-      "title": "Conclusion Sections in English University Essays: Synthesis and Implications",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/conclusion-sections-english-university-essays-synthesis-implications/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sealing-a-bath-edge-with-a-bead-of-silicone",
-      "title": "Sealing a bath edge with a bead of silicone",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sealing-a-bath-edge-with-a-bead-of-silicone/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sack-scoreboard-recovery-for-satellite-links-serving-island-clinics",
-      "title": "SACK scoreboard recovery for satellite links serving island clinics",
+      "slug": "shard-rebalancing-throttles-for-municipal-archive-search-clusters-during-ingest",
+      "title": "Shard rebalancing throttles for municipal archive search clusters during ingest",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sack-scoreboard-recovery-for-satellite-links-serving-island-clinics/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/shard-rebalancing-throttles-for-municipal-archive-search-clusters-during-ingest/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -152,55 +107,10 @@
       "erros": []
     },
     {
-      "slug": "group-project-reports-english-contribution-statements-fair-assessment",
-      "title": "Contribution Statements in English Group Project Reports for Fair Assessment",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/group-project-reports-english-contribution-statements-fair-assessment/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "literature-review-gap-statements-english-doctoral-proposals",
-      "title": "Gap Statements in Literature Reviews for English Doctoral Proposals",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/literature-review-gap-statements-english-doctoral-proposals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "discussion-sections-claim-calibration-english-journal-articles",
-      "title": "Claim Calibration in Discussion Sections of English Journal Articles",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/discussion-sections-claim-calibration-english-journal-articles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation",
-      "title": "Mass spectrometry fragmentation patterns of aliphatic alcohols under electron ionisation",
+      "slug": "chromatographic-separation-of-plant-pigments-on-silica-gel-columns-with-acetone-eluents",
+      "title": "Chromatographic separation of plant pigments on silica gel columns with acetone eluents",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chromatographic-separation-of-plant-pigments-on-silica-gel-columns-with-acetone-eluents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -212,25 +122,10 @@
       "erros": []
     },
     {
-      "slug": "traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone",
-      "title": "Yellow, red, green: the traffic-light reaction of indigo carmine, alkaline glucose and air",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fixing-a-squeaky-floorboard-with-a-countersunk-screw",
-      "title": "Fixing a squeaky floorboard with a countersunk screw",
+      "slug": "hanging-a-gallery-wall-of-picture-frames-in-a-hallway",
+      "title": "Hanging a gallery wall of picture frames in a hallway",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fixing-a-squeaky-floorboard-with-a-countersunk-screw/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-gallery-wall-of-picture-frames-in-a-hallway/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -242,145 +137,10 @@
       "erros": []
     },
     {
-      "slug": "vegetable-box-notes-english-substitutions-pickup-windows-missed-shares",
-      "title": "Vegetable Box Notes in English: Substitutions, Pickup Windows and Missed Shares",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/vegetable-box-notes-english-substitutions-pickup-windows-missed-shares/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pick-your-own-fields-english-row-rules-weighing-payment-gate",
-      "title": "Pick Your Own Fields in English: Row Rules, Weighing and Payment at the Gate",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pick-your-own-fields-english-row-rules-weighing-payment-gate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "milk-collection-points-english-chilling-times-rejected-cans-hygiene",
-      "title": "Milk Collection Points in English: Chilling Times, Rejected Cans and Hygiene Checks",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/milk-collection-points-english-chilling-times-rejected-cans-hygiene/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manure-compost-deliveries-english-loads-access-tracks-tipping-places",
-      "title": "Manure and Compost Deliveries in English: Loads, Access Tracks and Tipping Places",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/manure-compost-deliveries-english-loads-access-tracks-tipping-places/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "livestock-auction-english-bidding-live-weights-health-declarations",
-      "title": "Livestock Auction English: Bidding, Live Weights and Health Declarations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/livestock-auction-english-bidding-live-weights-health-declarations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "irrigation-rota-notices-english-canal-turns-drought-restrictions",
-      "title": "Irrigation Rota Notices in English: Canal Turns, Drought Restrictions and Gate Times",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/irrigation-rota-notices-english-canal-turns-drought-restrictions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "infrared-absorption-bands-of-carbonyl-groups-in-ketones-esters-and-amides-compared",
-      "title": "Infrared absorption bands of carbonyl groups in ketones esters and amides compared",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/infrared-absorption-bands-of-carbonyl-groups-in-ketones-esters-and-amides-compared/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "honey-jar-labels-english-floral-source-moisture-crystallisation",
-      "title": "Honey Jar Labels in English: Floral Source, Moisture and Crystallisation Advice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/honey-jar-labels-english-floral-source-moisture-crystallisation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nuclear-magnetic-resonance-chemical-shifts-of-aromatic-protons-in-substituted-benzene-derivatives",
-      "title": "Nuclear magnetic resonance chemical shifts of aromatic protons in substituted benzene derivatives",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nuclear-magnetic-resonance-chemical-shifts-of-aromatic-protons-in-substituted-benzene-derivatives/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements",
-      "title": "Maori pa fortifications and kumara storage pits in Waikato settlements",
+      "slug": "transistor-radios-battery-listening-rural-brazil-1955-1985",
+      "title": "Transistor Radios and Battery Listening in Rural Brazil, 1955-1985",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/transistor-radios-battery-listening-rural-brazil-1955-1985/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +152,250 @@
       "erros": []
     },
     {
-      "slug": "cleaning-oven-racks-in-a-bath-of-hot-soapy-water",
-      "title": "Cleaning oven racks in a bath of hot soapy water",
+      "slug": "embrafilme-state-finance-brazilian-film-distribution-1969-1990",
+      "title": "Embrafilme State Finance and Brazilian Film Distribution, 1969-1990",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/embrafilme-state-finance-brazilian-film-distribution-1969-1990/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spectrophotometric-assay-of-iron-thiocyanate-colour-intensity-across-concentration-series",
+      "title": "Spectrophotometric assay of iron thiocyanate colour intensity across concentration series",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/spectrophotometric-assay-of-iron-thiocyanate-colour-intensity-across-concentration-series/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "o-pasquim-satire-alternative-journalism-dictatorship-1969-1991",
+      "title": "O Pasquim Satire and Alternative Journalism under Dictatorship, 1969-1991",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/o-pasquim-satire-alternative-journalism-dictatorship-1969-1991/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trio-eletrico-trucks-axe-carnival-music-salvador-1950-2000",
+      "title": "Trio Eletrico Trucks and Axe Carnival Music in Salvador, 1950-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/trio-eletrico-trucks-axe-carnival-music-salvador-1950-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tambor-de-crioula-drummers-circle-dance-maranhao-1900-2000",
+      "title": "Tambor de Crioula Drummers and Circle Dance in Maranhao, 1900-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tambor-de-crioula-drummers-circle-dance-maranhao-1900-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "potentiometric-titration-curves-for-polyprotic-acids-measured-with-glass-electrode-assemblies",
+      "title": "Potentiometric titration curves for polyprotic acids measured with glass electrode assemblies",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/potentiometric-titration-curves-for-polyprotic-acids-measured-with-glass-electrode-assemblies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ecn-marking-thresholds-for-dormitory-video-calls-on-shared-uplinks",
+      "title": "ECN marking thresholds for dormitory video calls on shared uplinks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ecn-marking-thresholds-for-dormitory-video-calls-on-shared-uplinks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "veracruz-fleet-fairs-silver-cochineal-1560-1770",
+      "title": "Veracruz Fleet Fairs, Silver and Cochineal, 1560-1770",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/veracruz-fleet-fairs-silver-cochineal-1560-1770/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gravimetric-determination-of-sulfate-as-barium-sulfate-precipitate-from-mine-drainage-samples",
+      "title": "Gravimetric determination of sulfate as barium sulfate precipitate from mine drainage samples",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gravimetric-determination-of-sulfate-as-barium-sulfate-precipitate-from-mine-drainage-samples/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "folding-dumpling-wrappers-around-a-cabbage-filling",
+      "title": "Folding dumpling wrappers around a cabbage filling",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-oven-racks-in-a-bath-of-hot-soapy-water/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/folding-dumpling-wrappers-around-a-cabbage-filling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zone-map-pruning-for-solar-generation-archives-queried-by-season",
+      "title": "Zone map pruning for solar generation archives queried by season",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/zone-map-pruning-for-solar-generation-archives-queried-by-season/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "benin-city-brass-ivory-atlantic-diplomacy-1485-1700",
+      "title": "Benin City Brass, Ivory and Atlantic Diplomacy, 1485-1700",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/benin-city-brass-ivory-atlantic-diplomacy-1485-1700/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lyon-silk-workshops-fair-credit-1463-1620",
+      "title": "Lyon Silk Workshops, Fairs and Credit, 1463-1620",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lyon-silk-workshops-fair-credit-1463-1620/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "amsterdam-exchange-bank-payments-1609-1795",
+      "title": "Amsterdam Exchange Bank and Global Payments, 1609-1795",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/amsterdam-exchange-bank-payments-1609-1795/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clarifying-butter-by-skimming-milk-solids-from-the-surface",
+      "title": "Clarifying butter by skimming milk solids from the surface",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/clarifying-butter-by-skimming-milk-solids-from-the-surface/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hormuz-customs-pearls-horses-gulf-trade-1507-1622",
+      "title": "Hormuz Customs, Pearls and Horses in Gulf Trade, 1507-1622",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hormuz-customs-pearls-horses-gulf-trade-1507-1622/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quanzhou-maritime-customs-song-yuan-trade-1087-1368",
+      "title": "Quanzhou Maritime Customs and Song-Yuan Ocean Trade, 1087-1368",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/quanzhou-maritime-customs-song-yuan-trade-1087-1368/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
