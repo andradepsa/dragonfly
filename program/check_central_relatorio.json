@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:15:02 -03",
+  "gerado_em": "2026-12-26 09:20:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22025,
+    "catalogo_total": 22050,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18811
+    "restantes": 18828
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18811",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18828",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,115 +329,115 @@
       ]
     },
     {
-      "slug": "bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems",
-      "title": "BDF multistep formulas and variable order stepping for decay problems",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "levar-a-serio-and-the-joke-that-landed-as-a-promise",
-      "title": "Levar a serio and the joke that landed as a promise",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/levar-a-serio-and-the-joke-that-landed-as-a-promise/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "levar-em-conta-and-the-budget-that-remembers-the-rent-first",
-      "title": "Levar em conta and the budget that remembers the rent first",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/levar-em-conta-and-the-budget-that-remembers-the-rent-first/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end",
-      "title": "Adverbs placed inside to verb phrases in mission statements drafted by charity trustees at year end",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking",
-      "title": "Steam dealumination of zeolite Y and mesopore acidity in vacuum gas oil cracking",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn",
-      "title": "Faroe fjord tidal races and salmon cage moorings near Torshavn",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "walking-an-elderly-neighbour-dog-during-icy-weather",
-      "title": "Walking an elderly neighbour dog during icy weather",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/walking-an-elderly-neighbour-dog-during-icy-weather/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seed-dormancy-germination-cues",
-      "title": "Seed Dormancy Germination Cues and Soil Seed Banks",
+      "slug": "seed-dispersal-frugivore-gut-passage-germination",
+      "title": "Frugivore Gut Passage Scarifies Seeds and Deposits Them Away from Parents",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dormancy-germination-cues/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-frugivore-gut-passage-germination/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mesh-reduction-for-heritage-building-scans-in-classrooms",
+      "title": "Mesh reduction for heritage building scans in classrooms",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mesh-reduction-for-heritage-building-scans-in-classrooms/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "credit-card-billing-disputes-english-chargebacks-interest-minimum-payments",
+      "title": "Credit Card Billing Disputes in English: Chargebacks, Interest and Minimum Payments",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/credit-card-billing-disputes-english-chargebacks-interest-minimum-payments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "emma-and-matchmaking-errors-corrected-by-humiliation-in-austen",
+      "title": "Emma and matchmaking errors corrected by humiliation in Austen",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/emma-and-matchmaking-errors-corrected-by-humiliation-in-austen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "freezing-leftover-soup-in-labelled-portions-for-busy-evenings",
+      "title": "Freezing leftover soup in labelled portions for busy evenings",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/freezing-leftover-soup-in-labelled-portions-for-busy-evenings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links",
+      "title": "Proof carrying code checks for irrigation pump controllers updated over LoRa links",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "campus-writing-centre-sessions-english-draft-goals-tutor-dialogue",
+      "title": "Campus Writing Centre Sessions in English: Draft Goals and Tutor Dialogue",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/campus-writing-centre-sessions-english-draft-goals-tutor-dialogue/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mural-commission-briefs-english-neighbourhood-walls-consent-maintenance",
+      "title": "Mural Commission Briefs in English: Neighbourhood Walls, Consent, Meaning and Maintenance",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mural-commission-briefs-english-neighbourhood-walls-consent-maintenance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

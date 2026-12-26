@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:15:02 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:20:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22025
+- catalogo_total: 22050
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:15:02 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18811
+- restantes: 18828
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18811
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18828
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:15:02 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems
-- titulo: BDF multistep formulas and variable order stepping for decay problems
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bdf-multistep-formulas-and-variable-order-stepping-for-decay-problems/
-- erro: nenhum
-
-### PASS levar-a-serio-and-the-joke-that-landed-as-a-promise
-- titulo: Levar a serio and the joke that landed as a promise
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/levar-a-serio-and-the-joke-that-landed-as-a-promise/
-- erro: nenhum
-
-### PASS levar-em-conta-and-the-budget-that-remembers-the-rent-first
-- titulo: Levar em conta and the budget that remembers the rent first
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/levar-em-conta-and-the-budget-that-remembers-the-rent-first/
-- erro: nenhum
-
-### PASS adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end
-- titulo: Adverbs placed inside to verb phrases in mission statements drafted by charity trustees at year end
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/adverbs-placed-inside-to-verb-phrases-in-mission-statements-drafted-by-charity-trustees-at-year-end/
-- erro: nenhum
-
-### PASS steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking
-- titulo: Steam dealumination of zeolite Y and mesopore acidity in vacuum gas oil cracking
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking/
-- erro: nenhum
-
-### PASS faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn
-- titulo: Faroe fjord tidal races and salmon cage moorings near Torshavn
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/faroe-fjord-tidal-races-and-salmon-cage-moorings-near-torshavn/
-- erro: nenhum
-
-### PASS walking-an-elderly-neighbour-dog-during-icy-weather
-- titulo: Walking an elderly neighbour dog during icy weather
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/walking-an-elderly-neighbour-dog-during-icy-weather/
-- erro: nenhum
-
-### PASS seed-dormancy-germination-cues
-- titulo: Seed Dormancy Germination Cues and Soil Seed Banks
+### PASS seed-dispersal-frugivore-gut-passage-germination
+- titulo: Frugivore Gut Passage Scarifies Seeds and Deposits Them Away from Parents
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/seed-dormancy-germination-cues/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-frugivore-gut-passage-germination/
+- erro: nenhum
+
+### PASS mesh-reduction-for-heritage-building-scans-in-classrooms
+- titulo: Mesh reduction for heritage building scans in classrooms
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mesh-reduction-for-heritage-building-scans-in-classrooms/
+- erro: nenhum
+
+### PASS credit-card-billing-disputes-english-chargebacks-interest-minimum-payments
+- titulo: Credit Card Billing Disputes in English: Chargebacks, Interest and Minimum Payments
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/credit-card-billing-disputes-english-chargebacks-interest-minimum-payments/
+- erro: nenhum
+
+### PASS emma-and-matchmaking-errors-corrected-by-humiliation-in-austen
+- titulo: Emma and matchmaking errors corrected by humiliation in Austen
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/emma-and-matchmaking-errors-corrected-by-humiliation-in-austen/
+- erro: nenhum
+
+### PASS freezing-leftover-soup-in-labelled-portions-for-busy-evenings
+- titulo: Freezing leftover soup in labelled portions for busy evenings
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/freezing-leftover-soup-in-labelled-portions-for-busy-evenings/
+- erro: nenhum
+
+### PASS proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links
+- titulo: Proof carrying code checks for irrigation pump controllers updated over LoRa links
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links/
+- erro: nenhum
+
+### PASS campus-writing-centre-sessions-english-draft-goals-tutor-dialogue
+- titulo: Campus Writing Centre Sessions in English: Draft Goals and Tutor Dialogue
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/campus-writing-centre-sessions-english-draft-goals-tutor-dialogue/
+- erro: nenhum
+
+### PASS mural-commission-briefs-english-neighbourhood-walls-consent-maintenance
+- titulo: Mural Commission Briefs in English: Neighbourhood Walls, Consent, Meaning and Maintenance
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/mural-commission-briefs-english-neighbourhood-walls-consent-maintenance/
 - erro: nenhum
