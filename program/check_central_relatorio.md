@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:53:53 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:00:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22468
+- catalogo_total: 22476
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:53:53 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS navigation-araguaia-river-steamers-rapids-frontier-trade-1860-1930
-- titulo: Navigation on the Araguaia River: Steamers, Rapids and Frontier Trade, 1860-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/navigation-araguaia-river-steamers-rapids-frontier-trade-1860-1930/
-- erro: nenhum
-
-### PASS cattle-ranching-pantanal-floods-peons-wetland-estates-1850-1950
-- titulo: Cattle Ranching in the Pantanal: Floods, Peons and Wetland Estates, 1850-1950
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cattle-ranching-pantanal-floods-peons-wetland-estates-1850-1950/
-- erro: nenhum
-
-### PASS nominalised-verbs-in-council-minutes-about-road-resurfacing-delays
-- titulo: Nominalised verbs in council minutes about road resurfacing delays
+### PASS exclamative-what-phrases-in-crowd-reactions-at-village-cricket-matches
+- titulo: Exclamative what phrases in crowd reactions at village cricket matches
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/nominalised-verbs-in-council-minutes-about-road-resurfacing-delays/
+- url: https://andradepsa.github.io/dragonfly-english/articles/exclamative-what-phrases-in-crowd-reactions-at-village-cricket-matches/
 - erro: nenhum
 
-### PASS plasmonic-nanocavity-strong-coupling-in-gold-nanoparticle-on-mirror-geometries
-- titulo: Plasmonic nanocavity strong coupling in gold nanoparticle on mirror geometries
+### PASS metasurface-beam-steering-losses-in-amorphous-silicon-nanopillar-arrays-at-telecom-wavelengths
+- titulo: Metasurface beam steering losses in amorphous silicon nanopillar arrays at telecom wavelengths
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanocavity-strong-coupling-in-gold-nanoparticle-on-mirror-geometries/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-losses-in-amorphous-silicon-nanopillar-arrays-at-telecom-wavelengths/
 - erro: nenhum
 
-### PASS peoples-upper-xingu-first-contacts-villas-boas-park-creation-1943-1961
-- titulo: Peoples of the Upper Xingu: First Contacts, the Villas Boas Brothers and Park Creation, 1943-1961
+### PASS jesuit-missions-tocantins-river-aldeias-cattle-indigenous-diplomacy-1650-1759
+- titulo: Jesuit Missions on the Tocantins River: Aldeias, Cattle and Indigenous Diplomacy, 1650-1759
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/peoples-upper-xingu-first-contacts-villas-boas-park-creation-1943-1961/
+- url: https://andradepsa.github.io/dragonfly-history/articles/jesuit-missions-tocantins-river-aldeias-cattle-indigenous-diplomacy-1650-1759/
 - erro: nenhum
 
-### PASS march-to-west-vargas-colonisation-frontier-propaganda-central-brazil-1938-1945
-- titulo: The March to the West: Vargas, Colonisation and Frontier Propaganda in Central Brazil, 1938-1945
+### PASS gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800
+- titulo: Gold Mining in Goias: Enslaved Labour, River Placers and Vila Boa, 1725-1800
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/march-to-west-vargas-colonisation-frontier-propaganda-central-brazil-1938-1945/
+- url: https://andradepsa.github.io/dragonfly-history/articles/gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800/
 - erro: nenhum
 
-### PASS resonance-sensing-in-titanium-dioxide-nanodisk-arrays-under-aqueous-immersion
-- titulo: Resonance sensing in titanium dioxide nanodisk arrays under aqueous immersion
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/resonance-sensing-in-titanium-dioxide-nanodisk-arrays-under-aqueous-immersion/
-- erro: nenhum
-
-### PASS candangos-built-brasilia-migration-camps-labour-new-capital-1956-1960
-- titulo: Candangos Who Built Brasilia: Migration, Camps and Labour in the New Capital, 1956-1960
+### PASS rubber-soldiers-acre-seringueiro-families-wartime-mobilisation-1942-1945
+- titulo: Rubber Soldiers of Acre: Seringueiro Families, Wartime Mobilisation and Forest Memory, 1942-1945
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/candangos-built-brasilia-migration-camps-labour-new-capital-1956-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/rubber-soldiers-acre-seringueiro-families-wartime-mobilisation-1942-1945/
+- erro: nenhum
+
+### PASS changing-a-car-wheel-on-level-ground-safely
+- titulo: Changing a car wheel on level ground safely
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-wheel-on-level-ground-safely/
+- erro: nenhum
+
+### PASS polishing-leather-boots-with-wax-and-a-horsehair-brush
+- titulo: Polishing leather boots with wax and a horsehair brush
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/polishing-leather-boots-with-wax-and-a-horsehair-brush/
+- erro: nenhum
+
+### PASS polynesian-wayfinding-star-compass-pacific-settlement
+- titulo: Polynesian Wayfinding: Star Compasses, Swells and the Settlement of the Pacific
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/polynesian-wayfinding-star-compass-pacific-settlement/
 - erro: nenhum
