@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 23:21:47 -03",
+  "gerado_em": "2026-12-25 23:28:09 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20933,
+    "catalogo_total": 20948,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 17,
-    "falharam": 8,
-    "restantes": 18412
+    "passaram": 16,
+    "falharam": 9,
+    "restantes": 18410
   },
   "prova": {
-    "resultado": "RESULT: 17/25 passed, 8 failed, remaining needing check: 18412",
+    "resultado": "RESULT: 16/25 passed, 9 failed, remaining needing check: 18410",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -149,216 +149,6 @@
       ]
     },
     {
-      "slug": "gas-leak-evacuation-english-tenants-meter-isolation-ventilation",
-      "title": "Gas Leak Evacuation English for Tenants: Meter Isolation, Ventilation and Safe Re-Entry",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/gas-leak-evacuation-english-tenants-meter-isolation-ventilation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mountain-rescue-callout-english-casualty-location-grid-references",
-      "title": "Mountain Rescue Callout English: Casualty Location, Grid References and Team Briefings",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/mountain-rescue-callout-english-casualty-location-grid-references/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "befriending-telephone-service-english-lonely-older-callers",
-      "title": "Befriending Telephone Service English: Weekly Calls, Boundaries and Noticing Change",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/befriending-telephone-service-english-lonely-older-callers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bereavement-support-group-english-listening-ground-rules-silence",
-      "title": "Bereavement Support Group English: Listening Skills, Ground Rules and Comfortable Silence",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bereavement-support-group-english-listening-ground-rules-silence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "night-shelter-welcome-desk-english-bed-allocation-safeguarding",
-      "title": "Night Shelter Welcome Desk English: Bed Allocation, House Rules and Safeguarding Conversations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/night-shelter-welcome-desk-english-bed-allocation-safeguarding/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "naloxone-peer-outreach-english-overdose-reversal-conversations",
-      "title": "Naloxone Peer Outreach English: Overdose Reversal, Rescue Breathing and Non-Judgemental Talk",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/naloxone-peer-outreach-english-overdose-reversal-conversations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "burns-scalds-first-aid-english-kitchen-cooling-covering-referral",
-      "title": "Burns and Scalds First Aid English in Kitchens: Cooling, Covering and Referral Decisions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/burns-scalds-first-aid-english-kitchen-cooling-covering-referral/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "choking-first-aid-english-restaurant-staff-back-blows-thrusts",
-      "title": "Choking First Aid English for Restaurant Staff: Back Blows, Thrusts and Calling for Help",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/choking-first-aid-english-restaurant-staff-back-blows-thrusts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anaphylaxis-auto-injector-english-school-staff-adrenaline-steps",
-      "title": "Anaphylaxis Auto-Injector English for School Staff: Adrenaline Steps and Calm Instructions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/anaphylaxis-auto-injector-english-school-staff-adrenaline-steps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fatimid-mint-output-and-gold-dinar-circulation-in-cairo-markets",
-      "title": "Fatimid mint output and gold dinar circulation in Cairo markets",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fatimid-mint-output-and-gold-dinar-circulation-in-cairo-markets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dewey-decimal-classification-library-order-1876-1931",
-      "title": "Dewey Decimal Classification and the Ordering of Library Knowledge, 1876-1931",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dewey-decimal-classification-library-order-1876-1931/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jet-engine-whittle-von-ohain-turbojet-1937-1952",
-      "title": "Whittle, von Ohain and the Parallel Invention of the Turbojet Engine, 1937-1952",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/jet-engine-whittle-von-ohain-turbojet-1937-1952/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heian-court-diaries-and-shoen-estate-petitions-in-kyoto-provinces",
-      "title": "Heian court diaries and shoen estate petitions in Kyoto provinces",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/heian-court-diaries-and-shoen-estate-petitions-in-kyoto-provinces/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ipcc-assessment-climate-science-policy-interface-1988-2007",
-      "title": "The IPCC Assessment Process and the Climate Science-Policy Interface, 1988-2007",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ipcc-assessment-climate-science-policy-interface-1988-2007/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "crispr-cas9-genome-editing-discovery-2012-2020",
       "title": "CRISPR-Cas9 Genome Editing from Bacterial Immunity to Programmable Tool, 2012-2020",
       "discipline": "Dragonfly History",
@@ -377,10 +167,10 @@
       ]
     },
     {
-      "slug": "iso-container-standardisation-intermodal-freight-1956-1972",
-      "title": "ISO Container Standardisation and the Remaking of Intermodal Freight, 1956-1972",
+      "slug": "international-space-station-partnership-assembly-1998-2011",
+      "title": "The International Space Station Partnership and Assembly in Orbit, 1998-2011",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/iso-container-standardisation-intermodal-freight-1956-1972/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/international-space-station-partnership-assembly-1998-2011/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +182,10 @@
       "erros": []
     },
     {
-      "slug": "chicago-convention-icao-civil-aviation-order-1944-1947",
-      "title": "The Chicago Convention, ICAO and the Making of Civil Aviation Order, 1944-1947",
+      "slug": "gps-navstar-satellite-navigation-civilian-access-1978-2000",
+      "title": "GPS Navstar Satellite Navigation and the Politics of Civilian Access, 1978-2000",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chicago-convention-icao-civil-aviation-order-1944-1947/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/gps-navstar-satellite-navigation-civilian-access-1978-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +197,223 @@
       "erros": []
     },
     {
-      "slug": "plate-tectonics-revolution-seafloor-spreading-1960-1968",
-      "title": "The Plate Tectonics Revolution and Seafloor Spreading Evidence, 1960-1968",
+      "slug": "hubble-space-telescope-servicing-missions-optics-repair-1990-2009",
+      "title": "Hubble Space Telescope Servicing Missions and the Repair of Orbital Optics, 1990-2009",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/plate-tectonics-revolution-seafloor-spreading-1960-1968/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hubble-space-telescope-servicing-missions-optics-repair-1990-2009/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000",
+      "title": "Extractive Reserves and Rubber Tapper Rights in Brazilian Amazonia, 1985-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fundeb-education-finance-municipal-schooling-brazil-2007-2020",
+      "title": "FUNDEB Education Finance and Municipal Schooling in Brazil, 2007-2020",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fundeb-education-finance-municipal-schooling-brazil-2007-2020/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fiscal-responsibility-law-municipal-budgets-brazil-2000-2012",
+      "title": "The Fiscal Responsibility Law and Municipal Budgets in Brazil, 2000-2012",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fiscal-responsibility-law-municipal-budgets-brazil-2000-2012/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "national-water-agency-river-basin-governance-brazil-2000-2015",
+      "title": "The National Water Agency and River Basin Governance in Brazil, 2000-2015",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/national-water-agency-river-basin-governance-brazil-2000-2015/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994",
+      "title": "Embraer from State Aircraft Enterprise to Privatised Exporter in Brazil, 1969-1994",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "inflation-targeting-central-bank-credibility-brazil-1999-2010",
+      "title": "Inflation Targeting and Central Bank Credibility in Brazil, 1999-2010",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/inflation-targeting-central-bank-credibility-brazil-1999-2010/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014",
+      "title": "Bolsa Familia Conditional Cash Transfers and Municipal Administration in Brazil, 2003-2014",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ibama-federal-environmental-enforcement-brazil-1989-2002",
+      "title": "IBAMA and Federal Environmental Enforcement in Brazil, 1989-2002",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ibama-federal-environmental-enforcement-brazil-1989-2002/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire",
+      "title": "The Iran-Iraq War, 1980-1988: Shatt al-Arab, Chemical Weapons and Ceasefire",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "six-day-war-1967-resolution-242-territory-diplomacy",
+      "title": "June 1967 and Resolution 242: Territory, Security and Ambiguous Diplomacy",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/six-day-war-1967-resolution-242-territory-diplomacy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spanish-civil-war-nonintervention-committee-1936-1939-diplomacy",
+      "title": "Non-Intervention in Spain, 1936-1939: Committee Diplomacy during Civil War",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/spanish-civil-war-nonintervention-committee-1936-1939-diplomacy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq",
+      "title": "Abbasid tax farms and canal dredging crews in the Sawad of Iraq",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "construction-method-statements-in-english-sequence-plant-and-hold-points",
+      "title": "Construction Method Statements in English: Sequence, Plant and Hold Points",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.5539/e",
+        "malformed DOI: 10.5539/e"
+      ]
+    },
+    {
+      "slug": "footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel",
+      "title": "The Footnote as Second Voice: Scholarly Apparatus and Narrative Authority in the Modern Novel",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

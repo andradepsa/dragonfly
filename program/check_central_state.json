@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 20933,
+  "catalog_total": 20948,
   "checked_total": 18621,
-  "failed": 16096,
-  "passed": 2525,
-  "remaining_never_checked": 2312,
-  "updated_at": "2026-12-26T02:21:46Z"
+  "failed": 16080,
+  "passed": 2541,
+  "remaining_never_checked": 2327,
+  "updated_at": "2026-12-26T02:28:09Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -2953,15 +2953,13 @@
    "title": "Abbasid paper mills and bookbinder markets in ninth century Baghdad"
   },
   "abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq": {
-   "central_url": "https://d-fly.pages.dev/articles/abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq/"
-   ],
+   "errors": [],
    "fingerprint": "15cbb3f64d8f748b",
    "published_at": "2026-12-23T15:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Abbasid tax farms and canal dredging crews in the Sawad of Iraq"
   },
   "abbreviations-acronyms-and-their-first-mention": {
@@ -30577,15 +30575,13 @@
    "title": "Bolometer thermal conductance and noise equivalent power for submillimeter astronomy"
   },
   "bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014": {
-   "central_url": "https://d-fly.pages.dev/articles/bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014/"
-   ],
+   "errors": [],
    "fingerprint": "59e8290359b4a705",
    "published_at": "2026-12-23T16:01:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bolsa Familia Conditional Cash Transfers and Municipal Administration in Brazil, 2003-2014"
   },
   "boltzmann-entropy-statistical-mechanics": {
@@ -53944,11 +53940,12 @@
    "title": "On the Scaffold: Construction Labourers, Building Booms and Accidents in Brazilian Cities, 1890-1970"
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
-   "central_url": "https://d-fly.pages.dev/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly English",
    "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/"
+    "malformed DOI: 10.5539/e",
+    "malformed DOI: 10.5539/e"
    ],
    "fingerprint": "14ea196a870bda9e",
    "published_at": "2026-12-23T15:55:29Z",
@@ -57709,7 +57706,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -73035,15 +73032,13 @@
    "title": "Embossing paper cards with a brass stencil and stylus"
   },
   "embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994": {
-   "central_url": "https://d-fly.pages.dev/articles/embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994/"
-   ],
+   "errors": [],
    "fingerprint": "0b50441987d7e96e",
    "published_at": "2026-12-23T16:01:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Embraer from State Aircraft Enterprise to Privatised Exporter in Brazil, 1969-1994"
   },
   "embrafilme-state-finance-brazilian-film-distribution-1969-1990": {
@@ -79025,15 +79020,13 @@
    "title": "Extractive Reserves and Rubber Tappers: Keeping Brazil Nut Trees Standing"
   },
   "extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000": {
-   "central_url": "https://d-fly.pages.dev/articles/extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000/"
-   ],
+   "errors": [],
    "fingerprint": "d9acce4771a9e1fa",
    "published_at": "2026-12-23T16:02:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Extractive Reserves and Rubber Tapper Rights in Brazilian Amazonia, 1985-2000"
   },
   "extrafloral-nectaries-pay-ants-to-defend-plant-leaves": {
@@ -82903,15 +82896,13 @@
    "title": "A Small Town Newspaper Reports the Arrival of the First Train"
   },
   "fiscal-responsibility-law-municipal-budgets-brazil-2000-2012": {
-   "central_url": "https://d-fly.pages.dev/articles/fiscal-responsibility-law-municipal-budgets-brazil-2000-2012/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fiscal-responsibility-law-municipal-budgets-brazil-2000-2012/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/fiscal-responsibility-law-municipal-budgets-brazil-2000-2012/"
-   ],
+   "errors": [],
    "fingerprint": "b35a07728df468ab",
    "published_at": "2026-12-23T16:02:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Fiscal Responsibility Law and Municipal Budgets in Brazil, 2000-2012"
   },
   "fischer-tropsch-wax-plugging-in-slurry-bubble-column-reactors": {
@@ -84933,15 +84924,13 @@
    "title": "Hearing large English numbers in a football transfer podcast without panic"
   },
   "footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel": {
-   "central_url": "https://d-fly.pages.dev/articles/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel/"
-   ],
+   "errors": [],
    "fingerprint": "8b2817d5bda9da07",
    "published_at": "2026-12-23T15:53:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Footnote as Second Voice: Scholarly Apparatus and Narrative Authority in the Modern Novel"
   },
   "fora-isso-and-the-one-cloud-in-an-otherwise-clear-report": {
@@ -87265,15 +87254,13 @@
    "title": "Fundamentality, well-foundedness and the threat of infinite descent"
   },
   "fundeb-education-finance-municipal-schooling-brazil-2007-2020": {
-   "central_url": "https://d-fly.pages.dev/articles/fundeb-education-finance-municipal-schooling-brazil-2007-2020/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fundeb-education-finance-municipal-schooling-brazil-2007-2020/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/fundeb-education-finance-municipal-schooling-brazil-2007-2020/"
-   ],
+   "errors": [],
    "fingerprint": "9c526bf2f13b226b",
    "published_at": "2026-12-23T16:02:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "FUNDEB Education Finance and Municipal Schooling in Brazil, 2007-2020"
   },
   "funding-agendas-research-priorities-neglected-diseases": {
@@ -92222,7 +92209,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -92473,7 +92460,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -92735,15 +92722,13 @@
    "title": "GPI Anchor Biosynthesis and Attachment of Proteins to the Outer Membrane Leaflet"
   },
   "gps-navstar-satellite-navigation-civilian-access-1978-2000": {
-   "central_url": "https://d-fly.pages.dev/articles/gps-navstar-satellite-navigation-civilian-access-1978-2000/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gps-navstar-satellite-navigation-civilian-access-1978-2000/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/gps-navstar-satellite-navigation-civilian-access-1978-2000/"
-   ],
+   "errors": [],
    "fingerprint": "d0bcf9b3dd92a20f",
    "published_at": "2026-12-23T16:03:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "GPS Navstar Satellite Navigation and the Politics of Civilian Access, 1978-2000"
   },
   "gps-relativistic-clock-correction": {
@@ -95992,7 +95977,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -102932,15 +102917,13 @@
    "title": "Hub labelling answering distance queries on a bus interchange graph"
   },
   "hubble-space-telescope-servicing-missions-optics-repair-1990-2009": {
-   "central_url": "https://d-fly.pages.dev/articles/hubble-space-telescope-servicing-missions-optics-repair-1990-2009/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hubble-space-telescope-servicing-missions-optics-repair-1990-2009/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/hubble-space-telescope-servicing-missions-optics-repair-1990-2009/"
-   ],
+   "errors": [],
    "fingerprint": "a262df28cc3fbdad",
    "published_at": "2026-12-23T16:02:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hubble Space Telescope Servicing Missions and the Repair of Orbital Optics, 1990-2009"
   },
   "hubble-telescope-earth-altitude": {
@@ -104572,15 +104555,13 @@
    "title": "I2C clock stretching delays on a greenhouse sensor bus"
   },
   "ibama-federal-environmental-enforcement-brazil-1989-2002": {
-   "central_url": "https://d-fly.pages.dev/articles/ibama-federal-environmental-enforcement-brazil-1989-2002/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ibama-federal-environmental-enforcement-brazil-1989-2002/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/ibama-federal-environmental-enforcement-brazil-1989-2002/"
-   ],
+   "errors": [],
    "fingerprint": "486b10d130cea8a1",
    "published_at": "2026-12-23T16:01:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "IBAMA and Federal Environmental Enforcement in Brazil, 1989-2002"
   },
   "ibera-wetlands-marsh-deer-reintroduction": {
@@ -106664,15 +106645,13 @@
    "title": "Inflation Explained: Prices, Purchasing Power and Household Responses"
   },
   "inflation-targeting-central-bank-credibility-brazil-1999-2010": {
-   "central_url": "https://d-fly.pages.dev/articles/inflation-targeting-central-bank-credibility-brazil-1999-2010/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/inflation-targeting-central-bank-credibility-brazil-1999-2010/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/inflation-targeting-central-bank-credibility-brazil-1999-2010/"
-   ],
+   "errors": [],
    "fingerprint": "083e85a3cae286ff",
    "published_at": "2026-12-23T16:01:41Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Inflation Targeting and Central Bank Credibility in Brazil, 1999-2010"
   },
   "inflected-infinitive-para-fazermos-review": {
@@ -107976,15 +107955,13 @@
    "title": "Diplomacy at the Gangway: International Sanitary Conferences, Cholera and Quarantine, 1851-1892"
   },
   "international-space-station-partnership-assembly-1998-2011": {
-   "central_url": "https://d-fly.pages.dev/articles/international-space-station-partnership-assembly-1998-2011/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/international-space-station-partnership-assembly-1998-2011/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/international-space-station-partnership-assembly-1998-2011/"
-   ],
+   "errors": [],
    "fingerprint": "74890bfc41a3d231",
    "published_at": "2026-12-23T16:03:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The International Space Station Partnership and Assembly in Orbit, 1998-2011"
   },
   "international-students-visa-interviews-education-as-migration-pathway": {
@@ -108854,15 +108831,13 @@
    "title": "Ir embora and the coat taken from the hook at midnight"
   },
   "iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire": {
-   "central_url": "https://d-fly.pages.dev/articles/iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire/"
-   ],
+   "errors": [],
    "fingerprint": "ab55eac5ffbbfa29",
    "published_at": "2026-12-23T16:00:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Iran-Iraq War, 1980-1988: Shatt al-Arab, Chemical Weapons and Ceasefire"
   },
   "iranian-oil-nationalisation-and-mossadegh": {
@@ -132072,7 +132047,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -136432,15 +136407,13 @@
    "title": "National Polio Vaccination Days and the Ze Gotinha Campaign, 1980-1994"
   },
   "national-water-agency-river-basin-governance-brazil-2000-2015": {
-   "central_url": "https://d-fly.pages.dev/articles/national-water-agency-river-basin-governance-brazil-2000-2015/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/national-water-agency-river-basin-governance-brazil-2000-2015/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/national-water-agency-river-basin-governance-brazil-2000-2015/"
-   ],
+   "errors": [],
    "fingerprint": "596c8985f01350d2",
    "published_at": "2026-12-23T16:02:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The National Water Agency and River Basin Governance in Brazil, 2000-2015"
   },
   "native-american-red-power-movement": {
@@ -185649,15 +185622,13 @@
    "title": "Situational Judgement Tests in English: Professional Dilemmas and Ranking Responses"
   },
   "six-day-war-1967-resolution-242-territory-diplomacy": {
-   "central_url": "https://d-fly.pages.dev/articles/six-day-war-1967-resolution-242-territory-diplomacy/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/six-day-war-1967-resolution-242-territory-diplomacy/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/six-day-war-1967-resolution-242-territory-diplomacy/"
-   ],
+   "errors": [],
    "fingerprint": "acde981e763e9159",
    "published_at": "2026-12-23T16:00:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "June 1967 and Resolution 242: Territory, Security and Ambiguous Diplomacy"
   },
   "size-segregation-patterns-inside-rotating-drums-loaded-with-two-bead-species": {
@@ -189969,15 +189940,13 @@
    "title": "Spanglish as bilingual repertoire: code-switching rules in Latino communities of the United States"
   },
   "spanish-civil-war-nonintervention-committee-1936-1939-diplomacy": {
-   "central_url": "https://d-fly.pages.dev/articles/spanish-civil-war-nonintervention-committee-1936-1939-diplomacy/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/spanish-civil-war-nonintervention-committee-1936-1939-diplomacy/",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/spanish-civil-war-nonintervention-committee-1936-1939-diplomacy/"
-   ],
+   "errors": [],
    "fingerprint": "3a441d55850003c5",
    "published_at": "2026-12-23T16:00:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Non-Intervention in Spain, 1936-1939: Committee Diplomacy during Civil War"
   },
   "spanish-dehesa-oak-pastures-and-acorn-pig-grazing-routes": {
@@ -210518,7 +210487,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -211131,7 +211100,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -211956,7 +211925,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T02:21:46Z",
+   "checked_at": "2026-12-26T02:28:09Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
