@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:41:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:46:35 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21671
+- catalogo_total: 21724
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 07:41:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 9
 - falharam: 16
-- restantes: 18587
+- restantes: 18631
 
 ## Prova
-- resultado: RESULT: 9/25 passed, 16 failed, remaining needing check: 18587
+- resultado: RESULT: 9/25 passed, 16 failed, remaining needing check: 18631
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,36 +127,6 @@ Data/hora: 2026-12-26 07:41:47 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions
-- titulo: Ammonia synthesis over promoted iron catalysts under high pressure Haber Bosch conditions
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions/
-- erro: nenhum
-
-### PASS indonesia-independence-1945-1949-revolution-diplomacy-dutch-return
-- titulo: Indonesia Independence 1945-1949: Revolution, Diplomacy and the Dutch Attempted Return
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/indonesia-independence-1945-1949-revolution-diplomacy-dutch-return/
-- erro: nenhum
-
-### PASS algeria-independence-1962-fln-evian-settler-colonial-war
-- titulo: Algeria Independence in 1962: The FLN, the Evian Accords and Settler Colonial War
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/algeria-independence-1962-fln-evian-settler-colonial-war/
-- erro: nenhum
-
-### PASS verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland
-- titulo: Verb particle placement in instructions for pitching tents on windy moorland
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland/
-- erro: nenhum
-
-### PASS flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams
-- titulo: current table eviction in software switches carrying campus lecture capture streams
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams/
-- erro: nenhum
-
 ### FAIL sao-francisco-river-irrigation-settlements-1948-1988
 - titulo: Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988
 - disciplina: Dragonfly History
@@ -164,26 +134,56 @@ Data/hora: 2026-12-26 07:41:47 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS internal-frontiers-state-creation-tocantins-rondonia-1943-1988
-- titulo: Internal Frontiers and State Creation in Brazil: From Federal Territories to Rondonia and Tocantins, 1943-1988
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/internal-frontiers-state-creation-tocantins-rondonia-1943-1988/
+### PASS vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling
+- titulo: Vanadium redox battery membrane crossover and capacity imbalance during long cycling
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling/
 - erro: nenhum
 
-### PASS mato-grosso-paraguay-border-river-forts-1775-1870
-- titulo: River Forts, Indigenous Diplomacy and the Mato Grosso-Paraguay Borderland, 1775-1870
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mato-grosso-paraguay-border-river-forts-1775-1870/
+### PASS volunteers-checking-dates-inside-a-neighbourhood-food-fridge
+- titulo: Volunteers checking dates inside a neighbourhood food fridge
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/volunteers-checking-dates-inside-a-neighbourhood-food-fridge/
 - erro: nenhum
 
-### PASS de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates
-- titulo: De Giorgi Nash Moser iteration and Holder bounds from energy estimates
+### PASS litter-training-a-kitten-in-a-quiet-corner
+- titulo: Litter training a kitten in a quiet corner
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/litter-training-a-kitten-in-a-quiet-corner/
+- erro: nenhum
+
+### PASS roraima-guyana-border-rupununi-cattle-1904-1966
+- titulo: Cattle, Indigenous Diplomacy and the Roraima-Guyana Borderland of the Rupununi Savannas, 1904-1966
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/roraima-guyana-border-rupununi-cattle-1904-1966/
+- erro: nenhum
+
+### PASS triple-frontier-iguazu-smuggling-river-trade-1900-1982
+- titulo: Smuggling and River Trade at the Iguazu Triple Frontier of Brazil, Paraguay and Argentina, 1900-1982
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/triple-frontier-iguazu-smuggling-river-trade-1900-1982/
+- erro: nenhum
+
+### PASS coastal-fortresses-artillery-ports-brazil-1530-1822
+- titulo: Coastal Fortresses, Artillery and Port Towns in Portuguese Brazil, 1530-1822
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/coastal-fortresses-artillery-ports-brazil-1530-1822/
+- erro: nenhum
+
+### PASS cerrado-soy-frontier-land-speculation-1970-2000
+- titulo: The Cerrado Soy Frontier: Land Speculation, State Credit and Agronomic Science in Brazil, 1970-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cerrado-soy-frontier-land-speculation-1970-2000/
+- erro: nenhum
+
+### PASS dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension
+- titulo: Dirichlet boundary layers and barrier constructions for harmonic extension
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension/
 - erro: nenhum
 
-### PASS reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns
-- titulo: Reduced relative clauses in property listings describing converted barns near market towns
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns/
+### PASS outra-vez-and-the-song-requested-again-at-a-family-party
+- titulo: Outra vez and the song requested again at a family party
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/outra-vez-and-the-song-requested-again-at-a-family-party/
 - erro: nenhum

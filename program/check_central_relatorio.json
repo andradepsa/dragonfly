@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:41:47 -03",
+  "gerado_em": "2026-12-26 07:46:35 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21671,
+    "catalogo_total": 21724,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 9,
     "falharam": 16,
-    "restantes": 18587
+    "restantes": 18631
   },
   "prova": {
-    "resultado": "RESULT: 9/25 passed, 16 failed, remaining needing check: 18587",
+    "resultado": "RESULT: 9/25 passed, 16 failed, remaining needing check: 18631",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,81 +293,6 @@
       ]
     },
     {
-      "slug": "ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions",
-      "title": "Ammonia synthesis over promoted iron catalysts under high pressure Haber Bosch conditions",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "indonesia-independence-1945-1949-revolution-diplomacy-dutch-return",
-      "title": "Indonesia Independence 1945-1949: Revolution, Diplomacy and the Dutch Attempted Return",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/indonesia-independence-1945-1949-revolution-diplomacy-dutch-return/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "algeria-independence-1962-fln-evian-settler-colonial-war",
-      "title": "Algeria Independence in 1962: The FLN, the Evian Accords and Settler Colonial War",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/algeria-independence-1962-fln-evian-settler-colonial-war/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland",
-      "title": "Verb particle placement in instructions for pitching tents on windy moorland",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams",
-      "title": "current table eviction in software switches carrying campus lecture capture streams",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "sao-francisco-river-irrigation-settlements-1948-1988",
       "title": "Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988",
       "discipline": "Dragonfly History",
@@ -386,10 +311,10 @@
       ]
     },
     {
-      "slug": "internal-frontiers-state-creation-tocantins-rondonia-1943-1988",
-      "title": "Internal Frontiers and State Creation in Brazil: From Federal Territories to Rondonia and Tocantins, 1943-1988",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/internal-frontiers-state-creation-tocantins-rondonia-1943-1988/",
+      "slug": "vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling",
+      "title": "Vanadium redox battery membrane crossover and capacity imbalance during long cycling",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -401,10 +326,10 @@
       "erros": []
     },
     {
-      "slug": "mato-grosso-paraguay-border-river-forts-1775-1870",
-      "title": "River Forts, Indigenous Diplomacy and the Mato Grosso-Paraguay Borderland, 1775-1870",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mato-grosso-paraguay-border-river-forts-1775-1870/",
+      "slug": "volunteers-checking-dates-inside-a-neighbourhood-food-fridge",
+      "title": "Volunteers checking dates inside a neighbourhood food fridge",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/volunteers-checking-dates-inside-a-neighbourhood-food-fridge/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +341,85 @@
       "erros": []
     },
     {
-      "slug": "de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates",
-      "title": "De Giorgi Nash Moser iteration and Holder bounds from energy estimates",
+      "slug": "litter-training-a-kitten-in-a-quiet-corner",
+      "title": "Litter training a kitten in a quiet corner",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/litter-training-a-kitten-in-a-quiet-corner/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "roraima-guyana-border-rupununi-cattle-1904-1966",
+      "title": "Cattle, Indigenous Diplomacy and the Roraima-Guyana Borderland of the Rupununi Savannas, 1904-1966",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/roraima-guyana-border-rupununi-cattle-1904-1966/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "triple-frontier-iguazu-smuggling-river-trade-1900-1982",
+      "title": "Smuggling and River Trade at the Iguazu Triple Frontier of Brazil, Paraguay and Argentina, 1900-1982",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/triple-frontier-iguazu-smuggling-river-trade-1900-1982/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coastal-fortresses-artillery-ports-brazil-1530-1822",
+      "title": "Coastal Fortresses, Artillery and Port Towns in Portuguese Brazil, 1530-1822",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/coastal-fortresses-artillery-ports-brazil-1530-1822/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cerrado-soy-frontier-land-speculation-1970-2000",
+      "title": "The Cerrado Soy Frontier: Land Speculation, State Credit and Agronomic Science in Brazil, 1970-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cerrado-soy-frontier-land-speculation-1970-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension",
+      "title": "Dirichlet boundary layers and barrier constructions for harmonic extension",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns",
-      "title": "Reduced relative clauses in property listings describing converted barns near market towns",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns/",
+      "slug": "outra-vez-and-the-song-requested-again-at-a-family-party",
+      "title": "Outra vez and the song requested again at a family party",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/outra-vez-and-the-song-requested-again-at-a-family-party/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
