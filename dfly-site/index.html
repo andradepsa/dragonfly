@@ -1,0 +1,16 @@
+<!doctype html>
+<!-- d-fly.pages.dev: so o endereco e Cloudflare. A pagina carregada e a fly do GitHub (ordem Paulo 2026-12-25 21:40). Nao criar outra pagina inicial. -->
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dragonfly</title></head>
+<body>
+<p style="font-family:system-ui,sans-serif;padding:2rem">Loading Dragonfly…</p>
+<script>
+fetch('https://andradepsa.github.io/fly/?v='+Date.now()).then(function(r){return r.text();}).then(function(h){
+h=h.split("var BASE='/fly/';").join("var BASE='/';")
+.split('/^\\\\/fly(?=\\\\/|$)/').join('/^\\\\/d-fly(?=\\\\/|$)/')
+.split('andradepsa.github.io/fly').join('d-fly.pages.dev');
+document.open();document.write(h);document.close();
+}).catch(function(e){document.body.innerHTML='<p style="font-family:system-ui,sans-serif;padding:2rem">Dragonfly: <a href="https://andradepsa.github.io/fly/">open the page</a></p>';});
+</script>
+</body>
+</html>
