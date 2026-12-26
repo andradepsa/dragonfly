@@ -1,0 +1,63 @@
+name: Refunil TOP17 publicados
+# Programa unico de reenvio/refunil (Paulo, 2026-12-26): a logica vive
+# so no repo central (program/refunil_publicados.py); cada disciplina
+# chama este workflow reutilizavel com um caller fino, no ritmo MMC.
+# Barrado sai em lote num commit so; aprovado fica; anti-loop em
+# refunil-estado.json no repo da disciplina. Token: o automatico do
+# Actions, contents:write so neste repo, nenhum token pessoal.
+on:
+  workflow_call:
+    inputs:
+      lote:
+        type: string
+        default: '10'
+permissions:
+  contents: write
+jobs:
+  refunil:
+    concurrency:
+      group: dragonfly-refunil-${{ github.repository }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          ref: main
+      - name: Check out the single central pattern (fresh every run)
+        uses: actions/checkout@v4
+        with:
+          repository: andradepsa/dragonfly
+          ref: main
+          path: .dragonfly-pattern
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refunil lote (aprovado fica, barrado sai em lote)
+        run: |
+          repo="${GITHUB_REPOSITORY##*/}"
+          python3 .dragonfly-pattern/program/refunil_publicados.py "$repo" "${{ inputs.lote }}" --aplicar --local "$GITHUB_WORKSPACE" | tee refunil-saida.txt
+          {
+            echo "## Refunil TOP17 $repo"
+            python3 -c "import json;d=json.load(open('refunil-relatorio.json'));print(f\"- lote {d['lote']} aprovados {d['aprovados']} barrados {d['barrados']} erros {d['erros_leitura']}\");print('- removidos:', ', '.join(d['aplicado']['removidos']) or 'nenhum')"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Regenerar vitrine (home, lista, sitemap, feed)
+        continue-on-error: true
+        env:
+          DRAGONFLY_ROOT: ${{ github.workspace }}
+        run: python3 .dragonfly-pattern/program/generate_showcase.py || true
+      - name: Commit unico do lote
+        run: |
+          rm -rf .dragonfly-pattern refunil-saida.txt
+          git config user.name "dragonfly-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nada mudou neste lote"
+            exit 0
+          fi
+          msg=$(python3 -c "import json;d=json.load(open('refunil-relatorio.json'));print(f\"refunil TOP17 {d['repo']}: lote {d['lote']} aprovados {d['aprovados']} barrados removidos {len(d['aplicado']['removidos'])} [CI Skip]\")")
+          git commit -m "$msg"
+          git pull --rebase origin main
+          git push origin main
