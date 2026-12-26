@@ -66,7 +66,7 @@ def aviso_html(r):
             f"<title>Removed article - Dragonfly-{code}</title>"
             "<meta name=\"robots\" content=\"noindex\"></head><body>"
             "<h1>Article removed - refunil TOP18</h1>"
-            f"<h2>Historico: {slug} Dragonfly-{code}</h2>"
+            f"<h2>Historico tentativa {r.get('tentativa',1)}/3: {slug} Dragonfly-{code}</h2>"
             "<h3>Estado: removido apos revalidacao TOP17/TOP18</h3>"
             f"<p>The article <code>{slug}</code> (Dragonfly-{code}) was removed "
             "after re-screening under the current Dragonfly quality funnel "
@@ -85,6 +85,7 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
     antes = len(reg.get("articles", {}))
     removidos = []
     for r in barrados:
+        r["tentativa"] = estado.get("historico", {}).get(r["slug"], {}).get("tentativas", 0) + 1
         d = root / "articles" / r["slug"]
         for nome in ("article.json", "article.pdf", "article.tex"):
             (d / nome).unlink(missing_ok=True)
