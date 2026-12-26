@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 04:28:50 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 04:39:04 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21340
+- catalogo_total: 21350
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 04:28:50 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS umayyad-coinage-reform-abd-al-malik-dinar-dirham
-- titulo: Umayyad Coinage Reform, Abd al-Malik and Imperial Monetary Imagery
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/umayyad-coinage-reform-abd-al-malik-dinar-dirham/
-- erro: nenhum
-
-### PASS gowers-uniformity-norms-and-inverse-theorems-with-nilsequences
-- titulo: Gowers uniformity norms and inverse theorems with nilsequences
+### PASS szemeredi-trotter-incidence-bounds-and-unit-distance-graphs
+- titulo: Szemeredi Trotter incidence bounds and unit distance graphs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gowers-uniformity-norms-and-inverse-theorems-with-nilsequences/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-incidence-bounds-and-unit-distance-graphs/
 - erro: nenhum
 
-### PASS ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest
-- titulo: Ocean internal wave beam generation at a submarine ridge crest
+### PASS lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes
+- titulo: Lightning leader step length and charge transfer in negative cloud to ground strokes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes/
 - erro: nenhum
 
-### PASS tripitaka-koreana-woodblocks-goryeo-printing-mongol-war
-- titulo: Tripitaka Koreana Woodblocks, Goryeo Buddhism and Wartime Printing
+### PASS church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822
+- titulo: Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tripitaka-koreana-woodblocks-goryeo-printing-mongol-war/
+- url: https://andradepsa.github.io/dragonfly-history/articles/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822/
 - erro: nenhum
 
-### PASS bimaristan-waqf-hospitals-islamic-medicine-cities
-- titulo: Bimaristan Hospitals, Waqf Endowments and Islamic Urban Medicine
+### PASS town-councils-camaras-municipal-government-colonial-brazil-1549-1828
+- titulo: Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bimaristan-waqf-hospitals-islamic-medicine-cities/
+- url: https://andradepsa.github.io/dragonfly-history/articles/town-councils-camaras-municipal-government-colonial-brazil-1549-1828/
 - erro: nenhum
 
-### PASS green-tao-transference-and-long-progressions-among-the-primes
-- titulo: Green Tao transference and long progressions among the primes
+### PASS mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection
+- titulo: The Mpemba effect: supercooling, evaporation and convection in the race to freeze
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection/
+- erro: nenhum
+
+### PASS kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river
+- titulo: Kimberley gorge pools and dry season refugia on the Fitzroy river
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river/
+- erro: nenhum
+
+### PASS synagogue-guards-security-rituals-jewish-belonging-threat
+- titulo: Synagogue Guards: Security Rituals, Jewish Belonging, Threat
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/synagogue-guards-security-rituals-jewish-belonging-threat/
+- erro: nenhum
+
+### PASS freiman-ruzsa-structure-and-small-doubling-in-abelian-groups
+- titulo: Freiman Ruzsa structure and small doubling in abelian groups
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/green-tao-transference-and-long-progressions-among-the-primes/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/freiman-ruzsa-structure-and-small-doubling-in-abelian-groups/
 - erro: nenhum
 
-### PASS seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits
-- titulo: Seismic wave attenuation quality factor in sedimentary basin deposits
+### PASS gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals
+- titulo: Gravitational wave chirp mass measurement from binary neutron star inspiral signals
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals/
 - erro: nenhum
 
-### PASS roman-aqueducts-water-distribution-castella-urban-life
-- titulo: Roman Aqueducts, Distribution Tanks and Urban Water Access
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/roman-aqueducts-water-distribution-castella-urban-life/
-- erro: nenhum
-
-### PASS athenian-trireme-liturgies-navy-democracy-finance
-- titulo: Athenian Trireme Liturgies, Naval Finance and Democratic Obligation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/athenian-trireme-liturgies-navy-democracy-finance/
-- erro: nenhum
-
-### PASS deir-el-medina-tomb-artisans-strikes-ramesside-egypt
-- titulo: Deir el-Medina Tomb Artisans, Strikes and Rations in Ramesside Egypt
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/deir-el-medina-tomb-artisans-strikes-ramesside-egypt/
+### PASS sunday-lunches-recipe-inheritance-authority-women-cooks
+- titulo: Sunday Lunches: Recipe Inheritance, Authority, Women Cooks
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/sunday-lunches-recipe-inheritance-authority-women-cooks/
 - erro: nenhum
