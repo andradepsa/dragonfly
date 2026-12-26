@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 21:49:05 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 21:55:25 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20711
+- catalogo_total: 20715
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 21:49:05 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 22
 - falharam: 3
-- restantes: 18537
+- restantes: 18519
 
 ## Prova
-- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18537
+- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18519
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -43,134 +43,134 @@ Data/hora: 2026-12-25 21:49:05 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7312/m
 - erro: malformed DOI: 10.7312/m
 
-### PASS hardware-key-attestation-for-water-meter-update-signing-by-small-utilities
-- titulo: Hardware key attestation for water meter update signing by small utilities
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hardware-key-attestation-for-water-meter-update-signing-by-small-utilities/
+### PASS keeping-a-morning-journal-before-checking-any-messages
+- titulo: Keeping a morning journal before checking any messages
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-morning-journal-before-checking-any-messages/
 - erro: nenhum
 
-### PASS english-sleep-technicians-overnight-studies-sensors-cpap-setup
-- titulo: English for Sleep Technicians: Overnight Studies, Sensors and CPAP Setup
+### PASS clock-skew-bounds-for-distributed-auction-closing-across-regional-servers
+- titulo: Clock skew bounds for distributed auction closing across regional servers
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/clock-skew-bounds-for-distributed-auction-closing-across-regional-servers/
+- erro: nenhum
+
+### PASS ile-ife-glass-beads-workshops-west-africa-1000-1400
+- titulo: Ile-Ife Glass Bead Workshops and West African Exchange, 1000-1400
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ile-ife-glass-beads-workshops-west-africa-1000-1400/
+- erro: nenhum
+
+### PASS english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing
+- titulo: English for Cardiac Physiologists: ECG Recording, Monitoring and Exercise Testing
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-sleep-technicians-overnight-studies-sensors-cpap-setup/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing/
 - erro: nenhum
 
-### PASS bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes
-- titulo: Bot challenge escalation for stadium booking queues during seasonal rushes
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes/
-- erro: nenhum
-
-### PASS esquipulas-ii-1987-central-american-peacemaking-arias-plan
-- titulo: The Esquipulas II Accord of 1987 and Central American Peacemaking
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/esquipulas-ii-1987-central-american-peacemaking-arias-plan/
-- erro: nenhum
-
-### PASS tashkent-declaration-1966-india-pakistan-war-kashmir
-- titulo: The Tashkent Declaration of 1966 after the India-Pakistan War
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tashkent-declaration-1966-india-pakistan-war-kashmir/
-- erro: nenhum
-
-### PASS organisation-african-unity-addis-ababa-1963-pan-africanism
-- titulo: The Organisation of African Unity Founded at Addis Ababa in 1963
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/organisation-african-unity-addis-ababa-1963-pan-africanism/
-- erro: nenhum
-
-### PASS rio-treaty-1947-inter-american-collective-security-hemisphere
-- titulo: The Rio Treaty of 1947 and Inter-American Collective Security
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rio-treaty-1947-inter-american-collective-security-hemisphere/
-- erro: nenhum
-
-### PASS tehran-conference-1943-grand-alliance-overlord-poland
-- titulo: The Tehran Conference of 1943 and the Bargaining of the Grand Alliance
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tehran-conference-1943-grand-alliance-overlord-poland/
-- erro: nenhum
-
-### PASS dawes-plan-1924-german-reparations-american-loans-ruhr
-- titulo: The Dawes Plan of 1924 and the Reordering of German Reparations
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dawes-plan-1924-german-reparations-american-loans-ruhr/
-- erro: nenhum
-
-### PASS page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores
-- titulo: Page cache scan resistance for nightly reporting on retail transaction stores
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores/
-- erro: nenhum
-
-### PASS inps-social-security-unification-benefit-administration-brazil-1966-1990
-- titulo: Social Security Unification and Benefit Administration under INPS, 1966-1990
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/inps-social-security-unification-benefit-administration-brazil-1966-1990/
-- erro: nenhum
-
-### PASS ipea-applied-economic-research-state-planning-brazil-1964-1990
-- titulo: Applied Economic Research and State Planning at Ipea, 1964-1990
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ipea-applied-economic-research-state-planning-brazil-1964-1990/
-- erro: nenhum
-
-### PASS anatel-telecommunications-regulation-competition-brazil-1997-2010
-- titulo: Telecommunications Regulation and Competition under Anatel in Brazil, 1997-2010
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/anatel-telecommunications-regulation-competition-brazil-1997-2010/
-- erro: nenhum
-
-### PASS furnas-hydroelectric-dams-regional-power-brazil-1957-1990
-- titulo: Hydroelectric Dams and Regional Power under Furnas, 1957-1990
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/furnas-hydroelectric-dams-regional-power-brazil-1957-1990/
-- erro: nenhum
-
-### PASS nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988
-- titulo: Nuclear Fuel, Reactors and Industrial Ambition under Nuclebras, 1974-1988
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988/
-- erro: nenhum
-
-### PASS sudam-amazon-development-incentives-planning-brazil-1966-2001
-- titulo: Amazon Development Incentives and Planning under Sudam, 1966-2001
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sudam-amazon-development-incentives-planning-brazil-1966-2001/
-- erro: nenhum
-
-### PASS incra-colonisation-cadastre-land-conflict-brazil-1970-1985
-- titulo: Colonisation, Cadastre and Land Conflict under Incra, 1970-1985
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/incra-colonisation-cadastre-land-conflict-brazil-1970-1985/
-- erro: nenhum
-
-### PASS infraero-airports-runways-concessions-brazil-1973-2011
-- titulo: Airports, Runways and Concessions under Infraero in Brazil, 1973-2011
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/infraero-airports-runways-concessions-brazil-1973-2011/
-- erro: nenhum
-
-### PASS serpro-federal-data-processing-tax-administration-brazil-1964-1990
-- titulo: Federal Data Processing and Tax Administration under Serpro, 1964-1990
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/serpro-federal-data-processing-tax-administration-brazil-1964-1990/
-- erro: nenhum
-
-### PASS ragusa-quarantine-maritime-statutes-adriatic-1377-1450
-- titulo: Ragusa Quarantine Rules and Maritime Statutes in the Adriatic, 1377-1450
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ragusa-quarantine-maritime-statutes-adriatic-1377-1450/
-- erro: nenhum
-
-### PASS longquan-celadon-kilns-export-trade-1100-1400
-- titulo: Longquan Celadon Kilns and Maritime Export Trade, 1100-1400
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/longquan-celadon-kilns-export-trade-1100-1400/
-- erro: nenhum
-
-### PASS starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening
-- titulo: Starch gelatinisation granule swelling in hot water pastes for sauce thickening
+### PASS casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages
+- titulo: Casein precipitation at isoelectric point during yoghurt acid gel formation stages
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages/
+- erro: nenhum
+
+### PASS exercising-at-home-with-looped-resistance-bands
+- titulo: Exercising at home with looped resistance bands
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/exercising-at-home-with-looped-resistance-bands/
+- erro: nenhum
+
+### PASS english-respiratory-physiologists-spirometry-coaching-lung-function-reports
+- titulo: English for Respiratory Physiologists: Spirometry Coaching and Lung Function Reports
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-respiratory-physiologists-spirometry-coaching-lung-function-reports/
+- erro: nenhum
+
+### PASS english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling
+- titulo: English for Audiologists: Hearing Tests, Hearing Aids and Tinnitus Counselling
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling/
+- erro: nenhum
+
+### PASS english-prosthetists-orthotists-fitting-alignment-mobility-training
+- titulo: English for Prosthetists and Orthotists: Fitting, Alignment and Mobility Training
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-prosthetists-orthotists-fitting-alignment-mobility-training/
+- erro: nenhum
+
+### PASS english-occupational-therapists-home-visits-daily-activities-equipment
+- titulo: English for Occupational Therapists: Home Visits, Daily Activities and Equipment
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-occupational-therapists-home-visits-daily-activities-equipment/
+- erro: nenhum
+
+### PASS english-speech-language-therapists-swallowing-voice-communication-goals
+- titulo: English for Speech-Language Therapists: Swallowing, Voice and Communication Goals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-speech-language-therapists-swallowing-voice-communication-goals/
+- erro: nenhum
+
+### PASS english-orthoptists-eye-movement-testing-vision-screening-referral
+- titulo: English for Orthoptists: Eye Movement Testing, Vision Screening and Referral
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-orthoptists-eye-movement-testing-vision-screening-referral/
+- erro: nenhum
+
+### PASS chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones
+- titulo: Chlorophyll magnesium loss during blanching converting green pigments toward pheophytin tones
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones/
+- erro: nenhum
+
+### PASS trimming-rabbit-nails-with-small-animal-clippers
+- titulo: Trimming rabbit nails with small animal clippers
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-rabbit-nails-with-small-animal-clippers/
+- erro: nenhum
+
+### PASS english-podiatrists-foot-assessment-ulcer-prevention-advice
+- titulo: English for Podiatrists: Foot Assessment, Ulcer Prevention and Patient Advice
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-podiatrists-foot-assessment-ulcer-prevention-advice/
+- erro: nenhum
+
+### PASS cider-makers-english-orchard-blends-fermentation-tannin-balance
+- titulo: Small-batch cider makers and English for orchard blends, fermentation and tannin balance
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cider-makers-english-orchard-blends-fermentation-tannin-balance/
+- erro: nenhum
+
+### PASS penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack
+- titulo: Penicillin beta lactam ring opening under alkaline hydrolysis and enzyme attack
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack/
+- erro: nenhum
+
+### PASS brushing-a-dog-teeth-with-a-finger-brush-weekly
+- titulo: Brushing a dog teeth with a finger brush weekly
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-dog-teeth-with-a-finger-brush-weekly/
+- erro: nenhum
+
+### PASS channel-width-selection-for-warehouse-scanners-among-metal-shelving
+- titulo: Channel width selection for warehouse scanners among metal shelving
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/channel-width-selection-for-warehouse-scanners-among-metal-shelving/
+- erro: nenhum
+
+### PASS aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges
+- titulo: Aspirin hydrolysis rates in aqueous media with controlled acidity across storage temperature ranges
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges/
+- erro: nenhum
+
+### PASS training-a-puppy-to-recall-to-a-whistle-in-the-park
+- titulo: Training a puppy to recall to a whistle in the park
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-a-puppy-to-recall-to-a-whistle-in-the-park/
+- erro: nenhum
+
+### PASS anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts
+- titulo: Anthocyanin colour changes across acidity levels in red cabbage indicator extracts
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts/
 - erro: nenhum

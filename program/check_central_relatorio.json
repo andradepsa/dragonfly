@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 21:49:05 -03",
+  "gerado_em": "2026-12-25 21:55:25 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20711,
+    "catalogo_total": 20715,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18537
+    "restantes": 18519
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18537",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18519",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,10 +77,10 @@
       ]
     },
     {
-      "slug": "hardware-key-attestation-for-water-meter-update-signing-by-small-utilities",
-      "title": "Hardware key attestation for water meter update signing by small utilities",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hardware-key-attestation-for-water-meter-update-signing-by-small-utilities/",
+      "slug": "keeping-a-morning-journal-before-checking-any-messages",
+      "title": "Keeping a morning journal before checking any messages",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-morning-journal-before-checking-any-messages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -92,10 +92,40 @@
       "erros": []
     },
     {
-      "slug": "english-sleep-technicians-overnight-studies-sensors-cpap-setup",
-      "title": "English for Sleep Technicians: Overnight Studies, Sensors and CPAP Setup",
+      "slug": "clock-skew-bounds-for-distributed-auction-closing-across-regional-servers",
+      "title": "Clock skew bounds for distributed auction closing across regional servers",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/clock-skew-bounds-for-distributed-auction-closing-across-regional-servers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ile-ife-glass-beads-workshops-west-africa-1000-1400",
+      "title": "Ile-Ife Glass Bead Workshops and West African Exchange, 1000-1400",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ile-ife-glass-beads-workshops-west-africa-1000-1400/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing",
+      "title": "English for Cardiac Physiologists: ECG Recording, Monitoring and Exercise Testing",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-sleep-technicians-overnight-studies-sensors-cpap-setup/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -107,295 +137,265 @@
       "erros": []
     },
     {
-      "slug": "bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes",
-      "title": "Bot challenge escalation for stadium booking queues during seasonal rushes",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "esquipulas-ii-1987-central-american-peacemaking-arias-plan",
-      "title": "The Esquipulas II Accord of 1987 and Central American Peacemaking",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/esquipulas-ii-1987-central-american-peacemaking-arias-plan/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tashkent-declaration-1966-india-pakistan-war-kashmir",
-      "title": "The Tashkent Declaration of 1966 after the India-Pakistan War",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tashkent-declaration-1966-india-pakistan-war-kashmir/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "organisation-african-unity-addis-ababa-1963-pan-africanism",
-      "title": "The Organisation of African Unity Founded at Addis Ababa in 1963",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/organisation-african-unity-addis-ababa-1963-pan-africanism/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rio-treaty-1947-inter-american-collective-security-hemisphere",
-      "title": "The Rio Treaty of 1947 and Inter-American Collective Security",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rio-treaty-1947-inter-american-collective-security-hemisphere/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tehran-conference-1943-grand-alliance-overlord-poland",
-      "title": "The Tehran Conference of 1943 and the Bargaining of the Grand Alliance",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tehran-conference-1943-grand-alliance-overlord-poland/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dawes-plan-1924-german-reparations-american-loans-ruhr",
-      "title": "The Dawes Plan of 1924 and the Reordering of German Reparations",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dawes-plan-1924-german-reparations-american-loans-ruhr/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores",
-      "title": "Page cache scan resistance for nightly reporting on retail transaction stores",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/page-cache-scan-resistance-for-nightly-reporting-on-retail-transaction-stores/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "inps-social-security-unification-benefit-administration-brazil-1966-1990",
-      "title": "Social Security Unification and Benefit Administration under INPS, 1966-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/inps-social-security-unification-benefit-administration-brazil-1966-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ipea-applied-economic-research-state-planning-brazil-1964-1990",
-      "title": "Applied Economic Research and State Planning at Ipea, 1964-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ipea-applied-economic-research-state-planning-brazil-1964-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anatel-telecommunications-regulation-competition-brazil-1997-2010",
-      "title": "Telecommunications Regulation and Competition under Anatel in Brazil, 1997-2010",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/anatel-telecommunications-regulation-competition-brazil-1997-2010/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "furnas-hydroelectric-dams-regional-power-brazil-1957-1990",
-      "title": "Hydroelectric Dams and Regional Power under Furnas, 1957-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/furnas-hydroelectric-dams-regional-power-brazil-1957-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988",
-      "title": "Nuclear Fuel, Reactors and Industrial Ambition under Nuclebras, 1974-1988",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nuclebras-nuclear-fuel-reactors-industrial-ambition-brazil-1974-1988/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sudam-amazon-development-incentives-planning-brazil-1966-2001",
-      "title": "Amazon Development Incentives and Planning under Sudam, 1966-2001",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sudam-amazon-development-incentives-planning-brazil-1966-2001/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "incra-colonisation-cadastre-land-conflict-brazil-1970-1985",
-      "title": "Colonisation, Cadastre and Land Conflict under Incra, 1970-1985",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/incra-colonisation-cadastre-land-conflict-brazil-1970-1985/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "infraero-airports-runways-concessions-brazil-1973-2011",
-      "title": "Airports, Runways and Concessions under Infraero in Brazil, 1973-2011",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/infraero-airports-runways-concessions-brazil-1973-2011/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "serpro-federal-data-processing-tax-administration-brazil-1964-1990",
-      "title": "Federal Data Processing and Tax Administration under Serpro, 1964-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/serpro-federal-data-processing-tax-administration-brazil-1964-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ragusa-quarantine-maritime-statutes-adriatic-1377-1450",
-      "title": "Ragusa Quarantine Rules and Maritime Statutes in the Adriatic, 1377-1450",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ragusa-quarantine-maritime-statutes-adriatic-1377-1450/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "longquan-celadon-kilns-export-trade-1100-1400",
-      "title": "Longquan Celadon Kilns and Maritime Export Trade, 1100-1400",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/longquan-celadon-kilns-export-trade-1100-1400/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening",
-      "title": "Starch gelatinisation granule swelling in hot water pastes for sauce thickening",
+      "slug": "casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages",
+      "title": "Casein precipitation at isoelectric point during yoghurt acid gel formation stages",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/starch-gelatinisation-granule-swelling-in-hot-water-pastes-for-sauce-thickening/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exercising-at-home-with-looped-resistance-bands",
+      "title": "Exercising at home with looped resistance bands",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/exercising-at-home-with-looped-resistance-bands/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-respiratory-physiologists-spirometry-coaching-lung-function-reports",
+      "title": "English for Respiratory Physiologists: Spirometry Coaching and Lung Function Reports",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-respiratory-physiologists-spirometry-coaching-lung-function-reports/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling",
+      "title": "English for Audiologists: Hearing Tests, Hearing Aids and Tinnitus Counselling",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-prosthetists-orthotists-fitting-alignment-mobility-training",
+      "title": "English for Prosthetists and Orthotists: Fitting, Alignment and Mobility Training",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-prosthetists-orthotists-fitting-alignment-mobility-training/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-occupational-therapists-home-visits-daily-activities-equipment",
+      "title": "English for Occupational Therapists: Home Visits, Daily Activities and Equipment",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-occupational-therapists-home-visits-daily-activities-equipment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-speech-language-therapists-swallowing-voice-communication-goals",
+      "title": "English for Speech-Language Therapists: Swallowing, Voice and Communication Goals",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-speech-language-therapists-swallowing-voice-communication-goals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-orthoptists-eye-movement-testing-vision-screening-referral",
+      "title": "English for Orthoptists: Eye Movement Testing, Vision Screening and Referral",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-orthoptists-eye-movement-testing-vision-screening-referral/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones",
+      "title": "Chlorophyll magnesium loss during blanching converting green pigments toward pheophytin tones",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trimming-rabbit-nails-with-small-animal-clippers",
+      "title": "Trimming rabbit nails with small animal clippers",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-rabbit-nails-with-small-animal-clippers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-podiatrists-foot-assessment-ulcer-prevention-advice",
+      "title": "English for Podiatrists: Foot Assessment, Ulcer Prevention and Patient Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-podiatrists-foot-assessment-ulcer-prevention-advice/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cider-makers-english-orchard-blends-fermentation-tannin-balance",
+      "title": "Small-batch cider makers and English for orchard blends, fermentation and tannin balance",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cider-makers-english-orchard-blends-fermentation-tannin-balance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack",
+      "title": "Penicillin beta lactam ring opening under alkaline hydrolysis and enzyme attack",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brushing-a-dog-teeth-with-a-finger-brush-weekly",
+      "title": "Brushing a dog teeth with a finger brush weekly",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-dog-teeth-with-a-finger-brush-weekly/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "channel-width-selection-for-warehouse-scanners-among-metal-shelving",
+      "title": "Channel width selection for warehouse scanners among metal shelving",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/channel-width-selection-for-warehouse-scanners-among-metal-shelving/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges",
+      "title": "Aspirin hydrolysis rates in aqueous media with controlled acidity across storage temperature ranges",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "training-a-puppy-to-recall-to-a-whistle-in-the-park",
+      "title": "Training a puppy to recall to a whistle in the park",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-a-puppy-to-recall-to-a-whistle-in-the-park/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts",
+      "title": "Anthocyanin colour changes across acidity levels in red cabbage indicator extracts",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
