@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22569,
+  "catalog_total": 22571,
   "checked_total": 18621,
-  "failed": 15068,
-  "passed": 3553,
-  "remaining_never_checked": 3948,
-  "updated_at": "2026-12-26T16:42:11Z"
+  "failed": 15060,
+  "passed": 3561,
+  "remaining_never_checked": 3950,
+  "updated_at": "2026-12-26T16:45:58Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -9137,15 +9137,13 @@
    "title": "Allotment holders sharing seeds and guarding plots during holidays"
   },
   "allotment-holders-trading-seeds-across-a-communal-garden-fence": {
-   "central_url": "https://d-fly.pages.dev/articles/allotment-holders-trading-seeds-across-a-communal-garden-fence/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/allotment-holders-trading-seeds-across-a-communal-garden-fence/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/allotment-holders-trading-seeds-across-a-communal-garden-fence/"
-   ],
+   "errors": [],
    "fingerprint": "ad98a850e701aa1d",
    "published_at": "2026-12-23T10:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Allotment holders trading seeds across a communal garden fence"
   },
   "allotment-neighbours-watering-duties-trust-during-holiday-absences": {
@@ -33407,15 +33405,13 @@
    "title": "The Kingdom Across the Creek: Play, Grief and Guilt in Bridge to Terabithia"
   },
   "bridge-toll-collectors-river-crossings-brazil-1880-1960": {
-   "central_url": "https://d-fly.pages.dev/articles/bridge-toll-collectors-river-crossings-brazil-1880-1960/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bridge-toll-collectors-river-crossings-brazil-1880-1960/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/bridge-toll-collectors-river-crossings-brazil-1880-1960/"
-   ],
+   "errors": [],
    "fingerprint": "6364fed818e3ffad",
    "published_at": "2026-12-23T10:11:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bridge Toll Collectors and River Crossings in Brazil, 1880-1960: Cash, Carts and Contested Passage"
   },
   "briefing-a-cat-sitter-about-litter-trays-medication-and-shy-hiding-places": {
@@ -53511,7 +53507,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57230,7 +57226,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -67965,7 +67961,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -82132,7 +82128,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91447,7 +91443,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91698,7 +91694,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -91798,15 +91794,13 @@
    "title": "Gossip membership detection forsolar microgrid controllers"
   },
   "gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration": {
-   "central_url": "https://d-fly.pages.dev/articles/gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration/"
-   ],
+   "errors": [],
    "fingerprint": "f55ffa2e0359c384",
    "published_at": "2026-12-23T10:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gossip membership dissemination for village hall sensor nodes after power restoration"
   },
   "gossip-membership-probes-for-weather-station-meshes-along-mountain-ridges": {
@@ -92248,15 +92242,13 @@
    "title": "Grafting onto rootstocks for disease, salt and drought tolerance"
   },
   "grain-elevator-operators-wheat-ports-brazil-1900-1970": {
-   "central_url": "https://d-fly.pages.dev/articles/grain-elevator-operators-wheat-ports-brazil-1900-1970/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/grain-elevator-operators-wheat-ports-brazil-1900-1970/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/grain-elevator-operators-wheat-ports-brazil-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "feea475ec6c19d06",
    "published_at": "2026-12-23T10:11:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grain Elevator Operators, Imported Wheat and Silo Work in Brazilian Ports, 1900-1970"
   },
   "grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues": {
@@ -95187,7 +95179,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -123164,15 +123156,13 @@
    "title": "Mandar fazer deixar sair and causative verbs with bare verbs"
   },
   "mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission": {
-   "central_url": "https://d-fly.pages.dev/articles/mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission/"
-   ],
+   "errors": [],
    "fingerprint": "94613da559d59e14",
    "published_at": "2026-12-23T10:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mandative subjunctive clauses in hospital consent forms signed at admission"
   },
   "mandative-subjunctive-in-grant-panel-minutes-that-record-conditions-for-funding": {
@@ -130897,7 +130887,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -161949,7 +161939,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -167325,15 +167315,13 @@
    "title": "Reservoir 13: Thirteen Years of Seasons Around a Missing Girl"
   },
   "reservoir-dam-caretakers-drought-northeast-brazil-1900-1970": {
-   "central_url": "https://d-fly.pages.dev/articles/reservoir-dam-caretakers-drought-northeast-brazil-1900-1970/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/reservoir-dam-caretakers-drought-northeast-brazil-1900-1970/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/reservoir-dam-caretakers-drought-northeast-brazil-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "53fe618a330843a8",
    "published_at": "2026-12-23T10:11:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reservoir Dam Caretakers and Drought Relief in Northeastern Brazil, 1900-1970"
   },
   "reservoir-drawdown-lakebed-farming-shoreline-geography-review": {
@@ -174554,7 +174542,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -178675,7 +178663,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180454,7 +180442,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -183917,7 +183905,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -184179,15 +184167,13 @@
    "title": "Portraits in Points: Skill Trees, Build Identity, Respec and Choice Paralysis"
   },
   "skimming-chilled-stock-and-lifting-the-solid-fat-cap": {
-   "central_url": "https://d-fly.pages.dev/articles/skimming-chilled-stock-and-lifting-the-solid-fat-cap/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/skimming-chilled-stock-and-lifting-the-solid-fat-cap/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/skimming-chilled-stock-and-lifting-the-solid-fat-cap/"
-   ],
+   "errors": [],
    "fingerprint": "2e67aaac0dc93aa0",
    "published_at": "2026-12-23T10:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Skimming chilled stock and lifting the solid fat cap"
   },
   "skimming-foam-from-simmering-bone-broth-with-a-ladle": {
@@ -203978,7 +203964,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -208555,7 +208541,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209160,7 +209146,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -209979,7 +209965,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T16:42:11Z",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
@@ -215889,15 +215875,13 @@
    "title": "Zeolite Y catalyst coking inside catalytic cracking risers at oil plants"
   },
   "zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality": {
-   "central_url": "https://d-fly.pages.dev/articles/zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality/",
+   "checked_at": "2026-12-26T16:45:58Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality/"
-   ],
+   "errors": [],
    "fingerprint": "eabd0bc6cdfc1398",
    "published_at": "2026-12-23T10:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zero energy band magnetism in rhombohedral graphene multilayers near neutrality"
   },
   "zero-knowledge-proofs-for-age-checks-at-a-cinema-booking-gate": {

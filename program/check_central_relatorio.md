@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:42:11 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:45:58 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22569
+- catalogo_total: 22571
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:42:11 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19011
+- restantes: 19005
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19011
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19005
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:42:11 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930
-- titulo: From Engenho to Usina: Sugar Workers and Mill Discipline in Pernambuco, 1870-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930/
-- erro: nenhum
-
-### PASS vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900
-- titulo: Vaqueiros of the Sertao: Cattle Herders, Drought and Customary Rights in Brazil, 1700-1900
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900/
-- erro: nenhum
-
-### PASS cleft-sentences-assigning-credit-in-rowing-club-race-reports
-- titulo: Cleft sentences assigning credit in rowing club race reports
+### PASS mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission
+- titulo: Mandative subjunctive clauses in hospital consent forms signed at admission
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cleft-sentences-assigning-credit-in-rowing-club-race-reports/
+- url: https://andradepsa.github.io/dragonfly-english/articles/mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission/
 - erro: nenhum
 
-### PASS italian-colonos-coffee-estates-family-labor-brazil-1886-1930
-- titulo: Italian Immigrant Colonos and Family Labor on Brazilian Coffee Estates, 1886-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/italian-colonos-coffee-estates-family-labor-brazil-1886-1930/
-- erro: nenhum
-
-### PASS logo-que-and-the-door-opened-the-moment-the-bell-rang
-- titulo: Logo que and the door opened the moment the bell rang
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/logo-que-and-the-door-opened-the-moment-the-bell-rang/
-- erro: nenhum
-
-### PASS trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage
-- titulo: Trion binding energy trends in doped monolayer molybdenum disulphide under gate voltage
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage/
-- erro: nenhum
-
-### PASS pitching-a-tent-on-sloping-ground-in-steady-rain
-- titulo: Pitching a tent on sloping ground in steady rain
+### PASS skimming-chilled-stock-and-lifting-the-solid-fat-cap
+- titulo: Skimming chilled stock and lifting the solid fat cap
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pitching-a-tent-on-sloping-ground-in-steady-rain/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/skimming-chilled-stock-and-lifting-the-solid-fat-cap/
 - erro: nenhum
 
-### PASS basque-cod-fisheries-newfoundland-atlantic-1500-1713
-- titulo: Basque Cod Fisheries and Atlantic Markets from Newfoundland, 1500-1713
+### PASS zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality
+- titulo: Zero energy band magnetism in rhombohedral graphene multilayers near neutrality
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality/
+- erro: nenhum
+
+### PASS gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration
+- titulo: Gossip membership dissemination for village hall sensor nodes after power restoration
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration/
+- erro: nenhum
+
+### PASS allotment-holders-trading-seeds-across-a-communal-garden-fence
+- titulo: Allotment holders trading seeds across a communal garden fence
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/allotment-holders-trading-seeds-across-a-communal-garden-fence/
+- erro: nenhum
+
+### PASS grain-elevator-operators-wheat-ports-brazil-1900-1970
+- titulo: Grain Elevator Operators, Imported Wheat and Silo Work in Brazilian Ports, 1900-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/basque-cod-fisheries-newfoundland-atlantic-1500-1713/
+- url: https://andradepsa.github.io/dragonfly-history/articles/grain-elevator-operators-wheat-ports-brazil-1900-1970/
+- erro: nenhum
+
+### PASS reservoir-dam-caretakers-drought-northeast-brazil-1900-1970
+- titulo: Reservoir Dam Caretakers and Drought Relief in Northeastern Brazil, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/reservoir-dam-caretakers-drought-northeast-brazil-1900-1970/
+- erro: nenhum
+
+### PASS bridge-toll-collectors-river-crossings-brazil-1880-1960
+- titulo: Bridge Toll Collectors and River Crossings in Brazil, 1880-1960: Cash, Carts and Contested Passage
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bridge-toll-collectors-river-crossings-brazil-1880-1960/
 - erro: nenhum

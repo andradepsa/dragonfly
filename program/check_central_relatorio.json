@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 13:42:11 -03",
+  "gerado_em": "2026-12-26 13:45:58 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22569,
+    "catalogo_total": 22571,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19011
+    "restantes": 19005
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19011",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19005",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,40 +329,10 @@
       ]
     },
     {
-      "slug": "sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930",
-      "title": "From Engenho to Usina: Sugar Workers and Mill Discipline in Pernambuco, 1870-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sugar-mill-workers-engenhos-usinas-pernambuco-1870-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900",
-      "title": "Vaqueiros of the Sertao: Cattle Herders, Drought and Customary Rights in Brazil, 1700-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vaqueiros-cattle-herders-sertao-backlands-brazil-1700-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cleft-sentences-assigning-credit-in-rowing-club-race-reports",
-      "title": "Cleft sentences assigning credit in rowing club race reports",
+      "slug": "mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission",
+      "title": "Mandative subjunctive clauses in hospital consent forms signed at admission",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cleft-sentences-assigning-credit-in-rowing-club-race-reports/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mandative-subjunctive-clauses-in-hospital-consent-forms-signed-at-admission/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,55 +344,10 @@
       "erros": []
     },
     {
-      "slug": "italian-colonos-coffee-estates-family-labor-brazil-1886-1930",
-      "title": "Italian Immigrant Colonos and Family Labor on Brazilian Coffee Estates, 1886-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/italian-colonos-coffee-estates-family-labor-brazil-1886-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "logo-que-and-the-door-opened-the-moment-the-bell-rang",
-      "title": "Logo que and the door opened the moment the bell rang",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/logo-que-and-the-door-opened-the-moment-the-bell-rang/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage",
-      "title": "Trion binding energy trends in doped monolayer molybdenum disulphide under gate voltage",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/trion-binding-energy-trends-in-doped-monolayer-molybdenum-disulphide-under-gate-voltage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pitching-a-tent-on-sloping-ground-in-steady-rain",
-      "title": "Pitching a tent on sloping ground in steady rain",
+      "slug": "skimming-chilled-stock-and-lifting-the-solid-fat-cap",
+      "title": "Skimming chilled stock and lifting the solid fat cap",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pitching-a-tent-on-sloping-ground-in-steady-rain/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/skimming-chilled-stock-and-lifting-the-solid-fat-cap/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +359,85 @@
       "erros": []
     },
     {
-      "slug": "basque-cod-fisheries-newfoundland-atlantic-1500-1713",
-      "title": "Basque Cod Fisheries and Atlantic Markets from Newfoundland, 1500-1713",
+      "slug": "zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality",
+      "title": "Zero energy band magnetism in rhombohedral graphene multilayers near neutrality",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/zero-energy-band-magnetism-in-rhombohedral-graphene-multilayers-near-neutrality/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration",
+      "title": "Gossip membership dissemination for village hall sensor nodes after power restoration",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-dissemination-for-village-hall-sensor-nodes-after-power-restoration/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "allotment-holders-trading-seeds-across-a-communal-garden-fence",
+      "title": "Allotment holders trading seeds across a communal garden fence",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/allotment-holders-trading-seeds-across-a-communal-garden-fence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "grain-elevator-operators-wheat-ports-brazil-1900-1970",
+      "title": "Grain Elevator Operators, Imported Wheat and Silo Work in Brazilian Ports, 1900-1970",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/basque-cod-fisheries-newfoundland-atlantic-1500-1713/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/grain-elevator-operators-wheat-ports-brazil-1900-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reservoir-dam-caretakers-drought-northeast-brazil-1900-1970",
+      "title": "Reservoir Dam Caretakers and Drought Relief in Northeastern Brazil, 1900-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/reservoir-dam-caretakers-drought-northeast-brazil-1900-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bridge-toll-collectors-river-crossings-brazil-1880-1960",
+      "title": "Bridge Toll Collectors and River Crossings in Brazil, 1880-1960: Cash, Carts and Contested Passage",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bridge-toll-collectors-river-crossings-brazil-1880-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
