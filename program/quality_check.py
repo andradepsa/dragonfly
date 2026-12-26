@@ -381,6 +381,23 @@ def quality_report(a):
         hard.append("abstract starts with a lowercase letter (proper name in lowercase); capitalize the first word of the abstract")
     if concl and _topic and not (_topic_words(concl) & _topic):
         hard.append("generic template conclusion: the Conclusion mentions no distinctive word from the title/keywords; rewrite it about this exact theme and its results")
+    # Weak/generic theme (Paulo 2026-12-26): only unpublished, strong
+    # themes. Strong = specific, with a real anchor in the discipline,
+    # not a generic teaching mould. Clear mould phrases only, so a
+    # specific good title is not barred by false alarm.
+    _title_low = " " + re.sub(r"[^a-z0-9 ]", " ", a.get("title", "").lower()) + " "
+    _MOULD = ["creativity and problem solving", "critical thinking and problem solving",
+              "in project weeks", "in the classroom", "classroom activities",
+              "teaching and learning strategies", "student engagement strategies",
+              "21st century skills", "innovative approaches to teaching",
+              "exploring the world of", "the importance of education",
+              "learning outcomes and assessment", "hands on learning activities",
+              "fun and engaging activities", "a comprehensive guide to",
+              "an introduction to the world of", "understanding the basics of"]
+    _mould_hit = [m for m in _MOULD if f" {m} " in _title_low or f" {m}:" in a.get("title","").lower()]
+    _distinct_title = _topic_words(a.get("title", ""))
+    if _mould_hit or len(_distinct_title) < 2:
+        hard.append(f"weak/generic theme: title {a.get('title')!r} uses a generic teaching mould {_mould_hit or 'with fewer than 2 distinctive theme words'}; choose an unpublished, strong theme: specific, with a real anchor in the discipline (a named place, person, organism, mechanism, work, event or concrete problem), not a generic mould and not a repeated series")
     _table_errors = []
     for _t in a.get("tables", []) if isinstance(a.get("tables"), list) else []:
         _rows = _t.get("rows", []) if isinstance(_t, dict) else []
