@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:03:11 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:11:53 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21789
+- catalogo_total: 21796
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:03:11 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18671
+- restantes: 18670
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18671
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18670
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:03:11 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka
-- titulo: Yenisei ice road crossings and winter fuel depots near Dudinka
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka/
+### PASS buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade
+- titulo: Buskers sharing loudspeaker pitches beside a shopping arcade
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade/
 - erro: nenhum
 
-### PASS parenthetical-asides-in-obituaries-honouring-local-schoolteachers
-- titulo: Parenthetical asides in obituaries honouring local schoolteachers
+### PASS splitting-seasoned-logs-with-a-maul-on-a-chopping-block
+- titulo: Splitting seasoned logs with a maul on a chopping block
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-seasoned-logs-with-a-maul-on-a-chopping-block/
+- erro: nenhum
+
+### PASS deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa
+- titulo: Deictic expressions in guided tours through a reconstructed Roman villa
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/parenthetical-asides-in-obituaries-honouring-local-schoolteachers/
+- url: https://andradepsa.github.io/dragonfly-english/articles/deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa/
 - erro: nenhum
 
-### PASS interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest
-- titulo: Interjections in comic strip dialogue balloons during a pie throwing contest
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest/
-- erro: nenhum
-
-### PASS photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water
-- titulo: Photocatalytic hydrogen evolution over platinum loaded titanium dioxide in methanol water mixtures
+### PASS ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane
+- titulo: Ring closing metathesis of diene esters with ruthenium carbene catalysts in dichloromethane
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane/
 - erro: nenhum
 
-### PASS bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes
-- titulo: Bayesian optimisation of kiln burning schedules from sparse temperature probes
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes/
-- erro: nenhum
-
-### PASS center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems
-- titulo: Center manifold reduction and slaving of stable modes in nonlinear systems
+### PASS oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories
+- titulo: Oseledets splitting theorem and measurable invariant subspaces along trajectories
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories/
 - erro: nenhum
 
-### PASS voz-passiva-sintetica-and-the-houses-sold-without-a-seller
-- titulo: Voz passiva sintetica and the houses sold without a seller
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voz-passiva-sintetica-and-the-houses-sold-without-a-seller/
+### PASS annual-leave-requests-english-cover-plans-peak-periods-fair-rotas
+- titulo: Annual Leave Requests in English: Cover Plans, Peak Periods and Fair Rotas
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/annual-leave-requests-english-cover-plans-peak-periods-fair-rotas/
 - erro: nenhum
 
-### PASS a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater
-- titulo: A ponto de and the riverbank about to give way under floodwater
+### PASS gronwall-inequality-bounds-and-uniqueness-arguments-for-ordinary-equations
+- titulo: Gronwall inequality bounds and uniqueness arguments for ordinary equations
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gronwall-inequality-bounds-and-uniqueness-arguments-for-ordinary-equations/
+- erro: nenhum
+
+### PASS sujeito-indeterminado-and-the-unknown-hand-in-a-notice-about-theft
+- titulo: Sujeito indeterminado and the unknown hand in a notice about theft
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sujeito-indeterminado-and-the-unknown-hand-in-a-notice-about-theft/
 - erro: nenhum
