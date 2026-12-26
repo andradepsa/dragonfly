@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 11:28:00 -03",
+  "gerado_em": "2026-12-26 11:34:04 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18929
+    "restantes": 18921
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18929",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18921",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "quilombola-land-titling-article-68-decree-4887-brazil",
-      "title": "Titling Quilombola Land: Article 68, Decree 4,887 and the Slow Geography of Recognition",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/quilombola-land-titling-article-68-decree-4887-brazil/",
+      "slug": "ferry-crews-loading-cars-under-a-severe-storm-warning",
+      "title": "Ferry crews loading cars under a severe storm warning",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/ferry-crews-loading-cars-under-a-severe-storm-warning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,40 +344,10 @@
       "erros": []
     },
     {
-      "slug": "frente-negra-brasileira-sao-paulo-1931-1937-black-politics",
-      "title": "The Frente Negra Brasileira in the Paulista Capital, 1931-1937: Black Politics before the Estado Novo",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/frente-negra-brasileira-sao-paulo-1931-1937-black-politics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "comparing-household-energy-tariffs-against-actual-meter-readings",
-      "title": "Comparing household energy duties against actual meter readings",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/comparing-household-energy-tariffs-against-actual-meter-readings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raft-leader-leases-for-a-municipal-appointment-booking-ledger",
-      "title": "Raft leader leases for a municipal appointment booking ledger",
+      "slug": "segment-routing-packet-steering-for-hospital-imaging-transfers",
+      "title": "Segment routing packet steering for hospital imaging transfers",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-leader-leases-for-a-municipal-appointment-booking-ledger/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/segment-routing-packet-steering-for-hospital-imaging-transfers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +359,55 @@
       "erros": []
     },
     {
-      "slug": "chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn",
-      "title": "Chord ring stabilisation for a neighbourhood record sharing mesh after node churn",
+      "slug": "males-revolt-salvador-1835-muslim-enslaved-africans",
+      "title": "The Malês Revolt of 1835 in Salvador: Muslim Africans, Literacy and Urban Insurrection",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/males-revolt-salvador-1835-muslim-enslaved-africans/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quaritere-quilombo-teresa-benguela-mato-grosso-1770",
+      "title": "The Quariterê Quilombo and Teresa de Benguela: Black Government in Mato Grosso before 1770",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/quaritere-quilombo-teresa-benguela-mato-grosso-1770/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemical-weapons-convention-1993-opcw-inspection-disarmament",
+      "title": "The Chemical Weapons Convention of 1993: The OPCW, Inspection and the Diplomacy of Disarmament",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chemical-weapons-convention-1993-opcw-inspection-disarmament/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "webrtc-simulcast-layer-selection-for-sign-language-classes-online",
+      "title": "WebRTC simulcast layer selection for sign language classes online",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-simulcast-layer-selection-for-sign-language-classes-online/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "indian-statute-1973-tutelage-funai-indigenous-rights-brazil",
-      "title": "The Indian Statute of 1973: Tutelage, FUNAI and the Long Road to Indigenous Rights in Brazil",
+      "slug": "kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy",
+      "title": "The Kyoto Protocol of 1997: Climate Targets, Flexible Mechanisms and the Diplomacy of Differentiation",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/indian-statute-1973-tutelage-funai-indigenous-rights-brazil/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "candomble-terreiros-persecution-bahia-police-1890-1940",
-      "title": "Persecuting the Terreiros: Candomblé, Police Raids and Religious Freedom in Bahia, 1890-1940",
+      "slug": "maastricht-treaty-1992-european-union-monetary-union-citizenship",
+      "title": "The Maastricht Treaty of 1992: European Union, Monetary Union and the Politics of Citizenship",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/candomble-terreiros-persecution-bahia-police-1890-1940/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maracatu-nacao-recife-carnival-black-court-heritage",
-      "title": "Maracatu Nação in Recife: Black Courts, Drums and Carnival Heritage in Pernambuco",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/maracatu-nacao-recife-carnival-black-court-heritage/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/maastricht-treaty-1992-european-union-monetary-union-citizenship/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

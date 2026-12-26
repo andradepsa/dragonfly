@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:28:00 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:34:04 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:28:00 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18929
+- restantes: 18921
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18929
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18921
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:28:00 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS quilombola-land-titling-article-68-decree-4887-brazil
-- titulo: Titling Quilombola Land: Article 68, Decree 4,887 and the Slow Geography of Recognition
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/quilombola-land-titling-article-68-decree-4887-brazil/
+### PASS ferry-crews-loading-cars-under-a-severe-storm-warning
+- titulo: Ferry crews loading cars under a severe storm warning
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/ferry-crews-loading-cars-under-a-severe-storm-warning/
 - erro: nenhum
 
-### PASS frente-negra-brasileira-sao-paulo-1931-1937-black-politics
-- titulo: The Frente Negra Brasileira in the Paulista Capital, 1931-1937: Black Politics before the Estado Novo
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/frente-negra-brasileira-sao-paulo-1931-1937-black-politics/
-- erro: nenhum
-
-### PASS comparing-household-energy-tariffs-against-actual-meter-readings
-- titulo: Comparing household energy duties against actual meter readings
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/comparing-household-energy-tariffs-against-actual-meter-readings/
-- erro: nenhum
-
-### PASS raft-leader-leases-for-a-municipal-appointment-booking-ledger
-- titulo: Raft leader leases for a municipal appointment booking ledger
+### PASS segment-routing-packet-steering-for-hospital-imaging-transfers
+- titulo: Segment routing packet steering for hospital imaging transfers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-leader-leases-for-a-municipal-appointment-booking-ledger/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/segment-routing-packet-steering-for-hospital-imaging-transfers/
 - erro: nenhum
 
-### PASS chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn
-- titulo: Chord ring stabilisation for a neighbourhood record sharing mesh after node churn
+### PASS males-revolt-salvador-1835-muslim-enslaved-africans
+- titulo: The Malês Revolt of 1835 in Salvador: Muslim Africans, Literacy and Urban Insurrection
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/males-revolt-salvador-1835-muslim-enslaved-africans/
+- erro: nenhum
+
+### PASS quaritere-quilombo-teresa-benguela-mato-grosso-1770
+- titulo: The Quariterê Quilombo and Teresa de Benguela: Black Government in Mato Grosso before 1770
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/quaritere-quilombo-teresa-benguela-mato-grosso-1770/
+- erro: nenhum
+
+### PASS chemical-weapons-convention-1993-opcw-inspection-disarmament
+- titulo: The Chemical Weapons Convention of 1993: The OPCW, Inspection and the Diplomacy of Disarmament
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/chemical-weapons-convention-1993-opcw-inspection-disarmament/
+- erro: nenhum
+
+### PASS webrtc-simulcast-layer-selection-for-sign-language-classes-online
+- titulo: WebRTC simulcast layer selection for sign language classes online
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/chord-ring-stabilisation-for-a-neighbourhood-file-sharing-mesh-after-node-churn/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-simulcast-layer-selection-for-sign-language-classes-online/
 - erro: nenhum
 
-### PASS indian-statute-1973-tutelage-funai-indigenous-rights-brazil
-- titulo: The Indian Statute of 1973: Tutelage, FUNAI and the Long Road to Indigenous Rights in Brazil
+### PASS kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy
+- titulo: The Kyoto Protocol of 1997: Climate Targets, Flexible Mechanisms and the Diplomacy of Differentiation
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/indian-statute-1973-tutelage-funai-indigenous-rights-brazil/
+- url: https://andradepsa.github.io/dragonfly-history/articles/kyoto-protocol-1997-climate-targets-flexible-mechanisms-diplomacy/
 - erro: nenhum
 
-### PASS candomble-terreiros-persecution-bahia-police-1890-1940
-- titulo: Persecuting the Terreiros: Candomblé, Police Raids and Religious Freedom in Bahia, 1890-1940
+### PASS maastricht-treaty-1992-european-union-monetary-union-citizenship
+- titulo: The Maastricht Treaty of 1992: European Union, Monetary Union and the Politics of Citizenship
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/candomble-terreiros-persecution-bahia-police-1890-1940/
-- erro: nenhum
-
-### PASS maracatu-nacao-recife-carnival-black-court-heritage
-- titulo: Maracatu Nação in Recife: Black Courts, Drums and Carnival Heritage in Pernambuco
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/maracatu-nacao-recife-carnival-black-court-heritage/
+- url: https://andradepsa.github.io/dragonfly-history/articles/maastricht-treaty-1992-european-union-monetary-union-citizenship/
 - erro: nenhum
