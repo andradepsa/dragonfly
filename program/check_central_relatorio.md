@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:11:53 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:15:00 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21796
+- catalogo_total: 21803
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:11:53 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18670
+- restantes: 18669
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18670
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18669
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:11:53 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade
-- titulo: Buskers sharing loudspeaker pitches beside a shopping arcade
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade/
-- erro: nenhum
-
-### PASS splitting-seasoned-logs-with-a-maul-on-a-chopping-block
-- titulo: Splitting seasoned logs with a maul on a chopping block
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-seasoned-logs-with-a-maul-on-a-chopping-block/
-- erro: nenhum
-
-### PASS deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa
-- titulo: Deictic expressions in guided tours through a reconstructed Roman villa
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa/
-- erro: nenhum
-
-### PASS ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane
-- titulo: Ring closing metathesis of diene esters with ruthenium carbene catalysts in dichloromethane
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane/
-- erro: nenhum
-
-### PASS oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories
-- titulo: Oseledets splitting theorem and measurable invariant subspaces along trajectories
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories/
-- erro: nenhum
-
-### PASS annual-leave-requests-english-cover-plans-peak-periods-fair-rotas
-- titulo: Annual Leave Requests in English: Cover Plans, Peak Periods and Fair Rotas
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/annual-leave-requests-english-cover-plans-peak-periods-fair-rotas/
-- erro: nenhum
-
-### PASS gronwall-inequality-bounds-and-uniqueness-arguments-for-ordinary-equations
-- titulo: Gronwall inequality bounds and uniqueness arguments for ordinary equations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gronwall-inequality-bounds-and-uniqueness-arguments-for-ordinary-equations/
-- erro: nenhum
-
-### PASS sujeito-indeterminado-and-the-unknown-hand-in-a-notice-about-theft
-- titulo: Sujeito indeterminado and the unknown hand in a notice about theft
+### PASS andar-com-gerundio-and-the-habit-reported-as-ongoing-weather
+- titulo: Andar com gerundio and the habit reported as ongoing weather
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sujeito-indeterminado-and-the-unknown-hand-in-a-notice-about-theft/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/andar-com-gerundio-and-the-habit-reported-as-ongoing-weather/
+- erro: nenhum
+
+### PASS negative-concord-in-blues-verses-sung-in-delta-juke-joints
+- titulo: Negative concord in blues verses sung in Delta juke joints
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/negative-concord-in-blues-verses-sung-in-delta-juke-joints/
+- erro: nenhum
+
+### PASS heck-coupling-of-iodobenzene-with-methyl-acrylate-under-palladium-and-triethylamine-conditions
+- titulo: Heck coupling of iodobenzene with methyl acrylate under palladium and triethylamine conditions
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/heck-coupling-of-iodobenzene-with-methyl-acrylate-under-palladium-and-triethylamine-conditions/
+- erro: nenhum
+
+### PASS trimming-dog-nails-without-cutting-the-quick
+- titulo: Trimming dog nails without cutting the quick
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-dog-nails-without-cutting-the-quick/
+- erro: nenhum
+
+### PASS finding-the-mains-stopcock-before-a-burst-pipe-emergency
+- titulo: locating the mains stopcock before a burst pipe emergency
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/finding-the-mains-stopcock-before-a-burst-pipe-emergency/
+- erro: nenhum
+
+### PASS picard-iteration-contraction-constants-for-integral-equations-on-short-intervals
+- titulo: Picard iteration contraction constants for integral equations on short intervals
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/picard-iteration-contraction-constants-for-integral-equations-on-short-intervals/
+- erro: nenhum
+
+### PASS pied-piping-in-legal-letters-about-boundaries-between-neighbouring-gardens
+- titulo: Pied piping in legal letters about boundaries between neighbouring gardens
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pied-piping-in-legal-letters-about-boundaries-between-neighbouring-gardens/
+- erro: nenhum
+
+### PASS asthma-inhaler-technique-english-spacers-triggers-action-plans
+- titulo: Asthma Inhaler Technique in English: Spacers, Triggers and Action Plans
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/asthma-inhaler-technique-english-spacers-triggers-action-plans/
 - erro: nenhum
