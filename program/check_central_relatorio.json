@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 22:25:32 -03",
+  "gerado_em": "2026-12-25 22:31:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 17671,
+    "catalogo_total": 20816,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 15544
+    "restantes": 18488
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 15544",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18488",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,10 +77,10 @@
       ]
     },
     {
-      "slug": "fotonovela-photo-romances-magazine-reading-brazil-1951-1985",
-      "title": "Fotonovela Photo Romances and Magazine Reading in Brazil, 1951-1985",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fotonovela-photo-romances-magazine-reading-brazil-1951-1985/",
+      "slug": "spoiler-tags-content-warnings-english-online-communities",
+      "title": "Spoiler Tags and Content Warnings in English Online Communities",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/spoiler-tags-content-warnings-english-online-communities/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -92,70 +92,10 @@
       "erros": []
     },
     {
-      "slug": "boi-bumba-arena-rivalry-festival-labour-parintins-1965-2000",
-      "title": "Boi Bumba Arena Rivalry and Festival Labour in Parintins, 1965-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/boi-bumba-arena-rivalry-festival-labour-parintins-1965-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "futsal-courts-neighbourhood-indoor-leagues-brazil-1930-2000",
-      "title": "Futsal Courts and Neighbourhood Indoor Leagues in Brazil, 1930-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/futsal-courts-neighbourhood-indoor-leagues-brazil-1930-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "using-a-spirit-level-to-hang-a-long-floating-shelf",
-      "title": "Using a spirit level to hang a long floating shelf",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/using-a-spirit-level-to-hang-a-long-floating-shelf/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sound-system-bailes-funk-dance-parties-rio-1970-2000",
-      "title": "Sound System Bailes and Funk Dance Parties in Rio de Janeiro, 1970-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sound-system-bailes-funk-dance-parties-rio-1970-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phosphate-removal-by-lanthanum-hydroxide-adsorbents-in-eutrophic-lake-water-treatment",
-      "title": "Phosphate removal by lanthanum hydroxide adsorbents in eutrophic lake water treatment",
+      "slug": "electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions",
+      "title": "Electroplating copper onto steel substrates from acidic copper sulfate bath solutions",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/phosphate-removal-by-lanthanum-hydroxide-adsorbents-in-eutrophic-lake-water-treatment/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -167,10 +107,40 @@
       "erros": []
     },
     {
-      "slug": "ipv6-extension-header-handling-in-campus-border-routers-under-scanning",
-      "title": "IPv6 extension header handling in campus border routers under scanning",
+      "slug": "conclusion-sections-english-university-essays-synthesis-implications",
+      "title": "Conclusion Sections in English University Essays: Synthesis and Implications",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/conclusion-sections-english-university-essays-synthesis-implications/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sealing-a-bath-edge-with-a-bead-of-silicone",
+      "title": "Sealing a bath edge with a bead of silicone",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sealing-a-bath-edge-with-a-bead-of-silicone/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sack-scoreboard-recovery-for-satellite-links-serving-island-clinics",
+      "title": "SACK scoreboard recovery for satellite links serving island clinics",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ipv6-extension-header-handling-in-campus-border-routers-under-scanning/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sack-scoreboard-recovery-for-satellite-links-serving-island-clinics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -182,10 +152,55 @@
       "erros": []
     },
     {
-      "slug": "ammonia-stripping-from-waste-leachate-at-elevated-temperature-and-alkaline-reaction",
-      "title": "Ammonia stripping from waste leachate at elevated temperature and alkaline reaction",
+      "slug": "group-project-reports-english-contribution-statements-fair-assessment",
+      "title": "Contribution Statements in English Group Project Reports for Fair Assessment",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/group-project-reports-english-contribution-statements-fair-assessment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "literature-review-gap-statements-english-doctoral-proposals",
+      "title": "Gap Statements in Literature Reviews for English Doctoral Proposals",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/literature-review-gap-statements-english-doctoral-proposals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "discussion-sections-claim-calibration-english-journal-articles",
+      "title": "Claim Calibration in Discussion Sections of English Journal Articles",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/discussion-sections-claim-calibration-english-journal-articles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation",
+      "title": "Mass spectrometry fragmentation patterns of aliphatic alcohols under electron ionisation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-stripping-from-waste-leachate-at-elevated-temperature-and-alkaline-reaction/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -197,10 +212,25 @@
       "erros": []
     },
     {
-      "slug": "labelling-fuse-box-circuits-after-switching-each-breaker",
-      "title": "Labelling fuse box circuits after switching each breaker",
+      "slug": "traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone",
+      "title": "Yellow, red, green: the traffic-light reaction of indigo carmine, alkaline glucose and air",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fixing-a-squeaky-floorboard-with-a-countersunk-screw",
+      "title": "Fixing a squeaky floorboard with a countersunk screw",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-fuse-box-circuits-after-switching-each-breaker/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fixing-a-squeaky-floorboard-with-a-countersunk-screw/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -212,10 +242,100 @@
       "erros": []
     },
     {
-      "slug": "carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers",
-      "title": "Carbon dioxide capture by aqueous monoethanolamine scrubbing in packed absorption towers",
+      "slug": "vegetable-box-notes-english-substitutions-pickup-windows-missed-shares",
+      "title": "Vegetable Box Notes in English: Substitutions, Pickup Windows and Missed Shares",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/vegetable-box-notes-english-substitutions-pickup-windows-missed-shares/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pick-your-own-fields-english-row-rules-weighing-payment-gate",
+      "title": "Pick Your Own Fields in English: Row Rules, Weighing and Payment at the Gate",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pick-your-own-fields-english-row-rules-weighing-payment-gate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "milk-collection-points-english-chilling-times-rejected-cans-hygiene",
+      "title": "Milk Collection Points in English: Chilling Times, Rejected Cans and Hygiene Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/milk-collection-points-english-chilling-times-rejected-cans-hygiene/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "manure-compost-deliveries-english-loads-access-tracks-tipping-places",
+      "title": "Manure and Compost Deliveries in English: Loads, Access Tracks and Tipping Places",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/manure-compost-deliveries-english-loads-access-tracks-tipping-places/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "livestock-auction-english-bidding-live-weights-health-declarations",
+      "title": "Livestock Auction English: Bidding, Live Weights and Health Declarations",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/livestock-auction-english-bidding-live-weights-health-declarations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "irrigation-rota-notices-english-canal-turns-drought-restrictions",
+      "title": "Irrigation Rota Notices in English: Canal Turns, Drought Restrictions and Gate Times",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/irrigation-rota-notices-english-canal-turns-drought-restrictions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "infrared-absorption-bands-of-carbonyl-groups-in-ketones-esters-and-amides-compared",
+      "title": "Infrared absorption bands of carbonyl groups in ketones esters and amides compared",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/infrared-absorption-bands-of-carbonyl-groups-in-ketones-esters-and-amides-compared/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -227,10 +347,25 @@
       "erros": []
     },
     {
-      "slug": "hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures",
-      "title": "Hydrogen oxygen recombination catalysts inside sealed alkaline battery enclosures",
+      "slug": "honey-jar-labels-english-floral-source-moisture-crystallisation",
+      "title": "Honey Jar Labels in English: Floral Source, Moisture and Crystallisation Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/honey-jar-labels-english-floral-source-moisture-crystallisation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nuclear-magnetic-resonance-chemical-shifts-of-aromatic-protons-in-substituted-benzene-derivatives",
+      "title": "Nuclear magnetic resonance chemical shifts of aromatic protons in substituted benzene derivatives",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nuclear-magnetic-resonance-chemical-shifts-of-aromatic-protons-in-substituted-benzene-derivatives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -242,160 +377,25 @@
       "erros": []
     },
     {
-      "slug": "painting-skirting-boards-without-marking-the-carpet",
-      "title": "Painting skirting boards without marking the carpet",
+      "slug": "maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements",
+      "title": "Maori pa fortifications and kumara storage pits in Waikato settlements",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cleaning-oven-racks-in-a-bath-of-hot-soapy-water",
+      "title": "Cleaning oven racks in a bath of hot soapy water",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/painting-skirting-boards-without-marking-the-carpet/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates",
-      "title": "Lead acid battery discharge chemistry and sulfate crystal growth on electrode plates",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions",
-      "title": "Anti entropy repair rounds for seed bank inventory replicas across regions",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "forwarded-message-labels-rumour-checking-english-chats",
-      "title": "Forwarded-Message Labels and Rumour Checking in English Chats",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/forwarded-message-labels-rumour-checking-english-chats/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quote-reply-threading-context-recovery-english-chat-apps",
-      "title": "Quote-Reply Threading and Context Recovery in English Chat Apps",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/quote-reply-threading-context-recovery-english-chat-apps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "out-of-office-auto-replies-return-dates-english-work-email",
-      "title": "Out-of-Office Auto-Replies and Return Dates in English Work Email",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/out-of-office-auto-replies-return-dates-english-work-email/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "link-previews-source-checking-english-social-feeds",
-      "title": "Link Previews and Source Checking in English Social Feeds",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/link-previews-source-checking-english-social-feeds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects",
-      "title": "Galvanic corrosion between zinc coatings and exposed steel at scratched paint defects",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "repairing-a-torn-window-flyscreen-with-spline-and-roller",
-      "title": "Repairing a torn window flyscreen with spline and roller",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-torn-window-flyscreen-with-spline-and-roller/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "poll-wording-decision-closure-english-messaging-groups",
-      "title": "Poll Wording and Decision Closure in English Messaging Groups",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/poll-wording-decision-closure-english-messaging-groups/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mention-etiquette-notification-burden-english-team-channels",
-      "title": "Mention Etiquette and Notification Burden in English Team Channels",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/mention-etiquette-notification-burden-english-team-channels/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-oven-racks-in-a-bath-of-hot-soapy-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

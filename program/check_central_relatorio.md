@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 22:25:32 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 22:31:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 17671
+- catalogo_total: 20816
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 22:25:32 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 22
 - falharam: 3
-- restantes: 15544
+- restantes: 18488
 
 ## Prova
-- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 15544
+- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18488
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -43,134 +43,134 @@ Data/hora: 2026-12-25 22:25:32 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7312/m
 - erro: malformed DOI: 10.7312/m
 
-### PASS fotonovela-photo-romances-magazine-reading-brazil-1951-1985
-- titulo: Fotonovela Photo Romances and Magazine Reading in Brazil, 1951-1985
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fotonovela-photo-romances-magazine-reading-brazil-1951-1985/
+### PASS spoiler-tags-content-warnings-english-online-communities
+- titulo: Spoiler Tags and Content Warnings in English Online Communities
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/spoiler-tags-content-warnings-english-online-communities/
 - erro: nenhum
 
-### PASS boi-bumba-arena-rivalry-festival-labour-parintins-1965-2000
-- titulo: Boi Bumba Arena Rivalry and Festival Labour in Parintins, 1965-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/boi-bumba-arena-rivalry-festival-labour-parintins-1965-2000/
-- erro: nenhum
-
-### PASS futsal-courts-neighbourhood-indoor-leagues-brazil-1930-2000
-- titulo: Futsal Courts and Neighbourhood Indoor Leagues in Brazil, 1930-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/futsal-courts-neighbourhood-indoor-leagues-brazil-1930-2000/
-- erro: nenhum
-
-### PASS using-a-spirit-level-to-hang-a-long-floating-shelf
-- titulo: Using a spirit level to hang a long floating shelf
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/using-a-spirit-level-to-hang-a-long-floating-shelf/
-- erro: nenhum
-
-### PASS sound-system-bailes-funk-dance-parties-rio-1970-2000
-- titulo: Sound System Bailes and Funk Dance Parties in Rio de Janeiro, 1970-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sound-system-bailes-funk-dance-parties-rio-1970-2000/
-- erro: nenhum
-
-### PASS phosphate-removal-by-lanthanum-hydroxide-adsorbents-in-eutrophic-lake-water-treatment
-- titulo: Phosphate removal by lanthanum hydroxide adsorbents in eutrophic lake water treatment
+### PASS electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions
+- titulo: Electroplating copper onto steel substrates from acidic copper sulfate bath solutions
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/phosphate-removal-by-lanthanum-hydroxide-adsorbents-in-eutrophic-lake-water-treatment/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions/
 - erro: nenhum
 
-### PASS ipv6-extension-header-handling-in-campus-border-routers-under-scanning
-- titulo: IPv6 extension header handling in campus border routers under scanning
+### PASS conclusion-sections-english-university-essays-synthesis-implications
+- titulo: Conclusion Sections in English University Essays: Synthesis and Implications
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/conclusion-sections-english-university-essays-synthesis-implications/
+- erro: nenhum
+
+### PASS sealing-a-bath-edge-with-a-bead-of-silicone
+- titulo: Sealing a bath edge with a bead of silicone
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sealing-a-bath-edge-with-a-bead-of-silicone/
+- erro: nenhum
+
+### PASS sack-scoreboard-recovery-for-satellite-links-serving-island-clinics
+- titulo: SACK scoreboard recovery for satellite links serving island clinics
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ipv6-extension-header-handling-in-campus-border-routers-under-scanning/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sack-scoreboard-recovery-for-satellite-links-serving-island-clinics/
 - erro: nenhum
 
-### PASS ammonia-stripping-from-waste-leachate-at-elevated-temperature-and-alkaline-reaction
-- titulo: Ammonia stripping from waste leachate at elevated temperature and alkaline reaction
+### PASS group-project-reports-english-contribution-statements-fair-assessment
+- titulo: Contribution Statements in English Group Project Reports for Fair Assessment
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/group-project-reports-english-contribution-statements-fair-assessment/
+- erro: nenhum
+
+### PASS literature-review-gap-statements-english-doctoral-proposals
+- titulo: Gap Statements in Literature Reviews for English Doctoral Proposals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/literature-review-gap-statements-english-doctoral-proposals/
+- erro: nenhum
+
+### PASS discussion-sections-claim-calibration-english-journal-articles
+- titulo: Claim Calibration in Discussion Sections of English Journal Articles
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/discussion-sections-claim-calibration-english-journal-articles/
+- erro: nenhum
+
+### PASS mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation
+- titulo: Mass spectrometry fragmentation patterns of aliphatic alcohols under electron ionisation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-stripping-from-waste-leachate-at-elevated-temperature-and-alkaline-reaction/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation/
 - erro: nenhum
 
-### PASS labelling-fuse-box-circuits-after-switching-each-breaker
-- titulo: Labelling fuse box circuits after switching each breaker
+### PASS traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone
+- titulo: Yellow, red, green: the traffic-light reaction of indigo carmine, alkaline glucose and air
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone/
+- erro: nenhum
+
+### PASS fixing-a-squeaky-floorboard-with-a-countersunk-screw
+- titulo: Fixing a squeaky floorboard with a countersunk screw
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-fuse-box-circuits-after-switching-each-breaker/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fixing-a-squeaky-floorboard-with-a-countersunk-screw/
 - erro: nenhum
 
-### PASS carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers
-- titulo: Carbon dioxide capture by aqueous monoethanolamine scrubbing in packed absorption towers
+### PASS vegetable-box-notes-english-substitutions-pickup-windows-missed-shares
+- titulo: Vegetable Box Notes in English: Substitutions, Pickup Windows and Missed Shares
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/vegetable-box-notes-english-substitutions-pickup-windows-missed-shares/
+- erro: nenhum
+
+### PASS pick-your-own-fields-english-row-rules-weighing-payment-gate
+- titulo: Pick Your Own Fields in English: Row Rules, Weighing and Payment at the Gate
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pick-your-own-fields-english-row-rules-weighing-payment-gate/
+- erro: nenhum
+
+### PASS milk-collection-points-english-chilling-times-rejected-cans-hygiene
+- titulo: Milk Collection Points in English: Chilling Times, Rejected Cans and Hygiene Checks
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/milk-collection-points-english-chilling-times-rejected-cans-hygiene/
+- erro: nenhum
+
+### PASS manure-compost-deliveries-english-loads-access-tracks-tipping-places
+- titulo: Manure and Compost Deliveries in English: Loads, Access Tracks and Tipping Places
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/manure-compost-deliveries-english-loads-access-tracks-tipping-places/
+- erro: nenhum
+
+### PASS livestock-auction-english-bidding-live-weights-health-declarations
+- titulo: Livestock Auction English: Bidding, Live Weights and Health Declarations
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/livestock-auction-english-bidding-live-weights-health-declarations/
+- erro: nenhum
+
+### PASS irrigation-rota-notices-english-canal-turns-drought-restrictions
+- titulo: Irrigation Rota Notices in English: Canal Turns, Drought Restrictions and Gate Times
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/irrigation-rota-notices-english-canal-turns-drought-restrictions/
+- erro: nenhum
+
+### PASS infrared-absorption-bands-of-carbonyl-groups-in-ketones-esters-and-amides-compared
+- titulo: Infrared absorption bands of carbonyl groups in ketones esters and amides compared
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/infrared-absorption-bands-of-carbonyl-groups-in-ketones-esters-and-amides-compared/
 - erro: nenhum
 
-### PASS hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures
-- titulo: Hydrogen oxygen recombination catalysts inside sealed alkaline battery enclosures
+### PASS honey-jar-labels-english-floral-source-moisture-crystallisation
+- titulo: Honey Jar Labels in English: Floral Source, Moisture and Crystallisation Advice
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/honey-jar-labels-english-floral-source-moisture-crystallisation/
+- erro: nenhum
+
+### PASS nuclear-magnetic-resonance-chemical-shifts-of-aromatic-protons-in-substituted-benzene-derivatives
+- titulo: Nuclear magnetic resonance chemical shifts of aromatic protons in substituted benzene derivatives
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nuclear-magnetic-resonance-chemical-shifts-of-aromatic-protons-in-substituted-benzene-derivatives/
 - erro: nenhum
 
-### PASS painting-skirting-boards-without-marking-the-carpet
-- titulo: Painting skirting boards without marking the carpet
+### PASS maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements
+- titulo: Maori pa fortifications and kumara storage pits in Waikato settlements
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/maori-pa-fortifications-and-kumara-storage-pits-in-waikato-settlements/
+- erro: nenhum
+
+### PASS cleaning-oven-racks-in-a-bath-of-hot-soapy-water
+- titulo: Cleaning oven racks in a bath of hot soapy water
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/painting-skirting-boards-without-marking-the-carpet/
-- erro: nenhum
-
-### PASS lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates
-- titulo: Lead acid battery discharge chemistry and sulfate crystal growth on electrode plates
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates/
-- erro: nenhum
-
-### PASS anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions
-- titulo: Anti entropy repair rounds for seed bank inventory replicas across regions
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions/
-- erro: nenhum
-
-### PASS forwarded-message-labels-rumour-checking-english-chats
-- titulo: Forwarded-Message Labels and Rumour Checking in English Chats
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/forwarded-message-labels-rumour-checking-english-chats/
-- erro: nenhum
-
-### PASS quote-reply-threading-context-recovery-english-chat-apps
-- titulo: Quote-Reply Threading and Context Recovery in English Chat Apps
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/quote-reply-threading-context-recovery-english-chat-apps/
-- erro: nenhum
-
-### PASS out-of-office-auto-replies-return-dates-english-work-email
-- titulo: Out-of-Office Auto-Replies and Return Dates in English Work Email
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/out-of-office-auto-replies-return-dates-english-work-email/
-- erro: nenhum
-
-### PASS link-previews-source-checking-english-social-feeds
-- titulo: Link Previews and Source Checking in English Social Feeds
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/link-previews-source-checking-english-social-feeds/
-- erro: nenhum
-
-### PASS galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects
-- titulo: Galvanic corrosion between zinc coatings and exposed steel at scratched paint defects
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects/
-- erro: nenhum
-
-### PASS repairing-a-torn-window-flyscreen-with-spline-and-roller
-- titulo: Repairing a torn window flyscreen with spline and roller
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-torn-window-flyscreen-with-spline-and-roller/
-- erro: nenhum
-
-### PASS poll-wording-decision-closure-english-messaging-groups
-- titulo: Poll Wording and Decision Closure in English Messaging Groups
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/poll-wording-decision-closure-english-messaging-groups/
-- erro: nenhum
-
-### PASS mention-etiquette-notification-burden-english-team-channels
-- titulo: Mention Etiquette and Notification Burden in English Team Channels
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/mention-etiquette-notification-burden-english-team-channels/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-oven-racks-in-a-bath-of-hot-soapy-water/
 - erro: nenhum
