@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:10:50 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:14:43 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:10:50 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18975
+- restantes: 18967
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18975
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18967
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:10:50 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS quebradeiras-babassu-coconut-breakers-maranhao-1970-2010
-- titulo: Quebradeiras de Babassu: Women Coconut Breakers, Common Groves and Land Rights in Maranhao, 1970-2010
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/quebradeiras-babassu-coconut-breakers-maranhao-1970-2010/
-- erro: nenhum
-
-### PASS german-smallholders-southern-brazil-colonies-farms-1824-1940
-- titulo: German-Speaking Smallholders in Southern Brazil: Colony Lots, Mixed Farming and Schools, 1824-1940
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/german-smallholders-southern-brazil-colonies-farms-1824-1940/
-- erro: nenhum
-
-### PASS raman-cooling-limits-in-caesium-atoms-trapped-inside-hollow-core-waveguides
-- titulo: Raman cooling limits in caesium atoms trapped inside hollow core waveguides
+### PASS cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators
+- titulo: Cavity optomechanical sideband asymmetry in levitated nanodiamond oscillators
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-cooling-limits-in-caesium-atoms-trapped-inside-hollow-core-waveguides/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators/
 - erro: nenhum
 
-### PASS feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980
-- titulo: Feiras Livres and Rural Exchange: Weekly Markets, Credit and Foodways in Northeast Brazil, 1900-1980
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980/
-- erro: nenhum
-
-### PASS rendeiras-women-lacemakers-northeast-coast-brazil-1880-1970
-- titulo: Rendeiras at the Pillow: Women Lacemakers, Household Income and Coastal Markets in Brazil, 1880-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rendeiras-women-lacemakers-northeast-coast-brazil-1880-1970/
-- erro: nenhum
-
-### PASS building-a-hedgehog-house-beneath-a-quiet-garden-hedge
-- titulo: Building a hedgehog house beneath a quiet garden hedge
+### PASS jump-starting-a-car-with-leads-in-correct-order
+- titulo: Jump starting a car with leads in correct order
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/building-a-hedgehog-house-beneath-a-quiet-garden-hedge/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/jump-starting-a-car-with-leads-in-correct-order/
 - erro: nenhum
 
-### PASS debaixo-de-and-shelter-under-a-leaking-roof-edge
-- titulo: Debaixo de and shelter under a leaking roof edge
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/debaixo-de-and-shelter-under-a-leaking-roof-edge/
-- erro: nenhum
-
-### PASS future-in-the-past-narration-in-railway-timetable-memoirs
-- titulo: Future in the past narration in railway timetable memoirs
+### PASS possessive-determiners-in-lullaby-verses-sung-across-generations
+- titulo: Possessive determiners in lullaby verses sung across generations
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/future-in-the-past-narration-in-railway-timetable-memoirs/
+- url: https://andradepsa.github.io/dragonfly-english/articles/possessive-determiners-in-lullaby-verses-sung-across-generations/
+- erro: nenhum
+
+### PASS single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise
+- titulo: Single photon purity degradation in gallium arsenide quantum dots under charge noise
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise/
+- erro: nenhum
+
+### PASS mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching
+- titulo: Mending denim jeans at the inner thigh with sashiko stitching
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching/
+- erro: nenhum
+
+### PASS apos-and-the-silence-that-followed-the-final-whistle
+- titulo: Apos and the silence that followed the final whistle
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/apos-and-the-silence-that-followed-the-final-whistle/
+- erro: nenhum
+
+### PASS squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators
+- titulo: Squeezed light escape losses in periodically poled phosphate crystal resonators
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators/
+- erro: nenhum
+
+### PASS surgical-informed-consent-forms-english-risks-alternatives-capacity
+- titulo: Surgical Informed Consent Forms in English: Risks, Alternatives, Capacity
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/surgical-informed-consent-forms-english-risks-alternatives-capacity/
 - erro: nenhum

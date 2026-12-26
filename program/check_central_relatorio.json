@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 13:10:50 -03",
+  "gerado_em": "2026-12-26 13:14:43 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18975
+    "restantes": 18967
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18975",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18967",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,40 +329,10 @@
       ]
     },
     {
-      "slug": "quebradeiras-babassu-coconut-breakers-maranhao-1970-2010",
-      "title": "Quebradeiras de Babassu: Women Coconut Breakers, Common Groves and Land Rights in Maranhao, 1970-2010",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/quebradeiras-babassu-coconut-breakers-maranhao-1970-2010/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "german-smallholders-southern-brazil-colonies-farms-1824-1940",
-      "title": "German-Speaking Smallholders in Southern Brazil: Colony Lots, Mixed Farming and Schools, 1824-1940",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/german-smallholders-southern-brazil-colonies-farms-1824-1940/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raman-cooling-limits-in-caesium-atoms-trapped-inside-hollow-core-waveguides",
-      "title": "Raman cooling limits in caesium atoms trapped inside hollow core waveguides",
+      "slug": "cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators",
+      "title": "Cavity optomechanical sideband asymmetry in levitated nanodiamond oscillators",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-cooling-limits-in-caesium-atoms-trapped-inside-hollow-core-waveguides/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cavity-optomechanical-sideband-asymmetry-in-levitated-nanodiamond-oscillators/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,40 +344,10 @@
       "erros": []
     },
     {
-      "slug": "feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980",
-      "title": "Feiras Livres and Rural Exchange: Weekly Markets, Credit and Foodways in Northeast Brazil, 1900-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rendeiras-women-lacemakers-northeast-coast-brazil-1880-1970",
-      "title": "Rendeiras at the Pillow: Women Lacemakers, Household Income and Coastal Markets in Brazil, 1880-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rendeiras-women-lacemakers-northeast-coast-brazil-1880-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "building-a-hedgehog-house-beneath-a-quiet-garden-hedge",
-      "title": "Building a hedgehog house beneath a quiet garden hedge",
+      "slug": "jump-starting-a-car-with-leads-in-correct-order",
+      "title": "Jump starting a car with leads in correct order",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/building-a-hedgehog-house-beneath-a-quiet-garden-hedge/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/jump-starting-a-car-with-leads-in-correct-order/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +359,85 @@
       "erros": []
     },
     {
-      "slug": "debaixo-de-and-shelter-under-a-leaking-roof-edge",
-      "title": "Debaixo de and shelter under a leaking roof edge",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/debaixo-de-and-shelter-under-a-leaking-roof-edge/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "future-in-the-past-narration-in-railway-timetable-memoirs",
-      "title": "Future in the past narration in railway timetable memoirs",
+      "slug": "possessive-determiners-in-lullaby-verses-sung-across-generations",
+      "title": "Possessive determiners in lullaby verses sung across generations",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/future-in-the-past-narration-in-railway-timetable-memoirs/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/possessive-determiners-in-lullaby-verses-sung-across-generations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise",
+      "title": "Single photon purity degradation in gallium arsenide quantum dots under charge noise",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/single-photon-purity-degradation-in-gallium-arsenide-quantum-dots-under-charge-noise/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching",
+      "title": "Mending denim jeans at the inner thigh with sashiko stitching",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "apos-and-the-silence-that-followed-the-final-whistle",
+      "title": "Apos and the silence that followed the final whistle",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/apos-and-the-silence-that-followed-the-final-whistle/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators",
+      "title": "Squeezed light escape losses in periodically poled phosphate crystal resonators",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/squeezed-light-escape-losses-in-periodically-poled-phosphate-crystal-resonators/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "surgical-informed-consent-forms-english-risks-alternatives-capacity",
+      "title": "Surgical Informed Consent Forms in English: Risks, Alternatives, Capacity",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/surgical-informed-consent-forms-english-risks-alternatives-capacity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
