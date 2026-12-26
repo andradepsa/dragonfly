@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:23:33 -03",
+  "gerado_em": "2026-12-26 07:32:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21546,
+    "catalogo_total": 21624,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18492
+    "restantes": 18560
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18492",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18560",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units",
-      "title": "Alkylation of isobutane with butene over sulfuric acid in alkylation units",
+      "slug": "three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling",
+      "title": "Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,70 +308,10 @@
       "erros": []
     },
     {
-      "slug": "creator-apology-statements-english-accountability-audiences-repair",
-      "title": "Creator Apology Statements in English: Accountability, Audiences and Repair After Public Harm",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "book-club-discussion-guides-english-questions-spoilers-reading-groups",
-      "title": "Book Club Discussion Guides in English: Questions, Spoilers and the Social Life of Reading",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brand-slogan-wordplay-english-puns-memory-trademark-risk",
-      "title": "Brand Slogan Wordplay in English: Puns, Memory and the Risk Inside a Catchphrase",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "resenha-and-the-review-that-weighs-a-book-for-new-readers",
-      "title": "Resenha and the review that weighs a book for new readers",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad",
-      "title": "Lord Jim and a jump from the Patna judged in harbour courts in Conrad",
+      "slug": "agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte",
+      "title": "Agnes Grey and governess lessons in houses that ignore her in Anne Bronte",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors",
-      "title": "Constraint propagation for crossword grid packing with themed word lists from editors",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/",
+      "slug": "selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania",
+      "title": "Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "pop-song-chorus-repetition-english-hooks-memory-singalong",
-      "title": "Pop Song Chorus Repetition in English: Hooks, Memory and the Singalong Crowd",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/",
+      "slug": "shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte",
+      "title": "Shirley Keeldar and mill workers marching through Yorkshire lanes in Bronte",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,25 +353,85 @@
       "erros": []
     },
     {
-      "slug": "streaming-subtitle-condensation-english-timing-reading-speed-drama",
-      "title": "Streaming Subtitle Condensation in English: Timing, Reading Speed and Dramatic Voice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests",
-      "title": "Second order wave schemes and dispersive phase lag in propagation tests",
+      "slug": "upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes",
+      "title": "Upwind donor cell transport and numerical viscosity in advection schemes",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "requerimento-and-the-formal-request-that-knocks-on-an-office-door",
+      "title": "Requerimento and the formal request that knocks on an office door",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot",
+      "title": "Maggie Tulliver and river water rising over St Ogg town in Eliot",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "western-samoa-independence-1962-matai-mau-new-zealand-trusteeship",
+      "title": "Western Samoa Independence in 1962: Matai Authority, the Mau Movement and New Zealand Trusteeship",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "senegal-independence-1960-senghor-negritude-mali-federation-france",
+      "title": "Senegal Independence in 1960: Senghor, Negritude, the Mali Federation and France",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes",
+      "title": "Courant number restrictions and domain dependence in explicit wave schemes",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

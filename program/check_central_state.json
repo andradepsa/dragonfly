@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 21546,
+  "catalog_total": 21624,
   "checked_total": 18621,
-  "failed": 15570,
-  "passed": 3051,
-  "remaining_never_checked": 2925,
-  "updated_at": "2026-12-26T10:23:32Z"
+  "failed": 15560,
+  "passed": 3061,
+  "remaining_never_checked": 3003,
+  "updated_at": "2026-12-26T10:32:08Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -6557,15 +6557,13 @@
    "title": "Stem Cell Exhaustion Contributes to Age Related Tissue Maintenance Decline"
   },
   "agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte": {
-   "central_url": "https://d-fly.pages.dev/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/"
-   ],
+   "errors": [],
    "fingerprint": "06db18cc644cb8f8",
    "published_at": "2026-12-23T12:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agnes Grey and governess lessons in houses that ignore her in Anne Bronte"
   },
   "agora-discourse-structuring-lectures-portuguese": {
@@ -53721,7 +53719,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -56557,15 +56555,13 @@
    "title": "Courage, fear, risk and prudence: calibrated action under uncertainty"
   },
   "courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes": {
-   "central_url": "https://d-fly.pages.dev/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/"
-   ],
+   "errors": [],
    "fingerprint": "78b734c5593269c0",
    "published_at": "2026-12-23T12:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Courant number restrictions and domain dependence in explicit wave schemes"
   },
   "court-summons-intimacao-judicial-deadline-portuguese": {
@@ -57464,7 +57460,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -68257,7 +68253,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -82480,7 +82476,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91821,7 +91817,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -92072,7 +92068,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95573,7 +95569,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -122246,15 +122242,13 @@
    "title": "Charters that Travelled: Magdeburg Law, Town Foundations and Urban Autonomy in Eastern Europe"
   },
   "maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot": {
-   "central_url": "https://d-fly.pages.dev/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/"
-   ],
+   "errors": [],
    "fingerprint": "847368def747e8b4",
    "published_at": "2026-12-23T12:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maggie Tulliver and river water rising over St Ogg town in Eliot"
   },
   "magic-angle-graphene-flat-bands": {
@@ -131447,7 +131441,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -162653,7 +162647,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -167861,15 +167855,13 @@
    "title": "Reproofing a tent flysheet with a spray on coating"
   },
   "requerimento-and-the-formal-request-that-knocks-on-an-office-door": {
-   "central_url": "https://d-fly.pages.dev/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/"
-   ],
+   "errors": [],
    "fingerprint": "c8f10ffa7e5995de",
    "published_at": "2026-12-23T12:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Requerimento and the formal request that knocks on an office door"
   },
   "requesting-a-refund-after-a-cancelled-evening-concert-in-english": {
@@ -179444,7 +179436,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180222,15 +180214,13 @@
    "title": "Selective catalytic reduction ammonia slip and sulphur dioxide oxidation"
   },
   "selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania": {
-   "central_url": "https://d-fly.pages.dev/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/"
-   ],
+   "errors": [],
    "fingerprint": "a9d1ec48afaf98c8",
    "published_at": "2026-12-23T12:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania"
   },
   "selective-statistics-criminal-majority-school-debate-philosophy-review": {
@@ -180666,15 +180656,13 @@
    "title": "Senegal galago: large forward-facing eyes and folded ears and life in acacia woodland and riverine thickets"
   },
   "senegal-independence-1960-senghor-negritude-mali-federation-france": {
-   "central_url": "https://d-fly.pages.dev/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/"
-   ],
+   "errors": [],
    "fingerprint": "47ee7008094c5505",
    "published_at": "2026-12-23T12:29:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Senegal Independence in 1960: Senghor, Negritude, the Mali Federation and France"
   },
   "senegal-peanut-basin-seed-stores-and-laterite-road-washouts": {
@@ -182926,15 +182914,13 @@
    "title": "Shipwrights caulking oakum and apprenticeships in wooden dockyards"
   },
   "shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte": {
-   "central_url": "https://d-fly.pages.dev/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/"
-   ],
+   "errors": [],
    "fingerprint": "0fef5395021ee217",
    "published_at": "2026-12-23T12:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shirley Keeldar and mill workers marching through Yorkshire lanes in Bronte"
   },
   "shivering-thermogenesis-recruits-motor-units-to-defend-body-temperature": {
@@ -184721,7 +184707,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -202399,15 +202385,13 @@
    "title": "Three-valued logic: Lukasiewicz, future contingents and indeterminacy"
   },
   "three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling": {
-   "central_url": "https://d-fly.pages.dev/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/"
-   ],
+   "errors": [],
    "fingerprint": "caa4585514fe554c",
    "published_at": "2026-12-23T12:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling"
   },
   "three-way-spatial-reference-speaker-hearer-review": {
@@ -204886,7 +204870,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -208280,15 +208264,13 @@
    "title": "Upholstering a dining chair seat with foam batting and fabric"
   },
   "upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes": {
-   "central_url": "https://d-fly.pages.dev/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/"
-   ],
+   "errors": [],
    "fingerprint": "b28005ebb9ee00c6",
    "published_at": "2026-12-23T12:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Upwind donor cell transport and numerical viscosity in advection schemes"
   },
   "ur-iii-cuneiform-ration-tablets-and-brewery-workers-in-sumerian-cities": {
@@ -209509,7 +209491,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -210120,7 +210102,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -210943,7 +210925,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T10:23:32Z",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
@@ -213445,15 +213427,13 @@
    "title": "Western Sahara: The Referendum That Never Happened"
   },
   "western-samoa-independence-1962-matai-mau-new-zealand-trusteeship": {
-   "central_url": "https://d-fly.pages.dev/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/",
+   "checked_at": "2026-12-26T10:32:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/"
-   ],
+   "errors": [],
    "fingerprint": "b5aef32e3b92b510",
    "published_at": "2026-12-23T12:29:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Western Samoa Independence in 1962: Matai Authority, the Mau Movement and New Zealand Trusteeship"
   },
   "wet-beach-sand-firmer-walking-capillary-bridges-grains": {

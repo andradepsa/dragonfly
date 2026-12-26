@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:23:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:32:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21546
+- catalogo_total: 21624
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 07:23:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18492
+- restantes: 18560
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18492
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18560
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 07:23:33 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units
-- titulo: Alkylation of isobutane with butene over sulfuric acid in alkylation units
+### PASS three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling
+- titulo: Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/
 - erro: nenhum
 
-### PASS creator-apology-statements-english-accountability-audiences-repair
-- titulo: Creator Apology Statements in English: Accountability, Audiences and Repair After Public Harm
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/
-- erro: nenhum
-
-### PASS book-club-discussion-guides-english-questions-spoilers-reading-groups
-- titulo: Book Club Discussion Guides in English: Questions, Spoilers and the Social Life of Reading
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/
-- erro: nenhum
-
-### PASS brand-slogan-wordplay-english-puns-memory-trademark-risk
-- titulo: Brand Slogan Wordplay in English: Puns, Memory and the Risk Inside a Catchphrase
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/
-- erro: nenhum
-
-### PASS resenha-and-the-review-that-weighs-a-book-for-new-readers
-- titulo: Resenha and the review that weighs a book for new readers
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/
-- erro: nenhum
-
-### PASS lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad
-- titulo: Lord Jim and a jump from the Patna judged in harbour courts in Conrad
+### PASS agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte
+- titulo: Agnes Grey and governess lessons in houses that ignore her in Anne Bronte
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/
 - erro: nenhum
 
-### PASS constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors
-- titulo: Constraint propagation for crossword grid packing with themed word lists from editors
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/
+### PASS selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania
+- titulo: Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/
 - erro: nenhum
 
-### PASS pop-song-chorus-repetition-english-hooks-memory-singalong
-- titulo: Pop Song Chorus Repetition in English: Hooks, Memory and the Singalong Crowd
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/
+### PASS shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte
+- titulo: Shirley Keeldar and mill workers marching through Yorkshire lanes in Bronte
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/
 - erro: nenhum
 
-### PASS streaming-subtitle-condensation-english-timing-reading-speed-drama
-- titulo: Streaming Subtitle Condensation in English: Timing, Reading Speed and Dramatic Voice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/
-- erro: nenhum
-
-### PASS second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests
-- titulo: Second order wave schemes and dispersive phase lag in propagation tests
+### PASS upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes
+- titulo: Upwind donor cell transport and numerical viscosity in advection schemes
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/
+- erro: nenhum
+
+### PASS requerimento-and-the-formal-request-that-knocks-on-an-office-door
+- titulo: Requerimento and the formal request that knocks on an office door
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/
+- erro: nenhum
+
+### PASS maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot
+- titulo: Maggie Tulliver and river water rising over St Ogg town in Eliot
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/
+- erro: nenhum
+
+### PASS western-samoa-independence-1962-matai-mau-new-zealand-trusteeship
+- titulo: Western Samoa Independence in 1962: Matai Authority, the Mau Movement and New Zealand Trusteeship
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/
+- erro: nenhum
+
+### PASS senegal-independence-1960-senghor-negritude-mali-federation-france
+- titulo: Senegal Independence in 1960: Senghor, Negritude, the Mali Federation and France
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/
+- erro: nenhum
+
+### PASS courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes
+- titulo: Courant number restrictions and domain dependence in explicit wave schemes
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/
 - erro: nenhum
