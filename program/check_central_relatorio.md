@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:31:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:36:06 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:31:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18999
+- restantes: 18991
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18999
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18991
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:31:39 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS seo-analysts-matching-search-intent-english-headings-snippets-query-language
-- titulo: SEO Analysts Matching Search Intent: English Headings, Snippets and Query Language
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/seo-analysts-matching-search-intent-english-headings-snippets-query-language/
+### PASS huffman-code-length-limits-for-weather-buoy-telemetry-sent-by-satellite-burst
+- titulo: entropy code length limits for weather buoy telemetry sent by satellite burst
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-code-length-limits-for-weather-buoy-telemetry-sent-by-satellite-burst/
 - erro: nenhum
 
-### PASS short-video-producers-replying-camera-english-comment-threads-serial-storytelling
-- titulo: Short Video Producers Replying on Camera: English Comment Threads and Serial Storytelling
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/short-video-producers-replying-camera-english-comment-threads-serial-storytelling/
-- erro: nenhum
-
-### PASS relative-clause-stacking-in-land-registry-descriptions-of-boundary-hedges
-- titulo: Relative clause stacking in land registry descriptions of boundary hedges
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/relative-clause-stacking-in-land-registry-descriptions-of-boundary-hedges/
-- erro: nenhum
-
-### PASS bosonic-cat-qubit-stabilization-in-a-superconducting-resonator-with-two-photon-drive
-- titulo: Bosonic cat qubit stabilization in a superconducting resonator with two photon drive
+### PASS antiferromagnetic-resonance-modes-in-hematite-crystals-near-the-morin-transition
+- titulo: Antiferromagnetic resonance modes in hematite crystals near the Morin transition
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bosonic-cat-qubit-stabilization-in-a-superconducting-resonator-with-two-photon-drive/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/antiferromagnetic-resonance-modes-in-hematite-crystals-near-the-morin-transition/
 - erro: nenhum
 
-### PASS community-managers-welcoming-newcomers-english-onboarding-rituals-belonging
-- titulo: Community Managers Welcoming Newcomers: English Onboarding Rituals and Belonging Cues
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/community-managers-welcoming-newcomers-english-onboarding-rituals-belonging/
-- erro: nenhum
-
-### PASS em-particular-and-the-spotlight-on-one-case-among-many
-- titulo: Em particular and the spotlight on one case among many
+### PASS acima-de-tudo-and-the-value-that-outranks-convenience
+- titulo: Acima de tudo and the value that outranks convenience
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-particular-and-the-spotlight-on-one-case-among-many/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/acima-de-tudo-and-the-value-that-outranks-convenience/
 - erro: nenhum
 
-### PASS heavy-parity-protected-qubit-coherence-in-granular-aluminium-superinductor-loops
-- titulo: Heavy parity protected qubit coherence in granular aluminium superinductor loops
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-parity-protected-qubit-coherence-in-granular-aluminium-superinductor-loops/
-- erro: nenhum
-
-### PASS modal-perfect-regret-in-letters-home-from-merchant-navy-cooks
-- titulo: Modal perfect regret in letters home from merchant navy cooks
+### PASS elliptical-answers-in-market-haggling-over-crates-of-oranges
+- titulo: Elliptical answers in market haggling over crates of oranges
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/modal-perfect-regret-in-letters-home-from-merchant-navy-cooks/
+- url: https://andradepsa.github.io/dragonfly-english/articles/elliptical-answers-in-market-haggling-over-crates-of-oranges/
+- erro: nenhum
+
+### PASS skyrmion-lattice-melting-in-copper-oxyselenide-crystals-under-tilted-tuning
+- titulo: Skyrmion lattice melting in copper oxyselenide crystals under tilted tuning
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/skyrmion-lattice-melting-in-copper-oxyselenide-crystals-under-tilted-tuning/
+- erro: nenhum
+
+### PASS grooming-a-long-haired-cat-and-easing-out-felted-mats
+- titulo: Grooming a long haired cat and easing out felted mats
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/grooming-a-long-haired-cat-and-easing-out-felted-mats/
+- erro: nenhum
+
+### PASS meeiros-sharecropping-families-central-brazil-1930-1970
+- titulo: Meeiros and the Half Share: Sharecropping Families and Patronage in Central Brazil, 1930-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/meeiros-sharecropping-families-central-brazil-1930-1970/
+- erro: nenhum
+
+### PASS posseiros-squatter-farmers-land-conflict-frontier-brazil-1940-1985
+- titulo: Posseiros on the Frontier: Squatter Farmers, Land Conflict and State Colonization in Brazil, 1940-1985
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/posseiros-squatter-farmers-land-conflict-frontier-brazil-1940-1985/
 - erro: nenhum
