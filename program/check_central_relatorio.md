@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 04:48:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 05:09:03 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21367
+- catalogo_total: 21381
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 04:48:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18463
+- restantes: 18467
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18463
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18467
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 04:48:33 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles
-- titulo: Multipath TCP scheduling for ambulance tablets uploading scans from moving vehicles
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles/
-- erro: nenhum
-
-### PASS street-party-organisers-road-closures-neighbours-meeting-last
-- titulo: Street Party Organisers: Road Closures, Neighbours meeting, Last
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-party-organisers-road-closures-neighbours-meeting-last/
-- erro: nenhum
-
-### PASS street-money-changers-exchange-rates-trust-without-written-receipts
-- titulo: Street Money Changers: Exchange Rates, Trust without Written Receipts
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-money-changers-exchange-rates-trust-without-written-receipts/
-- erro: nenhum
-
-### PASS selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces
-- titulo: Selberg trace formula and spectral counting on hyperbolic surfaces
+### PASS brauer-groups-and-quaternion-algebras-over-local-number-domains
+- titulo: Brauer groups and quaternion algebras over local number domains
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/
 - erro: nenhum
 
-### PASS atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards
-- titulo: Atomic clock comparison between ytterbium and strontium lattice standards
+### PASS quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness
+- titulo: Quantum Hall plateau width in graphene nanoribbons with edge roughness
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/
 - erro: nenhum
 
-### PASS symmetric-square-lifts-and-langlands-functoriality-for-modular-forms
-- titulo: Symmetric square lifts and Langlands functoriality for modular forms
+### PASS kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers
+- titulo: Kubota Leopoldt interpolation and Bernoulli numbers at negative integers
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/
 - erro: nenhum
 
-### PASS photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond
-- titulo: Photon antibunching from a single nitrogen vacancy centre in diamond
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/
-- erro: nenhum
-
-### PASS superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling
-- titulo: Superconducting qubit readout resonator Purcell decay under tunable coupling
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/
-- erro: nenhum
-
-### PASS galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry
-- titulo: Galois cohomology and norm residue symbols in arithmetic geometry
+### PASS iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers
+- titulo: Iwasawa main conjecture and p-adic zeta values in cyclotomic towers
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/
 - erro: nenhum
 
-### PASS josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry
-- titulo: Josephson diode polarity in niobium germanium junctions with broken inversion symmetry
+### PASS spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias
+- titulo: Spin ice monopole density in dysprosium titanate under angled magnetic bias
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/
+- erro: nenhum
+
+### PASS adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus
+- titulo: Adipose leptin messages tuning hunger circuits in the hypothalamus
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/
+- erro: nenhum
+
+### PASS autoinducer-threshold-switching-in-luminous-vibrio-populations
+- titulo: Autoinducer threshold switching in luminous Vibrio populations
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/
+- erro: nenhum
+
+### PASS barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces
+- titulo: Barnacle cement curing and adhesion on submerged hull surfaces
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/
+- erro: nenhum
+
+### PASS caspase-cascade-activation-after-mitochondrial-membrane-permeabilization
+- titulo: Caspase cascade activation after mitochondrial membrane permeabilization
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/
+- erro: nenhum
+
+### PASS cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics
+- titulo: Cnidarian nematocyst capsule discharge and prey capture mechanics
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/
 - erro: nenhum

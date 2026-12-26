@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 04:48:33 -03",
+  "gerado_em": "2026-12-26 05:09:03 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21367,
+    "catalogo_total": 21381,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18463
+    "restantes": 18467
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18463",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18467",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,55 +293,10 @@
       ]
     },
     {
-      "slug": "multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles",
-      "title": "Multipath TCP scheduling for ambulance tablets uploading scans from moving vehicles",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-party-organisers-road-closures-neighbours-meeting-last",
-      "title": "Street Party Organisers: Road Closures, Neighbours meeting, Last",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-party-organisers-road-closures-neighbours-meeting-last/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-money-changers-exchange-rates-trust-without-written-receipts",
-      "title": "Street Money Changers: Exchange Rates, Trust without Written Receipts",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-money-changers-exchange-rates-trust-without-written-receipts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces",
-      "title": "Selberg trace formula and spectral counting on hyperbolic surfaces",
+      "slug": "brauer-groups-and-quaternion-algebras-over-local-number-domains",
+      "title": "Brauer groups and quaternion algebras over local number domains",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards",
-      "title": "Atomic clock comparison between ytterbium and strontium lattice standards",
+      "slug": "quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness",
+      "title": "Quantum Hall plateau width in graphene nanoribbons with edge roughness",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "symmetric-square-lifts-and-langlands-functoriality-for-modular-forms",
-      "title": "Symmetric square lifts and Langlands functoriality for modular forms",
+      "slug": "kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers",
+      "title": "Kubota Leopoldt interpolation and Bernoulli numbers at negative integers",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,40 +338,10 @@
       "erros": []
     },
     {
-      "slug": "photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond",
-      "title": "Photon antibunching from a single nitrogen vacancy centre in diamond",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling",
-      "title": "Superconducting qubit readout resonator Purcell decay under tunable coupling",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry",
-      "title": "Galois cohomology and norm residue symbols in arithmetic geometry",
+      "slug": "iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers",
+      "title": "Iwasawa main conjecture and p-adic zeta values in cyclotomic towers",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +353,85 @@
       "erros": []
     },
     {
-      "slug": "josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry",
-      "title": "Josephson diode polarity in niobium germanium junctions with broken inversion symmetry",
+      "slug": "spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias",
+      "title": "Spin ice monopole density in dysprosium titanate under angled magnetic bias",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus",
+      "title": "Adipose leptin messages tuning hunger circuits in the hypothalamus",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "autoinducer-threshold-switching-in-luminous-vibrio-populations",
+      "title": "Autoinducer threshold switching in luminous Vibrio populations",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces",
+      "title": "Barnacle cement curing and adhesion on submerged hull surfaces",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "caspase-cascade-activation-after-mitochondrial-membrane-permeabilization",
+      "title": "Caspase cascade activation after mitochondrial membrane permeabilization",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics",
+      "title": "Cnidarian nematocyst capsule discharge and prey capture mechanics",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
