@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 06:55:53 -03",
+  "gerado_em": "2026-12-26 06:59:49 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21492,
+    "catalogo_total": 21496,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18488
+    "restantes": 18482
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18488",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18482",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,55 +293,10 @@
       ]
     },
     {
-      "slug": "vauban-fortresses-pre-carre-french-frontier-1667-1707",
-      "title": "Vauban Fortresses and the Pré Carré: Engineering the French Frontier under Louis XIV",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vauban-fortresses-pre-carre-french-frontier-1667-1707/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra",
-      "title": "Principal component extraction and power iteration gaps in covariance spectra",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation",
-      "title": "Ozonation of textile dye wastewater and aromatic ring cleavage product formation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky",
-      "title": "The Brothers Karamazov and a monastery cell visited by grieving sons in Dostoevsky",
+      "slug": "the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison",
+      "title": "The Bluest Eye and marigold seeds that refuse to grow in Morrison",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +308,25 @@
       "erros": []
     },
     {
-      "slug": "peace-augsburg-1555-cuius-regio-confessional-territories-empire",
-      "title": "Peace of Augsburg 1555 and Cuius Regio: Confessional Territories inside the Holy Roman Empire",
+      "slug": "laying-turf-rolls-and-watering-seams-through-dry-weather",
+      "title": "Laying turf rolls and watering seams through dry weather",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laying-turf-rolls-and-watering-seams-through-dry-weather/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "butantan-snake-antivenom-vital-brazil-serum-1899-1945",
+      "title": "Butantan Snake Antivenom and Vital Brazil Serum Science, 1899-1945",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/peace-augsburg-1555-cuius-regio-confessional-territories-empire/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/butantan-snake-antivenom-vital-brazil-serum-1899-1945/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,25 +338,10 @@
       "erros": []
     },
     {
-      "slug": "peace-westphalia-1648-imperial-constitution-confessional-parity",
-      "title": "Peace of Westphalia 1648 and Imperial Constitution: Confessional Parity after Thirty Years War",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/peace-westphalia-1648-imperial-constitution-confessional-parity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling",
-      "title": "Matrix completion nuclear norm relaxation and incoherence assumptions for sampling",
+      "slug": "wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals",
+      "title": "Wavelet threshold shrinkage and sparse representation of piecewise smooth signals",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +353,25 @@
       "erros": []
     },
     {
-      "slug": "coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions",
-      "title": "Coagulation of kaolin suspensions with aluminium sulfate under controlled alkalinity conditions",
+      "slug": "antitese-and-the-opposed-pair-that-sharpens-a-proverb",
+      "title": "Antitese and the opposed pair that sharpens a proverb",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/antitese-and-the-opposed-pair-that-sharpens-a-proverb/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature",
+      "title": "Activated carbon adsorption of phenol from wastewater under varied pH and temperature",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +383,40 @@
       "erros": []
     },
     {
-      "slug": "basis-pursuit-denoising-and-stability-under-measurement-noise-levels",
-      "title": "Basis pursuit denoising and stability under measurement noise levels",
+      "slug": "altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley",
+      "title": "Altai glacier retreat and moraine dam lakes above the Akkem valley",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner",
+      "title": "Light in August and a house burning behind Joanna Burden in Faulkner",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums",
+      "title": "Fast multipole translations and hierarchical box interactions in potential sums",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/basis-pursuit-denoising-and-stability-under-measurement-noise-levels/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads",
-      "title": "Ion exchange removal of calcium hardness by sulfonated polystyrene resin beads",
+      "slug": "cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination",
+      "title": "Cellulose acetate membrane casting from acetone dopes for reverse osmosis desalination",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
