@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 12:35:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:40:49 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 12:35:38 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18953
+- restantes: 18945
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18953
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18945
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 12:35:38 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS library-of-alexandria-ptolemaic-scholarship-scrolls-museum
-- titulo: The Library of Alexandria: Ptolemaic Scholarship, Scrolls and the Museum in Egypt
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/library-of-alexandria-ptolemaic-scholarship-scrolls-museum/
-- erro: nenhum
-
-### PASS cuneiform-scribes-mesopotamia-tablets-training-archives
-- titulo: Cuneiform Scribes in Mesopotamia: Tablets, Training and Archives of the Ancient Near East
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cuneiform-scribes-mesopotamia-tablets-training-archives/
-- erro: nenhum
-
-### PASS pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals
-- titulo: Pronouns with self endings in dance studio corrections during rehearsals
+### PASS generic-you-in-advice-columns-answering-anxious-new-parents
+- titulo: Generic you in advice columns answering anxious new parents
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals/
+- url: https://andradepsa.github.io/dragonfly-english/articles/generic-you-in-advice-columns-answering-anxious-new-parents/
 - erro: nenhum
 
-### PASS gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms
-- titulo: Gravitational wave memory signatures in binary black hole merger waveforms
+### PASS primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches
+- titulo: Primordial black hole evaporation gamma ray bursts in nearby galactic halo searches
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches/
 - erro: nenhum
 
-### PASS performance-appraisal-english-goal-review-development-plans
-- titulo: Performance Appraisals in English: Goal Reviews and Development Plans
+### PASS axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths
+- titulo: Axion like particle conversion in neutron star magnetospheres at radio wavelengths
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths/
+- erro: nenhum
+
+### PASS adult-vaccination-clinics-english-eligibility-consent-side-effects
+- titulo: English for Adult Vaccination Clinics: Eligibility, Consent and Side Effects
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/performance-appraisal-english-goal-review-development-plans/
+- url: https://andradepsa.github.io/dragonfly-english/articles/adult-vaccination-clinics-english-eligibility-consent-side-effects/
 - erro: nenhum
 
-### PASS em-torno-de-and-conversation-circling-a-kitchen-table
-- titulo: Em torno de and conversation circling a kitchen table
+### PASS diante-de-and-composure-before-a-watching-audience
+- titulo: Diante de and composure before a watching audience
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-torno-de-and-conversation-circling-a-kitchen-table/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/diante-de-and-composure-before-a-watching-audience/
 - erro: nenhum
 
-### PASS stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries
-- titulo: Stochastic gravitational wave background anisotropy from supermassive black hole binaries
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries/
+### PASS de-fato-and-the-fact-confirmed-after-the-rumour-spread
+- titulo: De fato and the fact confirmed after the rumour spread
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-fato-and-the-fact-confirmed-after-the-rumour-spread/
 - erro: nenhum
 
-### PASS training-sweet-peas-up-a-wigwam-of-hazel-rods
-- titulo: Training sweet peas up a wigwam of hazel rods
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-sweet-peas-up-a-wigwam-of-hazel-rods/
+### PASS degree-words-grading-storm-warnings-in-coastal-weather-bulletins
+- titulo: Degree words grading storm warnings in coastal weather bulletins
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/degree-words-grading-storm-warnings-in-coastal-weather-bulletins/
+- erro: nenhum
+
+### PASS polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw
+- titulo: Polish Lithuanian sejm deputies and liberum veto debates in Warsaw
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw/
 - erro: nenhum

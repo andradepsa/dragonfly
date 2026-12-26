@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 12:35:38 -03",
+  "gerado_em": "2026-12-26 12:40:49 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18953
+    "restantes": 18945
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18953",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18945",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,40 +329,10 @@
       ]
     },
     {
-      "slug": "library-of-alexandria-ptolemaic-scholarship-scrolls-museum",
-      "title": "The Library of Alexandria: Ptolemaic Scholarship, Scrolls and the Museum in Egypt",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/library-of-alexandria-ptolemaic-scholarship-scrolls-museum/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cuneiform-scribes-mesopotamia-tablets-training-archives",
-      "title": "Cuneiform Scribes in Mesopotamia: Tablets, Training and Archives of the Ancient Near East",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cuneiform-scribes-mesopotamia-tablets-training-archives/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals",
-      "title": "Pronouns with self endings in dance studio corrections during rehearsals",
+      "slug": "generic-you-in-advice-columns-answering-anxious-new-parents",
+      "title": "Generic you in advice columns answering anxious new parents",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pronouns-with-self-endings-in-dance-studio-corrections-during-rehearsals/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/generic-you-in-advice-columns-answering-anxious-new-parents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms",
-      "title": "Gravitational wave memory signatures in binary black hole merger waveforms",
+      "slug": "primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches",
+      "title": "Primordial black hole evaporation gamma ray bursts in nearby galactic halo searches",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-memory-signatures-in-binary-black-hole-merger-waveforms/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +359,25 @@
       "erros": []
     },
     {
-      "slug": "performance-appraisal-english-goal-review-development-plans",
-      "title": "Performance Appraisals in English: Goal Reviews and Development Plans",
+      "slug": "axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths",
+      "title": "Axion like particle conversion in neutron star magnetospheres at radio wavelengths",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/axion-like-particle-conversion-in-neutron-star-magnetospheres-at-radio-wavelengths/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "adult-vaccination-clinics-english-eligibility-consent-side-effects",
+      "title": "English for Adult Vaccination Clinics: Eligibility, Consent and Side Effects",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/performance-appraisal-english-goal-review-development-plans/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/adult-vaccination-clinics-english-eligibility-consent-side-effects/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "em-torno-de-and-conversation-circling-a-kitchen-table",
-      "title": "Em torno de and conversation circling a kitchen table",
+      "slug": "diante-de-and-composure-before-a-watching-audience",
+      "title": "Diante de and composure before a watching audience",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-torno-de-and-conversation-circling-a-kitchen-table/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/diante-de-and-composure-before-a-watching-audience/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries",
-      "title": "Stochastic gravitational wave background anisotropy from supermassive black hole binaries",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stochastic-gravitational-wave-background-anisotropy-from-supermassive-black-hole-binaries/",
+      "slug": "de-fato-and-the-fact-confirmed-after-the-rumour-spread",
+      "title": "De fato and the fact confirmed after the rumour spread",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-fato-and-the-fact-confirmed-after-the-rumour-spread/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +419,25 @@
       "erros": []
     },
     {
-      "slug": "training-sweet-peas-up-a-wigwam-of-hazel-rods",
-      "title": "Training sweet peas up a wigwam of hazel rods",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-sweet-peas-up-a-wigwam-of-hazel-rods/",
+      "slug": "degree-words-grading-storm-warnings-in-coastal-weather-bulletins",
+      "title": "Degree words grading storm warnings in coastal weather bulletins",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/degree-words-grading-storm-warnings-in-coastal-weather-bulletins/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw",
+      "title": "Polish Lithuanian sejm deputies and liberum veto debates in Warsaw",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/polish-lithuanian-sejm-deputies-and-liberum-veto-debates-in-warsaw/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
