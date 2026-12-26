@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:58:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 12:04:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:58:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18929
+- restantes: 18921
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18929
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18921
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:58:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS travel-illness-english-pharmacy-symptoms-clinic-referral
-- titulo: Travel Illness in English: Pharmacy Symptoms and Clinic Referrals
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/travel-illness-english-pharmacy-symptoms-clinic-referral/
+### PASS no-lugar-de-and-the-substitute-who-keeps-a-class-running
+- titulo: No lugar de and the substitute who keeps a class running
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/no-lugar-de-and-the-substitute-who-keeps-a-class-running/
 - erro: nenhum
 
-### PASS car-rental-english-insurance-excess-fuel-return
-- titulo: Car Rental in English: Insurance, Excess, Fuel and Return
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/car-rental-english-insurance-excess-fuel-return/
+### PASS sobretudo-and-the-value-placed-above-the-others-at-supper
+- titulo: Sobretudo and the value placed above the others at supper
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sobretudo-and-the-value-placed-above-the-others-at-supper/
 - erro: nenhum
 
-### PASS turbulent-cascade-intermittency-in-magnetosheath-plasma-downstream-of-bow-shock-crossings
-- titulo: Turbulent cascade intermittency in magnetosheath plasma downstream of bow shock crossings
+### PASS client-discovery-calls-english-needs-budget-timeline
+- titulo: Client Discovery Calls in English: Needs, Budget and Timeline
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/client-discovery-calls-english-needs-budget-timeline/
+- erro: nenhum
+
+### PASS heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts
+- titulo: Heliospheric current sheet crossings and suprathermal electron strahl dropouts
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/turbulent-cascade-intermittency-in-magnetosheath-plasma-downstream-of-bow-shock-crossings/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts/
 - erro: nenhum
 
-### PASS hotel-arrival-english-deposits-upgrades-quiet-rooms
-- titulo: Hotel Arrival in English: Deposits, Upgrades and Quiet Rooms
+### PASS serial-verb-like-sequences-in-playground-retellings-of-chase-games
+- titulo: Serial verb like sequences in playground retellings of chase games
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hotel-arrival-english-deposits-upgrades-quiet-rooms/
+- url: https://andradepsa.github.io/dragonfly-english/articles/serial-verb-like-sequences-in-playground-retellings-of-chase-games/
 - erro: nenhum
 
-### PASS flight-disruption-english-rebooking-meals-overnight-hotels
-- titulo: Flight Disruption in English: Rebooking, Meals and Overnight Hotels
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/flight-disruption-english-rebooking-meals-overnight-hotels/
-- erro: nenhum
-
-### PASS airport-checkin-english-baggage-seats-boarding-gates
-- titulo: Airport Check-In in English: Baggage, Seats and Boarding Gates
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/airport-checkin-english-baggage-seats-boarding-gates/
-- erro: nenhum
-
-### PASS lunar-exosphere-argon-density-variation-across-terminator-passages-from-orbiters
-- titulo: Lunar exosphere argon density variation across terminator passages from orbiters
+### PASS coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams
+- titulo: Coronal mass ejection propagation drag in ambient solar wind streams
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/lunar-exosphere-argon-density-variation-across-terminator-passages-from-orbiters/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams/
 - erro: nenhum
 
-### PASS new-starter-buddy-english-first-week-questions-routines
-- titulo: New Starter Buddies in English: First-Week Questions and Routines
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/new-starter-buddy-english-first-week-questions-routines/
+### PASS brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability
+- titulo: Brown dwarf auroral radio emission from electron cyclotron maser instability
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability/
+- erro: nenhum
+
+### PASS genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints
+- titulo: Genetic algorithm seeding for allotment plot layout under shade constraints
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints/
 - erro: nenhum

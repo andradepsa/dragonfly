@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 11:58:07 -03",
+  "gerado_em": "2026-12-26 12:04:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18929
+    "restantes": 18921
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18929",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18921",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "travel-illness-english-pharmacy-symptoms-clinic-referral",
-      "title": "Travel Illness in English: Pharmacy Symptoms and Clinic Referrals",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/travel-illness-english-pharmacy-symptoms-clinic-referral/",
+      "slug": "no-lugar-de-and-the-substitute-who-keeps-a-class-running",
+      "title": "No lugar de and the substitute who keeps a class running",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/no-lugar-de-and-the-substitute-who-keeps-a-class-running/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "car-rental-english-insurance-excess-fuel-return",
-      "title": "Car Rental in English: Insurance, Excess, Fuel and Return",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/car-rental-english-insurance-excess-fuel-return/",
+      "slug": "sobretudo-and-the-value-placed-above-the-others-at-supper",
+      "title": "Sobretudo and the value placed above the others at supper",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sobretudo-and-the-value-placed-above-the-others-at-supper/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,25 @@
       "erros": []
     },
     {
-      "slug": "turbulent-cascade-intermittency-in-magnetosheath-plasma-downstream-of-bow-shock-crossings",
-      "title": "Turbulent cascade intermittency in magnetosheath plasma downstream of bow shock crossings",
+      "slug": "client-discovery-calls-english-needs-budget-timeline",
+      "title": "Client Discovery Calls in English: Needs, Budget and Timeline",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/client-discovery-calls-english-needs-budget-timeline/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts",
+      "title": "Heliospheric current sheet crossings and suprathermal electron strahl dropouts",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/turbulent-cascade-intermittency-in-magnetosheath-plasma-downstream-of-bow-shock-crossings/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-current-sheet-crossings-and-suprathermal-electron-strahl-dropouts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "hotel-arrival-english-deposits-upgrades-quiet-rooms",
-      "title": "Hotel Arrival in English: Deposits, Upgrades and Quiet Rooms",
+      "slug": "serial-verb-like-sequences-in-playground-retellings-of-chase-games",
+      "title": "Serial verb like sequences in playground retellings of chase games",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-arrival-english-deposits-upgrades-quiet-rooms/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/serial-verb-like-sequences-in-playground-retellings-of-chase-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,40 +404,10 @@
       "erros": []
     },
     {
-      "slug": "flight-disruption-english-rebooking-meals-overnight-hotels",
-      "title": "Flight Disruption in English: Rebooking, Meals and Overnight Hotels",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/flight-disruption-english-rebooking-meals-overnight-hotels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "airport-checkin-english-baggage-seats-boarding-gates",
-      "title": "Airport Check-In in English: Baggage, Seats and Boarding Gates",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/airport-checkin-english-baggage-seats-boarding-gates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lunar-exosphere-argon-density-variation-across-terminator-passages-from-orbiters",
-      "title": "Lunar exosphere argon density variation across terminator passages from orbiters",
+      "slug": "coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams",
+      "title": "Coronal mass ejection propagation drag in ambient solar wind streams",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lunar-exosphere-argon-density-variation-across-terminator-passages-from-orbiters/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/coronal-mass-ejection-propagation-drag-in-ambient-solar-wind-streams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +419,25 @@
       "erros": []
     },
     {
-      "slug": "new-starter-buddy-english-first-week-questions-routines",
-      "title": "New Starter Buddies in English: First-Week Questions and Routines",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/new-starter-buddy-english-first-week-questions-routines/",
+      "slug": "brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability",
+      "title": "Brown dwarf auroral radio emission from electron cyclotron maser instability",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/brown-dwarf-auroral-radio-emission-from-electron-cyclotron-maser-instability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints",
+      "title": "Genetic algorithm seeding for allotment plot layout under shade constraints",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithm-seeding-for-allotment-plot-layout-under-shade-constraints/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
