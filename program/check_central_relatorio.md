@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 00:00:03 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 00:05:43 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21062
+- catalogo_total: 21076
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 00:00:03 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 12
 - falharam: 13
-- restantes: 18456
+- restantes: 18458
 
 ## Prova
-- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18456
+- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 18458
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -113,74 +113,74 @@ Data/hora: 2026-12-26 00:00:03 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS csn-steel-privatisation-industrial-policy-brazil-1993
-- titulo: Privatising CSN Steel in Brazil: Industrial Policy and Volta Redonda, 1993
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/csn-steel-privatisation-industrial-policy-brazil-1993/
+### PASS learning-outcomes-english-course-handbooks-verbs-evidence
+- titulo: Learning Outcomes in English Course Handbooks: Verbs, Evidence and Assessment Alignment
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/learning-outcomes-english-course-handbooks-verbs-evidence/
 - erro: nenhum
 
-### PASS marginalia-as-co-authorship-readers-annotations-and-the-second-life
-- titulo: Marginalia as Co-authorship and the Second Life of Printed Poems
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/marginalia-as-co-authorship-readers-annotations-and-the-second-life/
+### PASS terminology-glossaries-english-multilingual-project-teams
+- titulo: Terminology Glossaries in English for Multilingual Project Teams: Definitions, Equivalents and Forbidden Variants
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/terminology-glossaries-english-multilingual-project-teams/
 - erro: nenhum
 
-### PASS deprecation-as-design-how-apis-age-break-and-teach-their-users-to
-- titulo: Deprecation as Design: How APIs Age, Break, and Teach Their Users to Migrate
+### PASS proofreading-marks-marginal-queries-english-correction-consistency
+- titulo: Proofreading Marks and Marginal Queries in English: Correction, Consistency and Final Checks
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/proofreading-marks-marginal-queries-english-correction-consistency/
+- erro: nenhum
+
+### PASS copyediting-queries-english-author-decisions-house-style
+- titulo: Copyediting Queries in English: Author Decisions, House Style and Meaning Protection
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/copyediting-queries-english-author-decisions-house-style/
+- erro: nenhum
+
+### PASS data-availability-statements-english-access-restrictions-reuse
+- titulo: Data Availability Statements in English: Access Routes, Restrictions and Reuse Conditions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/data-availability-statements-english-access-restrictions-reuse/
+- erro: nenhum
+
+### PASS research-ethics-committee-queries-english-risk-consent
+- titulo: Research Ethics Committee Queries in English: Risk, Consent and Clarification Requests
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/research-ethics-committee-queries-english-risk-consent/
+- erro: nenhum
+
+### PASS calls-for-papers-journal-special-issues-english-scope-fit
+- titulo: Calls for Papers for Journal Special Issues in English: Scope, Fit and Submission Signals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/calls-for-papers-journal-special-issues-english-scope-fit/
+- erro: nenhum
+
+### PASS laboratory-notebook-entries-english-observation-deviation-reproducibility
+- titulo: Laboratory Notebook Entries in English: Observation, Deviation and Reproducibility in Bench Science
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/laboratory-notebook-entries-english-observation-deviation-reproducibility/
+- erro: nenhum
+
+### PASS citizen-bird-counts-english-dawn-chorus-identification-effort-records
+- titulo: Citizen Bird Counts in English: Dawn Chorus, Identification and Effort
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/citizen-bird-counts-english-dawn-chorus-identification-effort-records/
+- erro: nenhum
+
+### PASS rwenzori-afroalpine-bogs-and-stream-flow-above-kasese
+- titulo: Rwenzori afroalpine bogs and stream flow above Kasese
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-afroalpine-bogs-and-stream-flow-above-kasese/
+- erro: nenhum
+
+### PASS onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients
+- titulo: Onion routing cover vehicles for advice centre terminals shared by walk in clients
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/deprecation-as-design-how-apis-age-break-and-teach-their-users-to/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients/
 - erro: nenhum
 
-### PASS the-save-file-as-autobiography-player-traces-memory-cards-and-the
-- titulo: The Save File as Autobiography: Player Traces, Memory Cards, and the Ethics of Reading Play Data
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/the-save-file-as-autobiography-player-traces-memory-cards-and-the/
-- erro: nenhum
-
-### PASS e-scooter-hire-english-riding-zones-helmets-parking-penalties
-- titulo: E-Scooter Hire English: Riding Zones, Helmets and Parking Penalties
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/e-scooter-hire-english-riding-zones-helmets-parking-penalties/
-- erro: nenhum
-
-### PASS souvenir-shop-english-fragile-wrapping-tax-free-receipts
-- titulo: Souvenir Shop English: Fragile Wrapping, Gifts and Tax-Free Receipts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/souvenir-shop-english-fragile-wrapping-tax-free-receipts/
-- erro: nenhum
-
-### PASS airport-lounge-english-entry-showers-departure-calls
-- titulo: Airport Lounge English: Entry Rules, Showers and Departure Calls
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/airport-lounge-english-entry-showers-departure-calls/
-- erro: nenhum
-
-### PASS currency-exchange-counter-english-rates-commission-identification
-- titulo: Currency Exchange Counter English: Rates, Commission and Identification Checks
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/currency-exchange-counter-english-rates-commission-identification/
-- erro: nenhum
-
-### PASS consulate-assistance-english-lost-passport-emergency-document
-- titulo: Consulate Assistance in English: Lost Passports and Emergency Travel Documents
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/consulate-assistance-english-lost-passport-emergency-document/
-- erro: nenhum
-
-### PASS cable-car-gondola-english-wind-closures-summit-queues
-- titulo: Cable Car and Gondola English: Wind Closures, Summit Queues and Last Descents
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cable-car-gondola-english-wind-closures-summit-queues/
-- erro: nenhum
-
-### PASS conference-panel-chairing-english-introductions-timing-questions
-- titulo: Conference Panel Chairing in English: Introductions, Timing and Audience Questions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/conference-panel-chairing-english-introductions-timing-questions/
-- erro: nenhum
-
-### PASS external-examiner-reports-english-standards-comparability
-- titulo: External Examiner Reports in English: Standards, Comparability and Programme Judgement
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/external-examiner-reports-english-standards-comparability/
+### PASS cruzado-plan-price-freeze-inflation-brazil-1986
+- titulo: The Cruzado Plan in Brazil: Price Freeze and Inflation Politics, 1986
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cruzado-plan-price-freeze-inflation-brazil-1986/
 - erro: nenhum

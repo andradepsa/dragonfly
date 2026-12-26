@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:00:03 -03",
+  "gerado_em": "2026-12-26 00:05:43 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21062,
+    "catalogo_total": 21076,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18456
+    "restantes": 18458
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18456",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18458",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,10 +257,10 @@
       ]
     },
     {
-      "slug": "csn-steel-privatisation-industrial-policy-brazil-1993",
-      "title": "Privatising CSN Steel in Brazil: Industrial Policy and Volta Redonda, 1993",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/csn-steel-privatisation-industrial-policy-brazil-1993/",
+      "slug": "learning-outcomes-english-course-handbooks-verbs-evidence",
+      "title": "Learning Outcomes in English Course Handbooks: Verbs, Evidence and Assessment Alignment",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/learning-outcomes-english-course-handbooks-verbs-evidence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "marginalia-as-co-authorship-readers-annotations-and-the-second-life",
-      "title": "Marginalia as Co-authorship and the Second Life of Printed Poems",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/marginalia-as-co-authorship-readers-annotations-and-the-second-life/",
+      "slug": "terminology-glossaries-english-multilingual-project-teams",
+      "title": "Terminology Glossaries in English for Multilingual Project Teams: Definitions, Equivalents and Forbidden Variants",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/terminology-glossaries-english-multilingual-project-teams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,10 +287,130 @@
       "erros": []
     },
     {
-      "slug": "deprecation-as-design-how-apis-age-break-and-teach-their-users-to",
-      "title": "Deprecation as Design: How APIs Age, Break, and Teach Their Users to Migrate",
+      "slug": "proofreading-marks-marginal-queries-english-correction-consistency",
+      "title": "Proofreading Marks and Marginal Queries in English: Correction, Consistency and Final Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/proofreading-marks-marginal-queries-english-correction-consistency/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "copyediting-queries-english-author-decisions-house-style",
+      "title": "Copyediting Queries in English: Author Decisions, House Style and Meaning Protection",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/copyediting-queries-english-author-decisions-house-style/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "data-availability-statements-english-access-restrictions-reuse",
+      "title": "Data Availability Statements in English: Access Routes, Restrictions and Reuse Conditions",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/data-availability-statements-english-access-restrictions-reuse/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "research-ethics-committee-queries-english-risk-consent",
+      "title": "Research Ethics Committee Queries in English: Risk, Consent and Clarification Requests",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/research-ethics-committee-queries-english-risk-consent/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calls-for-papers-journal-special-issues-english-scope-fit",
+      "title": "Calls for Papers for Journal Special Issues in English: Scope, Fit and Submission Signals",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/calls-for-papers-journal-special-issues-english-scope-fit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "laboratory-notebook-entries-english-observation-deviation-reproducibility",
+      "title": "Laboratory Notebook Entries in English: Observation, Deviation and Reproducibility in Bench Science",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/laboratory-notebook-entries-english-observation-deviation-reproducibility/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "citizen-bird-counts-english-dawn-chorus-identification-effort-records",
+      "title": "Citizen Bird Counts in English: Dawn Chorus, Identification and Effort",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/citizen-bird-counts-english-dawn-chorus-identification-effort-records/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rwenzori-afroalpine-bogs-and-stream-flow-above-kasese",
+      "title": "Rwenzori afroalpine bogs and stream flow above Kasese",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-afroalpine-bogs-and-stream-flow-above-kasese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients",
+      "title": "Onion routing cover vehicles for advice centre terminals shared by walk in clients",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deprecation-as-design-how-apis-age-break-and-teach-their-users-to/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -302,130 +422,10 @@
       "erros": []
     },
     {
-      "slug": "the-save-file-as-autobiography-player-traces-memory-cards-and-the",
-      "title": "The Save File as Autobiography: Player Traces, Memory Cards, and the Ethics of Reading Play Data",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/the-save-file-as-autobiography-player-traces-memory-cards-and-the/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "e-scooter-hire-english-riding-zones-helmets-parking-penalties",
-      "title": "E-Scooter Hire English: Riding Zones, Helmets and Parking Penalties",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/e-scooter-hire-english-riding-zones-helmets-parking-penalties/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "souvenir-shop-english-fragile-wrapping-tax-free-receipts",
-      "title": "Souvenir Shop English: Fragile Wrapping, Gifts and Tax-Free Receipts",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/souvenir-shop-english-fragile-wrapping-tax-free-receipts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "airport-lounge-english-entry-showers-departure-calls",
-      "title": "Airport Lounge English: Entry Rules, Showers and Departure Calls",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/airport-lounge-english-entry-showers-departure-calls/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "currency-exchange-counter-english-rates-commission-identification",
-      "title": "Currency Exchange Counter English: Rates, Commission and Identification Checks",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/currency-exchange-counter-english-rates-commission-identification/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "consulate-assistance-english-lost-passport-emergency-document",
-      "title": "Consulate Assistance in English: Lost Passports and Emergency Travel Documents",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/consulate-assistance-english-lost-passport-emergency-document/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cable-car-gondola-english-wind-closures-summit-queues",
-      "title": "Cable Car and Gondola English: Wind Closures, Summit Queues and Last Descents",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cable-car-gondola-english-wind-closures-summit-queues/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "conference-panel-chairing-english-introductions-timing-questions",
-      "title": "Conference Panel Chairing in English: Introductions, Timing and Audience Questions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/conference-panel-chairing-english-introductions-timing-questions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "external-examiner-reports-english-standards-comparability",
-      "title": "External Examiner Reports in English: Standards, Comparability and Programme Judgement",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/external-examiner-reports-english-standards-comparability/",
+      "slug": "cruzado-plan-price-freeze-inflation-brazil-1986",
+      "title": "The Cruzado Plan in Brazil: Price Freeze and Inflation Politics, 1986",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cruzado-plan-price-freeze-inflation-brazil-1986/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
