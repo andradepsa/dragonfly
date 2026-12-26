@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:20:22 -03",
+  "gerado_em": "2026-12-26 00:26:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21115,
+    "catalogo_total": 21152,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18461
+    "restantes": 18486
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18461",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18486",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,10 +257,10 @@
       ]
     },
     {
-      "slug": "bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows",
-      "title": "Bloodworm haemoglobin storing oxygen within anoxic pond sediment burrows",
+      "slug": "orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads",
+      "title": "Orchid pollinia clipping onto visiting bees through viscidium glue pads",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -272,10 +272,10 @@
       "erros": []
     },
     {
-      "slug": "hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts",
-      "title": "Hoatzin crop fermentation digesting leaves with foregut microbial symbionts",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts/",
+      "slug": "content-defined-chunking-for-backup-deduplication-of-school-media-project-files",
+      "title": "Content based chunking for backup deduplication of school media project records",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-for-backup-deduplication-of-school-media-project-files/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -287,10 +287,10 @@
       "erros": []
     },
     {
-      "slug": "cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms",
-      "title": "Cricket stridulation record and scraper producing pulsed calling song rhythms",
+      "slug": "cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds",
+      "title": "Cleistogamous violet blooms self pollinating inside permanently closed buds",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -302,10 +302,10 @@
       "erros": []
     },
     {
-      "slug": "medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics",
-      "title": "Medicinal leech crop storage and hirudin anticoagulant feeding mechanics",
+      "slug": "millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments",
+      "title": "Millipede ozopore glands secreting cyanide defence along body segments",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -317,10 +317,10 @@
       "erros": []
     },
     {
-      "slug": "megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing",
-      "title": "Megapode mound incubation using compost heat regulated by bill probing",
+      "slug": "rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies",
+      "title": "corpse bloom carrion bloom heating and scent release attracting insects",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -332,10 +332,10 @@
       "erros": []
     },
     {
-      "slug": "pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie",
-      "title": "Pyrenees transhumance passes and alpine pasture tenure near Gavarnie",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie/",
+      "slug": "duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage",
+      "title": "Duckweed turions sinking to pond bottoms for winter survival storage",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -347,10 +347,10 @@
       "erros": []
     },
     {
-      "slug": "limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock",
-      "title": "Limpet homing scars guiding radula grazing routes across intertidal rock",
+      "slug": "pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats",
+      "title": "Pseudoscorpion phoresy hitchhiking beneath beetle wing cases between habitats",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -362,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "scallop-mantle-mirror-eyes-forming-images-along-shell-margins",
-      "title": "Scallop mantle mirror eyes forming images along shell margins",
+      "slug": "dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals",
+      "title": "Dauer larva arrest in Caenorhabditis under crowding pheromone signals",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scallop-mantle-mirror-eyes-forming-images-along-shell-margins/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues",
-      "title": "Hermit crab vacancy chains exchanging shells in size ordered queues",
+      "slug": "tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow",
+      "title": "Tapeworm scolex hooks anchoring strobila against intestinal peristalsis current",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +392,10 @@
       "erros": []
     },
     {
-      "slug": "pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control",
-      "title": "Pigeon crop milk secretion feeding squabs under prolactin hormonal control",
+      "slug": "vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds",
+      "title": "Vampire bat draculin anticoagulant prolonging blood current from small wounds",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +407,10 @@
       "erros": []
     },
     {
-      "slug": "calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth",
-      "title": "Calanus copepod lipid sacs fuelling overwintering diapause at depth",
+      "slug": "freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming",
+      "title": "Freshwater sponge gemmules overwintering inside pond sediment until spring warming",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +422,10 @@
       "erros": []
     },
     {
-      "slug": "daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment",
-      "title": "Daphnia ephippial eggs hatching after decades buried in lake sediment",
+      "slug": "syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers",
+      "title": "Syncytin retroviral envelope proteins fusing placental syncytiotrophoblast cell layers",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
