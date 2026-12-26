@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-25 21:32:21 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-25 21:37:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 20658
+- catalogo_total: 20679
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-25 21:32:21 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 22
 - falharam: 3
-- restantes: 18550
+- restantes: 18549
 
 ## Prova
-- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18550
+- resultado: RESULT: 22/25 passed, 3 failed, remaining needing check: 18549
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -43,134 +43,134 @@ Data/hora: 2026-12-25 21:32:21 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7312/m
 - erro: malformed DOI: 10.7312/m
 
-### PASS dutra-highway-rio-industrial-capital-trucking-brazil-1946-1967
-- titulo: The Dutra Highway and the Trucking Corridor: Road Transport between Rio and the Industrial Capital, 1946-1967
+### PASS weather-observers-english-synoptic-logs-cloud-codes-instrument-faults
+- titulo: English for Weather Observers: Synoptic Logs, Cloud Codes and Instrument Fault Reports
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/weather-observers-english-synoptic-logs-cloud-codes-instrument-faults/
+- erro: nenhum
+
+### PASS join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers
+- titulo: Join ordering heuristics for genealogy record linkage across parish registers
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers/
+- erro: nenhum
+
+### PASS embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue
+- titulo: Embedding drift alarms for product search in a cooperative grocery catalogue
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue/
+- erro: nenhum
+
+### PASS varig-airline-national-carrier-aviation-brazil-1927-1990
+- titulo: VARIG and the Making of a National Carrier: Commercial Aviation in Brazil, 1927-1990
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dutra-highway-rio-industrial-capital-trucking-brazil-1946-1967/
+- url: https://andradepsa.github.io/dragonfly-history/articles/varig-airline-national-carrier-aviation-brazil-1927-1990/
 - erro: nenhum
 
-### PASS transaction-savepoint-nesting-in-cooperative-accounting-imports-from-spreadsheets
-- titulo: Transaction savepoint nesting in cooperative accounting imports from spreadsheets
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/transaction-savepoint-nesting-in-cooperative-accounting-imports-from-spreadsheets/
-- erro: nenhum
-
-### PASS panair-do-brasil-airmail-amazon-shutdown-1929-1965
-- titulo: Panair do Brasil, Airmail and Amazon Routes: The Rise and Shutdown of an Airline, 1929-1965
+### PASS tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984
+- titulo: The Tucurui Dam on the Tocantins River: Aluminium, Displacement and Amazonian Power, 1974-1984
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/panair-do-brasil-airmail-amazon-shutdown-1929-1965/
+- url: https://andradepsa.github.io/dragonfly-history/articles/tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984/
 - erro: nenhum
 
-### PASS item-banking-english-calibration-exposure-test-assembly
-- titulo: Item Banking in English: Calibration, Exposure Control and Test Assembly
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/item-banking-english-calibration-exposure-test-assembly/
+### PASS sorocabana-railway-coffee-cotton-interior-brazil-1907-1971
+- titulo: The Sorocabana Railway, Coffee and Cotton: Regional Transport in the Brazilian Interior, 1907-1971
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sorocabana-railway-coffee-cotton-interior-brazil-1907-1971/
 - erro: nenhum
 
-### PASS double-marking-english-adjudication-marker-disagreement
-- titulo: Double Marking in English: Adjudication When Markers Disagree
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/double-marking-english-adjudication-marker-disagreement/
+### PASS noroeste-railway-bauru-corumba-frontier-brazil-1905-1955
+- titulo: The Noroeste Railway from Bauru to Corumba: Frontier Integration and Cattle Frontiers, 1905-1955
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/noroeste-railway-bauru-corumba-frontier-brazil-1905-1955/
 - erro: nenhum
 
-### PASS calibration-of-risk-scores-for-loan-advice-given-to-microenterprises
-- titulo: Calibration of risk scores for loan advice given to microenterprises
+### PASS bessemer-converter-steel-production-sheffield-railways-1856-1880
+- titulo: Bessemer Converter, Cheap Steel and the Remaking of Railways and Industry, 1856-1880
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bessemer-converter-steel-production-sheffield-railways-1856-1880/
+- erro: nenhum
+
+### PASS atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866
+- titulo: Atlantic Submarine Telegraph Cable from Valentia to Newfoundland, 1857-1866
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866/
+- erro: nenhum
+
+### PASS bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023
+- titulo: Bhopal Gas Disaster, Methyl Isocyanate and Union Carbide Accountability, 1984-2023
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023/
+- erro: nenhum
+
+### PASS cochlear-implant-melbourne-graeme-clark-hearing-1978-2000
+- titulo: Cochlear Implant in Melbourne, Graeme Clark and the Restoration of Hearing, 1978-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cochlear-implant-melbourne-graeme-clark-hearing-1978-2000/
+- erro: nenhum
+
+### PASS magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003
+- titulo: Magnetic Resonance Imaging, Lauterbur and Mansfield, and the Remaking of Hospital Diagnosis, 1973-2003
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003/
+- erro: nenhum
+
+### PASS transparency-log-monitoring-for-council-service-domains-after-registrar-changes
+- titulo: Transparency log monitoring for council service domains after registrar changes
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/calibration-of-risk-scores-for-loan-advice-given-to-microenterprises/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-monitoring-for-council-service-domains-after-registrar-changes/
 - erro: nenhum
 
-### PASS situational-judgement-tests-english-professional-dilemmas-ranking
-- titulo: Situational Judgement Tests in English: Professional Dilemmas and Ranking Responses
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/situational-judgement-tests-english-professional-dilemmas-ranking/
+### PASS radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020
+- titulo: Radiocarbon Dating, Willard Libby and the Remaking of Archaeological Chronology, 1949-2020
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020/
 - erro: nenhum
 
-### PASS osce-stations-english-standardised-patients-clinical-skills
-- titulo: OSCE Stations in English: Standardised Patients and Clinical Skills Assessment
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/osce-stations-english-standardised-patients-clinical-skills/
+### PASS leaded-petrol-clair-patterson-lead-contamination-1953-2021
+- titulo: Leaded Petrol, Clair Patterson and the Fight against Lead Contamination, 1953-2021
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/leaded-petrol-clair-patterson-lead-contamination-1953-2021/
 - erro: nenhum
 
-### PASS grade-boundary-awarding-english-exam-boards-standards-evidence
-- titulo: Grade Boundary Awarding in English: Exam Boards, Standards and Statistical Evidence
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/grade-boundary-awarding-english-exam-boards-standards-evidence/
+### PASS voyager-spacecraft-grand-tour-outer-planets-1977-1989
+- titulo: Voyager Spacecraft and the Grand Tour of the Outer Planets, 1977-1989
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/voyager-spacecraft-grand-tour-outer-planets-1977-1989/
 - erro: nenhum
 
-### PASS wheelchair-seating-english-assessment-posture-pressure-care
-- titulo: Wheelchair Seating in English: Assessment, Posture and Pressure Care
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/wheelchair-seating-english-assessment-posture-pressure-care/
+### PASS mendel-pea-experiments-heredity-brno-genetics-1856-1900
+- titulo: Mendel Pea Experiments and the Delayed Birth of Genetics in Brno, 1856-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/mendel-pea-experiments-heredity-brno-genetics-1856-1900/
 - erro: nenhum
 
-### PASS fracture-liaison-english-bone-health-dxa-falls-clinics
-- titulo: Fracture Liaison Services in English: Bone Health, DXA Scans and Falls Clinics
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fracture-liaison-english-bone-health-dxa-falls-clinics/
+### PASS brazil-mexico-1970-televised-football-dictatorship-national-joy
+- titulo: Brazil at Mexico 1970: Televised Football, Dictatorship and National Joy
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/brazil-mexico-1970-televised-football-dictatorship-national-joy/
 - erro: nenhum
 
-### PASS hepatitis-c-prisons-english-testing-treatment-elimination
-- titulo: Hepatitis C in Prisons in English: Testing, Treatment and Micro-Elimination
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hepatitis-c-prisons-english-testing-treatment-elimination/
+### PASS professional-football-brazil-labour-race-1933-turning-point
+- titulo: Professional Football in Brazil: Labour, Race and the 1933 Turning Point
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/professional-football-brazil-labour-race-1933-turning-point/
 - erro: nenhum
 
-### PASS hiv-prep-clinics-english-prevention-adherence-testing
-- titulo: HIV PrEP Clinics in English: Prevention, Adherence and Regular Testing
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hiv-prep-clinics-english-prevention-adherence-testing/
+### PASS revista-realidade-photojournalism-middle-class-brazil-1966-1976
+- titulo: Revista Realidade: Photojournalism and the Brazilian Middle Class, 1966-1976
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/revista-realidade-photojournalism-middle-class-brazil-1966-1976/
 - erro: nenhum
 
-### PASS diabetes-remission-english-low-calorie-programmes-weight-loss
-- titulo: Diabetes Remission in English: Low-Calorie Programmes and Sustained Weight Loss
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/diabetes-remission-english-low-calorie-programmes-weight-loss/
+### PASS ultima-hora-samuel-wainer-popular-newspaper-politics-1951-1971
+- titulo: Ultima Hora and Samuel Wainer: Popular Newspaper Politics in Brazil, 1951-1971
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ultima-hora-samuel-wainer-popular-newspaper-politics-1951-1971/
 - erro: nenhum
 
-### PASS long-covid-rehabilitation-english-pacing-breathlessness-fatigue-clinics
-- titulo: Long Covid Rehabilitation in English: Pacing, Breathlessness and Fatigue Clinics
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/long-covid-rehabilitation-english-pacing-breathlessness-fatigue-clinics/
-- erro: nenhum
-
-### PASS air-quality-technicians-english-monitor-calibration-exceedance-alerts-siting
-- titulo: English for Air-Quality Technicians: Monitor Calibration, Exceedance Alerts and Site Access
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/air-quality-technicians-english-monitor-calibration-exceedance-alerts-siting/
-- erro: nenhum
-
-### PASS marine-biologists-english-intertidal-surveys-strandings-plankton-tows
-- titulo: English for Marine Biologists: Intertidal Surveys, Strandings and Plankton Tow Records
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/marine-biologists-english-intertidal-surveys-strandings-plankton-tows/
-- erro: nenhum
-
-### PASS sandbox-escape-auditing-for-browser-extensions-used-in-school-examinations
-- titulo: Sandbox escape auditing for browser extensions used in school examinations
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sandbox-escape-auditing-for-browser-extensions-used-in-school-examinations/
-- erro: nenhum
-
-### PASS soil-scientists-english-pit-descriptions-texture-contamination-sampling
-- titulo: English for Soil Scientists: Pit Descriptions, Texture by Feel and Contamination Sampling
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/soil-scientists-english-pit-descriptions-texture-contamination-sampling/
-- erro: nenhum
-
-### PASS foresters-english-thinning-plans-pest-outbreaks-fire-breaks
-- titulo: English for Foresters: Thinning Plans, Pest Outbreaks and Fire-Break Maintenance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/foresters-english-thinning-plans-pest-outbreaks-fire-breaks/
-- erro: nenhum
-
-### PASS seismologists-english-earthquake-bulletins-magnitude-uncertainty-aftershock-advice
-- titulo: English for Seismologists: Earthquake Bulletins, Magnitude Uncertainty and Aftershock Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/seismologists-english-earthquake-bulletins-magnitude-uncertainty-aftershock-advice/
-- erro: nenhum
-
-### PASS glaciologists-english-crevasse-safety-mass-balance-meltwater-briefings
-- titulo: English for Glaciologists: Crevasse Safety, Mass-Balance Stakes and Meltwater Briefings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/glaciologists-english-crevasse-safety-mass-balance-meltwater-briefings/
+### PASS creating-enem-national-examination-school-reform-university-access-1998-2009
+- titulo: Creating the ENEM: National Examination, School Reform and University Access, 1998-2009
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/creating-enem-national-examination-school-reform-university-access-1998-2009/
 - erro: nenhum
