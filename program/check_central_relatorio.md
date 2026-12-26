@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 04:22:54 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 04:28:50 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21304
+- catalogo_total: 21340
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 04:22:54 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18430
+- restantes: 18456
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18430
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18456
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 04:22:54 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS getulio-vargas-suicide-letter-crisis-brazil-1954
-- titulo: The Letter Read after Death: Getulio Vargas and the Crisis of 1954
+### PASS umayyad-coinage-reform-abd-al-malik-dinar-dirham
+- titulo: Umayyad Coinage Reform, Abd al-Malik and Imperial Monetary Imagery
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/getulio-vargas-suicide-letter-crisis-brazil-1954/
+- url: https://andradepsa.github.io/dragonfly-history/articles/umayyad-coinage-reform-abd-al-malik-dinar-dirham/
 - erro: nenhum
 
-### PASS droplet-coalescence-bridge-growth-between-approaching-viscous-spheres
-- titulo: Droplet coalescence bridge growth between approaching viscous spheres
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/droplet-coalescence-bridge-growth-between-approaching-viscous-spheres/
-- erro: nenhum
-
-### PASS texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks
-- titulo: Texture streaming budgets for heritage site walkthroughs on classroom chromebooks
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks/
-- erro: nenhum
-
-### PASS janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963
-- titulo: A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963/
-- erro: nenhum
-
-### PASS institutional-act-five-ai5-repression-brazil-1968-1978
-- titulo: Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/institutional-act-five-ai5-repression-brazil-1968-1978/
-- erro: nenhum
-
-### PASS tomas-stein-restriction-and-extension-estimates-on-the-paraboloid
-- titulo: Tomas Stein restriction and extension estimates on the paraboloid
+### PASS gowers-uniformity-norms-and-inverse-theorems-with-nilsequences
+- titulo: Gowers uniformity norms and inverse theorems with nilsequences
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tomas-stein-restriction-and-extension-estimates-on-the-paraboloid/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gowers-uniformity-norms-and-inverse-theorems-with-nilsequences/
 - erro: nenhum
 
-### PASS taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders
-- titulo: Taylor Couette vortex wavelength under counter rotation of concentric cylinders
+### PASS ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest
+- titulo: Ocean internal wave beam generation at a submarine ridge crest
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest/
 - erro: nenhum
 
-### PASS tropicalia-electric-guitars-festival-stage-brazil-1967-1969
-- titulo: Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969
+### PASS tripitaka-koreana-woodblocks-goryeo-printing-mongol-war
+- titulo: Tripitaka Koreana Woodblocks, Goryeo Buddhism and Wartime Printing
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tropicalia-electric-guitars-festival-stage-brazil-1967-1969/
+- url: https://andradepsa.github.io/dragonfly-history/articles/tripitaka-koreana-woodblocks-goryeo-printing-mongol-war/
 - erro: nenhum
 
-### PASS bossa-nova-apartment-records-rio-youth-culture-1958-1964
-- titulo: Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964
+### PASS bimaristan-waqf-hospitals-islamic-medicine-cities
+- titulo: Bimaristan Hospitals, Waqf Endowments and Islamic Urban Medicine
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bossa-nova-apartment-records-rio-youth-culture-1958-1964/
+- url: https://andradepsa.github.io/dragonfly-history/articles/bimaristan-waqf-hospitals-islamic-medicine-cities/
 - erro: nenhum
 
-### PASS train-conductors-ticket-checks-discretion-toward-fare-evaders
-- titulo: Train Conductors: Ticket Checks, Discretion toward Fare Evaders
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/train-conductors-ticket-checks-discretion-toward-fare-evaders/
+### PASS green-tao-transference-and-long-progressions-among-the-primes
+- titulo: Green Tao transference and long progressions among the primes
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/green-tao-transference-and-long-progressions-among-the-primes/
+- erro: nenhum
+
+### PASS seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits
+- titulo: Seismic wave attenuation quality factor in sedimentary basin deposits
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits/
+- erro: nenhum
+
+### PASS roman-aqueducts-water-distribution-castella-urban-life
+- titulo: Roman Aqueducts, Distribution Tanks and Urban Water Access
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/roman-aqueducts-water-distribution-castella-urban-life/
+- erro: nenhum
+
+### PASS athenian-trireme-liturgies-navy-democracy-finance
+- titulo: Athenian Trireme Liturgies, Naval Finance and Democratic Obligation
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/athenian-trireme-liturgies-navy-democracy-finance/
+- erro: nenhum
+
+### PASS deir-el-medina-tomb-artisans-strikes-ramesside-egypt
+- titulo: Deir el-Medina Tomb Artisans, Strikes and Rations in Ramesside Egypt
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/deir-el-medina-tomb-artisans-strikes-ramesside-egypt/
 - erro: nenhum

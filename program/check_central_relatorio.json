@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 04:22:54 -03",
+  "gerado_em": "2026-12-26 04:28:50 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21304,
+    "catalogo_total": 21340,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18430
+    "restantes": 18456
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18430",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18456",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "getulio-vargas-suicide-letter-crisis-brazil-1954",
-      "title": "The Letter Read after Death: Getulio Vargas and the Crisis of 1954",
+      "slug": "umayyad-coinage-reform-abd-al-malik-dinar-dirham",
+      "title": "Umayyad Coinage Reform, Abd al-Malik and Imperial Monetary Imagery",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/getulio-vargas-suicide-letter-crisis-brazil-1954/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/umayyad-coinage-reform-abd-al-malik-dinar-dirham/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,70 +308,10 @@
       "erros": []
     },
     {
-      "slug": "droplet-coalescence-bridge-growth-between-approaching-viscous-spheres",
-      "title": "Droplet coalescence bridge growth between approaching viscous spheres",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/droplet-coalescence-bridge-growth-between-approaching-viscous-spheres/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks",
-      "title": "Texture streaming budgets for heritage site walkthroughs on classroom chromebooks",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963",
-      "title": "A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "institutional-act-five-ai5-repression-brazil-1968-1978",
-      "title": "Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/institutional-act-five-ai5-repression-brazil-1968-1978/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tomas-stein-restriction-and-extension-estimates-on-the-paraboloid",
-      "title": "Tomas Stein restriction and extension estimates on the paraboloid",
+      "slug": "gowers-uniformity-norms-and-inverse-theorems-with-nilsequences",
+      "title": "Gowers uniformity norms and inverse theorems with nilsequences",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tomas-stein-restriction-and-extension-estimates-on-the-paraboloid/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gowers-uniformity-norms-and-inverse-theorems-with-nilsequences/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders",
-      "title": "Taylor Couette vortex wavelength under counter rotation of concentric cylinders",
+      "slug": "ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest",
+      "title": "Ocean internal wave beam generation at a submarine ridge crest",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "tropicalia-electric-guitars-festival-stage-brazil-1967-1969",
-      "title": "Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969",
+      "slug": "tripitaka-koreana-woodblocks-goryeo-printing-mongol-war",
+      "title": "Tripitaka Koreana Woodblocks, Goryeo Buddhism and Wartime Printing",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tropicalia-electric-guitars-festival-stage-brazil-1967-1969/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tripitaka-koreana-woodblocks-goryeo-printing-mongol-war/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "bossa-nova-apartment-records-rio-youth-culture-1958-1964",
-      "title": "Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964",
+      "slug": "bimaristan-waqf-hospitals-islamic-medicine-cities",
+      "title": "Bimaristan Hospitals, Waqf Endowments and Islamic Urban Medicine",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bossa-nova-apartment-records-rio-youth-culture-1958-1964/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bimaristan-waqf-hospitals-islamic-medicine-cities/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +368,70 @@
       "erros": []
     },
     {
-      "slug": "train-conductors-ticket-checks-discretion-toward-fare-evaders",
-      "title": "Train Conductors: Ticket Checks, Discretion toward Fare Evaders",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/train-conductors-ticket-checks-discretion-toward-fare-evaders/",
+      "slug": "green-tao-transference-and-long-progressions-among-the-primes",
+      "title": "Green Tao transference and long progressions among the primes",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/green-tao-transference-and-long-progressions-among-the-primes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits",
+      "title": "Seismic wave attenuation quality factor in sedimentary basin deposits",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "roman-aqueducts-water-distribution-castella-urban-life",
+      "title": "Roman Aqueducts, Distribution Tanks and Urban Water Access",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/roman-aqueducts-water-distribution-castella-urban-life/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "athenian-trireme-liturgies-navy-democracy-finance",
+      "title": "Athenian Trireme Liturgies, Naval Finance and Democratic Obligation",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/athenian-trireme-liturgies-navy-democracy-finance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deir-el-medina-tomb-artisans-strikes-ramesside-egypt",
+      "title": "Deir el-Medina Tomb Artisans, Strikes and Rations in Ramesside Egypt",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/deir-el-medina-tomb-artisans-strikes-ramesside-egypt/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
