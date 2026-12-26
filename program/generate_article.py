@@ -158,8 +158,18 @@ def build_tex(a,ids):
         if t.get("rows"):
             ncol=max(len(row) for row in t["rows"])
             rows=r" \\ ".join(" & ".join(tex_esc(c) for c in list(row)+[""]*(ncol-len(row))) for row in t["rows"])
-            floats+=r"\begin{table}[htbp]\centering\caption{%s Source: %s}\begin{tabular}{%s}\toprule %s \\ \bottomrule\end{tabular}\end{table}"%(
-                tex_esc(t["caption"]),tex_esc(t["source"]),"l"*ncol,rows)+"\n"
+            # Tabela larga cortada na direita (Paulo, 2026-12-26): tabular
+            # com coluna l nao quebra texto e estoura a pagina. tabularx
+            # com largura da linha e coluna X que quebra o texto, largura
+            # de cada coluna proporcional ao conteudo dela, soma = ncol.
+            pesos=[]
+            for i in range(ncol):
+                maior=max((len(str(row[i])) for row in t["rows"] if i<len(row)),default=1)
+                pesos.append(max(8.0,maior**0.7))
+            total=sum(pesos)
+            colspec="".join(r">{\hsize=%.3f\hsize\raggedright\arraybackslash}X"%(ncol*peso/total) for peso in pesos)
+            floats+=r"\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{%s Source: %s}\begin{tabularx}{\linewidth}{%s}\toprule %s \\ \bottomrule\end{tabularx}\end{table}"%(
+                tex_esc(t["caption"]),tex_esc(t["source"]),colspec,rows)+"\n"
     for eq in a.get("equations",[]):
         floats+=r"\begin{equation}%s\end{equation}"%eq+"\n"
     cite=f"{a['title']}. {journal}. Published {published_long(a)}."
@@ -207,7 +217,7 @@ def build_tex(a,ids):
   \fancyfoot[L]{\footnotesize\color{dggray}__JOURNAL__ \textperiodcentered{} ORCID __ORCID__ \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -320,8 +330,8 @@ sup.cite{font-size:.72em;line-height:0}
 figure.float,.tablewrap{margin:22px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow-x:auto}
 figure.float img{max-width:100%;height:auto;border-radius:10px;display:block;margin:auto}
 figcaption,.tabcap{color:var(--muted);font-size:.92rem;margin-top:12px;line-height:1.55}
-table{border-collapse:collapse;width:100%;font-size:.95rem}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table{border-collapse:collapse;width:100%;font-size:.95rem;table-layout:fixed}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere;hyphens:auto}
 th{color:var(--gold);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}
 .equation{margin:22px 0;padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;text-align:center;overflow-x:auto}
 .decl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
