@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 02:59:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 03:09:12 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -12,12 +12,12 @@ Data/hora: 2026-12-26 02:59:01 -03 (America/Sao_Paulo)
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 11
-- falharam: 14
-- restantes: 18454
+- passaram: 10
+- falharam: 15
+- restantes: 18443
 
 ## Prova
-- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18454
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18443
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -120,68 +120,69 @@ Data/hora: 2026-12-26 02:59:01 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
 
-### PASS gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones
-- titulo: Gesture recognition latency for sign language practice apps on older phones
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/
-- erro: nenhum
-
-### PASS o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962
-- titulo: O Tico-Tico and Brazilian Childhood: Comics, School Humour and Print Citizenship, 1905-1962
+### PASS quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980
+- titulo: Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/
+- url: https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/
 - erro: nenhum
 
-### PASS inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry
-- titulo: Inertial fusion capsule implosion symmetry from X ray drive asymmetry
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/
-- erro: nenhum
-
-### PASS choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940
-- titulo: Choro Circles and Instrumental Sociability: Backyards, Radio and Respectability in Brazil, 1870-1940
+### PASS meiji-land-tax-conscription-state-building-japan-1873-1889
+- titulo: Land Tax, Conscription and State Building in Meiji Japan, 1873-1889
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/
+- url: https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/
 - erro: nenhum
 
-### PASS forro-dance-halls-accordion-migration-courtship-brazil-1940-1980
-- titulo: Forro Dance Halls and the Accordion: Migration, Courtship and Northeastern Sound in Brazil, 1940-1980
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/
-- erro: nenhum
-
-### PASS baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900
-- titulo: Baptismal Compadrio in Brazil: Godparents, Kinship and Obligation across Slavery and Freedom, 1700-1900
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/
-- erro: nenhum
-
-### PASS bible-colporteurs-brazilian-roads-protestant-print-1850-1930
-- titulo: Bible Colporteurs on Brazilian Roads: Protestant Print, Peddling and Conversion, 1850-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/
-- erro: nenhum
-
-### PASS hypergraph-containers-and-counting-independent-sets-in-sparse-graphs
-- titulo: Hypergraph containers and counting independent sets in sparse graphs
+### PASS graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory
+- titulo: Graph minors and excluded grid theorems in Robertson Seymour theory
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/
 - erro: nenhum
 
-### PASS stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry
-- titulo: Stellarator neoclassical transport ripple loss in quasi symmetric geometry
+### FAIL dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue
+- titulo: Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/
+- erro: malformed DOI: 10.1194/j
+- erro: malformed DOI: 10.1194/j
+
+### PASS dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation
+- titulo: Dusty plasma crystal melting transition under laser heating perturbation
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/
 - erro: nenhum
 
-### PASS ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970
-- titulo: Ex-Voto Rooms at Brazilian Shrines: Painted Miracles, Promises and Public Memory, 1800-1970
+### PASS indian-indentured-labour-mauritius-sugar-plantations-1834-1917
+- titulo: Indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/
 - erro: nenhum
 
-### PASS folia-de-reis-house-visits-song-blessing-brazil-1900-1970
-- titulo: Folia de Reis House Visits: Song, Blessing and Reciprocity in Interior Brazil, 1900-1970
+### PASS taiping-heavenly-kingdom-rebellion-qing-china-1851-1864
+- titulo: The Taiping Heavenly Kingdom, War and Social Reform in Qing China, 1851-1864
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/
+- erro: nenhum
+
+### PASS java-cultivation-system-forced-crops-colonial-revenue-1830-1870
+- titulo: Forced Crops, Village Labour and Colonial Revenue under the Java Cultivation System, 1830-1870
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/
+- erro: nenhum
+
+### PASS lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs
+- titulo: Lovasz theta number and Shannon capacity of pentagon graphs
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/
+- erro: nenhum
+
+### PASS plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge
+- titulo: Plasma sheath potential drop near a biased electrode in argon discharge
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/
+- erro: nenhum
+
+### PASS sokoto-caliphate-jihad-state-building-west-africa-1804-1837
+- titulo: Jihad, Scholarship and State Building in the Sokoto Caliphate, 1804-1837
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/
 - erro: nenhum

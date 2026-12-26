@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 02:59:01 -03",
+  "gerado_em": "2026-12-26 03:09:12 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -12,12 +12,12 @@
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 11,
-    "falharam": 14,
-    "restantes": 18454
+    "passaram": 10,
+    "falharam": 15,
+    "restantes": 18443
   },
   "prova": {
-    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18454",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18443",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -275,25 +275,10 @@
       ]
     },
     {
-      "slug": "gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones",
-      "title": "Gesture recognition latency for sign language practice apps on older phones",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962",
-      "title": "O Tico-Tico and Brazilian Childhood: Comics, School Humour and Print Citizenship, 1905-1962",
+      "slug": "quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980",
+      "title": "Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -305,25 +290,10 @@
       "erros": []
     },
     {
-      "slug": "inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry",
-      "title": "Inertial fusion capsule implosion symmetry from X ray drive asymmetry",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940",
-      "title": "Choro Circles and Instrumental Sociability: Backyards, Radio and Respectability in Brazil, 1870-1940",
+      "slug": "meiji-land-tax-conscription-state-building-japan-1873-1889",
+      "title": "Land Tax, Conscription and State Building in Meiji Japan, 1873-1889",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -335,55 +305,10 @@
       "erros": []
     },
     {
-      "slug": "forro-dance-halls-accordion-migration-courtship-brazil-1940-1980",
-      "title": "Forro Dance Halls and the Accordion: Migration, Courtship and Northeastern Sound in Brazil, 1940-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900",
-      "title": "Baptismal Compadrio in Brazil: Godparents, Kinship and Obligation across Slavery and Freedom, 1700-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bible-colporteurs-brazilian-roads-protestant-print-1850-1930",
-      "title": "Bible Colporteurs on Brazilian Roads: Protestant Print, Peddling and Conversion, 1850-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hypergraph-containers-and-counting-independent-sets-in-sparse-graphs",
-      "title": "Hypergraph containers and counting independent sets in sparse graphs",
+      "slug": "graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory",
+      "title": "Graph minors and excluded grid theorems in Robertson Seymour theory",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +320,28 @@
       "erros": []
     },
     {
-      "slug": "stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry",
-      "title": "Stellarator neoclassical transport ripple loss in quasi symmetric geometry",
+      "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
+      "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.1194/j",
+        "malformed DOI: 10.1194/j"
+      ]
+    },
+    {
+      "slug": "dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation",
+      "title": "Dusty plasma crystal melting transition under laser heating perturbation",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970",
-      "title": "Ex-Voto Rooms at Brazilian Shrines: Painted Miracles, Promises and Public Memory, 1800-1970",
+      "slug": "indian-indentured-labour-mauritius-sugar-plantations-1834-1917",
+      "title": "Indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +368,70 @@
       "erros": []
     },
     {
-      "slug": "folia-de-reis-house-visits-song-blessing-brazil-1900-1970",
-      "title": "Folia de Reis House Visits: Song, Blessing and Reciprocity in Interior Brazil, 1900-1970",
+      "slug": "taiping-heavenly-kingdom-rebellion-qing-china-1851-1864",
+      "title": "The Taiping Heavenly Kingdom, War and Social Reform in Qing China, 1851-1864",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "java-cultivation-system-forced-crops-colonial-revenue-1830-1870",
+      "title": "Forced Crops, Village Labour and Colonial Revenue under the Java Cultivation System, 1830-1870",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs",
+      "title": "Lovasz theta number and Shannon capacity of pentagon graphs",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge",
+      "title": "Plasma sheath potential drop near a biased electrode in argon discharge",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sokoto-caliphate-jihad-state-building-west-africa-1804-1837",
+      "title": "Jihad, Scholarship and State Building in the Sokoto Caliphate, 1804-1837",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
