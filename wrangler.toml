@@ -5,6 +5,8 @@ name = "d-fly"
 compatibility_date = "2025-01-01"
 pages_build_output_dir = "./dfly-site"
 
-[[d1_databases]]
-binding = "DB"
-database_name = "dragonfly-stats"
+# Sem [[d1_databases]] aqui: so database_name, sem database_id, o build
+# Pages falha na hora (provado 2026-12-25: 0e23740 sem D1 sucesso,
+# 650c5ce com D1 sem id falha, stats 34da0ab falha igual). Stats do
+# d-fly redireciona para fly GitHub (Paulo 22:10). Religar DB so com
+# database_id real ou pelo painel sem wrangler mandar.
