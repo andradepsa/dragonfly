@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 03:45:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 03:55:11 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21272
+- catalogo_total: 21280
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 03:45:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18438
+- restantes: 18436
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18438
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18436
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 03:45:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta
-- titulo: Kilonova colour evolution from lanthanide opacity in merger ejecta
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/
+### PASS sentence-combining-english-grammar-writing-middle-school
+- titulo: Sentence Combining in English: Grammar Through Writing in Middle School
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/
 - erro: nenhum
 
-### PASS markov-bases-and-toric-models-in-algebraic-statistics
-- titulo: Markov bases and toric models in algebraic statistics
+### PASS parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models
+- titulo: Parisi formula and ground state energy in Sherrington Kirkpatrick models
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/
 - erro: nenhum
 
-### PASS neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies
-- titulo: Neutron imaging hydrogen distribution in fuel cell membrane assemblies
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/
-- erro: nenhum
-
-### PASS tensor-rank-uniqueness-and-kruskal-decomposition-bounds
-- titulo: Tensor rank uniqueness and Kruskal decomposition bounds
+### PASS quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions
+- titulo: Quantum ergodicity and arithmetic chaos for Hecke eigenfunctions
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/
 - erro: nenhum
 
-### PASS x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms
-- titulo: X ray phase contrast imaging edge enhancement in breast tissue phantoms
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/
-- erro: nenhum
-
-### PASS phase-retrieval-and-convex-relaxation-with-random-masks
-- titulo: Phase retrieval and convex relaxation with random masks
+### PASS nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions
+- titulo: Nodal sets and Yau conjecture bounds for Laplace eigenfunctions
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/
 - erro: nenhum
 
-### PASS terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths
-- titulo: Terahertz time domain spectroscopy water vapour absorption line strengths
+### PASS thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug
+- titulo: Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/
+- erro: nenhum
+
+### PASS triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge
+- titulo: Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/
 - erro: nenhum
 
-### PASS simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures
-- titulo: Simulated annealing restarts for exam timetable repair after room closures
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/
+### PASS raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating
+- titulo: Raman scattering thermometry of silicon nanowires under laser heating
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/
 - erro: nenhum
 
-### PASS calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data
-- titulo: Calderon inverse conductivity problem and uniqueness from boundary data
+### PASS ai-meeting-summaries-english-action-items-accuracy-checks
+- titulo: Checking AI Meeting Summaries in English: Action Items, Decisions and Accuracy for Busy Teams
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/
+- erro: nenhum
+
+### PASS operator-valued-free-probability-and-semicircular-systems
+- titulo: Operator valued free probability and semicircular systems
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/
 - erro: nenhum
 
-### PASS optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity
-- titulo: Optical frequency comb tooth linewidth transfer from a reference cavity
+### PASS laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts
+- titulo: Laser speckle contrast imaging blood perfusion in burned skin grafts
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/
 - erro: nenhum

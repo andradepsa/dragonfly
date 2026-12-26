@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 03:45:20 -03",
+  "gerado_em": "2026-12-26 03:55:11 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21272,
+    "catalogo_total": 21280,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18438
+    "restantes": 18436
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18438",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18436",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta",
-      "title": "Kilonova colour evolution from lanthanide opacity in merger ejecta",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/",
+      "slug": "sentence-combining-english-grammar-writing-middle-school",
+      "title": "Sentence Combining in English: Grammar Through Writing in Middle School",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "markov-bases-and-toric-models-in-algebraic-statistics",
-      "title": "Markov bases and toric models in algebraic statistics",
+      "slug": "parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models",
+      "title": "Parisi formula and ground state energy in Sherrington Kirkpatrick models",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,25 +323,10 @@
       "erros": []
     },
     {
-      "slug": "neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies",
-      "title": "Neutron imaging hydrogen distribution in fuel cell membrane assemblies",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tensor-rank-uniqueness-and-kruskal-decomposition-bounds",
-      "title": "Tensor rank uniqueness and Kruskal decomposition bounds",
+      "slug": "quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions",
+      "title": "Quantum ergodicity and arithmetic chaos for Hecke eigenfunctions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,25 +338,10 @@
       "erros": []
     },
     {
-      "slug": "x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms",
-      "title": "X ray phase contrast imaging edge enhancement in breast tissue phantoms",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phase-retrieval-and-convex-relaxation-with-random-masks",
-      "title": "Phase retrieval and convex relaxation with random masks",
+      "slug": "nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions",
+      "title": "Nodal sets and Yau conjecture bounds for Laplace eigenfunctions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +353,25 @@
       "erros": []
     },
     {
-      "slug": "terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths",
-      "title": "Terahertz time domain spectroscopy water vapour absorption line strengths",
+      "slug": "thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug",
+      "title": "Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge",
+      "title": "Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures",
-      "title": "Simulated annealing restarts for exam timetable repair after room closures",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/",
+      "slug": "raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating",
+      "title": "Raman scattering thermometry of silicon nanowires under laser heating",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +398,25 @@
       "erros": []
     },
     {
-      "slug": "calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data",
-      "title": "Calderon inverse conductivity problem and uniqueness from boundary data",
+      "slug": "ai-meeting-summaries-english-action-items-accuracy-checks",
+      "title": "Checking AI Meeting Summaries in English: Action Items, Decisions and Accuracy for Busy Teams",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "operator-valued-free-probability-and-semicircular-systems",
+      "title": "Operator valued free probability and semicircular systems",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity",
-      "title": "Optical frequency comb tooth linewidth transfer from a reference cavity",
+      "slug": "laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts",
+      "title": "Laser speckle contrast imaging blood perfusion in burned skin grafts",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
