@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 00:05:43 -03",
+  "gerado_em": "2026-12-26 00:11:31 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21076,
+    "catalogo_total": 21086,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 12,
     "falharam": 13,
-    "restantes": 18458
+    "restantes": 18456
   },
   "prova": {
-    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18458",
+    "resultado": "RESULT: 12/25 passed, 13 failed, remaining needing check: 18456",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -257,175 +257,175 @@
       ]
     },
     {
-      "slug": "learning-outcomes-english-course-handbooks-verbs-evidence",
-      "title": "Learning Outcomes in English Course Handbooks: Verbs, Evidence and Assessment Alignment",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/learning-outcomes-english-course-handbooks-verbs-evidence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "terminology-glossaries-english-multilingual-project-teams",
-      "title": "Terminology Glossaries in English for Multilingual Project Teams: Definitions, Equivalents and Forbidden Variants",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/terminology-glossaries-english-multilingual-project-teams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "proofreading-marks-marginal-queries-english-correction-consistency",
-      "title": "Proofreading Marks and Marginal Queries in English: Correction, Consistency and Final Checks",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/proofreading-marks-marginal-queries-english-correction-consistency/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "copyediting-queries-english-author-decisions-house-style",
-      "title": "Copyediting Queries in English: Author Decisions, House Style and Meaning Protection",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/copyediting-queries-english-author-decisions-house-style/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "data-availability-statements-english-access-restrictions-reuse",
-      "title": "Data Availability Statements in English: Access Routes, Restrictions and Reuse Conditions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/data-availability-statements-english-access-restrictions-reuse/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "research-ethics-committee-queries-english-risk-consent",
-      "title": "Research Ethics Committee Queries in English: Risk, Consent and Clarification Requests",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/research-ethics-committee-queries-english-risk-consent/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "calls-for-papers-journal-special-issues-english-scope-fit",
-      "title": "Calls for Papers for Journal Special Issues in English: Scope, Fit and Submission Signals",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/calls-for-papers-journal-special-issues-english-scope-fit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "laboratory-notebook-entries-english-observation-deviation-reproducibility",
-      "title": "Laboratory Notebook Entries in English: Observation, Deviation and Reproducibility in Bench Science",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/laboratory-notebook-entries-english-observation-deviation-reproducibility/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "citizen-bird-counts-english-dawn-chorus-identification-effort-records",
-      "title": "Citizen Bird Counts in English: Dawn Chorus, Identification and Effort",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/citizen-bird-counts-english-dawn-chorus-identification-effort-records/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rwenzori-afroalpine-bogs-and-stream-flow-above-kasese",
-      "title": "Rwenzori afroalpine bogs and stream flow above Kasese",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-afroalpine-bogs-and-stream-flow-above-kasese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients",
-      "title": "Onion routing cover vehicles for advice centre terminals shared by walk in clients",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cruzado-plan-price-freeze-inflation-brazil-1986",
-      "title": "The Cruzado Plan in Brazil: Price Freeze and Inflation Politics, 1986",
+      "slug": "contestado-war-brazil-railway-land-millenarian-1912-1916",
+      "title": "The Contestado War in Brazil: Railways, Land and Millenarian Hope, 1912-1916",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cruzado-plan-price-freeze-inflation-brazil-1986/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/contestado-war-brazil-railway-land-millenarian-1912-1916/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri",
+      "title": "Hokkaido drift ice arrival and scallop grounds near Abashiri",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "world-wide-web-cern-1989-1993-hypertext-open-release",
+      "title": "The World Wide Web at CERN, 1989-1993: Hypertext, Browsers and the Decision to Give It Away",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/world-wide-web-cern-1989-1993-hypertext-open-release/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "arpanet-1969-packet-switching-networks-internet-origins",
+      "title": "ARPANET in 1969: Packet Switching, Interface Processors and the Origins of the Internet",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/arpanet-1969-packet-switching-networks-internet-origins/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "apollo-11-moon-landing-1969-guidance-computer-cold-war",
+      "title": "Apollo 11 and the Moon Landing in 1969: Guidance Computers, Risk and Cold War Prestige",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/apollo-11-moon-landing-1969-guidance-computer-cold-war/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dna-double-helix-1953-franklin-photo-51-credit",
+      "title": "The DNA Double Helix in 1953: Photo 51, Model Building and the Politics of Credit",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/dna-double-helix-1953-franklin-photo-51-credit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "manhattan-project-los-alamos-atomic-bomb-science-state",
+      "title": "The Manhattan Project and Los Alamos: Atomic Science, Secrecy and the Wartime State",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/manhattan-project-los-alamos-atomic-bomb-science-state/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chain-home-radar-britain-1935-1940-air-defence-system",
+      "title": "Chain Home Radar in Britain, 1935-1940: Air Defence as a System of Sensors and Control",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chain-home-radar-britain-1935-1940-air-defence-system/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bletchley-park-enigma-codebreaking-ultra-intelligence-war",
+      "title": "Bletchley Park and Enigma: Codebreaking, Ultra Intelligence and Secrecy in the Second World War",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bletchley-park-enigma-codebreaking-ultra-intelligence-war/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers",
+      "title": "Incremental view maintenance for theatre box tower availability boards in foyers",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lancaster-house-agreement-1979-rhodesia-zimbabwe-transition",
+      "title": "The Lancaster House Agreement of 1979: Rhodesia, Zimbabwe and Negotiated Decolonisation",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lancaster-house-agreement-1979-rhodesia-zimbabwe-transition/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tet-offensive-1968-vietnam-war-television-credibility",
+      "title": "The Tet Offensive of 1968: Urban Battle, Television and the Credibility Gap in Vietnam",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
