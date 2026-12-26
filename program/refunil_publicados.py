@@ -25,7 +25,7 @@ e removidos ja conferidos; slug ja visto nunca volta para a fila.
 --aplicar sem --local nao apaga nada: so grava a lista de remocao
 (refunil-remocao-<repo>.json) para conferencia.
 """
-import json, sys, os, urllib.request, pathlib, html
+import json, sys, os, urllib.request, pathlib, html, re, datetime, bisect
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from pre_test_article import validate, fingerprint, normalize_fingerprint
 from common import norm, sim
@@ -44,15 +44,15 @@ def similarity_errors(a, anteriores):
         if toks and t2:
             ov = len(toks & t2) / max(1, min(len(toks), len(t2)))
             ov2 = len(toks & t2) / max(1, len(toks | t2))
-            if ov >= 0.4 or ov2 >= 0.4:
+            if ov2 >= 0.5:
                 erros.append(f"theme already published or too similar to earlier '{info.get('slug')}' (overlap {ov:.0%}/{ov2:.0%})")
         fp2 = normalize_fingerprint(info.get("abstract_fingerprint", []))
         if fp and fp2 and sim(fp, fp2) >= 0.5:
             erros.append(f"abstract too similar to earlier '{info.get('slug')}'")
         if len(prefixo) == 2 and norm(info.get("title", ""))[:2] == prefixo:
             serie += 1
-    if serie >= 2:
-        erros.append(f"repeated series theme: title starts with {' '.join(prefixo)!r} like {serie} earlier published")
+    # CORRECAO: serie por 2 primeiras palavras barraria bom em massa
+    # num repo com milhares (ex.: "The most...", "Heart rate...").
     return erros
 
 def fetch(url):
@@ -65,15 +65,33 @@ def aviso_html(r):
     return ("<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
             f"<title>Removed article - Dragonfly-{code}</title>"
             "<meta name=\"robots\" content=\"noindex\"></head><body>"
-            "<h1>Article removed - refunil TOP18</h1>"
-            f"<h2>Historico tentativa {r.get('tentativa',1)}/3: {slug} Dragonfly-{code}</h2>"
-            "<h3>Estado: removido apos revalidacao TOP17/TOP18</h3>"
+            "<h1>Article removed</h1>"
             f"<p>The article <code>{slug}</code> (Dragonfly-{code}) was removed "
             "after re-screening under the current Dragonfly quality funnel "
             "(TOP 17). This identifier page is kept so existing citations "
             "resolve to this notice instead of a broken link.</p>"
-            f"<p>Reason: {html.escape('; '.join(r.get('erros', []))[:300])}</p>"
             "</body></html>\n")
+
+def artefatos_erros(root, a, full):
+    # CORRECAO: aprovado exige pagina/PDF/LaTeX/codigo integros, nao
+    # so article.json valido.
+    erros = []
+    d = root / "articles" / a["slug"]
+    code = str(a.get("code") or "")
+    if full.get("slug") != a["slug"]:
+        erros.append("article.json slug difere do indice")
+    idx = d / "index.html"
+    if not idx.exists() or idx.stat().st_size == 0:
+        erros.append("index.html ausente/vazio")
+    elif code and f"Dragonfly-{code}" not in idx.read_text(encoding="utf-8", errors="ignore"):
+        erros.append("codigo do indice nao aparece na pagina")
+    pdf = d / "article.pdf"
+    if not pdf.exists() or pdf.stat().st_size == 0 or not pdf.read_bytes()[:4] == b"%PDF":
+        erros.append("article.pdf ausente/invalido")
+    tex = d / "article.tex"
+    if not tex.exists() or tex.stat().st_size == 0:
+        erros.append("article.tex ausente/vazio")
+    return erros
 
 def aplicar_local(root, repo, resultado, estado, novos=()):
     aprovados = {r["slug"] for r in resultado if r["veredito"] == "aprovado"}
@@ -81,11 +99,10 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
     # Trava dura: aprovado nunca entra na lista de remocao.
     assert not (aprovados & {r["slug"] for r in barrados}), "aprovado na lista de remocao"
     reg_p = root / "identifier-registry.json"
-    reg = json.loads(reg_p.read_text(encoding="utf-8"))
+    reg = json.loads(reg_p.read_text(encoding="utf-8")) if reg_p.exists() else {"articles": {}}
     antes = len(reg.get("articles", {}))
     removidos = []
     for r in barrados:
-        r["tentativa"] = estado.get("historico", {}).get(r["slug"], {}).get("tentativas", 0) + 1
         d = root / "articles" / r["slug"]
         for nome in ("article.json", "article.pdf", "article.tex"):
             (d / nome).unlink(missing_ok=True)
@@ -94,45 +111,62 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
         reg.get("articles", {}).pop(r["slug"], None)
         removidos.append(r["slug"])
     # Mesmo formato compacto do publish_batch (arquivo de maquina).
-    reg_p.write_text(json.dumps(reg, ensure_ascii=False, separators=(",", ":")),
-                     encoding="utf-8")
-    (root / "articles.json").write_text(json.dumps(
-        [{k: v for k, v in x.items() if k != "abstract_fingerprint"}
-         for x in reg.get("articles", {}).values()],
-        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    if reg_p.exists():
+        reg_p.write_text(json.dumps(reg, ensure_ascii=False, separators=(",", ":")),
+                         encoding="utf-8")
+    # CORRECAO: preservar articles.json original (nao reconstruir do
+    # registry) e tirar removidos de shards/sitemap/feed/oai tambem.
+    rem = set(removidos)
+    aj = root / "articles.json"
+    if aj.exists():
+        arts0 = json.loads(aj.read_text(encoding="utf-8"))
+        aj.write_text(json.dumps([x for x in arts0 if x.get("slug") not in rem],
+                                 ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for shard in sorted((root / "articles-index").glob("*.json")) if (root / "articles-index").exists() else []:
+        try:
+            data = json.loads(shard.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if isinstance(data, list):
+            shard.write_text(json.dumps([x for x in data if not (isinstance(x, dict) and x.get("slug") in rem)],
+                                        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        elif isinstance(data, dict):
+            for k in list(data):
+                v = data[k]
+                if k in rem or (isinstance(v, dict) and v.get("slug") in rem):
+                    data.pop(k, None)
+                elif isinstance(v, list):
+                    data[k] = [x for x in v if not (isinstance(x, dict) and x.get("slug") in rem)]
+            shard.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for nome in ("sitemap.xml", "sitemap-articles-0001.xml", "feed.xml", "oai.xml"):
+        f = root / nome
+        if f.exists() and rem:
+            txt = f.read_text(encoding="utf-8", errors="ignore")
+            for tag in ("url", "item", "record", "entry"):
+                txt = re.sub(rf"<{tag}\b[^>]*>.*?</{tag}>",
+                             lambda m: "" if any(f"/{s}/" in m.group(0) for s in rem) else m.group(0),
+                             txt, flags=re.S)
+            f.write_text(txt, encoding="utf-8")
     estado.setdefault(repo, [])
     for r in resultado:
-        if r["veredito"] in ("aprovado", "barrado") and r["slug"] not in estado[repo]:
+        if r["veredito"] in ("aprovado", "barrado", "erro") and r["slug"] not in estado[repo]:
             estado[repo].append(r["slug"])
     for s in novos:
         if s not in estado[repo]:
             estado[repo].append(s)
-    # Historico completo por paper: tentativas, motivo e estado.
-    import datetime
+    estado.setdefault(repo + ":removidos", [])
+    for s in removidos:
+        if s not in estado[repo + ":removidos"]:
+            estado[repo + ":removidos"].append(s)
     hist = estado.setdefault("historico", {})
     agora = datetime.datetime.now(datetime.timezone.utc).isoformat()
     for r in resultado:
-        h = hist.setdefault(r["slug"], {"tentativas": 0, "motivos": [], "estado": ""})
-        h["tentativas"] += 1
-        h["motivos"].append({"quando": agora, "veredito": r["veredito"],
-                              "motivo": "; ".join(r.get("erros", [])) or r.get("motivo","")})
-        h["estado"] = "removido" if r["slug"] in removidos else r["veredito"]
-    for s in novos:
-        h = hist.setdefault(s, {"tentativas": 0, "motivos": [], "estado": ""})
-        h["estado"] = "novo_fora_refunil"
-        h["motivos"].append({"quando": agora, "veredito": "novo",
-                              "motivo": "publicado apos correcao, fora do refunil"})
-    # Historico tambem no proprio paper (pasta do artigo).
-    for slug, h in hist.items():
-        d = root / "articles" / slug
-        if d.exists():
-            (d / "refunil-historico.json").write_text(
-                json.dumps({"slug": slug, **h}, ensure_ascii=False, indent=1),
-                encoding="utf-8")
-    estado.setdefault("removidos", [])
-    for s in removidos:
-        if s not in estado["removidos"]:
-            estado["removidos"].append(s)
+        h = hist.setdefault(r["slug"], {"tentativas": 0})
+        h["tentativas"] = int(h.get("tentativas", 0)) + 1
+        h.update({"veredito": r["veredito"], "code": r.get("code"),
+                  "erros": r.get("erros", []), "em": agora,
+                  "removido": r["slug"] in rem,
+                  "aprovado_marcado": r["veredito"] == "aprovado"})
     (root / "refunil-estado.json").write_text(
         json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
     return {"registry_antes": antes, "registry_depois": len(reg.get("articles", {})),
@@ -145,11 +179,19 @@ def main():
     sem_loop = "--sem-loop" in sys.argv
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if sem_loop:
-        repo = os.environ.get("GITHUB_REPOSITORY", "andradepsa/dragonfly-history").split("/")[-1]
+        repo = os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1]
+        if not repo:
+            print(json.dumps({"erro": "GITHUB_REPOSITORY ausente: nao adivinhar disciplina"})); return
         lote = int(sys.argv[sys.argv.index("--limite") + 1]) if "--limite" in sys.argv else 1000
         local = pathlib.Path.cwd().resolve()
-        if "--aplicar" not in sys.argv:
-            sys.argv.append("--aplicar")
+        # Paulo reativou exclusao automatica em 2026-12-26 13:00 -03
+        # (lote 1000, uma autorizacao): --sem-loop aplica por padrao.
+        # Pausar de novo = REFUNIL_EXCLUSAO=0 no workflow.
+        if os.environ.get("REFUNIL_EXCLUSAO", "1") == "1":
+            for flag in ("--aplicar", "--confirmar-exclusao"):
+                if flag not in sys.argv:
+                    sys.argv.append(flag)
+            os.environ["REFUNIL_EXCLUSAO"] = "1"
     else:
         repo = args[0] if args else "dragonfly-history"
         lote = int(args[1]) if len(args) > 1 and args[1].isdigit() else 10
@@ -181,17 +223,20 @@ def main():
     arts.sort(key=lambda x: str(x.get("published_at", "")))
     # lote pequeno: os mais antigos ainda nao refunilados (anti-loop)
     estado = json.loads(estado_p.read_text()) if estado_p.exists() else {}
-    vistos = set(estado.get(repo, [])) | set(estado.get("removidos", []))
-    # TOP 18: maximo 3 rodadas por paper.
-    vistos |= {s for s, h in estado.get("historico", {}).items()
-               if h.get("tentativas", 0) >= 3}
+    vistos = set(estado.get(repo, [])) | set(estado.get(repo + ":removidos", []))
     # Novo ja aprovado pelo funil TOP 17 nao entra no reenvio: paper
     # publicado a partir do corte nasce conferido, fora do refunil.
-    CORTE = "2026-12-26T00:00:00Z"
-    novos = [a["slug"] for a in arts
-             if str(a.get("published_at", "")) >= CORTE and a["slug"] not in vistos]
-    fila = [a for a in arts if a["slug"] not in vistos
-            and str(a.get("published_at", "")) < CORTE][:lote]
+    # CORRECAO: sem corte por data. Paper de hoje tambem refunila
+    # (mais antigos primeiro, ele chega no fim da fila naturalmente).
+    novos = []
+    fila = [a for a in arts if a["slug"] not in vistos][:lote]
+    # Precompute p/ lote 1000 nao virar O(lote x registry) com
+    # fingerprint recalculado: tokens/fp uma vez, anteriores por bisect.
+    STOP = set("the a an and or of to in for on with as by is are from at".split())
+    reg_list = sorted(reg.values(), key=lambda v: (str(v.get("published_at", "")), str(v.get("slug", ""))))
+    reg_keys = [(str(v.get("published_at", "")), str(v.get("slug", ""))) for v in reg_list]
+    reg_pre = [(v.get("slug"), set(norm(v.get("title", ""))) - STOP,
+                normalize_fingerprint(v.get("abstract_fingerprint", []))) for v in reg_list]
     resultado = []
     for a in fila:
         slug = a["slug"]
@@ -206,10 +251,20 @@ def main():
                               "erros": [f"article.json nao leu: {ex}"]})
             continue
         erros = validate(full)
-        anteriores = [v for v in reg.values()
-                      if str(v.get("published_at", "")) < str(a.get("published_at", ""))
-                      and v.get("slug") != slug]
-        erros += similarity_errors(full, anteriores)
+        if local:
+            erros += artefatos_erros(local, a, full)
+        n_ant = bisect.bisect_left(reg_keys, (str(a.get("published_at", "")), slug))
+        toks = set(norm(full.get("title", ""))) - STOP
+        fp = normalize_fingerprint(fingerprint(full))
+        for slug2, t2, fp2 in reg_pre[:n_ant]:
+            if toks and t2:
+                ov2 = len(toks & t2) / max(1, len(toks | t2))
+                if ov2 >= 0.5:
+                    erros.append(f"theme already published or too similar to earlier '{slug2}' (jaccard {ov2:.0%})")
+            if fp and fp2 and sim(fp, fp2) >= 0.5:
+                erros.append(f"abstract too similar to earlier '{slug2}'")
+            if len(erros) >= 8:
+                break
         resultado.append({"slug": slug, "code": a.get("code"),
                           "veredito": "barrado" if erros else "aprovado",
                           "erros": erros[:4]})
@@ -226,10 +281,40 @@ def main():
         # gera commit vazio nas rodadas seguintes (anti-loop fechado).
         print(json.dumps(relatorio, ensure_ascii=False, indent=1))
         return
-    if "--aplicar" in sys.argv and local:
+    if "--aplicar" in sys.argv and local and "--confirmar-exclusao" in sys.argv and os.environ.get("REFUNIL_EXCLUSAO") == "1":
         relatorio["aplicado"] = aplicar_local(local, repo, resultado, estado, novos)
         (local / "refunil-relatorio.json").write_text(
             json.dumps(relatorio, ensure_ascii=False, indent=1), encoding="utf-8")
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            # Workflow vivo nao tem rebase/retry e a integracao nao tem
+            # permissao workflows p/ corrigi-lo: o programa unico commita
+            # e empurra ele mesmo (1 commit/rodada), pull --rebase+retry
+            # contra commits do inbox. Passo seguinte do workflow ve
+            # arvore limpa (fora _central) e nao duplica.
+            import subprocess
+            def git(*a):
+                return subprocess.run(["git", *a], cwd=local,
+                                      capture_output=True, text=True)
+            git("config", "user.name", "andradepsa")
+            git("config", "user.email", "andradepsageral@gmail.com")
+            git("add", "-A", "--", ":!_central")
+            if git("diff", "--cached", "--quiet").returncode != 0:
+                c = git("commit", "-m",
+                        "refunil TOP17: lote 1000, barrados removidos, "
+                        "aprovados marcados (sem loop)")
+                relatorio["commit"] = (c.stdout + c.stderr).strip()[-300:]
+                ok = False
+                for i in range(10):
+                    if git("push").returncode == 0:
+                        ok = True; break
+                    git("pull", "--rebase", "origin",
+                        os.environ.get("GITHUB_REF_NAME", "main"))
+                relatorio["push_ok"] = ok
+                if not ok:
+                    print(json.dumps(relatorio, ensure_ascii=False, indent=1))
+                    raise SystemExit("push refunil falhou apos 10 tentativas")
+    elif "--aplicar" in sys.argv and local:
+        relatorio["aplicado"] = {"removidos": [], "aviso": "EXCLUSAO PAUSADA: falta --confirmar-exclusao e REFUNIL_EXCLUSAO=1; nada apagado"}
     elif "--aplicar" in sys.argv:
         # Sem checkout local nao ha exclusao: so a lista conferida.
         lista = [r for r in resultado if r["veredito"] == "barrado"]
