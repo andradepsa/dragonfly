@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:01:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:08:42 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22001
+- catalogo_total: 22009
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:01:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions
-- titulo: Grignard addition of phenylmagnesium bromide to benzaldehyde under dry ether conditions
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions/
-- erro: nenhum
-
-### PASS ether-anaesthesia-morton-boston-surgery-1846
-- titulo: Ether Anaesthesia and the Transformation of Surgery, Boston 1846
+### PASS koch-tuberculosis-bacillus-berlin-bacteriology-1882
+- titulo: Koch and the Tuberculosis Bacillus in Berlin, 1882
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ether-anaesthesia-morton-boston-surgery-1846/
+- url: https://andradepsa.github.io/dragonfly-history/articles/koch-tuberculosis-bacillus-berlin-bacteriology-1882/
 - erro: nenhum
 
-### PASS snake-skull-kinesis-large-prey-swallowing
-- titulo: Kinetic Skulls Let Snakes Swallow Prey Wider Than Their Heads
+### PASS shark-apex-predator-mesopredator-release-effects
+- titulo: Shark Removal Releases Mesopredators Reshaping Coastal Food Webs
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/snake-skull-kinesis-large-prey-swallowing/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/shark-apex-predator-mesopredator-release-effects/
 - erro: nenhum
 
-### PASS landsteiner-blood-groups-transfusion-safety-1900-1914
-- titulo: Landsteiner, Blood Groups and Transfusion Safety, 1900-1914
+### PASS lavoisier-oxygen-chemistry-paris-1772-1789
+- titulo: Lavoisier and the Oxygen Revolution in Chemistry, Paris 1772-1789
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/landsteiner-blood-groups-transfusion-safety-1900-1914/
+- url: https://andradepsa.github.io/dragonfly-history/articles/lavoisier-oxygen-chemistry-paris-1772-1789/
 - erro: nenhum
 
-### PASS fleming-penicillin-laboratory-observation-1928-1945
-- titulo: Fleming, Penicillin and Laboratory Observation, 1928-1945
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fleming-penicillin-laboratory-observation-1928-1945/
-- erro: nenhum
-
-### PASS curie-radium-radioactivity-paris-laboratory-1898-1906
-- titulo: Marie Curie, Radium and Radioactivity in Paris, 1898-1906
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/curie-radium-radioactivity-paris-laboratory-1898-1906/
-- erro: nenhum
-
-### PASS demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces
-- titulo: Demonstrative pronouns in estate agent tours around damp Victorian terraces
+### PASS oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs
+- titulo: Oxford commas in wills read aloud by solicitors to quarrelling heirs
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces/
+- url: https://andradepsa.github.io/dragonfly-english/articles/oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs/
 - erro: nenhum
 
-### PASS copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature
-- titulo: Copper catalysed azide alkyne cycloaddition in aqueous ethanol at ambient temperature
+### PASS palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity
+- titulo: Palladium on carbon hydrogenation of cinnamaldehyde toward hydrocinnamaldehyde selectivity
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity/
+- erro: nenhum
+
+### PASS guarantor-reference-checks-english-first-time-renters-abroad
+- titulo: Guarantor and Reference Checks in English for First-Time Renters Abroad
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/guarantor-reference-checks-english-first-time-renters-abroad/
+- erro: nenhum
+
+### PASS semelparity-salmon-reproductive-suicide-evolution
+- titulo: Semelparity Evolves When Adult Survival Prospects Are Poor
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/semelparity-salmon-reproductive-suicide-evolution/
+- erro: nenhum
+
+### PASS value-added-tax-invoices-english-rates-exemptions-small-businesses
+- titulo: Value Added Tax Invoices in English: Rates, Exemptions and Small Businesses
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/value-added-tax-invoices-english-rates-exemptions-small-businesses/
 - erro: nenhum

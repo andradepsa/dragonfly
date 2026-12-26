@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:01:26 -03",
+  "gerado_em": "2026-12-26 09:08:42 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22001,
+    "catalogo_total": 22009,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions",
-      "title": "Grignard addition of phenylmagnesium bromide to benzaldehyde under dry ether conditions",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-addition-of-phenylmagnesium-bromide-to-benzaldehyde-under-dry-ether-conditions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ether-anaesthesia-morton-boston-surgery-1846",
-      "title": "Ether Anaesthesia and the Transformation of Surgery, Boston 1846",
+      "slug": "koch-tuberculosis-bacillus-berlin-bacteriology-1882",
+      "title": "Koch and the Tuberculosis Bacillus in Berlin, 1882",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ether-anaesthesia-morton-boston-surgery-1846/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/koch-tuberculosis-bacillus-berlin-bacteriology-1882/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "snake-skull-kinesis-large-prey-swallowing",
-      "title": "Kinetic Skulls Let Snakes Swallow Prey Wider Than Their Heads",
+      "slug": "shark-apex-predator-mesopredator-release-effects",
+      "title": "Shark Removal Releases Mesopredators Reshaping Coastal Food Webs",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snake-skull-kinesis-large-prey-swallowing/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shark-apex-predator-mesopredator-release-effects/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "landsteiner-blood-groups-transfusion-safety-1900-1914",
-      "title": "Landsteiner, Blood Groups and Transfusion Safety, 1900-1914",
+      "slug": "lavoisier-oxygen-chemistry-paris-1772-1789",
+      "title": "Lavoisier and the Oxygen Revolution in Chemistry, Paris 1772-1789",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/landsteiner-blood-groups-transfusion-safety-1900-1914/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lavoisier-oxygen-chemistry-paris-1772-1789/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,40 +374,10 @@
       "erros": []
     },
     {
-      "slug": "fleming-penicillin-laboratory-observation-1928-1945",
-      "title": "Fleming, Penicillin and Laboratory Observation, 1928-1945",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fleming-penicillin-laboratory-observation-1928-1945/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "curie-radium-radioactivity-paris-laboratory-1898-1906",
-      "title": "Marie Curie, Radium and Radioactivity in Paris, 1898-1906",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/curie-radium-radioactivity-paris-laboratory-1898-1906/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces",
-      "title": "Demonstrative pronouns in estate agent tours around damp Victorian terraces",
+      "slug": "oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs",
+      "title": "Oxford commas in wills read aloud by solicitors to quarrelling heirs",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/demonstrative-pronouns-in-estate-agent-tours-around-damp-victorian-terraces/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/oxford-commas-in-wills-read-aloud-by-solicitors-to-quarrelling-heirs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +389,55 @@
       "erros": []
     },
     {
-      "slug": "copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature",
-      "title": "Copper catalysed azide alkyne cycloaddition in aqueous ethanol at ambient temperature",
+      "slug": "palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity",
+      "title": "Palladium on carbon hydrogenation of cinnamaldehyde toward hydrocinnamaldehyde selectivity",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/palladium-on-carbon-hydrogenation-of-cinnamaldehyde-toward-hydrocinnamaldehyde-selectivity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "guarantor-reference-checks-english-first-time-renters-abroad",
+      "title": "Guarantor and Reference Checks in English for First-Time Renters Abroad",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/guarantor-reference-checks-english-first-time-renters-abroad/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "semelparity-salmon-reproductive-suicide-evolution",
+      "title": "Semelparity Evolves When Adult Survival Prospects Are Poor",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/semelparity-salmon-reproductive-suicide-evolution/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "value-added-tax-invoices-english-rates-exemptions-small-businesses",
+      "title": "Value Added Tax Invoices in English: Rates, Exemptions and Small Businesses",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/value-added-tax-invoices-english-rates-exemptions-small-businesses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
