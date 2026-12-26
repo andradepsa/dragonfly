@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 02:40:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 02:49:10 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21245
+- catalogo_total: 21253
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 02:40:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 11
 - falharam: 14
-- restantes: 18464
+- restantes: 18461
 
 ## Prova
-- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18464
+- resultado: RESULT: 11/25 passed, 14 failed, remaining needing check: 18461
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -120,68 +120,68 @@ Data/hora: 2026-12-26 02:40:39 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1525/j
 - erro: malformed DOI: 10.1525/j
 
-### PASS silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure
-- titulo: Silicon strip tracker radiation damage leakage current after neutron exposure
+### PASS ortelius-theatrum-orbis-terrarum-atlas-1570
+- titulo: Ortelius and the Theatrum Orbis Terrarum of 1570: The Atlas as a Book of Maps
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ortelius-theatrum-orbis-terrarum-atlas-1570/
+- erro: nenhum
+
+### PASS portuguese-reading-cabinet-recife-immigrant-reading-1850-1930
+- titulo: Portuguese Reading Cabinet and Immigrant Reading in Recife, 1850-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/portuguese-reading-cabinet-recife-immigrant-reading-1850-1930/
+- erro: nenhum
+
+### PASS rennell-bengal-survey-hindoostan-map-1764-1793
+- titulo: James Rennell and the Survey of Bengal: Rivers, Routes and the Map of Hindoostan, 1764-1793
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rennell-bengal-survey-hindoostan-map-1764-1793/
+- erro: nenhum
+
+### PASS rumyantsev-museum-library-lenin-library-moscow-1862-1945
+- titulo: Rumyantsev Museum Library to Lenin Library in Moscow, 1862-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rumyantsev-museum-library-lenin-library-moscow-1862-1945/
+- erro: nenhum
+
+### PASS western-ghats-shola-grasslands-and-stream-headwaters-near-munnar
+- titulo: Western Ghats shola grasslands and stream headwaters near Munnar
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/western-ghats-shola-grasslands-and-stream-headwaters-near-munnar/
+- erro: nenhum
+
+### PASS noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules
+- titulo: Noise sensitivity and Fourier spectra of Boolean voting rules
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules/
+- erro: nenhum
+
+### PASS hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs
+- titulo: Hadron calorimeter energy resolution for pions in test beam runs
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs/
 - erro: nenhum
 
-### PASS arquivo-publico-mineiro-provincial-paper-minas-1895-1970
-- titulo: Arquivo Publico Mineiro and Provincial Paper in Minas Gerais, 1895-1970
+### PASS chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice
+- titulo: The Chagos Archipelago Depopulation: Diego Garcia, Mauritius and Decolonization Justice
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice/
 - erro: nenhum
 
-### PASS carnegie-public-library-buildings-britain-america-1883-1929
-- titulo: Carnegie Public Library Buildings in Britain and America, 1883-1929
+### PASS nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage
+- titulo: Nauru Phosphate Mining and Trusteeship: Independence in 1968 and Environmental Damage
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/carnegie-public-library-buildings-britain-america-1883-1929/
+- url: https://andradepsa.github.io/dragonfly-history/articles/nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage/
 - erro: nenhum
 
-### PASS cassini-carte-de-france-triangulation-state-mapping-1669-1793
-- titulo: The Carte de Cassini: Triangulation, Field Surveyors and the Mapping of France, 1669-1793
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/
+### PASS kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs
+- titulo: Kahn Kalai spread lemma and thresholds for random subgraphs
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs/
 - erro: nenhum
 
-### PASS florence-flood-1966-rescue-books-archives
-- titulo: Florence Flood of 1966 and the Rescue of Books and Archives
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/florence-flood-1966-rescue-books-archives/
-- erro: nenhum
-
-### PASS imperial-record-department-state-paper-india-1891-1947
-- titulo: Imperial Record Department and State Paper in India, 1891-1947
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/imperial-record-department-state-paper-india-1891-1947/
-- erro: nenhum
-
-### PASS jefferson-books-library-of-congress-washington-1815-1897
-- titulo: Jefferson Books and the Library of Congress in Washington, 1815-1897
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jefferson-books-library-of-congress-washington-1815-1897/
-- erro: nenhum
-
-### PASS la-condamine-peru-geodesic-mission-equator-1735-1744
-- titulo: La Condamine in Peru: The Geodesic Mission to the Equator, 1735-1744
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/la-condamine-peru-geodesic-mission-equator-1735-1744/
-- erro: nenhum
-
-### PASS maury-wind-current-charts-ocean-routes-1847-1861
-- titulo: Matthew Fontaine Maury and the Wind and Current Charts: Data, Routes and Ocean Science, 1847-1861
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/maury-wind-current-charts-ocean-routes-1847-1861/
-- erro: nenhum
-
-### PASS museu-paulista-ipiranga-independence-memory-1890-1922
-- titulo: Museu Paulista at Ipiranga and Independence Memory, 1890-1922
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/museu-paulista-ipiranga-independence-memory-1890-1922/
-- erro: nenhum
-
-### PASS opening-vatican-apostolic-archive-scholars-1881-1925
-- titulo: Opening the Vatican Apostolic Archive to Scholars, 1881-1925
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/opening-vatican-apostolic-archive-scholars-1881-1925/
+### PASS free-electron-laser-gain-length-saturation-in-undulator-sections
+- titulo: Free electron laser gain length saturation in undulator sections
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/
 - erro: nenhum
