@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:18:57 -03",
+  "gerado_em": "2026-12-26 07:23:33 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18502
+    "restantes": 18492
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18502",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18492",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,55 +293,10 @@
       ]
     },
     {
-      "slug": "lecture-signposting-english-first-however-finally-listening-notes",
-      "title": "Lecture Signposting in English: First, However and Finally as Listening Cues for Student Notes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "exam-command-words-english-analyse-evaluate-compare-answer-planning",
-      "title": "Exam Command Words in English: Analyse, Evaluate and Compare in Timed Answer Planning",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates",
-      "title": "Domain decomposition Schwarz iterations and overlap width in convergence rates",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands",
-      "title": "Polymerization of styrene by atom transfer radical methods with copper bromide ligands",
+      "slug": "alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units",
+      "title": "Alkylation of isobutane with butene over sulfuric acid in alkylation units",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone",
-      "title": "Pantanal flood pulse and cattle refuge mounds near Pocone",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/",
+      "slug": "creator-apology-statements-english-accountability-audiences-repair",
+      "title": "Creator Apology Statements in English: Accountability, Audiences and Repair After Public Harm",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +323,55 @@
       "erros": []
     },
     {
-      "slug": "the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford",
-      "title": "The Good Soldier and a narrator retelling betrayals in spa hotels in Madox Ford",
+      "slug": "book-club-discussion-guides-english-questions-spoilers-reading-groups",
+      "title": "Book Club Discussion Guides in English: Questions, Spoilers and the Social Life of Reading",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brand-slogan-wordplay-english-puns-memory-trademark-risk",
+      "title": "Brand Slogan Wordplay in English: Puns, Memory and the Risk Inside a Catchphrase",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "resenha-and-the-review-that-weighs-a-book-for-new-readers",
+      "title": "Resenha and the review that weighs a book for new readers",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad",
+      "title": "Lord Jim and a jump from the Patna judged in harbour courts in Conrad",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,25 @@
       "erros": []
     },
     {
-      "slug": "seminar-discussion-english-turn-taking-interruption-yielding-university",
-      "title": "Seminar Discussion in English: Turn-Taking, Polite Interruption and Yielding the Floor at University",
+      "slug": "constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors",
+      "title": "Constraint propagation for crossword grid packing with themed word lists from editors",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pop-song-chorus-repetition-english-hooks-memory-singalong",
+      "title": "Pop Song Chorus Repetition in English: Hooks, Memory and the Singalong Crowd",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "dictation-tests-english-spelling-punctuation-listening-school-learners",
-      "title": "Dictation Tests in English Classes: Spelling, Punctuation and Listening Checks for School Learners",
+      "slug": "streaming-subtitle-condensation-english-timing-reading-speed-drama",
+      "title": "Streaming Subtitle Condensation in English: Timing, Reading Speed and Dramatic Voice",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,25 +428,10 @@
       "erros": []
     },
     {
-      "slug": "episode-recap-narration-english-previously-memory-serial-television",
-      "title": "Episode Recap Narration in English: Previously On, Memory and Serial Television Storytelling",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers",
-      "title": "Preconditioned conjugate gradients and clustering of spectra in elliptic solvers",
+      "slug": "second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests",
+      "title": "Second order wave schemes and dispersive phase lag in propagation tests",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

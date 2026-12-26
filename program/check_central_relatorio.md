@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:18:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:23:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 07:18:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18502
+- restantes: 18492
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18502
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18492
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 07:18:57 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS lecture-signposting-english-first-however-finally-listening-notes
-- titulo: Lecture Signposting in English: First, However and Finally as Listening Cues for Student Notes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/
-- erro: nenhum
-
-### PASS exam-command-words-english-analyse-evaluate-compare-answer-planning
-- titulo: Exam Command Words in English: Analyse, Evaluate and Compare in Timed Answer Planning
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/
-- erro: nenhum
-
-### PASS domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates
-- titulo: Domain decomposition Schwarz iterations and overlap width in convergence rates
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/
-- erro: nenhum
-
-### PASS polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands
-- titulo: Polymerization of styrene by atom transfer radical methods with copper bromide ligands
+### PASS alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units
+- titulo: Alkylation of isobutane with butene over sulfuric acid in alkylation units
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/
 - erro: nenhum
 
-### PASS pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone
-- titulo: Pantanal flood pulse and cattle refuge mounds near Pocone
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/
+### PASS creator-apology-statements-english-accountability-audiences-repair
+- titulo: Creator Apology Statements in English: Accountability, Audiences and Repair After Public Harm
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/
 - erro: nenhum
 
-### PASS the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford
-- titulo: The Good Soldier and a narrator retelling betrayals in spa hotels in Madox Ford
+### PASS book-club-discussion-guides-english-questions-spoilers-reading-groups
+- titulo: Book Club Discussion Guides in English: Questions, Spoilers and the Social Life of Reading
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/
+- erro: nenhum
+
+### PASS brand-slogan-wordplay-english-puns-memory-trademark-risk
+- titulo: Brand Slogan Wordplay in English: Puns, Memory and the Risk Inside a Catchphrase
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/
+- erro: nenhum
+
+### PASS resenha-and-the-review-that-weighs-a-book-for-new-readers
+- titulo: Resenha and the review that weighs a book for new readers
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/
+- erro: nenhum
+
+### PASS lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad
+- titulo: Lord Jim and a jump from the Patna judged in harbour courts in Conrad
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/
 - erro: nenhum
 
-### PASS seminar-discussion-english-turn-taking-interruption-yielding-university
-- titulo: Seminar Discussion in English: Turn-Taking, Polite Interruption and Yielding the Floor at University
+### PASS constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors
+- titulo: Constraint propagation for crossword grid packing with themed word lists from editors
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/
+- erro: nenhum
+
+### PASS pop-song-chorus-repetition-english-hooks-memory-singalong
+- titulo: Pop Song Chorus Repetition in English: Hooks, Memory and the Singalong Crowd
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/
+- url: https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/
 - erro: nenhum
 
-### PASS dictation-tests-english-spelling-punctuation-listening-school-learners
-- titulo: Dictation Tests in English Classes: Spelling, Punctuation and Listening Checks for School Learners
+### PASS streaming-subtitle-condensation-english-timing-reading-speed-drama
+- titulo: Streaming Subtitle Condensation in English: Timing, Reading Speed and Dramatic Voice
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/
+- url: https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/
 - erro: nenhum
 
-### PASS episode-recap-narration-english-previously-memory-serial-television
-- titulo: Episode Recap Narration in English: Previously On, Memory and Serial Television Storytelling
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/
-- erro: nenhum
-
-### PASS preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers
-- titulo: Preconditioned conjugate gradients and clustering of spectra in elliptic solvers
+### PASS second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests
+- titulo: Second order wave schemes and dispersive phase lag in propagation tests
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/
 - erro: nenhum
