@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 03:55:11 -03",
+  "gerado_em": "2026-12-26 04:09:18 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21280,
+    "catalogo_total": 21289,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18436
+    "restantes": 18435
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18436",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18435",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "sentence-combining-english-grammar-writing-middle-school",
-      "title": "Sentence Combining in English: Grammar Through Writing in Middle School",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/",
+      "slug": "tasmanian-kelp-forests-and-canopy-loss-near-maria-island",
+      "title": "Tasmanian kelp forests and canopy loss near Maria Island",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models",
-      "title": "Parisi formula and ground state energy in Sherrington Kirkpatrick models",
+      "slug": "local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices",
+      "title": "Local semicircle laws and eigenvector delocalisation in Wigner matrices",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,55 +323,10 @@
       "erros": []
     },
     {
-      "slug": "quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions",
-      "title": "Quantum ergodicity and arithmetic chaos for Hecke eigenfunctions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions",
-      "title": "Nodal sets and Yau conjecture bounds for Laplace eigenfunctions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug",
-      "title": "Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge",
-      "title": "Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge",
+      "slug": "thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover",
+      "title": "Thermoacoustic onset temperature ratio in a standing wave prime mover",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating",
-      "title": "Raman scattering thermometry of silicon nanowires under laser heating",
+      "slug": "ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands",
+      "title": "Ultrasonic attenuation in trabecular bone samples across diagnostic bands",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "ai-meeting-summaries-english-action-items-accuracy-checks",
-      "title": "Checking AI Meeting Summaries in English: Action Items, Decisions and Accuracy for Busy Teams",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/",
+      "slug": "runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening",
+      "title": "Runtime attestation for ballot scanner embedded code before polling station opening",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +368,25 @@
       "erros": []
     },
     {
-      "slug": "operator-valued-free-probability-and-semicircular-systems",
-      "title": "Operator valued free probability and semicircular systems",
+      "slug": "acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall",
+      "title": "Acoustic streaming velocity around an oscillating microbubble near a wall",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms",
+      "title": "A2 conjecture and Bellman functions for dyadic martingale transforms",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +398,40 @@
       "erros": []
     },
     {
-      "slug": "laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts",
-      "title": "Laser speckle contrast imaging blood perfusion in burned skin grafts",
+      "slug": "cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall",
+      "title": "Cavitation bubble collapse jet speed near a rigid boundary wall",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column",
+      "title": "Bubble plume entrainment rate in a deep water gas release column",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carleson-pointwise-convergence-and-maximal-partial-sum-operators",
+      "title": "Carleson pointwise convergence and maximal partial sum operators",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-pointwise-convergence-and-maximal-partial-sum-operators/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
