@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 06:45:28 -03",
+  "gerado_em": "2026-12-26 06:55:53 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21465,
+    "catalogo_total": 21492,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18471
+    "restantes": 18488
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18471",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18488",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,40 +293,10 @@
       ]
     },
     {
-      "slug": "tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive",
-      "title": "Tiling a kitchen splashback with spacers and powdered adhesive",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines",
-      "title": "Depth completion for greenhouse robot arms reaching through tomato vines",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dutch-polders-water-boards-windmill-drainage-1500-1700",
-      "title": "Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700",
+      "slug": "vauban-fortresses-pre-carre-french-frontier-1667-1707",
+      "title": "Vauban Fortresses and the Pré Carré: Engineering the French Frontier under Louis XIV",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vauban-fortresses-pre-carre-french-frontier-1667-1707/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,40 +308,10 @@
       "erros": []
     },
     {
-      "slug": "roman-index-prohibited-books-censorship-print-1559-1664",
-      "title": "Roman Index of Prohibited Books, Censorship and Print Control from Paul IV to Alexander VII",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/roman-index-prohibited-books-censorship-print-1559-1664/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "london-coffeehouses-news-print-sociability-1652-1714",
-      "title": "London Coffeehouses, News Print and Urban Sociability from Pasqua Rosée to Queen Anne",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/london-coffeehouses-news-print-sociability-1652-1714/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties",
-      "title": "Kernel ridge regression and bandwidth selection under reproducing norm penalties",
+      "slug": "principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra",
+      "title": "Principal component extraction and power iteration gaps in covariance spectra",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "canal-boat-dwellers-mooring-along-a-towpath-through-winter",
-      "title": "Canal boat dwellers mooring along a towpath through winter",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/canal-boat-dwellers-mooring-along-a-towpath-through-winter/",
+      "slug": "ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation",
+      "title": "Ozonation of textile dye wastewater and aromatic ring cleavage product formation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "curing-bacon-at-home-with-salt-sugar-and-nitrite",
-      "title": "Curing bacon at home with salt sugar and nitrite",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/curing-bacon-at-home-with-salt-sugar-and-nitrite/",
+      "slug": "the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky",
+      "title": "The Brothers Karamazov and a monastery cell visited by grieving sons in Dostoevsky",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "venetian-lazarettos-plague-boards-public-health-1575-1631",
-      "title": "Venetian Lazarettos, Plague Boards and Urban Public Health during the Epidemics of 1575 and 1630",
+      "slug": "peace-augsburg-1555-cuius-regio-confessional-territories-empire",
+      "title": "Peace of Augsburg 1555 and Cuius Regio: Confessional Territories inside the Holy Roman Empire",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-lazarettos-plague-boards-public-health-1575-1631/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peace-augsburg-1555-cuius-regio-confessional-territories-empire/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +368,70 @@
       "erros": []
     },
     {
-      "slug": "prussian-canton-system-recruitment-villages-1733-1786",
-      "title": "Prussian Canton System, Village Recruitment and Military Obligation from Frederick William I to Frederick II",
+      "slug": "peace-westphalia-1648-imperial-constitution-confessional-parity",
+      "title": "Peace of Westphalia 1648 and Imperial Constitution: Confessional Parity after Thirty Years War",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/prussian-canton-system-recruitment-villages-1733-1786/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peace-westphalia-1648-imperial-constitution-confessional-parity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling",
+      "title": "Matrix completion nuclear norm relaxation and incoherence assumptions for sampling",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions",
+      "title": "Coagulation of kaolin suspensions with aluminium sulfate under controlled alkalinity conditions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "basis-pursuit-denoising-and-stability-under-measurement-noise-levels",
+      "title": "Basis pursuit denoising and stability under measurement noise levels",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/basis-pursuit-denoising-and-stability-under-measurement-noise-levels/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads",
+      "title": "Ion exchange removal of calcium hardness by sulfonated polystyrene resin beads",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

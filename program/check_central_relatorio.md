@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 06:45:28 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 06:55:53 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21465
+- catalogo_total: 21492
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 06:45:28 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18471
+- restantes: 18488
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18471
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18488
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 06:45:28 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive
-- titulo: Tiling a kitchen splashback with spacers and powdered adhesive
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive/
-- erro: nenhum
-
-### PASS depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines
-- titulo: Depth completion for greenhouse robot arms reaching through tomato vines
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines/
-- erro: nenhum
-
-### PASS dutch-polders-water-boards-windmill-drainage-1500-1700
-- titulo: Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700
+### PASS vauban-fortresses-pre-carre-french-frontier-1667-1707
+- titulo: Vauban Fortresses and the Pré Carré: Engineering the French Frontier under Louis XIV
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/
+- url: https://andradepsa.github.io/dragonfly-history/articles/vauban-fortresses-pre-carre-french-frontier-1667-1707/
 - erro: nenhum
 
-### PASS roman-index-prohibited-books-censorship-print-1559-1664
-- titulo: Roman Index of Prohibited Books, Censorship and Print Control from Paul IV to Alexander VII
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/roman-index-prohibited-books-censorship-print-1559-1664/
-- erro: nenhum
-
-### PASS london-coffeehouses-news-print-sociability-1652-1714
-- titulo: London Coffeehouses, News Print and Urban Sociability from Pasqua Rosée to Queen Anne
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/london-coffeehouses-news-print-sociability-1652-1714/
-- erro: nenhum
-
-### PASS kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties
-- titulo: Kernel ridge regression and bandwidth selection under reproducing norm penalties
+### PASS principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra
+- titulo: Principal component extraction and power iteration gaps in covariance spectra
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra/
 - erro: nenhum
 
-### PASS canal-boat-dwellers-mooring-along-a-towpath-through-winter
-- titulo: Canal boat dwellers mooring along a towpath through winter
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/canal-boat-dwellers-mooring-along-a-towpath-through-winter/
+### PASS ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation
+- titulo: Ozonation of textile dye wastewater and aromatic ring cleavage product formation
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation/
 - erro: nenhum
 
-### PASS curing-bacon-at-home-with-salt-sugar-and-nitrite
-- titulo: Curing bacon at home with salt sugar and nitrite
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/curing-bacon-at-home-with-salt-sugar-and-nitrite/
+### PASS the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky
+- titulo: The Brothers Karamazov and a monastery cell visited by grieving sons in Dostoevsky
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky/
 - erro: nenhum
 
-### PASS venetian-lazarettos-plague-boards-public-health-1575-1631
-- titulo: Venetian Lazarettos, Plague Boards and Urban Public Health during the Epidemics of 1575 and 1630
+### PASS peace-augsburg-1555-cuius-regio-confessional-territories-empire
+- titulo: Peace of Augsburg 1555 and Cuius Regio: Confessional Territories inside the Holy Roman Empire
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/venetian-lazarettos-plague-boards-public-health-1575-1631/
+- url: https://andradepsa.github.io/dragonfly-history/articles/peace-augsburg-1555-cuius-regio-confessional-territories-empire/
 - erro: nenhum
 
-### PASS prussian-canton-system-recruitment-villages-1733-1786
-- titulo: Prussian Canton System, Village Recruitment and Military Obligation from Frederick William I to Frederick II
+### PASS peace-westphalia-1648-imperial-constitution-confessional-parity
+- titulo: Peace of Westphalia 1648 and Imperial Constitution: Confessional Parity after Thirty Years War
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/prussian-canton-system-recruitment-villages-1733-1786/
+- url: https://andradepsa.github.io/dragonfly-history/articles/peace-westphalia-1648-imperial-constitution-confessional-parity/
+- erro: nenhum
+
+### PASS matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling
+- titulo: Matrix completion nuclear norm relaxation and incoherence assumptions for sampling
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling/
+- erro: nenhum
+
+### PASS coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions
+- titulo: Coagulation of kaolin suspensions with aluminium sulfate under controlled alkalinity conditions
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions/
+- erro: nenhum
+
+### PASS basis-pursuit-denoising-and-stability-under-measurement-noise-levels
+- titulo: Basis pursuit denoising and stability under measurement noise levels
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/basis-pursuit-denoising-and-stability-under-measurement-noise-levels/
+- erro: nenhum
+
+### PASS ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads
+- titulo: Ion exchange removal of calcium hardness by sulfonated polystyrene resin beads
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads/
 - erro: nenhum
