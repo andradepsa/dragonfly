@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:27:13 -03",
+  "gerado_em": "2026-12-26 09:37:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22075,
+    "catalogo_total": 22096,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18845
+    "restantes": 18858
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18845",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18858",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,85 +329,10 @@
       ]
     },
     {
-      "slug": "fazer-questao-de-and-the-insistence-that-can-honour-or-burden",
-      "title": "Fazer questao de and the insistence that can honour or burden",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-questao-de-and-the-insistence-that-can-honour-or-burden/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tomar-conta-de-and-the-grandmother-watching-children-after-school",
-      "title": "Tomar conta de and the grandmother watching children after school",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tomar-conta-de-and-the-grandmother-watching-children-after-school/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "music-mastering-english-listening-notes-loudness-streaming-translation",
-      "title": "Music Mastering in English: Listening Notes, Loudness and Translation Across Streaming Systems",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/music-mastering-english-listening-notes-loudness-streaming-translation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session",
-      "title": "Sorting donated tins and jars during a Saturday morning food bank session",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "changing-violin-strings-singly-to-keep-the-bridge-upright",
-      "title": "Changing violin strings singly to keep the bridge upright",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-violin-strings-singly-to-keep-the-bridge-upright/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "count-min-sketch-heavy-hitter-detection-on-campus-networks",
-      "title": "Count min sketch heavy hitter detection on campus networks",
+      "slug": "bloom-cache-admission-screening-for-a-regional-news-content-cache",
+      "title": "Bloom cache admission screening for a regional news content cache",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-heavy-hitter-detection-on-campus-networks/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-cache-admission-screening-for-a-regional-news-content-cache/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "dar-um-jeito-and-the-repair-improvised-with-wire-and-patience",
-      "title": "Dar um jeito and the repair improvised with wire and patience",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-um-jeito-and-the-repair-improvised-with-wire-and-patience/",
+      "slug": "vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964",
+      "title": "Vale do Rio Doce and State Mining of Iron Ore in Brazil, 1942-1964",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +359,85 @@
       "erros": []
     },
     {
-      "slug": "dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone",
-      "title": "Dar conta de and the nurse who handles a whole ward alone",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone/",
+      "slug": "cexim-export-import-controls-trade-brazil-1941-1953",
+      "title": "CEXIM and Export-Import Controls in Brazil, 1941-1953",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cexim-export-import-controls-trade-brazil-1941-1953/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "minimum-cost-network-scheduling-for-rural-school-bus-routes",
+      "title": "Minimum cost network scheduling for rural school bus routes",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cost-network-scheduling-for-rural-school-bus-routes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "national-coffee-department-defence-policy-brazil-1933-1946",
+      "title": "The National Coffee Department and Price Defence in Brazil, 1933-1946",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/national-coffee-department-defence-policy-brazil-1933-1946/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sugar-alcohol-institute-regulation-brazil-1933-1964",
+      "title": "The Sugar and Alcohol Institute and Sector Regulation in Brazil, 1933-1964",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sugar-alcohol-institute-regulation-brazil-1933-1964/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "walden-and-pond-ice-measured-through-winter-solitude-in-thoreau",
+      "title": "Walden and pond ice measured through winter solitude in Thoreau",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/walden-and-pond-ice-measured-through-winter-solitude-in-thoreau/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-star-evacuation-routing-for-a-multi-building-school-campus",
+      "title": "A star evacuation routing for a multi building school campus",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/a-star-evacuation-routing-for-a-multi-building-school-campus/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

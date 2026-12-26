@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:27:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:37:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22075
+- catalogo_total: 22096
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:27:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18845
+- restantes: 18858
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18845
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18858
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:27:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS fazer-questao-de-and-the-insistence-that-can-honour-or-burden
-- titulo: Fazer questao de and the insistence that can honour or burden
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-questao-de-and-the-insistence-that-can-honour-or-burden/
-- erro: nenhum
-
-### PASS tomar-conta-de-and-the-grandmother-watching-children-after-school
-- titulo: Tomar conta de and the grandmother watching children after school
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tomar-conta-de-and-the-grandmother-watching-children-after-school/
-- erro: nenhum
-
-### PASS music-mastering-english-listening-notes-loudness-streaming-translation
-- titulo: Music Mastering in English: Listening Notes, Loudness and Translation Across Streaming Systems
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/music-mastering-english-listening-notes-loudness-streaming-translation/
-- erro: nenhum
-
-### PASS sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session
-- titulo: Sorting donated tins and jars during a Saturday morning food bank session
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session/
-- erro: nenhum
-
-### PASS changing-violin-strings-singly-to-keep-the-bridge-upright
-- titulo: Changing violin strings singly to keep the bridge upright
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-violin-strings-singly-to-keep-the-bridge-upright/
-- erro: nenhum
-
-### PASS count-min-sketch-heavy-hitter-detection-on-campus-networks
-- titulo: Count min sketch heavy hitter detection on campus networks
+### PASS bloom-cache-admission-screening-for-a-regional-news-content-cache
+- titulo: Bloom cache admission screening for a regional news content cache
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-heavy-hitter-detection-on-campus-networks/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-cache-admission-screening-for-a-regional-news-content-cache/
 - erro: nenhum
 
-### PASS dar-um-jeito-and-the-repair-improvised-with-wire-and-patience
-- titulo: Dar um jeito and the repair improvised with wire and patience
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-um-jeito-and-the-repair-improvised-with-wire-and-patience/
+### PASS vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964
+- titulo: Vale do Rio Doce and State Mining of Iron Ore in Brazil, 1942-1964
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/vale-do-rio-doce-state-mining-iron-ore-brazil-1942-1964/
 - erro: nenhum
 
-### PASS dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone
-- titulo: Dar conta de and the nurse who handles a whole ward alone
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone/
+### PASS cexim-export-import-controls-trade-brazil-1941-1953
+- titulo: CEXIM and Export-Import Controls in Brazil, 1941-1953
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cexim-export-import-controls-trade-brazil-1941-1953/
+- erro: nenhum
+
+### PASS minimum-cost-network-scheduling-for-rural-school-bus-routes
+- titulo: Minimum cost network scheduling for rural school bus routes
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cost-network-scheduling-for-rural-school-bus-routes/
+- erro: nenhum
+
+### PASS national-coffee-department-defence-policy-brazil-1933-1946
+- titulo: The National Coffee Department and Price Defence in Brazil, 1933-1946
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/national-coffee-department-defence-policy-brazil-1933-1946/
+- erro: nenhum
+
+### PASS sugar-alcohol-institute-regulation-brazil-1933-1964
+- titulo: The Sugar and Alcohol Institute and Sector Regulation in Brazil, 1933-1964
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sugar-alcohol-institute-regulation-brazil-1933-1964/
+- erro: nenhum
+
+### PASS walden-and-pond-ice-measured-through-winter-solitude-in-thoreau
+- titulo: Walden and pond ice measured through winter solitude in Thoreau
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/walden-and-pond-ice-measured-through-winter-solitude-in-thoreau/
+- erro: nenhum
+
+### PASS a-star-evacuation-routing-for-a-multi-building-school-campus
+- titulo: A star evacuation routing for a multi building school campus
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/a-star-evacuation-routing-for-a-multi-building-school-campus/
 - erro: nenhum
