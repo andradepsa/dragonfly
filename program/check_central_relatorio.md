@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:46:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:53:41 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22122
+- catalogo_total: 22139
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:46:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18868
+- restantes: 18877
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18868
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18877
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:46:14 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville
-- titulo: Moby Dick and Ahab ivory leg pacing the Pequod deck in Melville
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville/
-- erro: nenhum
-
-### PASS opening-a-savings-account-and-naming-a-clear-goal
-- titulo: Opening a savings account and naming a clear goal
+### PASS tuning-a-guitar-by-fifth-fret-harmonics-and-listening-beats
+- titulo: Tuning a guitar by upper fret harmonics and listening beats
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/opening-a-savings-account-and-naming-a-clear-goal/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tuning-a-guitar-by-fifth-fret-harmonics-and-listening-beats/
 - erro: nenhum
 
-### PASS austrian-state-treaty-1955-neutrality-occupation-end
-- titulo: The Austrian State Treaty of 1955: Neutrality and the End of Occupation
+### PASS rowing-clubs-regattas-rio-sporting-leisure-1890-1920
+- titulo: Rowing Clubs and Regattas: Sporting Leisure in Rio, 1890-1920
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/austrian-state-treaty-1955-neutrality-occupation-end/
+- url: https://andradepsa.github.io/dragonfly-history/articles/rowing-clubs-regattas-rio-sporting-leisure-1890-1920/
 - erro: nenhum
 
-### PASS brest-litovsk-1918-eastern-front-territorial-settlement
-- titulo: Brest-Litovsk 1918: Revolutionary Russia and the Eastern Settlement
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brest-litovsk-1918-eastern-front-territorial-settlement/
-- erro: nenhum
-
-### PASS webassembly-sandboxing-for-a-plugin-marketplace-in-schools
-- titulo: WebAssembly sandboxing for a plugin marketplace in schools
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandboxing-for-a-plugin-marketplace-in-schools/
-- erro: nenhum
-
-### PASS pouco-a-pouco-and-savings-gathered-coin-by-coin
-- titulo: Pouco a pouco and savings gathered coin by coin
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pouco-a-pouco-and-savings-gathered-coin-by-coin/
-- erro: nenhum
-
-### PASS pois-e-and-the-agreement-that-sighs-before-it-speaks
-- titulo: Pois e and the agreement that sighs before it speaks
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pois-e-and-the-agreement-that-sighs-before-it-speaks/
-- erro: nenhum
-
-### PASS the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne
-- titulo: The Scarlet Letter and Hester needlework on a platform in Puritan Boston in Hawthorne
+### PASS dracula-and-train-timetables-racing-against-sunset-in-stoker
+- titulo: Dracula and train timetables racing against sunset in Stoker
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/dracula-and-train-timetables-racing-against-sunset-in-stoker/
+- erro: nenhum
+
+### PASS ebpf-observability-probes-for-container-latency-diagnosis
+- titulo: eBPF observability probes for container latency diagnosis
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ebpf-observability-probes-for-container-latency-diagnosis/
+- erro: nenhum
+
+### PASS sem-querer-and-the-apology-that-arrives-before-the-accusation
+- titulo: Sem querer and the apology that arrives before the accusation
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-querer-and-the-apology-that-arrives-before-the-accusation/
+- erro: nenhum
+
+### PASS que-pena-and-the-sympathy-offered-when-the-trip-was-cancelled
+- titulo: Que pena and the sympathy offered when the trip was cancelled
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/que-pena-and-the-sympathy-offered-when-the-trip-was-cancelled/
+- erro: nenhum
+
+### PASS organising-receipts-in-a-folder-for-a-tax-return
+- titulo: Organising receipts in a folder for a tax return
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/organising-receipts-in-a-folder-for-a-tax-return/
+- erro: nenhum
+
+### PASS taint-tracking-static-analysis-for-public-sector-web-forms
+- titulo: Taint tracking static analysis for public sector web forms
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/taint-tracking-static-analysis-for-public-sector-web-forms/
 - erro: nenhum

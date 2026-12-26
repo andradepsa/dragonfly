@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:46:14 -03",
+  "gerado_em": "2026-12-26 09:53:41 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22122,
+    "catalogo_total": 22139,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18868
+    "restantes": 18877
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18868",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18877",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville",
-      "title": "Moby Dick and Ahab ivory leg pacing the Pequod deck in Melville",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "opening-a-savings-account-and-naming-a-clear-goal",
-      "title": "Opening a savings account and naming a clear goal",
+      "slug": "tuning-a-guitar-by-fifth-fret-harmonics-and-listening-beats",
+      "title": "Tuning a guitar by upper fret harmonics and listening beats",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/opening-a-savings-account-and-naming-a-clear-goal/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tuning-a-guitar-by-fifth-fret-harmonics-and-listening-beats/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "austrian-state-treaty-1955-neutrality-occupation-end",
-      "title": "The Austrian State Treaty of 1955: Neutrality and the End of Occupation",
+      "slug": "rowing-clubs-regattas-rio-sporting-leisure-1890-1920",
+      "title": "Rowing Clubs and Regattas: Sporting Leisure in Rio, 1890-1920",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/austrian-state-treaty-1955-neutrality-occupation-end/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rowing-clubs-regattas-rio-sporting-leisure-1890-1920/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,70 +359,85 @@
       "erros": []
     },
     {
-      "slug": "brest-litovsk-1918-eastern-front-territorial-settlement",
-      "title": "Brest-Litovsk 1918: Revolutionary Russia and the Eastern Settlement",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brest-litovsk-1918-eastern-front-territorial-settlement/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "webassembly-sandboxing-for-a-plugin-marketplace-in-schools",
-      "title": "WebAssembly sandboxing for a plugin marketplace in schools",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandboxing-for-a-plugin-marketplace-in-schools/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pouco-a-pouco-and-savings-gathered-coin-by-coin",
-      "title": "Pouco a pouco and savings gathered coin by coin",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pouco-a-pouco-and-savings-gathered-coin-by-coin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pois-e-and-the-agreement-that-sighs-before-it-speaks",
-      "title": "Pois e and the agreement that sighs before it speaks",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pois-e-and-the-agreement-that-sighs-before-it-speaks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne",
-      "title": "The Scarlet Letter and Hester needlework on a platform in Puritan Boston in Hawthorne",
+      "slug": "dracula-and-train-timetables-racing-against-sunset-in-stoker",
+      "title": "Dracula and train timetables racing against sunset in Stoker",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/dracula-and-train-timetables-racing-against-sunset-in-stoker/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ebpf-observability-probes-for-container-latency-diagnosis",
+      "title": "eBPF observability probes for container latency diagnosis",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ebpf-observability-probes-for-container-latency-diagnosis/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sem-querer-and-the-apology-that-arrives-before-the-accusation",
+      "title": "Sem querer and the apology that arrives before the accusation",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-querer-and-the-apology-that-arrives-before-the-accusation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "que-pena-and-the-sympathy-offered-when-the-trip-was-cancelled",
+      "title": "Que pena and the sympathy offered when the trip was cancelled",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/que-pena-and-the-sympathy-offered-when-the-trip-was-cancelled/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "organising-receipts-in-a-folder-for-a-tax-return",
+      "title": "Organising receipts in a folder for a tax return",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/organising-receipts-in-a-folder-for-a-tax-return/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "taint-tracking-static-analysis-for-public-sector-web-forms",
+      "title": "Taint tracking static analysis for public sector web forms",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/taint-tracking-static-analysis-for-public-sector-web-forms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
