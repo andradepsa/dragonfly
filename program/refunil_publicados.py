@@ -25,7 +25,7 @@ e removidos ja conferidos; slug ja visto nunca volta para a fila.
 --aplicar sem --local nao apaga nada: so grava a lista de remocao
 (refunil-remocao-<repo>.json) para conferencia.
 """
-import json, sys, urllib.request, pathlib, html
+import json, sys, os, urllib.request, pathlib, html
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from pre_test_article import validate, fingerprint, normalize_fingerprint
 from common import norm, sim
@@ -113,12 +113,23 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
             "removidos": removidos}
 
 def main():
+    # Interface do workflow central: --limite N --sem-loop, rodando na
+    # raiz do checkout da disciplina (lista/estado NESTE repo, nunca
+    # em _central/program, senao a lista se perde e vira loop).
+    sem_loop = "--sem-loop" in sys.argv
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    repo = args[0] if args else "dragonfly-history"
-    lote = int(args[1]) if len(args) > 1 and args[1].isdigit() else 10
-    local = None
-    if "--local" in sys.argv:
-        local = pathlib.Path(sys.argv[sys.argv.index("--local") + 1]).resolve()
+    if sem_loop:
+        repo = os.environ.get("GITHUB_REPOSITORY", "andradepsa/dragonfly-history").split("/")[-1]
+        lote = int(sys.argv[sys.argv.index("--limite") + 1]) if "--limite" in sys.argv else 1000
+        local = pathlib.Path.cwd().resolve()
+        if "--aplicar" not in sys.argv:
+            sys.argv.append("--aplicar")
+    else:
+        repo = args[0] if args else "dragonfly-history"
+        lote = int(args[1]) if len(args) > 1 and args[1].isdigit() else 10
+        local = None
+        if "--local" in sys.argv:
+            local = pathlib.Path(sys.argv[sys.argv.index("--local") + 1]).resolve()
     if local:
         arts = json.loads((local / "articles.json").read_text(encoding="utf-8"))
         reg = json.loads((local / "identifier-registry.json")
@@ -167,7 +178,7 @@ def main():
                  "erros_leitura": sum(r["veredito"] == "erro" for r in resultado),
                  "novos_fora_refunil": len(novos),
                  "resultado": resultado}
-    if local:
+    if local and not sem_loop:
         (local / "refunil-lote.txt").write_text(str(len(resultado)), encoding="utf-8")
     if not resultado:
         # Nada novo conferido: nao reescreve registry/relatorio nem
