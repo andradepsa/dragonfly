@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22307,
+  "catalog_total": 22314,
   "checked_total": 18621,
-  "failed": 15236,
-  "passed": 3385,
-  "remaining_never_checked": 3686,
-  "updated_at": "2026-12-26T14:38:03Z"
+  "failed": 15228,
+  "passed": 3393,
+  "remaining_never_checked": 3693,
+  "updated_at": "2026-12-26T14:43:40Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -24515,15 +24515,13 @@
    "title": "Instructional Design for BBR Congestion Control and Bandwidth Estimation: Sequencing round-trip propagation time before bufferbloat avoidance"
   },
   "bbr-congestion-control-for-telehealth-video-on-congested-rural-links": {
-   "central_url": "https://d-fly.pages.dev/articles/bbr-congestion-control-for-telehealth-video-on-congested-rural-links/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bbr-congestion-control-for-telehealth-video-on-congested-rural-links/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/bbr-congestion-control-for-telehealth-video-on-congested-rural-links/"
-   ],
+   "errors": [],
    "fingerprint": "465d9d015f230a95",
    "published_at": "2026-12-23T11:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "BBR congestion control for telehealth video on congested rural links"
   },
   "bbr-probe-bandwidth-cycles-on-harbour-ferry-passenger-networks": {
@@ -48282,15 +48280,13 @@
    "title": "Cloud gaming infrastructure and data centres: Streaming latency, subscriptions and device reach"
   },
   "cloud-photo-backups-english-storage-quotas-sharing-links": {
-   "central_url": "https://d-fly.pages.dev/articles/cloud-photo-backups-english-storage-quotas-sharing-links/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cloud-photo-backups-english-storage-quotas-sharing-links/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/cloud-photo-backups-english-storage-quotas-sharing-links/"
-   ],
+   "errors": [],
    "fingerprint": "43c41b0cdd4cdb43",
    "published_at": "2026-12-23T11:01:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cloud Photo Backups in English: Storage Quotas and Sharing Links"
   },
   "cloud-presentation-version-history-collaboration-review": {
@@ -53595,7 +53591,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57320,7 +57316,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -68077,7 +68073,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -82260,7 +82256,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91589,7 +91585,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91840,7 +91836,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95333,7 +95329,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -111399,15 +111395,13 @@
    "title": "Keeping a broken watch that belonged to your father"
   },
   "keeping-a-commonplace-book-of-quotations-and-marginal-notes": {
-   "central_url": "https://d-fly.pages.dev/articles/keeping-a-commonplace-book-of-quotations-and-marginal-notes/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-commonplace-book-of-quotations-and-marginal-notes/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/keeping-a-commonplace-book-of-quotations-and-marginal-notes/"
-   ],
+   "errors": [],
    "fingerprint": "e424599d7c744e73",
    "published_at": "2026-12-23T11:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keeping a commonplace book of quotations and marginal notes"
   },
   "keeping-a-diary-nobody-will-read-and-the-self-that-writing-creates": {
@@ -128100,15 +128094,13 @@
    "title": "Message passing collectives bottlenecks in weather simulation clusters"
   },
   "messaging-group-chats-english-blocking-reporting-muting": {
-   "central_url": "https://d-fly.pages.dev/articles/messaging-group-chats-english-blocking-reporting-muting/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/messaging-group-chats-english-blocking-reporting-muting/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/messaging-group-chats-english-blocking-reporting-muting/"
-   ],
+   "errors": [],
    "fingerprint": "a6718157b4ddcca1",
    "published_at": "2026-12-23T11:01:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Messaging Group Chats in English: Blocking, Reporting and Muting"
   },
   "messaging-group-classic-novel-chapter-by-chapter-review": {
@@ -131095,7 +131087,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -162205,7 +162197,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -174828,7 +174820,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -178949,7 +178941,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180732,7 +180724,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -184201,7 +184193,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -186295,15 +186287,13 @@
    "title": "A social profile made only of happy moments: curated photos, comparison and adolescent well-being"
   },
   "social-profile-privacy-settings-english-audiences-tagging": {
-   "central_url": "https://d-fly.pages.dev/articles/social-profile-privacy-settings-english-audiences-tagging/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/social-profile-privacy-settings-english-audiences-tagging/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/social-profile-privacy-settings-english-audiences-tagging/"
-   ],
+   "errors": [],
    "fingerprint": "226d536c47e07f3c",
    "published_at": "2026-12-23T11:00:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Social Profile Privacy Settings in English: Audiences and Tagging"
   },
   "social-workers-carrying-case-files-between-home-visits": {
@@ -186677,15 +186667,13 @@
    "title": "Software Supply Chain Auditors in English: SBOM Inventories, Provenance Checks and Dependency Risk"
   },
   "software-update-notifications-english-restart-deadlines-patches": {
-   "central_url": "https://d-fly.pages.dev/articles/software-update-notifications-english-restart-deadlines-patches/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/software-update-notifications-english-restart-deadlines-patches/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/software-update-notifications-english-restart-deadlines-patches/"
-   ],
+   "errors": [],
    "fingerprint": "8c10f7fa7133580b",
    "published_at": "2026-12-23T11:00:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Software Update Notifications in English: Restarts, Deadlines and Patches"
   },
   "sogdian-merchants-silk-road-letters-dunhuang": {
@@ -204284,7 +204272,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -208879,7 +208867,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209486,7 +209474,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -210307,7 +210295,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T14:38:03Z",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
@@ -215073,15 +215061,13 @@
    "title": "Write ahead logging for pharmacy dispensing robot controllers"
   },
   "write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts": {
-   "central_url": "https://d-fly.pages.dev/articles/write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts/"
-   ],
+   "errors": [],
    "fingerprint": "6bfe1c2ca586afc6",
    "published_at": "2026-12-23T11:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Write skew detection in serialisable booking for village sports hall courts"
   },
   "writing-a-condolence-card-for-a-colleague-after-a-bereavement-in-english": {
@@ -215207,15 +215193,13 @@
    "title": "Wunderlich, Clinical Thermometry and Fever Charts, 1868"
   },
   "wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte": {
-   "central_url": "https://d-fly.pages.dev/articles/wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte/",
+   "checked_at": "2026-12-26T14:43:40Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte/"
-   ],
+   "errors": [],
    "fingerprint": "68de8c26262bc236",
    "published_at": "2026-12-23T11:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wuthering Heights and windows that divide house from moor in Bronte"
   },
   "wych-elm-dutch-disease-river-woods": {

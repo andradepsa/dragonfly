@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:38:03 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:43:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22307
+- catalogo_total: 22314
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:38:03 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18917
+- restantes: 18916
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18917
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18916
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:38:03 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS deixar-de-and-the-habit-set-down-like-a-heavy-bag
-- titulo: Deixar de and the habit set down like a heavy bag
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/deixar-de-and-the-habit-set-down-like-a-heavy-bag/
+### PASS wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte
+- titulo: Wuthering Heights and windows that divide house from moor in Bronte
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-and-windows-that-divide-house-from-moor-in-bronte/
 - erro: nenhum
 
-### PASS ate-mesmo-and-the-sceptic-converted-by-a-street-performance
-- titulo: Ate mesmo and the sceptic converted by a street performance
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ate-mesmo-and-the-sceptic-converted-by-a-street-performance/
-- erro: nenhum
-
-### PASS in-band-network-telemetry-with-p4-switches-in-a-campus-data-centre
-- titulo: In band network telemetry with P4 switches in a campus data centre
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/in-band-network-telemetry-with-p4-switches-in-a-campus-data-centre/
-- erro: nenhum
-
-### PASS stretching-calf-muscles-after-a-long-run-on-pavement
-- titulo: Stretching calf muscles after a long run on pavement
+### PASS keeping-a-commonplace-book-of-quotations-and-marginal-notes
+- titulo: Keeping a commonplace book of quotations and marginal notes
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-calf-muscles-after-a-long-run-on-pavement/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-commonplace-book-of-quotations-and-marginal-notes/
 - erro: nenhum
 
-### PASS stretching-watercolour-paper-on-a-board-with-gum-tape
-- titulo: Stretching watercolour paper on a board with gum tape
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-watercolour-paper-on-a-board-with-gum-tape/
-- erro: nenhum
-
-### PASS ao-longo-de-and-the-river-path-that-measures-a-year
-- titulo: Ao longo de and the river path that measures a year
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-longo-de-and-the-river-path-that-measures-a-year/
-- erro: nenhum
-
-### PASS apenas-and-the-small-amount-that-still-changes-the-recipe
-- titulo: Apenas and the small amount that still changes the recipe
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/apenas-and-the-small-amount-that-still-changes-the-recipe/
-- erro: nenhum
-
-### PASS lorawan-adaptive-data-rate-control-for-hillside-irrigation-sensors
-- titulo: LoRaWAN adaptive data rate control for hillside irrigation sensors
+### PASS write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts
+- titulo: Write skew detection in serialisable booking for village sports hall courts
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lorawan-adaptive-data-rate-control-for-hillside-irrigation-sensors/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts/
+- erro: nenhum
+
+### PASS cloud-photo-backups-english-storage-quotas-sharing-links
+- titulo: Cloud Photo Backups in English: Storage Quotas and Sharing Links
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cloud-photo-backups-english-storage-quotas-sharing-links/
+- erro: nenhum
+
+### PASS messaging-group-chats-english-blocking-reporting-muting
+- titulo: Messaging Group Chats in English: Blocking, Reporting and Muting
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/messaging-group-chats-english-blocking-reporting-muting/
+- erro: nenhum
+
+### PASS bbr-congestion-control-for-telehealth-video-on-congested-rural-links
+- titulo: BBR congestion control for telehealth video on congested rural links
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bbr-congestion-control-for-telehealth-video-on-congested-rural-links/
+- erro: nenhum
+
+### PASS social-profile-privacy-settings-english-audiences-tagging
+- titulo: Social Profile Privacy Settings in English: Audiences and Tagging
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/social-profile-privacy-settings-english-audiences-tagging/
+- erro: nenhum
+
+### PASS software-update-notifications-english-restart-deadlines-patches
+- titulo: Software Update Notifications in English: Restarts, Deadlines and Patches
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/software-update-notifications-english-restart-deadlines-patches/
 - erro: nenhum
