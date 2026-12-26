@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:35:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 07:41:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -12,12 +12,12 @@ Data/hora: 2026-12-26 07:35:13 -03 (America/Sao_Paulo)
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 10
-- falharam: 15
-- restantes: 18597
+- passaram: 9
+- falharam: 16
+- restantes: 18587
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18597
+- resultado: RESULT: 9/25 passed, 16 failed, remaining needing check: 18587
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,63 @@ Data/hora: 2026-12-26 07:35:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS scarifying-a-tired-lawn-and-overseeding-bare-patches
-- titulo: Scarifying a tired lawn and overseeding bare patches
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/scarifying-a-tired-lawn-and-overseeding-bare-patches/
+### PASS ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions
+- titulo: Ammonia synthesis over promoted iron catalysts under high pressure Haber Bosch conditions
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions/
 - erro: nenhum
 
-### PASS malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain
-- titulo: Malaya Merdeka in 1957: The Alliance, Tunku Abdul Rahman and Emergency Communal Bargain
+### PASS indonesia-independence-1945-1949-revolution-diplomacy-dutch-return
+- titulo: Indonesia Independence 1945-1949: Revolution, Diplomacy and the Dutch Attempted Return
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain/
+- url: https://andradepsa.github.io/dragonfly-history/articles/indonesia-independence-1945-1949-revolution-diplomacy-dutch-return/
 - erro: nenhum
 
-### PASS fiji-independence-1970-mara-indigenous-indofijian-sugar-politics
-- titulo: Fiji Independence in 1970: Ratu Mara, Indigenous Paramountcy and Indo-Fijian Sugar Politics
+### PASS algeria-independence-1962-fln-evian-settler-colonial-war
+- titulo: Algeria Independence in 1962: The FLN, the Evian Accords and Settler Colonial War
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fiji-independence-1970-mara-indigenous-indofijian-sugar-politics/
+- url: https://andradepsa.github.io/dragonfly-history/articles/algeria-independence-1962-fln-evian-settler-colonial-war/
 - erro: nenhum
 
-### PASS lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design
-- titulo: Lax equivalence theorem linking consistency and stability in scheme design
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design/
-- erro: nenhum
-
-### PASS comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder
-- titulo: Comparative deletion in advertisements claiming cleaner laundry with less powder
+### PASS verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland
+- titulo: Verb particle placement in instructions for pitching tents on windy moorland
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder/
+- url: https://andradepsa.github.io/dragonfly-english/articles/verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland/
 - erro: nenhum
 
-### PASS wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum
-- titulo: Wadden Sea salt marsh accretion and dike forelands near Husum
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum/
+### PASS flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams
+- titulo: current table eviction in software switches carrying campus lecture capture streams
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams/
 - erro: nenhum
 
-### PASS kenya-independence-1963-mau-mau-land-settler-emergency
-- titulo: Kenya Independence in 1963: Mau Mau, Land Alienation and the Settler Emergency
+### FAIL sao-francisco-river-irrigation-settlements-1948-1988
+- titulo: Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kenya-independence-1963-mau-mau-land-settler-emergency/
+- url: https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/
+- erro: malformed DOI: 10.3390/a
+- erro: malformed DOI: 10.3390/a
+
+### PASS internal-frontiers-state-creation-tocantins-rondonia-1943-1988
+- titulo: Internal Frontiers and State Creation in Brazil: From Federal Territories to Rondonia and Tocantins, 1943-1988
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/internal-frontiers-state-creation-tocantins-rondonia-1943-1988/
 - erro: nenhum
 
-### PASS rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences
-- titulo: Rellich compactness embeddings and strong convergence of bounded Sobolev sequences
+### PASS mato-grosso-paraguay-border-river-forts-1775-1870
+- titulo: River Forts, Indigenous Diplomacy and the Mato Grosso-Paraguay Borderland, 1775-1870
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/mato-grosso-paraguay-border-river-forts-1775-1870/
+- erro: nenhum
+
+### PASS de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates
+- titulo: De Giorgi Nash Moser iteration and Holder bounds from energy estimates
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates/
 - erro: nenhum
 
-### PASS anafora-textual-and-the-pronoun-that-points-backward-to-a-name
-- titulo: Anafora textual and the pronoun that points backward to a name
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/anafora-textual-and-the-pronoun-that-points-backward-to-a-name/
-- erro: nenhum
-
-### PASS article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns
-- titulo: Article omission in newspaper headlines reporting storms over coastal towns
+### PASS reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns
+- titulo: Reduced relative clauses in property listings describing converted barns near market towns
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns/
+- url: https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns/
 - erro: nenhum

@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:35:13 -03",
+  "gerado_em": "2026-12-26 07:41:47 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -12,12 +12,12 @@
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 10,
-    "falharam": 15,
-    "restantes": 18597
+    "passaram": 9,
+    "falharam": 16,
+    "restantes": 18587
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18597",
+    "resultado": "RESULT: 9/25 passed, 16 failed, remaining needing check: 18587",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,10 +293,10 @@
       ]
     },
     {
-      "slug": "scarifying-a-tired-lawn-and-overseeding-bare-patches",
-      "title": "Scarifying a tired lawn and overseeding bare patches",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/scarifying-a-tired-lawn-and-overseeding-bare-patches/",
+      "slug": "ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions",
+      "title": "Ammonia synthesis over promoted iron catalysts under high pressure Haber Bosch conditions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain",
-      "title": "Malaya Merdeka in 1957: The Alliance, Tunku Abdul Rahman and Emergency Communal Bargain",
+      "slug": "indonesia-independence-1945-1949-revolution-diplomacy-dutch-return",
+      "title": "Indonesia Independence 1945-1949: Revolution, Diplomacy and the Dutch Attempted Return",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/indonesia-independence-1945-1949-revolution-diplomacy-dutch-return/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "fiji-independence-1970-mara-indigenous-indofijian-sugar-politics",
-      "title": "Fiji Independence in 1970: Ratu Mara, Indigenous Paramountcy and Indo-Fijian Sugar Politics",
+      "slug": "algeria-independence-1962-fln-evian-settler-colonial-war",
+      "title": "Algeria Independence in 1962: The FLN, the Evian Accords and Settler Colonial War",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fiji-independence-1970-mara-indigenous-indofijian-sugar-politics/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/algeria-independence-1962-fln-evian-settler-colonial-war/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,25 +338,10 @@
       "erros": []
     },
     {
-      "slug": "lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design",
-      "title": "Lax equivalence theorem linking consistency and stability in scheme design",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder",
-      "title": "Comparative deletion in advertisements claiming cleaner laundry with less powder",
+      "slug": "verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland",
+      "title": "Verb particle placement in instructions for pitching tents on windy moorland",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum",
-      "title": "Wadden Sea salt marsh accretion and dike forelands near Husum",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum/",
+      "slug": "flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams",
+      "title": "current table eviction in software switches carrying campus lecture capture streams",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +368,28 @@
       "erros": []
     },
     {
-      "slug": "kenya-independence-1963-mau-mau-land-settler-emergency",
-      "title": "Kenya Independence in 1963: Mau Mau, Land Alienation and the Settler Emergency",
+      "slug": "sao-francisco-river-irrigation-settlements-1948-1988",
+      "title": "Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kenya-independence-1963-mau-mau-land-settler-emergency/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.3390/a",
+        "malformed DOI: 10.3390/a"
+      ]
+    },
+    {
+      "slug": "internal-frontiers-state-creation-tocantins-rondonia-1943-1988",
+      "title": "Internal Frontiers and State Creation in Brazil: From Federal Territories to Rondonia and Tocantins, 1943-1988",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/internal-frontiers-state-creation-tocantins-rondonia-1943-1988/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +401,25 @@
       "erros": []
     },
     {
-      "slug": "rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences",
-      "title": "Rellich compactness embeddings and strong convergence of bounded Sobolev sequences",
+      "slug": "mato-grosso-paraguay-border-river-forts-1775-1870",
+      "title": "River Forts, Indigenous Diplomacy and the Mato Grosso-Paraguay Borderland, 1775-1870",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mato-grosso-paraguay-border-river-forts-1775-1870/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates",
+      "title": "De Giorgi Nash Moser iteration and Holder bounds from energy estimates",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,25 +431,10 @@
       "erros": []
     },
     {
-      "slug": "anafora-textual-and-the-pronoun-that-points-backward-to-a-name",
-      "title": "Anafora textual and the pronoun that points backward to a name",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/anafora-textual-and-the-pronoun-that-points-backward-to-a-name/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns",
-      "title": "Article omission in newspaper headlines reporting storms over coastal towns",
+      "slug": "reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns",
+      "title": "Reduced relative clauses in property listings describing converted barns near market towns",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
