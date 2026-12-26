@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-25 22:01:56 -03",
+  "gerado_em": "2026-12-25 22:06:57 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 20760,
+    "catalogo_total": 20776,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 22,
     "falharam": 3,
-    "restantes": 18542
+    "restantes": 18536
   },
   "prova": {
-    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18542",
+    "resultado": "RESULT: 22/25 passed, 3 failed, remaining needing check: 18536",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -77,25 +77,10 @@
       ]
     },
     {
-      "slug": "caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture",
-      "title": "Caramelisation of sucrose syrups and hydroxymethylfurfural generation during candy manufacture",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-factory-warehouses-and-pepper-contracts-at-cochin",
-      "title": "Portuguese factory warehouses and pepper contracts at Cochin",
+      "slug": "willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960",
+      "title": "Willem Kolff, the Artificial Kidney and the Making of Dialysis in the Netherlands, 1943-1960",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/portuguese-factory-warehouses-and-pepper-contracts-at-cochin/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -107,10 +92,40 @@
       "erros": []
     },
     {
-      "slug": "deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages",
-      "title": "Deferred replica delivery queues for clinic appointment records during link outages",
+      "slug": "rachel-carson-silent-spring-pesticide-regulation-1962-1972",
+      "title": "Rachel Carson, Silent Spring and Pesticide Regulation in the United States, 1962-1972",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rachel-carson-silent-spring-pesticide-regulation-1962-1972/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "weeding-a-gravel-path-by-hand-after-rain",
+      "title": "Weeding a gravel path by hand after rain",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/weeding-a-gravel-path-by-hand-after-rain/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys",
+      "title": "Causal broadcast ordering for emergency radio message relays across valleys",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -122,10 +137,70 @@
       "erros": []
     },
     {
-      "slug": "carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds",
-      "title": "Carbon black reinforcement mechanisms inside styrene butadiene rubber tyre compounds",
+      "slug": "semmelweis-hand-hygiene-vienna-maternity-1847-1861",
+      "title": "Semmelweis, Hand Hygiene and Puerperal Fever in Vienna Maternity Wards, 1847-1861",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/semmelweis-hand-hygiene-vienna-maternity-1847-1861/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019",
+      "title": "Lithium-Ion Batteries from Intercalation Chemistry to Portable Electronics and Electric Vehicles, 1980-2019",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hms-challenger-expedition-deep-sea-oceanography-1872-1876",
+      "title": "HMS Challenger Expedition and the Making of Deep-Sea Oceanography, 1872-1876",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hms-challenger-expedition-deep-sea-oceanography-1872-1876/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine",
+      "title": "In Vitro Fertilisation and the Birth of Louise Brown in Oldham: Reproductive Medicine after 1978",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients",
+      "title": "Hydrogel swelling behaviour of polyacrylamide networks across salt concentration gradients",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -137,10 +212,10 @@
       "erros": []
     },
     {
-      "slug": "glazing-a-handmade-ceramic-mug-before-kiln-firing",
-      "title": "Glazing a handmade ceramic mug before kiln firing",
+      "slug": "hanging-a-hammock-between-two-sturdy-garden-trees",
+      "title": "Hanging a hammock between two sturdy garden trees",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-a-handmade-ceramic-mug-before-kiln-firing/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-hammock-between-two-sturdy-garden-trees/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -152,10 +227,10 @@
       "erros": []
     },
     {
-      "slug": "hedeby-birka-emporia-baltic-trade-800-1050",
-      "title": "Hedeby and Birka as Baltic Emporia: Craft, Coinage and Exchange, 800-1050",
+      "slug": "oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990",
+      "title": "Oral Rehydration Therapy from Cholera Research in Bangladesh to Global Child Health, 1968-1990",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hedeby-birka-emporia-baltic-trade-800-1050/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -167,10 +242,10 @@
       "erros": []
     },
     {
-      "slug": "grand-canal-grain-transport-china-605-1279",
-      "title": "Grand Canal Grain Transport and Imperial Supply in China, 605-1279",
+      "slug": "keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005",
+      "title": "The Keeling Curve at Mauna Loa: Carbon Dioxide Measurements and Climate Evidence, 1958-2005",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/grand-canal-grain-transport-china-605-1279/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -182,10 +257,25 @@
       "erros": []
     },
     {
-      "slug": "marbling-paper-sheets-on-a-tray-of-thickened-water",
-      "title": "Marbling paper sheets on a tray of thickened water",
+      "slug": "addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions",
+      "title": "Addition cure silicone elastomers crosslinked by platinum catalysed hydrosilylation reactions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tying-a-bowline-knot-in-a-length-of-climbing-rope",
+      "title": "Tying a bowline knot in a length of climbing rope",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/marbling-paper-sheets-on-a-tray-of-thickened-water/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-bowline-knot-in-a-length-of-climbing-rope/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -197,10 +287,10 @@
       "erros": []
     },
     {
-      "slug": "fabriano-paper-mills-watermarks-italy-1276-1450",
-      "title": "Fabriano Paper Mills, Watermarks and the Italian Book Trade, 1276-1450",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fabriano-paper-mills-watermarks-italy-1276-1450/",
+      "slug": "cricket-umpire-english-contested-decision-explanations-captains",
+      "title": "Explaining Contested Decisions in English: Cricket Umpire Communication With Captains and Players",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cricket-umpire-english-contested-decision-explanations-captains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -212,10 +302,10 @@
       "erros": []
     },
     {
-      "slug": "cistercian-granges-watermills-northern-england-1130-1400",
-      "title": "Cistercian Granges and Watermills in Northern England, 1130-1400",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cistercian-granges-watermills-northern-england-1130-1400/",
+      "slug": "fire-alarm-testing-notices-english-residential-blocks-sounders",
+      "title": "English Fire Alarm Testing Notices in Residential Blocks: Times, Sounders and False Alarms",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fire-alarm-testing-notices-english-residential-blocks-sounders/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -227,10 +317,55 @@
       "erros": []
     },
     {
-      "slug": "aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps",
-      "title": "Aluminium anodising pore growth in sulfuric acid baths under controlled voltage ramps",
+      "slug": "planned-electricity-outage-notices-english-residents-restoration",
+      "title": "Planned Electricity Outage Notices in English: Preparation, Vulnerable Residents and Restoration",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/planned-electricity-outage-notices-english-residents-restoration/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parcel-locker-instructions-english-collection-codes-compartments",
+      "title": "English Parcel Locker Instructions: Collection Codes, Compartments and Failed Deliveries",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/parcel-locker-instructions-english-collection-codes-compartments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "doorstep-caller-notices-english-cold-calling-identity-refusals",
+      "title": "English Doorstep Caller Notices: No Cold Calling, Identity Checks and Refusals",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/doorstep-caller-notices-english-cold-calling-identity-refusals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages",
+      "title": "Polyester resin crosslinking with styrene monomer and peroxide initiator packages",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -242,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "chinampa-raised-fields-lake-xochimilco-1300-1500",
-      "title": "Chinampa Raised Fields and Urban Food Supply at Lake Xochimilco, 1300-1500",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chinampa-raised-fields-lake-xochimilco-1300-1500/",
+      "slug": "reading-a-compass-bearing-from-a-folded-paper-map",
+      "title": "Reading a compass bearing from a folded paper map",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-compass-bearing-from-a-folded-paper-map/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -257,145 +392,10 @@
       "erros": []
     },
     {
-      "slug": "sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970",
-      "title": "Shearing Gangs on the Border: Esquiladores, Wool Clips and Estancia Seasons in Rio Grande do Sul, 1900-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth",
-      "title": "Steel rust formation under chloride laden marine atmospheres and protective patina growth",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pinhao-araucaria-collectors-southern-forests-1900-1980",
-      "title": "Winter Pinhao Harvests: Araucaria Collectors, Forest Foods and Town Markets in the South, 1900-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pinhao-araucaria-collectors-southern-forests-1900-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "garimpeiros-alluvial-gold-goias-rivers-1960-1995",
-      "title": "Pans, Dredges and River Gold: Garimpeiros in Goias between Rush and Regulation, 1960-1995",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/garimpeiros-alluvial-gold-goias-rivers-1960-1995/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baru-nut-collectors-cerrado-goias-commons-1950-2010",
-      "title": "Baru Nuts and Cerrado Commons: Collectors, Cattle Pastures and New Markets in Goias, 1950-2010",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/baru-nut-collectors-cerrado-goias-commons-1950-2010/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cashew-nut-processing-women-ceara-factories-1950-2000",
-      "title": "Shelling Cashews by Hand: Women Workers, Caustic Oil and Factory Discipline in Ceara, 1950-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cashew-nut-processing-women-ceara-factories-1950-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "carnauba-wax-workers-piaui-palm-groves-1900-1970",
-      "title": "Powder from the Palm: Carnauba Wax Workers and Seasonal Labour in Piaui, 1900-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/carnauba-wax-workers-piaui-palm-groves-1900-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating",
-      "title": "Ceramic glaze melting behaviour of feldspar quartz kaolin mixtures during kiln heating",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acai-climbers-peconha-floodplain-para-amapa-1900-2005",
-      "title": "Climbing for Acai: Peconha Harvesters, Floodplain Palms and River Markets in Para and Amapa, 1900-2005",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/acai-climbers-peconha-floodplain-para-amapa-1900-2005/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024",
-      "title": "Bell Laboratories Silicon Solar Cell and the Rise of Photovoltaic Power, 1954-2024",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024/",
+      "slug": "quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings",
+      "title": "QUIC datagram loss tolerance for live caption streams at council meetings",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
