@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:20:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:27:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22050
+- catalogo_total: 22075
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 09:20:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18828
+- restantes: 18845
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18828
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18845
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:20:34 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS seed-dispersal-frugivore-gut-passage-germination
-- titulo: Frugivore Gut Passage Scarifies Seeds and Deposits Them Away from Parents
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-frugivore-gut-passage-germination/
+### PASS fazer-questao-de-and-the-insistence-that-can-honour-or-burden
+- titulo: Fazer questao de and the insistence that can honour or burden
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-questao-de-and-the-insistence-that-can-honour-or-burden/
 - erro: nenhum
 
-### PASS mesh-reduction-for-heritage-building-scans-in-classrooms
-- titulo: Mesh reduction for heritage building scans in classrooms
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mesh-reduction-for-heritage-building-scans-in-classrooms/
+### PASS tomar-conta-de-and-the-grandmother-watching-children-after-school
+- titulo: Tomar conta de and the grandmother watching children after school
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tomar-conta-de-and-the-grandmother-watching-children-after-school/
 - erro: nenhum
 
-### PASS credit-card-billing-disputes-english-chargebacks-interest-minimum-payments
-- titulo: Credit Card Billing Disputes in English: Chargebacks, Interest and Minimum Payments
+### PASS music-mastering-english-listening-notes-loudness-streaming-translation
+- titulo: Music Mastering in English: Listening Notes, Loudness and Translation Across Streaming Systems
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/credit-card-billing-disputes-english-chargebacks-interest-minimum-payments/
+- url: https://andradepsa.github.io/dragonfly-english/articles/music-mastering-english-listening-notes-loudness-streaming-translation/
 - erro: nenhum
 
-### PASS emma-and-matchmaking-errors-corrected-by-humiliation-in-austen
-- titulo: Emma and matchmaking errors corrected by humiliation in Austen
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/emma-and-matchmaking-errors-corrected-by-humiliation-in-austen/
-- erro: nenhum
-
-### PASS freezing-leftover-soup-in-labelled-portions-for-busy-evenings
-- titulo: Freezing leftover soup in labelled portions for busy evenings
+### PASS sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session
+- titulo: Sorting donated tins and jars during a Saturday morning food bank session
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/freezing-leftover-soup-in-labelled-portions-for-busy-evenings/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session/
 - erro: nenhum
 
-### PASS proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links
-- titulo: Proof carrying code checks for irrigation pump controllers updated over LoRa links
+### PASS changing-violin-strings-singly-to-keep-the-bridge-upright
+- titulo: Changing violin strings singly to keep the bridge upright
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-violin-strings-singly-to-keep-the-bridge-upright/
+- erro: nenhum
+
+### PASS count-min-sketch-heavy-hitter-detection-on-campus-networks
+- titulo: Count min sketch heavy hitter detection on campus networks
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-heavy-hitter-detection-on-campus-networks/
 - erro: nenhum
 
-### PASS campus-writing-centre-sessions-english-draft-goals-tutor-dialogue
-- titulo: Campus Writing Centre Sessions in English: Draft Goals and Tutor Dialogue
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/campus-writing-centre-sessions-english-draft-goals-tutor-dialogue/
+### PASS dar-um-jeito-and-the-repair-improvised-with-wire-and-patience
+- titulo: Dar um jeito and the repair improvised with wire and patience
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-um-jeito-and-the-repair-improvised-with-wire-and-patience/
 - erro: nenhum
 
-### PASS mural-commission-briefs-english-neighbourhood-walls-consent-maintenance
-- titulo: Mural Commission Briefs in English: Neighbourhood Walls, Consent, Meaning and Maintenance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/mural-commission-briefs-english-neighbourhood-walls-consent-maintenance/
+### PASS dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone
+- titulo: Dar conta de and the nurse who handles a whole ward alone
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone/
 - erro: nenhum

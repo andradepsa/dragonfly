@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:20:34 -03",
+  "gerado_em": "2026-12-26 09:27:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22050,
+    "catalogo_total": 22075,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18828
+    "restantes": 18845
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18828",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18845",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "seed-dispersal-frugivore-gut-passage-germination",
-      "title": "Frugivore Gut Passage Scarifies Seeds and Deposits Them Away from Parents",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-frugivore-gut-passage-germination/",
+      "slug": "fazer-questao-de-and-the-insistence-that-can-honour-or-burden",
+      "title": "Fazer questao de and the insistence that can honour or burden",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-questao-de-and-the-insistence-that-can-honour-or-burden/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "mesh-reduction-for-heritage-building-scans-in-classrooms",
-      "title": "Mesh reduction for heritage building scans in classrooms",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mesh-reduction-for-heritage-building-scans-in-classrooms/",
+      "slug": "tomar-conta-de-and-the-grandmother-watching-children-after-school",
+      "title": "Tomar conta de and the grandmother watching children after school",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tomar-conta-de-and-the-grandmother-watching-children-after-school/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "credit-card-billing-disputes-english-chargebacks-interest-minimum-payments",
-      "title": "Credit Card Billing Disputes in English: Chargebacks, Interest and Minimum Payments",
+      "slug": "music-mastering-english-listening-notes-loudness-streaming-translation",
+      "title": "Music Mastering in English: Listening Notes, Loudness and Translation Across Streaming Systems",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/credit-card-billing-disputes-english-chargebacks-interest-minimum-payments/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/music-mastering-english-listening-notes-loudness-streaming-translation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,25 +374,10 @@
       "erros": []
     },
     {
-      "slug": "emma-and-matchmaking-errors-corrected-by-humiliation-in-austen",
-      "title": "Emma and matchmaking errors corrected by humiliation in Austen",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/emma-and-matchmaking-errors-corrected-by-humiliation-in-austen/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "freezing-leftover-soup-in-labelled-portions-for-busy-evenings",
-      "title": "Freezing leftover soup in labelled portions for busy evenings",
+      "slug": "sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session",
+      "title": "Sorting donated tins and jars during a Saturday morning food bank session",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/freezing-leftover-soup-in-labelled-portions-for-busy-evenings/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-donated-tins-and-jars-during-a-saturday-morning-food-bank-session/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +389,25 @@
       "erros": []
     },
     {
-      "slug": "proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links",
-      "title": "Proof carrying code checks for irrigation pump controllers updated over LoRa links",
+      "slug": "changing-violin-strings-singly-to-keep-the-bridge-upright",
+      "title": "Changing violin strings singly to keep the bridge upright",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-violin-strings-singly-to-keep-the-bridge-upright/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "count-min-sketch-heavy-hitter-detection-on-campus-networks",
+      "title": "Count min sketch heavy hitter detection on campus networks",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/proof-carrying-code-checks-for-irrigation-pump-controllers-updated-over-lora-links/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-heavy-hitter-detection-on-campus-networks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "campus-writing-centre-sessions-english-draft-goals-tutor-dialogue",
-      "title": "Campus Writing Centre Sessions in English: Draft Goals and Tutor Dialogue",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/campus-writing-centre-sessions-english-draft-goals-tutor-dialogue/",
+      "slug": "dar-um-jeito-and-the-repair-improvised-with-wire-and-patience",
+      "title": "Dar um jeito and the repair improvised with wire and patience",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-um-jeito-and-the-repair-improvised-with-wire-and-patience/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "mural-commission-briefs-english-neighbourhood-walls-consent-maintenance",
-      "title": "Mural Commission Briefs in English: Neighbourhood Walls, Consent, Meaning and Maintenance",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/mural-commission-briefs-english-neighbourhood-walls-consent-maintenance/",
+      "slug": "dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone",
+      "title": "Dar conta de and the nurse who handles a whole ward alone",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-conta-de-and-the-nurse-who-handles-a-whole-ward-alone/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
