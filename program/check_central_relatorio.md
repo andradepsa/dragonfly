@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:52:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:58:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:52:08 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18937
+- restantes: 18929
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18937
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18929
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:52:08 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS public-wifi-safety-english-warnings-captive-portals-vpn
-- titulo: Public Wi-Fi Safety in English: Warnings, Captive Portals and VPNs
+### PASS travel-illness-english-pharmacy-symptoms-clinic-referral
+- titulo: Travel Illness in English: Pharmacy Symptoms and Clinic Referrals
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/public-wifi-safety-english-warnings-captive-portals-vpn/
+- url: https://andradepsa.github.io/dragonfly-english/articles/travel-illness-english-pharmacy-symptoms-clinic-referral/
 - erro: nenhum
 
-### PASS app-permission-requests-english-location-camera-microphone
-- titulo: App Permission Requests in English: Location, Camera and Microphone
+### PASS car-rental-english-insurance-excess-fuel-return
+- titulo: Car Rental in English: Insurance, Excess, Fuel and Return
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/app-permission-requests-english-location-camera-microphone/
+- url: https://andradepsa.github.io/dragonfly-english/articles/car-rental-english-insurance-excess-fuel-return/
 - erro: nenhum
 
-### PASS authenticator-apps-english-backup-codes-setup-instructions
-- titulo: Authenticator Apps in English: Backup Codes and Setup Instructions
+### PASS turbulent-cascade-intermittency-in-magnetosheath-plasma-downstream-of-bow-shock-crossings
+- titulo: Turbulent cascade intermittency in magnetosheath plasma downstream of bow shock crossings
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/turbulent-cascade-intermittency-in-magnetosheath-plasma-downstream-of-bow-shock-crossings/
+- erro: nenhum
+
+### PASS hotel-arrival-english-deposits-upgrades-quiet-rooms
+- titulo: Hotel Arrival in English: Deposits, Upgrades and Quiet Rooms
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/authenticator-apps-english-backup-codes-setup-instructions/
+- url: https://andradepsa.github.io/dragonfly-english/articles/hotel-arrival-english-deposits-upgrades-quiet-rooms/
 - erro: nenhum
 
-### PASS justamente-and-the-exact-seat-where-the-story-happened
-- titulo: Justamente and the exact seat where the story happened
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/justamente-and-the-exact-seat-where-the-story-happened/
-- erro: nenhum
-
-### PASS applying-sunscreen-evenly-before-outdoor-sport-at-noon
-- titulo: Applying sunscreen evenly before outdoor sport at noon
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/applying-sunscreen-evenly-before-outdoor-sport-at-noon/
-- erro: nenhum
-
-### PASS quic-connection-migration-for-ambulance-telemetry-across-rural-mobile-cells
-- titulo: QUIC connection migration for ambulance telemetry across rural mobile cells
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quic-connection-migration-for-ambulance-telemetry-across-rural-mobile-cells/
-- erro: nenhum
-
-### PASS passkey-sign-in-english-prompts-recovery-trusted-devices
-- titulo: Passkey Sign-In in English: Prompts, Recovery and Trusted Devices
+### PASS flight-disruption-english-rebooking-meals-overnight-hotels
+- titulo: Flight Disruption in English: Rebooking, Meals and Overnight Hotels
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/passkey-sign-in-english-prompts-recovery-trusted-devices/
+- url: https://andradepsa.github.io/dragonfly-english/articles/flight-disruption-english-rebooking-meals-overnight-hotels/
 - erro: nenhum
 
-### PASS cruise-embarkation-english-muster-drills-shore-excursions
-- titulo: Cruise Embarkation in English: Muster Drills and Shore Excursions
+### PASS airport-checkin-english-baggage-seats-boarding-gates
+- titulo: Airport Check-In in English: Baggage, Seats and Boarding Gates
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cruise-embarkation-english-muster-drills-shore-excursions/
+- url: https://andradepsa.github.io/dragonfly-english/articles/airport-checkin-english-baggage-seats-boarding-gates/
+- erro: nenhum
+
+### PASS lunar-exosphere-argon-density-variation-across-terminator-passages-from-orbiters
+- titulo: Lunar exosphere argon density variation across terminator passages from orbiters
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lunar-exosphere-argon-density-variation-across-terminator-passages-from-orbiters/
+- erro: nenhum
+
+### PASS new-starter-buddy-english-first-week-questions-routines
+- titulo: New Starter Buddies in English: First-Week Questions and Routines
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/new-starter-buddy-english-first-week-questions-routines/
 - erro: nenhum
