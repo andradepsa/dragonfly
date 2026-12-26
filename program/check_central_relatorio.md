@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:02:02 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:07:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22265
+- catalogo_total: 22272
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:02:02 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18923
+- restantes: 18922
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18923
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18922
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:02:02 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS storm-damage-reporting-english-fallen-trees-power-lines
-- titulo: Storm Damage Reporting in English: Fallen Trees and Power Lines
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/storm-damage-reporting-english-fallen-trees-power-lines/
-- erro: nenhum
-
-### PASS repair-cafes-english-appliance-volunteers-spare-parts-safety
-- titulo: Repair Cafes in English: Appliance Volunteers, Spare Parts and Safety
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/repair-cafes-english-appliance-volunteers-spare-parts-safety/
-- erro: nenhum
-
-### PASS hedgerow-planting-volunteers-english-whips-guards-watering
-- titulo: Hedgerow Planting by Volunteers in English: Whips, Guards and Watering
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hedgerow-planting-volunteers-english-whips-guards-watering/
-- erro: nenhum
-
-### PASS antigamente-and-the-street-remembered-before-the-asphalt-came
-- titulo: Antigamente and the street remembered before the asphalt came
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/antigamente-and-the-street-remembered-before-the-asphalt-came/
-- erro: nenhum
-
-### PASS orlando-and-a-mock-biography-spanning-elizabethan-london-to-modern-department-stores-in-woolf
-- titulo: Orlando and a mock biography spanning Elizabethan London to modern department stores in Woolf
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/orlando-and-a-mock-biography-spanning-elizabethan-london-to-modern-department-stores-in-woolf/
-- erro: nenhum
-
-### PASS lsm-tree-compaction-tuning-for-weather-station-data-ingestion
-- titulo: LSM tree compaction tuning for weather station data ingestion
+### PASS fencing-tokens-for-warehouse-robot-task-leases-after-pauses
+- titulo: Fencing tokens for warehouse robot task leases after pauses
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-compaction-tuning-for-weather-station-data-ingestion/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/fencing-tokens-for-warehouse-robot-task-leases-after-pauses/
 - erro: nenhum
 
-### PASS heatwave-warnings-english-cooling-centres-vulnerable-neighbours
-- titulo: Heatwave Warnings in English: Cooling Centres and Vulnerable Neighbours
+### PASS online-marketplace-messages-english-scam-payment-confirmation
+- titulo: Online Marketplace Messages in English: Scams and Payment Confirmation
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/heatwave-warnings-english-cooling-centres-vulnerable-neighbours/
+- url: https://andradepsa.github.io/dragonfly-english/articles/online-marketplace-messages-english-scam-payment-confirmation/
 - erro: nenhum
 
-### PASS smart-home-setup-english-voice-assistants-household-accounts
-- titulo: Smart Home Setup in English: Voice Assistants and Household Accounts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/smart-home-setup-english-voice-assistants-household-accounts/
+### PASS mrs-dalloway-and-clarissa-buying-roses-while-septimus-hears-sparrows-in-woolf
+- titulo: Mrs Dalloway and Clarissa buying roses while Septimus hears sparrows in Woolf
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/mrs-dalloway-and-clarissa-buying-roses-while-septimus-hears-sparrows-in-woolf/
+- erro: nenhum
+
+### PASS appealing-a-parking-ticket-with-dated-photographic-evidence
+- titulo: Appealing a parking ticket with dated photographic evidence
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/appealing-a-parking-ticket-with-dated-photographic-evidence/
+- erro: nenhum
+
+### PASS vector-clock-causality-tracking-for-disconnected-clinic-record-sync
+- titulo: Vector clock causality tracking for disconnected clinic record sync
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-causality-tracking-for-disconnected-clinic-record-sync/
+- erro: nenhum
+
+### PASS bytecode-verification-for-washing-machine-controller-updates-delivered-by-usb-stick
+- titulo: Bytecode checking for washing machine controller updates delivered by USB stick
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bytecode-verification-for-washing-machine-controller-updates-delivered-by-usb-stick/
+- erro: nenhum
+
+### PASS faz-tempo-and-the-friendship-measured-in-decades-of-letters
+- titulo: Faz tempo and the friendship measured in decades of letters
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/faz-tempo-and-the-friendship-measured-in-decades-of-letters/
+- erro: nenhum
+
+### PASS night-shelter-volunteers-allocating-beds-on-bitter-winter-evenings
+- titulo: Night shelter volunteers allocating beds on bitter winter evenings
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/night-shelter-volunteers-allocating-beds-on-bitter-winter-evenings/
 - erro: nenhum
