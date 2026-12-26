@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 13:00:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 13:05:16 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22476
+- catalogo_total: 22479
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 13:00:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18982
+- restantes: 18977
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18982
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18977
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 13:00:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS exclamative-what-phrases-in-crowd-reactions-at-village-cricket-matches
-- titulo: Exclamative what phrases in crowd reactions at village cricket matches
+### PASS adverbial-participle-clauses-in-beekeeping-journals-through-winter
+- titulo: Adverbial participle clauses in beekeeping journals through winter
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/exclamative-what-phrases-in-crowd-reactions-at-village-cricket-matches/
+- url: https://andradepsa.github.io/dragonfly-english/articles/adverbial-participle-clauses-in-beekeeping-journals-through-winter/
 - erro: nenhum
 
-### PASS metasurface-beam-steering-losses-in-amorphous-silicon-nanopillar-arrays-at-telecom-wavelengths
-- titulo: Metasurface beam steering losses in amorphous silicon nanopillar arrays at telecom wavelengths
+### PASS optical-clock-comparison-uncertainty-in-aluminium-ion-quantum-logic-spectroscopy
+- titulo: Optical clock comparison uncertainty in aluminium ion quantum logic spectroscopy
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-losses-in-amorphous-silicon-nanopillar-arrays-at-telecom-wavelengths/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-clock-comparison-uncertainty-in-aluminium-ion-quantum-logic-spectroscopy/
 - erro: nenhum
 
-### PASS jesuit-missions-tocantins-river-aldeias-cattle-indigenous-diplomacy-1650-1759
-- titulo: Jesuit Missions on the Tocantins River: Aldeias, Cattle and Indigenous Diplomacy, 1650-1759
+### PASS northwest-passage-searches-franklin-arctic-1818-1859
+- titulo: Searching for the Northwest Passage: Franklin, Ice and Inuit Knowledge, 1818-1859
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jesuit-missions-tocantins-river-aldeias-cattle-indigenous-diplomacy-1650-1759/
+- url: https://andradepsa.github.io/dragonfly-history/articles/northwest-passage-searches-franklin-arctic-1818-1859/
 - erro: nenhum
 
-### PASS gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800
-- titulo: Gold Mining in Goias: Enslaved Labour, River Placers and Vila Boa, 1725-1800
+### PASS dentro-de-and-deadlines-contained-in-a-small-envelope-of-time
+- titulo: Dentro de and deadlines contained in a small envelope of time
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dentro-de-and-deadlines-contained-in-a-small-envelope-of-time/
+- erro: nenhum
+
+### PASS atom-interferometer-phase-noise-from-gravity-gradient-compensation-masses
+- titulo: Atom interferometer phase noise from gravity gradient compensation masses
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-noise-from-gravity-gradient-compensation-masses/
+- erro: nenhum
+
+### PASS umayyad-desert-castles-and-estate-irrigation-near-amman
+- titulo: Umayyad desert castles and estate irrigation near Amman
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800/
+- url: https://andradepsa.github.io/dragonfly-history/articles/umayyad-desert-castles-and-estate-irrigation-near-amman/
 - erro: nenhum
 
-### PASS rubber-soldiers-acre-seringueiro-families-wartime-mobilisation-1942-1945
-- titulo: Rubber Soldiers of Acre: Seringueiro Families, Wartime Mobilisation and Forest Memory, 1942-1945
+### PASS choir-singers-covering-absent-voices-during-weekly-rehearsal
+- titulo: Choir singers covering absent voices during weekly rehearsal
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/choir-singers-covering-absent-voices-during-weekly-rehearsal/
+- erro: nenhum
+
+### PASS portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500
+- titulo: Portolan Charts and Rhumb Lines: Pilot Knowledge in the Mediterranean, 1300-1500
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rubber-soldiers-acre-seringueiro-families-wartime-mobilisation-1942-1945/
-- erro: nenhum
-
-### PASS changing-a-car-wheel-on-level-ground-safely
-- titulo: Changing a car wheel on level ground safely
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-wheel-on-level-ground-safely/
-- erro: nenhum
-
-### PASS polishing-leather-boots-with-wax-and-a-horsehair-brush
-- titulo: Polishing leather boots with wax and a horsehair brush
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/polishing-leather-boots-with-wax-and-a-horsehair-brush/
-- erro: nenhum
-
-### PASS polynesian-wayfinding-star-compass-pacific-settlement
-- titulo: Polynesian Wayfinding: Star Compasses, Swells and the Settlement of the Pacific
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/polynesian-wayfinding-star-compass-pacific-settlement/
+- url: https://andradepsa.github.io/dragonfly-history/articles/portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500/
 - erro: nenhum

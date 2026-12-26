@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 13:00:26 -03",
+  "gerado_em": "2026-12-26 13:05:16 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22476,
+    "catalogo_total": 22479,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18982
+    "restantes": 18977
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18982",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18977",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "exclamative-what-phrases-in-crowd-reactions-at-village-cricket-matches",
-      "title": "Exclamative what phrases in crowd reactions at village cricket matches",
+      "slug": "adverbial-participle-clauses-in-beekeeping-journals-through-winter",
+      "title": "Adverbial participle clauses in beekeeping journals through winter",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/exclamative-what-phrases-in-crowd-reactions-at-village-cricket-matches/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/adverbial-participle-clauses-in-beekeeping-journals-through-winter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "metasurface-beam-steering-losses-in-amorphous-silicon-nanopillar-arrays-at-telecom-wavelengths",
-      "title": "Metasurface beam steering losses in amorphous silicon nanopillar arrays at telecom wavelengths",
+      "slug": "optical-clock-comparison-uncertainty-in-aluminium-ion-quantum-logic-spectroscopy",
+      "title": "Optical clock comparison uncertainty in aluminium ion quantum logic spectroscopy",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-losses-in-amorphous-silicon-nanopillar-arrays-at-telecom-wavelengths/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-clock-comparison-uncertainty-in-aluminium-ion-quantum-logic-spectroscopy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "jesuit-missions-tocantins-river-aldeias-cattle-indigenous-diplomacy-1650-1759",
-      "title": "Jesuit Missions on the Tocantins River: Aldeias, Cattle and Indigenous Diplomacy, 1650-1759",
+      "slug": "northwest-passage-searches-franklin-arctic-1818-1859",
+      "title": "Searching for the Northwest Passage: Franklin, Ice and Inuit Knowledge, 1818-1859",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/jesuit-missions-tocantins-river-aldeias-cattle-indigenous-diplomacy-1650-1759/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/northwest-passage-searches-franklin-arctic-1818-1859/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +374,40 @@
       "erros": []
     },
     {
-      "slug": "gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800",
-      "title": "Gold Mining in Goias: Enslaved Labour, River Placers and Vila Boa, 1725-1800",
+      "slug": "dentro-de-and-deadlines-contained-in-a-small-envelope-of-time",
+      "title": "Dentro de and deadlines contained in a small envelope of time",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dentro-de-and-deadlines-contained-in-a-small-envelope-of-time/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "atom-interferometer-phase-noise-from-gravity-gradient-compensation-masses",
+      "title": "Atom interferometer phase noise from gravity gradient compensation masses",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-noise-from-gravity-gradient-compensation-masses/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "umayyad-desert-castles-and-estate-irrigation-near-amman",
+      "title": "Umayyad desert castles and estate irrigation near Amman",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/umayyad-desert-castles-and-estate-irrigation-near-amman/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,55 +419,25 @@
       "erros": []
     },
     {
-      "slug": "rubber-soldiers-acre-seringueiro-families-wartime-mobilisation-1942-1945",
-      "title": "Rubber Soldiers of Acre: Seringueiro Families, Wartime Mobilisation and Forest Memory, 1942-1945",
+      "slug": "choir-singers-covering-absent-voices-during-weekly-rehearsal",
+      "title": "Choir singers covering absent voices during weekly rehearsal",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/choir-singers-covering-absent-voices-during-weekly-rehearsal/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500",
+      "title": "Portolan Charts and Rhumb Lines: Pilot Knowledge in the Mediterranean, 1300-1500",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rubber-soldiers-acre-seringueiro-families-wartime-mobilisation-1942-1945/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "changing-a-car-wheel-on-level-ground-safely",
-      "title": "Changing a car wheel on level ground safely",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-wheel-on-level-ground-safely/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polishing-leather-boots-with-wax-and-a-horsehair-brush",
-      "title": "Polishing leather boots with wax and a horsehair brush",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/polishing-leather-boots-with-wax-and-a-horsehair-brush/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polynesian-wayfinding-star-compass-pacific-settlement",
-      "title": "Polynesian Wayfinding: Star Compasses, Swells and the Settlement of the Pacific",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/polynesian-wayfinding-star-compass-pacific-settlement/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
