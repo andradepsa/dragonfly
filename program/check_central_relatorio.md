@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 08:44:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:50:10 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21927
+- catalogo_total: 21967
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 08:44:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18753
+- restantes: 18785
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18753
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18785
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 08:44:47 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS species-distribution-model-climate-projection-uncertainty
-- titulo: Species Distribution Models Project Climate Range Shifts with Substantial Uncertainty
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/species-distribution-model-climate-projection-uncertainty/
+### PASS acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene
+- titulo: Acid catalysed ester synthesis from benzoic acid and methanol in heated toluene
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene/
 - erro: nenhum
 
-### PASS belem-brasilia-highway-road-integration-1958-1970
-- titulo: Dirt, Dust and Integration: Opening the Belem-Brasilia Highway, 1958-1970
+### PASS feeding-a-neighbour-cat-while-owners-travel-abroad
+- titulo: Feeding a neighbour cat while owners travel abroad
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/feeding-a-neighbour-cat-while-owners-travel-abroad/
+- erro: nenhum
+
+### PASS suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings
+- titulo: ending array construction for chant melody corpora encoded as interval strings
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings/
+- erro: nenhum
+
+### PASS recife-port-modernisation-reef-dredging-1909-1926
+- titulo: Cutting through the Reef: Port Modernisation, Dredging and Sugar Logistics at Recife, 1909-1926
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/belem-brasilia-highway-road-integration-1958-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/recife-port-modernisation-reef-dredging-1909-1926/
 - erro: nenhum
 
-### PASS species-area-relationship-power-law-scaling
-- titulo: Richer Plots on Bigger Islands Follow Predictable Mathematical Curves
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/species-area-relationship-power-law-scaling/
-- erro: nenhum
-
-### PASS belem-braganca-railway-colonisation-food-supply-1884-1965
-- titulo: Feeding Belem by Rail: The Belem-Braganca Line, Colonisation Nuclei and Smallholder Food Supply, 1884-1965
+### PASS paranagua-curitiba-railway-serra-do-mar-1880-1900
+- titulo: Iron across the Escarpment: Building the Paranagua-Curitiba Railway through the Serra do Mar, 1880-1900
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/belem-braganca-railway-colonisation-food-supply-1884-1965/
+- url: https://andradepsa.github.io/dragonfly-history/articles/paranagua-curitiba-railway-serra-do-mar-1880-1900/
 - erro: nenhum
 
-### PASS spawning-aggregation-grouper-fishery-vulnerability
-- titulo: Spawning Aggregations Concentrate Groupers Making Them Exceptionally Vulnerable to Fishing
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/spawning-aggregation-grouper-fishery-vulnerability/
-- erro: nenhum
-
-### PASS manaus-floating-dock-rubber-boom-river-levels-1902-1920
-- titulo: A Harbour That Rose and Fell: The Floating Dock of Manaus and the Rubber Boom, 1902-1920
+### PASS amazon-steam-navigation-concession-belem-manaus-1852-1872
+- titulo: Steam on the Main Stem: The Amazon Navigation Concession between Belem and Manaus, 1852-1872
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manaus-floating-dock-rubber-boom-river-levels-1902-1920/
+- url: https://andradepsa.github.io/dragonfly-history/articles/amazon-steam-navigation-concession-belem-manaus-1852-1872/
 - erro: nenhum
 
-### PASS somitogenesis-clock-wavefront-segmentation-rhythm
-- titulo: Segmentation Clock Oscillations Pace Somite Formation Along the Body Axis
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/somitogenesis-clock-wavefront-segmentation-rhythm/
+### PASS chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation
+- titulo: Chebyshev node clustering and Runge phenomenon in polynomial interpolation
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation/
 - erro: nenhum
 
-### PASS passive-constructions-in-incident-reports-written-by-railway-signal-operators
-- titulo: Passive constructions in incident reports written by railway signal operators
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/passive-constructions-in-incident-reports-written-by-railway-signal-operators/
+### PASS stacking-split-firewood-under-a-ventilated-rain-cover
+- titulo: Stacking split logs under a ventilated rain cover
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stacking-split-firewood-under-a-ventilated-rain-cover/
 - erro: nenhum

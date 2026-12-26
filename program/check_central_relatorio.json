@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 08:44:47 -03",
+  "gerado_em": "2026-12-26 08:50:10 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21927,
+    "catalogo_total": 21967,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18753
+    "restantes": 18785
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18753",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18785",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "species-distribution-model-climate-projection-uncertainty",
-      "title": "Species Distribution Models Project Climate Range Shifts with Substantial Uncertainty",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/species-distribution-model-climate-projection-uncertainty/",
+      "slug": "acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene",
+      "title": "Acid catalysed ester synthesis from benzoic acid and methanol in heated toluene",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,40 @@
       "erros": []
     },
     {
-      "slug": "belem-brasilia-highway-road-integration-1958-1970",
-      "title": "Dirt, Dust and Integration: Opening the Belem-Brasilia Highway, 1958-1970",
+      "slug": "feeding-a-neighbour-cat-while-owners-travel-abroad",
+      "title": "Feeding a neighbour cat while owners travel abroad",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/feeding-a-neighbour-cat-while-owners-travel-abroad/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings",
+      "title": "ending array construction for chant melody corpora encoded as interval strings",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-chant-melody-corpora-encoded-as-interval-strings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "recife-port-modernisation-reef-dredging-1909-1926",
+      "title": "Cutting through the Reef: Port Modernisation, Dredging and Sugar Logistics at Recife, 1909-1926",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/belem-brasilia-highway-road-integration-1958-1970/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/recife-port-modernisation-reef-dredging-1909-1926/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,25 +389,10 @@
       "erros": []
     },
     {
-      "slug": "species-area-relationship-power-law-scaling",
-      "title": "Richer Plots on Bigger Islands Follow Predictable Mathematical Curves",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/species-area-relationship-power-law-scaling/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "belem-braganca-railway-colonisation-food-supply-1884-1965",
-      "title": "Feeding Belem by Rail: The Belem-Braganca Line, Colonisation Nuclei and Smallholder Food Supply, 1884-1965",
+      "slug": "paranagua-curitiba-railway-serra-do-mar-1880-1900",
+      "title": "Iron across the Escarpment: Building the Paranagua-Curitiba Railway through the Serra do Mar, 1880-1900",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/belem-braganca-railway-colonisation-food-supply-1884-1965/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/paranagua-curitiba-railway-serra-do-mar-1880-1900/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,25 +404,10 @@
       "erros": []
     },
     {
-      "slug": "spawning-aggregation-grouper-fishery-vulnerability",
-      "title": "Spawning Aggregations Concentrate Groupers Making Them Exceptionally Vulnerable to Fishing",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spawning-aggregation-grouper-fishery-vulnerability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manaus-floating-dock-rubber-boom-river-levels-1902-1920",
-      "title": "A Harbour That Rose and Fell: The Floating Dock of Manaus and the Rubber Boom, 1902-1920",
+      "slug": "amazon-steam-navigation-concession-belem-manaus-1852-1872",
+      "title": "Steam on the Main Stem: The Amazon Navigation Concession between Belem and Manaus, 1852-1872",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/manaus-floating-dock-rubber-boom-river-levels-1902-1920/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/amazon-steam-navigation-concession-belem-manaus-1852-1872/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "somitogenesis-clock-wavefront-segmentation-rhythm",
-      "title": "Segmentation Clock Oscillations Pace Somite Formation Along the Body Axis",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/somitogenesis-clock-wavefront-segmentation-rhythm/",
+      "slug": "chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation",
+      "title": "Chebyshev node clustering and Runge phenomenon in polynomial interpolation",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/chebyshev-node-clustering-and-runge-phenomenon-in-polynomial-interpolation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "passive-constructions-in-incident-reports-written-by-railway-signal-operators",
-      "title": "Passive constructions in incident reports written by railway signal operators",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/passive-constructions-in-incident-reports-written-by-railway-signal-operators/",
+      "slug": "stacking-split-firewood-under-a-ventilated-rain-cover",
+      "title": "Stacking split logs under a ventilated rain cover",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stacking-split-firewood-under-a-ventilated-rain-cover/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
