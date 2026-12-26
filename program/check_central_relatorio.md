@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 09:42:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 09:46:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22114
+- catalogo_total: 22122
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 09:42:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS lloyd-brasileiro-state-shipping-coastal-trade-1890-1945
-- titulo: Lloyd Brasileiro and State Shipping in Coastal Trade, 1890-1945
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lloyd-brasileiro-state-shipping-coastal-trade-1890-1945/
+### PASS moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville
+- titulo: Moby Dick and Ahab ivory leg pacing the Pequod deck in Melville
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville/
 - erro: nenhum
 
-### PASS provincial-treasuries-fiscal-federalism-brazil-1834-1889
-- titulo: Provincial Treasuries and Fiscal Federalism in Brazil, 1834-1889
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/provincial-treasuries-fiscal-federalism-brazil-1834-1889/
-- erro: nenhum
-
-### PASS sempre-que-and-the-bell-that-gathers-children-from-the-yard
-- titulo: Sempre que and the bell that gathers children from the yard
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sempre-que-and-the-bell-that-gathers-children-from-the-yard/
-- erro: nenhum
-
-### PASS parabens-and-the-birthday-greeting-sung-across-a-crowded-yard
-- titulo: Parabens and the birthday greeting sung across a crowded yard
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/parabens-and-the-birthday-greeting-sung-across-a-crowded-yard/
-- erro: nenhum
-
-### PASS storing-medicines-in-a-locked-box-beyond-child-reach
-- titulo: Storing medicines in a locked box beyond child reach
+### PASS opening-a-savings-account-and-naming-a-clear-goal
+- titulo: Opening a savings account and naming a clear goal
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/storing-medicines-in-a-locked-box-beyond-child-reach/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/opening-a-savings-account-and-naming-a-clear-goal/
 - erro: nenhum
 
-### PASS reproducible-builds-for-community-radio-transmitter-software
-- titulo: Reproducible builds for community radio transmitter software
+### PASS austrian-state-treaty-1955-neutrality-occupation-end
+- titulo: The Austrian State Treaty of 1955: Neutrality and the End of Occupation
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/austrian-state-treaty-1955-neutrality-occupation-end/
+- erro: nenhum
+
+### PASS brest-litovsk-1918-eastern-front-territorial-settlement
+- titulo: Brest-Litovsk 1918: Revolutionary Russia and the Eastern Settlement
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/brest-litovsk-1918-eastern-front-territorial-settlement/
+- erro: nenhum
+
+### PASS webassembly-sandboxing-for-a-plugin-marketplace-in-schools
+- titulo: WebAssembly sandboxing for a plugin marketplace in schools
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/reproducible-builds-for-community-radio-transmitter-software/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandboxing-for-a-plugin-marketplace-in-schools/
 - erro: nenhum
 
-### PASS scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops
-- titulo: Scene graph pruning for warehouse digital twins rendered on modest laptops
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops/
+### PASS pouco-a-pouco-and-savings-gathered-coin-by-coin
+- titulo: Pouco a pouco and savings gathered coin by coin
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pouco-a-pouco-and-savings-gathered-coin-by-coin/
 - erro: nenhum
 
-### PASS railway-signallers-handing-over-a-busy-junction-at-dawn
-- titulo: Railway signallers handing over a busy junction at dawn
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/railway-signallers-handing-over-a-busy-junction-at-dawn/
+### PASS pois-e-and-the-agreement-that-sighs-before-it-speaks
+- titulo: Pois e and the agreement that sighs before it speaks
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pois-e-and-the-agreement-that-sighs-before-it-speaks/
+- erro: nenhum
+
+### PASS the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne
+- titulo: The Scarlet Letter and Hester needlework on a platform in Puritan Boston in Hawthorne
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne/
 - erro: nenhum

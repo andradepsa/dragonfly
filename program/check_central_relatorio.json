@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 09:42:07 -03",
+  "gerado_em": "2026-12-26 09:46:14 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22114,
+    "catalogo_total": 22122,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "lloyd-brasileiro-state-shipping-coastal-trade-1890-1945",
-      "title": "Lloyd Brasileiro and State Shipping in Coastal Trade, 1890-1945",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lloyd-brasileiro-state-shipping-coastal-trade-1890-1945/",
+      "slug": "moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville",
+      "title": "Moby Dick and Ahab ivory leg pacing the Pequod deck in Melville",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/moby-dick-and-ahab-ivory-leg-pacing-the-pequod-deck-in-melville/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,55 +344,10 @@
       "erros": []
     },
     {
-      "slug": "provincial-treasuries-fiscal-federalism-brazil-1834-1889",
-      "title": "Provincial Treasuries and Fiscal Federalism in Brazil, 1834-1889",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/provincial-treasuries-fiscal-federalism-brazil-1834-1889/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sempre-que-and-the-bell-that-gathers-children-from-the-yard",
-      "title": "Sempre que and the bell that gathers children from the yard",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sempre-que-and-the-bell-that-gathers-children-from-the-yard/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "parabens-and-the-birthday-greeting-sung-across-a-crowded-yard",
-      "title": "Parabens and the birthday greeting sung across a crowded yard",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/parabens-and-the-birthday-greeting-sung-across-a-crowded-yard/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "storing-medicines-in-a-locked-box-beyond-child-reach",
-      "title": "Storing medicines in a locked box beyond child reach",
+      "slug": "opening-a-savings-account-and-naming-a-clear-goal",
+      "title": "Opening a savings account and naming a clear goal",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/storing-medicines-in-a-locked-box-beyond-child-reach/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/opening-a-savings-account-and-naming-a-clear-goal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +359,40 @@
       "erros": []
     },
     {
-      "slug": "reproducible-builds-for-community-radio-transmitter-software",
-      "title": "Reproducible builds for community radio transmitter software",
+      "slug": "austrian-state-treaty-1955-neutrality-occupation-end",
+      "title": "The Austrian State Treaty of 1955: Neutrality and the End of Occupation",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/austrian-state-treaty-1955-neutrality-occupation-end/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brest-litovsk-1918-eastern-front-territorial-settlement",
+      "title": "Brest-Litovsk 1918: Revolutionary Russia and the Eastern Settlement",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/brest-litovsk-1918-eastern-front-territorial-settlement/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "webassembly-sandboxing-for-a-plugin-marketplace-in-schools",
+      "title": "WebAssembly sandboxing for a plugin marketplace in schools",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reproducible-builds-for-community-radio-transmitter-software/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandboxing-for-a-plugin-marketplace-in-schools/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops",
-      "title": "Scene graph pruning for warehouse digital twins rendered on modest laptops",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/scene-graph-pruning-for-warehouse-digital-twins-rendered-on-modest-laptops/",
+      "slug": "pouco-a-pouco-and-savings-gathered-coin-by-coin",
+      "title": "Pouco a pouco and savings gathered coin by coin",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pouco-a-pouco-and-savings-gathered-coin-by-coin/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +419,25 @@
       "erros": []
     },
     {
-      "slug": "railway-signallers-handing-over-a-busy-junction-at-dawn",
-      "title": "Railway signallers handing over a busy junction at dawn",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/railway-signallers-handing-over-a-busy-junction-at-dawn/",
+      "slug": "pois-e-and-the-agreement-that-sighs-before-it-speaks",
+      "title": "Pois e and the agreement that sighs before it speaks",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pois-e-and-the-agreement-that-sighs-before-it-speaks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne",
+      "title": "The Scarlet Letter and Hester needlework on a platform in Puritan Boston in Hawthorne",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
