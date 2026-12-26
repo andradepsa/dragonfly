@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 01:48:28 -03",
+  "gerado_em": "2026-12-26 02:11:18 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21214,
+    "catalogo_total": 21230,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 11,
     "falharam": 14,
-    "restantes": 18466
+    "restantes": 18471
   },
   "prova": {
-    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18466",
+    "resultado": "RESULT: 11/25 passed, 14 failed, remaining needing check: 18471",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -275,115 +275,10 @@
       ]
     },
     {
-      "slug": "triboelectric-nanogenerator-output-charge-density-with-patterned-polymer-surfaces",
-      "title": "Triboelectric nanogenerator output charge density with patterned polymer surfaces",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/triboelectric-nanogenerator-output-charge-density-with-patterned-polymer-surfaces/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "carpathian-beech-forest-windthrow-gaps-and-deer-browsing-near-bieszczady",
-      "title": "Carpathian beech forest windthrow gaps and deer browsing near Bieszczady",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/carpathian-beech-forest-windthrow-gaps-and-deer-browsing-near-bieszczady/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hotel-housekeeping-english-requests-towels-privacy-timing",
-      "title": "Hotel Housekeeping in English: Requests, Towels, Privacy and Timing",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-housekeeping-english-requests-towels-privacy-timing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adult-evening-english-classes-goals-work-family-schedules",
-      "title": "Adult Evening English Classes: Goals, Work and Family Schedules",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/adult-evening-english-classes-goals-work-family-schedules/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "information-gap-map-tasks-english-directions-speaking-pairs",
-      "title": "Information-Gap Map Tasks in English: Directions for Speaking Pairs",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/information-gap-map-tasks-english-directions-speaking-pairs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "error-logs-english-self-editing-verb-tense-writers",
-      "title": "Error Logs in English: Self-Editing Verb Tense for Writers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/error-logs-english-self-editing-verb-tense-writers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cloze-tests-english-reading-proficiency-rational-deletion",
-      "title": "Cloze Tests in English: Rational Deletion for Reading Proficiency",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cloze-tests-english-reading-proficiency-rational-deletion/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "syz-conjecture-and-special-lagrangian-torus-calibrations",
-      "title": "SYZ conjecture and special Lagrangian torus calibrations",
+      "slug": "stochastic-localization-and-kls-bounds-for-log-concave-measures",
+      "title": "Stochastic localization and KLS bounds for log concave measures",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/syz-conjecture-and-special-lagrangian-torus-calibrations/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-localization-and-kls-bounds-for-log-concave-measures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +290,10 @@
       "erros": []
     },
     {
-      "slug": "dialogue-journals-english-teacher-response-adult-writers",
-      "title": "Dialogue Journals in English: Teacher Response for Adult Writers",
+      "slug": "anchor-handling-english-offshore-vessels-wire-tension-clearance",
+      "title": "Anchor Handling English on Offshore Vessels: Stern Roller Work, Wire Tension and Deck Clearance",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/dialogue-journals-english-teacher-response-adult-writers/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/anchor-handling-english-offshore-vessels-wire-tension-clearance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +305,10 @@
       "erros": []
     },
     {
-      "slug": "decodable-texts-english-phonics-sequence-beginning-readers",
-      "title": "Decodable Texts in English: Matching Books to a Phonics Sequence",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/decodable-texts-english-phonics-sequence-beginning-readers/",
+      "slug": "operating-system-page-colouring-for-shared-lab-machines-running-student-containers",
+      "title": "Operating system page colouring for shared lab machines running student containers",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/operating-system-page-colouring-for-shared-lab-machines-running-student-containers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +320,115 @@
       "erros": []
     },
     {
-      "slug": "story-maps-english-retelling-narrative-young-learners",
-      "title": "Story Maps in English: Retelling Narratives with Young Learners",
+      "slug": "think-aloud-modelling-english-inference-primary-reading",
+      "title": "Think-Aloud Modelling in English: Teaching Inference in Primary Reading",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/story-maps-english-retelling-narrative-young-learners/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/think-aloud-modelling-english-inference-primary-reading/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "santalo-inequality-and-mahler-volume-conjecture-for-polar-bodies",
+      "title": "Santalo inequality and Mahler volume conjecture for polar bodies",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/santalo-inequality-and-mahler-volume-conjecture-for-polar-bodies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lithium-ion-battery-anode-swelling-stress-measured-by-substrate-curvature",
+      "title": "Lithium ion battery anode swelling stress measured by substrate curvature",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lithium-ion-battery-anode-swelling-stress-measured-by-substrate-curvature/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "copied-covariates-and-controlled-variable-selection-under-error-rates",
+      "title": "Copied covariates and controlled variable selection under error rates",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/copied-covariates-and-controlled-variable-selection-under-error-rates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "organic-photovoltaic-charge-extraction-delay-under-pulsed-illumination",
+      "title": "Organic photovoltaic charge extraction delay under pulsed illumination",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/organic-photovoltaic-charge-extraction-delay-under-pulsed-illumination/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dvoretzky-theorem-and-spherical-sections-of-convex-bodies",
+      "title": "Dvoretzky theorem and spherical sections of convex bodies",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dvoretzky-theorem-and-spherical-sections-of-convex-bodies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels",
+      "title": "Cryogenic heat load from multilayer insulation blanket seams in vacuum vessels",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities",
+      "title": "Gaussian isoperimetry and Borell Sudakov Tsirelson inequalities",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
