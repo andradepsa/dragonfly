@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 05:48:45 -03",
+  "gerado_em": "2026-12-26 06:09:27 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21414,
+    "catalogo_total": 21419,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 10,
     "falharam": 15,
-    "restantes": 18470
+    "restantes": 18465
   },
   "prova": {
-    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18470",
+    "resultado": "RESULT: 10/25 passed, 15 failed, remaining needing check: 18465",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -293,115 +293,10 @@
       ]
     },
     {
-      "slug": "termite-mound-chimney-convection-and-nest-temperature-regulation",
-      "title": "Termite mound chimney convection and nest temperature regulation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thymic-selection-shaping-the-t-cell-receptor-repertoire",
-      "title": "Thymic selection shaping the T cell receptor repertoire",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption",
-      "title": "Woodpecker hyoid tongue wrapping and skull shock absorption",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yeast-sup35-prion-inheritance-and-protein-conformation-memory",
-      "title": "Yeast Sup35 prion inheritance and protein conformation memory",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "central-limit-theorem-berry-esseen-rates-and-third-moment-corrections",
-      "title": "Central limit theorem Berry Esseen rates and third moment corrections",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps",
-      "title": "Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard",
-      "title": "Arcadia and garden plans argued across two centuries at Sidley Park in Stoppard",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anticoagulant-clinic-english-warfarin-inr-bleeding-advice",
-      "title": "Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice",
+      "slug": "in-game-purchases-english-virtual-currency-parental-controls-refunds",
+      "title": "In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "azuma-martingale-concentration-and-bounded-increment-tail-estimates",
-      "title": "Azuma martingale concentration and bounded increment tail estimates",
+      "slug": "mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs",
+      "title": "McDiarmid bounded changes concentration for functions of independent inputs",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +323,115 @@
       "erros": []
     },
     {
-      "slug": "lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion",
-      "title": "Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion",
+      "slug": "predicativo-and-the-quality-pinned-to-the-subject-after-the-verb",
+      "title": "Predicativo and the quality pinned to the subject after the verb",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/predicativo-and-the-quality-pinned-to-the-subject-after-the-verb/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds",
+      "title": "Maillard browning in baked bread crusts from reducing sugars and amino compounds",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney",
+      "title": "A Taste of Honey and a sailor promise fading in a Salford room in Delaney",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lighting-a-wood-stove-with-a-top-down-kindling-stack",
+      "title": "Lighting a wood stove with a top down kindling stack",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighting-a-wood-stove-with-a-top-down-kindling-stack/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables",
+      "title": "Exponential tilting bounds and rate functions for sums of bounded variables",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases",
+      "title": "Composting of green waste and ammonia emission losses during thermophilic decomposition phases",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "azores-caldera-lakes-and-pasture-runoff-on-flores-island",
+      "title": "Azores caldera lakes and pasture runoff on Flores island",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-and-pasture-runoff-on-flores-island/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne",
+      "title": "Look Back in Anger and an ironing board dominating a cramped attic in Osborne",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

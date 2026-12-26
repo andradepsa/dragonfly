@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 05:48:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 06:09:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21414
+- catalogo_total: 21419
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 05:48:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 10
 - falharam: 15
-- restantes: 18470
+- restantes: 18465
 
 ## Prova
-- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18470
+- resultado: RESULT: 10/25 passed, 15 failed, remaining needing check: 18465
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -127,62 +127,62 @@ Data/hora: 2026-12-26 05:48:45 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1194/j
 - erro: malformed DOI: 10.1194/j
 
-### PASS termite-mound-chimney-convection-and-nest-temperature-regulation
-- titulo: Termite mound chimney convection and nest temperature regulation
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/
-- erro: nenhum
-
-### PASS thymic-selection-shaping-the-t-cell-receptor-repertoire
-- titulo: Thymic selection shaping the T cell receptor repertoire
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/
-- erro: nenhum
-
-### PASS woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption
-- titulo: Woodpecker hyoid tongue wrapping and skull shock absorption
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/
-- erro: nenhum
-
-### PASS yeast-sup35-prion-inheritance-and-protein-conformation-memory
-- titulo: Yeast Sup35 prion inheritance and protein conformation memory
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/
-- erro: nenhum
-
-### PASS central-limit-theorem-berry-esseen-rates-and-third-moment-corrections
-- titulo: Central limit theorem Berry Esseen rates and third moment corrections
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/
-- erro: nenhum
-
-### PASS methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps
-- titulo: Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/
-- erro: nenhum
-
-### PASS arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard
-- titulo: Arcadia and garden plans argued across two centuries at Sidley Park in Stoppard
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/
-- erro: nenhum
-
-### PASS anticoagulant-clinic-english-warfarin-inr-bleeding-advice
-- titulo: Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice
+### PASS in-game-purchases-english-virtual-currency-parental-controls-refunds
+- titulo: In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/
+- url: https://andradepsa.github.io/dragonfly-english/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/
 - erro: nenhum
 
-### PASS azuma-martingale-concentration-and-bounded-increment-tail-estimates
-- titulo: Azuma martingale concentration and bounded increment tail estimates
+### PASS mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs
+- titulo: McDiarmid bounded changes concentration for functions of independent inputs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/
 - erro: nenhum
 
-### PASS lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion
-- titulo: Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion
+### PASS predicativo-and-the-quality-pinned-to-the-subject-after-the-verb
+- titulo: Predicativo and the quality pinned to the subject after the verb
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/predicativo-and-the-quality-pinned-to-the-subject-after-the-verb/
+- erro: nenhum
+
+### PASS maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds
+- titulo: Maillard browning in baked bread crusts from reducing sugars and amino compounds
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/
+- erro: nenhum
+
+### PASS a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney
+- titulo: A Taste of Honey and a sailor promise fading in a Salford room in Delaney
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney/
+- erro: nenhum
+
+### PASS lighting-a-wood-stove-with-a-top-down-kindling-stack
+- titulo: Lighting a wood stove with a top down kindling stack
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighting-a-wood-stove-with-a-top-down-kindling-stack/
+- erro: nenhum
+
+### PASS exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables
+- titulo: Exponential tilting bounds and rate functions for sums of bounded variables
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/
+- erro: nenhum
+
+### PASS composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases
+- titulo: Composting of green waste and ammonia emission losses during thermophilic decomposition phases
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/
+- erro: nenhum
+
+### PASS azores-caldera-lakes-and-pasture-runoff-on-flores-island
+- titulo: Azores caldera lakes and pasture runoff on Flores island
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-and-pasture-runoff-on-flores-island/
+- erro: nenhum
+
+### PASS look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne
+- titulo: Look Back in Anger and an ironing board dominating a cramped attic in Osborne
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne/
 - erro: nenhum
