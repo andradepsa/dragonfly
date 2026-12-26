@@ -1,0 +1,59 @@
+# refunil TOP17 — workflow REUTILIZAVEL (central dragonfly). Preparado pela geral3, NAO ligado ainda.
+# Para ligar: copiar para .github/workflows/refunil-publicados.yml neste repo.
+# Uma rodada = UMA autorizacao (o commit deste workflow). Dentro da rodada ele refunila
+# ate 1000 publicados do repo da disciplina, um por um, com o programa unico.
+# SEM LOOP: nao chama a si mesmo, nao agenda nada. Para repetir, Paulo autoriza de novo
+# (botao Run workflow no repo da disciplina = 1 autorizacao por rodada).
+name: refunil-publicados (reutilizavel)
+
+on:
+  workflow_call:
+    inputs:
+      limite:
+        description: "maximo de publicados refunilados nesta rodada"
+        required: false
+        type: number
+        default: 1000
+
+permissions:
+  contents: write
+
+jobs:
+  refunil:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repo da disciplina
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout da central (programa unico)
+        uses: actions/checkout@v4
+        with:
+          repository: andradepsa/dragonfly
+          path: _central
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refunilar publicados (lote unico, sem loop)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          LIMITE: ${{ inputs.limite }}
+        run: |
+          python3 _central/program/refunil_publicados.py --limite "$LIMITE" --sem-loop
+
+      - name: Commit dos refunilados (um commit so por rodada)
+        run: |
+          git config user.name "andradepsa"
+          git config user.email "andradepsageral2@gmail.com"
+          git add -A -- ':!_central'
+          if git diff --cached --quiet; then
+            echo "nada mudou nesta rodada"
+          else
+            git commit -m "refunil TOP17: publicados refunilados (lote unico, sem loop)"
+            git push
+          fi
