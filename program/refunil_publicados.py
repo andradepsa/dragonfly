@@ -179,6 +179,9 @@ def main():
     # lote pequeno: os mais antigos ainda nao refunilados (anti-loop)
     estado = json.loads(estado_p.read_text()) if estado_p.exists() else {}
     vistos = set(estado.get(repo, [])) | set(estado.get("removidos", []))
+    # TOP 18: maximo 3 rodadas por paper.
+    vistos |= {s for s, h in estado.get("historico", {}).items()
+               if h.get("tentativas", 0) >= 3}
     # Novo ja aprovado pelo funil TOP 17 nao entra no reenvio: paper
     # publicado a partir do corte nasce conferido, fora do refunil.
     CORTE = "2026-12-26T00:00:00Z"
