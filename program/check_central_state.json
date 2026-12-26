@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22278,
+  "catalog_total": 22291,
   "checked_total": 18621,
-  "failed": 15268,
-  "passed": 3353,
-  "remaining_never_checked": 3657,
-  "updated_at": "2026-12-26T14:11:39Z"
+  "failed": 15260,
+  "passed": 3361,
+  "remaining_never_checked": 3670,
+  "updated_at": "2026-12-26T14:18:48Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -10225,15 +10225,13 @@
    "title": "Amateur radio operators relaying messages during a coastal storm"
   },
   "amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020": {
-   "central_url": "https://d-fly.pages.dev/articles/amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020/"
-   ],
+   "errors": [],
    "fingerprint": "5003140638a554c1",
    "published_at": "2026-12-23T11:10:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amazon Deforestation, Satellite Monitoring and INPE Systems, 1988-2020"
   },
   "amazon-dieback-tipping-point-rainfall-recycling": {
@@ -33131,15 +33129,13 @@
    "title": "Breathing kagome lattice magnetism in herbertsmithite zinc substitution series"
   },
   "breathing-slowly-to-calm-nerves-before-an-oral-exam": {
-   "central_url": "https://d-fly.pages.dev/articles/breathing-slowly-to-calm-nerves-before-an-oral-exam/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/breathing-slowly-to-calm-nerves-before-an-oral-exam/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/breathing-slowly-to-calm-nerves-before-an-oral-exam/"
-   ],
+   "errors": [],
    "fingerprint": "31d8d55bf5e551a8",
    "published_at": "2026-12-23T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Breathing slowly to calm nerves before an oral exam"
   },
   "brecht-arturo-ui-cauliflower-gangster": {
@@ -53444,15 +53440,13 @@
    "title": "Consistent hashing when cache servers join and leave a busy shopping website"
   },
   "consistent-hashing-with-bounded-loads-for-an-exam-results-cache": {
-   "central_url": "https://d-fly.pages.dev/articles/consistent-hashing-with-bounded-loads-for-an-exam-results-cache/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-with-bounded-loads-for-an-exam-results-cache/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/consistent-hashing-with-bounded-loads-for-an-exam-results-cache/"
-   ],
+   "errors": [],
    "fingerprint": "c630978044aa1942",
    "published_at": "2026-12-23T11:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Consistent hashing with bounded loads for an exam results cache"
   },
   "consistent-snapshots-across-canal-pump-controllers-during-a-storm-surge": {
@@ -53615,7 +53609,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -56995,15 +56989,13 @@
    "title": "CRDT editing for offline field archaeology notebooks"
   },
   "crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations": {
-   "central_url": "https://d-fly.pages.dev/articles/crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations/"
-   ],
+   "errors": [],
    "fingerprint": "875ff519601c3ead",
    "published_at": "2026-12-23T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "CRDT text merging for shared laboratory notebooks at remote stations"
   },
   "cream-of-tartar-stabilising-egg-white-foam-in-a-meringue-bowl": {
@@ -57342,7 +57334,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -68101,7 +68093,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -70443,15 +70435,13 @@
    "title": "Educational Radio and Roquette-Pinto: The Radio Sociedade Experiment in Brazil, 1923-1936"
   },
   "edward-jenner-cowpox-vaccination-gloucestershire-1796-1800": {
-   "central_url": "https://d-fly.pages.dev/articles/edward-jenner-cowpox-vaccination-gloucestershire-1796-1800/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/edward-jenner-cowpox-vaccination-gloucestershire-1796-1800/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/edward-jenner-cowpox-vaccination-gloucestershire-1796-1800/"
-   ],
+   "errors": [],
    "fingerprint": "7f14d89b3057a9ea",
    "published_at": "2026-12-23T11:10:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Edward Jenner, Cowpox and the Beginnings of Vaccination, 1796-1800"
   },
   "edyr-augusto-os-eguas-belem-crime-city": {
@@ -82288,7 +82278,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91619,7 +91609,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91870,7 +91860,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -95363,7 +95353,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -109851,15 +109841,13 @@
    "title": "John Philoponus against eternity: creation, infinity and the physics of impetus"
   },
   "john-snow-broad-street-pump-cholera-london-1854-mapping": {
-   "central_url": "https://d-fly.pages.dev/articles/john-snow-broad-street-pump-cholera-london-1854-mapping/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/john-snow-broad-street-pump-cholera-london-1854-mapping/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/john-snow-broad-street-pump-cholera-london-1854-mapping/"
-   ],
+   "errors": [],
    "fingerprint": "bed0ab5a30cc19db",
    "published_at": "2026-12-23T11:09:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "John Snow, the Broad Street Pump and Cholera Mapping in London, 1854"
   },
   "johnson-lindenstrauss-projections-preserving-distances-among-seed-bank-accessions": {
@@ -115566,15 +115554,13 @@
    "title": "Lavoisier and the Oxygen Revolution: Combustion Reinterpreted"
   },
   "law-10639-afro-brazilian-indigenous-history-schools-curriculum": {
-   "central_url": "https://d-fly.pages.dev/articles/law-10639-afro-brazilian-indigenous-history-schools-curriculum/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/law-10639-afro-brazilian-indigenous-history-schools-curriculum/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/law-10639-afro-brazilian-indigenous-history-schools-curriculum/"
-   ],
+   "errors": [],
    "fingerprint": "2c7349ca6f41ae5c",
    "published_at": "2026-12-23T11:09:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Law 10,639 and the Curriculum: Afro-Brazilian and Indigenous History in Brazilian Schools"
   },
   "law-authority-obedience-disobedience-conscience-and-order": {
@@ -131143,7 +131129,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -162257,7 +162243,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -174882,7 +174868,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -179003,7 +178989,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180788,7 +180774,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -184257,7 +184243,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -204344,7 +204330,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -205950,15 +205936,13 @@
    "title": "Quarantine enforcement for tuberculosis patients who refuse directly observed therapy"
   },
   "tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940": {
-   "central_url": "https://d-fly.pages.dev/articles/tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940/",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940/"
-   ],
+   "errors": [],
    "fingerprint": "be4d78f88a9e78af",
    "published_at": "2026-12-23T11:10:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tuberculosis Sanatoria, Mountain Air and the Rest Cure, 1854-1940"
   },
   "tucking-straw-around-strawberry-plants-before-ripening": {
@@ -208941,7 +208925,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -209548,7 +209532,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -210369,7 +210353,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T14:11:39Z",
+   "checked_at": "2026-12-26T14:18:48Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",

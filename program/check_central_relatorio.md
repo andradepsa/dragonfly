@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 11:11:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 11:18:48 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22278
+- catalogo_total: 22291
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 11:11:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18920
+- restantes: 18925
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18920
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18925
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 11:11:39 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS ulysses-and-breakfast-kidneys-that-anchor-a-wandering-day-in-joyce
-- titulo: Ulysses and breakfast kidneys that anchor a wandering day in Joyce
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/ulysses-and-breakfast-kidneys-that-anchor-a-wandering-day-in-joyce/
-- erro: nenhum
-
-### PASS merkle-tree-audit-logs-for-municipal-building-permit-decisions
-- titulo: Merkle tree audit logs for municipal building permit decisions
+### PASS consistent-hashing-with-bounded-loads-for-an-exam-results-cache
+- titulo: Consistent hashing with bounded loads for an exam results cache
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-audit-logs-for-municipal-building-permit-decisions/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-with-bounded-loads-for-an-exam-results-cache/
 - erro: nenhum
 
-### PASS saga-compensation-for-airline-rebooking-across-partner-carriers
-- titulo: Saga compensation for airline rebooking across partner carriers
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/saga-compensation-for-airline-rebooking-across-partner-carriers/
+### PASS amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020
+- titulo: Amazon Deforestation, Satellite Monitoring and INPE Systems, 1988-2020
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020/
 - erro: nenhum
 
-### PASS ha-pouco-and-the-visitor-who-left-moments-before-the-call
-- titulo: Ha pouco and the visitor who left moments before the call
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ha-pouco-and-the-visitor-who-left-moments-before-the-call/
+### PASS edward-jenner-cowpox-vaccination-gloucestershire-1796-1800
+- titulo: Edward Jenner, Cowpox and the Beginnings of Vaccination, 1796-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/edward-jenner-cowpox-vaccination-gloucestershire-1796-1800/
 - erro: nenhum
 
-### PASS embossing-paper-cards-with-a-brass-stencil-and-stylus
-- titulo: Embossing paper cards with a brass stencil and stylus
+### PASS tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940
+- titulo: Tuberculosis Sanatoria, Mountain Air and the Rest Cure, 1854-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940/
+- erro: nenhum
+
+### PASS breathing-slowly-to-calm-nerves-before-an-oral-exam
+- titulo: Breathing slowly to calm nerves before an oral exam
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/embossing-paper-cards-with-a-brass-stencil-and-stylus/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/breathing-slowly-to-calm-nerves-before-an-oral-exam/
 - erro: nenhum
 
-### PASS gossip-membership-detection-forsolar-microgrid-controllers
-- titulo: Gossip membership detection forsolar microgrid controllers
+### PASS crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations
+- titulo: CRDT text merging for shared laboratory notebooks at remote stations
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-detection-forsolar-microgrid-controllers/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations/
 - erro: nenhum
 
-### PASS drinking-water-chlorination-jersey-city-1908-leal-fuller
-- titulo: Drinking Water Chlorination in Jersey City, 1908: Leal and Fuller
+### PASS john-snow-broad-street-pump-cholera-london-1854-mapping
+- titulo: John Snow, the Broad Street Pump and Cholera Mapping in London, 1854
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/drinking-water-chlorination-jersey-city-1908-leal-fuller/
+- url: https://andradepsa.github.io/dragonfly-history/articles/john-snow-broad-street-pump-cholera-london-1854-mapping/
 - erro: nenhum
 
-### PASS plague-marseille-1720-grand-saint-antoine-quarantine-provence
-- titulo: The Plague of Marseille in 1720, Quarantine and Provence
+### PASS law-10639-afro-brazilian-indigenous-history-schools-curriculum
+- titulo: Law 10,639 and the Curriculum: Afro-Brazilian and Indigenous History in Brazilian Schools
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/plague-marseille-1720-grand-saint-antoine-quarantine-provence/
+- url: https://andradepsa.github.io/dragonfly-history/articles/law-10639-afro-brazilian-indigenous-history-schools-curriculum/
 - erro: nenhum

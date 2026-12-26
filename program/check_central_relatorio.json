@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 11:11:39 -03",
+  "gerado_em": "2026-12-26 11:18:48 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22278,
+    "catalogo_total": 22291,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18920
+    "restantes": 18925
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18920",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18925",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "ulysses-and-breakfast-kidneys-that-anchor-a-wandering-day-in-joyce",
-      "title": "Ulysses and breakfast kidneys that anchor a wandering day in Joyce",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ulysses-and-breakfast-kidneys-that-anchor-a-wandering-day-in-joyce/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "merkle-tree-audit-logs-for-municipal-building-permit-decisions",
-      "title": "Merkle tree audit logs for municipal building permit decisions",
+      "slug": "consistent-hashing-with-bounded-loads-for-an-exam-results-cache",
+      "title": "Consistent hashing with bounded loads for an exam results cache",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-audit-logs-for-municipal-building-permit-decisions/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-with-bounded-loads-for-an-exam-results-cache/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "saga-compensation-for-airline-rebooking-across-partner-carriers",
-      "title": "Saga compensation for airline rebooking across partner carriers",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/saga-compensation-for-airline-rebooking-across-partner-carriers/",
+      "slug": "amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020",
+      "title": "Amazon Deforestation, Satellite Monitoring and INPE Systems, 1988-2020",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/amazon-deforestation-satellite-monitoring-inpe-prodes-deter-1988-2020/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "ha-pouco-and-the-visitor-who-left-moments-before-the-call",
-      "title": "Ha pouco and the visitor who left moments before the call",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ha-pouco-and-the-visitor-who-left-moments-before-the-call/",
+      "slug": "edward-jenner-cowpox-vaccination-gloucestershire-1796-1800",
+      "title": "Edward Jenner, Cowpox and the Beginnings of Vaccination, 1796-1800",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/edward-jenner-cowpox-vaccination-gloucestershire-1796-1800/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +374,25 @@
       "erros": []
     },
     {
-      "slug": "embossing-paper-cards-with-a-brass-stencil-and-stylus",
-      "title": "Embossing paper cards with a brass stencil and stylus",
+      "slug": "tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940",
+      "title": "Tuberculosis Sanatoria, Mountain Air and the Rest Cure, 1854-1940",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tuberculosis-sanatoria-mountain-air-rest-cure-1854-1940/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "breathing-slowly-to-calm-nerves-before-an-oral-exam",
+      "title": "Breathing slowly to calm nerves before an oral exam",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/embossing-paper-cards-with-a-brass-stencil-and-stylus/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/breathing-slowly-to-calm-nerves-before-an-oral-exam/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "gossip-membership-detection-forsolar-microgrid-controllers",
-      "title": "Gossip membership detection forsolar microgrid controllers",
+      "slug": "crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations",
+      "title": "CRDT text merging for shared laboratory notebooks at remote stations",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-membership-detection-forsolar-microgrid-controllers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "drinking-water-chlorination-jersey-city-1908-leal-fuller",
-      "title": "Drinking Water Chlorination in Jersey City, 1908: Leal and Fuller",
+      "slug": "john-snow-broad-street-pump-cholera-london-1854-mapping",
+      "title": "John Snow, the Broad Street Pump and Cholera Mapping in London, 1854",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/drinking-water-chlorination-jersey-city-1908-leal-fuller/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/john-snow-broad-street-pump-cholera-london-1854-mapping/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "plague-marseille-1720-grand-saint-antoine-quarantine-provence",
-      "title": "The Plague of Marseille in 1720, Quarantine and Provence",
+      "slug": "law-10639-afro-brazilian-indigenous-history-schools-curriculum",
+      "title": "Law 10,639 and the Curriculum: Afro-Brazilian and Indigenous History in Brazilian Schools",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/plague-marseille-1720-grand-saint-antoine-quarantine-provence/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/law-10639-afro-brazilian-indigenous-history-schools-curriculum/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
