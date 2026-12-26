@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 07:58:20 -03",
+  "gerado_em": "2026-12-26 08:03:11 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21758,
+    "catalogo_total": 21789,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 18648
+    "restantes": 18671
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18648",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 18671",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,25 @@
       ]
     },
     {
-      "slug": "counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews",
-      "title": "Counterfactual wishes in reunion speeches by retired trawler crews",
+      "slug": "yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka",
+      "title": "Yenisei ice road crossings and winter fuel depots near Dudinka",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parenthetical-asides-in-obituaries-honouring-local-schoolteachers",
+      "title": "Parenthetical asides in obituaries honouring local schoolteachers",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/parenthetical-asides-in-obituaries-honouring-local-schoolteachers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +359,25 @@
       "erros": []
     },
     {
-      "slug": "manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells",
-      "title": "Manganese dissolution from spinel cathodes during warm storage in carbonate electrolyte cells",
+      "slug": "interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest",
+      "title": "Interjections in comic strip dialogue balloons during a pie throwing contest",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water",
+      "title": "Photocatalytic hydrogen evolution over platinum loaded titanium dioxide in methanol water mixtures",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "servicing-a-petrol-mower-blade-and-air-filter-in-spring",
-      "title": "Servicing a petrol mower blade and air sieve in spring",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-petrol-mower-blade-and-air-filter-in-spring/",
+      "slug": "bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes",
+      "title": "Bayesian optimisation of kiln burning schedules from sparse temperature probes",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,25 +404,10 @@
       "erros": []
     },
     {
-      "slug": "japanese-shoen-estates-tax-exemption-medieval-land",
-      "title": "Estates beyond the Tax Register: Shoen, Tax Exemption and Layered Land Rights in Medieval Japan",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones",
-      "title": "KAM torus persistence under small Hamiltonian perturbations and resonance zones",
+      "slug": "center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems",
+      "title": "Center manifold reduction and slaving of stable modes in nonlinear systems",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal",
-      "title": "Nem um nem outro and the two doors closed in a single refusal",
+      "slug": "voz-passiva-sintetica-and-the-houses-sold-without-a-seller",
+      "title": "Voz passiva sintetica and the houses sold without a seller",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voz-passiva-sintetica-and-the-houses-sold-without-a-seller/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary",
-      "title": "Hypothetical conditionals in insurance adverts promising cover after burglary",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis",
-      "title": "Oxygen evolution on nickel iron oxyhydroxide anodes in alkaline water electrolysis",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/",
+      "slug": "a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater",
+      "title": "A ponto de and the riverbank about to give way under floodwater",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

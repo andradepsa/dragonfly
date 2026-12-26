@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 07:58:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 08:03:11 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21758
+- catalogo_total: 21789
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 07:58:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 18648
+- restantes: 18671
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18648
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 18671
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 07:58:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews
-- titulo: Counterfactual wishes in reunion speeches by retired trawler crews
+### PASS yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka
+- titulo: Yenisei ice road crossings and winter fuel depots near Dudinka
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka/
+- erro: nenhum
+
+### PASS parenthetical-asides-in-obituaries-honouring-local-schoolteachers
+- titulo: Parenthetical asides in obituaries honouring local schoolteachers
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews/
+- url: https://andradepsa.github.io/dragonfly-english/articles/parenthetical-asides-in-obituaries-honouring-local-schoolteachers/
 - erro: nenhum
 
-### PASS manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells
-- titulo: Manganese dissolution from spinel cathodes during warm storage in carbonate electrolyte cells
+### PASS interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest
+- titulo: Interjections in comic strip dialogue balloons during a pie throwing contest
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest/
+- erro: nenhum
+
+### PASS photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water
+- titulo: Photocatalytic hydrogen evolution over platinum loaded titanium dioxide in methanol water mixtures
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water/
 - erro: nenhum
 
-### PASS servicing-a-petrol-mower-blade-and-air-filter-in-spring
-- titulo: Servicing a petrol mower blade and air sieve in spring
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-petrol-mower-blade-and-air-filter-in-spring/
+### PASS bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes
+- titulo: Bayesian optimisation of kiln burning schedules from sparse temperature probes
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes/
 - erro: nenhum
 
-### PASS japanese-shoen-estates-tax-exemption-medieval-land
-- titulo: Estates beyond the Tax Register: Shoen, Tax Exemption and Layered Land Rights in Medieval Japan
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/
-- erro: nenhum
-
-### PASS kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones
-- titulo: KAM torus persistence under small Hamiltonian perturbations and resonance zones
+### PASS center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems
+- titulo: Center manifold reduction and slaving of stable modes in nonlinear systems
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems/
 - erro: nenhum
 
-### PASS nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal
-- titulo: Nem um nem outro and the two doors closed in a single refusal
+### PASS voz-passiva-sintetica-and-the-houses-sold-without-a-seller
+- titulo: Voz passiva sintetica and the houses sold without a seller
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voz-passiva-sintetica-and-the-houses-sold-without-a-seller/
 - erro: nenhum
 
-### PASS hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary
-- titulo: Hypothetical conditionals in insurance adverts promising cover after burglary
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/
-- erro: nenhum
-
-### PASS oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis
-- titulo: Oxygen evolution on nickel iron oxyhydroxide anodes in alkaline water electrolysis
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/
+### PASS a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater
+- titulo: A ponto de and the riverbank about to give way under floodwater
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater/
 - erro: nenhum
