@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 20:47:48 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 20:56:37 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24732
+- catalogo_total: 24735
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 20:47:48 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21510
+- restantes: 21488
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21510
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21488
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS waiter-section-assignment-station-load-balancing-restaurant-game
-- titulo: Waiter section assignment and station load balancing in a restaurant service game: distance, party mix, bursts, quality and tips
+### PASS solution-uniqueness-verification-generated-pipe-puzzle-design
+- titulo: Solution uniqueness verification in generated pipe-connect puzzles: counting answers before shipping boards
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/waiter-section-assignment-station-load-balancing-restaurant-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/solution-uniqueness-verification-generated-pipe-puzzle-design/
 - erro: nenhum
 
-### PASS accuracy-weighted-combo-multiplier-rhythm-game-scoring-design
-- titulo: Accuracy-weighted combo multiplier design for rhythm game scoring: judgement quality, multiplier decay and player separation
+### PASS waiting-time-fairness-starvation-elevator-management-game-design
+- titulo: Waiting-time fairness and starvation in elevator management games: maximum waits, aging priority and the passenger nobody serves
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/accuracy-weighted-combo-multiplier-rhythm-game-scoring-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/waiting-time-fairness-starvation-elevator-management-game-design/
 - erro: nenhum
 
-### PASS buy-max-bulk-purchase-geometric-series-idle-clicker-design
-- titulo: Buy-max and bulk purchase in idle clicker design: the geometric series behind x1, x10 and x100 buying
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/buy-max-bulk-purchase-geometric-series-idle-clicker-design/
+### PASS letters-became-messages-epistolary-form-intertextual-rewriting-intimacy
+- titulo: Letters That Became Messages: Epistolary Form, Intertextual Rewriting, and Intimacy in Contemporary Narrative
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/letters-became-messages-epistolary-form-intertextual-rewriting-intimacy/
 - erro: nenhum
 
-### PASS checkpoint-spacing-retry-distance-frustration-platformer-design
-- titulo: Checkpoint spacing and retry distance in platform games: clear probability, repeated seconds and frustration
+### PASS score-variable-points-multipliers-high-scores-legible-number
+- titulo: The Score Variable: How Points, Multipliers, and High Scores Turn Play into a Legible Number
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/checkpoint-spacing-retry-distance-frustration-platformer-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/score-variable-points-multipliers-high-scores-legible-number/
 - erro: nenhum
 
-### PASS floor-surface-creak-noise-propagation-horror-sound-design
-- titulo: Floor surface creak noise propagation in horror sound design: wood, carpet, tile and metal as a readable instrument
+### PASS boss-door-warning-signalling-save-point-distance-metroidvania-design
+- titulo: Boss door warning signalling and save point distance in metroidvania design: redundant cues, preparation and the cost of return
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/floor-surface-creak-noise-propagation-horror-sound-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/boss-door-warning-signalling-save-point-distance-metroidvania-design/
 - erro: nenhum
 
-### PASS gaze-aversion-sanity-cost-information-horror-design
-- titulo: Gaze aversion in horror game design: sanity cost, information gain, weak points, direction and timing
+### PASS adaptive-respawn-delay-comeback-balance-fps-shooter-design
+- titulo: Adaptive respawn delay and comeback balance in FPS shooter design: deficit adjustment, presence, floors and snowball control
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/gaze-aversion-sanity-cost-information-horror-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/adaptive-respawn-delay-comeback-balance-fps-shooter-design/
 - erro: nenhum
 
-### PASS handbrake-drift-entry-weight-transfer-front-grip-recovery-racing-design
-- titulo: Handbrake drift entry in arcade racing: weight transfer, front grip recovery and release timing
+### PASS checkpoint-respawn-penalty-platformer-design
+- titulo: Checkpoint spacing and respawn penalties in 2D platformers: distance, hazard and the price of a death
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/handbrake-drift-entry-weight-transfer-front-grip-recovery-racing-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/checkpoint-respawn-penalty-platformer-design/
 - erro: nenhum
 
-### PASS irrigation-scheduling-water-budget-drought-farming-simulation-design
-- titulo: Irrigation scheduling and water budgeting under drought in farming simulation games: soil deficit, evapotranspiration and forecast risk
+### PASS comeback-window-army-trade-real-time-strategy-design
+- titulo: The comeback window in real-time strategy: favourable army trades, replacement time and the decay of a supply advantage
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/irrigation-scheduling-water-budget-drought-farming-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/comeback-window-army-trade-real-time-strategy-design/
 - erro: nenhum
 
-### PASS landing-buffer-window-refresh-rate-platformer-jump-design
-- titulo: The landing buffer window in platformer jump design: milliseconds, refresh rate, latency and accessible timing
+### PASS control-groups-selection-memory-real-time-strategy-design
+- titulo: Control groups and selection memory in real-time strategy: recall cost, accidental overwriting and the limit of groups
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/landing-buffer-window-refresh-rate-platformer-jump-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/control-groups-selection-memory-real-time-strategy-design/
 - erro: nenhum
 
-### PASS livestock-production-cycles-feed-conversion-farming-simulation-design
-- titulo: Livestock production cycles in farming simulation games: gestation, lactation curves, egg rhythms, feed conversion, welfare and barn capacity
+### PASS daily-nonogram-streak-archive-catchup-calendar-design
+- titulo: Daily nonogram streaks and the archive: streak survival, grace days, catch-up calendars and the pressure to return
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/livestock-production-cycles-feed-conversion-farming-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/daily-nonogram-streak-archive-catchup-calendar-design/
 - erro: nenhum
 
-### PASS mixed-use-zoning-ground-floor-retail-demand-spillover-city-builder-design
-- titulo: Mixed-use zoning and ground-floor retail demand spillover in a city builder: catchment, vacancy, amenity, noise and delivery
+### PASS disaster-warning-lead-time-evacuation-capacity-simulation-design
+- titulo: Disaster warning lead time and evacuation capacity in management simulation: compliance, false alarms, trust and shelter limits
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mixed-use-zoning-ground-floor-retail-demand-spillover-city-builder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/disaster-warning-lead-time-evacuation-capacity-simulation-design/
 - erro: nenhum
 
-### PASS multiball-lock-release-sequencing-pinball-design
-- titulo: Multiball lock release sequencing in pinball design: release order, rhythm, add-a-ball timing and divided attention
+### PASS escape-room-puzzle-hint-economy-escalating-reveal-costs-design
+- titulo: Escape-room puzzle hint economy: escalating reveal costs, hint currency, time saved, score penalties and abandonment
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/multiball-lock-release-sequencing-pinball-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/escape-room-puzzle-hint-economy-escalating-reveal-costs-design/
 - erro: nenhum
 
-### PASS one-way-pairs-turning-restrictions-arterial-capacity-city-builder-design
-- titulo: One-way street pairs and turning restrictions: arterial capacity, circuity and local access in city-builder traffic networks
+### PASS falling-block-puzzle-gravity-speed-difficulty-curve-design
+- titulo: Falling-block puzzle gravity and speed: difficulty curve design through lock delay, movement timing and decision time per piece
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/one-way-pairs-turning-restrictions-arterial-capacity-city-builder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/falling-block-puzzle-gravity-speed-difficulty-curve-design/
 - erro: nenhum
 
-### PASS seismic-retrofit-prioritisation-older-building-stock-city-builder-design
-- titulo: Seismic retrofit prioritisation of older building stock in a city builder: fragility, occupancy, benefit-cost ranking, equity, subsidies and displacement
+### PASS map-callout-naming-communication-fps-shooter-design
+- titulo: Map callout naming and communication in FPS shooter design: brevity, phonetic uniqueness, set size and mislocation risk
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/seismic-retrofit-prioritisation-older-building-stock-city-builder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/map-callout-naming-communication-fps-shooter-design/
 - erro: nenhum
 
-### PASS slope-momentum-conservation-downhill-speed-platformer-design
-- titulo: Slope momentum in platformer design: downhill speed gain, uphill loss, transitions and readable caps
+### PASS map-completion-percentage-denominator-secret-rooms-metroidvania-design
+- titulo: The denominator of map completion percentage in metroidvania design: secret rooms, increments per room, rounding and the meaning of 100 percent
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/slope-momentum-conservation-downhill-speed-platformer-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/map-completion-percentage-denominator-secret-rooms-metroidvania-design/
 - erro: nenhum
 
-### PASS syncopation-offbeat-density-chart-rhythm-game-design
-- titulo: Syncopation and offbeat density in rhythm game charts: pricing notes away from the strong beat
+### PASS moving-platform-synchronisation-platformer-design
+- titulo: Moving platform synchronisation in platformer design: phase offsets, safe windows and the cost of waiting
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/syncopation-offbeat-density-chart-rhythm-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/moving-platform-synchronisation-platformer-design/
 - erro: nenhum
 
-### PASS tilt-through-bonus-loss-penalty-structure-pinball-design
-- titulo: The price of one nudge too many: tilt-through bonus loss and penalty structure in pinball design
+### PASS on-call-cover-absenteeism-reserve-pool-staffing-simulation-design
+- titulo: On-call cover and absenteeism in staffing simulation design: sizing the reserve pool against uncovered service
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/tilt-through-bonus-loss-penalty-structure-pinball-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/on-call-cover-absenteeism-reserve-pool-staffing-simulation-design/
 - erro: nenhum
 
-### PASS tyre-temperature-window-flat-spot-lockup-thermal-wear-racing-design
-- titulo: The tyre temperature window in racing simulation games: lock-up flat-spotting, thermal wear, vibration and recovery
+### PASS player-career-transfer-request-release-clause-game-design
+- titulo: Player career mode transfer requests and release clauses: loyalty, promised minutes and athlete agency in football games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/tyre-temperature-window-flat-spot-lockup-thermal-wear-racing-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/player-career-transfer-request-release-clause-game-design/
 - erro: nenhum
 
-### PASS wall-slide-friction-cling-duration-platformer-descent-design
-- titulo: Wall slide friction and cling duration in platformer descent design: terminal speed, entry damping, wall angle and readable grip
+### PASS recoil-pattern-spray-control-fps-shooter-design
+- titulo: Recoil patterns and spray control in FPS design: deterministic patterns, random dispersion, burst discipline and the learning curve
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/wall-slide-friction-cling-duration-platformer-descent-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/recoil-pattern-spray-control-fps-shooter-design/
 - erro: nenhum
 
-### PASS water-pressure-zones-elevation-pumping-coverage-city-builder-design
-- titulo: Water pressure zones, elevation and pumping: utility coverage by compliant pressure in a city builder
+### PASS repeat-sprint-fatigue-pace-decay-football-game-design
+- titulo: Repeat-sprint fatigue and pace decay in football video games: pricing the next sprint
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/water-pressure-zones-elevation-pumping-coverage-city-builder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/repeat-sprint-fatigue-pace-decay-football-game-design/
 - erro: nenhum
 
-### PASS elevator-dispatch-algorithms-waiting-time-puzzle-game-design
-- titulo: Elevator dispatch algorithms as puzzle mechanics: nearest-car, estimated time of arrival and destination grouping in management games
+### PASS roguelike-secret-room-placement-wall-tell-discovery-design
+- titulo: Secret room placement and wall tells in roguelike dungeons: candidate pools, checking costs and discoverable secrets
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/elevator-dispatch-algorithms-waiting-time-puzzle-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/roguelike-secret-room-placement-wall-tell-discovery-design/
 - erro: nenhum
 
-### PASS flow-front-speed-timing-pressure-pipe-puzzle-design
-- titulo: The advancing front: countdowns, escalation curves and speed-up buttons in pipe-routing puzzle games
+### PASS roguelike-seed-stream-splitting-subsystem-rng-independence-design
+- titulo: Seed stream splitting in roguelike run generation: subsystem RNG independence, change isolation and reproducible runs
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/flow-front-speed-timing-pressure-pipe-puzzle-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/roguelike-seed-stream-splitting-subsystem-rng-independence-design/
 - erro: nenhum
 
-### PASS leak-penalties-spill-scoring-pipe-puzzle-design
-- titulo: Leak penalties and spill scoring in pipe-connect puzzle games: pricing the open end
+### PASS roguelite-meta-upgrade-refund-respec-experimentation-design
+- titulo: Meta-upgrade refunds and respec in roguelite progression: experimentation cost, sunk-cost lock-in and arbitrage control
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/leak-penalties-spill-scoring-pipe-puzzle-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/roguelite-meta-upgrade-refund-respec-experimentation-design/
 - erro: nenhum
 
-### PASS peak-demand-surge-capacity-traffic-management-game-design
-- titulo: Peak demand and surge capacity in traffic management games: rush-hour waves, reserve lanes and spreading the peak
+### PASS sliding-block-puzzle-undo-stack-branching-recovery-design
+- titulo: Sliding-block puzzle undo stack design: stack depth, state memory, deadlock recovery, restart cost and branching
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/peak-demand-surge-capacity-traffic-management-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/sliding-block-puzzle-undo-stack-branching-recovery-design/
 - erro: nenhum
 
-### PASS pipe-tile-rotation-cost-orientation-states-puzzle-design
-- titulo: Quarter turns and connected pipes: rotation cost, orientation states and error recovery in pipe-connect puzzles
+### PASS wall-jump-stamina-budget-platformer-design
+- titulo: Wall-jump stamina budgets in 2D platformers: grip drain, jump cost and reachable shaft height
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/pipe-tile-rotation-cost-orientation-states-puzzle-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/wall-jump-stamina-budget-platformer-design/
 - erro: nenhum
