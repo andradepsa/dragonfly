@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 20:40:49 -03",
+  "gerado_em": "2026-12-28 20:47:48 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24729,
+    "catalogo_total": 24732,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21532
+    "restantes": 21510
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21532",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21510",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "exam-candidates-phone-silence-rule-dawn-public-library",
-      "title": "Exam candidates reading a phone silence rule at dawn in a public library",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/exam-candidates-phone-silence-rule-dawn-public-library/",
+      "slug": "waiter-section-assignment-station-load-balancing-restaurant-game",
+      "title": "Waiter section assignment and station load balancing in a restaurant service game: distance, party mix, bursts, quality and tips",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/waiter-section-assignment-station-load-balancing-restaurant-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "airlock-cycling-eva-suit-consumables-scheduling-orbital-habitat-design",
-      "title": "The door is not free: airlock cycling and EVA suit consumables scheduling in orbital habitat management games",
+      "slug": "accuracy-weighted-combo-multiplier-rhythm-game-scoring-design",
+      "title": "Accuracy-weighted combo multiplier design for rhythm game scoring: judgement quality, multiplier decay and player separation",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/airlock-cycling-eva-suit-consumables-scheduling-orbital-habitat-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/accuracy-weighted-combo-multiplier-rhythm-game-scoring-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "artifact-condition-decay-restoration-loan-rotation-museum-tycoon-design",
-      "title": "Spending the object to show it: artifact condition decay, restoration, loan rotation and storage-versus-display decisions in museum tycoon design",
+      "slug": "buy-max-bulk-purchase-geometric-series-idle-clicker-design",
+      "title": "Buy-max and bulk purchase in idle clicker design: the geometric series behind x1, x10 and x100 buying",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/artifact-condition-decay-restoration-loan-rotation-museum-tycoon-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/buy-max-bulk-purchase-geometric-series-idle-clicker-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "bioluminescent-wayfinding-darkness-visibility-undersea-game-design",
-      "title": "Reading the dark: bioluminescence, darkness budgets and wayfinding in undersea exploration games",
+      "slug": "checkpoint-spacing-retry-distance-frustration-platformer-design",
+      "title": "Checkpoint spacing and retry distance in platform games: clear probability, repeated seconds and frustration",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/bioluminescent-wayfinding-darkness-visibility-undersea-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/checkpoint-spacing-retry-distance-frustration-platformer-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "bouldering-grade-calibration-beta-attempts-game-design",
-      "title": "Grades are promises: bouldering grade calibration, beta discovery and attempt budgets in climbing game design",
+      "slug": "floor-surface-creak-noise-propagation-horror-sound-design",
+      "title": "Floor surface creak noise propagation in horror sound design: wood, carpet, tile and metal as a readable instrument",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/bouldering-grade-calibration-beta-attempts-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/floor-surface-creak-noise-propagation-horror-sound-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "chart-plotting-dead-reckoning-bearing-fix-navigation-game-design",
-      "title": "Chart plotting, dead reckoning and bearing fixes in maritime navigation games: compass bearings, running fixes, set and drift as a core loop",
+      "slug": "gaze-aversion-sanity-cost-information-horror-design",
+      "title": "Gaze aversion in horror game design: sanity cost, information gain, weak points, direction and timing",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/chart-plotting-dead-reckoning-bearing-fix-navigation-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/gaze-aversion-sanity-cost-information-horror-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "closed-loop-water-recycling-recovery-orbital-habitat-design",
-      "title": "Closed-loop water recycling in orbital habitat management games: urine, condensate, brine and the price of cleanliness",
+      "slug": "handbrake-drift-entry-weight-transfer-front-grip-recovery-racing-design",
+      "title": "Handbrake drift entry in arcade racing: weight transfer, front grip recovery and release timing",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/closed-loop-water-recycling-recovery-orbital-habitat-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/handbrake-drift-entry-weight-transfer-front-grip-recovery-racing-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "exhibit-theme-synergy-adjacency-buzz-museum-tycoon-design",
-      "title": "Neighbours make the museum: exhibit theme synergy, adjacency scoring and buzz in museum tycoon design",
+      "slug": "irrigation-scheduling-water-budget-drought-farming-simulation-design",
+      "title": "Irrigation scheduling and water budgeting under drought in farming simulation games: soil deficit, evapotranspiration and forecast risk",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/exhibit-theme-synergy-adjacency-buzz-museum-tycoon-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/irrigation-scheduling-water-budget-drought-farming-simulation-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "fog-signal-sound-ranging-lighthouse-navigation-game-design",
-      "title": "Fog signal and sound-signal navigation in lighthouse-keeping games: horn characteristics, bearing by ear and flash-to-blast ranging",
+      "slug": "landing-buffer-window-refresh-rate-platformer-jump-design",
+      "title": "The landing buffer window in platformer jump design: milliseconds, refresh rate, latency and accessible timing",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-signal-sound-ranging-lighthouse-navigation-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/landing-buffer-window-refresh-rate-platformer-jump-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "grip-stamina-rest-spacing-route-reading-climbing-game-design",
-      "title": "Burning forearms, readable walls: grip stamina, rest spacing and route reading in climbing game design",
+      "slug": "livestock-production-cycles-feed-conversion-farming-simulation-design",
+      "title": "Livestock production cycles in farming simulation games: gestation, lactation curves, egg rhythms, feed conversion, welfare and barn capacity",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grip-stamina-rest-spacing-route-reading-climbing-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/livestock-production-cycles-feed-conversion-farming-simulation-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "hydrothermal-vent-ecosystem-sampling-expedition-game-design",
-      "title": "Reading the gradient: hydrothermal vent ecosystem sampling in undersea expedition game design",
+      "slug": "mixed-use-zoning-ground-floor-retail-demand-spillover-city-builder-design",
+      "title": "Mixed-use zoning and ground-floor retail demand spillover in a city builder: catchment, vacancy, amenity, noise and delivery",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/hydrothermal-vent-ecosystem-sampling-expedition-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mixed-use-zoning-ground-floor-retail-demand-spillover-city-builder-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "lighthouse-keeper-shift-routine-lamp-maintenance-game-design",
-      "title": "Lighthouse keeper shift routine and lamp-maintenance gameplay: night watches, oil, wick and lens care, weather logging, fatigue and routine as game systems",
+      "slug": "multiball-lock-release-sequencing-pinball-design",
+      "title": "Multiball lock release sequencing in pinball design: release order, rhythm, add-a-ball timing and divided attention",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/lighthouse-keeper-shift-routine-lamp-maintenance-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/multiball-lock-release-sequencing-pinball-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "lighthouse-light-character-identification-navigation-game-design",
-      "title": "Lighthouse light-character identification gameplay: flash patterns, occulting and isophase characters at sea",
+      "slug": "one-way-pairs-turning-restrictions-arterial-capacity-city-builder-design",
+      "title": "One-way street pairs and turning restrictions: arterial capacity, circuity and local access in city-builder traffic networks",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/lighthouse-light-character-identification-navigation-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/one-way-pairs-turning-restrictions-arterial-capacity-city-builder-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "oxygen-endurance-return-margin-submersible-exploration-game-design",
-      "title": "The price of getting home: oxygen, endurance and the turn-back decision in submersible exploration games",
+      "slug": "seismic-retrofit-prioritisation-older-building-stock-city-builder-design",
+      "title": "Seismic retrofit prioritisation of older building stock in a city builder: fragility, occupancy, benefit-cost ranking, equity, subsidies and displacement",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/oxygen-endurance-return-margin-submersible-exploration-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/seismic-retrofit-prioritisation-older-building-stock-city-builder-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "oxygen-generation-carbon-dioxide-scrubbing-balance-orbital-habitat-design",
-      "title": "The breathing machine: oxygen generation and carbon-dioxide scrubbing balance in space station life-support management games",
+      "slug": "slope-momentum-conservation-downhill-speed-platformer-design",
+      "title": "Slope momentum in platformer design: downhill speed gain, uphill loss, transitions and readable caps",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/oxygen-generation-carbon-dioxide-scrubbing-balance-orbital-habitat-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/slope-momentum-conservation-downhill-speed-platformer-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "queen-rearing-swarm-split-genetic-selection-apiary-game-design",
-      "title": "Breeding without bottlenecks: queen rearing, swarm splits and genetic selection in apiary game design",
+      "slug": "syncopation-offbeat-density-chart-rhythm-game-design",
+      "title": "Syncopation and offbeat density in rhythm game charts: pricing notes away from the strong beat",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/queen-rearing-swarm-split-genetic-selection-apiary-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/syncopation-offbeat-density-chart-rhythm-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "radiator-heat-rejection-eclipse-cycle-thermal-orbital-habitat-design",
-      "title": "Breathing with the orbit: radiator heat rejection, eclipse-cycle scheduling and thermal control in space station management games",
+      "slug": "tilt-through-bonus-loss-penalty-structure-pinball-design",
+      "title": "The price of one nudge too many: tilt-through bonus loss and penalty structure in pinball design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/radiator-heat-rejection-eclipse-cycle-thermal-orbital-habitat-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tilt-through-bonus-loss-penalty-structure-pinball-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "resewing-signatures-thread-tension-opening-angle-bookbinding-repair-game-design",
-      "title": "Sewn neither loose nor tight: thread tension, opening angle and signature resewing in bookbinding repair game design",
+      "slug": "tyre-temperature-window-flat-spot-lockup-thermal-wear-racing-design",
+      "title": "The tyre temperature window in racing simulation games: lock-up flat-spotting, thermal wear, vibration and recovery",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/resewing-signatures-thread-tension-opening-angle-bookbinding-repair-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tyre-temperature-window-flat-spot-lockup-thermal-wear-racing-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "torn-page-fragment-reassembly-edge-matching-text-continuity-archive-restoration-game-design",
-      "title": "Islands of certainty: torn page fragment reassembly, edge matching and text continuity in archive restoration game design",
+      "slug": "wall-slide-friction-cling-duration-platformer-descent-design",
+      "title": "Wall slide friction and cling duration in platformer descent design: terminal speed, entry damping, wall angle and readable grip",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/torn-page-fragment-reassembly-edge-matching-text-continuity-archive-restoration-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/wall-slide-friction-cling-duration-platformer-descent-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "varroa-mite-threshold-treatment-timing-colony-health-game-design",
-      "title": "Count before you treat: Varroa mite thresholds, brood-cycle timing and resistance as a colony-health strategy game",
+      "slug": "water-pressure-zones-elevation-pumping-coverage-city-builder-design",
+      "title": "Water pressure zones, elevation and pumping: utility coverage by compliant pressure in a city builder",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/varroa-mite-threshold-treatment-timing-colony-health-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/water-pressure-zones-elevation-pumping-coverage-city-builder-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "visitor-flow-gallery-congestion-dwell-time-museum-tycoon-design",
-      "title": "The masterpiece in the doorway: visitor flow, gallery congestion and dwell time in museum tycoon design",
+      "slug": "elevator-dispatch-algorithms-waiting-time-puzzle-game-design",
+      "title": "Elevator dispatch algorithms as puzzle mechanics: nearest-car, estimated time of arrival and destination grouping in management games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/visitor-flow-gallery-congestion-dwell-time-museum-tycoon-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/elevator-dispatch-algorithms-waiting-time-puzzle-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "waggle-dance-vector-decoding-foraging-communication-game-design",
-      "title": "Reading the dance: waggle dance vector decoding as a foraging communication puzzle game",
+      "slug": "flow-front-speed-timing-pressure-pipe-puzzle-design",
+      "title": "The advancing front: countdowns, escalation curves and speed-up buttons in pipe-routing puzzle games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/waggle-dance-vector-decoding-foraging-communication-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/flow-front-speed-timing-pressure-pipe-puzzle-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "wild-pollinator-habitat-corridor-nesting-conservation-game-design",
-      "title": "Living routes: wild pollinator habitat corridors, nesting sites and pesticide-drift timing in landscape conservation game design",
+      "slug": "leak-penalties-spill-scoring-pipe-puzzle-design",
+      "title": "Leak penalties and spill scoring in pipe-connect puzzle games: pricing the open end",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/wild-pollinator-habitat-corridor-nesting-conservation-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/leak-penalties-spill-scoring-pipe-puzzle-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "parcel-locker-placement-coverage-pickup-network-game-design",
-      "title": "Equal sites, unequal banks: parcel locker placement and pickup coverage in a postal network game",
+      "slug": "peak-demand-surge-capacity-traffic-management-game-design",
+      "title": "Peak demand and surge capacity in traffic management games: rush-hour waves, reserve lanes and spreading the peak",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/parcel-locker-placement-coverage-pickup-network-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/peak-demand-surge-capacity-traffic-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "rural-postbox-collection-relay-scheduling-postal-game-design",
-      "title": "Rural postbox collection and relay scheduling in a postal network game: cutoff slack, handoffs, weather delay and low-volume fairness",
+      "slug": "pipe-tile-rotation-cost-orientation-states-puzzle-design",
+      "title": "Quarter turns and connected pipes: rotation cost, orientation states and error recovery in pipe-connect puzzles",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/rural-postbox-collection-relay-scheduling-postal-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/pipe-tile-rotation-cost-orientation-states-puzzle-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
