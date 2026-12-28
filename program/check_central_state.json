@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24705,
+  "catalog_total": 24706,
   "checked_total": 24472,
-  "failed": 21313,
-  "passed": 3159,
-  "remaining_never_checked": 233,
-  "updated_at": "2026-12-28T23:25:35Z"
+  "failed": 21288,
+  "passed": 3184,
+  "remaining_never_checked": 234,
+  "updated_at": "2026-12-28T23:32:18Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -15375,15 +15375,12 @@
   },
   "ancient-dna-genome-sequencing-coverage-contamination-dinosaur-park-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ancient-dna-genome-sequencing-coverage-contamination-dinosaur-park-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ancient-dna-genome-sequencing-coverage-contamination-dinosaur-park-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ancient-dna-genome-sequencing-coverage-contamination-dinosaur-park-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "f150c15ccbb05496",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borrowed genomes: ancient DNA degradation, contamination, coverage and gap-filling in dinosaur park game design"
   },
   "ancient-dna-neanderthal-admixture-human-genomes": {
@@ -59917,15 +59914,12 @@
   },
   "chess960-starting-position-opening-theory-balance-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/chess960-starting-position-opening-theory-balance-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/chess960-starting-position-opening-theory-balance-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/chess960-starting-position-opening-theory-balance-design/"
-   ],
+   "errors": [],
    "fingerprint": "ec3b95d56a9b598d",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nine hundred sixty first moves: starting-position structure, opening theory and balance in Chess960 design"
   },
   "chestnut-blight-cankers-girdling-coppice-trunks-year-after-year": {
@@ -90280,15 +90274,12 @@
   },
   "difficulty-calibration-solve-time-escape-rate-puzzle-room-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/difficulty-calibration-solve-time-escape-rate-puzzle-room-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/difficulty-calibration-solve-time-escape-rate-puzzle-room-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/difficulty-calibration-solve-time-escape-rate-puzzle-room-design/"
-   ],
+   "errors": [],
    "fingerprint": "412382329b3c5f0e",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calibrating the locked door: solve-time distributions, escape-rate targets and adaptive difficulty in escape room design"
   },
   "diffraction-grating-resolving-power-order-groove-number-angular-dispersion": {
@@ -102793,15 +102784,12 @@
   },
   "engine-evaluation-self-play-variant-playtesting-chess-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/engine-evaluation-self-play-variant-playtesting-chess-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/engine-evaluation-self-play-variant-playtesting-chess-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/engine-evaluation-self-play-variant-playtesting-chess-design/"
-   ],
+   "errors": [],
    "fingerprint": "de933bc64dc2ed14",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Engines at the playtest table: self-play evaluation of chess and abstract-strategy variants"
   },
   "engine-licensing-and-royalty-models-unreal-royalties-unity-seats-and-custom-engines": {
@@ -111417,15 +111405,12 @@
   },
   "fairy-piece-mobility-value-balance-chess-variant-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fairy-piece-mobility-value-balance-chess-variant-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fairy-piece-mobility-value-balance-chess-variant-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fairy-piece-mobility-value-balance-chess-variant-design/"
-   ],
+   "errors": [],
    "fingerprint": "cfeaf20499d0cece",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What is a fairy piece worth? Mobility, colour and crowding in chess variant design"
   },
   "fairy-tale-retellings-and-dark-twists-princesses-wolves-and-revised-endings": {
@@ -125879,15 +125864,12 @@
   },
   "gate-assignment-turnaround-management-airport-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gate-assignment-turnaround-management-airport-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gate-assignment-turnaround-management-airport-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gate-assignment-turnaround-management-airport-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "57a2a8e5bb64c94d",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whose gate is it anyway: gate assignment and turnaround management in airport management games"
   },
   "gated-communities-fear-urban-segregation": {
@@ -141723,15 +141705,12 @@
   },
   "higher-or-lower-number-guessing-game-feedback-interval-uncertainty": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/higher-or-lower-number-guessing-game-feedback-interval-uncertainty/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/higher-or-lower-number-guessing-game-feedback-interval-uncertainty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/higher-or-lower-number-guessing-game-feedback-interval-uncertainty/"
-   ],
+   "errors": [],
    "fingerprint": "114b15c576604e50",
    "published_at": "2026-12-25T16:08:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Higher or Lower: The Number-Guessing Game, Feedback, and the Pleasure of a Shrinking Interval"
   },
   "higher-order-evidence-epistemic-akrasia": {
@@ -191322,15 +191301,12 @@
   },
   "naval-broadside-combat-wind-positioning-sail-damage-pirate-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/naval-broadside-combat-wind-positioning-sail-damage-pirate-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/naval-broadside-combat-wind-positioning-sail-damage-pirate-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/naval-broadside-combat-wind-positioning-sail-damage-pirate-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "29b90b3dba3ecd4e",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wind before broadsides: weather gauge, tacking, rake shots and sail damage in pirate game design"
   },
   "navier-stokes-turbulence-kolmogorov": {
@@ -215243,15 +215219,12 @@
   },
   "platform-allocation-length-dwell-reoccupation-crowding-late-change-station-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/platform-allocation-length-dwell-reoccupation-crowding-late-change-station-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/platform-allocation-length-dwell-reoccupation-crowding-late-change-station-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/platform-allocation-length-dwell-reoccupation-crowding-late-change-station-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "594286cf1b19ff0d",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Which platform, for how long, and who pays: platform allocation, train length, dwell, reoccupation, crowding and late changes in a train-station management game"
   },
   "platform-certification-and-console-approval-technical-requirements-patches-and-submission-qu": {
@@ -218567,15 +218540,12 @@
   },
   "port-economy-rum-sugar-prices-smuggling-pirate-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/port-economy-rum-sugar-prices-smuggling-pirate-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/port-economy-rum-sugar-prices-smuggling-pirate-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/port-economy-rum-sugar-prices-smuggling-pirate-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "8209f6e4edaf77fc",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rum, sugar and stale rumours: port economies, smuggling and reputation in pirate game design"
   },
   "port-rail-warehouse-buffer-wagon-turnaround-village-city-growth-audit-geography": {
@@ -230009,15 +229979,12 @@
   },
   "rare-book-exhibition-light-budget-lux-hours-case-microclimate-facsimile-library-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rare-book-exhibition-light-budget-lux-hours-case-microclimate-facsimile-library-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rare-book-exhibition-light-budget-lux-hours-case-microclimate-facsimile-library-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rare-book-exhibition-light-budget-lux-hours-case-microclimate-facsimile-library-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "52ab6bd1ff56cac7",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spending light like money: rare book exhibition, light budget in lux-hours, case microclimate, rotation and facsimile substitution in library game design"
   },
   "rare-decays-beyond-standard-model": {
@@ -230429,15 +230396,12 @@
   },
   "reactionary-delay-propagation-recovery-airport-airline-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/reactionary-delay-propagation-recovery-airport-airline-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/reactionary-delay-propagation-recovery-airport-airline-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/reactionary-delay-propagation-recovery-airport-airline-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "ac2232586a50a498",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When one late aircraft ruins the day: delay propagation and recovery decisions in airport and airline management games"
   },
   "reactive-dog-caseload-trainer-specialisation-dog-training-academy-management-game-design": {
@@ -242603,15 +242567,12 @@
   },
   "runway-scheduling-wake-turbulence-interleaving-airport-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/runway-scheduling-wake-turbulence-interleaving-airport-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/runway-scheduling-wake-turbulence-interleaving-airport-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/runway-scheduling-wake-turbulence-interleaving-airport-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "cab19ea9fec6e6c7",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One strip, two queues: runway scheduling, wake turbulence separation and arrival-departure interleaving in airport management games"
   },
   "rural-bus-passengers-timetable-cuts-isolation-non-drivers": {
@@ -251381,15 +251342,12 @@
   },
   "seed-depth-spacing-emergence-uniformity-planter-calibration-farming-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/seed-depth-spacing-emergence-uniformity-planter-calibration-farming-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/seed-depth-spacing-emergence-uniformity-planter-calibration-farming-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/seed-depth-spacing-emergence-uniformity-planter-calibration-farming-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "4382ad1b31e5219d",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Four centimetres deep and evenly spaced: seed depth, spacing, emergence uniformity and planter calibration in farming game design"
   },
   "seed-dispersal-animals-fruit-forests-and-regeneration": {
@@ -256870,15 +256828,12 @@
   },
   "sightline-audibility-lighting-witness-statement-verification-detective-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sightline-audibility-lighting-witness-statement-verification-detective-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sightline-audibility-lighting-witness-statement-verification-detective-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sightline-audibility-lighting-witness-statement-verification-detective-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "59abcf80f644cc75",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Could the witness really see that? Sightlines, lighting and audibility in detective games"
   },
   "sigier-brabant-double-truth-condemnation-1277": {
@@ -277832,15 +277787,12 @@
   },
   "team-roles-communication-bottlenecks-escape-room-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/team-roles-communication-bottlenecks-escape-room-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/team-roles-communication-bottlenecks-escape-room-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/team-roles-communication-bottlenecks-escape-room-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "0df6fb1da0f6af7b",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Who searches, who solves, who speaks: team roles, communication bottlenecks and parallel work in escape room game design"
   },
   "teatro-arena-forum-theatre-collective-creation-dictatorship-1953-1971": {
@@ -279221,15 +279173,12 @@
   },
   "terminus-turnaround-rolling-stock-crew-rostering-train-station-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/terminus-turnaround-rolling-stock-crew-rostering-train-station-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/terminus-turnaround-rolling-stock-crew-rostering-train-station-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/terminus-turnaround-rolling-stock-crew-rostering-train-station-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "82c3242caad47c43",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The pause that runs the railway: terminus turnaround, spare trainsets, step-back crews and overnight stabling in a train-station management game"
   },
   "termite-asexual-queen-succession-parthenogenesis-colonies": {
@@ -282449,15 +282398,12 @@
   },
   "thermocline-layer-shadow-zone-convergence-path-depth-choice-submarine-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/thermocline-layer-shadow-zone-convergence-path-depth-choice-submarine-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/thermocline-layer-shadow-zone-convergence-path-depth-choice-submarine-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/thermocline-layer-shadow-zone-convergence-path-depth-choice-submarine-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "a22153f8a7f2777d",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hiding under the layer, betrayed by the ring: thermocline shadow zones, convergence paths and depth choice in submarine games"
   },
   "thermococcus-kodakarensis-genetics-hyperthermophile-model": {
@@ -286575,15 +286521,12 @@
   },
   "track-maintenance-possessions-wear-inspection-speed-restrictions-railway-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/track-maintenance-possessions-wear-inspection-speed-restrictions-railway-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/track-maintenance-possessions-wear-inspection-speed-restrictions-railway-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/track-maintenance-possessions-wear-inspection-speed-restrictions-railway-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "229b4ec2d9c5a2eb",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Closing the line to save it: track maintenance possessions, wear, inspection and speed restrictions in a railway management game"
   },
   "tracking-shadows-on-museum-walls-to-teach-rotation-and-apparent-solar-motion": {
@@ -286953,15 +286896,12 @@
   },
   "training-camps-periodisation-sparring-load-boxing-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/training-camps-periodisation-sparring-load-boxing-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/training-camps-periodisation-sparring-load-boxing-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/training-camps-periodisation-sparring-load-boxing-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "a266218db2b88372",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peaking on time: training camps, periodisation, sparring load and tapering in boxing management game design"
   },
   "training-sweet-peas-up-a-wigwam-of-hazel-rods": {
@@ -288119,15 +288059,12 @@
   },
   "treasure-map-clues-landmark-navigation-digging-pirate-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/treasure-map-clues-landmark-navigation-digging-pirate-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/treasure-map-clues-landmark-navigation-digging-pirate-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/treasure-map-clues-landmark-navigation-digging-pirate-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "8c2ebfa487a82bc8",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dig here: landmark clues, bearings, false maps and rival hunters in pirate treasure game design"
   },
   "treasure-ships-of-zheng-he-and-ming-voyages-across-the-indian-ocean": {
@@ -288569,15 +288506,12 @@
   },
   "triage-acuity-score-waiting-deterioration-reassessment-hospital-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/triage-acuity-score-waiting-deterioration-reassessment-hospital-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/triage-acuity-score-waiting-deterioration-reassessment-hospital-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/triage-acuity-score-waiting-deterioration-reassessment-hospital-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "52fae17ba1e70675",
    "published_at": "2026-12-25T16:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sorting the waiting room: acuity scores, deterioration while waiting and reassessment timers in a hospital triage game"
   },
   "triage-ventilators-age-fairness-criteria": {
@@ -292171,15 +292105,12 @@
   },
   "undercut-overcut-pit-window-out-lap-traffic-rejoin-racing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/undercut-overcut-pit-window-out-lap-traffic-rejoin-racing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/undercut-overcut-pit-window-out-lap-traffic-rejoin-racing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/undercut-overcut-pit-window-out-lap-traffic-rejoin-racing-design/"
-   ],
+   "errors": [],
    "fingerprint": "9e2e40ee32d6936d",
    "published_at": "2026-12-25T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pit early or stay out: undercut and overcut timing, fresh-tyre out-laps, traffic rejoins and dirty air in racing game design"
   },
   "underdetermination-theory-choice-and-empirical-equivalence": {
@@ -297606,15 +297537,12 @@
   },
   "visitor-education-misconception-correction-dinosaur-park-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/visitor-education-misconception-correction-dinosaur-park-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/visitor-education-misconception-correction-dinosaur-park-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/visitor-education-misconception-correction-dinosaur-park-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "2b0b3694d2e3ebbf",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guests who arrived wrong: visitor education, misconception correction and science communication in dinosaur park game design"
   },
   "visitor-flow-gallery-congestion-dwell-time-museum-tycoon-design": {
@@ -302136,15 +302064,12 @@
   },
   "weight-classes-weigh-in-rehydration-boxing-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weight-classes-weigh-in-rehydration-boxing-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:32:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/weight-classes-weigh-in-rehydration-boxing-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/weight-classes-weigh-in-rehydration-boxing-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "cab72c0a2d0382e9",
    "published_at": "2026-12-25T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Making weight: weigh-in timing, rapid weight cutting and rehydration in boxing management game design"
   },
   "weight-high-mountain-summit": {
