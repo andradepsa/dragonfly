@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 21:00:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 21:05:35 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 21:00:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21463
+- restantes: 21438
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21463
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21438
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS grandfather-granddaughter-assembling-corner-shelf-numbered-panels
-- titulo: Grandfather and granddaughter assembling a corner shelf from numbered panels
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/grandfather-granddaughter-assembling-corner-shelf-numbered-panels/
+### PASS junction-conflict-capacity-signalling-transport-tycoon-design
+- titulo: Junction conflict capacity and signalling in transport tycoon design: headway, throat occupancy and the price of waiting
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/junction-conflict-capacity-signalling-transport-tycoon-design/
 - erro: nenhum
 
-### PASS air-traffic-control-sequencing-radio-workload-flight-simulation-design
-- titulo: Air traffic control sequencing and radio workload in flight simulation design: planning the order without saturating the frequency
+### PASS line-design-spacing-skateboarding-game-park-route-design
+- titulo: Line design spacing in skateboarding game park route design: obstacle rhythm, setup distance and readable routes
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/air-traffic-control-sequencing-radio-workload-flight-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/line-design-spacing-skateboarding-game-park-route-design/
 - erro: nenhum
 
-### PASS battle-mode-arena-elimination-kart-racing-design
-- titulo: Battle mode arena elimination in kart racing: arena size, player density, elimination pace and the spectator wait
+### PASS mode-ladder-timer-extension-pinball-table-mode-design
+- titulo: Mode ladder and timer extension in pinball table mode design: shot-earned time, wizard mode progression and the allocation of urgency
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/battle-mode-arena-elimination-kart-racing-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/mode-ladder-timer-extension-pinball-table-mode-design/
 - erro: nenhum
 
-### PASS beekeeping-pollination-honey-yield-farming-simulation-design
-- titulo: Beekeeping, pollination and honey yield in farming simulation design: radius, flowers and the value of placement
+### PASS multiball-ball-save-jackpot-risk-pinball-design
+- titulo: Multiball ball save and jackpot risk in pinball design: drain hazard, jackpot sequences and the super jackpot threshold
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/beekeeping-pollination-honey-yield-farming-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/multiball-ball-save-jackpot-risk-pinball-design/
 - erro: nenhum
 
-### PASS block-retention-decay-defensive-timing-card-battler-design
-- titulo: Block retention, decay and defensive timing in card battler design: expiry, armour and the price of waiting
+### PASS recipe-timing-windows-doneness-cooking-game-design
+- titulo: Recipe timing windows in cooking game design: doneness bands, burn risk and readable urgency
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/block-retention-decay-defensive-timing-card-battler-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/recipe-timing-windows-doneness-cooking-game-design/
 - erro: nenhum
 
-### PASS card-upgrade-branching-smith-choice-deckbuilder-design
-- titulo: Card upgrade branching and the smith choice in deckbuilder design: forging futures at the campfire
+### PASS rollback-history-depth-save-slot-visual-novel-design
+- titulo: Rollback history depth and save slots in visual novel design: correction, planning and the price of going back
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/card-upgrade-branching-smith-choice-deckbuilder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/rollback-history-depth-save-slot-visual-novel-design/
 - erro: nenhum
 
-### PASS corpse-reanimation-crimson-head-survival-horror-design
-- titulo: Corpse reanimation timers and crimson heads in survival horror design: fuel scarcity, revisited rooms and the price of finished business
+### PASS route-flag-convergence-common-route-visual-novel-branching-design
+- titulo: Route flag convergence in common route visual novel branching design: shared scenes, character routes and the cost of choice
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/corpse-reanimation-crimson-head-survival-horror-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/route-flag-convergence-common-route-visual-novel-branching-design/
 - erro: nenhum
 
-### PASS crosswind-landing-crab-decrab-flight-simulation-design
-- titulo: Crosswind landing crab-and-decrab technique in flight simulation design: geometry, timing and teachable control
+### PASS splitter-balancer-even-distribution-factory-automation-game-design
+- titulo: Splitter and balancer even distribution in factory automation game design: equal shares, priority routes and starving child lines
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/crosswind-landing-crab-decrab-flight-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/splitter-balancer-even-distribution-factory-automation-game-design/
 - erro: nenhum
 
-### PASS exhaust-pile-reshuffle-timing-deckbuilder-design
-- titulo: Exhaust pile and reshuffle timing in deckbuilder design: spending cards, distilling decks and the clock of return
+### PASS synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design
+- titulo: Synchronized transfer timetabling in hub-and-feeder transport tycoon design: pulse arrivals, transfer penalties and the frequency-coordination frontier
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/exhaust-pile-reshuffle-timing-deckbuilder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design/
 - erro: nenhum
 
-### PASS greenhouse-climate-control-crop-quality-farming-simulation-design
-- titulo: Greenhouse climate control and crop quality in farming simulation design: temperature, humidity, energy cost and the winter wager
+### PASS tilt-warning-threshold-nudging-pinball-design
+- titulo: Tilt warning thresholds and nudging as skill in pinball design: plumb-bob debounce, warning budgets and the cost of a lost ball and bonus
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/greenhouse-climate-control-crop-quality-farming-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/tilt-warning-threshold-nudging-pinball-design/
 - erro: nenhum
 
-### PASS heritage-district-preservation-tourism-pressure-city-builder-design
-- titulo: Heritage district preservation and tourism pressure in city-builder design: facades, carrying capacity and the cost of staying alive
+### PASS unspent-souls-carrying-risk-level-cost-inflation-soulslike-design
+- titulo: Unspent souls, carrying risk and level cost inflation in soulslike design: spending, advancing and loss aversion
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/heritage-district-preservation-tourism-pressure-city-builder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/unspent-souls-carrying-risk-level-cost-inflation-soulslike-design/
 - erro: nenhum
 
-### PASS hold-note-sustain-release-rhythm-game-design
-- titulo: Hold notes in rhythm games: sustain, release timing and the budget of an occupied finger
+### PASS coop-kitchen-role-rotation-cooking-game-design
+- titulo: Co-op kitchen role rotation in cooking game design: shared stations, handoffs and friendly chaos
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/hold-note-sustain-release-rhythm-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/coop-kitchen-role-rotation-cooking-game-design/
 - erro: nenhum
 
-### PASS instrument-approach-visibility-minima-flight-simulation-design
-- titulo: Instrument approach visibility minima and the go-around decision in flight simulation design: seeing enough, in time
+### PASS course-hazards-risk-reward-golf-game-design
+- titulo: Golf course hazards and risk-reward design: bunkers, water, rough, out-of-bounds and the lay-up versus carry decision
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/instrument-approach-visibility-minima-flight-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/course-hazards-risk-reward-golf-game-design/
 - erro: nenhum
 
-### PASS item-box-placement-track-flow-kart-racing-design
-- titulo: Item-box placement and track flow in kart racing: pricing the detour from the racing line
+### PASS ingredient-prep-stations-mise-en-place-cooking-game-design
+- titulo: Ingredient prep stations in cooking game design: mise en place, batching and counter space
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/item-box-placement-track-flow-kart-racing-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/ingredient-prep-stations-mise-en-place-cooking-game-design/
 - erro: nenhum
 
-### PASS kart-weight-class-handling-balance-design
-- titulo: Kart weight classes and handling balance: top speed, acceleration, grip and the price of a shove
+### PASS swing-meter-timing-zones-golf-game-design
+- titulo: Golf swing meter timing zones in game design: power and accuracy stops, overswing risk and tempo
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/kart-weight-class-handling-balance-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/swing-meter-timing-zones-golf-game-design/
 - erro: nenhum
 
-### PASS orchard-tree-maturity-pruning-farming-simulation-design
-- titulo: Orchard tree maturity and pruning in farming simulation design: spacing, payback and the long-term return of patience
+### PASS wind-reading-indicators-golf-game-design
+- titulo: Wind reading indicators in golf game design: arrow, flag and grass cues, gust uncertainty and aim compensation
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/orchard-tree-maturity-pruning-farming-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/wind-reading-indicators-golf-game-design/
 - erro: nenhum
 
-### PASS public-transit-stop-spacing-line-frequency-city-builder-design
-- titulo: Public transit stop spacing and line frequency in city-builder design: walking, waiting and the price of frequency
+### PASS ultimate-charge-economy-hero-shooter-design
+- titulo: The ultimate-charge economy in hero shooter design: wages, taxes and snowball control
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/public-transit-stop-spacing-line-frequency-city-builder-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/ultimate-charge-economy-hero-shooter-design/
 - erro: nenhum
 
-### PASS sprinkler-coverage-irrigation-grid-farming-simulation-design
-- titulo: Sprinkler coverage and irrigation grid layout in farming simulation design: buying back the morning, one module at a time
+### PASS bomb-economy-deathbomb-autobomb-bullet-hell-design
+- titulo: Dying with bombs in stock: bomb economy, deathbomb windows and autobomb pricing in bullet-hell design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/sprinkler-coverage-irrigation-grid-farming-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/bomb-economy-deathbomb-autobomb-bullet-hell-design/
 - erro: nenhum
 
-### PASS turboprop-engine-out-asymmetric-thrust-flight-simulation-design
-- titulo: Turboprop engine-out asymmetric thrust and feathering in flight simulation design: forces, cues and the correct lever
+### PASS bullet-pattern-readability-safe-lanes-bullet-hell-design
+- titulo: Bullet-pattern readability in bullet-hell design: density, safe lanes and the legible curtain
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/turboprop-engine-out-asymmetric-thrust-flight-simulation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/bullet-pattern-readability-safe-lanes-bullet-hell-design/
 - erro: nenhum
 
-### PASS blueprint-library-modular-reuse-factory-automation-game-design
-- titulo: Blueprint library modular reuse in factory automation game design: stamp costs, legibility and learning beyond copied solutions
+### PASS comeback-gold-bounty-economy-moba-design
+- titulo: Comeback gold and shutdown bounties in MOBA design: pricing rubber bands without confiscating earned leads
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/blueprint-library-modular-reuse-factory-automation-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/comeback-gold-bounty-economy-moba-design/
 - erro: nenhum
 
-### PASS bonfire-rest-enemy-reset-flask-refill-soulslike-design
-- titulo: Bonfire rest, enemy reset and flask refill in soulslike design: checkpoint tradeoffs, shortcut relief and the cost of recovery
+### PASS dynamic-rank-difficulty-bullet-hell-design
+- titulo: Dynamic rank difficulty in bullet-hell design: pricing success, death and the deliberate suicide
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/bonfire-rest-enemy-reset-flask-refill-soulslike-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/dynamic-rank-difficulty-bullet-hell-design/
 - erro: nenhum
 
-### PASS contradiction-confrontation-detective-deduction-game-design
-- titulo: Contradiction Confrontation in Detective Deduction Games: Evidence Strength, Partial Lies, Bluff and the Price of Being Wrong
+### PASS lane-phase-last-hitting-economy-moba-design
+- titulo: The last-hitting economy of the MOBA lane phase: wave gold, farming efficiency and item-spike timing
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/contradiction-confrontation-detective-deduction-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/lane-phase-last-hitting-economy-moba-design/
 - erro: nenhum
 
-### PASS distance-based-fare-zones-network-pricing-transport-tycoon-design
-- titulo: Distance-based fare zones and network pricing in transport tycoon design: boundary cliffs, long-route arbitrage and legible revenue trade-offs
+### PASS map-chokepoint-design-hero-shooter-attack-defence
+- titulo: Map chokepoint design in hero shooter attack and defence: gate width, shields, flank routes and high ground
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/distance-based-fare-zones-network-pricing-transport-tycoon-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/map-chokepoint-design-hero-shooter-attack-defence/
 - erro: nenhum
 
-### PASS equip-load-roll-breakpoints-stamina-recovery-soulslike-design
-- titulo: Equip load roll breakpoints and stamina recovery in soulslike design: discrete thresholds, armour, poise and build decisions
+### PASS moba-draft-pick-ban-balance-design
+- titulo: Balancing the MOBA hero draft: pick order, ban value, flex picks and counterpicks before battle
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/equip-load-roll-breakpoints-stamina-recovery-soulslike-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/moba-draft-pick-ban-balance-design/
 - erro: nenhum
 
-### PASS framing-score-composition-photography-game-design
-- titulo: Framing score in photography game design: composition scoring, brief-relative targets and legible feedback
+### PASS role-queue-composition-hero-shooter-design
+- titulo: Role queue composition in hero shooter design: slot ratios, waiting time by role, and flex routing
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/framing-score-composition-photography-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/role-queue-composition-hero-shooter-design/
 - erro: nenhum

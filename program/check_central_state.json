@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24735,
   "checked_total": 24472,
-  "failed": 21188,
-  "passed": 3284,
+  "failed": 21163,
+  "passed": 3309,
   "remaining_never_checked": 263,
-  "updated_at": "2026-12-29T00:00:27Z"
+  "updated_at": "2026-12-29T00:05:35Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -40411,15 +40411,12 @@
   },
   "bomb-economy-deathbomb-autobomb-bullet-hell-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bomb-economy-deathbomb-autobomb-bullet-hell-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bomb-economy-deathbomb-autobomb-bullet-hell-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bomb-economy-deathbomb-autobomb-bullet-hell-design/"
-   ],
+   "errors": [],
    "fingerprint": "ca35484547a1616a",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dying with bombs in stock: bomb economy, deathbomb windows and autobomb pricing in bullet-hell design"
   },
   "bomba-puertorriquena-drum-dance-dialogue-barril": {
@@ -46029,15 +46026,12 @@
   },
   "bullet-pattern-readability-safe-lanes-bullet-hell-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bullet-pattern-readability-safe-lanes-bullet-hell-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bullet-pattern-readability-safe-lanes-bullet-hell-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bullet-pattern-readability-safe-lanes-bullet-hell-design/"
-   ],
+   "errors": [],
    "fingerprint": "da238a5a96a8cfc0",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bullet-pattern readability in bullet-hell design: density, safe lanes and the legible curtain"
   },
   "bulletin-board-mural-curation-classroom-reading": {
@@ -69161,15 +69155,12 @@
   },
   "comeback-gold-bounty-economy-moba-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/comeback-gold-bounty-economy-moba-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/comeback-gold-bounty-economy-moba-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/comeback-gold-bounty-economy-moba-design/"
-   ],
+   "errors": [],
    "fingerprint": "738138eec2121390",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Comeback gold and shutdown bounties in MOBA design: pricing rubber bands without confiscating earned leads"
   },
   "comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states": {
@@ -75708,15 +75699,12 @@
   },
   "coop-kitchen-role-rotation-cooking-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/coop-kitchen-role-rotation-cooking-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/coop-kitchen-role-rotation-cooking-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/coop-kitchen-role-rotation-cooking-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "7d14e459567573a1",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Co-op kitchen role rotation in cooking game design: shared stations, handoffs and friendly chaos"
   },
   "coop-puzzle-hint-systems-spoiler-control-design": {
@@ -78500,15 +78488,12 @@
   },
   "course-hazards-risk-reward-golf-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/course-hazards-risk-reward-golf-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/course-hazards-risk-reward-golf-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/course-hazards-risk-reward-golf-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "60c4bb0aa31fe03b",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Golf course hazards and risk-reward design: bunkers, water, rough, out-of-bounds and the lay-up versus carry decision"
   },
   "court-judgment-summaries-plain-english-headnotes-holdings": {
@@ -96768,15 +96753,12 @@
   },
   "dynamic-rank-difficulty-bullet-hell-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dynamic-rank-difficulty-bullet-hell-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dynamic-rank-difficulty-bullet-hell-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dynamic-rank-difficulty-bullet-hell-design/"
-   ],
+   "errors": [],
    "fingerprint": "81ee3bf72a93c5f5",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dynamic rank difficulty in bullet-hell design: pricing success, death and the deliberate suicide"
   },
   "dynamic-semantics-discourse-representation-anaphora": {
@@ -150831,15 +150813,12 @@
   },
   "ingredient-prep-stations-mise-en-place-cooking-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ingredient-prep-stations-mise-en-place-cooking-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ingredient-prep-stations-mise-en-place-cooking-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ingredient-prep-stations-mise-en-place-cooking-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "b2a981c6fdb7a8d8",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ingredient prep stations in cooking game design: mise en place, batching and counter space"
   },
   "inheritance-tax-dynastic-wealth-opportunity": {
@@ -156467,15 +156446,12 @@
   },
   "junction-conflict-capacity-signalling-transport-tycoon-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/junction-conflict-capacity-signalling-transport-tycoon-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/junction-conflict-capacity-signalling-transport-tycoon-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/junction-conflict-capacity-signalling-transport-tycoon-design/"
-   ],
+   "errors": [],
    "fingerprint": "bce00e2ed9e7db7f",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Junction conflict capacity and signalling in transport tycoon design: headway, throat occupancy and the price of waiting"
   },
   "june-festival-chair-stack-table-pack-rounding-spare-cost-audit-mathematics": {
@@ -162177,15 +162153,12 @@
   },
   "lane-phase-last-hitting-economy-moba-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/lane-phase-last-hitting-economy-moba-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/lane-phase-last-hitting-economy-moba-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/lane-phase-last-hitting-economy-moba-design/"
-   ],
+   "errors": [],
    "fingerprint": "98bd99a5e031926e",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The last-hitting economy of the MOBA lane phase: wave gold, farming efficiency and item-spike timing"
   },
   "langmuir-adsorption-surface-catalysis": {
@@ -167776,15 +167749,12 @@
   },
   "line-design-spacing-skateboarding-game-park-route-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/line-design-spacing-skateboarding-game-park-route-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/line-design-spacing-skateboarding-game-park-route-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/line-design-spacing-skateboarding-game-park-route-design/"
-   ],
+   "errors": [],
    "fingerprint": "21763455fbec1a84",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Line design spacing in skateboarding game park route design: obstacle rhythm, setup distance and readable routes"
   },
   "line1-retrotransposition-orf2-endonuclease-insertion": {
@@ -175145,15 +175115,12 @@
   },
   "map-chokepoint-design-hero-shooter-attack-defence": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/map-chokepoint-design-hero-shooter-attack-defence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/map-chokepoint-design-hero-shooter-attack-defence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/map-chokepoint-design-hero-shooter-attack-defence/"
-   ],
+   "errors": [],
    "fingerprint": "5307e1d659a70b63",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Map chokepoint design in hero shooter attack and defence: gate width, shields, flank routes and high ground"
   },
   "map-completion-percentage-denominator-secret-rooms-metroidvania-design": {
@@ -184421,15 +184388,12 @@
   },
   "moba-draft-pick-ban-balance-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/moba-draft-pick-ban-balance-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/moba-draft-pick-ban-balance-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/moba-draft-pick-ban-balance-design/"
-   ],
+   "errors": [],
    "fingerprint": "0d5616ccfbf05aed",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Balancing the MOBA hero draft: pick order, ban value, flex picks and counterpicks before battle"
   },
   "mobile-antenna-neighbouring-building-received-power-apartment": {
@@ -184786,15 +184750,12 @@
   },
   "mode-ladder-timer-extension-pinball-table-mode-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mode-ladder-timer-extension-pinball-table-mode-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mode-ladder-timer-extension-pinball-table-mode-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mode-ladder-timer-extension-pinball-table-mode-design/"
-   ],
+   "errors": [],
    "fingerprint": "056ce77a0f76655d",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mode ladder and timer extension in pinball table mode design: shot-earned time, wizard mode progression and the allocation of urgency"
   },
   "mode-locked-laser-saturable-absorber-recovery-and-pulse-train-stability": {
@@ -188060,15 +188021,12 @@
   },
   "multiball-ball-save-jackpot-risk-pinball-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/multiball-ball-save-jackpot-risk-pinball-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/multiball-ball-save-jackpot-risk-pinball-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/multiball-ball-save-jackpot-risk-pinball-design/"
-   ],
+   "errors": [],
    "fingerprint": "e1a685b61b95e986",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Multiball ball save and jackpot risk in pinball design: drain hazard, jackpot sequences and the super jackpot threshold"
   },
   "multiball-lock-release-sequencing-pinball-design": {
@@ -231112,15 +231070,12 @@
   },
   "recipe-timing-windows-doneness-cooking-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/recipe-timing-windows-doneness-cooking-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/recipe-timing-windows-doneness-cooking-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/recipe-timing-windows-doneness-cooking-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "e5c89c70ab66f947",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Recipe timing windows in cooking game design: doneness bands, burn risk and readable urgency"
   },
   "recipient-passive-ditransitive-mozambican-portuguese-bantu-contact-nativisation": {
@@ -239816,15 +239771,12 @@
   },
   "role-queue-composition-hero-shooter-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/role-queue-composition-hero-shooter-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/role-queue-composition-hero-shooter-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/role-queue-composition-hero-shooter-design/"
-   ],
+   "errors": [],
    "fingerprint": "a49ccfe473a094b2",
    "published_at": "2026-12-25T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Role queue composition in hero shooter design: slot ratios, waiting time by role, and flex routing"
   },
   "roll-and-write-optimisation-shared-dice-private-sheets-and-combo-chains": {
@@ -239881,15 +239833,12 @@
   },
   "rollback-history-depth-save-slot-visual-novel-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rollback-history-depth-save-slot-visual-novel-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rollback-history-depth-save-slot-visual-novel-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rollback-history-depth-save-slot-visual-novel-design/"
-   ],
+   "errors": [],
    "fingerprint": "4bedc551b73bb8b4",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rollback history depth and save slots in visual novel design: correction, planning and the price of going back"
   },
   "rollback-netcode-fighting-games-prediction-resimulation-design": {
@@ -241233,15 +241182,12 @@
   },
   "route-flag-convergence-common-route-visual-novel-branching-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/route-flag-convergence-common-route-visual-novel-branching-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/route-flag-convergence-common-route-visual-novel-branching-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/route-flag-convergence-common-route-visual-novel-branching-design/"
-   ],
+   "errors": [],
    "fingerprint": "83c93f3c4266da2b",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Route flag convergence in common route visual novel branching design: shared scenes, character routes and the cost of choice"
   },
   "route-setting-rotation-grade-distribution-climbing-gym-management-game-design": {
@@ -265849,15 +265795,12 @@
   },
   "splitter-balancer-even-distribution-factory-automation-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/splitter-balancer-even-distribution-factory-automation-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/splitter-balancer-even-distribution-factory-automation-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/splitter-balancer-even-distribution-factory-automation-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "3e0c29a7ef267b18",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Splitter and balancer even distribution in factory automation game design: equal shares, priority routes and starving child lines"
   },
   "splitting-a-restaurant-bill-with-a-service-charge-percentages-rounding-and-fairness-at-the": {
@@ -274679,15 +274622,12 @@
   },
   "swing-meter-timing-zones-golf-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/swing-meter-timing-zones-golf-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/swing-meter-timing-zones-golf-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/swing-meter-timing-zones-golf-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "afb638239649be26",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Golf swing meter timing zones in game design: power and accuracy stops, overswing risk and tempo"
   },
   "swiss-formats-in-esports-tournaments-pairing-by-record-and-buchholz-tiebreakers": {
@@ -274966,15 +274906,12 @@
   },
   "synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design/"
-   ],
+   "errors": [],
    "fingerprint": "0b7af62eac00ac82",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Synchronized transfer timetabling in hub-and-feeder transport tycoon design: pulse arrivals, transfer penalties and the frequency-coordination frontier"
   },
   "synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power": {
@@ -283743,15 +283680,12 @@
   },
   "tilt-warning-threshold-nudging-pinball-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tilt-warning-threshold-nudging-pinball-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tilt-warning-threshold-nudging-pinball-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tilt-warning-threshold-nudging-pinball-design/"
-   ],
+   "errors": [],
    "fingerprint": "74abf639c7fcc267",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tilt warning thresholds and nudging as skill in pinball design: plumb-bob debounce, warning budgets and the cost of a lost ball and bonus"
   },
   "tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends": {
@@ -291283,15 +291217,12 @@
   },
   "ultimate-charge-economy-hero-shooter-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ultimate-charge-economy-hero-shooter-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ultimate-charge-economy-hero-shooter-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ultimate-charge-economy-hero-shooter-design/"
-   ],
+   "errors": [],
    "fingerprint": "16f1cae276c04fc3",
    "published_at": "2026-12-25T12:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The ultimate-charge economy in hero shooter design: wages, taxes and snowball control"
   },
   "ultra-processed-foods-diet-quality": {
@@ -292705,15 +292636,12 @@
   },
   "unspent-souls-carrying-risk-level-cost-inflation-soulslike-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/unspent-souls-carrying-risk-level-cost-inflation-soulslike-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/unspent-souls-carrying-risk-level-cost-inflation-soulslike-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/unspent-souls-carrying-risk-level-cost-inflation-soulslike-design/"
-   ],
+   "errors": [],
    "fingerprint": "0dc2a5ceb0be6750",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Unspent souls, carrying risk and level cost inflation in soulslike design: spending, advancing and loss aversion"
   },
   "unstressed-final-vowel-raising-brazilian-speech-review": {
@@ -304190,15 +304118,12 @@
   },
   "wind-reading-indicators-golf-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/wind-reading-indicators-golf-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:05:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/wind-reading-indicators-golf-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/wind-reading-indicators-golf-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "7e57f36a82e61425",
    "published_at": "2026-12-25T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wind reading indicators in golf game design: arrow, flag and grass cues, gust uncertainty and aim compensation"
   },
   "wind-towers-and-courtyard-shade-in-the-old-bastakiya-quarter-of-dubai": {
