@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 01:20:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 01:24:36 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25165
+- catalogo_total: 25168
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,32 +14,14 @@ Data/hora: 2026-12-29 01:20:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 21043
+- restantes: 21028
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21043
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21028
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS pocket-monsters-public-parks-location-games-urban-play-crowds
-- titulo: Pocket Monsters in Public Parks: Location Games and the Crowded City
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/pocket-monsters-public-parks-location-games-urban-play-crowds/
-- erro: nenhum
-
-### PASS points-for-the-planet-gamified-sustainability-recycling-energy-behaviour
-- titulo: Points for the Planet: Gamified Sustainability, Recycling and Energy Behaviour
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/points-for-the-planet-gamified-sustainability-recycling-energy-behaviour/
-- erro: nenhum
-
-### PASS try-before-you-buy-shareware-doom-distribution-democracy-1990s
-- titulo: Try Before You Buy: Shareware, Doom and the Distribution Democracy of the 1990s
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/try-before-you-buy-shareware-doom-distribution-democracy-1990s/
-- erro: nenhum
-
 ### FAIL ambient-npc-barks-reactive-dialogue-open-world-games
 - titulo: Ambient NPC Barks and Reactive Dialogue: Living Streets, Repetition and Player Recognition
 - disciplina: Dragonfly Game
@@ -82,92 +64,110 @@ Data/hora: 2026-12-29 01:20:45 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS hydrolysis-soil-pore-water-environmental-fate
-- titulo: Hydrolysis in soil pore water: environmental fate
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-soil-pore-water-environmental-fate/
+### PASS sealed-box-speculation-retro-game-collecting-grading-markets
+- titulo: Sealed in Plastic: Retro Collecting, Grading and Speculative Game Markets
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/sealed-box-speculation-retro-game-collecting-grading-markets/
 - erro: nenhum
 
-### PASS americium-smoke-detector-ionisation-chambers
-- titulo: Americium Ionisation Chambers Sensing Smoke Particles
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/americium-smoke-detector-ionisation-chambers/
+### PASS voices-behind-heroes-voice-actors-unions-strikes-game-industry
+- titulo: Voices Behind the Heroes: Voice Actors, Unions and the Price of Performance
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/voices-behind-heroes-voice-actors-unions-strikes-game-industry/
 - erro: nenhum
 
-### PASS caspian-sea-shrinkage-salinity-fisheries-coastal-settlements
-- titulo: Caspian Sea Shrinkage, Salinity, Fisheries and Coastal Settlements
+### PASS addis-ababa-urban-expansion-highlands
+- titulo: Addis Ababa Expansion across Highland Rivers and Eucalyptus Hills
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/addis-ababa-urban-expansion-highlands/
 - erro: nenhum
 
-### PASS ethiopian-highlands-soil-erosion-terraces-livelihoods
-- titulo: Ethiopian Highlands Soil Erosion, Terraces and Rural Livelihoods
+### PASS amsterdam-canal-heritage-water
+- titulo: Amsterdam Canals, Peat Subsidence and Heritage under Rising Water
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/amsterdam-canal-heritage-water/
 - erro: nenhum
 
-### PASS tritium-exit-sign-phosphor-brightness-decay
-- titulo: Tritium Exit Signs Fading as Phosphor Brightness Decays
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tritium-exit-sign-phosphor-brightness-decay/
+### PASS bangkok-delta-flooding-subsidence
+- titulo: Bangkok in the Chao Phraya Delta: Flooding a Subsiding Capital
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/bangkok-delta-flooding-subsidence/
 - erro: nenhum
 
-### PASS anna-karenina-anna-vronsky-levin-family-tolstoy
-- titulo: Anna Karenina and the Two Marriages: Anna, Vronsky, Levin, and the Search for a Livable Life
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/anna-karenina-anna-vronsky-levin-family-tolstoy/
+### PASS bogota-sabana-urban-wetlands
+- titulo: Bogotá Sabana Wetlands and Urban Expansion on a High Andean Plain
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/bogota-sabana-urban-wetlands/
 - erro: nenhum
 
-### PASS brave-new-world-huxley-conditioning-soma-john-savage
-- titulo: Brave New World and the Engineering of Contentment: Conditioning, Soma, and John the Savage
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/brave-new-world-huxley-conditioning-soma-john-savage/
+### PASS bordeaux-garonne-estuary-urban
+- titulo: Bordeaux Garonne Estuary, Wine Landscapes and Flood Risk
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/bordeaux-garonne-estuary-urban/
 - erro: nenhum
 
-### PASS great-expectations-pip-magwitch-ambition-shame-dickens
-- titulo: Great Expectations and the Price of Ambition: Pip, Magwitch, and the Education of Shame
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/great-expectations-pip-magwitch-ambition-shame-dickens/
+### PASS cairo-nile-delta-urban-expansion
+- titulo: Cairo and the Nile Delta Fringe: Urban Expansion over Farmland
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cairo-nile-delta-urban-expansion/
 - erro: nenhum
 
-### PASS heart-of-darkness-marlow-kurtz-ivory-empire-conrad
-- titulo: Heart of Darkness and the Ivory Account: Marlow, Kurtz, and Empire Audited from the River
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/heart-of-darkness-marlow-kurtz-ivory-empire-conrad/
+### PASS cape-town-water-crisis-geography
+- titulo: Cape Town Water Scarcity and the Geography of a Drought Crisis
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cape-town-water-crisis-geography/
 - erro: nenhum
 
-### PASS metamorphosis-gregor-samsa-family-work-kafka
-- titulo: The Metamorphosis and the Family Economy: Gregor Samsa, Work, and the Withdrawal of Care
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/metamorphosis-gregor-samsa-family-work-kafka/
+### PASS copenhagen-cloudburst-adaptation
+- titulo: Copenhagen Cloudburst Adaptation and the Design of a Wetter Capital
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/copenhagen-cloudburst-adaptation/
 - erro: nenhum
 
-### PASS wuthering-heights-heathcliff-catherine-houses-revenge-bronte
-- titulo: Wuthering Heights and the Two Houses: Catherine, Heathcliff, and Revenge as Inheritance
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-heathcliff-catherine-houses-revenge-bronte/
+### PASS dhaka-delta-urban-flooding
+- titulo: Dhaka in the Bengal Delta: Urban Growth on Flood-Prone Lowlands
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/dhaka-delta-urban-flooding/
 - erro: nenhum
 
-### PASS birthday-problem-collision-probabilities-pairs-thresholds
-- titulo: The Birthday Problem: Collision Probabilities, Pair Counting and Surprising Thresholds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/birthday-problem-collision-probabilities-pairs-thresholds/
+### PASS dublin-liffey-flood-urban
+- titulo: Dublin Liffey Flooding, Docklands Growth and Coastal Risk
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/dublin-liffey-flood-urban/
 - erro: nenhum
 
-### PASS central-limit-theorem-sample-means-standard-error-approximation
-- titulo: The Central Limit Theorem: Sample Means, Standard Error and Honest Approximation
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-sample-means-standard-error-approximation/
+### PASS glasgow-clyde-postindustrial-waterfront
+- titulo: Glasgow Clyde Waterfront and Post-Industrial River Regeneration
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/glasgow-clyde-postindustrial-waterfront/
 - erro: nenhum
 
-### PASS poisson-distribution-rare-events-rates-thinning-approximation
-- titulo: The Poisson Distribution: Rare Events, Rates, Thinning and Normal Approximation
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/poisson-distribution-rare-events-rates-thinning-approximation/
+### PASS helsinki-archipelago-urban-coast
+- titulo: Helsinki Archipelago Coast and Growth of a Northern Capital
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/helsinki-archipelago-urban-coast/
 - erro: nenhum
 
-### PASS lru-cache-eviction-hit-ratios-scan-resistance-admission
-- titulo: LRU Cache Eviction: Hit Ratios, Scan Resistance and Admission Policies
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lru-cache-eviction-hit-ratios-scan-resistance-admission/
+### PASS istanbul-seismic-urban-renewal
+- titulo: Istanbul Seismic Risk and Urban Renewal across the Bosphorus
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/istanbul-seismic-urban-renewal/
+- erro: nenhum
+
+### PASS jakarta-groundwater-subsidence
+- titulo: Jakarta Groundwater Subsidence and the Sinking North Coast
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/jakarta-groundwater-subsidence/
+- erro: nenhum
+
+### PASS karachi-heat-urban-vulnerability
+- titulo: Karachi Heat, Water Scarcity and Urban Vulnerability on the Arabian Sea
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/karachi-heat-urban-vulnerability/
+- erro: nenhum
+
+### PASS lagos-coastal-erosion-informal-settlements
+- titulo: Lagos Coastal Erosion and Informal Settlements on a Barrier Lagoon
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lagos-coastal-erosion-informal-settlements/
 - erro: nenhum

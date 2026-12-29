@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25165,
+  "catalog_total": 25168,
   "checked_total": 24472,
-  "failed": 20345,
-  "passed": 4127,
-  "remaining_never_checked": 693,
-  "updated_at": "2026-12-29T04:20:45Z"
+  "failed": 20327,
+  "passed": 4145,
+  "remaining_never_checked": 696,
+  "updated_at": "2026-12-29T04:24:36Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7094,15 +7094,12 @@
   },
   "addis-ababa-urban-expansion-highlands": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/addis-ababa-urban-expansion-highlands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/addis-ababa-urban-expansion-highlands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/addis-ababa-urban-expansion-highlands/"
-   ],
+   "errors": [],
    "fingerprint": "2f4ad809dce2bfd9",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Addis Ababa Expansion across Highland Rivers and Eucalyptus Hills"
   },
   "addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions": {
@@ -13728,7 +13725,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T04:20:45Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -14421,15 +14418,12 @@
   },
   "amsterdam-canal-heritage-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/amsterdam-canal-heritage-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/amsterdam-canal-heritage-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/amsterdam-canal-heritage-water/"
-   ],
+   "errors": [],
    "fingerprint": "9d516d0c4a2f61a0",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amsterdam Canals, Peat Subsidence and Heritage under Rising Water"
   },
   "amsterdam-exchange-bank-payments-1609-1795": {
@@ -29479,15 +29473,12 @@
   },
   "bangkok-delta-flooding-subsidence": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/bangkok-delta-flooding-subsidence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/bangkok-delta-flooding-subsidence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/bangkok-delta-flooding-subsidence/"
-   ],
+   "errors": [],
    "fingerprint": "ed63be162183cad0",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bangkok in the Chao Phraya Delta: Flooding a Subsiding Capital"
   },
   "bangkok-motorcycle-taxi-vests-soi-queues": {
@@ -31686,7 +31677,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T04:20:45Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -39727,15 +39718,12 @@
   },
   "bogota-sabana-urban-wetlands": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/bogota-sabana-urban-wetlands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/bogota-sabana-urban-wetlands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/bogota-sabana-urban-wetlands/"
-   ],
+   "errors": [],
    "fingerprint": "ea2d0b022f3f3d79",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bogotá Sabana Wetlands and Urban Expansion on a High Andean Plain"
   },
   "bogota-transmilenio-vendors-bus-aisle-selling": {
@@ -41038,15 +41026,12 @@
   },
   "bordeaux-garonne-estuary-urban": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/bordeaux-garonne-estuary-urban/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/bordeaux-garonne-estuary-urban/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/bordeaux-garonne-estuary-urban/"
-   ],
+   "errors": [],
    "fingerprint": "ac797e9863db08fc",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bordeaux Garonne Estuary, Wine Landscapes and Flood Risk"
   },
   "bordeaux-mixture-coating-potato-leaves-against-late-blight": {
@@ -48293,15 +48278,12 @@
   },
   "cairo-nile-delta-urban-expansion": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cairo-nile-delta-urban-expansion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cairo-nile-delta-urban-expansion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cairo-nile-delta-urban-expansion/"
-   ],
+   "errors": [],
    "fingerprint": "22a827f5defecc85",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cairo and the Nile Delta Fringe: Urban Expansion over Farmland"
   },
   "cairo-zabbaleen-garbage-collectors-manshiyat-nasir": {
@@ -50866,15 +50848,12 @@
   },
   "cape-town-water-crisis-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cape-town-water-crisis-geography/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cape-town-water-crisis-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cape-town-water-crisis-geography/"
-   ],
+   "errors": [],
    "fingerprint": "8bffe7cca371185a",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cape Town Water Scarcity and the Geography of a Drought Crisis"
   },
   "cape-verde-crioulo-portuguese-classroom-switching": {
@@ -75485,15 +75464,12 @@
   },
   "copenhagen-cloudburst-adaptation": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/copenhagen-cloudburst-adaptation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/copenhagen-cloudburst-adaptation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/copenhagen-cloudburst-adaptation/"
-   ],
+   "errors": [],
    "fingerprint": "e4ff751a82eb0bde",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Copenhagen Cloudburst Adaptation and the Design of a Wetter Capital"
   },
   "copepod-diel-vertical-migration-carbon": {
@@ -88321,15 +88297,12 @@
   },
   "dhaka-delta-urban-flooding": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dhaka-delta-urban-flooding/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dhaka-delta-urban-flooding/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dhaka-delta-urban-flooding/"
-   ],
+   "errors": [],
    "fingerprint": "259368266c4ed505",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dhaka in the Bengal Delta: Urban Growth on Flood-Prone Lowlands"
   },
   "dhaka-rickshaw-pullers-mahajan-debt-garages": {
@@ -95094,15 +95067,12 @@
   },
   "dublin-liffey-flood-urban": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dublin-liffey-flood-urban/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dublin-liffey-flood-urban/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dublin-liffey-flood-urban/"
-   ],
+   "errors": [],
    "fingerprint": "421fce69b0b628ba",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dublin Liffey Flooding, Docklands Growth and Coastal Risk"
   },
   "dubliners-and-snow-falling-over-the-living-and-the-dead-in-joyce": {
@@ -111753,7 +111723,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T04:20:45Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -128188,15 +128158,12 @@
   },
   "glasgow-clyde-postindustrial-waterfront": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/glasgow-clyde-postindustrial-waterfront/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/glasgow-clyde-postindustrial-waterfront/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/glasgow-clyde-postindustrial-waterfront/"
-   ],
+   "errors": [],
    "fingerprint": "172c37464b4e4ae1",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glasgow Clyde Waterfront and Post-Industrial River Regeneration"
   },
   "glasgow-coma-scale-one-hundred-twenty-profiles-thirteen-totals-census": {
@@ -139152,15 +139119,12 @@
   },
   "helsinki-archipelago-urban-coast": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/helsinki-archipelago-urban-coast/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/helsinki-archipelago-urban-coast/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/helsinki-archipelago-urban-coast/"
-   ],
+   "errors": [],
    "fingerprint": "4a67c7b7c31452b2",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Helsinki Archipelago Coast and Growth of a Northern Capital"
   },
   "helsinki-final-act-1975-human-rights-dissidents-detente-europe": {
@@ -153128,15 +153092,12 @@
   },
   "istanbul-seismic-urban-renewal": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/istanbul-seismic-urban-renewal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/istanbul-seismic-urban-renewal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/istanbul-seismic-urban-renewal/"
-   ],
+   "errors": [],
    "fingerprint": "43855876e702c395",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Istanbul Seismic Risk and Urban Renewal across the Bosphorus"
   },
   "isto-e-and-the-second-wording-that-rescues-a-technical-term": {
@@ -153571,15 +153532,12 @@
   },
   "jakarta-groundwater-subsidence": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/jakarta-groundwater-subsidence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/jakarta-groundwater-subsidence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/jakarta-groundwater-subsidence/"
-   ],
+   "errors": [],
    "fingerprint": "987ef864b0649c13",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jakarta Groundwater Subsidence and the Sinking North Coast"
   },
   "jakarta-ojek-online-basecamp-driver-shelter": {
@@ -156138,15 +156096,12 @@
   },
   "karachi-heat-urban-vulnerability": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/karachi-heat-urban-vulnerability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/karachi-heat-urban-vulnerability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/karachi-heat-urban-vulnerability/"
-   ],
+   "errors": [],
    "fingerprint": "65fb4d04a6c157a4",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Karachi Heat, Water Scarcity and Urban Vulnerability on the Arabian Sea"
   },
   "karakoram-glacier-surge-villages": {
@@ -160059,15 +160014,12 @@
   },
   "lagos-coastal-erosion-informal-settlements": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/lagos-coastal-erosion-informal-settlements/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/lagos-coastal-erosion-informal-settlements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/lagos-coastal-erosion-informal-settlements/"
-   ],
+   "errors": [],
    "fingerprint": "b36955556af6dc66",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lagos Coastal Erosion and Informal Settlements on a Barrier Lagoon"
   },
   "lagos-danfo-conductors-agbero-park-touts": {
@@ -176023,7 +175975,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T04:20:45Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -247887,15 +247839,12 @@
   },
   "sealed-box-speculation-retro-game-collecting-grading-markets": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sealed-box-speculation-retro-game-collecting-grading-markets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sealed-box-speculation-retro-game-collecting-grading-markets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sealed-box-speculation-retro-game-collecting-grading-markets/"
-   ],
+   "errors": [],
    "fingerprint": "19b8a7f9afd3748a",
    "published_at": "2026-12-24T21:05:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sealed in Plastic: Retro Collecting, Grading and Speculative Game Markets"
   },
   "sealed-syringe-compressed-air": {
@@ -283556,7 +283505,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T04:20:45Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287624,7 +287573,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T04:20:45Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295276,15 +295225,12 @@
   },
   "voices-behind-heroes-voice-actors-unions-strikes-game-industry": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/voices-behind-heroes-voice-actors-unions-strikes-game-industry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/voices-behind-heroes-voice-actors-unions-strikes-game-industry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/voices-behind-heroes-voice-actors-unions-strikes-game-industry/"
-   ],
+   "errors": [],
    "fingerprint": "0383a36f6c988140",
    "published_at": "2026-12-24T21:05:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voices Behind the Heroes: Voice Actors, Unions and the Price of Performance"
   },
   "volatile-organic-compound-oxidation-over-manganese-oxide-catalysts-in-exhaust-gas-streams": {
@@ -298395,7 +298341,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T04:20:45Z",
+   "checked_at": "2026-12-29T04:24:36Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

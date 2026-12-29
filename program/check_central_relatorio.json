@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 01:20:45 -03",
+  "gerado_em": "2026-12-29 01:24:36 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25165,
+    "catalogo_total": 25168,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,59 +14,14 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 21043
+    "restantes": 21028
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21043",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21028",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
-    {
-      "slug": "pocket-monsters-public-parks-location-games-urban-play-crowds",
-      "title": "Pocket Monsters in Public Parks: Location Games and the Crowded City",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/pocket-monsters-public-parks-location-games-urban-play-crowds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "points-for-the-planet-gamified-sustainability-recycling-energy-behaviour",
-      "title": "Points for the Planet: Gamified Sustainability, Recycling and Energy Behaviour",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/points-for-the-planet-gamified-sustainability-recycling-energy-behaviour/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "try-before-you-buy-shareware-doom-distribution-democracy-1990s",
-      "title": "Try Before You Buy: Shareware, Doom and the Distribution Democracy of the 1990s",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/try-before-you-buy-shareware-doom-distribution-democracy-1990s/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
     {
       "slug": "ambient-npc-barks-reactive-dialogue-open-world-games",
       "title": "Ambient NPC Barks and Reactive Dialogue: Living Streets, Repetition and Player Recognition",
@@ -187,10 +142,10 @@
       ]
     },
     {
-      "slug": "hydrolysis-soil-pore-water-environmental-fate",
-      "title": "Hydrolysis in soil pore water: environmental fate",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-soil-pore-water-environmental-fate/",
+      "slug": "sealed-box-speculation-retro-game-collecting-grading-markets",
+      "title": "Sealed in Plastic: Retro Collecting, Grading and Speculative Game Markets",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/sealed-box-speculation-retro-game-collecting-grading-markets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "americium-smoke-detector-ionisation-chambers",
-      "title": "Americium Ionisation Chambers Sensing Smoke Particles",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/americium-smoke-detector-ionisation-chambers/",
+      "slug": "voices-behind-heroes-voice-actors-unions-strikes-game-industry",
+      "title": "Voices Behind the Heroes: Voice Actors, Unions and the Price of Performance",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/voices-behind-heroes-voice-actors-unions-strikes-game-industry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "caspian-sea-shrinkage-salinity-fisheries-coastal-settlements",
-      "title": "Caspian Sea Shrinkage, Salinity, Fisheries and Coastal Settlements",
+      "slug": "addis-ababa-urban-expansion-highlands",
+      "title": "Addis Ababa Expansion across Highland Rivers and Eucalyptus Hills",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/addis-ababa-urban-expansion-highlands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "ethiopian-highlands-soil-erosion-terraces-livelihoods",
-      "title": "Ethiopian Highlands Soil Erosion, Terraces and Rural Livelihoods",
+      "slug": "amsterdam-canal-heritage-water",
+      "title": "Amsterdam Canals, Peat Subsidence and Heritage under Rising Water",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/amsterdam-canal-heritage-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "tritium-exit-sign-phosphor-brightness-decay",
-      "title": "Tritium Exit Signs Fading as Phosphor Brightness Decays",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/tritium-exit-sign-phosphor-brightness-decay/",
+      "slug": "bangkok-delta-flooding-subsidence",
+      "title": "Bangkok in the Chao Phraya Delta: Flooding a Subsiding Capital",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bangkok-delta-flooding-subsidence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "anna-karenina-anna-vronsky-levin-family-tolstoy",
-      "title": "Anna Karenina and the Two Marriages: Anna, Vronsky, Levin, and the Search for a Livable Life",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/anna-karenina-anna-vronsky-levin-family-tolstoy/",
+      "slug": "bogota-sabana-urban-wetlands",
+      "title": "Bogotá Sabana Wetlands and Urban Expansion on a High Andean Plain",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bogota-sabana-urban-wetlands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "brave-new-world-huxley-conditioning-soma-john-savage",
-      "title": "Brave New World and the Engineering of Contentment: Conditioning, Soma, and John the Savage",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/brave-new-world-huxley-conditioning-soma-john-savage/",
+      "slug": "bordeaux-garonne-estuary-urban",
+      "title": "Bordeaux Garonne Estuary, Wine Landscapes and Flood Risk",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bordeaux-garonne-estuary-urban/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "great-expectations-pip-magwitch-ambition-shame-dickens",
-      "title": "Great Expectations and the Price of Ambition: Pip, Magwitch, and the Education of Shame",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/great-expectations-pip-magwitch-ambition-shame-dickens/",
+      "slug": "cairo-nile-delta-urban-expansion",
+      "title": "Cairo and the Nile Delta Fringe: Urban Expansion over Farmland",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cairo-nile-delta-urban-expansion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "heart-of-darkness-marlow-kurtz-ivory-empire-conrad",
-      "title": "Heart of Darkness and the Ivory Account: Marlow, Kurtz, and Empire Audited from the River",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/heart-of-darkness-marlow-kurtz-ivory-empire-conrad/",
+      "slug": "cape-town-water-crisis-geography",
+      "title": "Cape Town Water Scarcity and the Geography of a Drought Crisis",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cape-town-water-crisis-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "metamorphosis-gregor-samsa-family-work-kafka",
-      "title": "The Metamorphosis and the Family Economy: Gregor Samsa, Work, and the Withdrawal of Care",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/metamorphosis-gregor-samsa-family-work-kafka/",
+      "slug": "copenhagen-cloudburst-adaptation",
+      "title": "Copenhagen Cloudburst Adaptation and the Design of a Wetter Capital",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/copenhagen-cloudburst-adaptation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "wuthering-heights-heathcliff-catherine-houses-revenge-bronte",
-      "title": "Wuthering Heights and the Two Houses: Catherine, Heathcliff, and Revenge as Inheritance",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-heathcliff-catherine-houses-revenge-bronte/",
+      "slug": "dhaka-delta-urban-flooding",
+      "title": "Dhaka in the Bengal Delta: Urban Growth on Flood-Prone Lowlands",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dhaka-delta-urban-flooding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "birthday-problem-collision-probabilities-pairs-thresholds",
-      "title": "The Birthday Problem: Collision Probabilities, Pair Counting and Surprising Thresholds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/birthday-problem-collision-probabilities-pairs-thresholds/",
+      "slug": "dublin-liffey-flood-urban",
+      "title": "Dublin Liffey Flooding, Docklands Growth and Coastal Risk",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dublin-liffey-flood-urban/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "central-limit-theorem-sample-means-standard-error-approximation",
-      "title": "The Central Limit Theorem: Sample Means, Standard Error and Honest Approximation",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-sample-means-standard-error-approximation/",
+      "slug": "glasgow-clyde-postindustrial-waterfront",
+      "title": "Glasgow Clyde Waterfront and Post-Industrial River Regeneration",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/glasgow-clyde-postindustrial-waterfront/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "poisson-distribution-rare-events-rates-thinning-approximation",
-      "title": "The Poisson Distribution: Rare Events, Rates, Thinning and Normal Approximation",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/poisson-distribution-rare-events-rates-thinning-approximation/",
+      "slug": "helsinki-archipelago-urban-coast",
+      "title": "Helsinki Archipelago Coast and Growth of a Northern Capital",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/helsinki-archipelago-urban-coast/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +352,55 @@
       "erros": []
     },
     {
-      "slug": "lru-cache-eviction-hit-ratios-scan-resistance-admission",
-      "title": "LRU Cache Eviction: Hit Ratios, Scan Resistance and Admission Policies",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lru-cache-eviction-hit-ratios-scan-resistance-admission/",
+      "slug": "istanbul-seismic-urban-renewal",
+      "title": "Istanbul Seismic Risk and Urban Renewal across the Bosphorus",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/istanbul-seismic-urban-renewal/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jakarta-groundwater-subsidence",
+      "title": "Jakarta Groundwater Subsidence and the Sinking North Coast",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/jakarta-groundwater-subsidence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "karachi-heat-urban-vulnerability",
+      "title": "Karachi Heat, Water Scarcity and Urban Vulnerability on the Arabian Sea",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/karachi-heat-urban-vulnerability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lagos-coastal-erosion-informal-settlements",
+      "title": "Lagos Coastal Erosion and Informal Settlements on a Barrier Lagoon",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lagos-coastal-erosion-informal-settlements/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
