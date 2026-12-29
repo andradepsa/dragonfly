@@ -8,17 +8,17 @@
 #   normalize_article linha 0213
 #   validate_article linha 0227
 #   connect linha 0288
-#   enqueue linha 0298
-#   mmc_schedule linha 0322
-#   choose linha 0331
-#   status linha 0340
-#   submitter_id linha 0351
-#   to_relay_format linha 0375
-#   relay_post linha 0395
-#   send_window linha 0433
-#   daemon linha 0529
+#   enqueue linha 0299
+#   mmc_schedule linha 0323
+#   choose linha 0332
+#   status linha 0344
+#   submitter_id linha 0355
+#   to_relay_format linha 0379
+#   relay_post linha 0399
+#   send_window linha 0432
+#   daemon linha 0528
 #   horario_quebrado_postador parte P17
-#   load_items linha 0574
+#   load_items linha 0573
 # Entrada: papers aprovados na maquina.
 # Saida: envio ao servidor dedicado.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.
@@ -56,67 +56,67 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P05-enqueue | parte enqueue | linha 0298
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P05-enqueue | parte enqueue | linha 0299
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P06-mmc-schedule | parte mmc_schedule | linha 0322
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P06-mmc-schedule | parte mmc_schedule | linha 0323
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P07-choose | parte choose | linha 0331
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P07-choose | parte choose | linha 0332
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P08-status | parte status | linha 0340
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P08-status | parte status | linha 0344
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P09-submitter-id | parte submitter_id | linha 0351
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P09-submitter-id | parte submitter_id | linha 0355
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P10-to-relay-format | parte to_relay_format | linha 0375
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P10-to-relay-format | parte to_relay_format | linha 0379
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P11-relay-post | parte relay_post | linha 0395
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P11-relay-post | parte relay_post | linha 0399
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P12-send-window | parte send_window | linha 0433
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P12-send-window | parte send_window | linha 0432
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P13-daemon | parte daemon | linha 0529
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P13-daemon | parte daemon | linha 0528
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P14-load-items | parte load_items | linha 0574
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P14-load-items | parte load_items | linha 0573
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P15-main | parte main | linha 0584
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P15-main | parte main | linha 0583
 #   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
 #   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -129,13 +129,13 @@
 #   teste: test_fila_instalada.py caso sem waiting e caso todas com waiting
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P17-horario-quebrado-postador | parte horario_quebrado_postador e proximo_horario_quebrado | linha 0503
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P17-horario-quebrado-postador | parte horario_quebrado_postador e proximo_horario_quebrado | linha 0502
 #   entrada: identidade da IA e relogio unico | saida: fase quebrada dentro da janela de 5 minutos
 #   quem chama: daemon do postador | erro que pega: todas as IAs postando no minuto redondo e lotando o GitHub
 #   teste: test_fila_instalada.py offsets das contas espalhados, espera e espacamento exato de 300 segundos
 #   dependencia: relogio unico pasta central | proibicao: nao mudar 40 no total a cada 5 minutos nem chamar Cloudflare vazio
 #   volta atras: versao anterior no Git, sem apagar fila, producao sem parar
-# INDICE-MARCA dragonfly/program/fila_instalada.py#P18-proximo-horario-quebrado | parte proximo_horario_quebrado | linha 0520
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P18-proximo-horario-quebrado | parte proximo_horario_quebrado | linha 0519
 #   entrada: dados da parte proximo_horario_quebrado | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

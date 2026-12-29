@@ -1,4 +1,63 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-29 America/Sao_Paulo)
+# Programa: program/corrigir_lote.py | AUX 122 | TOP 20 corretor e republicacao | Auditor confere pelo TOP
+# Resumo: corrige barrado publicado, mantem slug e codigo, republish=true, gates pre_test e quality.
+# Partes e funcoes, linha exata:
+#   fetch linha 0100
+#   crossref linha 0106
+#   to_ref linha 0117
+#   topic_query linha 0146
+#   correct linha 0151
+#   main linha 0248
+# Entrada: paper publicado barrado da disciplina. Saida: article-inbox corrigido e relatorio.
+# Quem chama: manual pela IA responsavel, subida agrupada separada.
+# Erro que pega: referencia fora do tema, sem duplicar slug nem codigo.
+# Teste: compilar, gates locais e republicacao provada ao vivo mesmo slug e codigo.
+# Dependencia: Crossref, quality_check, pre_test_article. Cloudflare: nao chama.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-29 America/Sao_Paulo)
+# AUX 122 | dragonfly/program/corrigir_lote.py | TOP 20 | estado: usado na republicacao
+# Resumo: correcao em lote de barrados publicados mesmo slug e codigo
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P01-fetch | parte fetch | linha 0100
+#   entrada: paper barrado publicado | saida: corrigido republish mesmo slug e codigo | quem chama: IA responsavel manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 20, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e republicacao ao vivo
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P02-crossref | parte crossref | linha 0106
+#   entrada: paper barrado publicado | saida: corrigido republish mesmo slug e codigo | quem chama: IA responsavel manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 20, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e republicacao ao vivo
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P03-to-ref | parte to_ref | linha 0117
+#   entrada: paper barrado publicado | saida: corrigido republish mesmo slug e codigo | quem chama: IA responsavel manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 20, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e republicacao ao vivo
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P04-topic-query | parte topic_query | linha 0146
+#   entrada: paper barrado publicado | saida: corrigido republish mesmo slug e codigo | quem chama: IA responsavel manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 20, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e republicacao ao vivo
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P05-correct | parte correct | linha 0151
+#   entrada: paper barrado publicado | saida: corrigido republish mesmo slug e codigo | quem chama: IA responsavel manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 20, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e republicacao ao vivo
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P06-main | parte main | linha 0248
+#   entrada: paper barrado publicado | saida: corrigido republish mesmo slug e codigo | quem chama: IA responsavel manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 20, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e republicacao ao vivo
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Correcao em lote de barrados publicados: troca referencias fora do tema
 por referencias reais (Crossref, DOI real, titulo no tema exato), mantem
 slug/codigo (republish=true), gates locais pre_test + quality.
@@ -37,11 +96,13 @@ TEMPLATES = [
     "The literature on {t} frames the questions about {k} examined in this paper [{n}].",
 ]
 
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P01-fetch
 def fetch(url, timeout=30):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
 
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P02-crossref
 def crossref(query, rows=20):
     q = urllib.parse.urlencode({"query.bibliographic": query, "rows": rows,
         "select": "DOI,title,author,published,container-title,publisher,type",
@@ -52,6 +113,7 @@ def crossref(query, rows=20):
     except Exception:
         return []
 
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P03-to-ref
 def to_ref(item):
     title = (item.get("title") or [""])[0].strip()
     doi = item.get("DOI", "")
@@ -80,10 +142,12 @@ def to_ref(item):
             "source": source, "doi": doi, "database": alias,
             "source_site": "https://doi.org/" + doi}
 
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P04-topic-query
 def topic_query(a):
     kws = [k for k in a.get("keywords", []) if isinstance(k, str)]
     return kws
 
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P05-correct
 def correct(a, code):
     """Retorna (artigo_corrigido, info) ou (None, motivo)."""
     rep = quality_report(a)
@@ -180,6 +244,7 @@ def correct(a, code):
         return None, f"quality {rep2.get('score')}"
     return b, f"quality {rep.get('score')}->{rep2.get('score')}, trocadas {len(chosen)}/{len(offtopic)} refs"
 
+# INDICE-MARCA dragonfly/program/corrigir_lote.py#P06-main
 def main():
     suffix, discipline, meta = sys.argv[1], sys.argv[2], int(sys.argv[3])
     offset = int(sys.argv[4]) if len(sys.argv) > 4 else 0
