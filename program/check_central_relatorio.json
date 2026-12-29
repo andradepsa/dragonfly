@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 02:34:20 -03",
+  "gerado_em": "2026-12-29 03:18:04 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25295,
+    "catalogo_total": 25402,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20939
+    "restantes": 21028
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20939",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21028",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "oxidation-chemistry-drinking-water-spatial-heterogeneity",
-      "title": "Oxidation chemistry in drinking water: spatial heterogeneity",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-drinking-water-spatial-heterogeneity/",
+      "slug": "thermus-aquaticus-taq-polymerase-hot-spring-enzyme",
+      "title": "Heat Stable Taq Polymerase from Thermus Aquaticus Enabled Routine DNA Amplification",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thermus-aquaticus-taq-polymerase-hot-spring-enzyme/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,85 +157,10 @@
       "erros": []
     },
     {
-      "slug": "chemical-equilibrium-shift-petroleum-reservoir-interference-effects",
-      "title": "Chemical equilibrium shift in petroleum reservoir: interference effects",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-equilibrium-shift-petroleum-reservoir-interference-effects/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oxidation-chemistry-wine-fermentation-ageing-and-degradation",
-      "title": "Oxidation chemistry in wine fermentation: ageing and degradation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-wine-fermentation-ageing-and-degradation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chemical-kinetics-copper-piping-environmental-fate",
-      "title": "Chemical kinetics in copper piping: environmental fate",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-copper-piping-environmental-fate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chemical-kinetics-glacier-meltwater-calibration-strategy",
-      "title": "Chemical kinetics in glacier meltwater: calibration strategy",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-glacier-meltwater-calibration-strategy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solubility-equilibrium-pharmaceutical-formulation-detection-limits",
-      "title": "Solubility equilibrium in pharmaceutical formulation: detection limits",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-pharmaceutical-formulation-detection-limits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design",
-      "title": "The ninety-pull promise: how pity counters turn gacha luck into a budget",
+      "slug": "animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms",
+      "title": "Animal Well bubble wand traversal: Riding a fragile bubble across hazard rooms",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "hydrogen-bonding-natural-gas-processing-concentration-dependence",
-      "title": "Hydrogen bonding in natural gas processing: concentration dependence",
+      "slug": "aromatic-substitution-polymer-membrane-concentration-dependence",
+      "title": "Aromatic substitution in polymer membrane: concentration dependence",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-natural-gas-processing-concentration-dependence/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aromatic-substitution-polymer-membrane-concentration-dependence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,85 +187,10 @@
       "erros": []
     },
     {
-      "slug": "hydrogen-bonding-pharmaceutical-formulation-energy-cost",
-      "title": "Hydrogen bonding in pharmaceutical formulation: energy cost",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-pharmaceutical-formulation-energy-cost/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acid-base-equilibrium-olive-oil-energy-cost",
-      "title": "Acid-base equilibrium in olive oil: energy cost",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acid-base-equilibrium-olive-oil-energy-cost/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "molecular-diffusion-paper-pulp-liquor-modelling-assumptions",
-      "title": "Molecular diffusion in paper pulp liquor: modelling assumptions",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-paper-pulp-liquor-modelling-assumptions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reaction-order-petroleum-reservoir-detection-limits",
-      "title": "Reaction order in petroleum reservoir: detection limits",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-petroleum-reservoir-detection-limits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "colligative-properties-zeolite-bed-ionic-strength-effects",
-      "title": "Colligative properties in zeolite bed: ionic strength effects",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/colligative-properties-zeolite-bed-ionic-strength-effects/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values",
-      "title": "Balatro joker ordering: Left-to-right trigger sequences multiplying chip and mult values",
+      "slug": "blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man",
+      "title": "Blue Prince drafting rooms: Choosing which chamber appears behind each door of a shifting manor",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,40 +202,10 @@
       "erros": []
     },
     {
-      "slug": "combustion-chemistry-zeolite-bed-measurement-uncertainty",
-      "title": "Combustion chemistry in zeolite bed: measurement uncertainty",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-zeolite-bed-measurement-uncertainty/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "catalysis-lake-sediment-reproducibility",
-      "title": "Catalysis in lake sediment: reproducibility",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-lake-sediment-reproducibility/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire",
-      "title": "Helldivers 2 stratagem codes: Directional input sequences calling support under fire",
+      "slug": "aim-assist-magnetism-friction-thumbstick-shooter-design",
+      "title": "The helpful thumbstick: magnetism, friction and the ethics of assisted aim",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/aim-assist-magnetism-friction-thumbstick-shooter-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +217,190 @@
       "erros": []
     },
     {
-      "slug": "complex-formation-pharmaceutical-formulation-sensitivity-analysis",
-      "title": "Complex formation in pharmaceutical formulation: sensitivity analysis",
+      "slug": "free-radical-chain-mine-drainage-ph-dependence",
+      "title": "Free-radical chain reactions in mine drainage: pH dependence",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-pharmaceutical-formulation-sensitivity-analysis/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/free-radical-chain-mine-drainage-ph-dependence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "corrosion-hydroponic-solution-kinetic-versus-thermodynamic-control",
+      "title": "Corrosion in hydroponic solution: kinetic versus thermodynamic control",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/corrosion-hydroponic-solution-kinetic-versus-thermodynamic-control/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bowerbird-bower-construction-sexual-selection-ptilonorhynchus",
+      "title": "Male Bowerbirds Build Decorated Bowers That Females Judge as Extended Phenotypes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bowerbird-bower-construction-sexual-selection-ptilonorhynchus/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles",
+      "title": "Clair Obscur parry timing: Real-time dodges and parries inside turn-based battles",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phase-equilibrium-atmospheric-aerosol-environmental-fate",
+      "title": "Phase equilibrium in atmospheric aerosol: environmental fate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/phase-equilibrium-atmospheric-aerosol-environmental-fate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ion-exchange-semiconductor-etch-bath-interference-effects",
+      "title": "Ion exchange in semiconductor etch bath: interference effects",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ion-exchange-semiconductor-etch-bath-interference-effects/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "solvent-extraction-fermentation-broth-energy-cost",
+      "title": "Solvent extraction in fermentation broth: energy cost",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-extraction-fermentation-broth-energy-cost/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu",
+      "title": "Vampire Survivors weapon evolution: Pairing maxed weapons with passive items to trigger evolutions",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "horseshoe-bat-interferon-constitutive-antiviral-tolerance",
+      "title": "Bat Immune Systems Tolerate Viruses Through Dampened Inflammation and Constant Interferons",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-interferon-constitutive-antiviral-tolerance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bristlecone-pine-pinus-longaeva-millennial-growth-rings",
+      "title": "Bristlecone Pines Record Millennia of Climate in Narrow Annual Growth Rings",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-pinus-longaeva-millennial-growth-rings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders",
+      "title": "RimWorld storyteller pacing: Event directors spacing raids, diseases and traders",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ginkgo-biloba-living-fossil-dioecious-trees-resilience",
+      "title": "Ginkgo Trees Endure Pollution and Ageing with Remarkable Cambial Longevity",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-biloba-living-fossil-dioecious-trees-resilience/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels",
+      "title": "Outer Wilds knowledge gating: Progress through information rather than items or levels",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
