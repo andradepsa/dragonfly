@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25484,
+  "catalog_total": 25489,
   "checked_total": 24472,
-  "failed": 19787,
-  "passed": 4685,
-  "remaining_never_checked": 1012,
-  "updated_at": "2026-12-29T08:30:15Z"
+  "failed": 19769,
+  "passed": 4703,
+  "remaining_never_checked": 1017,
+  "updated_at": "2026-12-29T08:38:01Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13662,7 +13662,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T08:30:15Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31533,7 +31533,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T08:30:15Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111183,7 +111183,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T08:30:15Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -175045,7 +175045,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T08:30:15Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -211771,15 +211771,12 @@
   },
   "plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination/"
-   ],
+   "errors": [],
    "fingerprint": "48e7e2af170b8cb0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Plasmonic nanogap hot electron generation yield under pulsed illumination"
   },
   "plasmonic-nanoparticle-optical-sensing": {
@@ -213508,15 +213505,12 @@
   },
   "polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control/"
-   ],
+   "errors": [],
    "fingerprint": "87f34ceb674d95ad",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polar molecular ion electron dipole sensitivity gains from rotational state control"
   },
   "polarised-sunglasses-blackening-a-laptop-screen-when-tilted-sideways": {
@@ -220632,15 +220626,12 @@
   },
   "protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios/"
-   ],
+   "errors": [],
    "fingerprint": "35a6ecbacbe7aa86",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Protoplanetary disk wind mass loss traced by neon line ratios"
   },
   "prototype-concepts-typicality-and-categorization-judgments": {
@@ -221882,15 +221873,12 @@
   },
   "pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens/"
-   ],
+   "errors": [],
    "fingerprint": "530e7a93d454a157",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pulsar timing noise chromaticity from interstellar scattering screens"
   },
   "pulsar-wind-nebula-torus-expansion-in-young-supernova-remnants-with-x-ray-imaging": {
@@ -223093,15 +223081,12 @@
   },
   "quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering/"
-   ],
+   "errors": [],
    "fingerprint": "c7840f5846eac5fa",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quantum dot photon coherence loss from charge noise spectral wandering"
   },
   "quantum-dots-size-dependent-emission": {
@@ -226089,15 +226074,12 @@
   },
   "raman-sideband-cooling-limits-for-levitated-silica-microspheres": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-sideband-cooling-limits-for-levitated-silica-microspheres/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/raman-sideband-cooling-limits-for-levitated-silica-microspheres/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/raman-sideband-cooling-limits-for-levitated-silica-microspheres/"
-   ],
+   "errors": [],
    "fingerprint": "0d02694b7a998aa4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raman sideband cooling limits for levitated silica microspheres"
   },
   "raman-spectra-baseline-drift-in-turbid-fermentation-broth": {
@@ -226586,15 +226568,12 @@
   },
   "rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models/"
-   ],
+   "errors": [],
    "fingerprint": "942a013ab561998f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rare kaon decay branching ratio constraints on new interaction models"
   },
   "rare-kaon-decay-branching-ratios-as-probes-of-flavour-changing-currents": {
@@ -239418,15 +239397,12 @@
   },
   "rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation/"
-   ],
+   "errors": [],
    "fingerprint": "651b982fce4d9c11",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rydberg atom array blockade radius calibration for many body simulation"
   },
   "rydberg-atom-array-entanglement-generation-with-transversal-gate-sequences": {
@@ -258272,15 +258248,12 @@
   },
   "solar-coronal-rain-condensation-cycles-along-post-eruption-loops": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-coronal-rain-condensation-cycles-along-post-eruption-loops/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/solar-coronal-rain-condensation-cycles-along-post-eruption-loops/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/solar-coronal-rain-condensation-cycles-along-post-eruption-loops/"
-   ],
+   "errors": [],
    "fingerprint": "c70e18ed32ce3239",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solar coronal rain condensation cycles along post eruption loops"
   },
   "solar-dryer-tray-loading-and-drying-hours-for-mango-slices": {
@@ -258595,15 +258568,12 @@
   },
   "solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes/"
-   ],
+   "errors": [],
    "fingerprint": "31f328ac7f32044f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solar wind switchback radial evolution between inner heliosphere probes"
   },
   "solaster-dawsoni-starfish-hunting-and-many-armed-pursuit-in-kelp-beds": {
@@ -261681,15 +261651,12 @@
   },
   "spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes/"
-   ],
+   "errors": [],
    "fingerprint": "ccf36e91a2d24352",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spin ice magnetic charge relaxation spectra under demagnetizing geometry changes"
   },
   "spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias": {
@@ -267415,15 +267382,12 @@
   },
   "strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields/"
-   ],
+   "errors": [],
    "fingerprint": "9cf9ce190761eb19",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Strontium clock thermal radiation correction uncertainty with cooled radiation shields"
   },
   "structural-realism-continuity-structure": {
@@ -279362,15 +279326,12 @@
   },
   "tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes/"
-   ],
+   "errors": [],
    "fingerprint": "edb01f0a159a538d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tidal disruption event disk circularization timescale around supermassive black holes"
   },
   "tidal-disruption-event-fallback-rate-and-disc-circularisation-delay": {
@@ -280826,15 +280787,12 @@
   },
   "tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression/"
-   ],
+   "errors": [],
    "fingerprint": "27ee13e584eb7b58",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tokamak disruption shattered pellet assimilation and runaway seed suppression"
   },
   "tokamak-edge-localised-mode-mitigation-by-resonant-magnetic-perturbations": {
@@ -282005,7 +281963,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T08:30:15Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286058,7 +286016,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T08:30:15Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296766,7 +296724,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T08:30:15Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -298673,15 +298631,12 @@
   },
   "whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans/"
-   ],
+   "errors": [],
    "fingerprint": "a3bc8b4832756c45",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whispering gallery resonator thermo optic bistability under pump detuning scans"
   },
   "whispering-gallery-sound-travel-around-a-curved-dome-wall": {
@@ -298856,15 +298811,12 @@
   },
   "white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences/"
-   ],
+   "errors": [],
    "fingerprint": "16fc75a3ec853fcd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "White dwarf crystallization latent heat delay in cooling sequences"
   },
   "white-dwarf-degeneracy-pressure-mass-radius-relation-chandrasekhar-limit-composition": {
@@ -302035,15 +301987,12 @@
   },
   "xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates/"
-   ],
+   "errors": [],
    "fingerprint": "373d98199d19c8d4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Xenon target recoil rate seasonal phase tests for weakly interacting candidates"
   },
   "xenophanes-anthropomorphic-gods-critique-knowledge": {
@@ -303140,15 +303089,12 @@
   },
   "z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:38:01Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays/"
-   ],
+   "errors": [],
    "fingerprint": "c5d9765db35da598",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Z pinch neck instability saturation in pulsed power wire arrays"
   },
   "zagros-oak-forests-drought-dust-rural-livelihoods-iran": {

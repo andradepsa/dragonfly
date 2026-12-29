@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 05:30:15 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 05:38:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25484
+- catalogo_total: 25489
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 05:30:15 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20804
+- restantes: 20791
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20804
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20791
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 05:30:15 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains
-- titulo: Frequency dependent squeezing angle rotation for broadband interferometer sensitivity gains
+### PASS plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination
+- titulo: Plasmonic nanogap hot electron generation yield under pulsed illumination
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination/
 - erro: nenhum
 
-### PASS graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states
-- titulo: Graphene bilayer rotation angle disorder broadening correlated insulating states
+### PASS polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control
+- titulo: Polar molecular ion electron dipole sensitivity gains from rotational state control
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control/
 - erro: nenhum
 
-### PASS heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning
-- titulo: Heavy fermion coherence temperature suppression by hydrostatic pressure tuning
+### PASS protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios
+- titulo: Protoplanetary disk wind mass loss traced by neon line ratios
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios/
 - erro: nenhum
 
-### PASS interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores
-- titulo: Interstellar grain alignment loss inside dense molecular cloud cores
+### PASS pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens
+- titulo: Pulsar timing noise chromaticity from interstellar scattering screens
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens/
 - erro: nenhum
 
-### PASS ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals
-- titulo: Ion wake attraction driven melting of two dimensional dusty plasma crystals
+### PASS quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering
+- titulo: Quantum dot photon coherence loss from charge noise spectral wandering
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering/
 - erro: nenhum
 
-### PASS iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols
-- titulo: Iron pnictide vortex activation barriers mapped by magnetic relaxation protocols
+### PASS raman-sideband-cooling-limits-for-levitated-silica-microspheres
+- titulo: Raman sideband cooling limits for levitated silica microspheres
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-sideband-cooling-limits-for-levitated-silica-microspheres/
 - erro: nenhum
 
-### PASS kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning
-- titulo: Kagome lattice narrow band localization under uniaxial strain tuning
+### PASS rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models
+- titulo: Rare kaon decay branching ratio constraints on new interaction models
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models/
 - erro: nenhum
 
-### PASS magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs
-- titulo: Magnetar crust shear mode damping coupled to core vortex pinning reservoirs
+### PASS rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation
+- titulo: Rydberg atom array blockade radius calibration for many body simulation
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation/
 - erro: nenhum
 
-### PASS magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry
-- titulo: Magnetic reconnection plasmoid chain ejection in guide magnetic geometry
+### PASS solar-coronal-rain-condensation-cycles-along-post-eruption-loops
+- titulo: Solar coronal rain condensation cycles along post eruption loops
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-coronal-rain-condensation-cycles-along-post-eruption-loops/
 - erro: nenhum
 
-### PASS magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers
-- titulo: Magnon heat current transverse response in chromium trihalide honeycomb layers
+### PASS solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes
+- titulo: Solar wind switchback radial evolution between inner heliosphere probes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes/
 - erro: nenhum
 
-### PASS metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths
-- titulo: Metasurface beam steering chromatic aberration correction across visible wavelengths
+### PASS spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes
+- titulo: Spin ice magnetic charge relaxation spectra under demagnetizing geometry changes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes/
 - erro: nenhum
 
-### PASS muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks
-- titulo: Muon magnetic anomaly lattice QCD window observable cross checks
+### PASS strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields
+- titulo: Strontium clock thermal radiation correction uncertainty with cooled radiation shields
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields/
 - erro: nenhum
 
-### PASS muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations
-- titulo: Muonic hydrogen charge radius tension against electron scattering determinations
+### PASS tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes
+- titulo: Tidal disruption event disk circularization timescale around supermassive black holes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes/
 - erro: nenhum
 
-### PASS neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients
-- titulo: Neutron electric dipole moment systematics from geometric phase gradients
+### PASS tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression
+- titulo: Tokamak disruption shattered pellet assimilation and runaway seed suppression
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression/
 - erro: nenhum
 
-### PASS niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains
-- titulo: Niobium triselenide collective mode threshold memory after voltage pulse trains
+### PASS whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans
+- titulo: Whispering gallery resonator thermo optic bistability under pump detuning scans
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans/
 - erro: nenhum
 
-### PASS photon-number-resolving-detector-tomography-with-superconducting-nanowires
-- titulo: Photon number resolving detector tomography with superconducting nanowires
+### PASS white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences
+- titulo: White dwarf crystallization latent heat delay in cooling sequences
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-number-resolving-detector-tomography-with-superconducting-nanowires/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences/
 - erro: nenhum
 
-### PASS photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges
-- titulo: Photonic crystal cavity optomechanical coupling rate enhancement near band edges
+### PASS xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates
+- titulo: Xenon target recoil rate seasonal phase tests for weakly interacting candidates
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates/
 - erro: nenhum
 
-### PASS plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating
-- titulo: Plasma sheath impedance harmonics at radio antennas in ionospheric heating
+### PASS z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays
+- titulo: Z pinch neck instability saturation in pulsed power wire arrays
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays/
 - erro: nenhum
