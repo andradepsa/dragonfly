@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 21:05:35 -03",
+  "gerado_em": "2026-12-28 21:09:03 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24735,
+    "catalogo_total": 24736,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21438
+    "restantes": 21414
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21438",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21414",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "junction-conflict-capacity-signalling-transport-tycoon-design",
-      "title": "Junction conflict capacity and signalling in transport tycoon design: headway, throat occupancy and the price of waiting",
+      "slug": "ward-vision-economy-moba-design",
+      "title": "Ward vision economy in MOBA design: pricing information, support tax, dewarding and break-even placement decisions",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/junction-conflict-capacity-signalling-transport-tycoon-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ward-vision-economy-moba-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "line-design-spacing-skateboarding-game-park-route-design",
-      "title": "Line design spacing in skateboarding game park route design: obstacle rhythm, setup distance and readable routes",
+      "slug": "party-formation-rows-front-back-line-grid-dungeon-crawler-design",
+      "title": "Front line, back line: party-formation rows, reach weapons and row-targeting enemies in grid-based dungeon crawlers",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/line-design-spacing-skateboarding-game-park-route-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/party-formation-rows-front-back-line-grid-dungeon-crawler-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "mode-ladder-timer-extension-pinball-table-mode-design",
-      "title": "Mode ladder and timer extension in pinball table mode design: shot-earned time, wizard mode progression and the allocation of urgency",
+      "slug": "resource-attrition-per-floor-torch-ration-grid-dungeon-crawler-design",
+      "title": "Turn back before the torches do: resource attrition per floor and expedition budgeting in grid-based dungeon crawlers",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/mode-ladder-timer-extension-pinball-table-mode-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/resource-attrition-per-floor-torch-ration-grid-dungeon-crawler-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "multiball-ball-save-jackpot-risk-pinball-design",
-      "title": "Multiball ball save and jackpot risk in pinball design: drain hazard, jackpot sequences and the super jackpot threshold",
+      "slug": "trap-signalling-step-based-dungeon-crawler-fairness-design",
+      "title": "Fair but dangerous: trap signalling, scout checks and map marking in step-based grid dungeon crawlers",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/multiball-ball-save-jackpot-risk-pinball-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/trap-signalling-step-based-dungeon-crawler-fairness-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "recipe-timing-windows-doneness-cooking-game-design",
-      "title": "Recipe timing windows in cooking game design: doneness bands, burn risk and readable urgency",
+      "slug": "ability-cooldown-readability-hero-shooter-design",
+      "title": "Ability cooldown readability in hero shooter design: signalling vulnerability windows without exposing every timer",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/recipe-timing-windows-doneness-cooking-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ability-cooldown-readability-hero-shooter-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "rollback-history-depth-save-slot-visual-novel-design",
-      "title": "Rollback history depth and save slots in visual novel design: correction, planning and the price of going back",
+      "slug": "assist-mode-speed-scaling-precision-platformer-accessibility-design",
+      "title": "Assist mode speed scaling in precision platformer accessibility design: slower clocks, preserved physics and dignity without stigma",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/rollback-history-depth-save-slot-visual-novel-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/assist-mode-speed-scaling-precision-platformer-accessibility-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "route-flag-convergence-common-route-visual-novel-branching-design",
-      "title": "Route flag convergence in common route visual novel branching design: shared scenes, character routes and the cost of choice",
+      "slug": "dash-refill-crystals-precision-platformer-route-design",
+      "title": "Dash refill crystals in precision platformer route design: legible chains, fair respawn and risk-reward spacing",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/route-flag-convergence-common-route-visual-novel-branching-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dash-refill-crystals-precision-platformer-route-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "splitter-balancer-even-distribution-factory-automation-game-design",
-      "title": "Splitter and balancer even distribution in factory automation game design: equal shares, priority routes and starving child lines",
+      "slug": "death-count-feedback-precision-platformer-persistence-design",
+      "title": "Death count feedback and persistence in precision platformer design: normalising failure without shaming the player",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/splitter-balancer-even-distribution-factory-automation-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/death-count-feedback-precision-platformer-persistence-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design",
-      "title": "Synchronized transfer timetabling in hub-and-feeder transport tycoon design: pulse arrivals, transfer penalties and the frequency-coordination frontier",
+      "slug": "dialogue-tree-gating-knowledge-locks-point-and-click-adventure-design",
+      "title": "Dialogue-tree gating in point-and-click adventures: knowledge locks, topic exhaustion and conversations that open doors",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/synchronized-transfer-timetabling-hub-feeder-transport-tycoon-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dialogue-tree-gating-knowledge-locks-point-and-click-adventure-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "tilt-warning-threshold-nudging-pinball-design",
-      "title": "Tilt warning thresholds and nudging as skill in pinball design: plumb-bob debounce, warning budgets and the cost of a lost ball and bonus",
+      "slug": "elevation-high-ground-advantage-grid-tactics-design",
+      "title": "High ground in grid tactics: elevation bonuses, climbing costs, silhouette exposure and legible vertical maps",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/tilt-warning-threshold-nudging-pinball-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/elevation-high-ground-advantage-grid-tactics-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "unspent-souls-carrying-risk-level-cost-inflation-soulslike-design",
-      "title": "Unspent souls, carrying risk and level cost inflation in soulslike design: spending, advancing and loss aversion",
+      "slug": "hit-chance-display-missed-shot-frustration-grid-tactics-design",
+      "title": "The honest percentage: hit chance display and missed-shot frustration in grid tactics design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/unspent-souls-carrying-risk-level-cost-inflation-soulslike-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/hit-chance-display-missed-shot-frustration-grid-tactics-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "coop-kitchen-role-rotation-cooking-game-design",
-      "title": "Co-op kitchen role rotation in cooking game design: shared stations, handoffs and friendly chaos",
+      "slug": "hotspot-signalling-pixel-hunting-point-and-click-adventure-design",
+      "title": "Hotspot signalling without pixel hunting: making point-and-click scenes readable without making them obvious",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/coop-kitchen-role-rotation-cooking-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/hotspot-signalling-pixel-hunting-point-and-click-adventure-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "course-hazards-risk-reward-golf-game-design",
-      "title": "Golf course hazards and risk-reward design: bunkers, water, rough, out-of-bounds and the lay-up versus carry decision",
+      "slug": "map-size-player-density-contact-timing-4x-strategy-design",
+      "title": "Map size and player density in 4X strategy design: land per player, first contact and the rhythm of expansion",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/course-hazards-risk-reward-golf-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/map-size-player-density-contact-timing-4x-strategy-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "ingredient-prep-stations-mise-en-place-cooking-game-design",
-      "title": "Ingredient prep stations in cooking game design: mise en place, batching and counter space",
+      "slug": "multiple-victory-conditions-timing-parity-4x-strategy-design",
+      "title": "Timing parity among multiple victory conditions in 4X strategy design: science, culture and domination as conditional races",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/ingredient-prep-stations-mise-en-place-cooking-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/multiple-victory-conditions-timing-parity-4x-strategy-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "swing-meter-timing-zones-golf-game-design",
-      "title": "Golf swing meter timing zones in game design: power and accuracy stops, overswing risk and tempo",
+      "slug": "overwatch-reaction-fire-trigger-discipline-grid-tactics-design",
+      "title": "Overwatch and reaction fire in grid tactics: trigger discipline, vigilance cones and priced counterplay",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/swing-meter-timing-zones-golf-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/overwatch-reaction-fire-trigger-discipline-grid-tactics-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "wind-reading-indicators-golf-game-design",
-      "title": "Wind reading indicators in golf game design: arrow, flag and grass cues, gust uncertainty and aim compensation",
+      "slug": "permadeath-roster-management-wounded-recovery-grid-tactics-design",
+      "title": "The bench decides who survives: permadeath roster management, wounded recovery and replacement in grid tactics campaigns",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/wind-reading-indicators-golf-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/permadeath-roster-management-wounded-recovery-grid-tactics-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "ultimate-charge-economy-hero-shooter-design",
-      "title": "The ultimate-charge economy in hero shooter design: wages, taxes and snowball control",
+      "slug": "screen-length-challenge-rooms-precision-platformer-pacing-design",
+      "title": "Screen-length challenge rooms in precision platformer pacing design: instant reading, entrance checkpoints and short attempts",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/ultimate-charge-economy-hero-shooter-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/screen-length-challenge-rooms-precision-platformer-pacing-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "bomb-economy-deathbomb-autobomb-bullet-hell-design",
-      "title": "Dying with bombs in stock: bomb economy, deathbomb windows and autobomb pricing in bullet-hell design",
+      "slug": "unique-wonder-races-opportunity-cost-4x-strategy-design",
+      "title": "Racing for the only wonder: opportunity cost, sunk cost and compensation in 4X strategy design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/bomb-economy-deathbomb-autobomb-bullet-hell-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/unique-wonder-races-opportunity-cost-4x-strategy-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "bullet-pattern-readability-safe-lanes-bullet-hell-design",
-      "title": "Bullet-pattern readability in bullet-hell design: density, safe lanes and the legible curtain",
+      "slug": "verb-interface-simplification-point-and-click-adventure-design",
+      "title": "From nine verbs to two clicks: verb-interface simplification in point-and-click adventures and what expressive range is lost",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/bullet-pattern-readability-safe-lanes-bullet-hell-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/verb-interface-simplification-point-and-click-adventure-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "comeback-gold-bounty-economy-moba-design",
-      "title": "Comeback gold and shutdown bounties in MOBA design: pricing rubber bands without confiscating earned leads",
+      "slug": "automap-completeness-grid-dungeon-crawler-mapping-design",
+      "title": "How much should the automap draw? Completeness, unvisited edges and annotation in grid-based dungeon crawlers",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/comeback-gold-bounty-economy-moba-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/automap-completeness-grid-dungeon-crawler-mapping-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "dynamic-rank-difficulty-bullet-hell-design",
-      "title": "Dynamic rank difficulty in bullet-hell design: pricing success, death and the deliberate suicide",
+      "slug": "customs-inspection-contraband-smuggling-space-port-trading-design",
+      "title": "Customs inspection and contraband smuggling in space port trading games: hidden compartments, bribery and port reputation",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/dynamic-rank-difficulty-bullet-hell-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/customs-inspection-contraband-smuggling-space-port-trading-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "lane-phase-last-hitting-economy-moba-design",
-      "title": "The last-hitting economy of the MOBA lane phase: wave gold, farming efficiency and item-spike timing",
+      "slug": "jump-fuel-range-route-planning-space-trading-design",
+      "title": "Jump fuel range and route planning in space trading games: cargo mass, refuelling stops and the price of a day",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/lane-phase-last-hitting-economy-moba-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/jump-fuel-range-route-planning-space-trading-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "map-chokepoint-design-hero-shooter-attack-defence",
-      "title": "Map chokepoint design in hero shooter attack and defence: gate width, shields, flank routes and high ground",
+      "slug": "manual-docking-approach-difficulty-space-station-flight-simulation-design",
+      "title": "Manual docking approach difficulty curves in space station flight simulation games: alignment, relative velocity and assisted capture",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/map-chokepoint-design-hero-shooter-attack-defence/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/manual-docking-approach-difficulty-space-station-flight-simulation-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "moba-draft-pick-ban-balance-design",
-      "title": "Balancing the MOBA hero draft: pick order, ban value, flex picks and counterpicks before battle",
+      "slug": "tool-use-consistency-immersive-sim-verb-object-rules-design",
+      "title": "Tool-use consistency in immersive simulation design: verb-object rules every key, lever and barrel must obey",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/moba-draft-pick-ban-balance-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tool-use-consistency-immersive-sim-verb-object-rules-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "role-queue-composition-hero-shooter-design",
-      "title": "Role queue composition in hero shooter design: slot ratios, waiting time by role, and flex routing",
+      "slug": "systemic-element-interactions-immersive-sim-fire-water-electricity-design",
+      "title": "Fire, water and electricity: designing systemic element interactions for immersive simulation games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/role-queue-composition-hero-shooter-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/systemic-element-interactions-immersive-sim-fire-water-electricity-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
