@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25505,
+  "catalog_total": 25507,
   "checked_total": 24472,
-  "failed": 19643,
-  "passed": 4829,
-  "remaining_never_checked": 1033,
-  "updated_at": "2026-12-29T09:42:34Z"
+  "failed": 19625,
+  "passed": 4847,
+  "remaining_never_checked": 1035,
+  "updated_at": "2026-12-29T09:53:57Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13659,7 +13659,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T09:42:34Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -21275,15 +21275,12 @@
   },
   "aristotle-and-practical-wisdom-at-the-helm-of-a-storm-bound-ship": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/aristotle-and-practical-wisdom-at-the-helm-of-a-storm-bound-ship/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/aristotle-and-practical-wisdom-at-the-helm-of-a-storm-bound-ship/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/aristotle-and-practical-wisdom-at-the-helm-of-a-storm-bound-ship/"
-   ],
+   "errors": [],
    "fingerprint": "9b627db87690ebd3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aristotle and practical wisdom at the helm of a storm bound ship"
   },
   "aristotle-dante-pool-letters-desert-love": {
@@ -24770,15 +24767,12 @@
   },
   "auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard/"
-   ],
+   "errors": [],
    "fingerprint": "0803c7fffbd42707",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Auctioneers selling farm implements to neighbours gathered in a muddy yard"
   },
   "audience-awareness-school-writing-real-readers": {
@@ -31500,7 +31494,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T09:42:34Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -47350,15 +47344,12 @@
   },
   "cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop/"
-   ],
+   "errors": [],
    "fingerprint": "594f3acb4248c5b7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cabinetmakers veneering drawer fronts with walnut in a shared workshop"
   },
   "cable-bacteria-electrogenic-sulfur-oxidation-sediments": {
@@ -57551,15 +57542,12 @@
   },
   "charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/charwomen-scrubbing-stone-steps-before-clerks-arrive-with-morning-post/"
-   ],
+   "errors": [],
    "fingerprint": "dff95ab10af865cd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charwomen scrubbing stone steps before clerks arrive with morning post"
   },
   "chat-fiction-epistolary-remediation-intimacy": {
@@ -58192,15 +58180,12 @@
   },
   "cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-heavy-wheels-along-damp-cellar-shelves-each-morning/"
-   ],
+   "errors": [],
    "fingerprint": "92a2524c84d7fe41",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cheesemakers turning heavy wheels along damp cellar shelves each morning"
   },
   "cheesemakers-turning-wheels-in-a-cool-maturing-cave": {
@@ -73076,15 +73061,12 @@
   },
   "constables-walking-a-market-beat-as-traders-shutter-their-stalls": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/constables-walking-a-market-beat-as-traders-shutter-their-stalls/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/constables-walking-a-market-beat-as-traders-shutter-their-stalls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/constables-walking-a-market-beat-as-traders-shutter-their-stalls/"
-   ],
+   "errors": [],
    "fingerprint": "24a0ad5a7eb72c48",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Constables walking a market beat as traders shutter their stalls"
   },
   "constantin-lannes-equation-and-wave-breaking-criteria-in-shallow-water-models": {
@@ -74906,15 +74888,12 @@
   },
   "coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/coopers-driving-iron-hoops-down-staves-that-still-smell-of-malt/"
-   ],
+   "errors": [],
    "fingerprint": "7c7ac23302ba9e70",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coopers driving iron hoops down staves that still smell of malt"
   },
   "coopers-raising-barrels-in-a-brewery-yard": {
@@ -105334,15 +105313,12 @@
   },
   "erasmus-laughing-at-folly-through-a-carnival-mask-in-a-market-square": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/erasmus-laughing-at-folly-through-a-carnival-mask-in-a-market-square/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/erasmus-laughing-at-folly-through-a-carnival-mask-in-a-market-square/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/erasmus-laughing-at-folly-through-a-carnival-mask-in-a-market-square/"
-   ],
+   "errors": [],
    "fingerprint": "e29a3a886b4e3d2c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Erasmus laughing at folly through a carnival mask in a market square"
   },
   "erasure-coded-backups-for-community-radio-audio-archives-on-donated-disks": {
@@ -111072,7 +111048,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T09:42:34Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -160133,15 +160109,12 @@
   },
   "laozi-opening-a-sluice-gate-and-letting-the-river-choose-its-course": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/laozi-opening-a-sluice-gate-and-letting-the-river-choose-its-course/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/laozi-opening-a-sluice-gate-and-letting-the-river-choose-its-course/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/laozi-opening-a-sluice-gate-and-letting-the-river-choose-its-course/"
-   ],
+   "errors": [],
    "fingerprint": "b644315dbd4ff91d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laozi opening a sluice gate and letting the river choose its course"
   },
   "lapidaries-gem-cutters-minas-gerais-brazil-1800-1970": {
@@ -174847,7 +174820,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T09:42:34Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -178112,15 +178085,12 @@
   },
   "merleau-ponty-rehearsing-balance-before-a-mirror-in-a-dance-studio": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/merleau-ponty-rehearsing-balance-before-a-mirror-in-a-dance-studio/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/merleau-ponty-rehearsing-balance-before-a-mirror-in-a-dance-studio/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/merleau-ponty-rehearsing-balance-before-a-mirror-in-a-dance-studio/"
-   ],
+   "errors": [],
    "fingerprint": "ff348beabaadea2e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Merleau Ponty rehearsing balance before a mirror in a dance studio"
   },
   "merovingian-royal-mints-and-gold-tremissis-coins-in-gaul": {
@@ -182988,15 +182958,12 @@
   },
   "montaigne-annotating-his-own-habits-in-a-tower-room-above-vineyards": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/montaigne-annotating-his-own-habits-in-a-tower-room-above-vineyards/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/montaigne-annotating-his-own-habits-in-a-tower-room-above-vineyards/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/montaigne-annotating-his-own-habits-in-a-tower-room-above-vineyards/"
-   ],
+   "errors": [],
    "fingerprint": "8f0a1d2d258fc617",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Montaigne annotating his own habits in a tower room above vineyards"
   },
   "montaigne-essays-skepticism-self-and-custom": {
@@ -244749,15 +244716,12 @@
   },
   "schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-pulling-puppet-strings-behind-a-travelling-theatre-curtain/"
-   ],
+   "errors": [],
    "fingerprint": "ed38b6a1ef07a983",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Schopenhauer pulling puppet strings behind a travelling theatre curtain"
   },
   "schrodinger-equation-wavefunctions": {
@@ -253606,15 +253570,12 @@
   },
   "simone-weil-attending-to-a-factory-press-through-a-long-night-shift": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-attending-to-a-factory-press-through-a-long-night-shift/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-attending-to-a-factory-press-through-a-long-night-shift/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-attending-to-a-factory-press-through-a-long-night-shift/"
-   ],
+   "errors": [],
    "fingerprint": "c12ce1540e241405",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Simone Weil attending to a factory press through a long night shift"
   },
   "simple-pendulum-ten-timings-spread-phone-stopwatch": {
@@ -257239,15 +257200,12 @@
   },
   "socrates-pressing-a-sandal-maker-to-name-courage-under-questioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/socrates-pressing-a-sandal-maker-to-name-courage-under-questioning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/socrates-pressing-a-sandal-maker-to-name-courage-under-questioning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/socrates-pressing-a-sandal-maker-to-name-courage-under-questioning/"
-   ],
+   "errors": [],
    "fingerprint": "cced9fe099c7bb10",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Socrates pressing a sandal maker to name courage under questioning"
   },
   "socrates-tests-a-barber-on-courage-beside-honed-razors-at-dawn": {
@@ -275552,15 +275510,12 @@
   },
   "thales-tracing-harbour-shadows-toward-a-hidden-source-of-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/thales-tracing-harbour-shadows-toward-a-hidden-source-of-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/thales-tracing-harbour-shadows-toward-a-hidden-source-of-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/thales-tracing-harbour-shadows-toward-a-hidden-source-of-water/"
-   ],
+   "errors": [],
    "fingerprint": "0dc985fc0e7aabef",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thales tracing harbour shadows toward a hidden source of water"
   },
   "thalidomide-mirror-image-molecules-interconvert-inside-the-human-body": {
@@ -281600,7 +281555,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T09:42:34Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285647,7 +285602,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T09:42:34Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296352,7 +296307,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T09:42:34Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -300372,15 +300327,12 @@
   },
   "wollstonecraft-teaching-geography-to-girls-denied-a-serious-education": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-teaching-geography-to-girls-denied-a-serious-education/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-teaching-geography-to-girls-denied-a-serious-education/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-teaching-geography-to-girls-denied-a-serious-education/"
-   ],
+   "errors": [],
    "fingerprint": "fb88a8286ba0a9ae",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wollstonecraft teaching geography to girls denied a serious education"
   },
   "wolverine-scavenging-snow-dens-northern-ranges": {
@@ -302930,15 +302882,12 @@
   },
   "zeno-halving-a-stadium-track-until-motion-loses-its-footing": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/zeno-halving-a-stadium-track-until-motion-loses-its-footing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/zeno-halving-a-stadium-track-until-motion-loses-its-footing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/zeno-halving-a-stadium-track-until-motion-loses-its-footing/"
-   ],
+   "errors": [],
    "fingerprint": "502659429dc1dc83",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zeno halving a stadium track until motion loses its footing"
   },
   "zeolite-membrane-pervaporation-dehydration-of-isopropanol-mixtures": {
@@ -303184,15 +303133,12 @@
   },
   "zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:53:57Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/zhuangzi-waking-as-a-watchman-unsure-whether-wings-had-carried-him/"
-   ],
+   "errors": [],
    "fingerprint": "fb02d4943de38095",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zhuangzi waking as a watchman unsure whether wings had carried him"
   },
   "ziegler-inverse-theorem-and-polynomial-nilsequence-correlations": {
