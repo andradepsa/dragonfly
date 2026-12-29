@@ -1,32 +1,32 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 01:13:15 -03",
+  "gerado_em": "2026-12-29 01:18:49 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25150,
+    "catalogo_total": 25158,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 25,
-    "falharam": 0,
-    "restantes": 21053
+    "passaram": 18,
+    "falharam": 7,
+    "restantes": 21036
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21053",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21036",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "english-comparative-structures-degree-modification-argumentative-essays",
-      "title": "English Comparative Structures and Degree Modification in Argumentative Essays",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-comparative-structures-degree-modification-argumentative-essays/",
+      "slug": "pocket-monsters-public-parks-location-games-urban-play-crowds",
+      "title": "Pocket Monsters in Public Parks: Location Games and the Crowded City",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/pocket-monsters-public-parks-location-games-urban-play-crowds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "english-countability-mass-nouns-quantifier-choice-academic-prose",
-      "title": "English Countability, Mass Nouns and Quantifier Choice in Academic Prose",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-countability-mass-nouns-quantifier-choice-academic-prose/",
+      "slug": "points-for-the-planet-gamified-sustainability-recycling-energy-behaviour",
+      "title": "Points for the Planet: Gamified Sustainability, Recycling and Energy Behaviour",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/points-for-the-planet-gamified-sustainability-recycling-energy-behaviour/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "english-subject-verb-agreement-collective-nouns-formal-writing",
-      "title": "English Subject Verb Agreement with Collective Nouns in Formal Writing",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-subject-verb-agreement-collective-nouns-formal-writing/",
+      "slug": "try-before-you-buy-shareware-doom-distribution-democracy-1990s",
+      "title": "Try Before You Buy: Shareware, Doom and the Distribution Democracy of the 1990s",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/try-before-you-buy-shareware-doom-distribution-democracy-1990s/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,159 @@
       "erros": []
     },
     {
-      "slug": "danube-delta-wetland-sedimentation-fisheries-livelihoods-romania",
-      "title": "Danube Delta Wetland Sedimentation and Fisheries Livelihoods in Romania",
+      "slug": "ambient-npc-barks-reactive-dialogue-open-world-games",
+      "title": "Ambient NPC Barks and Reactive Dialogue: Living Streets, Repetition and Player Recognition",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "FAIL",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
+      ]
+    },
+    {
+      "slug": "battle-royale-shrinking-zone-rotation-loot-games",
+      "title": "Battle Royale Shrinking Zones and Rotation: Loot Distribution, Edge Play and Endgame Pressure",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "FAIL",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
+      ]
+    },
+    {
+      "slug": "farming-simulation-seasons-crop-rotation-economy-games",
+      "title": "Farming Simulation Seasons and Crop Rotation: Planning Horizons, Weather Risk and Gentle Economies",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "FAIL",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
+      ]
+    },
+    {
+      "slug": "match-three-cascades-board-readability-puzzle-games",
+      "title": "Match-Three Cascades and Board Readability: Luck, Planning and Satisfying Chain Reactions",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "FAIL",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
+      ]
+    },
+    {
+      "slug": "tower-defense-wave-pacing-path-placement-games",
+      "title": "Tower Defense Wave Pacing and Path Placement: Pressure, Economy and Last-Stand Moments",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "FAIL",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
+      ]
+    },
+    {
+      "slug": "turn-based-tactics-action-points-overwatch-games",
+      "title": "Turn-Based Tactics Action Points and Overwatch: Commitment, Reaction and Calculated Risk",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "FAIL",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
+      ]
+    },
+    {
+      "slug": "weapon-recoil-spread-gun-feel-shooter-games",
+      "title": "Weapon Recoil, Spread and Gun Feel: Feedback, Mastery and Fairness in Shooter Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "FAIL",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
+      ]
+    },
+    {
+      "slug": "hydrolysis-soil-pore-water-environmental-fate",
+      "title": "Hydrolysis in soil pore water: environmental fate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-soil-pore-water-environmental-fate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "americium-smoke-detector-ionisation-chambers",
+      "title": "Americium Ionisation Chambers Sensing Smoke Particles",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/americium-smoke-detector-ionisation-chambers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "caspian-sea-shrinkage-salinity-fisheries-coastal-settlements",
+      "title": "Caspian Sea Shrinkage, Salinity, Fisheries and Coastal Settlements",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/danube-delta-wetland-sedimentation-fisheries-livelihoods-romania/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "great-salt-lake-shrinkage-dust-exposure-migratory-bird-habitat",
-      "title": "Great Salt Lake Shrinkage, Dust Exposure and Migratory Bird Habitat",
+      "slug": "ethiopian-highlands-soil-erosion-terraces-livelihoods",
+      "title": "Ethiopian Highlands Soil Erosion, Terraces and Rural Livelihoods",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/great-salt-lake-shrinkage-dust-exposure-migratory-bird-habitat/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "volga-river-flow-regulation-sturgeon-decline-caspian-inflow",
-      "title": "Volga River Flow Regulation, Sturgeon Decline and Caspian Inflow",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/volga-river-flow-regulation-sturgeon-decline-caspian-inflow/",
+      "slug": "tritium-exit-sign-phosphor-brightness-decay",
+      "title": "Tritium Exit Signs Fading as Phosphor Brightness Decays",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/tritium-exit-sign-phosphor-brightness-decay/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "bras-cubas-dead-narrator-worm-whim-machado",
-      "title": "The Posthumous Memoirs of Brás Cubas: A Dead Narrator, a Dedication to the Worm, and Whim as a System",
+      "slug": "anna-karenina-anna-vronsky-levin-family-tolstoy",
+      "title": "Anna Karenina and the Two Marriages: Anna, Vronsky, Levin, and the Search for a Livable Life",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/bras-cubas-dead-narrator-worm-whim-machado/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/anna-karenina-anna-vronsky-levin-family-tolstoy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "scarlet-letter-hester-dimmesdale-chillingworth-hawthorne",
-      "title": "The Scarlet Letter and the Public Sign: Hester Prynne, Dimmesdale, and a Community That Reads a Woman",
+      "slug": "brave-new-world-huxley-conditioning-soma-john-savage",
+      "title": "Brave New World and the Engineering of Contentment: Conditioning, Soma, and John the Savage",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/scarlet-letter-hester-dimmesdale-chillingworth-hawthorne/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/brave-new-world-huxley-conditioning-soma-john-savage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "cherenkov-ring-identification-neutrino-detectors",
-      "title": "Cherenkov Rings Identifying Particles in Neutrino Detectors",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cherenkov-ring-identification-neutrino-detectors/",
+      "slug": "great-expectations-pip-magwitch-ambition-shame-dickens",
+      "title": "Great Expectations and the Price of Ambition: Pip, Magwitch, and the Education of Shame",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/great-expectations-pip-magwitch-ambition-shame-dickens/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +307,55 @@
       "erros": []
     },
     {
-      "slug": "eigenvalues-eigenvectors-characteristic-polynomial-diagonalisation",
-      "title": "Eigenvalues and Eigenvectors: Characteristic Polynomials, Diagonalisation and Invariant Directions",
+      "slug": "heart-of-darkness-marlow-kurtz-ivory-empire-conrad",
+      "title": "Heart of Darkness and the Ivory Account: Marlow, Kurtz, and Empire Audited from the River",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/heart-of-darkness-marlow-kurtz-ivory-empire-conrad/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "metamorphosis-gregor-samsa-family-work-kafka",
+      "title": "The Metamorphosis and the Family Economy: Gregor Samsa, Work, and the Withdrawal of Care",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/metamorphosis-gregor-samsa-family-work-kafka/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wuthering-heights-heathcliff-catherine-houses-revenge-bronte",
+      "title": "Wuthering Heights and the Two Houses: Catherine, Heathcliff, and Revenge as Inheritance",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-heathcliff-catherine-houses-revenge-bronte/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "birthday-problem-collision-probabilities-pairs-thresholds",
+      "title": "The Birthday Problem: Collision Probabilities, Pair Counting and Surprising Thresholds",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/eigenvalues-eigenvectors-characteristic-polynomial-diagonalisation/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/birthday-problem-collision-probabilities-pairs-thresholds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +367,10 @@
       "erros": []
     },
     {
-      "slug": "euclidean-algorithm-greatest-common-divisor-remainders-bezout",
-      "title": "The Euclidean Algorithm: Greatest Common Divisors, Remainders and Bezout Coefficients",
+      "slug": "central-limit-theorem-sample-means-standard-error-approximation",
+      "title": "The Central Limit Theorem: Sample Means, Standard Error and Honest Approximation",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/euclidean-algorithm-greatest-common-divisor-remainders-bezout/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-sample-means-standard-error-approximation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +382,10 @@
       "erros": []
     },
     {
-      "slug": "modular-arithmetic-congruences-fermat-euler-theorems",
-      "title": "Modular Arithmetic: Congruences, Fermat and Euler Theorems and Residue Systems",
+      "slug": "poisson-distribution-rare-events-rates-thinning-approximation",
+      "title": "The Poisson Distribution: Rare Events, Rates, Thinning and Normal Approximation",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/modular-arithmetic-congruences-fermat-euler-theorems/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/poisson-distribution-rare-events-rates-thinning-approximation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,190 +397,10 @@
       "erros": []
     },
     {
-      "slug": "taylor-series-polynomial-approximation-remainder-error-bounds",
-      "title": "Taylor Series: Polynomial Approximation, Remainder Terms and Honest Error Bounds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-series-polynomial-approximation-remainder-error-bounds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "garbage-collection-mark-sweep-generational-pause-times-heaps",
-      "title": "Garbage Collection: Mark-Sweep Tracing, Generational Heaps and Pause-Time Trade-offs",
+      "slug": "lru-cache-eviction-hit-ratios-scan-resistance-admission",
+      "title": "LRU Cache Eviction: Hit Ratios, Scan Resistance and Admission Policies",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-mark-sweep-generational-pause-times-heaps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hash-tables-load-factor-probing-collision-resolution-resizing",
-      "title": "Hash Tables: Load Factor, Probing Strategies, Collision Resolution and Resizing",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hash-tables-load-factor-probing-collision-resolution-resizing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tls-handshake-certificates-key-exchange-session-resumption",
-      "title": "The TLS Handshake: Certificates, Key Exchange, Session Resumption and Latency",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tls-handshake-certificates-key-exchange-session-resumption/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quicksort-pivot-selection-partitioning-worst-case-introsort",
-      "title": "Quicksort: Pivot Selection, Partitioning Schemes, Worst Cases and Introsort Insurance",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quicksort-pivot-selection-partitioning-worst-case-introsort/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "concert-earplug-attenuation-hearing-dose",
-      "title": "Earplug Attenuation Cutting Concert Hearing Dose",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/concert-earplug-attenuation-hearing-dose/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "invincibility-frames-recovery-windows-action-game-design",
-      "title": "Brief immunity after harm: recovery windows that keep action readable",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/invincibility-frames-recovery-windows-action-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "avalanche-airbag-granular-buoyancy-survival",
-      "title": "Avalanche Airbags Floating Victims by Granular Buoyancy",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/avalanche-airbag-granular-buoyancy-survival/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "backers-not-buyers-crowdfunding-games-kickstarter-promises-delivery",
-      "title": "Backers, Not Buyers: Crowdfunding Games Between Promise and Delivery",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/backers-not-buyers-crowdfunding-games-kickstarter-promises-delivery/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "console-wars-sega-nintendo-marketing-exclusivity-platform-rivalry-history",
-      "title": "Console Wars: Mascots, Exclusives and the Marketing of Platform Rivalry",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/console-wars-sega-nintendo-marketing-exclusivity-platform-rivalry-history/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "games-behind-glass-museums-art-legitimacy-playable-exhibitions",
-      "title": "Games Behind Glass: Museums, Art Legitimacy and the Playable Exhibition",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/games-behind-glass-museums-art-legitimacy-playable-exhibitions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "leaderboards-warehouse-floors-gamified-work-productivity-surveillance",
-      "title": "Leaderboards on the Warehouse Floor: Gamified Work, Targets and Surveillance",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/leaderboards-warehouse-floors-gamified-work-productivity-surveillance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "plastic-guitars-licensed-songs-rhythm-games-music-industry-boom-bust",
-      "title": "Plastic Guitars and Licensed Songs: Rhythm Games and the Music Industry Boom",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/plastic-guitars-licensed-songs-rhythm-games-music-industry-boom-bust/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lru-cache-eviction-hit-ratios-scan-resistance-admission/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25150,
+  "catalog_total": 25158,
   "checked_total": 24472,
-  "failed": 20363,
-  "passed": 4109,
-  "remaining_never_checked": 678,
-  "updated_at": "2026-12-29T04:13:15Z"
+  "failed": 20345,
+  "passed": 4127,
+  "remaining_never_checked": 686,
+  "updated_at": "2026-12-29T04:18:49Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13728,11 +13728,10 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/"
+    "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
    ],
    "fingerprint": "92f34b46256cd30b",
    "published_at": "2026-12-24T21:10:00Z",
@@ -13995,15 +13994,12 @@
   },
   "americium-smoke-detector-ionisation-chambers": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/americium-smoke-detector-ionisation-chambers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/americium-smoke-detector-ionisation-chambers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/americium-smoke-detector-ionisation-chambers/"
-   ],
+   "errors": [],
    "fingerprint": "ad7c909356973f14",
    "published_at": "2026-12-24T21:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Americium Ionisation Chambers Sensing Smoke Particles"
   },
   "amide-coupling-racemisation-during-peptide-synthesis-with-base-additives": {
@@ -16458,15 +16454,12 @@
   },
   "anna-karenina-anna-vronsky-levin-family-tolstoy": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/anna-karenina-anna-vronsky-levin-family-tolstoy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/anna-karenina-anna-vronsky-levin-family-tolstoy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/anna-karenina-anna-vronsky-levin-family-tolstoy/"
-   ],
+   "errors": [],
    "fingerprint": "0f2b52969e06f194",
    "published_at": "2026-12-24T21:07:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anna Karenina and the Two Marriages: Anna, Vronsky, Levin, and the Search for a Livable Life"
   },
   "anna-karenina-garnett-pevear-patronymics": {
@@ -31693,11 +31686,10 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/"
+    "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
    ],
    "fingerprint": "1e73897674df119f",
    "published_at": "2026-12-24T21:10:00Z",
@@ -37257,15 +37249,12 @@
   },
   "birthday-problem-collision-probabilities-pairs-thresholds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/birthday-problem-collision-probabilities-pairs-thresholds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/birthday-problem-collision-probabilities-pairs-thresholds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/birthday-problem-collision-probabilities-pairs-thresholds/"
-   ],
+   "errors": [],
    "fingerprint": "d75368929ed41b0c",
    "published_at": "2026-12-24T21:06:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Birthday Problem: Collision Probabilities, Pair Counting and Surprising Thresholds"
   },
   "birthday-wall-message-formulas-portuguese-social-media": {
@@ -43168,15 +43157,12 @@
   },
   "brave-new-world-huxley-conditioning-soma-john-savage": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/brave-new-world-huxley-conditioning-soma-john-savage/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/brave-new-world-huxley-conditioning-soma-john-savage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/brave-new-world-huxley-conditioning-soma-john-savage/"
-   ],
+   "errors": [],
    "fingerprint": "00258abc5c214f1e",
    "published_at": "2026-12-24T21:07:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brave New World and the Engineering of Contentment: Conditioning, Soma, and John the Savage"
   },
   "brazil-1982-world-cup-tele-santana-beautiful-losers-spain": {
@@ -53604,15 +53590,12 @@
   },
   "caspian-sea-shrinkage-salinity-fisheries-coastal-settlements": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/"
-   ],
+   "errors": [],
    "fingerprint": "2a0bc289215aeb99",
    "published_at": "2026-12-24T21:08:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Caspian Sea Shrinkage, Salinity, Fisheries and Coastal Settlements"
   },
   "caspian-steppe-saiga": {
@@ -55865,15 +55848,12 @@
   },
   "central-limit-theorem-sample-means-standard-error-approximation": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-sample-means-standard-error-approximation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-sample-means-standard-error-approximation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-sample-means-standard-error-approximation/"
-   ],
+   "errors": [],
    "fingerprint": "0fd21474cb7e4408",
    "published_at": "2026-12-24T21:06:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Central Limit Theorem: Sample Means, Standard Error and Honest Approximation"
   },
   "central-park-seneca-village-1853-1876-urban-green-space-eminent-domain": {
@@ -107302,15 +107282,12 @@
   },
   "ethiopian-highlands-soil-erosion-terraces-livelihoods": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/"
-   ],
+   "errors": [],
    "fingerprint": "84db93b83b6e61e4",
    "published_at": "2026-12-24T21:08:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethiopian Highlands Soil Erosion, Terraces and Rural Livelihoods"
   },
   "ethiopian-rock-hewn-church-drainage-and-barley-terraces": {
@@ -111776,11 +111753,10 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/"
+    "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
    ],
    "fingerprint": "084504bd4120129a",
    "published_at": "2026-12-24T21:10:00Z",
@@ -132028,15 +132004,12 @@
   },
   "great-expectations-pip-magwitch-ambition-shame-dickens": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/great-expectations-pip-magwitch-ambition-shame-dickens/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/great-expectations-pip-magwitch-ambition-shame-dickens/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/great-expectations-pip-magwitch-ambition-shame-dickens/"
-   ],
+   "errors": [],
    "fingerprint": "224ffc0a97a81c42",
    "published_at": "2026-12-24T21:07:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Great Expectations and the Price of Ambition: Pip, Magwitch, and the Education of Shame"
   },
   "great-hornbill-fig-dispersal-casque-and-sealed-nests": {
@@ -138052,15 +138025,12 @@
   },
   "heart-of-darkness-marlow-kurtz-ivory-empire-conrad": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/heart-of-darkness-marlow-kurtz-ivory-empire-conrad/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/heart-of-darkness-marlow-kurtz-ivory-empire-conrad/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/heart-of-darkness-marlow-kurtz-ivory-empire-conrad/"
-   ],
+   "errors": [],
    "fingerprint": "e642ed740cf336ac",
    "published_at": "2026-12-24T21:07:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heart of Darkness and the Ivory Account: Marlow, Kurtz, and Empire Audited from the River"
   },
   "hearts-queen-avoidance-in-fighting-game-tournaments-why-replay-value-survives-solved-strategies": {
@@ -145845,15 +145815,12 @@
   },
   "hydrolysis-soil-pore-water-environmental-fate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-soil-pore-water-environmental-fate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-soil-pore-water-environmental-fate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-soil-pore-water-environmental-fate/"
-   ],
+   "errors": [],
    "fingerprint": "20e17aa268daa8d9",
    "published_at": "2026-12-24T21:09:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrolysis in soil pore water: environmental fate"
   },
   "hydroponic-lettuce-program-nutrient-dosing-light-hours": {
@@ -169906,15 +169873,12 @@
   },
   "lru-cache-eviction-hit-ratios-scan-resistance-admission": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lru-cache-eviction-hit-ratios-scan-resistance-admission/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/lru-cache-eviction-hit-ratios-scan-resistance-admission/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/lru-cache-eviction-hit-ratios-scan-resistance-admission/"
-   ],
+   "errors": [],
    "fingerprint": "c09f02768bbecb9b",
    "published_at": "2026-12-24T21:06:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "LRU Cache Eviction: Hit Ratios, Scan Resistance and Admission Policies"
   },
   "lsm-compaction-debt-alarms-in-air-quality-sensor-historians": {
@@ -176059,11 +176023,10 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/"
+    "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
    ],
    "fingerprint": "d21e3b1bc8a851ad",
    "published_at": "2026-12-24T21:10:00Z",
@@ -179760,15 +179723,12 @@
   },
   "metamorphosis-gregor-samsa-family-work-kafka": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/metamorphosis-gregor-samsa-family-work-kafka/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/metamorphosis-gregor-samsa-family-work-kafka/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/metamorphosis-gregor-samsa-family-work-kafka/"
-   ],
+   "errors": [],
    "fingerprint": "0ed03b94295ab77a",
    "published_at": "2026-12-24T21:07:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Metamorphosis and the Family Economy: Gregor Samsa, Work, and the Withdrawal of Care"
   },
   "metamorphosis-thyroid-hormone-frog-tadpole-remodelling": {
@@ -214163,15 +214123,12 @@
   },
   "pocket-monsters-public-parks-location-games-urban-play-crowds": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pocket-monsters-public-parks-location-games-urban-play-crowds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/pocket-monsters-public-parks-location-games-urban-play-crowds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/pocket-monsters-public-parks-location-games-urban-play-crowds/"
-   ],
+   "errors": [],
    "fingerprint": "bef934b09e8aa48d",
    "published_at": "2026-12-24T21:10:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pocket Monsters in Public Parks: Location Games and the Crowded City"
   },
   "pocket-parks-planting-benches-neighbourhood-biodiversity-review": {
@@ -214528,15 +214485,12 @@
   },
   "points-for-the-planet-gamified-sustainability-recycling-energy-behaviour": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/points-for-the-planet-gamified-sustainability-recycling-energy-behaviour/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/points-for-the-planet-gamified-sustainability-recycling-energy-behaviour/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/points-for-the-planet-gamified-sustainability-recycling-energy-behaviour/"
-   ],
+   "errors": [],
    "fingerprint": "f1dd9357790465c7",
    "published_at": "2026-12-24T21:10:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Points for the Planet: Gamified Sustainability, Recycling and Energy Behaviour"
   },
   "pois-e-and-the-agreement-that-sighs-before-it-speaks": {
@@ -214613,15 +214567,12 @@
   },
   "poisson-distribution-rare-events-rates-thinning-approximation": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/poisson-distribution-rare-events-rates-thinning-approximation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/poisson-distribution-rare-events-rates-thinning-approximation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/poisson-distribution-rare-events-rates-thinning-approximation/"
-   ],
+   "errors": [],
    "fingerprint": "029b0be5ea8aa620",
    "published_at": "2026-12-24T21:06:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Poisson Distribution: Rare Events, Rates, Thinning and Normal Approximation"
   },
   "poisson-goals-football-match-rare-events-rate": {
@@ -283605,11 +283556,10 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/"
+    "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
    ],
    "fingerprint": "93eeb24990044a0f",
    "published_at": "2026-12-24T21:10:00Z",
@@ -286432,15 +286382,12 @@
   },
   "tritium-exit-sign-phosphor-brightness-decay": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/tritium-exit-sign-phosphor-brightness-decay/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/tritium-exit-sign-phosphor-brightness-decay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/tritium-exit-sign-phosphor-brightness-decay/"
-   ],
+   "errors": [],
    "fingerprint": "a6f791554e1b0bdd",
    "published_at": "2026-12-24T21:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tritium Exit Signs Fading as Phosphor Brightness Decays"
   },
   "trobriand-kula-shell-exchange-and-yam-house-stores-near-losuia": {
@@ -286862,15 +286809,12 @@
   },
   "try-before-you-buy-shareware-doom-distribution-democracy-1990s": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/try-before-you-buy-shareware-doom-distribution-democracy-1990s/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/try-before-you-buy-shareware-doom-distribution-democracy-1990s/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/try-before-you-buy-shareware-doom-distribution-democracy-1990s/"
-   ],
+   "errors": [],
    "fingerprint": "f8bec5a313bacc46",
    "published_at": "2026-12-24T21:10:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Try Before You Buy: Shareware, Doom and the Distribution Democracy of the 1990s"
   },
   "trypanosoma-brucei-vsg-monoallelic-expression-antigenic-variation-expression-site-body": {
@@ -287680,11 +287624,10 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/"
+    "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
    ],
    "fingerprint": "edbf23902c76ff60",
    "published_at": "2026-12-24T21:10:00Z",
@@ -298452,11 +298395,10 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/"
+    "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
    ],
    "fingerprint": "4999eed672a7a2a8",
    "published_at": "2026-12-24T21:10:00Z",
@@ -303630,15 +303572,12 @@
   },
   "wuthering-heights-heathcliff-catherine-houses-revenge-bronte": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-heathcliff-catherine-houses-revenge-bronte/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:18:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-heathcliff-catherine-houses-revenge-bronte/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/wuthering-heights-heathcliff-catherine-houses-revenge-bronte/"
-   ],
+   "errors": [],
    "fingerprint": "35727ce7855b3505",
    "published_at": "2026-12-24T21:07:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wuthering Heights and the Two Houses: Catherine, Heathcliff, and Revenge as Inheritance"
   },
   "wych-elm-dutch-disease-river-woods": {
