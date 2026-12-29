@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 00:11:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 00:16:55 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24961
+- catalogo_total: 24979
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 00:11:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21139
+- restantes: 21132
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21139
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21132
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS iceland-knitting-circles-lopapeysa-sweaters
-- titulo: Knitting Circles and Lopapeysa Sweaters in Iceland
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/iceland-knitting-circles-lopapeysa-sweaters/
-- erro: nenhum
-
-### PASS istanbul-hamam-attendants-tellak-bathing-rituals
-- titulo: Hamam Attendants and Bathing Rituals in Istanbul
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/istanbul-hamam-attendants-tellak-bathing-rituals/
-- erro: nenhum
-
-### PASS jakarta-ojek-online-basecamp-driver-shelter
-- titulo: Ojek Online Basecamps and Driver Shelter in Jakarta
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/jakarta-ojek-online-basecamp-driver-shelter/
-- erro: nenhum
-
-### PASS japan-village-ko-funeral-mutual-aid
-- titulo: Village Ko Associations and Funeral Mutual Aid in Japan
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/japan-village-ko-funeral-mutual-aid/
-- erro: nenhum
-
-### PASS johannesburg-minibus-taxi-rank-marshals-queues
-- titulo: Minibus Taxi Rank Marshals and Queue Order in Johannesburg
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/johannesburg-minibus-taxi-rank-marshals-queues/
-- erro: nenhum
-
-### PASS karachi-edhi-ambulance-drivers-volunteer-network
-- titulo: Edhi Ambulance Drivers and Volunteer Welfare in Karachi
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/karachi-edhi-ambulance-drivers-volunteer-network/
-- erro: nenhum
-
-### PASS kibbutz-children-houses-communal-sleeping-israel
-- titulo: Kibbutz Children Houses and Communal Sleeping in Israel
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kibbutz-children-houses-communal-sleeping-israel/
-- erro: nenhum
-
-### PASS kibera-merry-go-round-savings-groups-nairobi
-- titulo: Merry-Go-Round Savings Groups in Kibera, Nairobi
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kibera-merry-go-round-savings-groups-nairobi/
-- erro: nenhum
-
-### PASS kingston-sound-system-selectors-dancehall-credibility
-- titulo: Sound System Selectors and Dancehall Credibility in Kingston
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kingston-sound-system-selectors-dancehall-credibility/
-- erro: nenhum
-
-### PASS kolkata-hand-pulled-rickshaw-wallahs-union
-- titulo: Hand-Pulled Rickshaw Wallahs and Union Politics in Kolkata
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kolkata-hand-pulled-rickshaw-wallahs-union/
-- erro: nenhum
-
-### PASS korea-gye-rotating-credit-associations-trust
-- titulo: Gye Rotating Credit Associations and Trust in Korea
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/korea-gye-rotating-credit-associations-trust/
-- erro: nenhum
-
-### PASS kuala-lumpur-mamak-stalls-night-sociability
-- titulo: Mamak Stalls and Night Sociability in Kuala Lumpur
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kuala-lumpur-mamak-stalls-night-sociability/
-- erro: nenhum
-
-### PASS lagos-danfo-conductors-agbero-park-touts
-- titulo: Danfo Conductors, Agbero and Motor Park Order in Lagos
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lagos-danfo-conductors-agbero-park-touts/
-- erro: nenhum
-
-### PASS lahore-akhara-wrestlers-pahalwan-diet-discipline
-- titulo: Akhara Wrestlers and Pahalwan Discipline in Lahore
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lahore-akhara-wrestlers-pahalwan-diet-discipline/
-- erro: nenhum
-
-### PASS lancaster-amish-rumspringa-youth-choices
-- titulo: Amish Rumspringa and Youth Choices in Lancaster County
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lancaster-amish-rumspringa-youth-choices/
-- erro: nenhum
-
-### PASS las-vegas-casino-dealers-tip-pooling-control
-- titulo: Casino Dealers, Tip Pooling and Emotional Control in Las Vegas
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/las-vegas-casino-dealers-tip-pooling-control/
-- erro: nenhum
-
-### PASS oedipus-rex-oracle-investigation-blindness-sophocles
-- titulo: Oedipus Rex and the Investigation That Convicts the King: Oracle, Evidence, and Blindness in Sophocles
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/oedipus-rex-oracle-investigation-blindness-sophocles/
-- erro: nenhum
-
-### PASS english-whatever-whenever-wherever-free-choice-concession
-- titulo: English Whatever Whenever and Wherever for Free Choice and Concession
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-whatever-whenever-wherever-free-choice-concession/
-- erro: nenhum
-
-### PASS altai-mountain-steppe-nomadism
-- titulo: Altai Mountain Steppe and Nomadic Pastoral Geographies
+### PASS ethiopian-simien-highland-erosion
+- titulo: Simien Highlands Erosion, Geladas and Mountain Farming
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/altai-mountain-steppe-nomadism/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-simien-highland-erosion/
 - erro: nenhum
 
-### PASS arabian-rub-al-khali-oasis-groundwater
-- titulo: Rub al Khali Oases and Fossil Groundwater Frontiers
+### PASS falkland-peatland-sheep-farming
+- titulo: Falkland Peatlands, Sheep Farming and Carbon in a Windy Archipelago
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/arabian-rub-al-khali-oasis-groundwater/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/falkland-peatland-sheep-farming/
 - erro: nenhum
 
-### PASS austral-patagonia-kelp-forest-coast
-- titulo: Austral Patagonian Kelp Forests and a Cold-Water Coast
+### PASS gobi-desertification-dust-storms
+- titulo: Gobi Desertification, Dust Storms and Steppe Degradation
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/austral-patagonia-kelp-forest-coast/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/gobi-desertification-dust-storms/
 - erro: nenhum
 
-### PASS azores-caldera-lakes-agriculture
-- titulo: Azores Caldera Lakes, Dairy Farming and Volcanic Water Quality
+### PASS karakoram-glacier-surge-villages
+- titulo: Karakoram Glacier Surges and Mountain Village Risk
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-agriculture/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/karakoram-glacier-surge-villages/
 - erro: nenhum
 
-### PASS canadian-shield-peatland-carbon
-- titulo: Canadian Shield Peatlands and Boreal Carbon Geography
+### PASS kilimanjaro-glacier-water-towers
+- titulo: Kilimanjaro Glaciers, Forest Belts and Downstream Water
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/canadian-shield-peatland-carbon/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/kilimanjaro-glacier-water-towers/
 - erro: nenhum
 
-### PASS canary-islands-desalination-tourism-water
-- titulo: Canary Islands Desalination, Tourism and Arid Island Water
+### PASS namib-fog-desert-dune-ecology
+- titulo: Namib Fog Desert: Dunes, Beetles and Water from Air
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/canary-islands-desalination-tourism-water/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/namib-fog-desert-dune-ecology/
 - erro: nenhum
 
-### PASS danakil-depression-salt-caravans
-- titulo: Danakil Depression Salt Caravans and Extreme Heat Livelihoods
+### PASS niger-inland-delta-pastoral-fisheries
+- titulo: Niger Inland Delta: Pastoral Mobility and Floodplain Fisheries
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/danakil-depression-salt-caravans/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/niger-inland-delta-pastoral-fisheries/
+- erro: nenhum
+
+### PASS orinoco-llanos-seasonal-savanna
+- titulo: Orinoco Llanos Seasonal Savanna and the Geography of Wet-Dry Extremes
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/orinoco-llanos-seasonal-savanna/
+- erro: nenhum
+
+### PASS rapa-nui-erosion-heritage-landscape
+- titulo: Rapa Nui Erosion, Heritage and a Remote Island Landscape
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/rapa-nui-erosion-heritage-landscape/
+- erro: nenhum
+
+### PASS rwenzori-glacier-valley-farming
+- titulo: Rwenzori Glaciers and Valley Farming in the Mountains of the Moon
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-glacier-valley-farming/
+- erro: nenhum
+
+### PASS sahara-dust-atlantic-nutrient-transport
+- titulo: Saharan Dust across the Atlantic: Nutrients, Health and Climate
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sahara-dust-atlantic-nutrient-transport/
+- erro: nenhum
+
+### PASS coordinate-geometry-gradients-intercepts-distance-midpoints-lines
+- titulo: Coordinate Geometry: Gradients, Intercepts, Distance and Midpoints of Lines
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/coordinate-geometry-gradients-intercepts-distance-midpoints-lines/
+- erro: nenhum
+
+### PASS boolean-logic-truth-tables-gates-karnaugh-simplification
+- titulo: Boolean Logic: Truth Tables, Gates and Karnaugh Simplification
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/boolean-logic-truth-tables-gates-karnaugh-simplification/
+- erro: nenhum
+
+### PASS database-transactions-acid-isolation-locking-deadlock-recovery
+- titulo: Database Transactions: ACID, Isolation, Locking, Deadlock and Recovery
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/database-transactions-acid-isolation-locking-deadlock-recovery/
+- erro: nenhum
+
+### PASS git-version-control-commits-branches-merging-conflicts-history
+- titulo: Git Version Control: Commits, Branches, Merging, Conflicts and History
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/git-version-control-commits-branches-merging-conflicts-history/
+- erro: nenhum
+
+### PASS neural-networks-perceptrons-activation-backpropagation-gradient-descent
+- titulo: Neural Networks: Perceptrons, Activation, Backpropagation and Gradient Descent
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/neural-networks-perceptrons-activation-backpropagation-gradient-descent/
+- erro: nenhum
+
+### PASS rest-apis-endpoints-methods-status-codes-idempotency-pagination
+- titulo: REST APIs: Endpoints, Methods, Status Codes, Idempotency and Pagination
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/rest-apis-endpoints-methods-status-codes-idempotency-pagination/
+- erro: nenhum
+
+### PASS essen-in-october-board-game-trade-fairs-publisher-hall-economics
+- titulo: Essen in October: Board-Game Trade Fairs, Publisher Hall Economics and the Annual Release Cycle
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/essen-in-october-board-game-trade-fairs-publisher-hall-economics/
+- erro: nenhum
+
+### PASS printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity
+- titulo: Printed for a Fortnight: Limited-Run Physical Releases and Manufactured Scarcity for Indie Games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity/
+- erro: nenhum
+
+### PASS pulling-for-characters-gacha-banners-collection-pressure-mobile
+- titulo: Pulling for Characters: Gacha Banners, Collection Pressure and Mobile Monetisation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/pulling-for-characters-gacha-banners-collection-pressure-mobile/
+- erro: nenhum
+
+### PASS weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals
+- titulo: Weekly Brackets in Borrowed Rooms: Grassroots Fighting-Game Locals and Community Venues
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals/
+- erro: nenhum
+
+### PASS alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies
+- titulo: Alchemy Brewing Design: Ingredient Discovery, Toxicity and Potion Economies
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies/
+- erro: nenhum
+
+### PASS detective-investigation-design-clue-linking-deduction-false-leads
+- titulo: Detective Investigation Design: Clue Linking, Deduction and False Leads
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/detective-investigation-design-clue-linking-deduction-false-leads/
+- erro: nenhum
+
+### PASS football-management-design-transfer-markets-scouting-squad-morale
+- titulo: Football Management Design: Transfer Markets, Scouting and Squad Morale
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/football-management-design-transfer-markets-scouting-squad-morale/
+- erro: nenhum
+
+### PASS guild-management-design-roles-treasury-raid-scheduling-member-retention
+- titulo: Guild Management Design: Roles, Treasury, Raid Scheduling and Member Retention
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/guild-management-design-roles-treasury-raid-scheduling-member-retention/
 - erro: nenhum

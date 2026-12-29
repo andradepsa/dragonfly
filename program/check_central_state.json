@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24961,
+  "catalog_total": 24979,
   "checked_total": 24472,
-  "failed": 20638,
-  "passed": 3834,
-  "remaining_never_checked": 489,
-  "updated_at": "2026-12-29T03:11:16Z"
+  "failed": 20613,
+  "passed": 3859,
+  "remaining_never_checked": 507,
+  "updated_at": "2026-12-29T03:16:55Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -10716,15 +10716,12 @@
   },
   "alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies/"
-   ],
+   "errors": [],
    "fingerprint": "b53841a843bf0cd7",
    "published_at": "2026-12-24T21:44:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alchemy Brewing Design: Ingredient Discovery, Toxicity and Potion Economies"
   },
   "alcohol-free-days-liver-sleep-blood-pressure-review": {
@@ -40935,15 +40932,12 @@
   },
   "boolean-logic-truth-tables-gates-karnaugh-simplification": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/boolean-logic-truth-tables-gates-karnaugh-simplification/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/boolean-logic-truth-tables-gates-karnaugh-simplification/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/boolean-logic-truth-tables-gates-karnaugh-simplification/"
-   ],
+   "errors": [],
    "fingerprint": "05545950383543cf",
    "published_at": "2026-12-24T21:45:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Boolean Logic: Truth Tables, Gates and Karnaugh Simplification"
   },
   "boolean-valued-models-forcing-truth": {
@@ -75574,15 +75568,12 @@
   },
   "coordinate-geometry-gradients-intercepts-distance-midpoints-lines": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coordinate-geometry-gradients-intercepts-distance-midpoints-lines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/coordinate-geometry-gradients-intercepts-distance-midpoints-lines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/coordinate-geometry-gradients-intercepts-distance-midpoints-lines/"
-   ],
+   "errors": [],
    "fingerprint": "9ad70cc1106df4da",
    "published_at": "2026-12-24T21:45:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coordinate Geometry: Gradients, Intercepts, Distance and Midpoints of Lines"
   },
   "coordinated-nouns-adjective-gender-agreement-portuguese": {
@@ -83790,15 +83781,12 @@
   },
   "database-transactions-acid-isolation-locking-deadlock-recovery": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/database-transactions-acid-isolation-locking-deadlock-recovery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/database-transactions-acid-isolation-locking-deadlock-recovery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/database-transactions-acid-isolation-locking-deadlock-recovery/"
-   ],
+   "errors": [],
    "fingerprint": "9c39bcad0870e8b4",
    "published_at": "2026-12-24T21:45:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Database Transactions: ACID, Isolation, Locking, Deadlock and Recovery"
   },
   "database-transactions-isolation-levels": {
@@ -88169,15 +88157,12 @@
   },
   "detective-investigation-design-clue-linking-deduction-false-leads": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/detective-investigation-design-clue-linking-deduction-false-leads/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/detective-investigation-design-clue-linking-deduction-false-leads/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/detective-investigation-design-clue-linking-deduction-false-leads/"
-   ],
+   "errors": [],
    "fingerprint": "abe0285e3998c21c",
    "published_at": "2026-12-24T21:44:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Detective Investigation Design: Clue Linking, Deduction and False Leads"
   },
   "detective-pikachu-noir-pokemon-city-film": {
@@ -107093,15 +107078,12 @@
   },
   "essen-in-october-board-game-trade-fairs-publisher-hall-economics": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/essen-in-october-board-game-trade-fairs-publisher-hall-economics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/essen-in-october-board-game-trade-fairs-publisher-hall-economics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/essen-in-october-board-game-trade-fairs-publisher-hall-economics/"
-   ],
+   "errors": [],
    "fingerprint": "4d9a7cc83885443a",
    "published_at": "2026-12-24T21:44:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Essen in October: Board-Game Trade Fairs, Publisher Hall Economics and the Annual Release Cycle"
   },
   "essence-modality-finean-distinction": {
@@ -107592,15 +107574,12 @@
   },
   "ethiopian-simien-highland-erosion": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-simien-highland-erosion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-simien-highland-erosion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-simien-highland-erosion/"
-   ],
+   "errors": [],
    "fingerprint": "ee3673b4931a4d0e",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Simien Highlands Erosion, Geladas and Mountain Farming"
   },
   "ethiopian-solomonic-revival-and-adwa": {
@@ -110955,15 +110934,12 @@
   },
   "falkland-peatland-sheep-farming": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/falkland-peatland-sheep-farming/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/falkland-peatland-sheep-farming/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/falkland-peatland-sheep-farming/"
-   ],
+   "errors": [],
    "fingerprint": "8042fad705ca735c",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Falkland Peatlands, Sheep Farming and Carbon in a Windy Archipelago"
   },
   "falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory": {
@@ -118826,15 +118802,12 @@
   },
   "football-management-design-transfer-markets-scouting-squad-morale": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/football-management-design-transfer-markets-scouting-squad-morale/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/football-management-design-transfer-markets-scouting-squad-morale/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/football-management-design-transfer-markets-scouting-squad-morale/"
-   ],
+   "errors": [],
    "fingerprint": "16418955aa01bbbf",
    "published_at": "2026-12-24T21:44:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Football Management Design: Transfer Markets, Scouting and Squad Morale"
   },
   "football-management-game-transfer-market-inflation-design": {
@@ -128231,15 +128204,12 @@
   },
   "git-version-control-commits-branches-merging-conflicts-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/git-version-control-commits-branches-merging-conflicts-history/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/git-version-control-commits-branches-merging-conflicts-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/git-version-control-commits-branches-merging-conflicts-history/"
-   ],
+   "errors": [],
    "fingerprint": "eeb85a9cc5df3d71",
    "published_at": "2026-12-24T21:45:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Git Version Control: Commits, Branches, Merging, Conflicts and History"
   },
   "give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio": {
@@ -129520,15 +129490,12 @@
   },
   "gobi-desertification-dust-storms": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/gobi-desertification-dust-storms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/gobi-desertification-dust-storms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/gobi-desertification-dust-storms/"
-   ],
+   "errors": [],
    "fingerprint": "e1359323f9a4c7e3",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gobi Desertification, Dust Storms and Steppe Degradation"
   },
   "gobi-saxaul-groves-and-sand-capture-mounds-near-dalanzadgad": {
@@ -134580,15 +134547,12 @@
   },
   "guild-management-design-roles-treasury-raid-scheduling-member-retention": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/guild-management-design-roles-treasury-raid-scheduling-member-retention/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/guild-management-design-roles-treasury-raid-scheduling-member-retention/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/guild-management-design-roles-treasury-raid-scheduling-member-retention/"
-   ],
+   "errors": [],
    "fingerprint": "f32ec0cef4729ef7",
    "published_at": "2026-12-24T21:44:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guild Management Design: Roles, Treasury, Raid Scheduling and Member Retention"
   },
   "guild-master-succession-inactive-leader-transfer-design": {
@@ -156616,15 +156580,12 @@
   },
   "karakoram-glacier-surge-villages": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/karakoram-glacier-surge-villages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/karakoram-glacier-surge-villages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/karakoram-glacier-surge-villages/"
-   ],
+   "errors": [],
    "fingerprint": "94794f3091fe8ed4",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Karakoram Glacier Surges and Mountain Village Risk"
   },
   "karakum-canal-water-losses-across-the-turkmen-desert": {
@@ -158060,15 +158021,12 @@
   },
   "kilimanjaro-glacier-water-towers": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/kilimanjaro-glacier-water-towers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/kilimanjaro-glacier-water-towers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/kilimanjaro-glacier-water-towers/"
-   ],
+   "errors": [],
    "fingerprint": "ea68f1b423411925",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kilimanjaro Glaciers, Forest Belts and Downstream Water"
   },
   "killcam-replay-systems-death-review-learning-fairness-design": {
@@ -189140,15 +189098,12 @@
   },
   "namib-fog-desert-dune-ecology": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/namib-fog-desert-dune-ecology/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/namib-fog-desert-dune-ecology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/namib-fog-desert-dune-ecology/"
-   ],
+   "errors": [],
    "fingerprint": "8c13c3f278a996c9",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Namib Fog Desert: Dunes, Beetles and Water from Air"
   },
   "namib-fog-harvesting-nets-above-gravel-plain-lichen-crusts": {
@@ -191319,15 +191274,12 @@
   },
   "neural-networks-perceptrons-activation-backpropagation-gradient-descent": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/neural-networks-perceptrons-activation-backpropagation-gradient-descent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/neural-networks-perceptrons-activation-backpropagation-gradient-descent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/neural-networks-perceptrons-activation-backpropagation-gradient-descent/"
-   ],
+   "errors": [],
    "fingerprint": "b279ec1b8a7d1ddc",
    "published_at": "2026-12-24T21:45:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neural Networks: Perceptrons, Activation, Backpropagation and Gradient Descent"
   },
   "neurodivergent-play-and-sensory-settings-volume-sliders-per-channel-and-reduced-effects": {
@@ -192372,15 +192324,12 @@
   },
   "niger-inland-delta-pastoral-fisheries": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/niger-inland-delta-pastoral-fisheries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/niger-inland-delta-pastoral-fisheries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/niger-inland-delta-pastoral-fisheries/"
-   ],
+   "errors": [],
    "fingerprint": "ba4aef4151280d63",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Niger Inland Delta: Pastoral Mobility and Floodplain Fisheries"
   },
   "niger-river-mapping-lander-baikie-steam-navigation-1830-1857": {
@@ -200441,15 +200390,12 @@
   },
   "orinoco-llanos-seasonal-savanna": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/orinoco-llanos-seasonal-savanna/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/orinoco-llanos-seasonal-savanna/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/orinoco-llanos-seasonal-savanna/"
-   ],
+   "errors": [],
    "fingerprint": "d976de424f2fd350",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Orinoco Llanos Seasonal Savanna and the Geography of Wet-Dry Extremes"
   },
   "orion-nebula-star-formation": {
@@ -220492,15 +220438,12 @@
   },
   "printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity/"
-   ],
+   "errors": [],
    "fingerprint": "27ab681e438f4938",
    "published_at": "2026-12-24T21:44:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Printed for a Fortnight: Limited-Run Physical Releases and Manufactured Scarcity for Indie Games"
   },
   "printing-house-apprentices-and-the-dangerous-shine-of-lead-type": {
@@ -223715,15 +223658,12 @@
   },
   "pulling-for-characters-gacha-banners-collection-pressure-mobile": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pulling-for-characters-gacha-banners-collection-pressure-mobile/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/pulling-for-characters-gacha-banners-collection-pressure-mobile/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/pulling-for-characters-gacha-banners-collection-pressure-mobile/"
-   ],
+   "errors": [],
    "fingerprint": "aa69c7a01c60debb",
    "published_at": "2026-12-24T21:44:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pulling for Characters: Gacha Banners, Collection Pressure and Mobile Monetisation"
   },
   "pullman-strike-1894-federal-power-american-railways": {
@@ -228405,15 +228345,12 @@
   },
   "rapa-nui-erosion-heritage-landscape": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/rapa-nui-erosion-heritage-landscape/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/rapa-nui-erosion-heritage-landscape/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/rapa-nui-erosion-heritage-landscape/"
-   ],
+   "errors": [],
    "fingerprint": "5f15494efcbd0639",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rapa Nui Erosion, Heritage and a Remote Island Landscape"
   },
   "rapa-nui-moai-ahu-freshwater-polynesian-settlement": {
@@ -234597,15 +234534,12 @@
   },
   "rest-apis-endpoints-methods-status-codes-idempotency-pagination": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rest-apis-endpoints-methods-status-codes-idempotency-pagination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/rest-apis-endpoints-methods-status-codes-idempotency-pagination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/rest-apis-endpoints-methods-status-codes-idempotency-pagination/"
-   ],
+   "errors": [],
    "fingerprint": "112340efc3b372d3",
    "published_at": "2026-12-24T21:45:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "REST APIs: Endpoints, Methods, Status Codes, Idempotency and Pagination"
   },
   "restaurant-health-inspectors-english-evidence-wording-corrective-deadlines-fair-hearings": {
@@ -241439,15 +241373,12 @@
   },
   "rwenzori-glacier-valley-farming": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-glacier-valley-farming/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-glacier-valley-farming/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-glacier-valley-farming/"
-   ],
+   "errors": [],
    "fingerprint": "5d59d665c040fa26",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rwenzori Glaciers and Valley Farming in the Mountains of the Moon"
   },
   "ryanodine-receptor-calcium-induced-calcium-release": {
@@ -242065,15 +241996,12 @@
   },
   "sahara-dust-atlantic-nutrient-transport": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/sahara-dust-atlantic-nutrient-transport/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/sahara-dust-atlantic-nutrient-transport/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/sahara-dust-atlantic-nutrient-transport/"
-   ],
+   "errors": [],
    "fingerprint": "7b905087f01bea6c",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saharan Dust across the Atlantic: Nutrients, Health and Climate"
   },
   "sahara-dust-iron-ocean-plankton-fertilization-review": {
@@ -299994,15 +299922,12 @@
   },
   "weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:16:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals/"
-   ],
+   "errors": [],
    "fingerprint": "cf6cf0cdf06b6b88",
    "published_at": "2026-12-24T21:44:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weekly Brackets in Borrowed Rooms: Grassroots Fighting-Game Locals and Community Venues"
   },
   "weekly-mutator-rotations-in-hospital-play-therapy-sessions-how-translation-choices-alter-rule": {

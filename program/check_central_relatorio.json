@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 00:11:16 -03",
+  "gerado_em": "2026-12-29 00:16:55 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24961,
+    "catalogo_total": 24979,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,289 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21139
+    "restantes": 21132
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21139",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21132",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "iceland-knitting-circles-lopapeysa-sweaters",
-      "title": "Knitting Circles and Lopapeysa Sweaters in Iceland",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/iceland-knitting-circles-lopapeysa-sweaters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "istanbul-hamam-attendants-tellak-bathing-rituals",
-      "title": "Hamam Attendants and Bathing Rituals in Istanbul",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/istanbul-hamam-attendants-tellak-bathing-rituals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jakarta-ojek-online-basecamp-driver-shelter",
-      "title": "Ojek Online Basecamps and Driver Shelter in Jakarta",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/jakarta-ojek-online-basecamp-driver-shelter/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "japan-village-ko-funeral-mutual-aid",
-      "title": "Village Ko Associations and Funeral Mutual Aid in Japan",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/japan-village-ko-funeral-mutual-aid/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "johannesburg-minibus-taxi-rank-marshals-queues",
-      "title": "Minibus Taxi Rank Marshals and Queue Order in Johannesburg",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/johannesburg-minibus-taxi-rank-marshals-queues/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "karachi-edhi-ambulance-drivers-volunteer-network",
-      "title": "Edhi Ambulance Drivers and Volunteer Welfare in Karachi",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/karachi-edhi-ambulance-drivers-volunteer-network/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kibbutz-children-houses-communal-sleeping-israel",
-      "title": "Kibbutz Children Houses and Communal Sleeping in Israel",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/kibbutz-children-houses-communal-sleeping-israel/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kibera-merry-go-round-savings-groups-nairobi",
-      "title": "Merry-Go-Round Savings Groups in Kibera, Nairobi",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/kibera-merry-go-round-savings-groups-nairobi/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kingston-sound-system-selectors-dancehall-credibility",
-      "title": "Sound System Selectors and Dancehall Credibility in Kingston",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/kingston-sound-system-selectors-dancehall-credibility/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kolkata-hand-pulled-rickshaw-wallahs-union",
-      "title": "Hand-Pulled Rickshaw Wallahs and Union Politics in Kolkata",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/kolkata-hand-pulled-rickshaw-wallahs-union/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "korea-gye-rotating-credit-associations-trust",
-      "title": "Gye Rotating Credit Associations and Trust in Korea",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/korea-gye-rotating-credit-associations-trust/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kuala-lumpur-mamak-stalls-night-sociability",
-      "title": "Mamak Stalls and Night Sociability in Kuala Lumpur",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/kuala-lumpur-mamak-stalls-night-sociability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lagos-danfo-conductors-agbero-park-touts",
-      "title": "Danfo Conductors, Agbero and Motor Park Order in Lagos",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lagos-danfo-conductors-agbero-park-touts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lahore-akhara-wrestlers-pahalwan-diet-discipline",
-      "title": "Akhara Wrestlers and Pahalwan Discipline in Lahore",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lahore-akhara-wrestlers-pahalwan-diet-discipline/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lancaster-amish-rumspringa-youth-choices",
-      "title": "Amish Rumspringa and Youth Choices in Lancaster County",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lancaster-amish-rumspringa-youth-choices/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "las-vegas-casino-dealers-tip-pooling-control",
-      "title": "Casino Dealers, Tip Pooling and Emotional Control in Las Vegas",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/las-vegas-casino-dealers-tip-pooling-control/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oedipus-rex-oracle-investigation-blindness-sophocles",
-      "title": "Oedipus Rex and the Investigation That Convicts the King: Oracle, Evidence, and Blindness in Sophocles",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/oedipus-rex-oracle-investigation-blindness-sophocles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-whatever-whenever-wherever-free-choice-concession",
-      "title": "English Whatever Whenever and Wherever for Free Choice and Concession",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-whatever-whenever-wherever-free-choice-concession/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "altai-mountain-steppe-nomadism",
-      "title": "Altai Mountain Steppe and Nomadic Pastoral Geographies",
+      "slug": "ethiopian-simien-highland-erosion",
+      "title": "Simien Highlands Erosion, Geladas and Mountain Farming",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/altai-mountain-steppe-nomadism/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-simien-highland-erosion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "arabian-rub-al-khali-oasis-groundwater",
-      "title": "Rub al Khali Oases and Fossil Groundwater Frontiers",
+      "slug": "falkland-peatland-sheep-farming",
+      "title": "Falkland Peatlands, Sheep Farming and Carbon in a Windy Archipelago",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/arabian-rub-al-khali-oasis-groundwater/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/falkland-peatland-sheep-farming/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "austral-patagonia-kelp-forest-coast",
-      "title": "Austral Patagonian Kelp Forests and a Cold-Water Coast",
+      "slug": "gobi-desertification-dust-storms",
+      "title": "Gobi Desertification, Dust Storms and Steppe Degradation",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/austral-patagonia-kelp-forest-coast/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gobi-desertification-dust-storms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "azores-caldera-lakes-agriculture",
-      "title": "Azores Caldera Lakes, Dairy Farming and Volcanic Water Quality",
+      "slug": "karakoram-glacier-surge-villages",
+      "title": "Karakoram Glacier Surges and Mountain Village Risk",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-agriculture/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/karakoram-glacier-surge-villages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "canadian-shield-peatland-carbon",
-      "title": "Canadian Shield Peatlands and Boreal Carbon Geography",
+      "slug": "kilimanjaro-glacier-water-towers",
+      "title": "Kilimanjaro Glaciers, Forest Belts and Downstream Water",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/canadian-shield-peatland-carbon/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kilimanjaro-glacier-water-towers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "canary-islands-desalination-tourism-water",
-      "title": "Canary Islands Desalination, Tourism and Arid Island Water",
+      "slug": "namib-fog-desert-dune-ecology",
+      "title": "Namib Fog Desert: Dunes, Beetles and Water from Air",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/canary-islands-desalination-tourism-water/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/namib-fog-desert-dune-ecology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +113,280 @@
       "erros": []
     },
     {
-      "slug": "danakil-depression-salt-caravans",
-      "title": "Danakil Depression Salt Caravans and Extreme Heat Livelihoods",
+      "slug": "niger-inland-delta-pastoral-fisheries",
+      "title": "Niger Inland Delta: Pastoral Mobility and Floodplain Fisheries",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/danakil-depression-salt-caravans/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/niger-inland-delta-pastoral-fisheries/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "orinoco-llanos-seasonal-savanna",
+      "title": "Orinoco Llanos Seasonal Savanna and the Geography of Wet-Dry Extremes",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/orinoco-llanos-seasonal-savanna/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rapa-nui-erosion-heritage-landscape",
+      "title": "Rapa Nui Erosion, Heritage and a Remote Island Landscape",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rapa-nui-erosion-heritage-landscape/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rwenzori-glacier-valley-farming",
+      "title": "Rwenzori Glaciers and Valley Farming in the Mountains of the Moon",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-glacier-valley-farming/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sahara-dust-atlantic-nutrient-transport",
+      "title": "Saharan Dust across the Atlantic: Nutrients, Health and Climate",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sahara-dust-atlantic-nutrient-transport/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coordinate-geometry-gradients-intercepts-distance-midpoints-lines",
+      "title": "Coordinate Geometry: Gradients, Intercepts, Distance and Midpoints of Lines",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coordinate-geometry-gradients-intercepts-distance-midpoints-lines/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "boolean-logic-truth-tables-gates-karnaugh-simplification",
+      "title": "Boolean Logic: Truth Tables, Gates and Karnaugh Simplification",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/boolean-logic-truth-tables-gates-karnaugh-simplification/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "database-transactions-acid-isolation-locking-deadlock-recovery",
+      "title": "Database Transactions: ACID, Isolation, Locking, Deadlock and Recovery",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/database-transactions-acid-isolation-locking-deadlock-recovery/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "git-version-control-commits-branches-merging-conflicts-history",
+      "title": "Git Version Control: Commits, Branches, Merging, Conflicts and History",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/git-version-control-commits-branches-merging-conflicts-history/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "neural-networks-perceptrons-activation-backpropagation-gradient-descent",
+      "title": "Neural Networks: Perceptrons, Activation, Backpropagation and Gradient Descent",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/neural-networks-perceptrons-activation-backpropagation-gradient-descent/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rest-apis-endpoints-methods-status-codes-idempotency-pagination",
+      "title": "REST APIs: Endpoints, Methods, Status Codes, Idempotency and Pagination",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rest-apis-endpoints-methods-status-codes-idempotency-pagination/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "essen-in-october-board-game-trade-fairs-publisher-hall-economics",
+      "title": "Essen in October: Board-Game Trade Fairs, Publisher Hall Economics and the Annual Release Cycle",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/essen-in-october-board-game-trade-fairs-publisher-hall-economics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity",
+      "title": "Printed for a Fortnight: Limited-Run Physical Releases and Manufactured Scarcity for Indie Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pulling-for-characters-gacha-banners-collection-pressure-mobile",
+      "title": "Pulling for Characters: Gacha Banners, Collection Pressure and Mobile Monetisation",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/pulling-for-characters-gacha-banners-collection-pressure-mobile/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals",
+      "title": "Weekly Brackets in Borrowed Rooms: Grassroots Fighting-Game Locals and Community Venues",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies",
+      "title": "Alchemy Brewing Design: Ingredient Discovery, Toxicity and Potion Economies",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "detective-investigation-design-clue-linking-deduction-false-leads",
+      "title": "Detective Investigation Design: Clue Linking, Deduction and False Leads",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/detective-investigation-design-clue-linking-deduction-false-leads/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "football-management-design-transfer-markets-scouting-squad-morale",
+      "title": "Football Management Design: Transfer Markets, Scouting and Squad Morale",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/football-management-design-transfer-markets-scouting-squad-morale/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "guild-management-design-roles-treasury-raid-scheduling-member-retention",
+      "title": "Guild Management Design: Roles, Treasury, Raid Scheduling and Member Retention",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/guild-management-design-roles-treasury-raid-scheduling-member-retention/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
