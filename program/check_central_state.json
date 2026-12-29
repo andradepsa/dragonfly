@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 21671,
+  "catalog_total": 25255,
   "checked_total": 24472,
-  "failed": 20183,
-  "passed": 4289,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-29T05:11:51Z"
+  "failed": 20165,
+  "passed": 4307,
+  "remaining_never_checked": 783,
+  "updated_at": "2026-12-29T05:17:05Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13713,7 +13713,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T05:11:51Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -30682,15 +30682,12 @@
   },
   "baryon-acoustic-oscillation-ruler-surveys": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/baryon-acoustic-oscillation-ruler-surveys/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/baryon-acoustic-oscillation-ruler-surveys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/baryon-acoustic-oscillation-ruler-surveys/"
-   ],
+   "errors": [],
    "fingerprint": "edea8f4edd0e1ada",
    "published_at": "2026-12-24T20:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baryon Acoustic Oscillations as Cosmic Standard Rulers"
   },
   "basalt-carbon-dioxide-mineralisation-injection-well-carbonate-scaling": {
@@ -31650,7 +31647,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T05:11:51Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -35972,15 +35969,12 @@
   },
   "bimetallic-thermostat-strip-curvature-switching": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-thermostat-strip-curvature-switching/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-thermostat-strip-curvature-switching/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-thermostat-strip-curvature-switching/"
-   ],
+   "errors": [],
    "fingerprint": "14e1e0087b96eeb4",
    "published_at": "2026-12-24T20:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bimetallic Strips Curving to Switch Thermostats"
   },
   "bimodal-bilingual-code-blending-libras-portuguese": {
@@ -70973,15 +70967,12 @@
   },
   "complex-formation-geothermal-brine-interference-effects": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-geothermal-brine-interference-effects/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-geothermal-brine-interference-effects/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-geothermal-brine-interference-effects/"
-   ],
+   "errors": [],
    "fingerprint": "0260826be30f8ee9",
    "published_at": "2026-12-24T20:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Complex formation in geothermal brine: interference effects"
   },
   "complex-formation-pharmaceutical-formulation-sensitivity-analysis": {
@@ -76700,15 +76691,12 @@
   },
   "corpus-informed-collocation-teaching-english-academic-writing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/corpus-informed-collocation-teaching-english-academic-writing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/corpus-informed-collocation-teaching-english-academic-writing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/corpus-informed-collocation-teaching-english-academic-writing/"
-   ],
+   "errors": [],
    "fingerprint": "2c477bb2e03c38af",
    "published_at": "2026-12-24T20:53:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Corpus-informed collocation teaching for English academic writing: patterns, noticing and use"
   },
   "corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing": {
@@ -77217,15 +77205,12 @@
   },
   "cosmic-void-galaxy-underdensity-mapping": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-void-galaxy-underdensity-mapping/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cosmic-void-galaxy-underdensity-mapping/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cosmic-void-galaxy-underdensity-mapping/"
-   ],
+   "errors": [],
    "fingerprint": "dea720e81854f215",
    "published_at": "2026-12-24T20:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mapping Galaxy Underdensities Inside Cosmic Voids"
   },
   "cosmopsychism-priority-monism-conscious-whole": {
@@ -111594,7 +111579,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T05:11:51Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -119842,15 +119827,12 @@
   },
   "fountain-pen-feed-capillary-ink-delivery": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fountain-pen-feed-capillary-ink-delivery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fountain-pen-feed-capillary-ink-delivery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fountain-pen-feed-capillary-ink-delivery/"
-   ],
+   "errors": [],
    "fingerprint": "6419433362fb6a7c",
    "published_at": "2026-12-24T20:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Capillary Feed Channels Metering Fountain Pen Ink"
   },
   "fountains-abbey-cistercian-sheep-granges": {
@@ -146559,15 +146541,12 @@
   },
   "ice-skate-blade-friction-melt-film": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-blade-friction-melt-film/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-blade-friction-melt-film/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-blade-friction-melt-film/"
-   ],
+   "errors": [],
    "fingerprint": "ce82b4ea7cc6dd07",
    "published_at": "2026-12-24T20:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Melt Films Lubricating Ice Skate Blades at Speed"
   },
   "ice-skate-glide-premelting-layer-friction-pressure-melting-limits": {
@@ -168949,15 +168928,12 @@
   },
   "loot-rarity-drop-rates-pity-systems-player-trust-monetisation": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-drop-rates-pity-systems-player-trust-monetisation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-drop-rates-pity-systems-player-trust-monetisation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-drop-rates-pity-systems-player-trust-monetisation/"
-   ],
+   "errors": [],
    "fingerprint": "12dea54b09a41203",
    "published_at": "2026-12-24T20:55:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Loot Rarity, Drop Rates and Pity Systems: Probability Design and Player Trust"
   },
   "loot-rarity-tiers-affixes-drop-rates-action-rpg-design": {
@@ -175747,7 +175723,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T05:11:51Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -213253,15 +213229,12 @@
   },
   "players-as-makers-modding-communities-total-conversions-ownership": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/players-as-makers-modding-communities-total-conversions-ownership/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/players-as-makers-modding-communities-total-conversions-ownership/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/players-as-makers-modding-communities-total-conversions-ownership/"
-   ],
+   "errors": [],
    "fingerprint": "4e9d9660b64579fd",
    "published_at": "2026-12-24T20:58:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Players as Makers: Modding Communities, Total Conversions and Creative Ownership"
   },
   "players-trade-rain-tokens-before-dry-round-farming-game": {
@@ -213276,15 +213249,12 @@
   },
   "playful-rehabilitation-gamified-exercise-feedback-adherence-injury": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/playful-rehabilitation-gamified-exercise-feedback-adherence-injury/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/playful-rehabilitation-gamified-exercise-feedback-adherence-injury/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/playful-rehabilitation-gamified-exercise-feedback-adherence-injury/"
-   ],
+   "errors": [],
    "fingerprint": "f9ae9d2980967a43",
    "published_at": "2026-12-24T20:58:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Playful Rehabilitation: Gamified Exercise, Feedback and Adherence after Injury"
   },
   "playground-climbing-frame-fall-zones-and-bark-depth-under-swings": {
@@ -219363,15 +219333,12 @@
   },
   "primordial-black-hole-microlensing-abundance-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-microlensing-abundance-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-microlensing-abundance-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-microlensing-abundance-limits/"
-   ],
+   "errors": [],
    "fingerprint": "c8e6065838dd67a9",
    "published_at": "2026-12-24T20:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Microlensing Surveys Limiting Primordial Black Hole Abundance"
   },
   "primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps": {
@@ -229592,15 +229559,12 @@
   },
   "redox-potential-paint-coating-environmental-fate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-paint-coating-environmental-fate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-paint-coating-environmental-fate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-paint-coating-environmental-fate/"
-   ],
+   "errors": [],
    "fingerprint": "7724639f3f2a0c82",
    "published_at": "2026-12-24T20:54:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Redox potential in paint coating: environmental fate"
   },
   "redox-potential-steel-surface-film-safety-margins": {
@@ -236234,15 +236198,12 @@
   },
   "river-basin-governance-transboundary-water-conflict-cooperation": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/river-basin-governance-transboundary-water-conflict-cooperation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/river-basin-governance-transboundary-water-conflict-cooperation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/river-basin-governance-transboundary-water-conflict-cooperation/"
-   ],
+   "errors": [],
    "fingerprint": "8095b302f57e29d4",
    "published_at": "2026-12-24T20:53:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Governing transboundary rivers: cooperation, power and conflict over shared water"
   },
   "river-confluence-bars-gravel-extraction-and-village-water-intakes": {
@@ -243307,15 +243268,12 @@
   },
   "saving-playable-history-emulation-archives-fragile-old-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/saving-playable-history-emulation-archives-fragile-old-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/saving-playable-history-emulation-archives-fragile-old-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/saving-playable-history-emulation-archives-fragile-old-games/"
-   ],
+   "errors": [],
    "fingerprint": "8577251614963ab8",
    "published_at": "2026-12-24T20:58:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saving Playable History: Emulation, Archives and the Fragile Life of Old Games"
   },
   "saving-runner-bean-seeds-from-dried-pods-for-spring": {
@@ -265403,15 +265361,12 @@
   },
   "stealth-game-enemy-perception-vision-hearing-alert-states": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stealth-game-enemy-perception-vision-hearing-alert-states/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/stealth-game-enemy-perception-vision-hearing-alert-states/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/stealth-game-enemy-perception-vision-hearing-alert-states/"
-   ],
+   "errors": [],
    "fingerprint": "fafd2a19977c664b",
    "published_at": "2026-12-24T20:55:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enemy Perception in Stealth Games: Vision Cones, Hearing and Alert States"
   },
   "stealth-noise-propagation-surfaces-thrown-distractions-design": {
@@ -266309,15 +266264,12 @@
   },
   "stirling-engine-displacer-phase-angle-power": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/stirling-engine-displacer-phase-angle-power/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/stirling-engine-displacer-phase-angle-power/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/stirling-engine-displacer-phase-angle-power/"
-   ],
+   "errors": [],
    "fingerprint": "8affb23a0a90ca95",
    "published_at": "2026-12-24T20:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Displacer Phase Angle Setting Stirling Engine Power"
   },
   "stirling-engine-regenerator-mesh-porosity-and-shaft-power-at-low-temperature-difference": {
@@ -267133,15 +267085,12 @@
   },
   "streaks-that-teach-gamified-language-practice-habit-vocabulary": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/streaks-that-teach-gamified-language-practice-habit-vocabulary/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/streaks-that-teach-gamified-language-practice-habit-vocabulary/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/streaks-that-teach-gamified-language-practice-habit-vocabulary/"
-   ],
+   "errors": [],
    "fingerprint": "9e25e6459f125a00",
    "published_at": "2026-12-24T20:58:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Streaks That Teach: Gamified Language Practice, Habit Loops and Durable Vocabulary"
   },
   "stream-daylighting-along-the-cheonggyecheon-corridor-in-seoul": {
@@ -279399,15 +279348,12 @@
   },
   "thermodynamics-of-mixing-activated-carbon-bed-environmental-fate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermodynamics-of-mixing-activated-carbon-bed-environmental-fate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/thermodynamics-of-mixing-activated-carbon-bed-environmental-fate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/thermodynamics-of-mixing-activated-carbon-bed-environmental-fate/"
-   ],
+   "errors": [],
    "fingerprint": "b788359abf6120a6",
    "published_at": "2026-12-24T20:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermodynamics of mixing in activated carbon bed: environmental fate"
   },
   "thermoelectric-materials-figure-merit": {
@@ -283121,7 +283067,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T05:11:51Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287180,7 +287126,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T05:11:51Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297930,7 +297876,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T05:11:51Z",
+   "checked_at": "2026-12-29T05:17:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 02:11:51 -03",
+  "gerado_em": "2026-12-29 02:17:05 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 21671,
+    "catalogo_total": 25255,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 17629
+    "restantes": 20953
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 17629",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20953",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,130 +142,10 @@
       ]
     },
     {
-      "slug": "post-quantum-key-exchange-migration-planning-for-long-lived-health-records",
-      "title": "Post Quantum Key Exchange Migration Planning for Long Lived Health Records",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/post-quantum-key-exchange-migration-planning-for-long-lived-health-records/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries",
-      "title": "Wavelet Tree Rank Queries for Compressed Text Indexes in Digital Libraries",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps",
-      "title": "Dijkstra Variants with Potentials for Multi Criterion Journey Planning in Transit Apps",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "neural-machine-translation-quality-for-indigenous-language-revitalisation-archives",
-      "title": "Neural Machine Translation Quality for Indigenous Language Revitalisation Archives",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/neural-machine-translation-quality-for-indigenous-language-revitalisation-archives/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cryptographic-agility-inventories-for-quarry-blasting-permit-registers",
-      "title": "Cryptographic Agility Inventories for Quarry Blasting Permit Registers",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cryptographic-agility-inventories-for-quarry-blasting-permit-registers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "olap-cube-sparsity-handling-for-tram-energy-consumption-records",
-      "title": "OLAP Cube Sparsity Handling for Tram Energy Consumption Records",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/olap-cube-sparsity-handling-for-tram-energy-consumption-records/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi",
-      "title": "WebRTC Congestion Control Behaviour on Congested Hotel Conference Wi Fi",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "feature-toggle-lifecycle-governance-for-campsite-reservation-engines",
-      "title": "Feature Toggle Lifecycle Governance for Campsite Reservation Engines",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/feature-toggle-lifecycle-governance-for-campsite-reservation-engines/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "belt-throughput-inserter-stack-sizes-and-lane-balancing",
-      "title": "Belt Throughput Inserter Stack Sizes and Lane Balancing",
+      "slug": "players-as-makers-modding-communities-total-conversions-ownership",
+      "title": "Players as Makers: Modding Communities, Total Conversions and Creative Ownership",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/belt-throughput-inserter-stack-sizes-and-lane-balancing/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/players-as-makers-modding-communities-total-conversions-ownership/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,85 +157,10 @@
       "erros": []
     },
     {
-      "slug": "coupon-collector-problem-expected-time-variance-completion",
-      "title": "The Coupon Collector Problem: Expected Completion Time, Variance and the Costly Final Items",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coupon-collector-problem-expected-time-variance-completion/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fourier-series-gibbs-phenomenon-overshoot-ringing-filters",
-      "title": "Fourier Series and the Gibbs Phenomenon: Overshoot, Ringing and Filter Design Choices",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-phenomenon-overshoot-ringing-filters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "consistent-hashing-ring-placement-virtual-nodes-rebalancing",
-      "title": "Consistent Hashing for Distributed Placement: Rings, Virtual Nodes and Rebalancing Costs",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-ring-placement-virtual-nodes-rebalancing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "merkle-trees-inclusion-proofs-tamper-evident-logs",
-      "title": "Merkle Trees and Inclusion Proofs: Tamper-Evident Logs, Certificate Transparency and Verification",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-trees-inclusion-proofs-tamper-evident-logs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "webassembly-sandbox-linear-memory-capabilities-validation",
-      "title": "WebAssembly Sandboxing: Linear Memory, Capability Imports, Validation and Portable Performance",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandbox-linear-memory-capabilities-validation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crunch-not-feature-labour-deadlines-human-cost-shipping-games",
-      "title": "Crunch Is Not a Feature: Labour, Deadlines and the Human Cost of Shipping Games",
+      "slug": "playful-rehabilitation-gamified-exercise-feedback-adherence-injury",
+      "title": "Playful Rehabilitation: Gamified Exercise, Feedback and Adherence after Injury",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/crunch-not-feature-labour-deadlines-human-cost-shipping-games/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/playful-rehabilitation-gamified-exercise-feedback-adherence-injury/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "frames-against-clock-speedrunning-glitches-social-records",
-      "title": "Frames Against the Clock: Speedrunning, Glitches and the Social Life of Records",
+      "slug": "saving-playable-history-emulation-archives-fragile-old-games",
+      "title": "Saving Playable History: Emulation, Archives and the Fragile Life of Old Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/frames-against-clock-speedrunning-glitches-social-records/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/saving-playable-history-emulation-archives-fragile-old-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "long-tail-digital-shelf-storefronts-discoverability-indie-studios",
-      "title": "The Long Tail on the Digital Shelf: Storefronts, Discoverability and Independent Studios",
+      "slug": "streaks-that-teach-gamified-language-practice-habit-vocabulary",
+      "title": "Streaks That Teach: Gamified Language Practice, Habit Loops and Durable Vocabulary",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/long-tail-digital-shelf-storefronts-discoverability-indie-studios/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/streaks-that-teach-gamified-language-practice-habit-vocabulary/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +202,205 @@
       "erros": []
     },
     {
-      "slug": "lost-found-translation-game-localization-humour-cultural-adaptation",
-      "title": "Lost and Found in Translation: Game Localization, Humour and Cultural Adaptation",
+      "slug": "stirling-engine-displacer-phase-angle-power",
+      "title": "Displacer Phase Angle Setting Stirling Engine Power",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stirling-engine-displacer-phase-angle-power/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "complex-formation-geothermal-brine-interference-effects",
+      "title": "Complex formation in geothermal brine: interference effects",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-geothermal-brine-interference-effects/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ice-skate-blade-friction-melt-film",
+      "title": "Melt Films Lubricating Ice Skate Blades at Speed",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-blade-friction-melt-film/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermodynamics-of-mixing-activated-carbon-bed-environmental-fate",
+      "title": "Thermodynamics of mixing in activated carbon bed: environmental fate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermodynamics-of-mixing-activated-carbon-bed-environmental-fate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bimetallic-thermostat-strip-curvature-switching",
+      "title": "Bimetallic Strips Curving to Switch Thermostats",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-thermostat-strip-curvature-switching/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "loot-rarity-drop-rates-pity-systems-player-trust-monetisation",
+      "title": "Loot Rarity, Drop Rates and Pity Systems: Probability Design and Player Trust",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/lost-found-translation-game-localization-humour-cultural-adaptation/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-drop-rates-pity-systems-player-trust-monetisation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stealth-game-enemy-perception-vision-hearing-alert-states",
+      "title": "Enemy Perception in Stealth Games: Vision Cones, Hearing and Alert States",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/stealth-game-enemy-perception-vision-hearing-alert-states/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "primordial-black-hole-microlensing-abundance-limits",
+      "title": "Microlensing Surveys Limiting Primordial Black Hole Abundance",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-microlensing-abundance-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "redox-potential-paint-coating-environmental-fate",
+      "title": "Redox potential in paint coating: environmental fate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-paint-coating-environmental-fate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cosmic-void-galaxy-underdensity-mapping",
+      "title": "Mapping Galaxy Underdensities Inside Cosmic Voids",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-void-galaxy-underdensity-mapping/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "corpus-informed-collocation-teaching-english-academic-writing",
+      "title": "Corpus-informed collocation teaching for English academic writing: patterns, noticing and use",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/corpus-informed-collocation-teaching-english-academic-writing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "river-basin-governance-transboundary-water-conflict-cooperation",
+      "title": "Governing transboundary rivers: cooperation, power and conflict over shared water",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/river-basin-governance-transboundary-water-conflict-cooperation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "baryon-acoustic-oscillation-ruler-surveys",
+      "title": "Baryon Acoustic Oscillations as Cosmic Standard Rulers",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/baryon-acoustic-oscillation-ruler-surveys/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fountain-pen-feed-capillary-ink-delivery",
+      "title": "Capillary Feed Channels Metering Fountain Pen Ink",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fountain-pen-feed-capillary-ink-delivery/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

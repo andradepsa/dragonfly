@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 02:11:51 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 02:17:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 21671
+- catalogo_total: 25255
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 02:11:51 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 17629
+- restantes: 20953
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 17629
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20953
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 02:11:51 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS post-quantum-key-exchange-migration-planning-for-long-lived-health-records
-- titulo: Post Quantum Key Exchange Migration Planning for Long Lived Health Records
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/post-quantum-key-exchange-migration-planning-for-long-lived-health-records/
-- erro: nenhum
-
-### PASS wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries
-- titulo: Wavelet Tree Rank Queries for Compressed Text Indexes in Digital Libraries
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries/
-- erro: nenhum
-
-### PASS dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps
-- titulo: Dijkstra Variants with Potentials for Multi Criterion Journey Planning in Transit Apps
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps/
-- erro: nenhum
-
-### PASS neural-machine-translation-quality-for-indigenous-language-revitalisation-archives
-- titulo: Neural Machine Translation Quality for Indigenous Language Revitalisation Archives
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/neural-machine-translation-quality-for-indigenous-language-revitalisation-archives/
-- erro: nenhum
-
-### PASS cryptographic-agility-inventories-for-quarry-blasting-permit-registers
-- titulo: Cryptographic Agility Inventories for Quarry Blasting Permit Registers
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cryptographic-agility-inventories-for-quarry-blasting-permit-registers/
-- erro: nenhum
-
-### PASS olap-cube-sparsity-handling-for-tram-energy-consumption-records
-- titulo: OLAP Cube Sparsity Handling for Tram Energy Consumption Records
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/olap-cube-sparsity-handling-for-tram-energy-consumption-records/
-- erro: nenhum
-
-### PASS webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi
-- titulo: WebRTC Congestion Control Behaviour on Congested Hotel Conference Wi Fi
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi/
-- erro: nenhum
-
-### PASS feature-toggle-lifecycle-governance-for-campsite-reservation-engines
-- titulo: Feature Toggle Lifecycle Governance for Campsite Reservation Engines
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/feature-toggle-lifecycle-governance-for-campsite-reservation-engines/
-- erro: nenhum
-
-### PASS belt-throughput-inserter-stack-sizes-and-lane-balancing
-- titulo: Belt Throughput Inserter Stack Sizes and Lane Balancing
+### PASS players-as-makers-modding-communities-total-conversions-ownership
+- titulo: Players as Makers: Modding Communities, Total Conversions and Creative Ownership
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/belt-throughput-inserter-stack-sizes-and-lane-balancing/
+- url: https://andradepsa.github.io/dragonfly-game/articles/players-as-makers-modding-communities-total-conversions-ownership/
 - erro: nenhum
 
-### PASS coupon-collector-problem-expected-time-variance-completion
-- titulo: The Coupon Collector Problem: Expected Completion Time, Variance and the Costly Final Items
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/coupon-collector-problem-expected-time-variance-completion/
-- erro: nenhum
-
-### PASS fourier-series-gibbs-phenomenon-overshoot-ringing-filters
-- titulo: Fourier Series and the Gibbs Phenomenon: Overshoot, Ringing and Filter Design Choices
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-phenomenon-overshoot-ringing-filters/
-- erro: nenhum
-
-### PASS consistent-hashing-ring-placement-virtual-nodes-rebalancing
-- titulo: Consistent Hashing for Distributed Placement: Rings, Virtual Nodes and Rebalancing Costs
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-ring-placement-virtual-nodes-rebalancing/
-- erro: nenhum
-
-### PASS merkle-trees-inclusion-proofs-tamper-evident-logs
-- titulo: Merkle Trees and Inclusion Proofs: Tamper-Evident Logs, Certificate Transparency and Verification
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-trees-inclusion-proofs-tamper-evident-logs/
-- erro: nenhum
-
-### PASS webassembly-sandbox-linear-memory-capabilities-validation
-- titulo: WebAssembly Sandboxing: Linear Memory, Capability Imports, Validation and Portable Performance
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandbox-linear-memory-capabilities-validation/
-- erro: nenhum
-
-### PASS crunch-not-feature-labour-deadlines-human-cost-shipping-games
-- titulo: Crunch Is Not a Feature: Labour, Deadlines and the Human Cost of Shipping Games
+### PASS playful-rehabilitation-gamified-exercise-feedback-adherence-injury
+- titulo: Playful Rehabilitation: Gamified Exercise, Feedback and Adherence after Injury
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/crunch-not-feature-labour-deadlines-human-cost-shipping-games/
+- url: https://andradepsa.github.io/dragonfly-game/articles/playful-rehabilitation-gamified-exercise-feedback-adherence-injury/
 - erro: nenhum
 
-### PASS frames-against-clock-speedrunning-glitches-social-records
-- titulo: Frames Against the Clock: Speedrunning, Glitches and the Social Life of Records
+### PASS saving-playable-history-emulation-archives-fragile-old-games
+- titulo: Saving Playable History: Emulation, Archives and the Fragile Life of Old Games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/frames-against-clock-speedrunning-glitches-social-records/
+- url: https://andradepsa.github.io/dragonfly-game/articles/saving-playable-history-emulation-archives-fragile-old-games/
 - erro: nenhum
 
-### PASS long-tail-digital-shelf-storefronts-discoverability-indie-studios
-- titulo: The Long Tail on the Digital Shelf: Storefronts, Discoverability and Independent Studios
+### PASS streaks-that-teach-gamified-language-practice-habit-vocabulary
+- titulo: Streaks That Teach: Gamified Language Practice, Habit Loops and Durable Vocabulary
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/long-tail-digital-shelf-storefronts-discoverability-indie-studios/
+- url: https://andradepsa.github.io/dragonfly-game/articles/streaks-that-teach-gamified-language-practice-habit-vocabulary/
 - erro: nenhum
 
-### PASS lost-found-translation-game-localization-humour-cultural-adaptation
-- titulo: Lost and Found in Translation: Game Localization, Humour and Cultural Adaptation
+### PASS stirling-engine-displacer-phase-angle-power
+- titulo: Displacer Phase Angle Setting Stirling Engine Power
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stirling-engine-displacer-phase-angle-power/
+- erro: nenhum
+
+### PASS complex-formation-geothermal-brine-interference-effects
+- titulo: Complex formation in geothermal brine: interference effects
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-geothermal-brine-interference-effects/
+- erro: nenhum
+
+### PASS ice-skate-blade-friction-melt-film
+- titulo: Melt Films Lubricating Ice Skate Blades at Speed
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-blade-friction-melt-film/
+- erro: nenhum
+
+### PASS thermodynamics-of-mixing-activated-carbon-bed-environmental-fate
+- titulo: Thermodynamics of mixing in activated carbon bed: environmental fate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thermodynamics-of-mixing-activated-carbon-bed-environmental-fate/
+- erro: nenhum
+
+### PASS bimetallic-thermostat-strip-curvature-switching
+- titulo: Bimetallic Strips Curving to Switch Thermostats
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-thermostat-strip-curvature-switching/
+- erro: nenhum
+
+### PASS loot-rarity-drop-rates-pity-systems-player-trust-monetisation
+- titulo: Loot Rarity, Drop Rates and Pity Systems: Probability Design and Player Trust
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/lost-found-translation-game-localization-humour-cultural-adaptation/
+- url: https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-drop-rates-pity-systems-player-trust-monetisation/
+- erro: nenhum
+
+### PASS stealth-game-enemy-perception-vision-hearing-alert-states
+- titulo: Enemy Perception in Stealth Games: Vision Cones, Hearing and Alert States
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/stealth-game-enemy-perception-vision-hearing-alert-states/
+- erro: nenhum
+
+### PASS primordial-black-hole-microlensing-abundance-limits
+- titulo: Microlensing Surveys Limiting Primordial Black Hole Abundance
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-microlensing-abundance-limits/
+- erro: nenhum
+
+### PASS redox-potential-paint-coating-environmental-fate
+- titulo: Redox potential in paint coating: environmental fate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-paint-coating-environmental-fate/
+- erro: nenhum
+
+### PASS cosmic-void-galaxy-underdensity-mapping
+- titulo: Mapping Galaxy Underdensities Inside Cosmic Voids
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/cosmic-void-galaxy-underdensity-mapping/
+- erro: nenhum
+
+### PASS corpus-informed-collocation-teaching-english-academic-writing
+- titulo: Corpus-informed collocation teaching for English academic writing: patterns, noticing and use
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/corpus-informed-collocation-teaching-english-academic-writing/
+- erro: nenhum
+
+### PASS river-basin-governance-transboundary-water-conflict-cooperation
+- titulo: Governing transboundary rivers: cooperation, power and conflict over shared water
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/river-basin-governance-transboundary-water-conflict-cooperation/
+- erro: nenhum
+
+### PASS baryon-acoustic-oscillation-ruler-surveys
+- titulo: Baryon Acoustic Oscillations as Cosmic Standard Rulers
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/baryon-acoustic-oscillation-ruler-surveys/
+- erro: nenhum
+
+### PASS fountain-pen-feed-capillary-ink-delivery
+- titulo: Capillary Feed Channels Metering Fountain Pen Ink
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/fountain-pen-feed-capillary-ink-delivery/
 - erro: nenhum
