@@ -1,0 +1,23 @@
+# Modelo — copiar para wrangler.toml LOCAL (fora do GitHub) e trocar tudo.
+# Sem chave/token aqui. INGEST_KEY entra so como secret binding no deploy.
+name = "dragonfly-buffer-<TROCAR-SUA-IA>"
+main = "worker-buffer.js"
+compatibility_date = "2026-12-29"
+# Worker SEPARADO do relay de envio da propria IA: nao sobrescrever o relay.
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+RELAY_URL = "https://<TROCAR-SEU-RELAY>.workers.dev/api/submit-article"
+# Mesmo submitter da fila local da propria IA: teto 40/5 vale somando tudo.
+SUBMITTER = "<TROCAR-SEU-SUBMITTER>"
+
+[[d1_databases]]
+binding = "DB"
+database_id = "<TROCAR-SEU-D1-BUFFER>"
+
+# Fila inteira (corpo no R2 + indice no D1): descomentar com o seu bucket.
+# [[r2_buckets]]
+# binding = "BUFFER_R2"
+# bucket_name = "<TROCAR-SEU-BUCKET>"
