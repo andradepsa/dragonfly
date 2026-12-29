@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 21:25:32 -03",
+  "gerado_em": "2026-12-28 21:50:24 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24737,
+    "catalogo_total": 23199,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21365
+    "restantes": 20095
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21365",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20095",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "auto-battler-positioning-hex-board-backline-protection-design",
-      "title": "Positioning on the hex board: backline protection, corner carries and scouting in auto-battlers",
+      "slug": "roguelite-meta-currency-cap-carryover-spending-design",
+      "title": "Roguelite meta-currency caps and carryover: overflow waste, soft ceilings and spend-versus-save design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/auto-battler-positioning-hex-board-backline-protection-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/roguelite-meta-currency-cap-carryover-spending-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "stealth-alarm-escalation-search-decay-de-escalation-design",
-      "title": "Stealth alarm escalation design: search decay half-lives, tiered de-escalation and capped reinforcements",
+      "slug": "roguelite-run-length-session-fatigue-checkpoint-design",
+      "title": "Roguelite run length design: session fatigue, checkpoint spacing, abandonment hazard and decision density",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/stealth-alarm-escalation-search-decay-de-escalation-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/roguelite-run-length-session-fatigue-checkpoint-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "audio-visual-calibration-latency-offset-rhythm-game-design",
-      "title": "Audio-visual calibration and latency offset design for rhythm games: budgets, drift and accessible timing",
+      "slug": "roguelite-seeded-daily-run-fairness-leaderboard-design",
+      "title": "Seeded daily runs in roguelites: shared-seed fairness, practice and retry effects, and leaderboard scoring design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/audio-visual-calibration-latency-offset-rhythm-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/roguelite-seeded-daily-run-fairness-leaderboard-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "grand-strategy-late-game-turn-time-decision-load-automation-design",
-      "title": "Late-game turn time in grand strategy and 4X games: decision load, production queues, governors and multiplayer timers",
+      "slug": "vr-locomotion-comfort-options-teleport-smooth-turning-design",
+      "title": "VR locomotion comfort design: teleport versus smooth movement, snap turning, vignette and seated or standing play",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-late-game-turn-time-decision-load-automation-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/vr-locomotion-comfort-options-teleport-smooth-turning-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "beginner-controls-depth-fighting-games-execution-barrier-design",
-      "title": "Beginner controls and depth in fighting games: execution barriers, damage penalties and hybrid simple-to-classic design",
+      "slug": "tycoon-bankruptcy-debt-restructuring-comeback-recovery-design",
+      "title": "Tycoon bankruptcy and comeback design: debt spirals, restructuring, conditional bailouts and recovery arcs",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/beginner-controls-depth-fighting-games-execution-barrier-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tycoon-bankruptcy-debt-restructuring-comeback-recovery-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "grand-strategy-exploration-scouting-settlement-information-design",
-      "title": "Scouting before settling in turn-based 4X games: the value of exploration information, scout upkeep, ruin rewards and mortality risk",
+      "slug": "tycoon-customer-queue-patience-balking-service-channels-design",
+      "title": "Tycoon customer queue design: patience, balking, reneging, service channels, express lanes and visible waiting",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-exploration-scouting-settlement-information-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tycoon-customer-queue-patience-balking-service-channels-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "combo-damage-scaling-proration-touch-of-death-design",
-      "title": "Combo damage scaling and proration in fighting games: floors, guts, meter and the touch of death",
+      "slug": "tycoon-price-elasticity-demand-segments-reference-price-design",
+      "title": "Price elasticity in tycoon games: demand segments, reference price and quality signals in management simulation design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/combo-damage-scaling-proration-touch-of-death-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tycoon-price-elasticity-demand-segments-reference-price-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "asymmetric-early-late-timing-windows-rhythm-game-scoring-design",
-      "title": "Asymmetric early and late timing windows for fair rhythm game scoring across instruments",
+      "slug": "tycoon-staff-shift-scheduling-fatigue-skill-coverage-rota-design",
+      "title": "Staff shift scheduling in tycoon simulations: rota design, fatigue, skill coverage, overtime, absenteeism and morale",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/asymmetric-early-late-timing-windows-rhythm-game-scoring-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tycoon-staff-shift-scheduling-fatigue-skill-coverage-rota-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "chart-density-burst-recovery-rhythm-game-difficulty-design",
-      "title": "Chart density in rhythm games: bursts, recovery valleys, hand alternation and difficulty curves beyond average notes per second",
+      "slug": "breakable-secret-wall-signalling-metroidvania-discovery-design",
+      "title": "Breakable secret wall signalling in metroidvania discovery design: cracks, hollow sounds, dust, wall-hunting cost and accessible cues",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/chart-density-burst-recovery-rhythm-game-difficulty-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/breakable-secret-wall-signalling-metroidvania-discovery-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "grand-strategy-diplomacy-ai-trust-memory-betrayal-design",
-      "title": "Diplomacy AI trust in grand strategy: betrayal memory, grievance decay, promise-keeping and reputation spillover",
+      "slug": "city-builder-disaster-recovery-rebuild-insurance-resilience-design",
+      "title": "Disaster recovery in city-builder games: damage states, rebuild queues, insurance, temporary housing and resilience pacing",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-diplomacy-ai-trust-memory-betrayal-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/city-builder-disaster-recovery-rebuild-insurance-resilience-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "grand-strategy-snowballing-early-lead-compounding-catchup-design",
-      "title": "Snowballing in grand strategy and 4X games: early-lead compounding, administration costs and bounded catch-up design",
+      "slug": "city-builder-rci-demand-oscillation-vacancy-feedback-design",
+      "title": "Zoning demand forecasting in city-builder games: RCI demand oscillation, vacancy feedback, damping and ghost-town cycles",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-snowballing-early-lead-compounding-catchup-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/city-builder-rci-demand-oscillation-vacancy-feedback-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "rollback-correction-perception-fairness-visual-salience-design",
-      "title": "Rollback correction perception in fighting games: visual pops, vanished hit confirmations, fairness communication and adjustable input delay",
+      "slug": "crumbling-platform-collapse-timing-recovery-design",
+      "title": "Crumbling platform collapse timing and recovery design: delay, warning tremor, respawn, chains and accessibility assists",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/rollback-correction-perception-fairness-visual-salience-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/crumbling-platform-collapse-timing-recovery-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "stealth-noise-propagation-surfaces-thrown-distractions-design",
-      "title": "Noise propagation in stealth games: surfaces, walls, thrown distractions and audible fairness",
+      "slug": "draft-pick-timers-digital-card-draft-design",
+      "title": "Draft pick timers in digital card drafting: round escalation, autopick queues, accessibility and asynchronous play",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/stealth-noise-propagation-surfaces-thrown-distractions-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/draft-pick-timers-digital-card-draft-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "extension-email-english-laboratory-flood-ruined-student-samples",
-      "title": "Extension email in English after a laboratory flood ruined student samples",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/extension-email-english-laboratory-flood-ruined-student-samples/",
+      "slug": "drift-scoring-chain-multiplier-angle-speed-anti-farming-design",
+      "title": "Drift scoring design: chain multipliers, slip-angle by speed rates, anti-farming factors and banking decay in racing games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/drift-scoring-chain-multiplier-angle-speed-anti-farming-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "section-loop-practice-slowdown-rhythm-game-learning-design",
-      "title": "Section loops and slowdown practice in rhythm games: speed ladders, pitch preservation and transfer to full tempo",
+      "slug": "football-game-stamina-management-pressing-substitutions-design",
+      "title": "Stamina management in football video games: role-specific fatigue pools, second-wind recovery, weekly load and legible substitution decisions",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/section-loop-practice-slowdown-rhythm-game-learning-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/football-game-stamina-management-pressing-substitutions-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "frame-data-transparency-training-mode-advantage-display-design",
-      "title": "Frame data transparency: training-mode advantage displays, punish indicators and progressive disclosure in fighting games",
+      "slug": "football-management-game-transfer-market-inflation-design",
+      "title": "Transfer-market inflation in football management video games: fee growth, wage spirals, release clauses, sell-on clauses and financial fair play caps",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/frame-data-transparency-training-mode-advantage-display-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/football-management-game-transfer-market-inflation-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "vr-session-length-fatigue-break-pacing-design",
-      "title": "VR and AR session length design: eye, neck and arm fatigue, break prompts, chapter pacing and return after rest",
+      "slug": "moving-platform-carry-momentum-boarding-alighting-design",
+      "title": "Moving platform design: momentum inheritance, boarding, alighting and crush protection",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/vr-session-length-fatigue-break-pacing-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/moving-platform-carry-momentum-boarding-alighting-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "portal-space-manipulation-momentum-orientation-design",
-      "title": "Portal space manipulation design: momentum conservation, exit orientation, readable surfaces and comfortable non-Euclidean loops",
+      "slug": "one-way-platform-drop-through-collision-signalling-design",
+      "title": "One-way platform design: drop-through collision, input forgiveness and visual signalling in platformers",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/portal-space-manipulation-momentum-orientation-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/one-way-platform-drop-through-collision-signalling-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "vr-hand-tracking-errors-occlusion-recovery-interaction-design",
-      "title": "VR hand-tracking errors: occlusion, pinch false positives, jitter, recovery, fallback and accessible interaction design",
+      "slug": "racing-track-editor-sharing-validation-discovery-design",
+      "title": "Racing track editor sharing, validation and discovery design: validation laps, completability checks, cold-start ranking, moderation and remixes",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/vr-hand-tracking-errors-occlusion-recovery-interaction-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/racing-track-editor-sharing-validation-discovery-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "sokoban-crate-pushing-deadlock-undo-design",
-      "title": "Sokoban crate-pushing design: deadlock detection, teaching warnings, undo and reverse planning",
+      "slug": "roguelike-curse-blessing-tradeoff-choice-clarity-risk-design",
+      "title": "Curse and blessing trade-offs in roguelike and action games: choice clarity, stacking, removal and curse-embracing builds",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/sokoban-crate-pushing-deadlock-undo-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/roguelike-curse-blessing-tradeoff-choice-clarity-risk-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "vr-play-area-boundary-warnings-guardian-safety-design",
-      "title": "Play-area boundary warnings in VR and AR: guardian grids, fade distance, passthrough and bystander safety design",
+      "slug": "roguelike-first-death-onboarding-failure-debrief-learning-design",
+      "title": "The first death as onboarding: permadeath failure debriefs, carry-over knowledge and rapid re-entry in roguelike games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/vr-play-area-boundary-warnings-guardian-safety-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/roguelike-first-death-onboarding-failure-debrief-learning-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "death-drop-decay-recovery-beacon-theft-window-design",
-      "title": "Death drop design: loot decay timers, recovery beacon visibility, theft windows and protected-slot insurance",
+      "slug": "rts-build-order-timing-windows-rush-greed-design",
+      "title": "Real-time strategy build-order timing windows: rush, greed and defensive opening design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/death-drop-decay-recovery-beacon-theft-window-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rts-build-order-timing-windows-rush-greed-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "leak-penalties-lives-interest-comeback-tower-defense-design",
-      "title": "Leak penalties in tower defence: lives, forfeited interest, health-proportional damage, comeback shields and no-leak bonuses",
+      "slug": "rts-resource-node-depletion-expansion-timing-design",
+      "title": "Real-time strategy resource node depletion and expansion timing design: stock, worker saturation, payback and the decision window",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/leak-penalties-lives-interest-comeback-tower-defense-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rts-resource-node-depletion-expansion-timing-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "physics-puzzle-bridge-load-failure-preview-design",
-      "title": "Bridge-building puzzle design: graded load preview, legible collapse and material cost versus safety margin",
+      "slug": "rts-supply-cap-upkeep-army-size-timing-design",
+      "title": "Real-time strategy supply cap, upkeep and army-size timing design: hard caps, stepped taxes, soft upkeep and maintenance",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/physics-puzzle-bridge-load-failure-preview-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rts-supply-cap-upkeep-army-size-timing-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "roguelite-deckbuilder-unlock-pacing-card-pool-dilution-design",
-      "title": "Roguelite deckbuilder unlock pacing: card-pool dilution, exposure probability and onboarding trade-offs",
+      "slug": "rts-unit-pathfinding-congestion-chokepoint-throughput-design",
+      "title": "Real-time strategy unit pathfinding congestion and chokepoint throughput design: flow fields, congestion costs, reservation and metered admission",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/roguelite-deckbuilder-unlock-pacing-card-pool-dilution-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rts-unit-pathfinding-congestion-chokepoint-throughput-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
