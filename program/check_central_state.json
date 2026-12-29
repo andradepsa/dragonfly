@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26010,
+  "catalog_total": 26016,
   "checked_total": 24472,
-  "failed": 18951,
-  "passed": 5521,
-  "remaining_never_checked": 1538,
-  "updated_at": "2026-12-29T19:46:07Z"
+  "failed": 18926,
+  "passed": 5546,
+  "remaining_never_checked": 1544,
+  "updated_at": "2026-12-29T19:58:39Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -82692,15 +82692,12 @@
   },
   "david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals/"
-   ],
+   "errors": [],
    "fingerprint": "10222825091439ed",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "David Journe T one theorem and weak boundedness for singular integrals"
   },
   "david-mestre-cronica-ghetto-chronicle": {
@@ -120113,15 +120110,12 @@
   },
   "frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs/"
-   ],
+   "errors": [],
    "fingerprint": "10337c48ae4bf6d6",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Frieze Kannan weak regularity and cut norm approximations for dense graphs"
   },
   "frigatebird-tokens-sleep-on-the-wing-over-open-ocean-nights": {
@@ -121169,15 +121163,12 @@
   },
   "furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations/"
-   ],
+   "errors": [],
    "fingerprint": "8093757b2ec76e42",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Furstenberg Katznelson theorem and multidimensional Szemeredi generalizations"
   },
   "furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices": {
@@ -132866,15 +132857,12 @@
   },
   "guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space/"
-   ],
+   "errors": [],
    "fingerprint": "b83e4c908f64c3a5",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guth Katz polynomial partitioning and incidence bounds for lines in space"
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
@@ -135239,15 +135227,12 @@
   },
   "hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "aca9957674a94607",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hardy Littlewood maximal theorem and covering lemmas in doubling spaces"
   },
   "hardy-weinberg-equilibrium-allele-frequencies": {
@@ -141347,15 +141332,12 @@
   },
   "host-kra-seminorms-and-characteristic-factors-in-ergodic-averages": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/host-kra-seminorms-and-characteristic-factors-in-ergodic-averages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/host-kra-seminorms-and-characteristic-factors-in-ergodic-averages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/host-kra-seminorms-and-characteristic-factors-in-ergodic-averages/"
-   ],
+   "errors": [],
    "fingerprint": "01a04b2aef97aafe",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Host Kra seminorms and characteristic factors in ergodic averages"
   },
   "hostel-kitchen-rules-in-english-and-the-etiquette-of-shared-fridges": {
@@ -143251,15 +143233,12 @@
   },
   "hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "b0ceb60239a8b079",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hunter Saxton equation and energy concentration in nematic liquid crystals"
   },
   "hunting-cold-air-leaks-around-doors-and-windows-with-smoke": {
@@ -149725,15 +149704,12 @@
   },
   "inverse-scattering-transform-and-miura-map-for-kdv-type-equations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/inverse-scattering-transform-and-miura-map-for-kdv-type-equations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/inverse-scattering-transform-and-miura-map-for-kdv-type-equations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/inverse-scattering-transform-and-miura-map-for-kdv-type-equations/"
-   ],
+   "errors": [],
    "fingerprint": "3fcbde38670865c4",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Inverse scattering transform and Miura map for KdV type equations"
   },
   "inversion-negative-adverbials-english": {
@@ -151521,15 +151497,12 @@
   },
   "jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses/"
-   ],
+   "errors": [],
    "fingerprint": "6af861b1604e718a",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jacod Shiryaev criteria and absolute continuity under enlargement hypotheses"
   },
   "jacquard-loom-punch-cards-silk-weaving-lyon-1804-1840": {
@@ -152271,15 +152244,12 @@
   },
   "jeulin-lemma-and-initial-enlargement-of-stochastic-bases": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jeulin-lemma-and-initial-enlargement-of-stochastic-bases/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/jeulin-lemma-and-initial-enlargement-of-stochastic-bases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/jeulin-lemma-and-initial-enlargement-of-stochastic-bases/"
-   ],
+   "errors": [],
    "fingerprint": "5ee02d73245c006b",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jeulin lemma and initial enlargement of stochastic bases"
   },
   "jewel-beetle-infrared-sensors-burned-forests": {
@@ -152470,15 +152440,12 @@
   },
   "john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions/"
-   ],
+   "errors": [],
    "fingerprint": "9baab0782d61c778",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "John Nirenberg inequality and exponential integrability of BMO functions"
   },
   "john-philoponus-eternity-world-impetus": {
@@ -153546,15 +153513,12 @@
   },
   "kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons/"
-   ],
+   "errors": [],
    "fingerprint": "0ce3370deb20516d",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kadomtsev Petviashvili equation and transverse instability of line solitons"
   },
   "kafka-cooperative-sticky-assignors-reducing-partition-movement-during-rebalances": {
@@ -154372,15 +154336,12 @@
   },
   "kato-square-root-problem-and-riesz-transforms-on-sectorial-operators": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kato-square-root-problem-and-riesz-transforms-on-sectorial-operators/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kato-square-root-problem-and-riesz-transforms-on-sectorial-operators/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kato-square-root-problem-and-riesz-transforms-on-sectorial-operators/"
-   ],
+   "errors": [],
    "fingerprint": "c2fc61aed25786e8",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kato square root problem and Riesz transforms on sectorial operators"
   },
   "katona-circle-method-and-intersecting-families-on-a-cyclic-ordering": {
@@ -156430,15 +156391,12 @@
   },
   "knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions/"
-   ],
+   "errors": [],
    "fingerprint": "2f242a27486b5509",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Knight theorem and orthogonal continuous local martingales in several dimensions"
   },
   "knights-knaves-and-one-unreliable-answer-truth-tables-in-a-village-logic-game": {
@@ -157138,15 +157096,12 @@
   },
   "krein-strings-and-inverse-spectral-theory-for-krein-feller-operators": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/krein-strings-and-inverse-spectral-theory-for-krein-feller-operators/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/krein-strings-and-inverse-spectral-theory-for-krein-feller-operators/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/krein-strings-and-inverse-spectral-theory-for-krein-feller-operators/"
-   ],
+   "errors": [],
    "fingerprint": "fb6cdf2d5e88f0a4",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Krein strings and inverse spectral theory for Krein Feller operators"
   },
   "kriging-variogram-spatial-interpolation": {
@@ -160206,15 +160161,12 @@
   },
   "lax-pairs-and-zero-curvature-representations-of-integrable-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-pairs-and-zero-curvature-representations-of-integrable-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/lax-pairs-and-zero-curvature-representations-of-integrable-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/lax-pairs-and-zero-curvature-representations-of-integrable-systems/"
-   ],
+   "errors": [],
    "fingerprint": "7320e4650f3afd75",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lax pairs and zero curvature representations of integrable systems"
   },
   "lay-deference-expertise-and-epistemic-authority": {
@@ -172075,15 +172027,12 @@
   },
   "marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation/"
-   ],
+   "errors": [],
    "fingerprint": "7d14b2fd8c341925",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marchenko equation and soliton solutions of Korteweg de Vries equation"
   },
   "marching-cubes-extracting-isosurfaces-from-scanned-soil-core-volumes": {
@@ -191723,15 +191672,12 @@
   },
   "novikov-criterion-and-uniform-integrability-of-exponential-local-martingales": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-criterion-and-uniform-integrability-of-exponential-local-martingales/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-criterion-and-uniform-integrability-of-exponential-local-martingales/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-criterion-and-uniform-integrability-of-exponential-local-martingales/"
-   ],
+   "errors": [],
    "fingerprint": "f4b042936c74554f",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Novikov criterion and uniform integrability of exponential local martingales"
   },
   "nox2-nadph-oxidase-oxidative-burst-phagosomal-killing-granulomatous": {
@@ -209205,15 +209151,12 @@
   },
   "pitman-theorem-and-path-transformations-of-brownian-motion-with-drift": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pitman-theorem-and-path-transformations-of-brownian-motion-with-drift/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/pitman-theorem-and-path-transformations-of-brownian-motion-with-drift/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/pitman-theorem-and-path-transformations-of-brownian-motion-with-drift/"
-   ],
+   "errors": [],
    "fingerprint": "f86c6a71e12186e6",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pitman theorem and path transformations of Brownian motion with drift"
   },
   "pitot-tube-yaw-error-dynamic-pressure-and-airspeed-indication-at-altitude": {
@@ -225056,15 +224999,12 @@
   },
   "ray-knight-theorems-and-local-times-of-bessel-processes": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ray-knight-theorems-and-local-times-of-bessel-processes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ray-knight-theorems-and-local-times-of-bessel-processes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ray-knight-theorems-and-local-times-of-bessel-processes/"
-   ],
+   "errors": [],
    "fingerprint": "6f6ed02a580d79a0",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ray Knight theorems and local times of Bessel processes"
   },
   "ray-tracing-lighting-mood-performance-cost": {
@@ -235638,15 +235578,12 @@
   },
   "rost-barrier-embedding-and-reversed-time-martingale-constructions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rost-barrier-embedding-and-reversed-time-martingale-constructions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/rost-barrier-embedding-and-reversed-time-martingale-constructions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/rost-barrier-embedding-and-reversed-time-martingale-constructions/"
-   ],
+   "errors": [],
    "fingerprint": "ed66c48c60b96903",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rost barrier embedding and reversed time martingale constructions"
   },
   "rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi": {
@@ -236484,15 +236421,12 @@
   },
   "rubio-de-francia-square-function-estimates-for-disjoint-intervals": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rubio-de-francia-square-function-estimates-for-disjoint-intervals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/rubio-de-francia-square-function-estimates-for-disjoint-intervals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/rubio-de-francia-square-function-estimates-for-disjoint-intervals/"
-   ],
+   "errors": [],
    "fingerprint": "12e62cf48729098e",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rubio de Francia square function estimates for disjoint intervals"
   },
   "rubisco-carboxylation-photorespiration-carbon-loss": {
@@ -239931,15 +239865,12 @@
   },
   "sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "571b61888e79504d",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sarason compactness criterion and vanishing mean oscillation spaces"
   },
   "sarcastic-congratulations-irony-digital-messages-review": {
@@ -241073,15 +241004,12 @@
   },
   "schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane/"
-   ],
+   "errors": [],
    "fingerprint": "b8a7673c799259b5",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Schlag local smoothing estimates and circular maximal operators in the plane"
   },
   "schlieren-imaging-density-gradients-and-knife-edge-setting-sensitivity": {
@@ -253039,15 +252967,12 @@
   },
   "skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T19:58:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space/"
-   ],
+   "errors": [],
    "fingerprint": "8eef93f40287ef6f",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Skorokhod integral and anticipative stochastic calculus on Wiener space"
   },
   "skorokhod-representation-theorem-and-coupling-constructions-in-probability-theory": {

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 16:46:07 -03",
+  "gerado_em": "2026-12-29 16:58:39 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26010,
+    "catalogo_total": 26016,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,184 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20501
+    "restantes": 20482
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20501",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20482",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "federated-keyboard-models-for-speakers-of-minority-languages-on-phones",
-      "title": "Federated keyboard models for speakers of minority languages on phones",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/federated-keyboard-models-for-speakers-of-minority-languages-on-phones/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "formal-verification-of-elevator-group-control-dispatch-logic",
-      "title": "Formal verification of elevator group control dispatch logic",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/formal-verification-of-elevator-group-control-dispatch-logic/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "simulated-annealing-for-antenna-placement-on-hospital-rooftops",
-      "title": "Simulated annealing for antenna placement on hospital rooftops",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-for-antenna-placement-on-hospital-rooftops/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning",
-      "title": "Boggle word chains in community game nights: Why scarcity sharpens long term planning",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "beauvoir-epistemic-injustice-in-post-conflict-settings",
-      "title": "Beauvoir on Epistemic Injustice In Post-conflict Settings: Readings, Contexts and Critique",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-epistemic-injustice-in-post-conflict-settings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation",
-      "title": "Spatial audio clues in puzzle adventure games: How accessibility options widen participation",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences",
-      "title": "Rewind mechanics with limited charges in history classroom simulations: How streaming audiences influence design updates",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "income-inequality-hutterite-colonies-in-manitoba-in-plural-societies",
-      "title": "Income Inequality among Hutterite Colonies in Manitoba In Plural Societies: Readings, Contexts and Critique",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/income-inequality-hutterite-colonies-in-manitoba-in-plural-societies/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust",
-      "title": "Modding toolkits for levels in stealth infiltration games: Why transparent odds build trust",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction",
-      "title": "Raid lockout timers in two player duel games: How house rules emerge from friction",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief",
-      "title": "Referee decision reviews in solo board game modes: How pacing controls tension and relief",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "azema-yor-embedding-and-skorokhod-embedding-of-probability-laws",
-      "title": "Azema Yor embedding and Skorokhod embedding of probability laws",
+      "slug": "david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals",
+      "title": "David Journe T one theorem and weak boundedness for singular integrals",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/azema-yor-embedding-and-skorokhod-embedding-of-probability-laws/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials",
-      "title": "Bass embedding and embedding laws in Brownian motion via potentials",
+      "slug": "frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs",
+      "title": "Frieze Kannan weak regularity and cut norm approximations for dense graphs",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "benjamin-ono-equation-and-algebraic-decay-of-traveling-waves",
-      "title": "Benjamin Ono equation and algebraic decay of traveling waves",
+      "slug": "furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations",
+      "title": "Furstenberg Katznelson theorem and multidimensional Szemeredi generalizations",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/benjamin-ono-equation-and-algebraic-decay-of-traveling-waves/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory",
-      "title": "Bergelson Leibman polynomial van der Waerden theorems in ergodic theory",
+      "slug": "guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space",
+      "title": "Guth Katz polynomial partitioning and incidence bounds for lines in space",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences",
-      "title": "Bourgain maximal theorem and pointwise ergodic theorems along polynomial sequences",
+      "slug": "hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces",
+      "title": "Hardy Littlewood maximal theorem and covering lemmas in doubling spaces",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "boussinesq-systems-and-long-wave-asymptotics-for-water-waves",
-      "title": "Boussinesq systems and long wave asymptotics for water waves",
+      "slug": "host-kra-seminorms-and-characteristic-factors-in-ergodic-averages",
+      "title": "Host Kra seminorms and characteristic factors in ergodic averages",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/boussinesq-systems-and-long-wave-asymptotics-for-water-waves/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/host-kra-seminorms-and-characteristic-factors-in-ergodic-averages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "camassa-holm-equation-and-peakon-stability-under-perturbations",
-      "title": "Camassa Holm equation and peakon stability under perturbations",
+      "slug": "hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals",
+      "title": "Hunter Saxton equation and energy concentration in nematic liquid crystals",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/camassa-holm-equation-and-peakon-stability-under-perturbations/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces",
-      "title": "Carleson embedding theorem and tent spaces over upper half spaces",
+      "slug": "inverse-scattering-transform-and-miura-map-for-kdv-type-equations",
+      "title": "Inverse scattering transform and Miura map for KdV type equations",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/inverse-scattering-transform-and-miura-map-for-kdv-type-equations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "chacon-walsh-embedding-and-randomized-stopping-times-for-martingales",
-      "title": "Chacon Walsh embedding and randomized stopping times for martingales",
+      "slug": "jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses",
+      "title": "Jacod Shiryaev criteria and absolute continuity under enlargement hypotheses",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/chacon-walsh-embedding-and-randomized-stopping-times-for-martingales/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "clark-ocone-formula-and-martingale-representation-in-brownian-markets",
-      "title": "Clark Ocone formula and martingale representation in Brownian markets",
+      "slug": "jeulin-lemma-and-initial-enlargement-of-stochastic-bases",
+      "title": "Jeulin lemma and initial enlargement of stochastic bases",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/clark-ocone-formula-and-martingale-representation-in-brownian-markets/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/jeulin-lemma-and-initial-enlargement-of-stochastic-bases/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "coifman-inequality-and-sharp-maximal-function-estimates",
-      "title": "Coifman inequality and sharp maximal function estimates",
+      "slug": "john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions",
+      "title": "John Nirenberg inequality and exponential integrability of BMO functions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coifman-inequality-and-sharp-maximal-function-estimates/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "corona-theorem-and-bezout-equations-in-bounded-analytic-functions",
-      "title": "Corona theorem and Bezout equations in bounded analytic functions",
+      "slug": "kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons",
+      "title": "Kadomtsev Petviashvili equation and transverse instability of line solitons",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/corona-theorem-and-bezout-equations-in-bounded-analytic-functions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis",
-      "title": "Cotlar Stein lemma and almost orthogonality in harmonic analysis",
+      "slug": "kato-square-root-problem-and-riesz-transforms-on-sectorial-operators",
+      "title": "Kato square root problem and Riesz transforms on sectorial operators",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kato-square-root-problem-and-riesz-transforms-on-sectorial-operators/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +218,175 @@
       "erros": []
     },
     {
-      "slug": "davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions",
-      "title": "Davey Stewartson system and lump solutions in two spatial dimensions",
+      "slug": "knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions",
+      "title": "Knight theorem and orthogonal continuous local martingales in several dimensions",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "krein-strings-and-inverse-spectral-theory-for-krein-feller-operators",
+      "title": "Krein strings and inverse spectral theory for Krein Feller operators",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/krein-strings-and-inverse-spectral-theory-for-krein-feller-operators/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lax-pairs-and-zero-curvature-representations-of-integrable-systems",
+      "title": "Lax pairs and zero curvature representations of integrable systems",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-pairs-and-zero-curvature-representations-of-integrable-systems/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation",
+      "title": "Marchenko equation and soliton solutions of Korteweg de Vries equation",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "novikov-criterion-and-uniform-integrability-of-exponential-local-martingales",
+      "title": "Novikov criterion and uniform integrability of exponential local martingales",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-criterion-and-uniform-integrability-of-exponential-local-martingales/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pitman-theorem-and-path-transformations-of-brownian-motion-with-drift",
+      "title": "Pitman theorem and path transformations of Brownian motion with drift",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pitman-theorem-and-path-transformations-of-brownian-motion-with-drift/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ray-knight-theorems-and-local-times-of-bessel-processes",
+      "title": "Ray Knight theorems and local times of Bessel processes",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ray-knight-theorems-and-local-times-of-bessel-processes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rost-barrier-embedding-and-reversed-time-martingale-constructions",
+      "title": "Rost barrier embedding and reversed time martingale constructions",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rost-barrier-embedding-and-reversed-time-martingale-constructions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rubio-de-francia-square-function-estimates-for-disjoint-intervals",
+      "title": "Rubio de Francia square function estimates for disjoint intervals",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rubio-de-francia-square-function-estimates-for-disjoint-intervals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces",
+      "title": "Sarason compactness criterion and vanishing mean oscillation spaces",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane",
+      "title": "Schlag local smoothing estimates and circular maximal operators in the plane",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space",
+      "title": "Skorokhod integral and anticipative stochastic calculus on Wiener space",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

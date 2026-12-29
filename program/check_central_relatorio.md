@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 16:46:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 16:58:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26010
+- catalogo_total: 26016
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 16:46:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20501
+- restantes: 20482
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20501
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20482
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS federated-keyboard-models-for-speakers-of-minority-languages-on-phones
-- titulo: Federated keyboard models for speakers of minority languages on phones
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/federated-keyboard-models-for-speakers-of-minority-languages-on-phones/
-- erro: nenhum
-
-### PASS formal-verification-of-elevator-group-control-dispatch-logic
-- titulo: Formal verification of elevator group control dispatch logic
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/formal-verification-of-elevator-group-control-dispatch-logic/
-- erro: nenhum
-
-### PASS simulated-annealing-for-antenna-placement-on-hospital-rooftops
-- titulo: Simulated annealing for antenna placement on hospital rooftops
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-for-antenna-placement-on-hospital-rooftops/
-- erro: nenhum
-
-### PASS boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning
-- titulo: Boggle word chains in community game nights: Why scarcity sharpens long term planning
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning/
-- erro: nenhum
-
-### PASS beauvoir-epistemic-injustice-in-post-conflict-settings
-- titulo: Beauvoir on Epistemic Injustice In Post-conflict Settings: Readings, Contexts and Critique
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-epistemic-injustice-in-post-conflict-settings/
-- erro: nenhum
-
-### PASS spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation
-- titulo: Spatial audio clues in puzzle adventure games: How accessibility options widen participation
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation/
-- erro: nenhum
-
-### PASS rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences
-- titulo: Rewind mechanics with limited charges in history classroom simulations: How streaming audiences influence design updates
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences/
-- erro: nenhum
-
-### PASS income-inequality-hutterite-colonies-in-manitoba-in-plural-societies
-- titulo: Income Inequality among Hutterite Colonies in Manitoba In Plural Societies: Readings, Contexts and Critique
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/income-inequality-hutterite-colonies-in-manitoba-in-plural-societies/
-- erro: nenhum
-
-### PASS modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust
-- titulo: Modding toolkits for levels in stealth infiltration games: Why transparent odds build trust
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust/
-- erro: nenhum
-
-### PASS raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction
-- titulo: Raid lockout timers in two player duel games: How house rules emerge from friction
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction/
-- erro: nenhum
-
-### PASS referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief
-- titulo: Referee decision reviews in solo board game modes: How pacing controls tension and relief
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief/
-- erro: nenhum
-
-### PASS azema-yor-embedding-and-skorokhod-embedding-of-probability-laws
-- titulo: Azema Yor embedding and Skorokhod embedding of probability laws
+### PASS david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals
+- titulo: David Journe T one theorem and weak boundedness for singular integrals
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/azema-yor-embedding-and-skorokhod-embedding-of-probability-laws/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/david-journe-t-one-theorem-and-weak-boundedness-for-singular-integrals/
 - erro: nenhum
 
-### PASS bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials
-- titulo: Bass embedding and embedding laws in Brownian motion via potentials
+### PASS frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs
+- titulo: Frieze Kannan weak regularity and cut norm approximations for dense graphs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/frieze-kannan-weak-regularity-and-cut-norm-approximations-for-dense-graphs/
 - erro: nenhum
 
-### PASS benjamin-ono-equation-and-algebraic-decay-of-traveling-waves
-- titulo: Benjamin Ono equation and algebraic decay of traveling waves
+### PASS furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations
+- titulo: Furstenberg Katznelson theorem and multidimensional Szemeredi generalizations
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/benjamin-ono-equation-and-algebraic-decay-of-traveling-waves/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-katznelson-theorem-and-multidimensional-szemeredi-generalizations/
 - erro: nenhum
 
-### PASS bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory
-- titulo: Bergelson Leibman polynomial van der Waerden theorems in ergodic theory
+### PASS guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space
+- titulo: Guth Katz polynomial partitioning and incidence bounds for lines in space
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/guth-katz-polynomial-partitioning-and-incidence-bounds-for-lines-in-space/
 - erro: nenhum
 
-### PASS bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences
-- titulo: Bourgain maximal theorem and pointwise ergodic theorems along polynomial sequences
+### PASS hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces
+- titulo: Hardy Littlewood maximal theorem and covering lemmas in doubling spaces
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hardy-littlewood-maximal-theorem-and-covering-lemmas-in-doubling-spaces/
 - erro: nenhum
 
-### PASS boussinesq-systems-and-long-wave-asymptotics-for-water-waves
-- titulo: Boussinesq systems and long wave asymptotics for water waves
+### PASS host-kra-seminorms-and-characteristic-factors-in-ergodic-averages
+- titulo: Host Kra seminorms and characteristic factors in ergodic averages
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/boussinesq-systems-and-long-wave-asymptotics-for-water-waves/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/host-kra-seminorms-and-characteristic-factors-in-ergodic-averages/
 - erro: nenhum
 
-### PASS camassa-holm-equation-and-peakon-stability-under-perturbations
-- titulo: Camassa Holm equation and peakon stability under perturbations
+### PASS hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals
+- titulo: Hunter Saxton equation and energy concentration in nematic liquid crystals
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/camassa-holm-equation-and-peakon-stability-under-perturbations/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hunter-saxton-equation-and-energy-concentration-in-nematic-liquid-crystals/
 - erro: nenhum
 
-### PASS carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces
-- titulo: Carleson embedding theorem and tent spaces over upper half spaces
+### PASS inverse-scattering-transform-and-miura-map-for-kdv-type-equations
+- titulo: Inverse scattering transform and Miura map for KdV type equations
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/inverse-scattering-transform-and-miura-map-for-kdv-type-equations/
 - erro: nenhum
 
-### PASS chacon-walsh-embedding-and-randomized-stopping-times-for-martingales
-- titulo: Chacon Walsh embedding and randomized stopping times for martingales
+### PASS jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses
+- titulo: Jacod Shiryaev criteria and absolute continuity under enlargement hypotheses
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chacon-walsh-embedding-and-randomized-stopping-times-for-martingales/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses/
 - erro: nenhum
 
-### PASS clark-ocone-formula-and-martingale-representation-in-brownian-markets
-- titulo: Clark Ocone formula and martingale representation in Brownian markets
+### PASS jeulin-lemma-and-initial-enlargement-of-stochastic-bases
+- titulo: Jeulin lemma and initial enlargement of stochastic bases
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/clark-ocone-formula-and-martingale-representation-in-brownian-markets/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/jeulin-lemma-and-initial-enlargement-of-stochastic-bases/
 - erro: nenhum
 
-### PASS coifman-inequality-and-sharp-maximal-function-estimates
-- titulo: Coifman inequality and sharp maximal function estimates
+### PASS john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions
+- titulo: John Nirenberg inequality and exponential integrability of BMO functions
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/coifman-inequality-and-sharp-maximal-function-estimates/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/john-nirenberg-inequality-and-exponential-integrability-of-bmo-functions/
 - erro: nenhum
 
-### PASS corona-theorem-and-bezout-equations-in-bounded-analytic-functions
-- titulo: Corona theorem and Bezout equations in bounded analytic functions
+### PASS kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons
+- titulo: Kadomtsev Petviashvili equation and transverse instability of line solitons
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/corona-theorem-and-bezout-equations-in-bounded-analytic-functions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kadomtsev-petviashvili-equation-and-transverse-instability-of-line-solitons/
 - erro: nenhum
 
-### PASS cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis
-- titulo: Cotlar Stein lemma and almost orthogonality in harmonic analysis
+### PASS kato-square-root-problem-and-riesz-transforms-on-sectorial-operators
+- titulo: Kato square root problem and Riesz transforms on sectorial operators
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kato-square-root-problem-and-riesz-transforms-on-sectorial-operators/
 - erro: nenhum
 
-### PASS davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions
-- titulo: Davey Stewartson system and lump solutions in two spatial dimensions
+### PASS knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions
+- titulo: Knight theorem and orthogonal continuous local martingales in several dimensions
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/knight-theorem-and-orthogonal-continuous-local-martingales-in-several-dimensions/
+- erro: nenhum
+
+### PASS krein-strings-and-inverse-spectral-theory-for-krein-feller-operators
+- titulo: Krein strings and inverse spectral theory for Krein Feller operators
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/krein-strings-and-inverse-spectral-theory-for-krein-feller-operators/
+- erro: nenhum
+
+### PASS lax-pairs-and-zero-curvature-representations-of-integrable-systems
+- titulo: Lax pairs and zero curvature representations of integrable systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-pairs-and-zero-curvature-representations-of-integrable-systems/
+- erro: nenhum
+
+### PASS marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation
+- titulo: Marchenko equation and soliton solutions of Korteweg de Vries equation
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation/
+- erro: nenhum
+
+### PASS novikov-criterion-and-uniform-integrability-of-exponential-local-martingales
+- titulo: Novikov criterion and uniform integrability of exponential local martingales
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-criterion-and-uniform-integrability-of-exponential-local-martingales/
+- erro: nenhum
+
+### PASS pitman-theorem-and-path-transformations-of-brownian-motion-with-drift
+- titulo: Pitman theorem and path transformations of Brownian motion with drift
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pitman-theorem-and-path-transformations-of-brownian-motion-with-drift/
+- erro: nenhum
+
+### PASS ray-knight-theorems-and-local-times-of-bessel-processes
+- titulo: Ray Knight theorems and local times of Bessel processes
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ray-knight-theorems-and-local-times-of-bessel-processes/
+- erro: nenhum
+
+### PASS rost-barrier-embedding-and-reversed-time-martingale-constructions
+- titulo: Rost barrier embedding and reversed time martingale constructions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rost-barrier-embedding-and-reversed-time-martingale-constructions/
+- erro: nenhum
+
+### PASS rubio-de-francia-square-function-estimates-for-disjoint-intervals
+- titulo: Rubio de Francia square function estimates for disjoint intervals
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rubio-de-francia-square-function-estimates-for-disjoint-intervals/
+- erro: nenhum
+
+### PASS sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces
+- titulo: Sarason compactness criterion and vanishing mean oscillation spaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sarason-compactness-criterion-and-vanishing-mean-oscillation-spaces/
+- erro: nenhum
+
+### PASS schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane
+- titulo: Schlag local smoothing estimates and circular maximal operators in the plane
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/schlag-local-smoothing-estimates-and-circular-maximal-operators-in-the-plane/
+- erro: nenhum
+
+### PASS skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space
+- titulo: Skorokhod integral and anticipative stochastic calculus on Wiener space
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-integral-and-anticipative-stochastic-calculus-on-wiener-space/
 - erro: nenhum
