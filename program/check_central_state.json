@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24736,
+  "catalog_total": 24737,
   "checked_total": 24472,
-  "failed": 21113,
-  "passed": 3359,
-  "remaining_never_checked": 264,
-  "updated_at": "2026-12-29T00:15:21Z"
+  "failed": 21088,
+  "passed": 3384,
+  "remaining_never_checked": 265,
+  "updated_at": "2026-12-29T00:25:32Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -23873,15 +23873,12 @@
   },
   "asymmetric-early-late-timing-windows-rhythm-game-scoring-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/asymmetric-early-late-timing-windows-rhythm-game-scoring-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/asymmetric-early-late-timing-windows-rhythm-game-scoring-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/asymmetric-early-late-timing-windows-rhythm-game-scoring-design/"
-   ],
+   "errors": [],
    "fingerprint": "0dff84b5b89bf01b",
    "published_at": "2026-12-25T12:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Asymmetric early and late timing windows for fair rhythm game scoring across instruments"
   },
   "asymmetric-factions-and-balance-testing-different-powers-economies-and-win-paths": {
@@ -25171,15 +25168,12 @@
   },
   "audio-visual-calibration-latency-offset-rhythm-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/audio-visual-calibration-latency-offset-rhythm-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/audio-visual-calibration-latency-offset-rhythm-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/audio-visual-calibration-latency-offset-rhythm-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "599727810ec7b75a",
    "published_at": "2026-12-25T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Audio-visual calibration and latency offset design for rhythm games: budgets, drift and accessible timing"
   },
   "audiobook-narration-portuguese-numbers-dates": {
@@ -25864,15 +25858,12 @@
   },
   "auto-battler-positioning-hex-board-backline-protection-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/auto-battler-positioning-hex-board-backline-protection-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-positioning-hex-board-backline-protection-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-positioning-hex-board-backline-protection-design/"
-   ],
+   "errors": [],
    "fingerprint": "153400191847cd1c",
    "published_at": "2026-12-25T12:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Positioning on the hex board: backline protection, corner carries and scouting in auto-battlers"
   },
   "auto-battler-shop-odds-shared-pool-contested-units-design": {
@@ -33326,15 +33317,12 @@
   },
   "beginner-controls-depth-fighting-games-execution-barrier-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/beginner-controls-depth-fighting-games-execution-barrier-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/beginner-controls-depth-fighting-games-execution-barrier-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/beginner-controls-depth-fighting-games-execution-barrier-design/"
-   ],
+   "errors": [],
    "fingerprint": "b8ca0070af21392c",
    "published_at": "2026-12-25T12:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Beginner controls and depth in fighting games: execution barriers, damage penalties and hybrid simple-to-classic design"
   },
   "beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design": {
@@ -58170,15 +58158,12 @@
   },
   "chart-density-burst-recovery-rhythm-game-difficulty-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/chart-density-burst-recovery-rhythm-game-difficulty-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/chart-density-burst-recovery-rhythm-game-difficulty-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/chart-density-burst-recovery-rhythm-game-difficulty-design/"
-   ],
+   "errors": [],
    "fingerprint": "01380d16745727af",
    "published_at": "2026-12-25T12:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chart density in rhythm games: bursts, recovery valleys, hand alternation and difficulty curves beyond average notes per second"
   },
   "chart-headline-causality-data-journalism-brazilian": {
@@ -69073,15 +69058,12 @@
   },
   "combo-damage-scaling-proration-touch-of-death-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/combo-damage-scaling-proration-touch-of-death-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/combo-damage-scaling-proration-touch-of-death-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/combo-damage-scaling-proration-touch-of-death-design/"
-   ],
+   "errors": [],
    "fingerprint": "5a500af9f08352eb",
    "published_at": "2026-12-25T12:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Combo damage scaling and proration in fighting games: floors, guts, meter and the touch of death"
   },
   "combustion-chemistry-battery-electrolyte-temperature-dependence": {
@@ -85228,15 +85210,12 @@
   },
   "death-drop-decay-recovery-beacon-theft-window-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/death-drop-decay-recovery-beacon-theft-window-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/death-drop-decay-recovery-beacon-theft-window-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/death-drop-decay-recovery-beacon-theft-window-design/"
-   ],
+   "errors": [],
    "fingerprint": "1a308c76538a3927",
    "published_at": "2026-12-25T12:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Death drop design: loot decay timers, recovery beacon visibility, theft windows and protected-slot insurance"
   },
   "death-euphemisms-falecer-partir-descansar": {
@@ -110336,15 +110315,12 @@
   },
   "extension-email-english-laboratory-flood-ruined-student-samples": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/extension-email-english-laboratory-flood-ruined-student-samples/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/extension-email-english-laboratory-flood-ruined-student-samples/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/extension-email-english-laboratory-flood-ruined-student-samples/"
-   ],
+   "errors": [],
    "fingerprint": "5271075471c12648",
    "published_at": "2026-12-25T12:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Extension email in English after a laboratory flood ruined student samples"
   },
   "extension-request-student-email-deadline": {
@@ -121209,15 +121185,12 @@
   },
   "frame-data-transparency-training-mode-advantage-display-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/frame-data-transparency-training-mode-advantage-display-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/frame-data-transparency-training-mode-advantage-display-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/frame-data-transparency-training-mode-advantage-display-design/"
-   ],
+   "errors": [],
    "fingerprint": "4bc48aedb93c896e",
    "published_at": "2026-12-25T12:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Frame data transparency: training-mode advantage displays, punish indicators and progressive disclosure in fighting games"
   },
   "frame-dragging-gravitomagnetism-tests": {
@@ -131675,54 +131648,42 @@
   },
   "grand-strategy-diplomacy-ai-trust-memory-betrayal-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-diplomacy-ai-trust-memory-betrayal-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-diplomacy-ai-trust-memory-betrayal-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-diplomacy-ai-trust-memory-betrayal-design/"
-   ],
+   "errors": [],
    "fingerprint": "4789326f2ce43069",
    "published_at": "2026-12-25T12:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diplomacy AI trust in grand strategy: betrayal memory, grievance decay, promise-keeping and reputation spillover"
   },
   "grand-strategy-exploration-scouting-settlement-information-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-exploration-scouting-settlement-information-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-exploration-scouting-settlement-information-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-exploration-scouting-settlement-information-design/"
-   ],
+   "errors": [],
    "fingerprint": "1cb34c96261e223a",
    "published_at": "2026-12-25T12:16:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scouting before settling in turn-based 4X games: the value of exploration information, scout upkeep, ruin rewards and mortality risk"
   },
   "grand-strategy-late-game-turn-time-decision-load-automation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-late-game-turn-time-decision-load-automation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-late-game-turn-time-decision-load-automation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-late-game-turn-time-decision-load-automation-design/"
-   ],
+   "errors": [],
    "fingerprint": "ae1ce97710bce9fc",
    "published_at": "2026-12-25T12:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Late-game turn time in grand strategy and 4X games: decision load, production queues, governors and multiplayer timers"
   },
   "grand-strategy-snowballing-early-lead-compounding-catchup-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-snowballing-early-lead-compounding-catchup-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-snowballing-early-lead-compounding-catchup-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/grand-strategy-snowballing-early-lead-compounding-catchup-design/"
-   ],
+   "errors": [],
    "fingerprint": "37c7bc02dabd1561",
    "published_at": "2026-12-25T12:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Snowballing in grand strategy and 4X games: early-lead compounding, administration costs and bounded catch-up design"
   },
   "grandchildren-narrate-a-dictatorship-through-photographs-hidden-inside-a-biscuit-tin": {
@@ -164170,15 +164131,12 @@
   },
   "leak-penalties-lives-interest-comeback-tower-defense-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/leak-penalties-lives-interest-comeback-tower-defense-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/leak-penalties-lives-interest-comeback-tower-defense-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/leak-penalties-lives-interest-comeback-tower-defense-design/"
-   ],
+   "errors": [],
    "fingerprint": "5dbde1a85e8a1cac",
    "published_at": "2026-12-25T12:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Leak penalties in tower defence: lives, forfeited interest, health-proportional damage, comeback shields and no-leak bonuses"
   },
   "leak-penalties-spill-scoring-pipe-puzzle-design": {
@@ -212434,15 +212392,12 @@
   },
   "physics-puzzle-bridge-load-failure-preview-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/physics-puzzle-bridge-load-failure-preview-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/physics-puzzle-bridge-load-failure-preview-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/physics-puzzle-bridge-load-failure-preview-design/"
-   ],
+   "errors": [],
    "fingerprint": "2944f0e6a841814e",
    "published_at": "2026-12-25T12:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bridge-building puzzle design: graded load preview, legible collapse and material cost versus safety margin"
   },
   "physics-quantum-relativity-youth-programmes-challenges-and-responses-104": {
@@ -218285,15 +218240,12 @@
   },
   "portal-space-manipulation-momentum-orientation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/portal-space-manipulation-momentum-orientation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/portal-space-manipulation-momentum-orientation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/portal-space-manipulation-momentum-orientation-design/"
-   ],
+   "errors": [],
    "fingerprint": "ccb08be063386425",
    "published_at": "2026-12-25T12:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portal space manipulation design: momentum conservation, exit orientation, readable surfaces and comfortable non-Euclidean loops"
   },
   "portanto-and-the-formal-connector-that-draws-a-consequence": {
@@ -239582,15 +239534,12 @@
   },
   "roguelite-deckbuilder-unlock-pacing-card-pool-dilution-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/roguelite-deckbuilder-unlock-pacing-card-pool-dilution-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/roguelite-deckbuilder-unlock-pacing-card-pool-dilution-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/roguelite-deckbuilder-unlock-pacing-card-pool-dilution-design/"
-   ],
+   "errors": [],
    "fingerprint": "fafffb7594854c59",
    "published_at": "2026-12-25T12:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Roguelite deckbuilder unlock pacing: card-pool dilution, exposure probability and onboarding trade-offs"
   },
   "roguelite-meta-currency-cap-carryover-spending-design": {
@@ -239706,15 +239655,12 @@
   },
   "rollback-correction-perception-fairness-visual-salience-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rollback-correction-perception-fairness-visual-salience-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rollback-correction-perception-fairness-visual-salience-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rollback-correction-perception-fairness-visual-salience-design/"
-   ],
+   "errors": [],
    "fingerprint": "802f6256d20b4785",
    "published_at": "2026-12-25T12:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rollback correction perception in fighting games: visual pops, vanished hit confirmations, fairness communication and adjustable input delay"
   },
   "rollback-history-depth-save-slot-visual-novel-design": {
@@ -250736,15 +250682,12 @@
   },
   "section-loop-practice-slowdown-rhythm-game-learning-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/section-loop-practice-slowdown-rhythm-game-learning-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/section-loop-practice-slowdown-rhythm-game-learning-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/section-loop-practice-slowdown-rhythm-game-learning-design/"
-   ],
+   "errors": [],
    "fingerprint": "6e4e28196aa23fa7",
    "published_at": "2026-12-25T12:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Section loops and slowdown practice in rhythm games: speed ladders, pitch preservation and transfer to full tempo"
   },
   "sector-magnet-mass-spectrometer-and-ion-path-radius-sorting": {
@@ -261585,15 +261528,12 @@
   },
   "sokoban-crate-pushing-deadlock-undo-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sokoban-crate-pushing-deadlock-undo-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sokoban-crate-pushing-deadlock-undo-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sokoban-crate-pushing-deadlock-undo-design/"
-   ],
+   "errors": [],
    "fingerprint": "81e21dda0c0d4d0a",
    "published_at": "2026-12-25T12:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sokoban crate-pushing design: deadlock detection, teaching warnings, undo and reverse planning"
   },
   "sokoto-caliphate-jihad-state-building-west-africa-1804-1837": {
@@ -267880,15 +267820,12 @@
   },
   "stealth-alarm-escalation-search-decay-de-escalation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stealth-alarm-escalation-search-decay-de-escalation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/stealth-alarm-escalation-search-decay-de-escalation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/stealth-alarm-escalation-search-decay-de-escalation-design/"
-   ],
+   "errors": [],
    "fingerprint": "38f980d86e3e4fb7",
    "published_at": "2026-12-25T12:18:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stealth alarm escalation design: search decay half-lives, tiered de-escalation and capped reinforcements"
   },
   "stealth-detection-meters-guard-awareness": {
@@ -267919,15 +267856,12 @@
   },
   "stealth-noise-propagation-surfaces-thrown-distractions-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stealth-noise-propagation-surfaces-thrown-distractions-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/stealth-noise-propagation-surfaces-thrown-distractions-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/stealth-noise-propagation-surfaces-thrown-distractions-design/"
-   ],
+   "errors": [],
    "fingerprint": "a0a350feb4cc1a6a",
    "published_at": "2026-12-25T12:14:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Noise propagation in stealth games: surfaces, walls, thrown distractions and audible fairness"
   },
   "steam-bending-a-thin-ash-strip-around-a-former": {
@@ -298475,15 +298409,12 @@
   },
   "vr-hand-tracking-errors-occlusion-recovery-interaction-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/vr-hand-tracking-errors-occlusion-recovery-interaction-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/vr-hand-tracking-errors-occlusion-recovery-interaction-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/vr-hand-tracking-errors-occlusion-recovery-interaction-design/"
-   ],
+   "errors": [],
    "fingerprint": "9b85a8413d1e77a7",
    "published_at": "2026-12-25T12:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "VR hand-tracking errors: occlusion, pinch false positives, jitter, recovery, fallback and accessible interaction design"
   },
   "vr-locomotion-comfort-options-teleport-smooth-turning-design": {
@@ -298501,28 +298432,22 @@
   },
   "vr-play-area-boundary-warnings-guardian-safety-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/vr-play-area-boundary-warnings-guardian-safety-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/vr-play-area-boundary-warnings-guardian-safety-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/vr-play-area-boundary-warnings-guardian-safety-design/"
-   ],
+   "errors": [],
    "fingerprint": "f677ef50b51e065d",
    "published_at": "2026-12-25T12:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Play-area boundary warnings in VR and AR: guardian grids, fade distance, passthrough and bystander safety design"
   },
   "vr-session-length-fatigue-break-pacing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/vr-session-length-fatigue-break-pacing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:25:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/vr-session-length-fatigue-break-pacing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/vr-session-length-fatigue-break-pacing-design/"
-   ],
+   "errors": [],
    "fingerprint": "54dfaf4b97ae4683",
    "published_at": "2026-12-25T12:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "VR and AR session length design: eye, neck and arm fatigue, break prompts, chapter pacing and return after rest"
   },
   "vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators": {
