@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 03:34:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 03:38:25 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25441
+- catalogo_total: 25442
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 03:34:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 21031
+- restantes: 21014
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21031
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21014
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 03:34:01 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS nothobranchius-killifish-rapid-ageing-vertebrate-model
-- titulo: Turquoise Killifish Compress Vertebrate Ageing into a Few Months of Life
+### PASS halobacterium-bacteriorhodopsin-light-driven-proton-pumping
+- titulo: Bacteriorhodopsin Turns Halobacterium Membranes into Light Driven Proton Pumps
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-killifish-rapid-ageing-vertebrate-model/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/halobacterium-bacteriorhodopsin-light-driven-proton-pumping/
 - erro: nenhum
 
-### PASS the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards
-- titulo: The Crew trick taking missions: Silent cooperative trick play with ordered task cards
+### PASS into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike
+- titulo: Into the Breach telegraphed attacks: Enemy intentions shown a turn before they strike
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/
+- url: https://andradepsa.github.io/dragonfly-game/articles/into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike/
 - erro: nenhum
 
-### PASS paramecium-bursaria-chlorella-photosynthetic-endosymbiosis
-- titulo: Chlorella Algae Inside Paramecium Bursaria Trade Photosynthate for Shelter
+### PASS deinococcus-radiodurans-dna-repair-radiation-resistance
+- titulo: Genome Redundancy and RecA Repair Make Deinococcus Radiodurans Nearly Indestructible
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/paramecium-bursaria-chlorella-photosynthetic-endosymbiosis/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-dna-repair-radiation-resistance/
 - erro: nenhum
 
-### PASS cooldown-refund-design-abilities-returning-early-when-conditions-are-met
-- titulo: Cooldown refund design: Abilities returning early when conditions are met
+### PASS valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds
+- titulo: Valorant ultimate economy: Tracking orb points and ultimate readiness across rounds
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/
+- url: https://andradepsa.github.io/dragonfly-game/articles/valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds/
 - erro: nenhum
 
-### PASS azolla-anabaena-nitrogen-fixing-fern-rice-paddies
-- titulo: Azolla Ferns Shelter Anabaena Cyanobacteria That Fertilize Rice Paddies
+### PASS hagfish-slime-thread-skeins-predator-defence-myxine
+- titulo: Unravelling Thread Skeins Turn Hagfish Mucus into Instant Defensive Slime
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/azolla-anabaena-nitrogen-fixing-fern-rice-paddies/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hagfish-slime-thread-skeins-predator-defence-myxine/
 - erro: nenhum
 
-### PASS stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool
-- titulo: Stamina as defensive currency: Blocking, dodging and sprinting drawing one shared pool
+### PASS rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo
+- titulo: Rocket League boost starvation: Denying opponent boost pads to control tempo
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/
+- url: https://andradepsa.github.io/dragonfly-game/articles/rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo/
 - erro: nenhum
 
-### PASS wollemi-pine-living-fossil-clonal-coppicing-gorges
-- titulo: Clonal Coppicing Preserves Wollemi Pines in a Single Hidden Gorge System
+### PASS platypus-electroreception-bill-prey-detection-ornithorhynchus
+- titulo: Electroreceptors in the Platypus Bill Locate Buried Prey in Turbid Rivers
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-living-fossil-clonal-coppicing-gorges/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/platypus-electroreception-bill-prey-detection-ornithorhynchus/
 - erro: nenhum
 
-### PASS mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold
-- titulo: Mercy rules and surrender votes: Ending lopsided matches early by consent or threshold
+### PASS fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses
+- titulo: Fighting game frame traps: Attack strings leaving deliberate gaps to bait button presses
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/
+- url: https://andradepsa.github.io/dragonfly-game/articles/fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses/
 - erro: nenhum
 
-### PASS utricularia-bladder-traps-suction-carnivory-aquatic
-- titulo: Suction Bladders of Utricularia Capture Aquatic Prey in Milliseconds
+### PASS painted-turtle-anoxia-shell-buffering-lactate-chrysemys
+- titulo: Shell Carbonate Buffering Lets Painted Turtles Endure Months Without Oxygen
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/utricularia-bladder-traps-suction-carnivory-aquatic/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/painted-turtle-anoxia-shell-buffering-lactate-chrysemys/
 - erro: nenhum
 
-### PASS fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost
-- titulo: Fog of war memory decay: Maps showing stale enemy positions after vision is lost
+### PASS northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island
+- titulo: Northgard clan asymmetry: Distinct Viking clans expanding across a hostile island
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/
+- url: https://andradepsa.github.io/dragonfly-game/articles/northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island/
 - erro: nenhum
 
-### PASS permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters
-- titulo: Permadeath inheritance systems: Heirs receiving traits, gear or grudges from fallen characters
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/
-- erro: nenhum
-
-### PASS charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows
-- titulo: Charge shot risk windows: Holding fire to gain power while movement slows
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/
-- erro: nenhum
-
-### PASS sulfolobus-acidic-hot-springs-ether-lipid-membranes
-- titulo: Ether Lipid Membranes Stabilise Sulfolobus in Boiling Acidic Hot Springs
+### PASS notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing
+- titulo: Antifreeze Glycoproteins Keep Notothenioid Blood Liquid in Subzero Antarctic Seas
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sulfolobus-acidic-hot-springs-ether-lipid-membranes/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing/
 - erro: nenhum
 
-### PASS mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t
-- titulo: Mulligan rules and opening hand repair: Redrawing weak starting hands at a cost in cards or tempo
+### PASS speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners
+- titulo: Speedrun route randomiser races: Seeded item placement raced live by multiple runners
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/
+- url: https://andradepsa.github.io/dragonfly-game/articles/speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners/
 - erro: nenhum
 
-### PASS thiomargarita-giant-bacterium-nitrate-vacuole-storage
-- titulo: Giant Thiomargarita Cells Store Nitrate in Vacuoles to Oxidise Sulphide
+### PASS turritopsis-medusa-transdifferentiation-life-cycle-reversal
+- titulo: Transdifferentiation Returns Turritopsis Medusae to Polyps and Reverses the Jellyfish Life Cycle
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-giant-bacterium-nitrate-vacuole-storage/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-medusa-transdifferentiation-life-cycle-reversal/
 - erro: nenhum
 
-### PASS action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves
-- titulo: Action queue prediction: Showing turn order so players plan around enemy moves
+### PASS eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces
+- titulo: Eye gaze menu navigation: Dwell selection and gaze cursors in strategy interfaces
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/
+- url: https://andradepsa.github.io/dragonfly-game/articles/eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces/
 - erro: nenhum
 
-### PASS prochlorococcus-oceanic-photosynthesis-genome-streamlining
-- titulo: Streamlined Genomes Let Prochlorococcus Dominate Sunlit Oligotrophic Oceans
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-oceanic-photosynthesis-genome-streamlining/
-- erro: nenhum
-
-### PASS procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions
-- titulo: Procedural quest grammar: Combining verbs, targets and locations into generated missions
+### PASS cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning
+- titulo: Cognitive load in quest journals: Chunking objectives and recapping story beats for returning players
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/
+- url: https://andradepsa.github.io/dragonfly-game/articles/cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning/
+- erro: nenhum
+
+### PASS typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games
+- titulo: Typing games and touch typing fluency: Letter drills disguised as racing and defence games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games/
+- erro: nenhum
+
+### PASS fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles
+- titulo: Fraction walls in puzzle games: Visual part-whole models embedded in platform puzzles
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles/
+- erro: nenhum
+
+### PASS historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity
+- titulo: Historical empathy through diary games: Playing ordinary routines under wartime scarcity
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity/
 - erro: nenhum

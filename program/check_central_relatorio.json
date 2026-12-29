@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 03:34:01 -03",
+  "gerado_em": "2026-12-29 03:38:25 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25441,
+    "catalogo_total": 25442,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 21031
+    "restantes": 21014
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21031",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21014",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "nothobranchius-killifish-rapid-ageing-vertebrate-model",
-      "title": "Turquoise Killifish Compress Vertebrate Ageing into a Few Months of Life",
+      "slug": "halobacterium-bacteriorhodopsin-light-driven-proton-pumping",
+      "title": "Bacteriorhodopsin Turns Halobacterium Membranes into Light Driven Proton Pumps",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-killifish-rapid-ageing-vertebrate-model/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/halobacterium-bacteriorhodopsin-light-driven-proton-pumping/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards",
-      "title": "The Crew trick taking missions: Silent cooperative trick play with ordered task cards",
+      "slug": "into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike",
+      "title": "Into the Breach telegraphed attacks: Enemy intentions shown a turn before they strike",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -172,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "paramecium-bursaria-chlorella-photosynthetic-endosymbiosis",
-      "title": "Chlorella Algae Inside Paramecium Bursaria Trade Photosynthate for Shelter",
+      "slug": "deinococcus-radiodurans-dna-repair-radiation-resistance",
+      "title": "Genome Redundancy and RecA Repair Make Deinococcus Radiodurans Nearly Indestructible",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/paramecium-bursaria-chlorella-photosynthetic-endosymbiosis/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-dna-repair-radiation-resistance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -187,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "cooldown-refund-design-abilities-returning-early-when-conditions-are-met",
-      "title": "Cooldown refund design: Abilities returning early when conditions are met",
+      "slug": "valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds",
+      "title": "Valorant ultimate economy: Tracking orb points and ultimate readiness across rounds",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "azolla-anabaena-nitrogen-fixing-fern-rice-paddies",
-      "title": "Azolla Ferns Shelter Anabaena Cyanobacteria That Fertilize Rice Paddies",
+      "slug": "hagfish-slime-thread-skeins-predator-defence-myxine",
+      "title": "Unravelling Thread Skeins Turn Hagfish Mucus into Instant Defensive Slime",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/azolla-anabaena-nitrogen-fixing-fern-rice-paddies/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hagfish-slime-thread-skeins-predator-defence-myxine/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool",
-      "title": "Stamina as defensive currency: Blocking, dodging and sprinting drawing one shared pool",
+      "slug": "rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo",
+      "title": "Rocket League boost starvation: Denying opponent boost pads to control tempo",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "wollemi-pine-living-fossil-clonal-coppicing-gorges",
-      "title": "Clonal Coppicing Preserves Wollemi Pines in a Single Hidden Gorge System",
+      "slug": "platypus-electroreception-bill-prey-detection-ornithorhynchus",
+      "title": "Electroreceptors in the Platypus Bill Locate Buried Prey in Turbid Rivers",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-living-fossil-clonal-coppicing-gorges/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/platypus-electroreception-bill-prey-detection-ornithorhynchus/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold",
-      "title": "Mercy rules and surrender votes: Ending lopsided matches early by consent or threshold",
+      "slug": "fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses",
+      "title": "Fighting game frame traps: Attack strings leaving deliberate gaps to bait button presses",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "utricularia-bladder-traps-suction-carnivory-aquatic",
-      "title": "Suction Bladders of Utricularia Capture Aquatic Prey in Milliseconds",
+      "slug": "painted-turtle-anoxia-shell-buffering-lactate-chrysemys",
+      "title": "Shell Carbonate Buffering Lets Painted Turtles Endure Months Without Oxygen",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/utricularia-bladder-traps-suction-carnivory-aquatic/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/painted-turtle-anoxia-shell-buffering-lactate-chrysemys/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost",
-      "title": "Fog of war memory decay: Maps showing stale enemy positions after vision is lost",
+      "slug": "northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island",
+      "title": "Northgard clan asymmetry: Distinct Viking clans expanding across a hostile island",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,40 +292,10 @@
       "erros": []
     },
     {
-      "slug": "permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters",
-      "title": "Permadeath inheritance systems: Heirs receiving traits, gear or grudges from fallen characters",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows",
-      "title": "Charge shot risk windows: Holding fire to gain power while movement slows",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sulfolobus-acidic-hot-springs-ether-lipid-membranes",
-      "title": "Ether Lipid Membranes Stabilise Sulfolobus in Boiling Acidic Hot Springs",
+      "slug": "notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing",
+      "title": "Antifreeze Glycoproteins Keep Notothenioid Blood Liquid in Subzero Antarctic Seas",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sulfolobus-acidic-hot-springs-ether-lipid-membranes/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t",
-      "title": "Mulligan rules and opening hand repair: Redrawing weak starting hands at a cost in cards or tempo",
+      "slug": "speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners",
+      "title": "Speedrun route randomiser races: Seeded item placement raced live by multiple runners",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "thiomargarita-giant-bacterium-nitrate-vacuole-storage",
-      "title": "Giant Thiomargarita Cells Store Nitrate in Vacuoles to Oxidise Sulphide",
+      "slug": "turritopsis-medusa-transdifferentiation-life-cycle-reversal",
+      "title": "Transdifferentiation Returns Turritopsis Medusae to Polyps and Reverses the Jellyfish Life Cycle",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-giant-bacterium-nitrate-vacuole-storage/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-medusa-transdifferentiation-life-cycle-reversal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves",
-      "title": "Action queue prediction: Showing turn order so players plan around enemy moves",
+      "slug": "eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces",
+      "title": "Eye gaze menu navigation: Dwell selection and gaze cursors in strategy interfaces",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,25 +352,55 @@
       "erros": []
     },
     {
-      "slug": "prochlorococcus-oceanic-photosynthesis-genome-streamlining",
-      "title": "Streamlined Genomes Let Prochlorococcus Dominate Sunlit Oligotrophic Oceans",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-oceanic-photosynthesis-genome-streamlining/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions",
-      "title": "Procedural quest grammar: Combining verbs, targets and locations into generated missions",
+      "slug": "cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning",
+      "title": "Cognitive load in quest journals: Chunking objectives and recapping story beats for returning players",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games",
+      "title": "Typing games and touch typing fluency: Letter drills disguised as racing and defence games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles",
+      "title": "Fraction walls in puzzle games: Visual part-whole models embedded in platform puzzles",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity",
+      "title": "Historical empathy through diary games: Playing ordinary routines under wartime scarcity",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
