@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25498,
+  "catalog_total": 25503,
   "checked_total": 24472,
-  "failed": 19679,
-  "passed": 4793,
-  "remaining_never_checked": 1026,
-  "updated_at": "2026-12-29T09:18:47Z"
+  "failed": 19661,
+  "passed": 4811,
+  "remaining_never_checked": 1031,
+  "updated_at": "2026-12-29T09:29:23Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13659,7 +13659,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T09:18:47Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -30315,15 +30315,12 @@
   },
   "barnacle-cyprid-settlement-choice-on-textured-rock-surfaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cyprid-settlement-choice-on-textured-rock-surfaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cyprid-settlement-choice-on-textured-rock-surfaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cyprid-settlement-choice-on-textured-rock-surfaces/"
-   ],
+   "errors": [],
    "fingerprint": "cf16bd6e7ffbe08d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barnacle cyprid settlement choice on textured rock surfaces"
   },
   "baroja-tree-knowledge-hurtado-madrid": {
@@ -31512,7 +31509,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T09:18:47Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111102,7 +111099,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T09:18:47Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -174273,15 +174270,12 @@
   },
   "marmot-hibernation-arousal-cycles-rewarming-brown-adipose-tissue": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/marmot-hibernation-arousal-cycles-rewarming-brown-adipose-tissue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/marmot-hibernation-arousal-cycles-rewarming-brown-adipose-tissue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/marmot-hibernation-arousal-cycles-rewarming-brown-adipose-tissue/"
-   ],
+   "errors": [],
    "fingerprint": "810ca456d6f802df",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marmot hibernation arousal cycles rewarming brown adipose tissue"
   },
   "maroon-provision-grounds-and-food-autonomy-in-jamaica": {
@@ -174892,7 +174886,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T09:18:47Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -184701,15 +184695,12 @@
   },
   "mouse-lemur-torpor-fattening-before-dry-season-scarcity": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mouse-lemur-torpor-fattening-before-dry-season-scarcity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mouse-lemur-torpor-fattening-before-dry-season-scarcity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mouse-lemur-torpor-fattening-before-dry-season-scarcity/"
-   ],
+   "errors": [],
    "fingerprint": "91c9353080bca2e0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mouse lemur torpor fattening before dry season scarcity"
   },
   "mousetrap-dumb-show-poisoned-ear-hamlet-claudius-conscience": {
@@ -187239,15 +187230,12 @@
   },
   "naked-mole-rat-burrow-carbon-dioxide-tolerance-and-acid-sensing-neurons": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/naked-mole-rat-burrow-carbon-dioxide-tolerance-and-acid-sensing-neurons/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/naked-mole-rat-burrow-carbon-dioxide-tolerance-and-acid-sensing-neurons/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/naked-mole-rat-burrow-carbon-dioxide-tolerance-and-acid-sensing-neurons/"
-   ],
+   "errors": [],
    "fingerprint": "973b9bfb506476e6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Naked mole rat burrow carbon dioxide tolerance and acid sensing neurons"
   },
   "naked-mole-rat-cancer-resistance-and-high-molecular-weight-hyaluronan": {
@@ -205579,15 +205567,12 @@
   },
   "peregrine-falcon-stoop-aerodynamics-and-nictitating-membrane-protection": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/peregrine-falcon-stoop-aerodynamics-and-nictitating-membrane-protection/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/peregrine-falcon-stoop-aerodynamics-and-nictitating-membrane-protection/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/peregrine-falcon-stoop-aerodynamics-and-nictitating-membrane-protection/"
-   ],
+   "errors": [],
    "fingerprint": "ee8f4b4070b11ad6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peregrine falcon stoop aerodynamics and nictitating membrane protection"
   },
   "peregrine-falcon-stoops-cliffs-urban-nests-and-pesticide-recovery": {
@@ -230131,15 +230116,12 @@
   },
   "remora-suction-disc-attachment-riding-shark-and-turtle-hosts": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/remora-suction-disc-attachment-riding-shark-and-turtle-hosts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/remora-suction-disc-attachment-riding-shark-and-turtle-hosts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/remora-suction-disc-attachment-riding-shark-and-turtle-hosts/"
-   ],
+   "errors": [],
    "fingerprint": "cde9bb5189581126",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Remora suction disc attachment riding shark and turtle hosts"
   },
   "remora-suction-disc-hitchhiking-shark-symbiosis": {
@@ -245988,15 +245970,12 @@
   },
   "sea-turtle-magnetic-map-navigation-returning-to-natal-beaches": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-turtle-magnetic-map-navigation-returning-to-natal-beaches/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sea-turtle-magnetic-map-navigation-returning-to-natal-beaches/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sea-turtle-magnetic-map-navigation-returning-to-natal-beaches/"
-   ],
+   "errors": [],
    "fingerprint": "c6acfae44695aa62",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sea turtle magnetic map navigation returning to natal beaches"
   },
   "sea-turtle-navigation-nesting-beaches-and-ocean-risks": {
@@ -246243,15 +246222,12 @@
   },
   "seahorse-tail-grasping-seagrass-blades-in-surge-zones": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/seahorse-tail-grasping-seagrass-blades-in-surge-zones/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/seahorse-tail-grasping-seagrass-blades-in-surge-zones/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/seahorse-tail-grasping-seagrass-blades-in-surge-zones/"
-   ],
+   "errors": [],
    "fingerprint": "8ace6d4a39509d8a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seahorse tail grasping seagrass blades in surge zones"
   },
   "seahorse-tail-square-cross-section-grip-strength": {
@@ -247122,15 +247098,12 @@
   },
   "secretary-bird-stomping-strikes-crushing-snake-vertebrae": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/secretary-bird-stomping-strikes-crushing-snake-vertebrae/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/secretary-bird-stomping-strikes-crushing-snake-vertebrae/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/secretary-bird-stomping-strikes-crushing-snake-vertebrae/"
-   ],
+   "errors": [],
    "fingerprint": "6f2cc1646db59069",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Secretary bird stomping strikes crushing snake vertebrae"
   },
   "secretary-problem-optimal-stopping-threshold-exact-census-ten-thousand": {
@@ -251940,15 +251913,12 @@
   },
   "shoebill-bill-clattering-over-papyrus-swamp-hunting-grounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/shoebill-bill-clattering-over-papyrus-swamp-hunting-grounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/shoebill-bill-clattering-over-papyrus-swamp-hunting-grounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/shoebill-bill-clattering-over-papyrus-swamp-hunting-grounds/"
-   ],
+   "errors": [],
    "fingerprint": "7ce79f109632de27",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shoebill bill clattering over papyrus swamp hunting grounds"
   },
   "shoebill-swamp-hunting-lungfish-and-wetland-nesting": {
@@ -268557,15 +268527,12 @@
   },
   "sugar-glider-patagium-gliding-between-eucalypt-crowns": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sugar-glider-patagium-gliding-between-eucalypt-crowns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sugar-glider-patagium-gliding-between-eucalypt-crowns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sugar-glider-patagium-gliding-between-eucalypt-crowns/"
-   ],
+   "errors": [],
    "fingerprint": "842a15b4241e82ae",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sugar glider patagium gliding between eucalypt crowns"
   },
   "sugar-grains-caramelising-into-amber-syrup-in-a-hot-pan": {
@@ -269998,15 +269965,12 @@
   },
   "surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets/"
-   ],
+   "errors": [],
    "fingerprint": "ce34f176063bd3cc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Surinam toad dorsal skin pockets incubating eggs to froglets"
   },
   "suriname-mangrove-mudbanks-chenier": {
@@ -270449,15 +270413,12 @@
   },
   "swiftlet-saliva-nests-cemented-onto-vertical-cave-walls": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/swiftlet-saliva-nests-cemented-onto-vertical-cave-walls/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/swiftlet-saliva-nests-cemented-onto-vertical-cave-walls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/swiftlet-saliva-nests-cemented-onto-vertical-cave-walls/"
-   ],
+   "errors": [],
    "fingerprint": "fc8bc77cf875fb93",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Swiftlet saliva nests cemented onto vertical cave walls"
   },
   "swim-bladder-gas-gland-acidifies-blood-to-release-oxygen-into-the-sac": {
@@ -272093,15 +272054,12 @@
   },
   "tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy/"
-   ],
+   "errors": [],
    "fingerprint": "3e2deaaaa543a825",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tank bromeliad rosettes housing frog nurseries in canopy"
   },
   "tanners-bark-pits-lime-pits-and-the-smell-that-moved-the-trade-downstream": {
@@ -272370,15 +272328,12 @@
   },
   "tarsier-enormous-eyes-and-ultrasonic-communication-calls": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tarsier-enormous-eyes-and-ultrasonic-communication-calls/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tarsier-enormous-eyes-and-ultrasonic-communication-calls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tarsier-enormous-eyes-and-ultrasonic-communication-calls/"
-   ],
+   "errors": [],
    "fingerprint": "2a6dda00769807bb",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tarsier enormous eyes and ultrasonic communication calls"
   },
   "tashkent-declaration-1966-india-pakistan-war-kashmir": {
@@ -278703,15 +278658,12 @@
   },
   "thresher-shark-tail-slap-stunning-sardine-schools": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/thresher-shark-tail-slap-stunning-sardine-schools/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/thresher-shark-tail-slap-stunning-sardine-schools/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/thresher-shark-tail-slap-stunning-sardine-schools/"
-   ],
+   "errors": [],
    "fingerprint": "b06fc1c99c47ce40",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thresher shark tail slap stunning sardine schools"
   },
   "threshold-signatures-for-a-cooperative-treasury-approval-process": {
@@ -281702,7 +281654,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T09:18:47Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285132,15 +285084,12 @@
   },
   "tuatara-parietal-eye-sensing-seasonal-day-length-changes": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tuatara-parietal-eye-sensing-seasonal-day-length-changes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tuatara-parietal-eye-sensing-seasonal-day-length-changes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tuatara-parietal-eye-sensing-seasonal-day-length-changes/"
-   ],
+   "errors": [],
    "fingerprint": "ad28ee7cb5a68b39",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tuatara parietal eye sensing seasonal day length changes"
   },
   "tubarao-port-vitoria-iron-ore-export-corridor-1966-1990": {
@@ -285752,7 +285701,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T09:18:47Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296457,7 +296406,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T09:18:47Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -297982,15 +297931,12 @@
   },
   "whale-shark-sieve-pads-trapping-krill-and-small-schooling-prey": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/whale-shark-sieve-pads-trapping-krill-and-small-schooling-prey/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:29:23Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/whale-shark-sieve-pads-trapping-krill-and-small-schooling-prey/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/whale-shark-sieve-pads-trapping-krill-and-small-schooling-prey/"
-   ],
+   "errors": [],
    "fingerprint": "2c5d0e494f8960e6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whale shark sieve pads trapping krill and small schooling prey"
   },
   "whale-shipping-lane-slowdowns-ocean-cleanup-game-design": {
