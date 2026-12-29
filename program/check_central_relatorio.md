@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 03:43:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 03:49:12 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25443
+- catalogo_total: 25445
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 03:43:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20997
+- restantes: 20981
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20997
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20981
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 03:43:01 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters
-- titulo: Coding games with visual blocks: Drag-and-drop logic controlling robots and characters
+### PASS alarm-states-in-guard-patrols-in-virtual-reality-arcades-when-difficulty-spikes-teach-or-exclude
+- titulo: Alarm states in guard patrols in virtual reality arcades: When difficulty spikes teach or exclude
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters/
+- url: https://andradepsa.github.io/dragonfly-game/articles/alarm-states-in-guard-patrols-in-virtual-reality-arcades-when-difficulty-spikes-teach-or-exclude/
 - erro: nenhum
 
-### PASS pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s
-- titulo: Pinball tilt mechanisms and anti-cheating: Pendulum switches ending balls when cabinets are shaken
+### PASS deckbuilding-thinning-synergy-card-removal-engine-design
+- titulo: Deckbuilding and dilution: thinning, synergy and card removal as engine design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s/
+- url: https://andradepsa.github.io/dragonfly-game/articles/deckbuilding-thinning-synergy-card-removal-engine-design/
 - erro: nenhum
 
-### PASS play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne
-- titulo: Play-by-mail turn sheets: Postal moderation of multiplayer strategy games before home internet
+### PASS fog-of-war-hidden-information-scouting-memory-decay
+- titulo: Fog of war and hidden information: scouting, memory decay and decisions under partial visibility
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne/
+- url: https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-hidden-information-scouting-memory-decay/
 - erro: nenhum
 
-### PASS link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro
-- titulo: Link cable trading cultures: Wired handheld connections enabling creature exchange in playgrounds
+### PASS new-game-plus-replay-design-carried-power-remixed-encounters
+- titulo: New Game Plus and replay design: carried power, remixed encounters and second-run mastery
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro/
+- url: https://andradepsa.github.io/dragonfly-game/articles/new-game-plus-replay-design-carried-power-remixed-encounters/
 - erro: nenhum
 
-### PASS arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters
-- titulo: Arcade token economies: Proprietary tokens, prize tickets and redemption counters
+### PASS cozy-games-safety-abundance-softness-care-design
+- titulo: Cozy play as a contract of care: safety, abundance and softness
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters/
+- url: https://andradepsa.github.io/dragonfly-game/articles/cozy-games-safety-abundance-softness-care-design/
 - erro: nenhum
 
-### PASS diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f
-- titulo: Diegetic save points and rest sites: Bonfires, typewriters and benches marking safety inside fiction
+### PASS photo-mode-virtual-photography-free-camera-composition-community
+- titulo: Photo mode and virtual photography: free camera, composition and community in video games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f/
+- url: https://andradepsa.github.io/dragonfly-game/articles/photo-mode-virtual-photography-free-camera-composition-community/
 - erro: nenhum
 
-### PASS crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del
-- titulo: Crowdfunding stretch goals and scope creep: Funding milestones adding features that delay delivery
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del/
-- erro: nenhum
-
-### PASS diegetic-interface-hud-legibility-spine-light-wrist-map
-- titulo: Diegetic interfaces and the price of looking away: spine lights, wrist maps and the legibility budget of the heads-up display
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/diegetic-interface-hud-legibility-spine-light-wrist-map/
-- erro: nenhum
-
-### PASS mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking
-- titulo: Mahjong tile discards in university esports societies: How visible costs reshape risk taking
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking/
-- erro: nenhum
-
-### PASS agamben-process-philosophy-through-memory-and-forgetting
-- titulo: Agamben on Process Philosophy Through Memory and Forgetting: Arguments, Evidence and Implications
+### PASS simondon-metaphor-in-public-deliberation
+- titulo: Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-process-philosophy-through-memory-and-forgetting/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/simondon-metaphor-in-public-deliberation/
 - erro: nenhum
 
-### PASS fishing-minigame-design-casting-tension-collection-completion
-- titulo: Fishing Minigame Design: Casting, Tension Gauges and Collection Completion
+### PASS hitstop-freeze-frames-impact-feel-timing-readability-action-games
+- titulo: Hitstop and freeze frames: impact feel, timing and readability in action games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fishing-minigame-design-casting-tension-collection-completion/
+- url: https://andradepsa.github.io/dragonfly-game/articles/hitstop-freeze-frames-impact-feel-timing-readability-action-games/
 - erro: nenhum
 
-### PASS comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states
-- titulo: Comeback mechanics for trailing players in rehabilitation exercise games: Why failure states motivate another attempt
+### PASS size-changing-traversal-in-sports-simulation-leagues-how-memory-load-limits-strategic-depth
+- titulo: Size changing traversal in sports simulation leagues: How memory load limits strategic depth
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states/
+- url: https://andradepsa.github.io/dragonfly-game/articles/size-changing-traversal-in-sports-simulation-leagues-how-memory-load-limits-strategic-depth/
 - erro: nenhum
 
-### PASS input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes
-- titulo: Input buffering for combos in racing game championships: How speedrunning rewrites intended routes
+### PASS save-scumming-save-reload-design-randomness-failure-recovery-player-agency
+- titulo: Save-scumming and save/reload design: randomness, failure recovery and player agency in video games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes/
+- url: https://andradepsa.github.io/dragonfly-game/articles/save-scumming-save-reload-design-randomness-failure-recovery-player-agency/
 - erro: nenhum
 
-### PASS auto-battler-design-draft-synergy-economy-positioning-shared-pool
-- titulo: Auto battlers as delegated agency: shop choices, trait thresholds, interest pricing, formation geometry
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/auto-battler-design-draft-synergy-economy-positioning-shared-pool/
+### PASS medina-phenomenal-consciousness-in-therapeutic-settings
+- titulo: Medina on Phenomenal Consciousness In Therapeutic Settings: Arguments, Evidence and Implications
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/medina-phenomenal-consciousness-in-therapeutic-settings/
 - erro: nenhum
 
-### PASS rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation
-- titulo: Rummy discard reading in science fair game exhibits: How community norms police exploitation
+### PASS first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help
+- titulo: The first ten minutes: tutorial and onboarding design, context-sensitive instruction, freedom and help on demand in video games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation/
+- url: https://andradepsa.github.io/dragonfly-game/articles/first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help/
 - erro: nenhum
 
-### PASS idle-incremental-games-prestige-reset-exponential-growth-waiting-design
-- titulo: Idle and incremental games: prestige resets, exponential growth and the design of waiting
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/idle-incremental-games-prestige-reset-exponential-growth-waiting-design/
+### PASS environmental-justice-ski-resorts-in-austria-in-scientific-practice
+- titulo: Environmental Justice among Ski Resorts in Austria In Scientific Practice: Concepts, Cases and Consequences
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/environmental-justice-ski-resorts-in-austria-in-scientific-practice/
 - erro: nenhum
 
-### PASS match-three-cascade-design-board-refill-special-pieces-difficulty
-- titulo: Match-three cascade design: board refill, special pieces and difficulty
+### PASS formation-tactics-in-sports-games-in-massively-multiplayer-raids-why-aesthetic-polish-changes
+- titulo: Formation tactics in sports games in massively multiplayer raids: Why aesthetic polish changes perceived fairness
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/match-three-cascade-design-board-refill-special-pieces-difficulty/
+- url: https://andradepsa.github.io/dragonfly-game/articles/formation-tactics-in-sports-games-in-massively-multiplayer-raids-why-aesthetic-polish-changes/
 - erro: nenhum
 
-### PASS tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes
-- titulo: Tile laying with shared edges in asymmetric multiplayer matches: How matchmaking quality shapes retention
+### PASS blackjack-card-counting-in-mobile-puzzle-games-how-social-pressure-alters-optimal-play
+- titulo: Blackjack card counting in mobile puzzle games: How social pressure alters optimal play
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes/
+- url: https://andradepsa.github.io/dragonfly-game/articles/blackjack-card-counting-in-mobile-puzzle-games-how-social-pressure-alters-optimal-play/
+- erro: nenhum
+
+### PASS weekly-mutator-rotations-in-hospital-play-therapy-sessions-how-translation-choices-alter-rule
+- titulo: Weekly mutator rotations in hospital play therapy sessions: How translation choices alter rule clarity
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/weekly-mutator-rotations-in-hospital-play-therapy-sessions-how-translation-choices-alter-rule/
+- erro: nenhum
+
+### PASS bribery-options-in-dialogue-in-senior-centre-game-afternoons-how-onboarding-hints-fade-without
+- titulo: Bribery options in dialogue in senior centre game afternoons: How onboarding hints fade without confusion
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/bribery-options-in-dialogue-in-senior-centre-game-afternoons-how-onboarding-hints-fade-without/
+- erro: nenhum
+
+### PASS benford-law-auditing-numbers-first-digits-scale-invariance
+- titulo: Benford Law in Auditing Numbers: First Digits, Scale Invariance and False Alarm Control
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/benford-law-auditing-numbers-first-digits-scale-invariance/
 - erro: nenhum
