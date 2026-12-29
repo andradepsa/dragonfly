@@ -34,14 +34,25 @@ fila local waiting  --pacotinhos-->   Worker buffer (separado)
   O código entregue marca `sent`; ligar a limpeza do corpo no deploy da
   própria IA e provar com 1 pacotinho antes de subir tudo.
 
-## Espaço (medido nesta conta, conferir na sua)
+## Espaço e limites (detalhe em `LIMITES-CLOUDFLARE.md`)
 - Waiting desta IA: 108.534 papers = 5,06 GB crus, média ~46,6 KB/paper.
-- R2 grátis: 10 GB-mês → corpo no R2 cabe todos, com folga.
-- D1 grátis: 5 GB/conta, 500 MB/banco → payload cru de todos **não cabe**
-  no D1. D1 serve para índice (slug, código, estado, lease).
+- R2 grátis: 10 GB-mês, 1M Classe A/mês, 10M Classe B/mês, egress
+  grátis → corpo no R2 cabe todos (50,6%), com folga; ao publicar/sent
+  deletar o objeto libera o espaço.
+- D1 grátis: 5 GB/conta, 500 MB/banco, 10 bancos, 100.000 linhas
+  escritas/dia, 5.000.000 lidas/dia → payload cru de todos **não cabe**
+  no D1; índice de 108 mil linhas carrega em 2 dias ou em lotes.
+  D1 serve para índice (slug, código, estado, lease).
+- Workers grátis: 100.000 requisições/dia/conta (Cron `*/5` = 288/dia),
+  **CPU 10 ms por invocação** (risco real ao parsear 40 papers: provar
+  no teste, reduzir por tick se estourar), 50 subrequests, 5 Cron
+  Triggers/conta (usa 1), 128 MB.
+- Teto do projeto, separado da Cloudflare: **40 no total a cada 5 min
+  por IA** somando comum+republicação+buffer; 429 devolve `waiting`.
 - Regra: pacotinhos de buffer pequeno podem ficar no D1 (código entregue);
   para subir a fila inteira, corpo no R2 + índice no D1. Não subir tudo
   no D1. Conferir plano/uso/ativação do R2 na própria conta, sem gastar.
+  Tabela completa, contas e fontes oficiais em `LIMITES-CLOUDFLARE.md`.
 
 ## Arquivos
 - `worker-buffer.js` — postador Cron `*/5` + ingestão `/buffer` + `/status`.
@@ -54,6 +65,8 @@ fila local waiting  --pacotinhos-->   Worker buffer (separado)
 - `TROCAR-API.md` — passo a passo para trocar API/conta/segredos.
 - `TESTE-ANTES-DE-SUBIR-TUDO.md` — teste obrigatório com 1 pacotinho.
 - `PROVA-20261229.md` — prova real sent 40/40 + publicado subindo.
+- `LIMITES-CLOUDFLARE.md` — limites detalhados R2/D1/Workers + teto
+  40/5, com contas para 108 mil papers e fontes oficiais. Ler antes.
 
 ## Ordem de implantação (resumo; detalhe nos outros arquivos)
 1. `python3 prova.py` e `node --check worker-buffer.js` — tem que passar.
