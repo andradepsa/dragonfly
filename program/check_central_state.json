@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24914,
+  "catalog_total": 24934,
   "checked_total": 24472,
-  "failed": 20738,
-  "passed": 3734,
-  "remaining_never_checked": 442,
-  "updated_at": "2026-12-29T02:41:22Z"
+  "failed": 20713,
+  "passed": 3759,
+  "remaining_never_checked": 462,
+  "updated_at": "2026-12-29T02:45:55Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16068,15 +16068,12 @@
   },
   "angular-momentum-roller-coaster-spatial-heterogeneity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/"
-   ],
+   "errors": [],
    "fingerprint": "9fa556fdf82df2e6",
    "published_at": "2026-12-25T00:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Angular momentum in roller coaster: spatial heterogeneity"
   },
   "anharmonic-oscillator-amplitude-period": {
@@ -29524,15 +29521,12 @@
   },
   "bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/"
-   ],
+   "errors": [],
    "fingerprint": "94de243d89b82c90",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bandeirantes interior expansion expeditions: development dictatorship and democratization"
   },
   "bandersnatch-interactive-black-mirror-choice-television": {
@@ -34724,15 +34718,12 @@
   },
   "bernoulli-flow-guitar-string-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/"
-   ],
+   "errors": [],
    "fingerprint": "c3b0145175c14456",
    "published_at": "2026-12-25T00:40:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bernoulli flow in guitar string: modelling assumptions"
   },
   "bernoulli-flow-weather-balloon-temporal-variability": {
@@ -117786,28 +117777,22 @@
   },
   "fluid-viscosity-guitar-string-pressure-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "ca215147b8765b3d",
    "published_at": "2026-12-25T00:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fluid viscosity in guitar string: pressure dependence"
   },
   "fluid-viscosity-satellite-orbit-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/"
-   ],
+   "errors": [],
    "fingerprint": "c4c0453c2bde4b72",
    "published_at": "2026-12-25T00:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fluid viscosity in satellite orbit: temporal variability"
   },
   "fluorescein-dye-tracing-a-leak-through-a-cracked-aquarium-seal": {
@@ -121585,15 +121570,12 @@
   },
   "french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/"
-   ],
+   "errors": [],
    "fingerprint": "5e5eeb80e7ebd91a",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "French Fifth Republic de Gaulle constitution: welfare integration and contested memory"
   },
   "french-gabelle-salt-tax-monopoly-smuggling-fiscal-revolt-1548-1790": {
@@ -121986,15 +121968,12 @@
   },
   "friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/"
-   ],
+   "errors": [],
    "fingerprint": "f5fda922a2085b5e",
    "published_at": "2026-12-24T22:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Friedmann equations matter radiation eras: cosmological parameters degeneracies and survey evidence"
   },
   "friel-dancing-lughnasa-mundy-sisters-radio": {
@@ -132389,15 +132368,12 @@
   },
   "gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/"
-   ],
+   "errors": [],
    "fingerprint": "000b4bf80dc7ee79",
    "published_at": "2026-12-24T23:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gravity flipping puzzles in location based mobile games: When mastery plateaus invite experimentation"
   },
   "gravity-surveys-subsurface-density-mapping": {
@@ -141664,15 +141640,12 @@
   },
   "hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/"
-   ],
+   "errors": [],
    "fingerprint": "ad21306913e9b0d4",
    "published_at": "2026-12-24T22:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hitbox visualisation tools in game jam prototypes: How tutorial design transfers to mastery"
   },
   "hitchin-system-geometry-and-support-theorems-over-unitary-groups": {
@@ -172074,15 +172047,12 @@
   },
   "magnetic-induction-heat-engine-scale-up-constraints": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/"
-   ],
+   "errors": [],
    "fingerprint": "2d0f17d9a43942f0",
    "published_at": "2026-12-25T00:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnetic induction in heat engine: scale-up constraints"
   },
   "magnetic-knife-strip-holding-blade-friction-kitchen-wall": {
@@ -182755,15 +182725,12 @@
   },
   "minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/"
-   ],
+   "errors": [],
    "fingerprint": "1cf1a81ec2e5055b",
    "published_at": "2026-12-24T23:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Minesweeper chord clicking in tabletop miniature wargames: How scoring systems reward cautious play"
   },
   "ming-dynasty-porcelain-kilns-cobalt-imports-and-export-crates-at-jingdezhen": {
@@ -185770,15 +185737,12 @@
   },
   "morte-vida-severina-severino-drought-cabral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/"
-   ],
+   "errors": [],
    "fingerprint": "b10c0b2792b742bd",
    "published_at": "2026-12-24T21:55:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Morte e Vida Severina and the River of Death: Severino, Drought, and Birth in Joao Cabral"
   },
   "mortgage-loans-mechanisms-general-knowledge": {
@@ -189651,15 +189615,12 @@
   },
   "napoleonic-code-legal-export-revolution-reform-and-counter-revolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/"
-   ],
+   "errors": [],
    "fingerprint": "66e3ca2924a49c68",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Napoleonic code legal export: revolution reform and counter-revolution"
   },
   "narcissistic-numbers-digit-multiset-census-ten-digits": {
@@ -195294,15 +195255,12 @@
   },
   "nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/"
-   ],
+   "errors": [],
    "fingerprint": "69f06e12e6092c7b",
    "published_at": "2026-12-25T00:28:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nuclear binding energy in heat engine: kinetic versus thermodynamic control"
   },
   "nuclear-breakup-fragment-angular-momentum-and-isomeric-yield-ratios": {
@@ -199143,15 +199101,12 @@
   },
   "opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/"
-   ],
+   "errors": [],
    "fingerprint": "84f402fa2e840035",
    "published_at": "2026-12-24T22:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Opportunity attacks in melee in farming simulation games: How narrative framing colours mechanical choices"
   },
   "opposition-connective-editorial-argument-pivot-review": {
@@ -221725,15 +221680,12 @@
   },
   "projectile-motion-aircraft-wing-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/"
-   ],
+   "errors": [],
    "fingerprint": "bbe2e79731a9b65c",
    "published_at": "2026-12-25T00:39:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Projectile motion in aircraft wing: energy cost"
   },
   "projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls": {
@@ -228435,15 +228387,12 @@
   },
   "random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/"
-   ],
+   "errors": [],
    "fingerprint": "66d9d3d93108017e",
    "published_at": "2026-12-24T23:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Random encounter tables in real time strategy matches: How sound design signals danger and reward"
   },
   "random-forests-predicting-machine-breakdowns-from-vibration-and-temperature-features": {
@@ -228500,15 +228449,12 @@
   },
   "random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/"
-   ],
+   "errors": [],
    "fingerprint": "543b01c70867f7a3",
    "published_at": "2026-12-24T22:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Random treasure generation in third person action adventures: When cooperation masks individual contribution"
   },
   "randomness-input-versus-output-luck-random-setup-against-random-resolution": {
@@ -229738,15 +229684,12 @@
   },
   "reading-the-board-backwards-reverse-planning-cooperative-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/"
-   ],
+   "errors": [],
    "fingerprint": "b39cd9931e8d546d",
    "published_at": "2026-12-24T23:51:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading the Board Backwards: Reverse Planning in Cooperative Puzzle Games"
   },
   "reading-the-patch-notes-version-histories-as-primary-sources-for-the": {
@@ -231290,15 +231233,12 @@
   },
   "reflection-optics-led-lamp-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/"
-   ],
+   "errors": [],
    "fingerprint": "3a77dcc0bbf40556",
    "published_at": "2026-12-25T00:30:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Optical reflection in LED lamp: temporal variability"
   },
   "reflective-road-studs-retroreflection-and-night-guidance-at-pedestrian-crossings": {
@@ -251194,15 +251134,12 @@
   },
   "semiconductor-conduction-electric-motor-temperature-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "941b1ef1549ac636",
    "published_at": "2026-12-25T00:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Semiconductor conduction in electric motor: temperature dependence"
   },
   "seminar-discussion-english-turn-taking-interruption-yielding-university": {
@@ -261552,15 +261489,12 @@
   },
   "somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/"
-   ],
+   "errors": [],
    "fingerprint": "891001f2e3ce4d4c",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Somali piracy maritime security history: kingdoms trade and material culture"
   },
   "somali-xeer-customary-law-elders-compensation": {
@@ -266257,15 +266191,12 @@
   },
   "standing-waves-optical-fibre-pressure-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "d4f5fb15fef4f39d",
    "published_at": "2026-12-25T00:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Standing waves in optical fibre: pressure dependence"
   },
   "standing-waves-solar-panel-modelling-assumptions": {
@@ -280699,15 +280630,12 @@
   },
   "thermal-conduction-ocean-wave-buoy-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "e741b759ae659aa2",
    "published_at": "2026-12-25T00:30:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermal conduction in ocean wave buoy: concentration dependence"
   },
   "thermal-conductivity-anisotropy-in-black-phosphorus-under-uniaxial-strain": {
@@ -280774,15 +280702,12 @@
   },
   "thermal-radiation-conveyor-belt-spatial-heterogeneity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:45:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/"
-   ],
+   "errors": [],
    "fingerprint": "0764f21600470d22",
    "published_at": "2026-12-25T00:39:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermal radiation in conveyor belt: spatial heterogeneity"
   },
   "thermal-radiation-roller-coaster-temperature-dependence": {

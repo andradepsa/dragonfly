@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 23:41:22 -03",
+  "gerado_em": "2026-12-28 23:45:55 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24914,
+    "catalogo_total": 24934,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,199 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21192
+    "restantes": 21187
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21192",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21187",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "game-avatar-economy-extension-programmes-methods-and-evidence-325",
-      "title": "Avatar and Economy in Extension Programmes: Methods And Evidence",
+      "slug": "semiconductor-conduction-electric-motor-temperature-dependence",
+      "title": "Semiconductor conduction in electric motor: temperature dependence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fluid-viscosity-guitar-string-pressure-dependence",
+      "title": "Fluid viscosity in guitar string: pressure dependence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "magnetic-induction-heat-engine-scale-up-constraints",
+      "title": "Magnetic induction in heat engine: scale-up constraints",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fluid-viscosity-satellite-orbit-temporal-variability",
+      "title": "Fluid viscosity in satellite orbit: temporal variability",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bernoulli-flow-guitar-string-modelling-assumptions",
+      "title": "Bernoulli flow in guitar string: modelling assumptions",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "projectile-motion-aircraft-wing-energy-cost",
+      "title": "Projectile motion in aircraft wing: energy cost",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermal-radiation-conveyor-belt-spatial-heterogeneity",
+      "title": "Thermal radiation in conveyor belt: spatial heterogeneity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "angular-momentum-roller-coaster-spatial-heterogeneity",
+      "title": "Angular momentum in roller coaster: spatial heterogeneity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermal-conduction-ocean-wave-buoy-concentration-dependence",
+      "title": "Thermal conduction in ocean wave buoy: concentration dependence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reflection-optics-led-lamp-temporal-variability",
+      "title": "Optical reflection in LED lamp: temporal variability",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control",
+      "title": "Nuclear binding energy in heat engine: kinetic versus thermodynamic control",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "standing-waves-optical-fibre-pressure-dependence",
+      "title": "Standing waves in optical fibre: pressure dependence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play",
+      "title": "Minesweeper chord clicking in tabletop miniature wargames: How scoring systems reward cautious play",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-avatar-economy-extension-programmes-methods-and-evidence-325/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "game-tutorial-economy-independent-study-history-and-development-338",
-      "title": "Tutorial and Economy in Independent Study: History And Development",
+      "slug": "reading-the-board-backwards-reverse-planning-cooperative-puzzle-games",
+      "title": "Reading the Board Backwards: Reverse Planning in Cooperative Puzzle Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-tutorial-economy-independent-study-history-and-development-338/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "game-challenge-crafting-secondary-schools-theory-and-application-351",
-      "title": "Challenge and Crafting in Secondary Schools: Theory And Application",
+      "slug": "gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite",
+      "title": "Gravity flipping puzzles in location based mobile games: When mastery plateaus invite experimentation",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "game-simulation-crafting-university-classrooms-challenges-and-responses-364",
-      "title": "Simulation and Crafting in University Classrooms: Challenges And Responses",
+      "slug": "random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward",
+      "title": "Random encounter tables in real time strategy matches: How sound design signals danger and reward",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "game-difficulty-combat-adult-education-design-and-evaluation-378",
-      "title": "Difficulty and Combat in Adult Education: Design And Evaluation",
+      "slug": "random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual",
+      "title": "Random treasure generation in third person action adventures: When cooperation masks individual contribution",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-difficulty-combat-adult-education-design-and-evaluation-378/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "damping-seismometer-ageing-and-degradation",
-      "title": "Damping in seismometer: ageing and degradation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/damping-seismometer-ageing-and-degradation/",
+      "slug": "bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization",
+      "title": "Bandeirantes interior expansion expeditions: development dictatorship and democratization",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "mechanical-resonance-optical-fibre-measurement-uncertainty",
-      "title": "Mechanical resonance in optical fibre: measurement uncertainty",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/",
+      "slug": "napoleonic-code-legal-export-revolution-reform-and-counter-revolution",
+      "title": "Napoleonic code legal export: revolution reform and counter-revolution",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "entropy-change-bicycle-wheel-temporal-variability",
-      "title": "Entropy change in bicycle wheel: temporal variability",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-bicycle-wheel-temporal-variability/",
+      "slug": "french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory",
+      "title": "French Fifth Republic de Gaulle constitution: welfare integration and contested memory",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "carnot-efficiency-electric-motor-modelling-assumptions",
-      "title": "Carnot efficiency in electric motor: modelling assumptions",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/carnot-efficiency-electric-motor-modelling-assumptions/",
+      "slug": "somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture",
+      "title": "Somali piracy maritime security history: kingdoms trade and material culture",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "buoyancy-nuclear-reactor-core-spatial-heterogeneity",
-      "title": "Buoyancy in nuclear reactor core: spatial heterogeneity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/",
+      "slug": "hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery",
+      "title": "Hitbox visualisation tools in game jam prototypes: How tutorial design transfers to mastery",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "wave-interference-optical-fibre-detection-limits",
-      "title": "Wave interference in optical fibre: detection limits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/wave-interference-optical-fibre-detection-limits/",
+      "slug": "opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical",
+      "title": "Opportunity attacks in melee in farming simulation games: How narrative framing colours mechanical choices",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "refraction-ship-hull-interference-effects",
-      "title": "Refraction in ship hull: interference effects",
+      "slug": "friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence",
+      "title": "Friedmann equations matter radiation eras: cosmological parameters degeneracies and survey evidence",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/refraction-ship-hull-interference-effects/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,190 +383,10 @@
       "erros": []
     },
     {
-      "slug": "bernoulli-flow-weather-balloon-temporal-variability",
-      "title": "Bernoulli flow in weather balloon: temporal variability",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-weather-balloon-temporal-variability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photoelectric-effect-battery-charger-energy-cost",
-      "title": "Photoelectric effect in battery charger: energy cost",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-effect-battery-charger-energy-cost/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mechanical-resonance-heat-engine-modelling-assumptions",
-      "title": "Mechanical resonance in heat engine: modelling assumptions",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-heat-engine-modelling-assumptions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "atomic-spectra-telescope-mirror-detection-limits",
-      "title": "Atomic spectra in telescope mirror: detection limits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atomic-spectra-telescope-mirror-detection-limits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "harmonic-oscillation-power-transformer-detection-limits",
-      "title": "Harmonic oscillation in power transformer: detection limits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-power-transformer-detection-limits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blackbody-radiation-telescope-mirror-sensitivity-analysis",
-      "title": "Blackbody radiation in telescope mirror: sensitivity analysis",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/blackbody-radiation-telescope-mirror-sensitivity-analysis/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermal-radiation-roller-coaster-temperature-dependence",
-      "title": "Thermal radiation in roller coaster: temperature dependence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-roller-coaster-temperature-dependence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "standing-waves-solar-panel-modelling-assumptions",
-      "title": "Standing waves in solar panel: modelling assumptions",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-solar-panel-modelling-assumptions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "harmonic-oscillation-medical-ultrasound-probe-frequency-response",
-      "title": "Harmonic oscillation in medical ultrasound probe: frequency response",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-medical-ultrasound-probe-frequency-response/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lens-imaging-telescope-mirror-concentration-dependence",
-      "title": "Lens imaging in telescope mirror: concentration dependence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lens-imaging-telescope-mirror-concentration-dependence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "resistance-heating-solar-panel-detection-limits",
-      "title": "Resistance heating in solar panel: detection limits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/resistance-heating-solar-panel-detection-limits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "elasticity-hydroelectric-dam-calibration-strategy",
-      "title": "Elasticity in hydroelectric dam: calibration strategy",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/elasticity-hydroelectric-dam-calibration-strategy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "entropy-change-led-lamp-concentration-dependence",
-      "title": "Entropy change in LED lamp: concentration dependence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-led-lamp-concentration-dependence/",
+      "slug": "morte-vida-severina-severino-drought-cabral",
+      "title": "Morte e Vida Severina and the River of Death: Severino, Drought, and Birth in Joao Cabral",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
