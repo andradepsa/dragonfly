@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23984,
+  "catalog_total": 25453,
   "checked_total": 24472,
-  "failed": 19967,
-  "passed": 4505,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-29T07:03:27Z"
+  "failed": 19949,
+  "passed": 4523,
+  "remaining_never_checked": 981,
+  "updated_at": "2026-12-29T07:07:54Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13686,7 +13686,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T07:03:27Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31575,7 +31575,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T07:03:27Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111345,7 +111345,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T07:03:27Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -132860,15 +132860,12 @@
   },
   "grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves/"
-   ],
+   "errors": [],
    "fingerprint": "5f46e2fb3535a25a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grothendieck Riemann Roch theorem and Chern characters on coherent sheaves"
   },
   "ground-squirrel-torpor-bouts-and-brown-adipose-rewarming": {
@@ -135315,15 +135312,12 @@
   },
   "hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles/"
-   ],
+   "errors": [],
    "fingerprint": "a5f02002c314a3c5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hamilton Jacobi equation and viscosity solutions on cotangent bundles"
   },
   "hamiltonian-dynamics-and-leapfrog-steps-in-posterior-sampling": {
@@ -140244,15 +140238,12 @@
   },
   "hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "b1881d46342c84a4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hirzebruch signature theorem and Pontryagin numbers on oriented manifolds"
   },
   "his-dark-materials-hbo-daemons-budget-television": {
@@ -155219,15 +155210,12 @@
   },
   "kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation/"
-   ],
+   "errors": [],
    "fingerprint": "c6af8862bcfb9136",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "KAM theorem and persistence of quasiperiodic tori under perturbation"
   },
   "kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones": {
@@ -157293,15 +157281,12 @@
   },
   "kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products/"
-   ],
+   "errors": [],
    "fingerprint": "be7bb34f799927b5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kingman subadditive ergodic theorem and growth rates of random products"
   },
   "kingston-sound-system-selectors-dancehall-credibility": {
@@ -158855,15 +158840,12 @@
   },
   "kunneth-theorem-and-tensor-products-in-homology-computations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kunneth-theorem-and-tensor-products-in-homology-computations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kunneth-theorem-and-tensor-products-in-homology-computations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kunneth-theorem-and-tensor-products-in-homology-computations/"
-   ],
+   "errors": [],
    "fingerprint": "d0fcbc2aeddb3701",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kunneth theorem and tensor products in homology computations"
   },
   "kuratowski-subdivisions-and-planarity-testing-through-forbidden-minor-structures": {
@@ -161678,15 +161660,12 @@
   },
   "lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "2e6a8e395730d445",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lax Oleinik semigroup and weak KAM theory on compact manifolds"
   },
   "lax-pairs-and-zero-curvature-representations-of-integrable-systems": {
@@ -162838,15 +162817,12 @@
   },
   "ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "8de3c4b2bd413f2a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ledrappier Young formula and entropy dimension along unstable manifolds"
   },
   "lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss": {
@@ -163138,15 +163114,12 @@
   },
   "legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics/"
-   ],
+   "errors": [],
    "fingerprint": "d7aa0ddd2fa74bf0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Legendre transform and convex conjugates in Hamiltonian mechanics"
   },
   "legiao-brasileira-assistencia-welfare-first-ladies-brazil-1942-1995": {
@@ -163634,15 +163607,12 @@
   },
   "leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "ea9b9bb78b7dc953",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Leray spectral sequence and sheaf cohomology on paracompact spaces"
   },
   "les-miserables-candlesticks-mercy-and-jean-valjean-pursuit": {
@@ -173807,15 +173777,12 @@
   },
   "margulis-measure-and-orbit-closures-in-homogeneous-dynamics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-measure-and-orbit-closures-in-homogeneous-dynamics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-measure-and-orbit-closures-in-homogeneous-dynamics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-measure-and-orbit-closures-in-homogeneous-dynamics/"
-   ],
+   "errors": [],
    "fingerprint": "9d3af655deced5dd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Margulis measure and orbit closures in homogeneous dynamics"
   },
   "margulis-superrigidity-and-arithmeticity-of-higher-rank-lattices": {
@@ -175348,7 +175315,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T07:03:27Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -175890,15 +175857,12 @@
   },
   "mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology/"
-   ],
+   "errors": [],
    "fingerprint": "2c68546610955232",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mayer Vietoris sequence and homology of unions in algebraic topology"
   },
   "mayfly-emergence-evenings-and-the-trout-rising-to-spent-spinners": {
@@ -184251,15 +184215,12 @@
   },
   "morse-lemma-and-critical-points-on-smooth-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/morse-lemma-and-critical-points-on-smooth-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/morse-lemma-and-critical-points-on-smooth-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/morse-lemma-and-critical-points-on-smooth-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "1c1da60bcb2d70b4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Morse lemma and critical points on smooth manifolds"
   },
   "mortal-kombat-11-fatalities-krushing-blows-and-customisable-variations": {
@@ -184339,15 +184300,12 @@
   },
   "moser-theorem-and-volume-preserving-maps-between-compact-domains": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/moser-theorem-and-volume-preserving-maps-between-compact-domains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/moser-theorem-and-volume-preserving-maps-between-compact-domains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/moser-theorem-and-volume-preserving-maps-between-compact-domains/"
-   ],
+   "errors": [],
    "fingerprint": "854f55c5d5f8c1b0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Moser theorem and volume preserving maps between compact domains"
   },
   "moses-herzog-drafting-unsent-letters-on-a-train-in-a-novel-by-saul-bellow": {
@@ -185315,15 +185273,12 @@
   },
   "mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "621626aa40877546",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mozes Shah theorem and equidistribution of expanding translates on homogeneous spaces"
   },
   "mozi-and-universal-love-beside-a-granary-keeper-rationing-millet-in-drought": {
@@ -199326,15 +199281,12 @@
   },
   "oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics/"
-   ],
+   "errors": [],
    "fingerprint": "6df989f693f4f891",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oseledets multiplicative ergodic theorem and Lyapunov spectra in random dynamics"
   },
   "oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories": {
@@ -204304,15 +204256,12 @@
   },
   "patterson-sullivan-measures-and-limit-sets-of-kleinian-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/patterson-sullivan-measures-and-limit-sets-of-kleinian-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/patterson-sullivan-measures-and-limit-sets-of-kleinian-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/patterson-sullivan-measures-and-limit-sets-of-kleinian-groups/"
-   ],
+   "errors": [],
    "fingerprint": "727941ff5d677a58",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Patterson Sullivan measures and limit sets of Kleinian groups"
   },
   "pau-brasil-export-poetry-ready-made-phrases-review": {
@@ -207233,15 +207182,12 @@
   },
   "pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories/"
-   ],
+   "errors": [],
    "fingerprint": "c3c0d98d17f048a0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pesin theory and Lyapunov exponents along nonuniformly hyperbolic trajectories"
   },
   "pest-control-notices-english-bait-stations-reentry": {
@@ -282512,7 +282458,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T07:03:27Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286568,7 +286514,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T07:03:27Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297294,7 +297240,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T07:03:27Z",
+   "checked_at": "2026-12-29T07:07:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

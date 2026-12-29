@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 04:03:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 04:07:54 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23984
+- catalogo_total: 25453
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 04:03:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 19758
+- restantes: 20935
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 19758
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20935
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 04:03:27 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing
-- titulo: Handicap systems for mixed skill in streamed playthroughs with audiences: When feedback timing changes learning curves
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing/
+### PASS grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves
+- titulo: Grothendieck Riemann Roch theorem and Chern characters on coherent sheaves
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves/
 - erro: nenhum
 
-### PASS adams-spectral-sequence-and-stable-homotopy-groups-of-spheres
-- titulo: Adams spectral sequence and stable homotopy groups of spheres
+### PASS hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles
+- titulo: Hamilton Jacobi equation and viscosity solutions on cotangent bundles
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/adams-spectral-sequence-and-stable-homotopy-groups-of-spheres/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles/
 - erro: nenhum
 
-### PASS alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics
-- titulo: Alon combinatorial Nullstellensatz and polynomial method in combinatorics
+### PASS hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds
+- titulo: Hirzebruch signature theorem and Pontryagin numbers on oriented manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds/
 - erro: nenhum
 
-### PASS anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories
-- titulo: Anosov closing lemma and periodic orbits near recurrent trajectories
+### PASS kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation
+- titulo: KAM theorem and persistence of quasiperiodic tori under perturbation
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation/
 - erro: nenhum
 
-### PASS arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds
-- titulo: Arnold conjecture and Hamiltonian periodic orbits on symplectic manifolds
+### PASS kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products
+- titulo: Kingman subadditive ergodic theorem and growth rates of random products
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products/
 - erro: nenhum
 
-### PASS aubry-mather-theory-and-minimizing-measures-on-torus-dynamics
-- titulo: Aubry Mather theory and minimizing measures on torus dynamics
+### PASS kunneth-theorem-and-tensor-products-in-homology-computations
+- titulo: Kunneth theorem and tensor products in homology computations
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/aubry-mather-theory-and-minimizing-measures-on-torus-dynamics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kunneth-theorem-and-tensor-products-in-homology-computations/
 - erro: nenhum
 
-### PASS balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models
-- titulo: Balog Szemeredi Gowers theorem and additive energy in graph models
+### PASS lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds
+- titulo: Lax Oleinik semigroup and weak KAM theory on compact manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds/
 - erro: nenhum
 
-### PASS blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares
-- titulo: Blakers Massey theorem and connectivity of homotopy pushout squares
+### PASS ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds
+- titulo: Ledrappier Young formula and entropy dimension along unstable manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds/
 - erro: nenhum
 
-### PASS bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics
-- titulo: Bourgain Furstenberg Katz Tao sum product estimates in arithmetic combinatorics
+### PASS legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics
+- titulo: Legendre transform and convex conjugates in Hamiltonian mechanics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics/
 - erro: nenhum
 
-### PASS bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems
-- titulo: Bowen pressure and dimension theory in conformal dynamical systems
+### PASS leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces
+- titulo: Leray spectral sequence and sheaf cohomology on paracompact spaces
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces/
 - erro: nenhum
 
-### PASS cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups
-- titulo: Cauchy Davenport theorem and sumset lower bounds in cyclic groups
+### PASS margulis-measure-and-orbit-closures-in-homogeneous-dynamics
+- titulo: Margulis measure and orbit closures in homogeneous dynamics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-measure-and-orbit-closures-in-homogeneous-dynamics/
 - erro: nenhum
 
-### PASS chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems
-- titulo: Chevalley Warning theorem and zeros of polynomials over prime residue systems
+### PASS mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology
+- titulo: Mayer Vietoris sequence and homology of unions in algebraic topology
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology/
 - erro: nenhum
 
-### PASS dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions
-- titulo: Dani Margulis linearization and recurrence estimates near cusp excursions
+### PASS morse-lemma-and-critical-points-on-smooth-manifolds
+- titulo: Morse lemma and critical points on smooth manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/morse-lemma-and-critical-points-on-smooth-manifolds/
 - erro: nenhum
 
-### PASS donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections
-- titulo: Donaldson polynomial invariants and moduli spaces of anti self dual connections
+### PASS moser-theorem-and-volume-preserving-maps-between-compact-domains
+- titulo: Moser theorem and volume preserving maps between compact domains
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/moser-theorem-and-volume-preserving-maps-between-compact-domains/
 - erro: nenhum
 
-### PASS eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras
-- titulo: Eilenberg Moore spectral sequence and Tor terms over graded algebras
+### PASS mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces
+- titulo: Mozes Shah theorem and equidistribution of expanding translates on homogeneous spaces
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces/
 - erro: nenhum
 
-### PASS erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic
-- titulo: Erdos Heilbronn problem and restricted sumsets in modular arithmetic
+### PASS oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics
+- titulo: Oseledets multiplicative ergodic theorem and Lyapunov spectra in random dynamics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics/
 - erro: nenhum
 
-### PASS freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory
-- titulo: Freudenthal suspension theorem and stable range in homotopy theory
+### PASS patterson-sullivan-measures-and-limit-sets-of-kleinian-groups
+- titulo: Patterson Sullivan measures and limit sets of Kleinian groups
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/patterson-sullivan-measures-and-limit-sets-of-kleinian-groups/
 - erro: nenhum
 
-### PASS furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices
-- titulo: Furstenberg Kesten theorem and top Lyapunov exponent of random matrices
+### PASS pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories
+- titulo: Pesin theory and Lyapunov exponents along nonuniformly hyperbolic trajectories
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories/
 - erro: nenhum
