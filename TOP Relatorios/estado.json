@@ -5,6 +5,12 @@
   "papers": 24534
  },
  "erros": {
+  "3b4a2a4a2de4af2a": {
+   "primeiro": "2026-12-29",
+   "regra": "verificador-rodada",
+   "top": 3,
+   "ultimo_relatorio": "2026-12-29"
+  },
   "a32a98442549485f": {
    "primeiro": "2026-12-28",
    "regra": "programas-com-indice",
@@ -36,8 +42,8 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "a149ed266a34a1e5f5772a073126cebf24d3125300a27cc4be188e6e80617ada",
- "impressao_anterior": "30a4898c07fe6de09e28ca915cf9b212523f960554a8bb7c5ec21238224c4fc4",
+ "impressao": "0506eb36aad8b89a76699bf91be8c8c3b28fcf64787594058e17a3657ce66b02",
+ "impressao_anterior": "a149ed266a34a1e5f5772a073126cebf24d3125300a27cc4be188e6e80617ada",
  "quarentena": {},
  "resumo": {
   "1": [
@@ -151,7 +157,7 @@
    true
   ],
   "3": [
-   true,
+   false,
    true,
    true
   ],
