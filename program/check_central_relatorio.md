@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 02:24:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 02:28:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25267
+- catalogo_total: 25288
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 02:24:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20947
+- restantes: 20950
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20947
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20950
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 02:24:29 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS aquarium-bubble-lift-filter-pumping
-- titulo: Bubble Lift Pumps Circulating Aquarium Filter Water
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/aquarium-bubble-lift-filter-pumping/
-- erro: nenhum
-
-### PASS redox-potential-steel-surface-film-safety-margins
-- titulo: Redox potential in steel surface film: safety margins
+### PASS reaction-order-landfill-leachate-concentration-dependence
+- titulo: Reaction order in landfill leachate: concentration dependence
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-steel-surface-film-safety-margins/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-landfill-leachate-concentration-dependence/
 - erro: nenhum
 
-### PASS shadow-stick-seasons-model-assessment
-- titulo: Shadow Stick Measurements Assessing Seasons Models
+### PASS agrivoltaic-shade-lettuce-yield-trials
+- titulo: Agrivoltaic Shade Patterns and Lettuce Yield Outcomes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/shadow-stick-seasons-model-assessment/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/agrivoltaic-shade-lettuce-yield-trials/
 - erro: nenhum
 
-### PASS circuit-bulb-ranking-diagnostic-tasks
-- titulo: Bulb Ranking Tasks Diagnosing Circuit Reasoning Gaps
+### PASS aircrew-cosmic-ray-dose-polar-routes
+- titulo: Cosmic Ray Dose Accumulated by Aircrew on Polar Routes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/circuit-bulb-ranking-diagnostic-tasks/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/aircrew-cosmic-ray-dose-polar-routes/
 - erro: nenhum
 
-### PASS pendulum-bob-mass-misconception-laboratory
-- titulo: Testing the Pendulum Bob Mass Misconception in Class
+### PASS granite-countertop-radon-emanation-kitchens
+- titulo: Radon Emanation From Granite Kitchen Countertops Measured
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/pendulum-bob-mass-misconception-laboratory/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/granite-countertop-radon-emanation-kitchens/
 - erro: nenhum
 
-### PASS stellar-flare-exoplanet-atmosphere-erosion
-- titulo: Stellar Flares Eroding Close-In Exoplanet Atmospheres
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stellar-flare-exoplanet-atmosphere-erosion/
-- erro: nenhum
-
-### PASS rain-gauge-wind-undercatch-correction-factors
-- titulo: Wind Undercatch Biasing Rain Gauge Totals Downward
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/rain-gauge-wind-undercatch-correction-factors/
-- erro: nenhum
-
-### PASS hydrolysis-coral-reef-water-interference-effects
-- titulo: Hydrolysis in coral reef water: interference effects
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-coral-reef-water-interference-effects/
-- erro: nenhum
-
-### PASS kitchen-scale-load-cell-creep-drift
-- titulo: Load Cell Creep Drifting Kitchen Scale Readings
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/kitchen-scale-load-cell-creep-drift/
-- erro: nenhum
-
-### PASS lunar-libration-observing-window-cycles
-- titulo: Lunar Libration Cycles Opening Hidden Limb Regions
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/lunar-libration-observing-window-cycles/
-- erro: nenhum
-
-### PASS input-buffering-remembered-presses-action-game-controls
-- titulo: The remembered press: how games forgive early inputs
+### PASS daily-quest-reset-clocks-streaks-appointment-design
+- titulo: The midnight appointment: reset clocks, streaks and the design of daily quests
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/
+- url: https://andradepsa.github.io/dragonfly-game/articles/daily-quest-reset-clocks-streaks-appointment-design/
 - erro: nenhum
 
-### PASS asteroid-occultation-star-shadow-timing
-- titulo: Timing Asteroid Shadows Crossing Distant Stars
+### PASS dental-cone-beam-collimation-dose-reduction
+- titulo: Collimation Shrinking Dental Cone-Beam Scan Dose
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-occultation-star-shadow-timing/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/dental-cone-beam-collimation-dose-reduction/
 - erro: nenhum
 
-### PASS induction-cooktop-pan-detection-coil-sensing
-- titulo: Induction Cooktop Coils Sensing Pan Presence and Size
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/induction-cooktop-pan-detection-coil-sensing/
-- erro: nenhum
-
-### PASS solubility-equilibrium-river-estuary-ageing-and-degradation
-- titulo: Solubility equilibrium in river estuary: ageing and degradation
+### PASS combustion-chemistry-battery-electrolyte-temperature-dependence
+- titulo: Combustion chemistry in battery electrolyte: temperature dependence
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-river-estuary-ageing-and-degradation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-battery-electrolyte-temperature-dependence/
 - erro: nenhum
 
-### PASS ceiling-fan-capacitor-speed-tap-switching
-- titulo: Capacitor Taps Setting Ceiling Fan Speed Steps
+### PASS solar-chimney-courtyard-ventilation-houses
+- titulo: Solar Chimneys Driving Courtyard Ventilation Without Fans
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ceiling-fan-capacitor-speed-tap-switching/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-chimney-courtyard-ventilation-houses/
 - erro: nenhum
 
-### PASS geothermal-borehole-spacing-thermal-interference
-- titulo: Borehole Spacing Preventing Thermal Interference in Heat Pumps
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/geothermal-borehole-spacing-thermal-interference/
-- erro: nenhum
-
-### PASS catalysis-glacier-meltwater-scale-up-constraints
-- titulo: Catalysis in glacier meltwater: scale-up constraints
+### PASS molecular-diffusion-aluminium-alloy-surface-ph-dependence
+- titulo: Molecular diffusion in aluminium alloy surface: pH dependence
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-glacier-meltwater-scale-up-constraints/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-aluminium-alloy-surface-ph-dependence/
 - erro: nenhum
 
-### PASS tidal-lagoon-sluice-generation-windows
-- titulo: Tidal Lagoon Sluices Timing Generation to Grid Demand
+### PASS molecular-polarity-cement-pore-solution-calibration-strategy
+- titulo: Molecular polarity in cement pore solution: calibration strategy
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-polarity-cement-pore-solution-calibration-strategy/
+- erro: nenhum
+
+### PASS straw-bale-wall-moisture-buffering-homes
+- titulo: Straw Bale Walls Buffering Indoor Humidity and Temperature
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tidal-lagoon-sluice-generation-windows/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/straw-bale-wall-moisture-buffering-homes/
+- erro: nenhum
+
+### PASS phase-change-wax-greenhouse-night-heating
+- titulo: Phase-Change Wax Stores Releasing Greenhouse Heat Overnight
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/phase-change-wax-greenhouse-night-heating/
+- erro: nenhum
+
+### PASS membrane-transport-industrial-wastewater-detection-limits
+- titulo: Membrane transport in industrial wastewater: detection limits
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/membrane-transport-industrial-wastewater-detection-limits/
+- erro: nenhum
+
+### PASS isotope-fractionation-silica-gel-calibration-strategy
+- titulo: Isotope fractionation in silica gel: calibration strategy
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/isotope-fractionation-silica-gel-calibration-strategy/
+- erro: nenhum
+
+### PASS surface-tension-industrial-wastewater-energy-cost
+- titulo: Surface tension in industrial wastewater: energy cost
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/surface-tension-industrial-wastewater-energy-cost/
+- erro: nenhum
+
+### PASS gas-solubility-industrial-wastewater-temperature-dependence
+- titulo: Gas solubility in industrial wastewater: temperature dependence
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gas-solubility-industrial-wastewater-temperature-dependence/
+- erro: nenhum
+
+### PASS buffer-capacity-textile-dye-bath-energy-cost
+- titulo: Buffer capacity in textile dye bath: energy cost
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-textile-dye-bath-energy-cost/
+- erro: nenhum
+
+### PASS electrolyte-conductivity-blood-plasma-temporal-variability
+- titulo: Electrolyte conductivity in blood plasma: temporal variability
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/electrolyte-conductivity-blood-plasma-temporal-variability/
 - erro: nenhum

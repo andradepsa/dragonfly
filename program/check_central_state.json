@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25267,
+  "catalog_total": 25288,
   "checked_total": 24472,
-  "failed": 20147,
-  "passed": 4325,
-  "remaining_never_checked": 795,
-  "updated_at": "2026-12-29T05:24:29Z"
+  "failed": 20129,
+  "passed": 4343,
+  "remaining_never_checked": 816,
+  "updated_at": "2026-12-29T05:28:57Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -9062,15 +9062,12 @@
   },
   "agrivoltaic-shade-lettuce-yield-trials": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/agrivoltaic-shade-lettuce-yield-trials/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/agrivoltaic-shade-lettuce-yield-trials/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/agrivoltaic-shade-lettuce-yield-trials/"
-   ],
+   "errors": [],
    "fingerprint": "986bb13891f5e96e",
    "published_at": "2026-12-24T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agrivoltaic Shade Patterns and Lettuce Yield Outcomes"
   },
   "agrivoltaics-crop-shading-solar-sharing": {
@@ -9983,15 +9980,12 @@
   },
   "aircrew-cosmic-ray-dose-polar-routes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/aircrew-cosmic-ray-dose-polar-routes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/aircrew-cosmic-ray-dose-polar-routes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/aircrew-cosmic-ray-dose-polar-routes/"
-   ],
+   "errors": [],
    "fingerprint": "edb5c1d1faf1d530",
    "published_at": "2026-12-24T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cosmic Ray Dose Accumulated by Aircrew on Polar Routes"
   },
   "airing-woollen-blankets-on-a-balcony-railing-weekly": {
@@ -13713,7 +13707,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T05:24:29Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31641,7 +31635,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T05:24:29Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -45292,15 +45286,12 @@
   },
   "buffer-capacity-textile-dye-bath-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-textile-dye-bath-energy-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-textile-dye-bath-energy-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-textile-dye-bath-energy-cost/"
-   ],
+   "errors": [],
    "fingerprint": "cda3586d686f0cf9",
    "published_at": "2026-12-24T20:21:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buffer capacity in textile dye bath: energy cost"
   },
   "buffer-solutions-bench-standards": {
@@ -68562,15 +68553,12 @@
   },
   "combustion-chemistry-battery-electrolyte-temperature-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-battery-electrolyte-temperature-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-battery-electrolyte-temperature-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-battery-electrolyte-temperature-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "4c72730624883df2",
    "published_at": "2026-12-24T20:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Combustion chemistry in battery electrolyte: temperature dependence"
   },
   "combustion-chemistry-zeolite-bed-measurement-uncertainty": {
@@ -81949,15 +81937,12 @@
   },
   "daily-quest-reset-clocks-streaks-appointment-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/daily-quest-reset-clocks-streaks-appointment-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/daily-quest-reset-clocks-streaks-appointment-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/daily-quest-reset-clocks-streaks-appointment-design/"
-   ],
+   "errors": [],
    "fingerprint": "150d2ff3329b4f1e",
    "published_at": "2026-12-24T20:33:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The midnight appointment: reset clocks, streaks and the design of daily quests"
   },
   "daily-word-puzzle-streaks-grace-days-loss-aversion": {
@@ -86625,15 +86610,12 @@
   },
   "dental-cone-beam-collimation-dose-reduction": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/dental-cone-beam-collimation-dose-reduction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/dental-cone-beam-collimation-dose-reduction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/dental-cone-beam-collimation-dose-reduction/"
-   ],
+   "errors": [],
    "fingerprint": "f77f30c84774550b",
    "published_at": "2026-12-24T20:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Collimation Shrinking Dental Cone-Beam Scan Dose"
   },
   "dental-hygienists-and-the-shame-patients-bring-to-the-chair": {
@@ -99156,15 +99138,12 @@
   },
   "electrolyte-conductivity-blood-plasma-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electrolyte-conductivity-blood-plasma-temporal-variability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/electrolyte-conductivity-blood-plasma-temporal-variability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/electrolyte-conductivity-blood-plasma-temporal-variability/"
-   ],
+   "errors": [],
    "fingerprint": "b2640578d0f6ba5a",
    "published_at": "2026-12-24T20:20:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electrolyte conductivity in blood plasma: temporal variability"
   },
   "electromagnetic-waves-hertz-radio": {
@@ -111564,7 +111543,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T05:24:29Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -124432,15 +124411,12 @@
   },
   "gas-solubility-industrial-wastewater-temperature-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gas-solubility-industrial-wastewater-temperature-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/gas-solubility-industrial-wastewater-temperature-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/gas-solubility-industrial-wastewater-temperature-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "058292e0d7aaa3ea",
    "published_at": "2026-12-24T20:23:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gas solubility in industrial wastewater: temperature dependence"
   },
   "gas-vesicles-regulating-buoyancy-in-planktonic-cyanobacteria-colonies": {
@@ -130825,15 +130801,12 @@
   },
   "granite-countertop-radon-emanation-kitchens": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/granite-countertop-radon-emanation-kitchens/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/granite-countertop-radon-emanation-kitchens/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/granite-countertop-radon-emanation-kitchens/"
-   ],
+   "errors": [],
    "fingerprint": "a4d716fab1460f58",
    "published_at": "2026-12-24T20:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Radon Emanation From Granite Kitchen Countertops Measured"
   },
   "granite-worktop-oil-staining-sealant-failure-chemistry-review": {
@@ -152787,15 +152760,12 @@
   },
   "isotope-fractionation-silica-gel-calibration-strategy": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/isotope-fractionation-silica-gel-calibration-strategy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/isotope-fractionation-silica-gel-calibration-strategy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/isotope-fractionation-silica-gel-calibration-strategy/"
-   ],
+   "errors": [],
    "fingerprint": "c1c8d0c0a104301b",
    "published_at": "2026-12-24T20:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Isotope fractionation in silica gel: calibration strategy"
   },
   "israel-1948-nakba-two-families-same-street-history-review": {
@@ -175690,7 +175660,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T05:24:29Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -177823,15 +177793,12 @@
   },
   "membrane-transport-industrial-wastewater-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/membrane-transport-industrial-wastewater-detection-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/membrane-transport-industrial-wastewater-detection-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/membrane-transport-industrial-wastewater-detection-limits/"
-   ],
+   "errors": [],
    "fingerprint": "b05b53d822153bb7",
    "published_at": "2026-12-24T20:29:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Membrane transport in industrial wastewater: detection limits"
   },
   "meme-captions-and-meaning-that-travels-without-its-picture": {
@@ -183301,15 +183268,12 @@
   },
   "molecular-diffusion-aluminium-alloy-surface-ph-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-aluminium-alloy-surface-ph-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-aluminium-alloy-surface-ph-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-aluminium-alloy-surface-ph-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "3f63d1c57d20f7b7",
    "published_at": "2026-12-24T20:31:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Molecular diffusion in aluminium alloy surface: pH dependence"
   },
   "molecular-diffusion-paper-pulp-liquor-modelling-assumptions": {
@@ -183353,15 +183317,12 @@
   },
   "molecular-polarity-cement-pore-solution-calibration-strategy": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-polarity-cement-pore-solution-calibration-strategy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-polarity-cement-pore-solution-calibration-strategy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-polarity-cement-pore-solution-calibration-strategy/"
-   ],
+   "errors": [],
    "fingerprint": "a1b0feec86f59149",
    "published_at": "2026-12-24T20:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Molecular polarity in cement pore solution: calibration strategy"
   },
   "moliere-tartuffe-hypocrisy-household-comedy-drama-review": {
@@ -208350,15 +208311,12 @@
   },
   "phase-change-wax-greenhouse-night-heating": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/phase-change-wax-greenhouse-night-heating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/phase-change-wax-greenhouse-night-heating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/phase-change-wax-greenhouse-night-heating/"
-   ],
+   "errors": [],
    "fingerprint": "272d89b60db64634",
    "published_at": "2026-12-24T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Phase-Change Wax Stores Releasing Greenhouse Heat Overnight"
   },
   "phase-diagrams-eutectic-azeotrope": {
@@ -227698,15 +227656,12 @@
   },
   "reaction-order-landfill-leachate-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-landfill-leachate-concentration-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-landfill-leachate-concentration-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-landfill-leachate-concentration-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "1532bb256a88f42b",
    "published_at": "2026-12-24T20:36:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reaction order in landfill leachate: concentration dependence"
   },
   "reaction-order-petroleum-reservoir-detection-limits": {
@@ -259135,15 +259090,12 @@
   },
   "solar-chimney-courtyard-ventilation-houses": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-chimney-courtyard-ventilation-houses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/solar-chimney-courtyard-ventilation-houses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/solar-chimney-courtyard-ventilation-houses/"
-   ],
+   "errors": [],
    "fingerprint": "402ed3bd3c4cfa03",
    "published_at": "2026-12-24T20:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solar Chimneys Driving Courtyard Ventilation Without Fans"
   },
   "solar-chimney-tower-updraft-and-turbine-pressure-drop": {
@@ -266962,15 +266914,12 @@
   },
   "straw-bale-wall-moisture-buffering-homes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/straw-bale-wall-moisture-buffering-homes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/straw-bale-wall-moisture-buffering-homes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/straw-bale-wall-moisture-buffering-homes/"
-   ],
+   "errors": [],
    "fingerprint": "9827690a624e8157",
    "published_at": "2026-12-24T20:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Straw Bale Walls Buffering Indoor Humidity and Temperature"
   },
   "straw-man-arguments-charity-interpretation-debate": {
@@ -271140,15 +271089,12 @@
   },
   "surface-tension-industrial-wastewater-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/surface-tension-industrial-wastewater-energy-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/surface-tension-industrial-wastewater-energy-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/surface-tension-industrial-wastewater-energy-cost/"
-   ],
+   "errors": [],
    "fingerprint": "b555a81a441260d1",
    "published_at": "2026-12-24T20:24:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Surface tension in industrial wastewater: energy cost"
   },
   "surfactant-micelle-detergent-cleaning": {
@@ -283013,7 +282959,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T05:24:29Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287072,7 +287018,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T05:24:29Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297822,7 +297768,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T05:24:29Z",
+   "checked_at": "2026-12-29T05:28:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
