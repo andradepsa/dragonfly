@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25832,
+  "catalog_total": 25837,
   "checked_total": 24472,
-  "failed": 19101,
-  "passed": 5371,
-  "remaining_never_checked": 1360,
-  "updated_at": "2026-12-29T16:40:17Z"
+  "failed": 19076,
+  "passed": 5396,
+  "remaining_never_checked": 1365,
+  "updated_at": "2026-12-29T16:54:09Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -425,15 +425,12 @@
   },
   "a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou/"
-   ],
+   "errors": [],
    "fingerprint": "7e005b526dfbc55f",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A caged bird singing against clipped wings in a memoir by Maya Angelou"
   },
   "a-caminho-de-trajectory-phrase-portuguese": {
@@ -654,15 +651,12 @@
   },
   "a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman/"
-   ],
+   "errors": [],
    "fingerprint": "bd3a6068b5868f3a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A child asking what grass is in a catalogue poem by Walt Whitman"
   },
   "a-child-burying-a-dead-sparrow-with-stones-and-a-spoken-name": {
@@ -988,15 +982,12 @@
   },
   "a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge/"
-   ],
+   "errors": [],
    "fingerprint": "7794781095f23ec0",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A dome decreed beside a sacred river in a dream poem by Samuel Taylor Coleridge"
   },
   "a-driving-examiner-judging-a-nervous-candidate-who-mounts-the-curb": {
@@ -3170,15 +3161,12 @@
   },
   "a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni/"
-   ],
+   "errors": [],
    "fingerprint": "9ebefb4ee51331f4",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A servant carrying soup between two masters at an inn in a comedy by Carlo Goldoni"
   },
   "a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock": {
@@ -3307,15 +3295,12 @@
   },
   "a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus/"
-   ],
+   "errors": [],
    "fingerprint": "460a273ac1099eaf",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A sparrow mourned beyond a thousand kisses in poems by Catullus"
   },
   "a-star-evacuation-routing-for-a-multi-building-school-campus": {
@@ -10534,15 +10519,12 @@
   },
   "alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa/"
-   ],
+   "errors": [],
    "fingerprint": "dc0135f7c256f80c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alberto Caeiro watching sheep without metaphysics in poems by Fernando Pessoa"
   },
   "albino-magaia-malungate-war-report": {
@@ -14400,15 +14382,12 @@
   },
   "an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson/"
-   ],
+   "errors": [],
    "fingerprint": "e4195f621ef06c49",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An aged king urging mariners toward sunset in a monologue by Alfred Tennyson"
   },
   "an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered": {
@@ -15776,15 +15755,12 @@
   },
   "anglers-waiting-along-a-riverbank-in-a-weekend-contest": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/anglers-waiting-along-a-riverbank-in-a-weekend-contest/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/anglers-waiting-along-a-riverbank-in-a-weekend-contest/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/anglers-waiting-along-a-riverbank-in-a-weekend-contest/"
-   ],
+   "errors": [],
    "fingerprint": "ba28beceb7eb9e5b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anglers waiting along a riverbank in a weekend contest"
   },
   "anglo-russian-convention-1907-persia-afghanistan-tibet": {
@@ -33109,15 +33085,12 @@
   },
   "belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope/"
-   ],
+   "errors": [],
    "fingerprint": "ba1df5a5eab5678b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Belinda losing a lock at Hampton Court in a mock epic by Alexander Pope"
   },
   "belisario-penna-rural-sanitation-pro-sanitation-league-1918-1920": {
@@ -43528,15 +43501,12 @@
   },
   "bricklayers-raising-a-garden-wall-along-a-suburban-lane": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/bricklayers-raising-a-garden-wall-along-a-suburban-lane/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/bricklayers-raising-a-garden-wall-along-a-suburban-lane/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/bricklayers-raising-a-garden-wall-along-a-suburban-lane/"
-   ],
+   "errors": [],
    "fingerprint": "984ce911551d4f77",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bricklayers raising a garden wall along a suburban lane"
   },
   "bricolage-levi-strauss-myth-fan-making": {
@@ -64878,15 +64848,12 @@
   },
   "clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus/"
-   ],
+   "errors": [],
    "fingerprint": "de32087999347a71",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clytemnestra spreading purple cloth under a returning king in Agamemnon by Aeschylus"
   },
   "cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics": {
@@ -69997,15 +69964,12 @@
   },
   "compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne/"
-   ],
+   "errors": [],
    "fingerprint": "fd1539a20d761216",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Compass legs leaning toward a returning lover in a parting poem by John Donne"
   },
   "compass-magnetic-north-forest-trail": {
@@ -81714,15 +81678,12 @@
   },
   "daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid/"
-   ],
+   "errors": [],
    "fingerprint": "58247056f75ac253",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Daphne turning bark and branch beside a river in Metamorphoses by Ovid"
   },
   "daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment": {
@@ -84775,15 +84736,12 @@
   },
   "del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro/"
-   ],
+   "errors": [],
    "fingerprint": "dca47db8d3edbf5e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Del Jordan watching a mother sell encyclopedias in stories by Alice Munro"
   },
   "delag-zeppelin-commercial-airship-services-germany-1909-1914": {
@@ -106269,15 +106227,12 @@
   },
   "etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola/"
-   ],
+   "errors": [],
    "fingerprint": "fc61d58a491ee281",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Etienne descending into a coal mine at dawn in Germinal by Emile Zola"
   },
   "etruscan-tombs-metal-trade-central-italy-cities": {
@@ -123048,15 +123003,12 @@
   },
   "gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais/"
-   ],
+   "errors": [],
    "fingerprint": "be460982dc28f0a2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gargantua drowning Parisians under a giant mare in a satire by Francois Rabelais"
   },
   "garifuna-deportation-roatan-st-vincent": {
@@ -134782,15 +134734,12 @@
   },
   "handbell-teams-rehearsing-changes-in-a-vestry-on-tuesday-evenings": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/handbell-teams-rehearsing-changes-in-a-vestry-on-tuesday-evenings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/handbell-teams-rehearsing-changes-in-a-vestry-on-tuesday-evenings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/handbell-teams-rehearsing-changes-in-a-vestry-on-tuesday-evenings/"
-   ],
+   "errors": [],
    "fingerprint": "988d3995d3850cf3",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Handbell teams rehearsing changes in a vestry on Tuesday evenings"
   },
   "handbrake-drift-entry-weight-transfer-front-grip-recovery-racing-design": {
@@ -144804,15 +144753,12 @@
   },
   "icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden/"
-   ],
+   "errors": [],
    "fingerprint": "344ca4661d75af31",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Icarus splashing unnoticed beside a ploughman in a poem by W H Auden"
   },
   "ice-block-melting-fruit-juice-calorimetry-temperature-review": {
@@ -168556,15 +168502,12 @@
   },
   "lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes/"
-   ],
+   "errors": [],
    "fingerprint": "1177353008e78339",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lysistrata gathering women to bar a treasury in a comedy by Aristophanes"
   },
   "lysosomal-acidification-v-atpase-proton-pumping": {
@@ -176367,15 +176310,12 @@
   },
   "memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth/"
-   ],
+   "errors": [],
    "fingerprint": "b3ffb7bd6d635903",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Memory of Wye banks sustaining a traveller in a lyric by William Wordsworth"
   },
   "memory-palace-spatial-cognition-recall": {
@@ -178397,15 +178337,12 @@
   },
   "mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers/"
-   ],
+   "errors": [],
    "fingerprint": "30335331d82d8e93",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mick Kelly listening to music through a boarding house wall in a novel by Carson McCullers"
   },
   "micos-cristae-junctions-inner-membrane-architecture": {
@@ -179059,15 +178996,12 @@
   },
   "midwives-visiting-new-mothers-in-terraced-streets-after-birth": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/midwives-visiting-new-mothers-in-terraced-streets-after-birth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/midwives-visiting-new-mothers-in-terraced-streets-after-birth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/midwives-visiting-new-mothers-in-terraced-streets-after-birth/"
-   ],
+   "errors": [],
    "fingerprint": "97d37a4a216e77da",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Midwives visiting new mothers in terraced streets after birth"
   },
   "mignolo-decolonial-option-border-thinking-and-coloniality": {
@@ -280875,15 +280809,12 @@
   },
   "tram-drivers-exchanging-route-notes-in-a-canteen-between-runs": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/tram-drivers-exchanging-route-notes-in-a-canteen-between-runs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/tram-drivers-exchanging-route-notes-in-a-canteen-between-runs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/tram-drivers-exchanging-route-notes-in-a-canteen-between-runs/"
-   ],
+   "errors": [],
    "fingerprint": "963af5a05fe780c2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tram drivers exchanging route notes in a canteen between runs"
   },
   "tram-drivers-record-a-serial-audio-novella-between-depot-announcements-and-rain": {
@@ -292106,15 +292037,12 @@
   },
   "volunteer-drivers-taking-elders-to-a-day-centre-each-week": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-drivers-taking-elders-to-a-day-centre-each-week/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-drivers-taking-elders-to-a-day-centre-each-week/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-drivers-taking-elders-to-a-day-centre-each-week/"
-   ],
+   "errors": [],
    "fingerprint": "676374bb15c71b43",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volunteer drivers taking elders to a day centre each week"
   },
   "volunteer-firefighter-recruitment-retention-belonging-risk-sociology": {
@@ -295056,15 +294984,12 @@
   },
   "weavers-threading-looms-in-a-mill-converted-to-studios": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/weavers-threading-looms-in-a-mill-converted-to-studios/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T16:54:09Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/weavers-threading-looms-in-a-mill-converted-to-studios/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/weavers-threading-looms-in-a-mill-converted-to-studios/"
-   ],
+   "errors": [],
    "fingerprint": "abda8ade9b54a18d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weavers threading looms in a mill converted to studios"
   },
   "weaving-coppice-rods-into-a-shelter-for-kitchen-garden-beds": {
