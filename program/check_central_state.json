@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25455,
+  "catalog_total": 25456,
   "checked_total": 24472,
-  "failed": 19949,
-  "passed": 4523,
-  "remaining_never_checked": 983,
-  "updated_at": "2026-12-29T07:10:07Z"
+  "failed": 19931,
+  "passed": 4541,
+  "remaining_never_checked": 984,
+  "updated_at": "2026-12-29T07:14:32Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -935,15 +935,12 @@
   },
   "a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour/"
-   ],
+   "errors": [],
    "fingerprint": "6e4920fd6db03ace",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A deriva and the small boat turning slowly beyond a harbour"
   },
   "a-derived-fable-races-a-tortoise-courier-through-avenue-traffic-at-rush-hour": {
@@ -2517,15 +2514,12 @@
   },
   "a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open/"
-   ],
+   "errors": [],
    "fingerprint": "8682e5fffe6996cd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A pe and the walkers crossing a market square before the stalls open"
   },
   "a-pharmacist-refusing-antibiotics-to-a-patient-without-a-prescription": {
@@ -4698,15 +4692,12 @@
   },
   "abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range/"
-   ],
+   "errors": [],
    "fingerprint": "6b0a614e523875b9",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Abrir mao and the striker passing instead of shooting from close range"
   },
   "abrir-o-jogo-and-the-confession-that-clears-a-locker-room": {
@@ -10861,15 +10852,12 @@
   },
   "alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper/"
-   ],
+   "errors": [],
    "fingerprint": "a5b63e4e7484ce90",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alem de and the cook adding herbs beyond salt and pepper"
   },
   "alem-disso-additive-product-descriptions-portuguese": {
@@ -13686,7 +13674,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T07:10:07Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -18183,15 +18171,12 @@
   },
   "ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone/"
-   ],
+   "errors": [],
    "fingerprint": "205903fd2dfbfd80",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ao mesmo tempo and the cook stirring soup while answering a ringing telephone"
   },
   "ao-passo-que-contrastive-clause-portuguese": {
@@ -18235,15 +18220,12 @@
   },
   "ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge/"
-   ],
+   "errors": [],
    "fingerprint": "db7bd4f4addfd8a7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ao vivo and the reporter describing rising water beside a bridge"
   },
   "ao3-tagging-folksonomy-discovery-warnings": {
@@ -23840,15 +23822,12 @@
   },
   "ate-logo-and-the-neighbours-waving-from-a-gate-after-supper": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ate-logo-and-the-neighbours-waving-from-a-gate-after-supper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/ate-logo-and-the-neighbours-waving-from-a-gate-after-supper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/ate-logo-and-the-neighbours-waving-from-a-gate-after-supper/"
-   ],
+   "errors": [],
    "fingerprint": "2b51fba3b6fcd88e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ate logo and the neighbours waving from a gate after supper"
   },
   "ate-mesmo-and-the-sceptic-converted-by-a-street-performance": {
@@ -31575,7 +31554,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T07:10:07Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -91960,15 +91939,12 @@
   },
   "dold-thom-theorem-and-homotopy-groups-of-symmetric-products": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dold-thom-theorem-and-homotopy-groups-of-symmetric-products/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/dold-thom-theorem-and-homotopy-groups-of-symmetric-products/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/dold-thom-theorem-and-homotopy-groups-of-symmetric-products/"
-   ],
+   "errors": [],
    "fingerprint": "55614190a0e45a1f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dold Thom theorem and homotopy groups of symmetric products"
   },
   "doliolid-jet-propulsion-alternating-generations-plankton": {
@@ -111345,7 +111321,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T07:10:07Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -157801,15 +157777,12 @@
   },
   "kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups/"
-   ],
+   "errors": [],
    "fingerprint": "2c01f4136db537d4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kneser theorem and stabilizers of sumsets in abelian groups"
   },
   "knife-grinders-treadle-wheels-and-the-sharpening-round-of-kitchen-doors": {
@@ -175315,7 +175288,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T07:10:07Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -215017,15 +214990,12 @@
   },
   "pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "d8029578729f9f86",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pontryagin Thom construction and cobordism classes of embedded manifolds"
   },
   "pool-chlorine-test-strip-chart-colour-blind-attendant": {
@@ -242288,15 +242258,12 @@
   },
   "sard-theorem-and-measure-zero-images-of-critical-values": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sard-theorem-and-measure-zero-images-of-critical-values/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sard-theorem-and-measure-zero-images-of-critical-values/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sard-theorem-and-measure-zero-images-of-critical-values/"
-   ],
+   "errors": [],
    "fingerprint": "b1a5c4a95d1c01a3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sard theorem and measure zero images of critical values"
   },
   "sardine-cannery-piece-rates-and-tinplate-supply-in-concarneau": {
@@ -248553,15 +248520,12 @@
   },
   "seiberg-witten-equations-and-monopole-invariants-on-four-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seiberg-witten-equations-and-monopole-invariants-on-four-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/seiberg-witten-equations-and-monopole-invariants-on-four-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/seiberg-witten-equations-and-monopole-invariants-on-four-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "3b09c1dbb40c7a8e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seiberg Witten equations and monopole invariants on four manifolds"
   },
   "seif-linear-dune-bimodal-wind-divergence-elongation-spacing-geography": {
@@ -250072,15 +250036,12 @@
   },
   "serre-spectral-sequence-and-cohomology-of-path-space-constructions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/serre-spectral-sequence-and-cohomology-of-path-space-constructions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/serre-spectral-sequence-and-cohomology-of-path-space-constructions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/serre-spectral-sequence-and-cohomology-of-path-space-constructions/"
-   ],
+   "errors": [],
    "fingerprint": "897c084d8ac36ebd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Serre spectral sequence and cohomology of path space constructions"
   },
   "sertanejo-music-radio-and-agribusiness-interior-brazil-1929-2000": {
@@ -254569,15 +254530,12 @@
   },
   "sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics/"
-   ],
+   "errors": [],
    "fingerprint": "f523daec8a71a18a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sinai Ruelle Bowen measures and ergodic attractors in hyperbolic dynamics"
   },
   "sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying": {
@@ -256196,15 +256154,12 @@
   },
   "smale-h-cobordism-theorem-and-high-dimensional-surgery-theory": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/smale-h-cobordism-theorem-and-high-dimensional-surgery-theory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/smale-h-cobordism-theorem-and-high-dimensional-surgery-theory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/smale-h-cobordism-theorem-and-high-dimensional-surgery-theory/"
-   ],
+   "errors": [],
    "fingerprint": "b47eff9c388718c0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Smale h cobordism theorem and high dimensional surgery theory"
   },
   "smale-horseshoe-stretching-and-symbolic-dynamics-on-invariant-cantor-sets": {
@@ -271996,15 +271951,12 @@
   },
   "szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions/"
-   ],
+   "errors": [],
    "fingerprint": "4a28b5eafcac64b3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Szemeredi theorem and density increments on long arithmetic progressions"
   },
   "szemeredi-trotter-incidence-bounds-and-unit-distance-graphs": {
@@ -272022,15 +271974,12 @@
   },
   "szemeredi-trotter-theorem-and-incidences-between-points-and-lines": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-theorem-and-incidences-between-points-and-lines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-theorem-and-incidences-between-points-and-lines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-theorem-and-incidences-between-points-and-lines/"
-   ],
+   "errors": [],
    "fingerprint": "8f241ea6ec5e3b3b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Szemeredi Trotter theorem and incidences between points and lines"
   },
   "szilard-engine-and-information-heat-conversion-analysis": {
@@ -282458,7 +282407,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T07:10:07Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286514,7 +286463,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T07:10:07Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297240,7 +297189,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T07:10:07Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -299620,15 +299569,12 @@
   },
   "whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:14:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes/"
-   ],
+   "errors": [],
    "fingerprint": "97d1834f9cac20ef",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whitehead theorem and weak homotopy equivalence between CW complexes"
   },
   "whitham-modulation-theory-and-dispersive-shock-waves-in-integrable-pdes": {

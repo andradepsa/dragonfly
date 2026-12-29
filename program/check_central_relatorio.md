@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 04:10:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 04:14:32 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25455
+- catalogo_total: 25456
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 04:10:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20937
+- restantes: 20920
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20937
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20920
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 04:10:07 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves
-- titulo: Grothendieck Riemann Roch theorem and Chern characters on coherent sheaves
+### PASS pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds
+- titulo: Pontryagin Thom construction and cobordism classes of embedded manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/grothendieck-riemann-roch-theorem-and-chern-characters-on-coherent-sheaves/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds/
 - erro: nenhum
 
-### PASS hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles
-- titulo: Hamilton Jacobi equation and viscosity solutions on cotangent bundles
+### PASS sard-theorem-and-measure-zero-images-of-critical-values
+- titulo: Sard theorem and measure zero images of critical values
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hamilton-jacobi-equation-and-viscosity-solutions-on-cotangent-bundles/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sard-theorem-and-measure-zero-images-of-critical-values/
 - erro: nenhum
 
-### PASS hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds
-- titulo: Hirzebruch signature theorem and Pontryagin numbers on oriented manifolds
+### PASS seiberg-witten-equations-and-monopole-invariants-on-four-manifolds
+- titulo: Seiberg Witten equations and monopole invariants on four manifolds
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hirzebruch-signature-theorem-and-pontryagin-numbers-on-oriented-manifolds/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/seiberg-witten-equations-and-monopole-invariants-on-four-manifolds/
 - erro: nenhum
 
-### PASS kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation
-- titulo: KAM theorem and persistence of quasiperiodic tori under perturbation
+### PASS serre-spectral-sequence-and-cohomology-of-path-space-constructions
+- titulo: Serre spectral sequence and cohomology of path space constructions
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kam-theorem-and-persistence-of-quasiperiodic-tori-under-perturbation/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/serre-spectral-sequence-and-cohomology-of-path-space-constructions/
 - erro: nenhum
 
-### PASS kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products
-- titulo: Kingman subadditive ergodic theorem and growth rates of random products
+### PASS sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics
+- titulo: Sinai Ruelle Bowen measures and ergodic attractors in hyperbolic dynamics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kingman-subadditive-ergodic-theorem-and-growth-rates-of-random-products/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics/
 - erro: nenhum
 
-### PASS kunneth-theorem-and-tensor-products-in-homology-computations
-- titulo: Kunneth theorem and tensor products in homology computations
+### PASS smale-h-cobordism-theorem-and-high-dimensional-surgery-theory
+- titulo: Smale h cobordism theorem and high dimensional surgery theory
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kunneth-theorem-and-tensor-products-in-homology-computations/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/smale-h-cobordism-theorem-and-high-dimensional-surgery-theory/
 - erro: nenhum
 
-### PASS lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds
-- titulo: Lax Oleinik semigroup and weak KAM theory on compact manifolds
+### PASS szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions
+- titulo: Szemeredi theorem and density increments on long arithmetic progressions
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-oleinik-semigroup-and-weak-kam-theory-on-compact-manifolds/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions/
 - erro: nenhum
 
-### PASS ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds
-- titulo: Ledrappier Young formula and entropy dimension along unstable manifolds
+### PASS szemeredi-trotter-theorem-and-incidences-between-points-and-lines
+- titulo: Szemeredi Trotter theorem and incidences between points and lines
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ledrappier-young-formula-and-entropy-dimension-along-unstable-manifolds/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-theorem-and-incidences-between-points-and-lines/
 - erro: nenhum
 
-### PASS legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics
-- titulo: Legendre transform and convex conjugates in Hamiltonian mechanics
+### PASS whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes
+- titulo: Whitehead theorem and weak homotopy equivalence between CW complexes
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/legendre-transform-and-convex-conjugates-in-hamiltonian-mechanics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes/
 - erro: nenhum
 
-### PASS leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces
-- titulo: Leray spectral sequence and sheaf cohomology on paracompact spaces
+### PASS dold-thom-theorem-and-homotopy-groups-of-symmetric-products
+- titulo: Dold Thom theorem and homotopy groups of symmetric products
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/leray-spectral-sequence-and-sheaf-cohomology-on-paracompact-spaces/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dold-thom-theorem-and-homotopy-groups-of-symmetric-products/
 - erro: nenhum
 
-### PASS margulis-measure-and-orbit-closures-in-homogeneous-dynamics
-- titulo: Margulis measure and orbit closures in homogeneous dynamics
+### PASS kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups
+- titulo: Kneser theorem and stabilizers of sumsets in abelian groups
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-measure-and-orbit-closures-in-homogeneous-dynamics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups/
 - erro: nenhum
 
-### PASS mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology
-- titulo: Mayer Vietoris sequence and homology of unions in algebraic topology
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology/
+### PASS a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour
+- titulo: A deriva and the small boat turning slowly beyond a harbour
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour/
 - erro: nenhum
 
-### PASS morse-lemma-and-critical-points-on-smooth-manifolds
-- titulo: Morse lemma and critical points on smooth manifolds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/morse-lemma-and-critical-points-on-smooth-manifolds/
+### PASS a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open
+- titulo: A pe and the walkers crossing a market square before the stalls open
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open/
 - erro: nenhum
 
-### PASS moser-theorem-and-volume-preserving-maps-between-compact-domains
-- titulo: Moser theorem and volume preserving maps between compact domains
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/moser-theorem-and-volume-preserving-maps-between-compact-domains/
+### PASS abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range
+- titulo: Abrir mao and the striker passing instead of shooting from close range
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range/
 - erro: nenhum
 
-### PASS mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces
-- titulo: Mozes Shah theorem and equidistribution of expanding translates on homogeneous spaces
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mozes-shah-theorem-and-equidistribution-of-expanding-translates-on-homogeneous-spaces/
+### PASS alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper
+- titulo: Alem de and the cook adding herbs beyond salt and pepper
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper/
 - erro: nenhum
 
-### PASS oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics
-- titulo: Oseledets multiplicative ergodic theorem and Lyapunov spectra in random dynamics
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-multiplicative-ergodic-theorem-and-lyapunov-spectra-in-random-dynamics/
+### PASS ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone
+- titulo: Ao mesmo tempo and the cook stirring soup while answering a ringing telephone
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone/
 - erro: nenhum
 
-### PASS patterson-sullivan-measures-and-limit-sets-of-kleinian-groups
-- titulo: Patterson Sullivan measures and limit sets of Kleinian groups
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/patterson-sullivan-measures-and-limit-sets-of-kleinian-groups/
+### PASS ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge
+- titulo: Ao vivo and the reporter describing rising water beside a bridge
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge/
 - erro: nenhum
 
-### PASS pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories
-- titulo: Pesin theory and Lyapunov exponents along nonuniformly hyperbolic trajectories
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories/
+### PASS ate-logo-and-the-neighbours-waving-from-a-gate-after-supper
+- titulo: Ate logo and the neighbours waving from a gate after supper
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ate-logo-and-the-neighbours-waving-from-a-gate-after-supper/
 - erro: nenhum
