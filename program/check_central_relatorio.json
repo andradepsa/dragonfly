@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 23:14:15 -03",
+  "gerado_em": "2026-12-28 23:23:50 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24846,
+    "catalogo_total": 24861,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,319 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21149
+    "restantes": 21139
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21149",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21139",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74",
-      "title": "Tourism and Citizenship in Youth Programmes: Methods And Evidence",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-democracy-citizenship-adult-education-history-and-development-78",
-      "title": "Democracy and Citizenship in Adult Education: History And Development",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-citizenship-adult-education-history-and-development-78/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-consumption-media-vocational-training-theory-and-application-91",
-      "title": "Consumption and Media in Vocational Training: Theory And Application",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-consumption-media-vocational-training-theory-and-application-91/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105",
-      "title": "Democracy and Consumption in Project Weeks: Challenges And Responses",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-citizenship-media-family-learning-design-and-evaluation-117",
-      "title": "Citizenship and Media in Family Learning: Design And Evaluation",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-media-family-learning-design-and-evaluation-117/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-sustainability-media-reading-circles-language-and-representation-131",
-      "title": "Sustainability and Media in Reading Circles: Language And Representation",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-sustainability-media-reading-circles-language-and-representation-131/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-citizenship-transport-maker-spaces-data-and-interpretation-144",
-      "title": "Citizenship and Transport in Maker Spaces: Data And Interpretation",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-transport-maker-spaces-data-and-interpretation-144/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156",
-      "title": "Heritage and Transport in Study Groups: Collaboration And Dialogue",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-knowledge-citizenship-food-secondary-schools-creativity-and-problem-solving-171",
-      "title": "Citizenship and Food in Secondary Schools: Creativity And Problem Solving",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-food-secondary-schools-creativity-and-problem-solving-171/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-algorithms-artificial-community-workshops-evidence-and-practice-0",
-      "title": "Algorithms and Artificial in Community Workshops: Evidence And Practice",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-artificial-community-workshops-evidence-and-practice-0/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-operating-artificial-public-libraries-concepts-and-misconceptions-13",
-      "title": "Operating and Artificial in Public Libraries: Concepts And Misconceptions",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-operating-artificial-public-libraries-concepts-and-misconceptions-13/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-debugging-artificial-family-learning-assessment-and-feedback-27",
-      "title": "Debugging and Artificial in Family Learning: Assessment And Feedback",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-debugging-artificial-family-learning-assessment-and-feedback-27/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-engineering-intelligence-reading-circles-equity-and-access-41",
-      "title": "Engineering and Intelligence in Reading Circles: Equity And Access",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-engineering-intelligence-reading-circles-equity-and-access-41/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-data-intelligence-urban-neighbourhoods-motivation-and-engagement-52",
-      "title": "Data and Intelligence in Urban Neighbourhoods: Motivation And Engagement",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-data-intelligence-urban-neighbourhoods-motivation-and-engagement-52/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-intelligence-machine-study-groups-methods-and-evidence-66",
-      "title": "Intelligence and Machine in Study Groups: Methods And Evidence",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-intelligence-machine-study-groups-methods-and-evidence-66/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-automation-machine-summer-schools-history-and-development-80",
-      "title": "Automation and Machine in Summer Schools: History And Development",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-automation-machine-summer-schools-history-and-development-80/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-networks-learning-vocational-training-theory-and-application-91",
-      "title": "Networks and Learning in Vocational Training: Theory And Application",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-networks-learning-vocational-training-theory-and-application-91/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-accessibility-learning-project-weeks-challenges-and-responses-105",
-      "title": "Accessibility and Learning in Project Weeks: Challenges And Responses",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-accessibility-learning-project-weeks-challenges-and-responses-105/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-algorithms-mining-public-libraries-observation-and-reflection-493",
-      "title": "Algorithms and Mining in Public Libraries: Observation And Reflection",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-mining-public-libraries-observation-and-reflection-493/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "computer-science-databases-mining-blended-courses-comparison-and-synthesis-496",
-      "title": "Databases and Mining in Blended Courses: Comparison And Synthesis",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-databases-mining-blended-courses-comparison-and-synthesis-496/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "game-platforming-avatar-community-workshops-evidence-and-practice-270",
-      "title": "Platforming and Avatar in Community Workshops: Evidence And Practice",
+      "slug": "game-avatar-economy-extension-programmes-methods-and-evidence-325",
+      "title": "Avatar and Economy in Extension Programmes: Methods And Evidence",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-platforming-avatar-community-workshops-evidence-and-practice-270/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-avatar-economy-extension-programmes-methods-and-evidence-325/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "game-competition-avatar-teacher-training-concepts-and-misconceptions-275",
-      "title": "Competition and Avatar in Teacher Training: Concepts And Misconceptions",
+      "slug": "game-tutorial-economy-independent-study-history-and-development-338",
+      "title": "Tutorial and Economy in Independent Study: History And Development",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-competition-avatar-teacher-training-concepts-and-misconceptions-275/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-tutorial-economy-independent-study-history-and-development-338/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "game-progression-quest-blended-courses-assessment-and-feedback-286",
-      "title": "Progression and Quest in Blended Courses: Assessment And Feedback",
+      "slug": "game-challenge-crafting-secondary-schools-theory-and-application-351",
+      "title": "Challenge and Crafting in Secondary Schools: Theory And Application",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-progression-quest-blended-courses-assessment-and-feedback-286/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "game-exploration-quest-peer-mentoring-equity-and-access-299",
-      "title": "Exploration and Quest in Peer Mentoring: Equity And Access",
+      "slug": "game-simulation-crafting-university-classrooms-challenges-and-responses-364",
+      "title": "Simulation and Crafting in University Classrooms: Challenges And Responses",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-exploration-quest-peer-mentoring-equity-and-access-299/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +83,310 @@
       "erros": []
     },
     {
-      "slug": "game-aesthetics-economy-public-lectures-motivation-and-engagement-312",
-      "title": "Aesthetics and Economy in Public Lectures: Motivation And Engagement",
+      "slug": "game-difficulty-combat-adult-education-design-and-evaluation-378",
+      "title": "Difficulty and Combat in Adult Education: Design And Evaluation",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-aesthetics-economy-public-lectures-motivation-and-engagement-312/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/game-difficulty-combat-adult-education-design-and-evaluation-378/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "damping-seismometer-ageing-and-degradation",
+      "title": "Damping in seismometer: ageing and degradation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/damping-seismometer-ageing-and-degradation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mechanical-resonance-optical-fibre-measurement-uncertainty",
+      "title": "Mechanical resonance in optical fibre: measurement uncertainty",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "entropy-change-bicycle-wheel-temporal-variability",
+      "title": "Entropy change in bicycle wheel: temporal variability",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-bicycle-wheel-temporal-variability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carnot-efficiency-electric-motor-modelling-assumptions",
+      "title": "Carnot efficiency in electric motor: modelling assumptions",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/carnot-efficiency-electric-motor-modelling-assumptions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "buoyancy-nuclear-reactor-core-spatial-heterogeneity",
+      "title": "Buoyancy in nuclear reactor core: spatial heterogeneity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wave-interference-optical-fibre-detection-limits",
+      "title": "Wave interference in optical fibre: detection limits",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/wave-interference-optical-fibre-detection-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "refraction-ship-hull-interference-effects",
+      "title": "Refraction in ship hull: interference effects",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/refraction-ship-hull-interference-effects/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bernoulli-flow-weather-balloon-temporal-variability",
+      "title": "Bernoulli flow in weather balloon: temporal variability",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-weather-balloon-temporal-variability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photoelectric-effect-battery-charger-energy-cost",
+      "title": "Photoelectric effect in battery charger: energy cost",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-effect-battery-charger-energy-cost/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mechanical-resonance-heat-engine-modelling-assumptions",
+      "title": "Mechanical resonance in heat engine: modelling assumptions",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-heat-engine-modelling-assumptions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "atomic-spectra-telescope-mirror-detection-limits",
+      "title": "Atomic spectra in telescope mirror: detection limits",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atomic-spectra-telescope-mirror-detection-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "harmonic-oscillation-power-transformer-detection-limits",
+      "title": "Harmonic oscillation in power transformer: detection limits",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-power-transformer-detection-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "blackbody-radiation-telescope-mirror-sensitivity-analysis",
+      "title": "Blackbody radiation in telescope mirror: sensitivity analysis",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/blackbody-radiation-telescope-mirror-sensitivity-analysis/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermal-radiation-roller-coaster-temperature-dependence",
+      "title": "Thermal radiation in roller coaster: temperature dependence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-roller-coaster-temperature-dependence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "standing-waves-solar-panel-modelling-assumptions",
+      "title": "Standing waves in solar panel: modelling assumptions",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-solar-panel-modelling-assumptions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "harmonic-oscillation-medical-ultrasound-probe-frequency-response",
+      "title": "Harmonic oscillation in medical ultrasound probe: frequency response",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-medical-ultrasound-probe-frequency-response/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lens-imaging-telescope-mirror-concentration-dependence",
+      "title": "Lens imaging in telescope mirror: concentration dependence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lens-imaging-telescope-mirror-concentration-dependence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "resistance-heating-solar-panel-detection-limits",
+      "title": "Resistance heating in solar panel: detection limits",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/resistance-heating-solar-panel-detection-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "elasticity-hydroelectric-dam-calibration-strategy",
+      "title": "Elasticity in hydroelectric dam: calibration strategy",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/elasticity-hydroelectric-dam-calibration-strategy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "entropy-change-led-lamp-concentration-dependence",
+      "title": "Entropy change in LED lamp: concentration dependence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-led-lamp-concentration-dependence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

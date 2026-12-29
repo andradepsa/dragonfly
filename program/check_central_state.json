@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24846,
+  "catalog_total": 24861,
   "checked_total": 24472,
-  "failed": 20763,
-  "passed": 3709,
-  "remaining_never_checked": 374,
-  "updated_at": "2026-12-29T02:14:15Z"
+  "failed": 20738,
+  "passed": 3734,
+  "remaining_never_checked": 389,
+  "updated_at": "2026-12-29T02:23:50Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -24606,15 +24606,12 @@
   },
   "atomic-spectra-telescope-mirror-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/atomic-spectra-telescope-mirror-detection-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/atomic-spectra-telescope-mirror-detection-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/atomic-spectra-telescope-mirror-detection-limits/"
-   ],
+   "errors": [],
    "fingerprint": "d0079c1c98aadbfc",
    "published_at": "2026-12-25T01:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Atomic spectra in telescope mirror: detection limits"
   },
   "atonic-monosyllables-in-verse-scansion-and-the-small-words-that-lean": {
@@ -34740,15 +34737,12 @@
   },
   "bernoulli-flow-weather-balloon-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-weather-balloon-temporal-variability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-weather-balloon-temporal-variability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-weather-balloon-temporal-variability/"
-   ],
+   "errors": [],
    "fingerprint": "a87eb7bd4d60c00e",
    "published_at": "2026-12-25T01:14:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bernoulli flow in weather balloon: temporal variability"
   },
   "bernstein-polynomials-and-uniform-approximation-on-closed-intervals": {
@@ -37933,15 +37927,12 @@
   },
   "blackbody-radiation-telescope-mirror-sensitivity-analysis": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/blackbody-radiation-telescope-mirror-sensitivity-analysis/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/blackbody-radiation-telescope-mirror-sensitivity-analysis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/blackbody-radiation-telescope-mirror-sensitivity-analysis/"
-   ],
+   "errors": [],
    "fingerprint": "f43a4abf1071c20c",
    "published_at": "2026-12-25T01:09:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blackbody radiation in telescope mirror: sensitivity analysis"
   },
   "blackbuck-leks-grasslands-and-wolf-predation": {
@@ -46062,15 +46053,12 @@
   },
   "buoyancy-nuclear-reactor-core-spatial-heterogeneity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/"
-   ],
+   "errors": [],
    "fingerprint": "d885f66273e90eef",
    "published_at": "2026-12-25T01:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buoyancy in nuclear reactor core: spatial heterogeneity"
   },
   "burden-of-proof-presumptions-and-dialectical-obligations": {
@@ -52790,15 +52778,12 @@
   },
   "carnot-efficiency-electric-motor-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/carnot-efficiency-electric-motor-modelling-assumptions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/carnot-efficiency-electric-motor-modelling-assumptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/carnot-efficiency-electric-motor-modelling-assumptions/"
-   ],
+   "errors": [],
    "fingerprint": "90cdbd3702f1008b",
    "published_at": "2026-12-25T01:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carnot efficiency in electric motor: modelling assumptions"
   },
   "caro-carro-tap-strong-r-brazilian-portuguese-contrast": {
@@ -82567,15 +82552,12 @@
   },
   "damping-seismometer-ageing-and-degradation": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/damping-seismometer-ageing-and-degradation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/damping-seismometer-ageing-and-degradation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/damping-seismometer-ageing-and-degradation/"
-   ],
+   "errors": [],
    "fingerprint": "74da36ad9153106d",
    "published_at": "2026-12-25T02:00:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Damping in seismometer: ageing and degradation"
   },
   "damselfish-tokens-farm-algae-lawns-and-chase-grazers-from-reef-tiles": {
@@ -98892,15 +98874,12 @@
   },
   "elasticity-hydroelectric-dam-calibration-strategy": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/elasticity-hydroelectric-dam-calibration-strategy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/elasticity-hydroelectric-dam-calibration-strategy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/elasticity-hydroelectric-dam-calibration-strategy/"
-   ],
+   "errors": [],
    "fingerprint": "0613eb371eb7f013",
    "published_at": "2026-12-25T00:51:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elasticity in hydroelectric dam: calibration strategy"
   },
   "elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour": {
@@ -105271,28 +105250,22 @@
   },
   "entropy-change-bicycle-wheel-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-bicycle-wheel-temporal-variability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-bicycle-wheel-temporal-variability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-bicycle-wheel-temporal-variability/"
-   ],
+   "errors": [],
    "fingerprint": "bcbe912a67e0aab9",
    "published_at": "2026-12-25T01:27:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Entropy change in bicycle wheel: temporal variability"
   },
   "entropy-change-led-lamp-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-led-lamp-concentration-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-led-lamp-concentration-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-led-lamp-concentration-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "13160e6c0c0531a6",
    "published_at": "2026-12-25T00:49:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Entropy change in LED lamp: concentration dependence"
   },
   "entropy-code-table-updates-for-telemetry-from-glacier-monitoring-buoys": {
@@ -124051,15 +124024,12 @@
   },
   "game-avatar-economy-extension-programmes-methods-and-evidence-325": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-avatar-economy-extension-programmes-methods-and-evidence-325/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-avatar-economy-extension-programmes-methods-and-evidence-325/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-avatar-economy-extension-programmes-methods-and-evidence-325/"
-   ],
+   "errors": [],
    "fingerprint": "af683501e3cf16d7",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Avatar and Economy in Extension Programmes: Methods And Evidence"
   },
   "game-awards-and-cultural-legitimacy-game-of-the-year-categories-and-ceremonies": {
@@ -124116,15 +124086,12 @@
   },
   "game-challenge-crafting-secondary-schools-theory-and-application-351": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/"
-   ],
+   "errors": [],
    "fingerprint": "38121c1734c56492",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Challenge and Crafting in Secondary Schools: Theory And Application"
   },
   "game-competition-avatar-teacher-training-concepts-and-misconceptions-275": {
@@ -124165,15 +124132,12 @@
   },
   "game-difficulty-combat-adult-education-design-and-evaluation-378": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-difficulty-combat-adult-education-design-and-evaluation-378/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-difficulty-combat-adult-education-design-and-evaluation-378/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-difficulty-combat-adult-education-design-and-evaluation-378/"
-   ],
+   "errors": [],
    "fingerprint": "4ae5b183125e3104",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Difficulty and Combat in Adult Education: Design And Evaluation"
   },
   "game-engine-licensing-indie-development-access": {
@@ -124286,15 +124250,12 @@
   },
   "game-simulation-crafting-university-classrooms-challenges-and-responses-364": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/"
-   ],
+   "errors": [],
    "fingerprint": "90d4ce8f314c183a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Simulation and Crafting in University Classrooms: Challenges And Responses"
   },
   "game-soundtracks-and-music-licensing-streaming-releases-concerts-and-cover-versions": {
@@ -124338,15 +124299,12 @@
   },
   "game-tutorial-economy-independent-study-history-and-development-338": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-tutorial-economy-independent-study-history-and-development-338/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-tutorial-economy-independent-study-history-and-development-338/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-tutorial-economy-independent-study-history-and-development-338/"
-   ],
+   "errors": [],
    "fingerprint": "56fe3b8de6a5c30a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tutorial and Economy in Independent Study: History And Development"
   },
   "gamekeepers-predator-control-conservation-arguments-shooting-estates": {
@@ -137636,28 +137594,22 @@
   },
   "harmonic-oscillation-medical-ultrasound-probe-frequency-response": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-medical-ultrasound-probe-frequency-response/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-medical-ultrasound-probe-frequency-response/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-medical-ultrasound-probe-frequency-response/"
-   ],
+   "errors": [],
    "fingerprint": "adaa66f6ed327364",
    "published_at": "2026-12-25T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harmonic oscillation in medical ultrasound probe: frequency response"
   },
   "harmonic-oscillation-power-transformer-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-power-transformer-detection-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-power-transformer-detection-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-power-transformer-detection-limits/"
-   ],
+   "errors": [],
    "fingerprint": "b0d88d0762ad16c7",
    "published_at": "2026-12-25T01:10:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harmonic oscillation in power transformer: detection limits"
   },
   "harmonic-series-diverges-slowly-integral-tests-euler-constant": {
@@ -164933,15 +164885,12 @@
   },
   "lens-imaging-telescope-mirror-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/lens-imaging-telescope-mirror-concentration-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/lens-imaging-telescope-mirror-concentration-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/lens-imaging-telescope-mirror-concentration-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "4db88e648f659720",
    "published_at": "2026-12-25T00:56:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lens imaging in telescope mirror: concentration dependence"
   },
   "lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking": {
@@ -177887,28 +177836,22 @@
   },
   "mechanical-resonance-heat-engine-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-heat-engine-modelling-assumptions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-heat-engine-modelling-assumptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-heat-engine-modelling-assumptions/"
-   ],
+   "errors": [],
    "fingerprint": "330c3cce0cffa655",
    "published_at": "2026-12-25T01:13:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mechanical resonance in heat engine: modelling assumptions"
   },
   "mechanical-resonance-optical-fibre-measurement-uncertainty": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/"
-   ],
+   "errors": [],
    "fingerprint": "2ee1343d1f537daf",
    "published_at": "2026-12-25T01:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mechanical resonance in optical fibre: measurement uncertainty"
   },
   "mechanics-institutes-subscription-libraries-and-reading-rooms-for-workers": {
@@ -210795,15 +210738,12 @@
   },
   "photoelectric-effect-battery-charger-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-effect-battery-charger-energy-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-effect-battery-charger-energy-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-effect-battery-charger-energy-cost/"
-   ],
+   "errors": [],
    "fingerprint": "cb504cda755a0bc9",
    "published_at": "2026-12-25T01:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photoelectric effect in battery charger: energy cost"
   },
   "photoelectric-effect-ultraviolet-metal-electron-emission-physics-review": {
@@ -231454,15 +231394,12 @@
   },
   "refraction-ship-hull-interference-effects": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/refraction-ship-hull-interference-effects/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/refraction-ship-hull-interference-effects/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/refraction-ship-hull-interference-effects/"
-   ],
+   "errors": [],
    "fingerprint": "314b2d397d0b818b",
    "published_at": "2026-12-25T01:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Refraction in ship hull: interference effects"
   },
   "refractory-ceramic-bakery-oven-high-temperature-chemistry-review": {
@@ -234722,15 +234659,12 @@
   },
   "resistance-heating-solar-panel-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/resistance-heating-solar-panel-detection-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/resistance-heating-solar-panel-detection-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/resistance-heating-solar-panel-detection-limits/"
-   ],
+   "errors": [],
    "fingerprint": "d1c30b015b7f4f19",
    "published_at": "2026-12-25T00:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Resistance heating in solar panel: detection limits"
   },
   "resistance-training-muscle-strength-ageing-review": {
@@ -266336,15 +266270,12 @@
   },
   "standing-waves-solar-panel-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-solar-panel-modelling-assumptions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-solar-panel-modelling-assumptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-solar-panel-modelling-assumptions/"
-   ],
+   "errors": [],
    "fingerprint": "fbd67d2ac175afb0",
    "published_at": "2026-12-25T01:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Standing waves in solar panel: modelling assumptions"
   },
   "standpipe-queues-infant-health-records-settlements-awaiting-sewerage": {
@@ -280856,15 +280787,12 @@
   },
   "thermal-radiation-roller-coaster-temperature-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-roller-coaster-temperature-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-roller-coaster-temperature-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-roller-coaster-temperature-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "51c9e60af1eda7f2",
    "published_at": "2026-12-25T01:05:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermal radiation in roller coaster: temperature dependence"
   },
   "thermal-safety-margins-of-tropical-ectotherms-under-accelerating-warming": {
@@ -299319,15 +299247,12 @@
   },
   "wave-interference-optical-fibre-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/wave-interference-optical-fibre-detection-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/wave-interference-optical-fibre-detection-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/wave-interference-optical-fibre-detection-limits/"
-   ],
+   "errors": [],
    "fingerprint": "58f6f54a07665085",
    "published_at": "2026-12-25T01:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wave interference in optical fibre: detection limits"
   },
   "wave-planning-english-order-picking-release-timing-pick-faces-short-pick-escalation": {
