@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 05:38:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 05:54:24 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25489
+- catalogo_total: 25490
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 05:38:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20791
+- restantes: 20774
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20791
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20774
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 05:38:01 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination
-- titulo: Plasmonic nanogap hot electron generation yield under pulsed illumination
+### PASS higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders
+- titulo: Higgs boson transverse momentum spectrum modelling at hadron colliders
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-nanogap-hot-electron-generation-yield-under-pulsed-illumination/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders/
 - erro: nenhum
 
-### PASS polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control
-- titulo: Polar molecular ion electron dipole sensitivity gains from rotational state control
+### PASS stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans
+- titulo: Stellarator neoclassical transport ripple optimization across rotational transform scans
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/polar-molecular-ion-electron-dipole-sensitivity-gains-from-rotational-state-control/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans/
 - erro: nenhum
 
-### PASS protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios
-- titulo: Protoplanetary disk wind mass loss traced by neon line ratios
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/protoplanetary-disk-wind-mass-loss-traced-by-neon-line-ratios/
+### PASS baray-reservoir-embankments-and-rice-tax-villages-near-angkor
+- titulo: Baray reservoir embankments and rice tax villages near Angkor
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/baray-reservoir-embankments-and-rice-tax-villages-near-angkor/
 - erro: nenhum
 
-### PASS pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens
-- titulo: Pulsar timing noise chromaticity from interstellar scattering screens
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/pulsar-timing-noise-chromaticity-from-interstellar-scattering-screens/
+### PASS caravan-well-fees-and-salt-slab-taxes-in-ghadames
+- titulo: Caravan well fees and salt slab taxes in Ghadames
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/caravan-well-fees-and-salt-slab-taxes-in-ghadames/
 - erro: nenhum
 
-### PASS quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering
-- titulo: Quantum dot photon coherence loss from charge noise spectral wandering
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-photon-coherence-loss-from-charge-noise-spectral-wandering/
+### PASS caravanserai-lodging-fees-and-caravan-tolls-near-isfahan
+- titulo: Caravanserai lodging fees and caravan tolls near Isfahan
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/caravanserai-lodging-fees-and-caravan-tolls-near-isfahan/
 - erro: nenhum
 
-### PASS raman-sideband-cooling-limits-for-levitated-silica-microspheres
-- titulo: Raman sideband cooling limits for levitated silica microspheres
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-sideband-cooling-limits-for-levitated-silica-microspheres/
+### PASS cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres
+- titulo: Cloth hall tolls and belfry bell ringing in medieval Ypres
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres/
 - erro: nenhum
 
-### PASS rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models
-- titulo: Rare kaon decay branching ratio constraints on new interaction models
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/rare-kaon-decay-branching-ratio-constraints-on-new-interaction-models/
+### PASS clove-plantation-labour-and-dhow-freight-charges-in-zanzibar
+- titulo: Clove plantation labour and dhow freight charges in Zanzibar
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/clove-plantation-labour-and-dhow-freight-charges-in-zanzibar/
 - erro: nenhum
 
-### PASS rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation
-- titulo: Rydberg atom array blockade radius calibration for many body simulation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-array-blockade-radius-calibration-for-many-body-simulation/
+### PASS cochineal-insect-harvesting-and-dye-exports-from-tenerife
+- titulo: Cochineal insect harvesting and dye exports from Tenerife
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cochineal-insect-harvesting-and-dye-exports-from-tenerife/
 - erro: nenhum
 
-### PASS solar-coronal-rain-condensation-cycles-along-post-eruption-loops
-- titulo: Solar coronal rain condensation cycles along post eruption loops
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-coronal-rain-condensation-cycles-along-post-eruption-loops/
+### PASS copperbelt-compound-housing-and-mine-recruitment-near-kitwe
+- titulo: Copperbelt compound housing and mine recruitment near Kitwe
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/copperbelt-compound-housing-and-mine-recruitment-near-kitwe/
 - erro: nenhum
 
-### PASS solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes
-- titulo: Solar wind switchback radial evolution between inner heliosphere probes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-wind-switchback-radial-evolution-between-inner-heliosphere-probes/
+### PASS diamond-claim-pegging-and-river-gravel-washing-near-kimberley
+- titulo: Diamond claim pegging and river gravel washing near Kimberley
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/diamond-claim-pegging-and-river-gravel-washing-near-kimberley/
 - erro: nenhum
 
-### PASS spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes
-- titulo: Spin ice magnetic charge relaxation spectra under demagnetizing geometry changes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-magnetic-charge-relaxation-spectra-under-demagnetizing-geometry-changes/
+### PASS emerald-mining-tribute-and-pit-labour-registers-near-muzo
+- titulo: Emerald mining tribute and pit labour registers near Muzo
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/emerald-mining-tribute-and-pit-labour-registers-near-muzo/
 - erro: nenhum
 
-### PASS strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields
-- titulo: Strontium clock thermal radiation correction uncertainty with cooled radiation shields
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields/
+### PASS herring-gutting-crews-and-barrel-cooperage-in-wick
+- titulo: Herring gutting crews and barrel cooperage in Wick
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/herring-gutting-crews-and-barrel-cooperage-in-wick/
 - erro: nenhum
 
-### PASS tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes
-- titulo: Tidal disruption event disk circularization timescale around supermassive black holes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tidal-disruption-event-disk-circularization-timescale-around-supermassive-black-holes/
+### PASS knotted-cord-audits-and-storehouse-tallies-in-inca-cusco
+- titulo: Knotted cord audits and storehouse tallies in Inca Cusco
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/knotted-cord-audits-and-storehouse-tallies-in-inca-cusco/
 - erro: nenhum
 
-### PASS tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression
-- titulo: Tokamak disruption shattered pellet assimilation and runaway seed suppression
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression/
+### PASS madrasa-student-stipends-and-book-copying-in-fez
+- titulo: Madrasa student stipends and book copying in Fez
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/madrasa-student-stipends-and-book-copying-in-fez/
 - erro: nenhum
 
-### PASS whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans
-- titulo: Whispering gallery resonator thermo optic bistability under pump detuning scans
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/whispering-gallery-resonator-thermo-optic-bistability-under-pump-detuning-scans/
+### PASS maritime-consulate-arbitration-and-galley-insurance-in-barcelona
+- titulo: Maritime consulate arbitration and galley insurance in Barcelona
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/maritime-consulate-arbitration-and-galley-insurance-in-barcelona/
 - erro: nenhum
 
-### PASS white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences
-- titulo: White dwarf crystallization latent heat delay in cooling sequences
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallization-latent-heat-delay-in-cooling-sequences/
+### PASS olive-oil-press-shares-and-harvest-wages-near-sfax
+- titulo: Olive oil press shares and harvest wages near Sfax
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/olive-oil-press-shares-and-harvest-wages-near-sfax/
 - erro: nenhum
 
-### PASS xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates
-- titulo: Xenon target recoil rate seasonal phase tests for weakly interacting candidates
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/xenon-target-recoil-rate-seasonal-phase-tests-for-weakly-interacting-candidates/
+### PASS panama-hat-weaving-workshops-and-export-brokers-in-cuenca
+- titulo: Panama hat weaving workshops and export brokers in Cuenca
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/panama-hat-weaving-workshops-and-export-brokers-in-cuenca/
 - erro: nenhum
 
-### PASS z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays
-- titulo: Z pinch neck instability saturation in pulsed power wire arrays
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays/
+### PASS peanut-seed-credit-and-rail-freight-queues-in-kaolack
+- titulo: Peanut seed credit and rail freight queues in Kaolack
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/peanut-seed-credit-and-rail-freight-queues-in-kaolack/
 - erro: nenhum

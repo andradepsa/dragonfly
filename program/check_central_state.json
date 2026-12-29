@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25489,
+  "catalog_total": 25490,
   "checked_total": 24472,
-  "failed": 19769,
-  "passed": 4703,
-  "remaining_never_checked": 1017,
-  "updated_at": "2026-12-29T08:38:01Z"
+  "failed": 19751,
+  "passed": 4721,
+  "remaining_never_checked": 1018,
+  "updated_at": "2026-12-29T08:54:24Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13662,7 +13662,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T08:38:01Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -29824,15 +29824,12 @@
   },
   "baray-reservoir-embankments-and-rice-tax-villages-near-angkor": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/baray-reservoir-embankments-and-rice-tax-villages-near-angkor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/baray-reservoir-embankments-and-rice-tax-villages-near-angkor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/baray-reservoir-embankments-and-rice-tax-villages-near-angkor/"
-   ],
+   "errors": [],
    "fingerprint": "ec6ef32a8f338d40",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baray reservoir embankments and rice tax villages near Angkor"
   },
   "barbados-slave-act-1661-sugar-plantation-order-1640-1688": {
@@ -31533,7 +31530,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T08:38:01Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -51273,28 +51270,22 @@
   },
   "caravan-well-fees-and-salt-slab-taxes-in-ghadames": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/caravan-well-fees-and-salt-slab-taxes-in-ghadames/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/caravan-well-fees-and-salt-slab-taxes-in-ghadames/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/caravan-well-fees-and-salt-slab-taxes-in-ghadames/"
-   ],
+   "errors": [],
    "fingerprint": "3507939e232af55e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Caravan well fees and salt slab taxes in Ghadames"
   },
   "caravanserai-lodging-fees-and-caravan-tolls-near-isfahan": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/caravanserai-lodging-fees-and-caravan-tolls-near-isfahan/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/caravanserai-lodging-fees-and-caravan-tolls-near-isfahan/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/caravanserai-lodging-fees-and-caravan-tolls-near-isfahan/"
-   ],
+   "errors": [],
    "fingerprint": "56edbda4af44adab",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Caravanserai lodging fees and caravan tolls near Isfahan"
   },
   "carbohydrates-sugars-energy-fibers-glycogen-and-health": {
@@ -64849,15 +64840,12 @@
   },
   "cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres/"
-   ],
+   "errors": [],
    "fingerprint": "57ac0fbb011fd2e2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cloth hall tolls and belfry bell ringing in medieval Ypres"
   },
   "clothes-drying-line-dry-wind": {
@@ -65012,15 +65000,12 @@
   },
   "clove-plantation-labour-and-dhow-freight-charges-in-zanzibar": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/clove-plantation-labour-and-dhow-freight-charges-in-zanzibar/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/clove-plantation-labour-and-dhow-freight-charges-in-zanzibar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/clove-plantation-labour-and-dhow-freight-charges-in-zanzibar/"
-   ],
+   "errors": [],
    "fingerprint": "6f40a8e0c56bc75f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clove plantation labour and dhow freight charges in Zanzibar"
   },
   "clover-lawns-mowing-height-bee-forage-review": {
@@ -65790,15 +65775,12 @@
   },
   "cochineal-insect-harvesting-and-dye-exports-from-tenerife": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cochineal-insect-harvesting-and-dye-exports-from-tenerife/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cochineal-insect-harvesting-and-dye-exports-from-tenerife/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cochineal-insect-harvesting-and-dye-exports-from-tenerife/"
-   ],
+   "errors": [],
    "fingerprint": "b06e714843d1fae0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cochineal insect harvesting and dye exports from Tenerife"
   },
   "cochlea-hair-cells-mapping-pitch-along-a-tonotopic-spiral": {
@@ -75499,15 +75481,12 @@
   },
   "copperbelt-compound-housing-and-mine-recruitment-near-kitwe": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/copperbelt-compound-housing-and-mine-recruitment-near-kitwe/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/copperbelt-compound-housing-and-mine-recruitment-near-kitwe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/copperbelt-compound-housing-and-mine-recruitment-near-kitwe/"
-   ],
+   "errors": [],
    "fingerprint": "5e5f02288f955f25",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Copperbelt compound housing and mine recruitment near Kitwe"
   },
   "coppice-workers-cutting-hazel-rods-in-a-winter-woodland": {
@@ -88213,15 +88192,12 @@
   },
   "diamond-claim-pegging-and-river-gravel-washing-near-kimberley": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/diamond-claim-pegging-and-river-gravel-washing-near-kimberley/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/diamond-claim-pegging-and-river-gravel-washing-near-kimberley/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/diamond-claim-pegging-and-river-gravel-washing-near-kimberley/"
-   ],
+   "errors": [],
    "fingerprint": "c64f9655f83950db",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diamond claim pegging and river gravel washing near Kimberley"
   },
   "diamond-cutting-glass-graphite-pencil-bonding-chemistry-review": {
@@ -100307,15 +100283,12 @@
   },
   "emerald-mining-tribute-and-pit-labour-registers-near-muzo": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/emerald-mining-tribute-and-pit-labour-registers-near-muzo/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/emerald-mining-tribute-and-pit-labour-registers-near-muzo/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/emerald-mining-tribute-and-pit-labour-registers-near-muzo/"
-   ],
+   "errors": [],
    "fingerprint": "5f7d1fecc965ecb1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emerald mining tribute and pit labour registers near Muzo"
   },
   "emerald-tree-boa-saddle-coils-heat-pits-and-canopy-ambush": {
@@ -111183,7 +111156,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T08:38:01Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -139099,15 +139072,12 @@
   },
   "herring-gutting-crews-and-barrel-cooperage-in-wick": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/herring-gutting-crews-and-barrel-cooperage-in-wick/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/herring-gutting-crews-and-barrel-cooperage-in-wick/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/herring-gutting-crews-and-barrel-cooperage-in-wick/"
-   ],
+   "errors": [],
    "fingerprint": "feb5c83d86f90109",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Herring gutting crews and barrel cooperage in Wick"
   },
   "herschel-telescopes-slough-nebulae-surveys-1774-1840": {
@@ -139484,15 +139454,12 @@
   },
   "higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders/"
-   ],
+   "errors": [],
    "fingerprint": "f1488d5759262277",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Higgs boson transverse momentum spectrum modelling at hadron colliders"
   },
   "high-activity-waste-cooling-pool": {
@@ -157689,15 +157656,12 @@
   },
   "knotted-cord-audits-and-storehouse-tallies-in-inca-cusco": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/knotted-cord-audits-and-storehouse-tallies-in-inca-cusco/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/knotted-cord-audits-and-storehouse-tallies-in-inca-cusco/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/knotted-cord-audits-and-storehouse-tallies-in-inca-cusco/"
-   ],
+   "errors": [],
    "fingerprint": "b50a2bc909259d8c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Knotted cord audits and storehouse tallies in Inca Cusco"
   },
   "knotting-a-necktie-in-a-mirror-before-a-job-interview": {
@@ -170083,15 +170047,12 @@
   },
   "madrasa-student-stipends-and-book-copying-in-fez": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/madrasa-student-stipends-and-book-copying-in-fez/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/madrasa-student-stipends-and-book-copying-in-fez/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/madrasa-student-stipends-and-book-copying-in-fez/"
-   ],
+   "errors": [],
    "fingerprint": "869eb5889cdb05e7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Madrasa student stipends and book copying in Fez"
   },
   "madres-plaza-de-mayo-1977-1983-motherhood-disappearance": {
@@ -173742,15 +173703,12 @@
   },
   "maritime-consulate-arbitration-and-galley-insurance-in-barcelona": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/maritime-consulate-arbitration-and-galley-insurance-in-barcelona/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/maritime-consulate-arbitration-and-galley-insurance-in-barcelona/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/maritime-consulate-arbitration-and-galley-insurance-in-barcelona/"
-   ],
+   "errors": [],
    "fingerprint": "448ce6b20ecee8c0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maritime consulate arbitration and galley insurance in Barcelona"
   },
   "maritime-english-bridge-communication-smcp-crew-safety": {
@@ -175045,7 +175003,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T08:38:01Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -195845,15 +195803,12 @@
   },
   "olive-oil-press-shares-and-harvest-wages-near-sfax": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/olive-oil-press-shares-and-harvest-wages-near-sfax/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/olive-oil-press-shares-and-harvest-wages-near-sfax/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/olive-oil-press-shares-and-harvest-wages-near-sfax/"
-   ],
+   "errors": [],
    "fingerprint": "14a3b126e4fabbf1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Olive oil press shares and harvest wages near Sfax"
   },
   "olive-oil-rancidity-light-oxygen-storage-chemistry-review": {
@@ -201279,15 +201234,12 @@
   },
   "panama-hat-weaving-workshops-and-export-brokers-in-cuenca": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/panama-hat-weaving-workshops-and-export-brokers-in-cuenca/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/panama-hat-weaving-workshops-and-export-brokers-in-cuenca/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/panama-hat-weaving-workshops-and-export-brokers-in-cuenca/"
-   ],
+   "errors": [],
    "fingerprint": "51fd7ffafd3af978",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Panama hat weaving workshops and export brokers in Cuenca"
   },
   "panamanian-golden-frog-semaphore-waving-stream-toxins-and-chytrid-refuge": {
@@ -204525,15 +204477,12 @@
   },
   "peanut-seed-credit-and-rail-freight-queues-in-kaolack": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/peanut-seed-credit-and-rail-freight-queues-in-kaolack/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/peanut-seed-credit-and-rail-freight-queues-in-kaolack/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/peanut-seed-credit-and-rail-freight-queues-in-kaolack/"
-   ],
+   "errors": [],
    "fingerprint": "943b840beccf72fa",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peanut seed credit and rail freight queues in Kaolack"
   },
   "peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows": {
@@ -264733,15 +264682,12 @@
   },
   "stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans/"
-   ],
+   "errors": [],
    "fingerprint": "15e7214522dccdfe",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stellarator neoclassical transport ripple optimization across rotational transform scans"
   },
   "stellarator-optimised-magnetic-confinement": {
@@ -281963,7 +281909,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T08:38:01Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286016,7 +285962,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T08:38:01Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296724,7 +296670,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T08:38:01Z",
+   "checked_at": "2026-12-29T08:54:24Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
