@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 04:14:32 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 04:19:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25456
+- catalogo_total: 25459
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 04:14:32 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20920
+- restantes: 20905
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20920
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20905
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 04:14:32 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds
-- titulo: Pontryagin Thom construction and cobordism classes of embedded manifolds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pontryagin-thom-construction-and-cobordism-classes-of-embedded-manifolds/
-- erro: nenhum
-
-### PASS sard-theorem-and-measure-zero-images-of-critical-values
-- titulo: Sard theorem and measure zero images of critical values
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sard-theorem-and-measure-zero-images-of-critical-values/
-- erro: nenhum
-
-### PASS seiberg-witten-equations-and-monopole-invariants-on-four-manifolds
-- titulo: Seiberg Witten equations and monopole invariants on four manifolds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/seiberg-witten-equations-and-monopole-invariants-on-four-manifolds/
-- erro: nenhum
-
-### PASS serre-spectral-sequence-and-cohomology-of-path-space-constructions
-- titulo: Serre spectral sequence and cohomology of path space constructions
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/serre-spectral-sequence-and-cohomology-of-path-space-constructions/
-- erro: nenhum
-
-### PASS sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics
-- titulo: Sinai Ruelle Bowen measures and ergodic attractors in hyperbolic dynamics
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sinai-ruelle-bowen-measures-and-ergodic-attractors-in-hyperbolic-dynamics/
-- erro: nenhum
-
-### PASS smale-h-cobordism-theorem-and-high-dimensional-surgery-theory
-- titulo: Smale h cobordism theorem and high dimensional surgery theory
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/smale-h-cobordism-theorem-and-high-dimensional-surgery-theory/
-- erro: nenhum
-
-### PASS szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions
-- titulo: Szemeredi theorem and density increments on long arithmetic progressions
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-theorem-and-density-increments-on-long-arithmetic-progressions/
-- erro: nenhum
-
-### PASS szemeredi-trotter-theorem-and-incidences-between-points-and-lines
-- titulo: Szemeredi Trotter theorem and incidences between points and lines
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-theorem-and-incidences-between-points-and-lines/
-- erro: nenhum
-
-### PASS whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes
-- titulo: Whitehead theorem and weak homotopy equivalence between CW complexes
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/whitehead-theorem-and-weak-homotopy-equivalence-between-cw-complexes/
-- erro: nenhum
-
-### PASS dold-thom-theorem-and-homotopy-groups-of-symmetric-products
-- titulo: Dold Thom theorem and homotopy groups of symmetric products
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dold-thom-theorem-and-homotopy-groups-of-symmetric-products/
-- erro: nenhum
-
-### PASS kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups
-- titulo: Kneser theorem and stabilizers of sumsets in abelian groups
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kneser-theorem-and-stabilizers-of-sumsets-in-abelian-groups/
-- erro: nenhum
-
-### PASS a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour
-- titulo: A deriva and the small boat turning slowly beyond a harbour
+### PASS bem-cedo-and-the-baker-lighting-ovens-while-streets-remain-dark
+- titulo: Bem cedo and the baker lighting ovens while streets remain dark
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-deriva-and-the-small-boat-turning-slowly-beyond-a-harbour/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bem-cedo-and-the-baker-lighting-ovens-while-streets-remain-dark/
 - erro: nenhum
 
-### PASS a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open
-- titulo: A pe and the walkers crossing a market square before the stalls open
+### PASS bem-devagar-and-the-elder-descending-wet-steps-holding-a-rail
+- titulo: Bem devagar and the elder descending wet steps holding a rail
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-pe-and-the-walkers-crossing-a-market-square-before-the-stalls-open/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bem-devagar-and-the-elder-descending-wet-steps-holding-a-rail/
 - erro: nenhum
 
-### PASS abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range
-- titulo: Abrir mao and the striker passing instead of shooting from close range
+### PASS boa-noite-and-the-host-greeting-guests-arriving-for-supper
+- titulo: Boa noite and the host greeting guests arriving for supper
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/boa-noite-and-the-host-greeting-guests-arriving-for-supper/
 - erro: nenhum
 
-### PASS alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper
-- titulo: Alem de and the cook adding herbs beyond salt and pepper
+### PASS chamar-a-atencao-and-the-red-scarf-brightening-a-grey-platform-crowd
+- titulo: Chamar a atencao and the red scarf brightening a grey platform crowd
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/alem-de-and-the-cook-adding-herbs-beyond-salt-and-pepper/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chamar-a-atencao-and-the-red-scarf-brightening-a-grey-platform-crowd/
 - erro: nenhum
 
-### PASS ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone
-- titulo: Ao mesmo tempo and the cook stirring soup while answering a ringing telephone
+### PASS chegar-tarde-and-the-guest-slipping-into-a-wedding-during-vows
+- titulo: Chegar tarde and the guest slipping into a wedding during vows
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-mesmo-tempo-and-the-cook-stirring-soup-while-answering-a-ringing-telephone/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chegar-tarde-and-the-guest-slipping-into-a-wedding-during-vows/
 - erro: nenhum
 
-### PASS ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge
-- titulo: Ao vivo and the reporter describing rising water beside a bridge
+### PASS com-jeito-and-the-tailor-easing-a-needle-through-thick-cloth
+- titulo: Com jeito and the tailor easing a needle through thick cloth
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-vivo-and-the-reporter-describing-rising-water-beside-a-bridge/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-jeito-and-the-tailor-easing-a-needle-through-thick-cloth/
 - erro: nenhum
 
-### PASS ate-logo-and-the-neighbours-waving-from-a-gate-after-supper
-- titulo: Ate logo and the neighbours waving from a gate after supper
+### PASS deixar-para-depois-and-the-homeowner-watching-rain-stain-an-unpainted-wall
+- titulo: Deixar para depois and the homeowner watching rain stain an unpainted wall
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ate-logo-and-the-neighbours-waving-from-a-gate-after-supper/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/deixar-para-depois-and-the-homeowner-watching-rain-stain-an-unpainted-wall/
+- erro: nenhum
+
+### PASS dia-a-dia-and-the-shopkeeper-opening-shutters-through-changing-seasons
+- titulo: Dia a dia and the shopkeeper opening shutters through changing seasons
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dia-a-dia-and-the-shopkeeper-opening-shutters-through-changing-seasons/
+- erro: nenhum
+
+### PASS em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue
+- titulo: Em dobro and the baker selling two loaves for a festival queue
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue/
+- erro: nenhum
+
+### PASS em-volta-and-the-children-circling-a-storyteller-under-a-tree
+- titulo: Em volta and the children circling a storyteller under a tree
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-volta-and-the-children-circling-a-storyteller-under-a-tree/
+- erro: nenhum
+
+### PASS estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen
+- titulo: Estar ocupado and the plumber answering calls from a soaked kitchen
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen/
+- erro: nenhum
+
+### PASS fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon
+- titulo: Fazer calor and the shoppers seeking shade under awnings at noon
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon/
+- erro: nenhum
+
+### PASS fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind
+- titulo: Fazer frio and the commuters buttoning coats against a dawn wind
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind/
+- erro: nenhum
+
+### PASS ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus
+- titulo: Ficar em pe and the passengers swaying in a crowded evening bus
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus/
+- erro: nenhum
+
+### PASS outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch
+- titulo: Outro dia and the neighbour retelling a storm story on a porch
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch/
+- erro: nenhum
+
+### PASS passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners
+- titulo: Passo a passo and the dance teacher counting beats for beginners
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners/
+- erro: nenhum
+
+### PASS pegar-leve-and-the-coach-lowering-drills-after-a-player-limps
+- titulo: Pegar leve and the coach lowering drills after a player limps
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pegar-leve-and-the-coach-lowering-drills-after-a-player-limps/
+- erro: nenhum
+
+### PASS perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train
+- titulo: Perder a hora and the clerk sprinting toward a departing morning train
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train/
 - erro: nenhum
