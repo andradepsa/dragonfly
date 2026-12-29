@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25481,
+  "catalog_total": 24138,
   "checked_total": 24472,
-  "failed": 19841,
-  "passed": 4631,
-  "remaining_never_checked": 1009,
-  "updated_at": "2026-12-29T08:11:27Z"
+  "failed": 19823,
+  "passed": 4649,
+  "remaining_never_checked": 0,
+  "updated_at": "2026-12-29T08:14:16Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13665,7 +13665,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T08:11:27Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31539,7 +31539,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T08:11:27Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -55093,15 +55093,12 @@
   },
   "cement-clinker-calcination-of-limestone-meal-toward-alite-and-belite-phases": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cement-clinker-calcination-of-limestone-meal-toward-alite-and-belite-phases/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cement-clinker-calcination-of-limestone-meal-toward-alite-and-belite-phases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cement-clinker-calcination-of-limestone-meal-toward-alite-and-belite-phases/"
-   ],
+   "errors": [],
    "fingerprint": "4e63a2daa26582e4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cement clinker calcination of limestone meal toward alite and belite phases"
   },
   "cement-hydration-calcium-silicate": {
@@ -65693,15 +65690,12 @@
   },
   "cobalt-carbonyl-carbonylation-of-benzyl-chloride-toward-phenylacetic-acid": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-carbonyl-carbonylation-of-benzyl-chloride-toward-phenylacetic-acid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-carbonyl-carbonylation-of-benzyl-chloride-toward-phenylacetic-acid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-carbonyl-carbonylation-of-benzyl-chloride-toward-phenylacetic-acid/"
-   ],
+   "errors": [],
    "fingerprint": "1dadf19ea4339740",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cobalt carbonyl carbonylation of benzyl chloride toward phenylacetic acid"
   },
   "cobalt-catalyst-wax-selectivity-in-gas-to-liquid-synthesis-plants": {
@@ -80726,15 +80720,12 @@
   },
   "curtius-rearrangement-of-acyl-azide-toward-isocyanate-and-trapped-carbamate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/curtius-rearrangement-of-acyl-azide-toward-isocyanate-and-trapped-carbamate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/curtius-rearrangement-of-acyl-azide-toward-isocyanate-and-trapped-carbamate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/curtius-rearrangement-of-acyl-azide-toward-isocyanate-and-trapped-carbamate/"
-   ],
+   "errors": [],
    "fingerprint": "aa08d63807df1959",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Curtius rearrangement of acyl azide toward isocyanate and trapped carbamate"
   },
   "cururu-siriri-cuiaba-mato-grosso-festival-dance-1900-2000": {
@@ -111231,7 +111222,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T08:11:27Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -149872,15 +149863,12 @@
   },
   "interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon/"
-   ],
+   "errors": [],
    "fingerprint": "556002639c60d1b9",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Interfacial polymerisation of hexamethylenediamine with adipoyl chloride toward nylon"
   },
   "interferometer-fringe-visibility-coherence-length-and-path-difference-in-a-michelson-setup": {
@@ -152693,15 +152681,12 @@
   },
   "jacobsen-epoxidation-of-chromene-alkene-over-manganese-salen-catalyst": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/jacobsen-epoxidation-of-chromene-alkene-over-manganese-salen-catalyst/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/jacobsen-epoxidation-of-chromene-alkene-over-manganese-salen-catalyst/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/jacobsen-epoxidation-of-chromene-alkene-over-manganese-salen-catalyst/"
-   ],
+   "errors": [],
    "fingerprint": "2185abda89f90443",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jacobsen epoxidation of chromene alkene over manganese salen catalyst"
   },
   "jacod-shiryaev-criteria-and-absolute-continuity-under-enlargement-hypotheses": {
@@ -175135,7 +175120,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T08:11:27Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -253621,15 +253606,12 @@
   },
   "silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes/"
-   ],
+   "errors": [],
    "fingerprint": "3280a47838be534c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silicon carbide production Acheson furnace silica coke graphite electrodes"
   },
   "silicon-photonics-data-centre-interconnects": {
@@ -254005,15 +253987,12 @@
   },
   "simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper/"
-   ],
+   "errors": [],
    "fingerprint": "1a133b6d68494013",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Simmons Smith cyclopropanation of alkene with diiodomethane and zinc copper"
   },
   "simondon-individuation-metastability-technical-objects": {
@@ -255251,15 +255230,12 @@
   },
   "skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant/"
-   ],
+   "errors": [],
    "fingerprint": "b05a0dd1f4b09f56",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Skraup quinoline synthesis from aniline glycerol and nitrobenzene oxidant"
   },
   "skua-tokens-steal-fish-from-puffin-carriers-above-a-cliff-colony-board": {
@@ -257830,15 +257806,12 @@
   },
   "sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell/"
-   ],
+   "errors": [],
    "fingerprint": "16157a11d153a317",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sodium chlorate electrolysis chloride solution hypochlorite disproportionation cell"
   },
   "sodium-chlorate-electrolysis-dichromate-role-in-cathode-hydrogen-overvoltage": {
@@ -258289,15 +258262,12 @@
   },
   "sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network/"
-   ],
+   "errors": [],
    "fingerprint": "7b411c75850be789",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sol gel silica aerogel drying from tetraethyl orthosilicate gel network"
   },
   "sol-gel-silica-coating-transparency-on-solar-cover-glass-panes": {
@@ -260493,15 +260463,12 @@
   },
   "soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement/"
-   ],
+   "errors": [],
    "fingerprint": "f10b9fbcb2554ea4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Soxhlet extraction of seed lipids with hexane toward crude oil measurement"
   },
   "space-debris-collision-avoidance-orbits": {
@@ -264443,15 +264410,12 @@
   },
   "staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine/"
-   ],
+   "errors": [],
    "fingerprint": "e9b2601cd9dba60b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Staudinger reduction of organic azide with triphenylphosphine toward primary amine"
   },
   "stauroteuthis-syrtensis-glowing-suckers-depth": {
@@ -273897,15 +273861,12 @@
   },
   "tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent/"
-   ],
+   "errors": [],
    "fingerprint": "2c829a930708a3c4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tebbe methylenation of ester carbonyl toward enol ether titanium reagent"
   },
   "technetium-short-half-life-diagnosis": {
@@ -274586,15 +274547,12 @@
   },
   "template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal/"
-   ],
+   "errors": [],
    "fingerprint": "47f454b95358ae9b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Template synthesis mesoporous silica surfactant pores calcination removal"
   },
   "temple-kitchen-volunteers-rolling-flatbreads-for-weekend-visitors": {
@@ -280614,15 +280572,12 @@
   },
   "titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation/"
-   ],
+   "errors": [],
    "fingerprint": "ba4317adb3587276",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Titanium sponge Kroll reduction titanium tetrachloride magnesium vacuum distillation"
   },
   "titanus-giganteus-titan-beetle-amazon-wood": {
@@ -282158,7 +282113,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T08:11:27Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286211,7 +286166,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T08:11:27Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -287338,15 +287293,12 @@
   },
   "ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product/"
-   ],
+   "errors": [],
    "fingerprint": "64f9f90da11bbba6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ugi four component condensation amine aldehyde acid isocyanide product"
   },
   "ugt1a1-bilirubin-glucuronidation-gilbert": {
@@ -292921,15 +292873,12 @@
   },
   "vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product/"
-   ],
+   "errors": [],
    "fingerprint": "6f6fd1bd67025f6e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vilsmeier Haack formylation of pyrrole toward pyrrole carbaldehyde product"
   },
   "vindolanda-wooden-tablets-and-stylus-marks-in-roman-frontier-letters": {
@@ -296925,7 +296874,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T08:11:27Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -298215,15 +298164,12 @@
   },
   "wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:14:16Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid/"
-   ],
+   "errors": [],
    "fingerprint": "c7340bf6caf681fb",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wet phosphoric acid production from phosphate rock and sulfuric acid"
   },
   "wet-process-phosphoric-acid-gypsum-impurity-incorporation": {

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 05:11:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 05:14:16 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25481
+- catalogo_total: 24138
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 05:11:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20855
+- restantes: 19857
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20855
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 19857
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 05:11:27 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets
-- titulo: Headspace gas chromatography residual solvent measurement pharmaceutical tablets
+### PASS silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes
+- titulo: Silicon carbide production Acheson furnace silica coke graphite electrodes
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-carbide-production-acheson-furnace-silica-coke-graphite-electrodes/
 - erro: nenhum
 
-### PASS hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath
-- titulo: Hot dip galvanizing of steel strip through zinc aluminium bath
+### PASS simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper
+- titulo: Simmons Smith cyclopropanation of alkene with diiodomethane and zinc copper
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper/
 - erro: nenhum
 
-### PASS hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product
-- titulo: Hunsdiecker bromination of silver carboxylate toward alkyl bromide product
+### PASS skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant
+- titulo: Skraup quinoline synthesis from aniline glycerol and nitrobenzene oxidant
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/skraup-quinoline-synthesis-from-aniline-glycerol-and-nitrobenzene-oxidant/
 - erro: nenhum
 
-### PASS kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid
-- titulo: Kolbe Schmitt carboxylation of phenol with carbon dioxide toward salicylic acid
+### PASS sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell
+- titulo: Sodium chlorate electrolysis chloride solution hypochlorite disproportionation cell
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell/
 - erro: nenhum
 
-### PASS lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation
-- titulo: Lactic acid fermentation of glucose by lactobacillus with calcium carbonate neutralisation
+### PASS sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network
+- titulo: Sol gel silica aerogel drying from tetraethyl orthosilicate gel network
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network/
 - erro: nenhum
 
-### PASS larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation
-- titulo: Larock indole synthesis ortho iodoaniline alkyne palladium annulation
+### PASS soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement
+- titulo: Soxhlet extraction of seed lipids with hexane toward crude oil measurement
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/soxhlet-extraction-of-seed-lipids-with-hexane-toward-crude-oil-measurement/
 - erro: nenhum
 
-### PASS mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent
-- titulo: Mitsunobu inversion of secondary alcohol with phthalimide azodicarboxylate reagent
+### PASS staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine
+- titulo: Staudinger reduction of organic azide with triphenylphosphine toward primary amine
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/staudinger-reduction-of-organic-azide-with-triphenylphosphine-toward-primary-amine/
 - erro: nenhum
 
-### PASS nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts
-- titulo: Nickel sulfamate electroplating toward low stress deposits on steel parts
+### PASS tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent
+- titulo: Tebbe methylenation of ester carbonyl toward enol ether titanium reagent
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/tebbe-methylenation-of-ester-carbonyl-toward-enol-ether-titanium-reagent/
 - erro: nenhum
 
-### PASS pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone
-- titulo: Pauson Khand cycloaddition of enyne with carbon monoxide toward cyclopentenone
+### PASS template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal
+- titulo: Template synthesis mesoporous silica surfactant pores calcination removal
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/template-synthesis-mesoporous-silica-surfactant-pores-calcination-removal/
 - erro: nenhum
 
-### PASS pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue
-- titulo: Pictet Spengler cyclisation of tryptamine with aldehyde toward tetrahydroisoquinoline analogue
+### PASS titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation
+- titulo: Titanium sponge Kroll reduction titanium tetrachloride magnesium vacuum distillation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-sponge-kroll-reduction-titanium-tetrachloride-magnesium-vacuum-distillation/
 - erro: nenhum
 
-### PASS polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend
-- titulo: Polyurethane foam formation from toluene diisocyanate and polyol blend
+### PASS ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product
+- titulo: Ugi four component condensation amine aldehyde acid isocyanide product
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ugi-four-component-condensation-amine-aldehyde-acid-isocyanide-product/
 - erro: nenhum
 
-### PASS propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment
-- titulo: Propylene oxide production through chlorohydrin route with lime treatment
+### PASS vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product
+- titulo: Vilsmeier Haack formylation of pyrrole toward pyrrole carbaldehyde product
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vilsmeier-haack-formylation-of-pyrrole-toward-pyrrole-carbaldehyde-product/
 - erro: nenhum
 
-### PASS reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester
-- titulo: Reformatsky reaction of ethyl bromoacetate with benzaldehyde toward hydroxy ester
+### PASS wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid
+- titulo: Wet phosphoric acid production from phosphate rock and sulfuric acid
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wet-phosphoric-acid-production-from-phosphate-rock-and-sulfuric-acid/
 - erro: nenhum
 
-### PASS reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde
-- titulo: Reimer Tiemann formylation of phenol with chloroform toward salicylaldehyde
+### PASS cement-clinker-calcination-of-limestone-meal-toward-alite-and-belite-phases
+- titulo: Cement clinker calcination of limestone meal toward alite and belite phases
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cement-clinker-calcination-of-limestone-meal-toward-alite-and-belite-phases/
 - erro: nenhum
 
-### PASS ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product
-- titulo: Ritter reaction of tert butyl alcohol with acetonitrile toward acetamide product
+### PASS cobalt-carbonyl-carbonylation-of-benzyl-chloride-toward-phenylacetic-acid
+- titulo: Cobalt carbonyl carbonylation of benzyl chloride toward phenylacetic acid
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-carbonyl-carbonylation-of-benzyl-chloride-toward-phenylacetic-acid/
 - erro: nenhum
 
-### PASS robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone
-- titulo: Robinson annulation of cyclohexanone with methyl vinyl ketone toward octalone
+### PASS curtius-rearrangement-of-acyl-azide-toward-isocyanate-and-trapped-carbamate
+- titulo: Curtius rearrangement of acyl azide toward isocyanate and trapped carbamate
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/curtius-rearrangement-of-acyl-azide-toward-isocyanate-and-trapped-carbamate/
 - erro: nenhum
 
-### PASS rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone
-- titulo: Rubottom oxidation of silyl enol ether toward alpha hydroxy ketone
+### PASS interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon
+- titulo: Interfacial polymerisation of hexamethylenediamine with adipoyl chloride toward nylon
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon/
 - erro: nenhum
 
-### PASS sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol
-- titulo: Sharpless dihydroxylation of alkene osmium tetroxide chiral ligand diol
+### PASS jacobsen-epoxidation-of-chromene-alkene-over-manganese-salen-catalyst
+- titulo: Jacobsen epoxidation of chromene alkene over manganese salen catalyst
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/jacobsen-epoxidation-of-chromene-alkene-over-manganese-salen-catalyst/
 - erro: nenhum
