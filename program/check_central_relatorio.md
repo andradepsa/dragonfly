@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 05:54:24 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 05:57:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 05:54:24 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20774
+- restantes: 20756
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20774
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20756
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 05:54:24 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders
-- titulo: Higgs boson transverse momentum spectrum modelling at hadron colliders
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/higgs-boson-transverse-momentum-spectrum-modelling-at-hadron-colliders/
-- erro: nenhum
-
-### PASS stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans
-- titulo: Stellarator neoclassical transport ripple optimization across rotational transform scans
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans/
-- erro: nenhum
-
-### PASS baray-reservoir-embankments-and-rice-tax-villages-near-angkor
-- titulo: Baray reservoir embankments and rice tax villages near Angkor
+### PASS peat-colony-canal-digging-and-barge-tolls-near-groningen
+- titulo: Peat colony canal digging and barge tolls near Groningen
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/baray-reservoir-embankments-and-rice-tax-villages-near-angkor/
+- url: https://andradepsa.github.io/dragonfly-history/articles/peat-colony-canal-digging-and-barge-tolls-near-groningen/
 - erro: nenhum
 
-### PASS caravan-well-fees-and-salt-slab-taxes-in-ghadames
-- titulo: Caravan well fees and salt slab taxes in Ghadames
+### PASS rundale-townland-strips-and-potato-ridge-sharing-in-donegal
+- titulo: Rundale townland strips and potato ridge sharing in Donegal
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/caravan-well-fees-and-salt-slab-taxes-in-ghadames/
+- url: https://andradepsa.github.io/dragonfly-history/articles/rundale-townland-strips-and-potato-ridge-sharing-in-donegal/
 - erro: nenhum
 
-### PASS caravanserai-lodging-fees-and-caravan-tolls-near-isfahan
-- titulo: Caravanserai lodging fees and caravan tolls near Isfahan
+### PASS salt-caravan-loading-and-well-shaft-repairs-at-taoudenni
+- titulo: Salt caravan loading and well shaft repairs at Taoudenni
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/caravanserai-lodging-fees-and-caravan-tolls-near-isfahan/
+- url: https://andradepsa.github.io/dragonfly-history/articles/salt-caravan-loading-and-well-shaft-repairs-at-taoudenni/
 - erro: nenhum
 
-### PASS cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres
-- titulo: Cloth hall tolls and belfry bell ringing in medieval Ypres
+### PASS sardine-cannery-piece-rates-and-tinplate-supply-in-concarneau
+- titulo: Sardine cannery piece rates and tinplate supply in Concarneau
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cloth-hall-tolls-and-belfry-bell-ringing-in-medieval-ypres/
+- url: https://andradepsa.github.io/dragonfly-history/articles/sardine-cannery-piece-rates-and-tinplate-supply-in-concarneau/
 - erro: nenhum
 
-### PASS clove-plantation-labour-and-dhow-freight-charges-in-zanzibar
-- titulo: Clove plantation labour and dhow freight charges in Zanzibar
+### PASS sound-dues-toll-collection-and-shipmasters-protests-at-elsinore
+- titulo: Sound dues toll collection and shipmasters protests at Elsinore
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/clove-plantation-labour-and-dhow-freight-charges-in-zanzibar/
+- url: https://andradepsa.github.io/dragonfly-history/articles/sound-dues-toll-collection-and-shipmasters-protests-at-elsinore/
 - erro: nenhum
 
-### PASS cochineal-insect-harvesting-and-dye-exports-from-tenerife
-- titulo: Cochineal insect harvesting and dye exports from Tenerife
+### PASS tea-estate-plucking-baskets-and-factory-withering-sheds-near-mulanje
+- titulo: Tea estate plucking baskets and factory withering sheds near Mulanje
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cochineal-insect-harvesting-and-dye-exports-from-tenerife/
+- url: https://andradepsa.github.io/dragonfly-history/articles/tea-estate-plucking-baskets-and-factory-withering-sheds-near-mulanje/
 - erro: nenhum
 
-### PASS copperbelt-compound-housing-and-mine-recruitment-near-kitwe
-- titulo: Copperbelt compound housing and mine recruitment near Kitwe
+### PASS transhumant-sheep-routes-and-mesta-court-fines-near-segovia
+- titulo: Transhumant sheep routes and Mesta court fines near Segovia
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/copperbelt-compound-housing-and-mine-recruitment-near-kitwe/
+- url: https://andradepsa.github.io/dragonfly-history/articles/transhumant-sheep-routes-and-mesta-court-fines-near-segovia/
 - erro: nenhum
 
-### PASS diamond-claim-pegging-and-river-gravel-washing-near-kimberley
-- titulo: Diamond claim pegging and river gravel washing near Kimberley
+### PASS warehouse-stair-rents-and-dried-cod-grading-in-bergen
+- titulo: Warehouse stair rents and dried cod grading in Bergen
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/diamond-claim-pegging-and-river-gravel-washing-near-kimberley/
+- url: https://andradepsa.github.io/dragonfly-history/articles/warehouse-stair-rents-and-dried-cod-grading-in-bergen/
 - erro: nenhum
 
-### PASS emerald-mining-tribute-and-pit-labour-registers-near-muzo
-- titulo: Emerald mining tribute and pit labour registers near Muzo
+### PASS royal-drum-custodians-and-court-ceremony-rosters-in-gitega
+- titulo: Royal drum custodians and court ceremony rosters in Gitega
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/emerald-mining-tribute-and-pit-labour-registers-near-muzo/
+- url: https://andradepsa.github.io/dragonfly-history/articles/royal-drum-custodians-and-court-ceremony-rosters-in-gitega/
 - erro: nenhum
 
-### PASS herring-gutting-crews-and-barrel-cooperage-in-wick
-- titulo: Herring gutting crews and barrel cooperage in Wick
+### PASS salt-brine-evaporation-and-muisca-market-tribute-near-zipaquira
+- titulo: Salt brine evaporation and Muisca market tribute near Zipaquira
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/herring-gutting-crews-and-barrel-cooperage-in-wick/
+- url: https://andradepsa.github.io/dragonfly-history/articles/salt-brine-evaporation-and-muisca-market-tribute-near-zipaquira/
 - erro: nenhum
 
-### PASS knotted-cord-audits-and-storehouse-tallies-in-inca-cusco
-- titulo: Knotted cord audits and storehouse tallies in Inca Cusco
+### PASS silver-refining-mercury-supply-and-mita-drafts-at-potosi
+- titulo: Silver refining mercury supply and mita drafts at Potosi
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/knotted-cord-audits-and-storehouse-tallies-in-inca-cusco/
+- url: https://andradepsa.github.io/dragonfly-history/articles/silver-refining-mercury-supply-and-mita-drafts-at-potosi/
 - erro: nenhum
 
-### PASS madrasa-student-stipends-and-book-copying-in-fez
-- titulo: Madrasa student stipends and book copying in Fez
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/madrasa-student-stipends-and-book-copying-in-fez/
+### PASS atoll-lagoon-pass-currents-and-pearl-oyster-beds-near-rangiroa
+- titulo: Atoll lagoon pass currents and pearl oyster beds near Rangiroa
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/atoll-lagoon-pass-currents-and-pearl-oyster-beds-near-rangiroa/
 - erro: nenhum
 
-### PASS maritime-consulate-arbitration-and-galley-insurance-in-barcelona
-- titulo: Maritime consulate arbitration and galley insurance in Barcelona
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/maritime-consulate-arbitration-and-galley-insurance-in-barcelona/
+### PASS basalt-column-cooling-joints-and-puffin-burrows-near-vik
+- titulo: Basalt column cooling joints and puffin burrows near Vik
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/basalt-column-cooling-joints-and-puffin-burrows-near-vik/
 - erro: nenhum
 
-### PASS olive-oil-press-shares-and-harvest-wages-near-sfax
-- titulo: Olive oil press shares and harvest wages near Sfax
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/olive-oil-press-shares-and-harvest-wages-near-sfax/
+### PASS benguela-upwelling-fog-and-lichen-fields-near-henties-bay
+- titulo: Benguela upwelling fog and lichen fields near Henties Bay
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/benguela-upwelling-fog-and-lichen-fields-near-henties-bay/
 - erro: nenhum
 
-### PASS panama-hat-weaving-workshops-and-export-brokers-in-cuenca
-- titulo: Panama hat weaving workshops and export brokers in Cuenca
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/panama-hat-weaving-workshops-and-export-brokers-in-cuenca/
+### PASS cenote-water-levels-and-limestone-collapse-dolines-near-valladolid
+- titulo: Cenote water levels and limestone collapse dolines near Valladolid
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cenote-water-levels-and-limestone-collapse-dolines-near-valladolid/
 - erro: nenhum
 
-### PASS peanut-seed-credit-and-rail-freight-queues-in-kaolack
-- titulo: Peanut seed credit and rail freight queues in Kaolack
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/peanut-seed-credit-and-rail-freight-queues-in-kaolack/
+### PASS crab-burrow-networks-and-creek-bank-retreat-near-khulna
+- titulo: Crab burrow networks and creek bank retreat near Khulna
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/crab-burrow-networks-and-creek-bank-retreat-near-khulna/
+- erro: nenhum
+
+### PASS esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla
+- titulo: Esker ridges and kettle lakes in Finnish lake country near Jyvaskyla
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla/
+- erro: nenhum
+
+### PASS fog-water-harvesting-on-loma-slopes-near-paposo
+- titulo: Fog water harvesting on loma slopes near Paposo
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/fog-water-harvesting-on-loma-slopes-near-paposo/
 - erro: nenhum
