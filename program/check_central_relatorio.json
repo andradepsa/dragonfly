@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 23:45:55 -03",
+  "gerado_em": "2026-12-28 23:49:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24934,
+    "catalogo_total": 24937,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21187
+    "restantes": 21165
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21187",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21165",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "semiconductor-conduction-electric-motor-temperature-dependence",
-      "title": "Semiconductor conduction in electric motor: temperature dependence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/",
+      "slug": "variables-data-types-casting-scope-program-state",
+      "title": "Variables, Data Types, Casting, Scope and Program State",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/variables-data-types-casting-scope-program-state/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,175 +38,10 @@
       "erros": []
     },
     {
-      "slug": "fluid-viscosity-guitar-string-pressure-dependence",
-      "title": "Fluid viscosity in guitar string: pressure dependence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magnetic-induction-heat-engine-scale-up-constraints",
-      "title": "Magnetic induction in heat engine: scale-up constraints",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fluid-viscosity-satellite-orbit-temporal-variability",
-      "title": "Fluid viscosity in satellite orbit: temporal variability",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bernoulli-flow-guitar-string-modelling-assumptions",
-      "title": "Bernoulli flow in guitar string: modelling assumptions",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "projectile-motion-aircraft-wing-energy-cost",
-      "title": "Projectile motion in aircraft wing: energy cost",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermal-radiation-conveyor-belt-spatial-heterogeneity",
-      "title": "Thermal radiation in conveyor belt: spatial heterogeneity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "angular-momentum-roller-coaster-spatial-heterogeneity",
-      "title": "Angular momentum in roller coaster: spatial heterogeneity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermal-conduction-ocean-wave-buoy-concentration-dependence",
-      "title": "Thermal conduction in ocean wave buoy: concentration dependence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reflection-optics-led-lamp-temporal-variability",
-      "title": "Optical reflection in LED lamp: temporal variability",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control",
-      "title": "Nuclear binding energy in heat engine: kinetic versus thermodynamic control",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "standing-waves-optical-fibre-pressure-dependence",
-      "title": "Standing waves in optical fibre: pressure dependence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play",
-      "title": "Minesweeper chord clicking in tabletop miniature wargames: How scoring systems reward cautious play",
+      "slug": "archaeology-excavation-design-stratigraphy-fragile-artefacts-site-ethics",
+      "title": "Archaeology Excavation Design: Stratigraphy, Fragile Artefacts and Site Ethics",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/archaeology-excavation-design-stratigraphy-fragile-artefacts-site-ethics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "reading-the-board-backwards-reverse-planning-cooperative-puzzle-games",
-      "title": "Reading the Board Backwards: Reverse Planning in Cooperative Puzzle Games",
+      "slug": "blacksmithing-forge-design-heat-control-hammer-work-quenching-quality",
+      "title": "Blacksmithing Forge Design: Heat Control, Hammer Work and Quenching Quality",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/blacksmithing-forge-design-heat-control-hammer-work-quenching-quality/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite",
-      "title": "Gravity flipping puzzles in location based mobile games: When mastery plateaus invite experimentation",
+      "slug": "diplomacy-treaty-design-concessions-credible-trust-enforcement",
+      "title": "Diplomacy and Treaty Design: Concessions, Credible Trust and Enforcement",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/diplomacy-treaty-design-concessions-credible-trust-enforcement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward",
-      "title": "Random encounter tables in real time strategy matches: How sound design signals danger and reward",
+      "slug": "espionage-network-design-handlers-dead-drops-double-agents",
+      "title": "Espionage Network Design: Handlers, Dead Drops and Double Agents",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/espionage-network-design-handlers-dead-drops-double-agents/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual",
-      "title": "Random treasure generation in third person action adventures: When cooperation masks individual contribution",
+      "slug": "firefighting-simulation-design-water-pressure-backdraft-risk-crew-safety",
+      "title": "Firefighting Simulation Design: Water Pressure, Backdraft Risk and Crew Safety",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/firefighting-simulation-design-water-pressure-backdraft-risk-crew-safety/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,70 +113,10 @@
       "erros": []
     },
     {
-      "slug": "bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization",
-      "title": "Bandeirantes interior expansion expeditions: development dictatorship and democratization",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "napoleonic-code-legal-export-revolution-reform-and-counter-revolution",
-      "title": "Napoleonic code legal export: revolution reform and counter-revolution",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory",
-      "title": "French Fifth Republic de Gaulle constitution: welfare integration and contested memory",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture",
-      "title": "Somali piracy maritime security history: kingdoms trade and material culture",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery",
-      "title": "Hitbox visualisation tools in game jam prototypes: How tutorial design transfers to mastery",
+      "slug": "museum-curation-design-exhibition-loans-visitor-attention-institutional-prestige",
+      "title": "Museum Curation Design: Exhibition Loans, Visitor Attention and Institutional Prestige",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/museum-curation-design-exhibition-loans-visitor-attention-institutional-prestige/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical",
-      "title": "Opportunity attacks in melee in farming simulation games: How narrative framing colours mechanical choices",
+      "slug": "prison-management-design-cell-blocks-rehabilitation-programmes-riot-risk",
+      "title": "Prison Management Design: Cell Blocks, Rehabilitation Programmes and Riot Risk",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/prison-management-design-cell-blocks-rehabilitation-programmes-riot-risk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence",
-      "title": "Friedmann equations matter radiation eras: cosmological parameters degeneracies and survey evidence",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/",
+      "slug": "arrows-in-the-local-pub-darts-leagues-team-culture",
+      "title": "Arrows in the Local: Pub Darts Leagues, Team Nights and the Social Life of a Throwing Game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/arrows-in-the-local-pub-darts-leagues-team-culture/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +158,235 @@
       "erros": []
     },
     {
-      "slug": "morte-vida-severina-severino-drought-cabral",
-      "title": "Morte e Vida Severina and the River of Death: Severino, Drought, and Birth in Joao Cabral",
+      "slug": "bodies-in-dots-motion-capture-performers-digital-doubles",
+      "title": "Bodies in Dots: Motion-Capture Performers, Digital Doubles and the Labour Behind Game Characters",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/bodies-in-dots-motion-capture-performers-digital-doubles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "foam-swords-real-fields-live-action-roleplay-festivals",
+      "title": "Foam Swords, Real Fields: Live-Action Roleplay Festivals, Costume Towns and Immersive Play",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/foam-swords-real-fields-live-action-roleplay-festivals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-payment-processor-veto-adult-indie-games-storefronts",
+      "title": "The Payment Processor Veto: Adult Indie Games, Storefront Rules and Financial Censorship",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/the-payment-processor-veto-adult-indie-games-storefronts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-although-even-though-despite-concession-contrast",
+      "title": "English Although Even Though and Despite for Concession Contrast",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-although-even-though-despite-concession-contrast/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-hardly-scarcely-no-sooner-inversion-sequence",
+      "title": "English Hardly Scarcely and No Sooner for Inversion Sequence",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-hardly-scarcely-no-sooner-inversion-sequence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-rather-than-instead-of-preference-contrast",
+      "title": "English Rather Than and Instead Of for Preference Contrast",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-rather-than-instead-of-preference-contrast/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ghost-racing-asynchronous-rivals-time-trial-design",
+      "title": "Racing a recording: ghost rivals, stored laps, and honest time trials",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ghost-racing-asynchronous-rivals-time-trial-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chronicle-death-foretold-santiago-vicario-garcia-marquez",
+      "title": "Chronicle of a Death Foretold and the Town That Watched: Honour, Warning, and Collective Guilt",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/chronicle-death-foretold-santiago-vicario-garcia-marquez/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hedda-gabler-pistols-lovborg-manuscript-ibsen",
+      "title": "Hedda Gabler and the Aesthetics of Destruction: Pistols, Manuscripts, and a Beautiful Death",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hedda-gabler-pistols-lovborg-manuscript-ibsen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "memoirs-militia-sergeant-leonardo-rio-almeida",
+      "title": "Memoirs of a Militia Sergeant and the Rio of Favours: Leonardo, Patronage, and the Comic Picaresque",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/memoirs-militia-sergeant-leonardo-rio-almeida/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-plague-oran-rieux-tarrou-solidarity-camus",
+      "title": "The Plague and the Chronicle of Solidarity: Rieux, Tarrou, and Decency in Oran",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-plague-oran-rieux-tarrou-solidarity-camus/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "creator-codes-checkout-influencer-commissions-affiliate-game-storefronts",
+      "title": "Creator Codes at Checkout: Influencer Commissions, Affiliate Storefronts and the Selling of Games by Streamers",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/creator-codes-checkout-influencer-commissions-affiliate-game-storefronts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "front-line-community-managers-official-discords-patch-communication-trust",
+      "title": "On the Front Line: Community Managers, Official Discords and Patch Communication in Live Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/front-line-community-managers-official-discords-patch-communication-trust/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "keeping-cabinets-alive-arcade-repair-technicians-spare-parts-maintenance",
+      "title": "Keeping Cabinets Alive: Arcade Repair Technicians, Spare Parts and the Maintenance Economy of Retro Play",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/keeping-cabinets-alive-arcade-repair-technicians-spare-parts-maintenance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "painting-tables-miniature-wargaming-model-shops-hobby-economy",
+      "title": "Painting Tables: Miniature Wargaming, Model Shops and the Hobby Economy of Tiny Armies",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/painting-tables-miniature-wargaming-model-shops-hobby-economy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sixty-minutes-escape-rooms-puzzle-labour-location-play-businesses",
+      "title": "Sixty Minutes to Escape: Escape Rooms, Puzzle Labour and Location-Based Play Businesses",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/sixty-minutes-escape-rooms-puzzle-labour-location-play-businesses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
