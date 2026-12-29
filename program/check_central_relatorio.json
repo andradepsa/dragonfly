@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 08:11:02 -03",
+  "gerado_em": "2026-12-29 08:13:48 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20513
+    "restantes": 20495
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20513",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20495",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,85 +142,10 @@
       ]
     },
     {
-      "slug": "suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories",
-      "title": "Suffix array construction for viral genome kmer indexing in outbreak laboratories",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend",
-      "title": "Trap detection checks in horror exploration games: Why players hoard resources they never spend",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "playable-tutorials-player-onboarding-teaching-mechanics-safe-failure",
-      "title": "Playable Tutorials and Player Onboarding: Teaching Mechanics Through Safe Failure",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/playable-tutorials-player-onboarding-teaching-mechanics-safe-failure/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gating-backtracking-metroidvania-level-design-ability-keys-memory",
-      "title": "Gating and Backtracking in Metroidvania Level Design: Ability Keys and Spatial Memory",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/gating-backtracking-metroidvania-level-design-ability-keys-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse",
-      "title": "Sources and Sinks in Colony Simulation Economies: Scarcity, Stockpiles and Collapse",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry",
-      "title": "Ambrosetti Rabinowitz mountain pass theorem and saddle point geometry",
+      "slug": "hales-jewett-theorem-and-combinatorial-lines-in-alphabet-cubes",
+      "title": "Hales Jewett theorem and combinatorial lines in alphabet cubes",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hales-jewett-theorem-and-combinatorial-lines-in-alphabet-cubes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds",
-      "title": "Atiyah Singer index theorem and elliptic operators on compact manifolds",
+      "slug": "hartman-grobman-theorem-and-linearization-near-hyperbolic-equilibria-in-dynamics",
+      "title": "Hartman Grobman theorem and linearization near hyperbolic equilibria in dynamics",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hartman-grobman-theorem-and-linearization-near-hyperbolic-equilibria-in-dynamics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces",
-      "title": "Bishop Phelps theorem and support points on convex sets in normed spaces",
+      "slug": "hindman-theorem-and-sums-of-sequences-in-ramsey-theory-of-integers",
+      "title": "Hindman theorem and sums of sequences in Ramsey theory of integers",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hindman-theorem-and-sums-of-sequences-in-ramsey-theory-of-integers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "borel-cantelli-lemmas-and-almost-sure-convergence-of-events",
-      "title": "Borel Cantelli lemmas and almost sure convergence of events",
+      "slug": "katona-circle-method-and-intersecting-families-on-a-cyclic-ordering",
+      "title": "Katona circle method and intersecting families on a cyclic ordering",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/borel-cantelli-lemmas-and-almost-sure-convergence-of-events/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/katona-circle-method-and-intersecting-families-on-a-cyclic-ordering/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "burkholder-davis-gundy-inequalities-and-martingale-square-functions",
-      "title": "Burkholder Davis Gundy inequalities and martingale square functions",
+      "slug": "klingenberg-injectivity-radius-estimates-in-riemannian-geometry-and-curvature",
+      "title": "Klingenberg injectivity radius estimates in Riemannian geometry and curvature",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/burkholder-davis-gundy-inequalities-and-martingale-square-functions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/klingenberg-injectivity-radius-estimates-in-riemannian-geometry-and-curvature/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations",
-      "title": "Crandall Rabinowitz bifurcation theorem and simple eigenvalue crossing in nonlinear equations",
+      "slug": "kolmogorov-zero-one-law-and-tail-events-in-probability-theory",
+      "title": "Kolmogorov zero one law and tail events in probability theory",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kolmogorov-zero-one-law-and-tail-events-in-probability-theory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability",
-      "title": "Doob optional stopping theorem and bounded martingale sampling in probability",
+      "slug": "levy-continuity-theorem-and-weak-convergence-of-probability-measures",
+      "title": "Levy continuity theorem and weak convergence of probability measures",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/levy-continuity-theorem-and-weak-convergence-of-probability-measures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry",
-      "title": "Duistermaat Heckman theorem and moment map measures in symplectic geometry",
+      "slug": "lovasz-local-lemma-and-resampling-algorithms-for-rare-bad-events",
+      "title": "Lovasz local lemma and resampling algorithms for rare bad events",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-local-lemma-and-resampling-algorithms-for-rare-bad-events/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces",
-      "title": "Dunford Pettis theorem and weak compactness criteria in Banach spaces",
+      "slug": "lusternik-schnirelmann-category-and-cup-length-bounds-on-manifolds",
+      "title": "Lusternik Schnirelmann category and cup length bounds on manifolds",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lusternik-schnirelmann-category-and-cup-length-bounds-on-manifolds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces",
-      "title": "Ekeland variational principle and perturbed minimization in complete metric spaces",
+      "slug": "nehari-manifold-method-and-ground-state-solutions-of-nonlinear-equations",
+      "title": "Nehari manifold method and ground state solutions of nonlinear equations",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/nehari-manifold-method-and-ground-state-solutions-of-nonlinear-equations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics",
-      "title": "Erdos Ko Rado theorem and intersecting families of subsets in combinatorics",
+      "slug": "palais-smale-condition-and-compactness-loss-in-variational-problems",
+      "title": "Palais Smale condition and compactness loss in variational problems",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/palais-smale-condition-and-compactness-loss-in-variational-problems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "graphon-limits-and-homomorphism-densities-in-dense-graph-sequences",
-      "title": "Graphon limits and homomorphism densities in dense graph sequences",
+      "slug": "plunnecke-ruzsa-inequalities-and-sumset-growth-in-additive-combinatorics",
+      "title": "Plunnecke Ruzsa inequalities and sumset growth in additive combinatorics",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graphon-limits-and-homomorphism-densities-in-dense-graph-sequences/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/plunnecke-ruzsa-inequalities-and-sumset-growth-in-additive-combinatorics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +322,85 @@
       "erros": []
     },
     {
-      "slug": "gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds",
-      "title": "Gromov compactness theorem and convergence of metric spaces under curvature bounds",
+      "slug": "rauch-comparison-theorem-and-jacobi-variations-along-geodesics-in-geometry",
+      "title": "Rauch comparison theorem and Jacobi variations along geodesics in geometry",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rauch-comparison-theorem-and-jacobi-variations-along-geodesics-in-geometry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "skorokhod-representation-theorem-and-coupling-constructions-in-probability-theory",
+      "title": "Skorokhod representation theorem and coupling constructions in probability theory",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-representation-theorem-and-coupling-constructions-in-probability-theory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "synge-theorem-and-topology-under-positive-sectional-curvature-in-geometry",
+      "title": "Synge theorem and topology under positive sectional curvature in geometry",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/synge-theorem-and-topology-under-positive-sectional-curvature-in-geometry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vosper-theorem-and-critical-pairs-in-additive-combinatorics-over-prime-moduli",
+      "title": "Vosper theorem and critical pairs in additive combinatorics over prime moduli",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/vosper-theorem-and-critical-pairs-in-additive-combinatorics-over-prime-moduli/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "donsker-invariance-principle-and-brownian-scaling-limits-for-random-walks",
+      "title": "Donsker invariance principle and Brownian scaling limits for random walks",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/donsker-invariance-principle-and-brownian-scaling-limits-for-random-walks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hopf-rinow-theorem-and-geodesic-completeness-in-riemannian-geometry",
+      "title": "Hopf Rinow theorem and geodesic completeness in Riemannian geometry",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hopf-rinow-theorem-and-geodesic-completeness-in-riemannian-geometry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
