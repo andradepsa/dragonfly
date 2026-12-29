@@ -184,7 +184,13 @@ jobs:
           # TRAVA ANTI-RAJADA (Paulo 2026-12-25): so chama se nenhuma rodada
           # do sync-central estiver esperando/rodando nem tiver comecado ha
           # menos de 5 min. Antes cada disciplina disparava a cada publicacao.
-          python3 .dragonfly-pattern/program/dispatch_gate.py andradepsa/dragonfly sync-central.yml
+          # Virada 1GB (correcao 2026-12-29 andradepsageral2): chamar o sync na pasta
+          # ATIVA de volumes.json, nao na antiga fixa. Antes chamava andradepsa/dragonfly,
+          # que sai verde sem gravar (antiga so leitura) e a ativa nunca indexava:
+          # estatisticas paradas em 24.536 com 25.843 papers nas disciplinas.
+          ativa=$(python3 -c "import json; print(json.load(open('.dragonfly-pattern/volumes.json'))['central']['active'])" 2>/dev/null || echo dragonfly)
+          echo "[central-sync] pasta ativa=$ativa"
+          python3 .dragonfly-pattern/program/dispatch_gate.py "andradepsa/$ativa" sync-central.yml
           exit 0
       # AVISO AO RESOLVER (Paulo 2026-12-22): igual ao aviso ao indexador
       # acima. Codigo novo cadastrado na saida chama o Sync data (programa
