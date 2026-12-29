@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25483,
+  "catalog_total": 25484,
   "checked_total": 24472,
-  "failed": 19805,
-  "passed": 4667,
-  "remaining_never_checked": 1011,
-  "updated_at": "2026-12-29T08:23:54Z"
+  "failed": 19787,
+  "passed": 4685,
+  "remaining_never_checked": 1012,
+  "updated_at": "2026-12-29T08:30:15Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13662,7 +13662,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T08:23:54Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31533,7 +31533,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T08:23:54Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111183,7 +111183,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T08:23:54Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -120599,15 +120599,12 @@
   },
   "frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains/"
-   ],
+   "errors": [],
    "fingerprint": "b4e068328107a507",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Frequency dependent squeezing angle rotation for broadband interferometer sensitivity gains"
   },
   "frequent-flyer-levy-aviation-emissions": {
@@ -130626,15 +130623,12 @@
   },
   "graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states/"
-   ],
+   "errors": [],
    "fingerprint": "c8b1e6a933a2f2dc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graphene bilayer rotation angle disorder broadening correlated insulating states"
   },
   "graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity": {
@@ -137674,15 +137668,12 @@
   },
   "heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning/"
-   ],
+   "errors": [],
    "fingerprint": "ac3a74ae77c59507",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heavy fermion coherence temperature suppression by hydrostatic pressure tuning"
   },
   "heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals": {
@@ -150401,15 +150392,12 @@
   },
   "interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores/"
-   ],
+   "errors": [],
    "fingerprint": "d7b291d3d3cb36e5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Interstellar grain alignment loss inside dense molecular cloud cores"
   },
   "interstellar-shock-acceleration-of-cosmic-ray-protons-at-supernova-remnants": {
@@ -151138,15 +151126,12 @@
   },
   "ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "8d9db635ef201a7e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ion wake attraction driven melting of two dimensional dusty plasma crystals"
   },
   "ionic-liquid-walden-plot-viscosity-conductivity-ionicity-water-contamination-ledger": {
@@ -151597,15 +151582,12 @@
   },
   "iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols/"
-   ],
+   "errors": [],
    "fingerprint": "79c384367d97e0bd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Iron pnictide vortex activation barriers mapped by magnetic relaxation protocols"
   },
   "iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen": {
@@ -154725,15 +154707,12 @@
   },
   "kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning/"
-   ],
+   "errors": [],
    "fingerprint": "8f97b0cd6ed5edbc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kagome lattice narrow band localization under uniaxial strain tuning"
   },
   "kagome-superconductor-charge-order-in-caesium-vanadium-antimonide": {
@@ -170372,15 +170351,12 @@
   },
   "magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs/"
-   ],
+   "errors": [],
    "fingerprint": "a0912982a120746f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnetar crust shear mode damping coupled to core vortex pinning reservoirs"
   },
   "magnetar-giant-eruption-quasi-periodic-oscillation-modes-in-soft-gamma-repeaters": {
@@ -170473,15 +170449,12 @@
   },
   "magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry/"
-   ],
+   "errors": [],
    "fingerprint": "2f83d17f53117404",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnetic reconnection plasmoid chain ejection in guide magnetic geometry"
   },
   "magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003": {
@@ -170740,15 +170713,12 @@
   },
   "magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers/"
-   ],
+   "errors": [],
    "fingerprint": "e3649aa5ef2d114b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnon heat current transverse response in chromium trihalide honeycomb layers"
   },
   "magnon-thermal-hall-conductivity-in-honeycomb-ruthenium-trichloride": {
@@ -175075,7 +175045,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T08:23:54Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -178898,15 +178868,12 @@
   },
   "metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths/"
-   ],
+   "errors": [],
    "fingerprint": "5cd87443e2140596",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Metasurface beam steering chromatic aberration correction across visible wavelengths"
   },
   "metasurface-beam-steering-efficiency-with-dielectric-phase-gradient-arrays": {
@@ -185921,15 +185888,12 @@
   },
   "muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks/"
-   ],
+   "errors": [],
    "fingerprint": "ca8dec052c5e7aa7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Muon magnetic anomaly lattice QCD window observable cross checks"
   },
   "muon-spin-relaxation-in-frustrated-triangular-lattice-antiferromagnets": {
@@ -185947,15 +185911,12 @@
   },
   "muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations/"
-   ],
+   "errors": [],
    "fingerprint": "4c6cef647ef96b6b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Muonic hydrogen charge radius tension against electron scattering determinations"
   },
   "mural-commission-briefs-english-neighbourhood-walls-consent-maintenance": {
@@ -189911,15 +189872,12 @@
   },
   "neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients/"
-   ],
+   "errors": [],
    "fingerprint": "a3eb0ef57f4b687f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neutron electric dipole moment systematics from geometric phase gradients"
   },
   "neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies": {
@@ -191606,15 +191564,12 @@
   },
   "niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains/"
-   ],
+   "errors": [],
    "fingerprint": "5248ab66228ba277",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Niobium triselenide collective mode threshold memory after voltage pulse trains"
   },
   "nishida-pure-experience-basho-absolute-nothingness": {
@@ -208991,15 +208946,12 @@
   },
   "photon-number-resolving-detector-tomography-with-superconducting-nanowires": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-number-resolving-detector-tomography-with-superconducting-nanowires/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/photon-number-resolving-detector-tomography-with-superconducting-nanowires/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/photon-number-resolving-detector-tomography-with-superconducting-nanowires/"
-   ],
+   "errors": [],
    "fingerprint": "2320239e0761f7cb",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photon number resolving detector tomography with superconducting nanowires"
   },
   "photonic-cluster-state-generation-in-silicon-nitride-microring-comb-sources": {
@@ -209017,15 +208969,12 @@
   },
   "photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges/"
-   ],
+   "errors": [],
    "fingerprint": "73fdd53640ebf739",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photonic crystal cavity optomechanical coupling rate enhancement near band edges"
   },
   "photonic-crystal-cavity-quality-factor-in-diamond-membranes": {
@@ -211636,15 +211585,12 @@
   },
   "plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating/"
-   ],
+   "errors": [],
    "fingerprint": "e8fbb9522c532bee",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Plasma sheath impedance harmonics at radio antennas in ionospheric heating"
   },
   "plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge": {
@@ -282059,7 +282005,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T08:23:54Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286112,7 +286058,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T08:23:54Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296820,7 +296766,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T08:23:54Z",
+   "checked_at": "2026-12-29T08:30:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

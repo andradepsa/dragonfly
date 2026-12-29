@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 05:23:54 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 05:30:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25483
+- catalogo_total: 25484
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 05:23:54 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20821
+- restantes: 20804
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20821
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20804
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 05:23:54 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst
-- titulo: Kjeldahl nitrogen digestion of protein sample with sulfuric acid catalyst
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst/
-- erro: nenhum
-
-### PASS nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel
-- titulo: Nozaki Hiyama Kishi coupling of vinyl iodide with aldehyde chromium nickel
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel/
-- erro: nenhum
-
-### PASS paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate
-- titulo: Paal Knorr pyrrole synthesis from hexanedione and ammonium acetate
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate/
-- erro: nenhum
-
-### PASS swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride
-- titulo: Swern oxidation of primary alcohol toward aldehyde with oxalyl chloride
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride/
-- erro: nenhum
-
-### PASS active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns
-- titulo: Active galactic nucleus jet knot proper motion acceleration patterns
+### PASS frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains
+- titulo: Frequency dependent squeezing angle rotation for broadband interferometer sensitivity gains
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains/
 - erro: nenhum
 
-### PASS axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans
-- titulo: Axion haloscope resonant cavity tuning noise during dark matter scans
+### PASS graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states
+- titulo: Graphene bilayer rotation angle disorder broadening correlated insulating states
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states/
 - erro: nenhum
 
-### PASS bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles
-- titulo: Bell inequality violation loophole closure with entangled atom ensembles
+### PASS heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning
+- titulo: Heavy fermion coherence temperature suppression by hydrostatic pressure tuning
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning/
 - erro: nenhum
 
-### PASS binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients
-- titulo: Binary merger gravitational memory displacement extraction amid detector noise transients
+### PASS interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores
+- titulo: Interstellar grain alignment loss inside dense molecular cloud cores
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores/
 - erro: nenhum
 
-### PASS bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning
-- titulo: Bismuth antimony thermoelectric drag peak movement with carrier density tuning
+### PASS ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals
+- titulo: Ion wake attraction driven melting of two dimensional dusty plasma crystals
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals/
 - erro: nenhum
 
-### PASS bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps
-- titulo: Bismuth selenide surface Dirac cone warping anisotropy from spin photoemission maps
+### PASS iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols
+- titulo: Iron pnictide vortex activation barriers mapped by magnetic relaxation protocols
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols/
 - erro: nenhum
 
-### PASS chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients
-- titulo: Chalcogenide waveguide acoustic gain bandwidth narrowing under strain gradients
+### PASS kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning
+- titulo: Kagome lattice narrow band localization under uniaxial strain tuning
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning/
 - erro: nenhum
 
-### PASS charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics
-- titulo: Charm baryon lifetime ratios probing spectator quark decay dynamics
+### PASS magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs
+- titulo: Magnetar crust shear mode damping coupled to core vortex pinning reservoirs
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs/
 - erro: nenhum
 
-### PASS cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover
-- titulo: Cold atom Fermi gas pairing gap spectroscopy across unitarity crossover
+### PASS magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry
+- titulo: Magnetic reconnection plasmoid chain ejection in guide magnetic geometry
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry/
 - erro: nenhum
 
-### PASS cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays
-- titulo: Cosmic ray dipole orientation wander between northern and southern observatory arrays
+### PASS magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers
+- titulo: Magnon heat current transverse response in chromium trihalide honeycomb layers
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers/
 - erro: nenhum
 
-### PASS diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra
-- titulo: Diverted tokamak edge pedestal collapse onset under resonant perturbation spectra
+### PASS metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths
+- titulo: Metasurface beam steering chromatic aberration correction across visible wavelengths
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths/
 - erro: nenhum
 
-### PASS exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene
-- titulo: Exciton condensation momentum resolved signatures in double layer graphene
+### PASS muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks
+- titulo: Muon magnetic anomaly lattice QCD window observable cross checks
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks/
 - erro: nenhum
 
-### PASS exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress
-- titulo: Exoplanet upper atmosphere helium escape stream velocity structure during transit ingress
+### PASS muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations
+- titulo: Muonic hydrogen charge radius tension against electron scattering determinations
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations/
 - erro: nenhum
 
-### PASS fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows
-- titulo: Fast radio burst repeater waiting time clustering across observing windows
+### PASS neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients
+- titulo: Neutron electric dipole moment systematics from geometric phase gradients
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients/
+- erro: nenhum
+
+### PASS niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains
+- titulo: Niobium triselenide collective mode threshold memory after voltage pulse trains
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains/
+- erro: nenhum
+
+### PASS photon-number-resolving-detector-tomography-with-superconducting-nanowires
+- titulo: Photon number resolving detector tomography with superconducting nanowires
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-number-resolving-detector-tomography-with-superconducting-nanowires/
+- erro: nenhum
+
+### PASS photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges
+- titulo: Photonic crystal cavity optomechanical coupling rate enhancement near band edges
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges/
+- erro: nenhum
+
+### PASS plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating
+- titulo: Plasma sheath impedance harmonics at radio antennas in ionospheric heating
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating/
 - erro: nenhum

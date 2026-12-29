@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 05:23:54 -03",
+  "gerado_em": "2026-12-29 05:30:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25483,
+    "catalogo_total": 25484,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20821
+    "restantes": 20804
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20821",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20804",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,70 +142,10 @@
       ]
     },
     {
-      "slug": "kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst",
-      "title": "Kjeldahl nitrogen digestion of protein sample with sulfuric acid catalyst",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel",
-      "title": "Nozaki Hiyama Kishi coupling of vinyl iodide with aldehyde chromium nickel",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate",
-      "title": "Paal Knorr pyrrole synthesis from hexanedione and ammonium acetate",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride",
-      "title": "Swern oxidation of primary alcohol toward aldehyde with oxalyl chloride",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns",
-      "title": "Active galactic nucleus jet knot proper motion acceleration patterns",
+      "slug": "frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains",
+      "title": "Frequency dependent squeezing angle rotation for broadband interferometer sensitivity gains",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans",
-      "title": "Axion haloscope resonant cavity tuning noise during dark matter scans",
+      "slug": "graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states",
+      "title": "Graphene bilayer rotation angle disorder broadening correlated insulating states",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/graphene-bilayer-rotation-angle-disorder-broadening-correlated-insulating-states/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles",
-      "title": "Bell inequality violation loophole closure with entangled atom ensembles",
+      "slug": "heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning",
+      "title": "Heavy fermion coherence temperature suppression by hydrostatic pressure tuning",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-coherence-temperature-suppression-by-hydrostatic-pressure-tuning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients",
-      "title": "Binary merger gravitational memory displacement extraction amid detector noise transients",
+      "slug": "interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores",
+      "title": "Interstellar grain alignment loss inside dense molecular cloud cores",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning",
-      "title": "Bismuth antimony thermoelectric drag peak movement with carrier density tuning",
+      "slug": "ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals",
+      "title": "Ion wake attraction driven melting of two dimensional dusty plasma crystals",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ion-wake-attraction-driven-melting-of-two-dimensional-dusty-plasma-crystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps",
-      "title": "Bismuth selenide surface Dirac cone warping anisotropy from spin photoemission maps",
+      "slug": "iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols",
+      "title": "Iron pnictide vortex activation barriers mapped by magnetic relaxation protocols",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients",
-      "title": "Chalcogenide waveguide acoustic gain bandwidth narrowing under strain gradients",
+      "slug": "kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning",
+      "title": "Kagome lattice narrow band localization under uniaxial strain tuning",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kagome-lattice-narrow-band-localization-under-uniaxial-strain-tuning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics",
-      "title": "Charm baryon lifetime ratios probing spectator quark decay dynamics",
+      "slug": "magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs",
+      "title": "Magnetar crust shear mode damping coupled to core vortex pinning reservoirs",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetar-crust-shear-mode-damping-coupled-to-core-vortex-pinning-reservoirs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover",
-      "title": "Cold atom Fermi gas pairing gap spectroscopy across unitarity crossover",
+      "slug": "magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry",
+      "title": "Magnetic reconnection plasmoid chain ejection in guide magnetic geometry",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-plasmoid-chain-ejection-in-guide-magnetic-geometry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays",
-      "title": "Cosmic ray dipole orientation wander between northern and southern observatory arrays",
+      "slug": "magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers",
+      "title": "Magnon heat current transverse response in chromium trihalide honeycomb layers",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnon-heat-current-transverse-response-in-chromium-trihalide-honeycomb-layers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra",
-      "title": "Diverted tokamak edge pedestal collapse onset under resonant perturbation spectra",
+      "slug": "metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths",
+      "title": "Metasurface beam steering chromatic aberration correction across visible wavelengths",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/metasurface-beam-steering-chromatic-aberration-correction-across-visible-wavelengths/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene",
-      "title": "Exciton condensation momentum resolved signatures in double layer graphene",
+      "slug": "muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks",
+      "title": "Muon magnetic anomaly lattice QCD window observable cross checks",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress",
-      "title": "Exoplanet upper atmosphere helium escape stream velocity structure during transit ingress",
+      "slug": "muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations",
+      "title": "Muonic hydrogen charge radius tension against electron scattering determinations",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/muonic-hydrogen-charge-radius-tension-against-electron-scattering-determinations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +337,70 @@
       "erros": []
     },
     {
-      "slug": "fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows",
-      "title": "Fast radio burst repeater waiting time clustering across observing windows",
+      "slug": "neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients",
+      "title": "Neutron electric dipole moment systematics from geometric phase gradients",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-electric-dipole-moment-systematics-from-geometric-phase-gradients/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains",
+      "title": "Niobium triselenide collective mode threshold memory after voltage pulse trains",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photon-number-resolving-detector-tomography-with-superconducting-nanowires",
+      "title": "Photon number resolving detector tomography with superconducting nanowires",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-number-resolving-detector-tomography-with-superconducting-nanowires/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges",
+      "title": "Photonic crystal cavity optomechanical coupling rate enhancement near band edges",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-optomechanical-coupling-rate-enhancement-near-band-edges/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating",
+      "title": "Plasma sheath impedance harmonics at radio antennas in ionospheric heating",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-impedance-harmonics-at-radio-antennas-in-ionospheric-heating/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
