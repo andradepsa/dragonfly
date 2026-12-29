@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 22:57:32 -03",
+  "gerado_em": "2026-12-28 23:10:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24808,
+    "catalogo_total": 24842,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,334 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21186
+    "restantes": 21195
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21186",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21195",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "physics-measurement-relativity-family-learning-design-and-evaluation-117",
-      "title": "Measurement and Relativity in Family Learning: Design And Evaluation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-measurement-relativity-family-learning-design-and-evaluation-117/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-circuits-quantum-public-lectures-language-and-representation-132",
-      "title": "Circuits and Quantum in Public Lectures: Language And Representation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-quantum-public-lectures-language-and-representation-132/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-buoyancy-quantum-open-courses-data-and-interpretation-143",
-      "title": "Buoyancy and Quantum in Open Courses: Data And Interpretation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-buoyancy-quantum-open-courses-data-and-interpretation-143/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156",
-      "title": "Dynamics and Mechanics in Study Groups: Collaboration And Dialogue",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169",
-      "title": "Oscillation and Mechanics in Tutoring Programmes: Creativity And Problem Solving",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184",
-      "title": "Conduction and Mechanics in University Classrooms: Ethics And Responsibility",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-relativity-gravitation-blended-courses-technology-and-mediation-196",
-      "title": "Relativity and Gravitation in Blended Courses: Technology And Mediation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-relativity-gravitation-blended-courses-technology-and-mediation-196/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-vectors-gravitation-science-fairs-curriculum-and-progression-208",
-      "title": "Vectors and Gravitation in Science Fairs: Curriculum And Progression",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-vectors-gravitation-science-fairs-curriculum-and-progression-208/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-optics-oscillation-public-lectures-observation-and-reflection-222",
-      "title": "Optics and Oscillation in Public Lectures: Observation And Reflection",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-optics-oscillation-public-lectures-observation-and-reflection-222/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234",
-      "title": "Pressure and Oscillation in Maker Spaces: Comparison And Synthesis",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-convection-oscillation-evening-classes-future-directions-247",
-      "title": "Convection and Oscillation in Evening Classes: Future Directions",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-oscillation-evening-classes-future-directions-247/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physics-kinematics-resonance-independent-study-future-directions-248",
-      "title": "Kinematics and Resonance in Independent Study: Future Directions",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-kinematics-resonance-independent-study-future-directions-248/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-agriculture-migration-university-classrooms-evidence-and-practice-4",
-      "title": "Agriculture and Migration in University Classrooms: Evidence And Practice",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-migration-university-classrooms-evidence-and-practice-4/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-population-migration-youth-programmes-concepts-and-misconceptions-14",
-      "title": "Population and Migration in Youth Programmes: Concepts And Misconceptions",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-population-migration-youth-programmes-concepts-and-misconceptions-14/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-energy-migration-museums-assessment-and-feedback-26",
-      "title": "Energy and Migration in Museums: Assessment And Feedback",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-energy-migration-museums-assessment-and-feedback-26/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-landscape-borders-rural-communities-equity-and-access-39",
-      "title": "Landscape and Borders in Rural Communities: Equity And Access",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-landscape-borders-rural-communities-equity-and-access-39/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-biomes-borders-open-courses-motivation-and-engagement-53",
-      "title": "Biomes and Borders in Open Courses: Motivation And Engagement",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-biomes-borders-open-courses-motivation-and-engagement-53/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-borders-territory-study-groups-methods-and-evidence-66",
-      "title": "Borders and Territory in Study Groups: Methods And Evidence",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-borders-territory-study-groups-methods-and-evidence-66/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-coastlines-territory-adult-education-history-and-development-78",
-      "title": "Coastlines and Territory in Adult Education: History And Development",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-territory-adult-education-history-and-development-78/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-agriculture-landscape-vocational-training-theory-and-application-91",
-      "title": "Agriculture and Landscape in Vocational Training: Theory And Application",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-landscape-vocational-training-theory-and-application-91/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-coastlines-landscape-online-courses-challenges-and-responses-107",
-      "title": "Coastlines and Landscape in Online Courses: Challenges And Responses",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-landscape-online-courses-challenges-and-responses-107/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "biology-cells-zoology-community-workshops-evidence-and-practice-0",
-      "title": "Cells and Zoology in Community Workshops: Evidence And Practice",
+      "slug": "biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52",
+      "title": "Bacteria and Immunology in Urban Neighbourhoods: Motivation And Engagement",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-cells-zoology-community-workshops-evidence-and-practice-0/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14",
-      "title": "Adaptation and Zoology in Youth Programmes: Concepts And Misconceptions",
+      "slug": "biology-heredity-neuroscience-evening-classes-methods-and-evidence-67",
+      "title": "Heredity and Neuroscience in Evening Classes: Methods And Evidence",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-neuroscience-evening-classes-methods-and-evidence-67/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "biology-anatomy-zoology-museums-assessment-and-feedback-26",
-      "title": "Anatomy and Zoology in Museums: Assessment And Feedback",
+      "slug": "biology-rna-neuroscience-adult-education-history-and-development-78",
+      "title": "Rna and Neuroscience in Adult Education: History And Development",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-anatomy-zoology-museums-assessment-and-feedback-26/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-rna-neuroscience-adult-education-history-and-development-78/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +68,325 @@
       "erros": []
     },
     {
-      "slug": "biology-heredity-immunology-rural-communities-equity-and-access-39",
-      "title": "Heredity and Immunology in Rural Communities: Equity And Access",
+      "slug": "biology-immunology-reproduction-examination-preparation-theory-and-application-92",
+      "title": "Immunology and Reproduction in Examination Preparation: Theory And Application",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-immunology-rural-communities-equity-and-access-39/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-immunology-reproduction-examination-preparation-theory-and-application-92/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biology-dna-reproduction-project-weeks-challenges-and-responses-105",
+      "title": "Dna and Reproduction in Project Weeks: Challenges And Responses",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-dna-reproduction-project-weeks-challenges-and-responses-105/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biology-botany-heredity-science-fairs-design-and-evaluation-118",
+      "title": "Botany and Heredity in Science Fairs: Design And Evaluation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-heredity-science-fairs-design-and-evaluation-118/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biology-enzymes-heredity-reading-circles-language-and-representation-131",
+      "title": "Enzymes and Heredity in Reading Circles: Language And Representation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-enzymes-heredity-reading-circles-language-and-representation-131/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biology-botany-mutation-museums-data-and-interpretation-146",
+      "title": "Botany and Mutation in Museums: Data And Interpretation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-mutation-museums-data-and-interpretation-146/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156",
+      "title": "Biodiversity and Mutation in Study Groups: Collaboration And Dialogue",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169",
+      "title": "Genetics and Selection in Tutoring Programmes: Creativity And Problem Solving",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-ethics-justice-community-workshops-evidence-and-practice-0",
+      "title": "Ethics and Justice in Community Workshops: Evidence And Practice",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-justice-community-workshops-evidence-and-practice-0/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14",
+      "title": "Mind and Justice in Youth Programmes: Concepts And Misconceptions",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-ethics-virtue-family-learning-assessment-and-feedback-27",
+      "title": "Ethics and Virtue in Family Learning: Assessment And Feedback",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-virtue-family-learning-assessment-and-feedback-27/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-language-virtue-workplace-training-equity-and-access-40",
+      "title": "Language and Virtue in Workplace Training: Equity And Access",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-virtue-workplace-training-equity-and-access-40/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52",
+      "title": "Rationalism and Virtue in Urban Neighbourhoods: Motivation And Engagement",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71",
+      "title": "Existentialism and Knowledge in Reading Circles: Methods And Evidence",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79",
+      "title": "Rationalism and Knowledge in Tutoring Programmes: History And Development",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-language-truth-university-classrooms-theory-and-application-94",
+      "title": "Language and Truth in University Classrooms: Theory And Application",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-truth-university-classrooms-theory-and-application-94/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-empiricism-truth-project-weeks-challenges-and-responses-105",
+      "title": "Empiricism and Truth in Project Weeks: Challenges And Responses",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-truth-project-weeks-challenges-and-responses-105/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-belief-reason-peer-mentoring-design-and-evaluation-119",
+      "title": "Belief and Reason in Peer Mentoring: Design And Evaluation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-belief-reason-peer-mentoring-design-and-evaluation-119/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-empiricism-belief-public-lectures-language-and-representation-132",
+      "title": "Empiricism and Belief in Public Lectures: Language And Representation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-belief-public-lectures-language-and-representation-132/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144",
+      "title": "Knowledge and Reason in Maker Spaces: Data And Interpretation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157",
+      "title": "Deontology and Reason in Evening Classes: Collaboration And Dialogue",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171",
+      "title": "Knowledge and Language in Secondary Schools: Creativity And Problem Solving",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182",
+      "title": "Dialectics and Language in Examination Preparation: Ethics And Responsibility",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

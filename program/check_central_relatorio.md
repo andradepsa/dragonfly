@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 22:57:32 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 23:10:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24808
+- catalogo_total: 24842
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 22:57:32 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21186
+- restantes: 21195
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21186
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21195
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS physics-measurement-relativity-family-learning-design-and-evaluation-117
-- titulo: Measurement and Relativity in Family Learning: Design And Evaluation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-measurement-relativity-family-learning-design-and-evaluation-117/
-- erro: nenhum
-
-### PASS physics-circuits-quantum-public-lectures-language-and-representation-132
-- titulo: Circuits and Quantum in Public Lectures: Language And Representation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-quantum-public-lectures-language-and-representation-132/
-- erro: nenhum
-
-### PASS physics-buoyancy-quantum-open-courses-data-and-interpretation-143
-- titulo: Buoyancy and Quantum in Open Courses: Data And Interpretation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-buoyancy-quantum-open-courses-data-and-interpretation-143/
-- erro: nenhum
-
-### PASS physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156
-- titulo: Dynamics and Mechanics in Study Groups: Collaboration And Dialogue
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156/
-- erro: nenhum
-
-### PASS physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169
-- titulo: Oscillation and Mechanics in Tutoring Programmes: Creativity And Problem Solving
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169/
-- erro: nenhum
-
-### PASS physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184
-- titulo: Conduction and Mechanics in University Classrooms: Ethics And Responsibility
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184/
-- erro: nenhum
-
-### PASS physics-relativity-gravitation-blended-courses-technology-and-mediation-196
-- titulo: Relativity and Gravitation in Blended Courses: Technology And Mediation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-relativity-gravitation-blended-courses-technology-and-mediation-196/
-- erro: nenhum
-
-### PASS physics-vectors-gravitation-science-fairs-curriculum-and-progression-208
-- titulo: Vectors and Gravitation in Science Fairs: Curriculum And Progression
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-vectors-gravitation-science-fairs-curriculum-and-progression-208/
-- erro: nenhum
-
-### PASS physics-optics-oscillation-public-lectures-observation-and-reflection-222
-- titulo: Optics and Oscillation in Public Lectures: Observation And Reflection
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-optics-oscillation-public-lectures-observation-and-reflection-222/
-- erro: nenhum
-
-### PASS physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234
-- titulo: Pressure and Oscillation in Maker Spaces: Comparison And Synthesis
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234/
-- erro: nenhum
-
-### PASS physics-convection-oscillation-evening-classes-future-directions-247
-- titulo: Convection and Oscillation in Evening Classes: Future Directions
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-oscillation-evening-classes-future-directions-247/
-- erro: nenhum
-
-### PASS physics-kinematics-resonance-independent-study-future-directions-248
-- titulo: Kinematics and Resonance in Independent Study: Future Directions
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/physics-kinematics-resonance-independent-study-future-directions-248/
-- erro: nenhum
-
-### PASS geography-agriculture-migration-university-classrooms-evidence-and-practice-4
-- titulo: Agriculture and Migration in University Classrooms: Evidence And Practice
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-migration-university-classrooms-evidence-and-practice-4/
-- erro: nenhum
-
-### PASS geography-population-migration-youth-programmes-concepts-and-misconceptions-14
-- titulo: Population and Migration in Youth Programmes: Concepts And Misconceptions
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-population-migration-youth-programmes-concepts-and-misconceptions-14/
-- erro: nenhum
-
-### PASS geography-energy-migration-museums-assessment-and-feedback-26
-- titulo: Energy and Migration in Museums: Assessment And Feedback
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-energy-migration-museums-assessment-and-feedback-26/
-- erro: nenhum
-
-### PASS geography-landscape-borders-rural-communities-equity-and-access-39
-- titulo: Landscape and Borders in Rural Communities: Equity And Access
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-landscape-borders-rural-communities-equity-and-access-39/
-- erro: nenhum
-
-### PASS geography-biomes-borders-open-courses-motivation-and-engagement-53
-- titulo: Biomes and Borders in Open Courses: Motivation And Engagement
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-biomes-borders-open-courses-motivation-and-engagement-53/
-- erro: nenhum
-
-### PASS geography-borders-territory-study-groups-methods-and-evidence-66
-- titulo: Borders and Territory in Study Groups: Methods And Evidence
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-borders-territory-study-groups-methods-and-evidence-66/
-- erro: nenhum
-
-### PASS geography-coastlines-territory-adult-education-history-and-development-78
-- titulo: Coastlines and Territory in Adult Education: History And Development
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-territory-adult-education-history-and-development-78/
-- erro: nenhum
-
-### PASS geography-agriculture-landscape-vocational-training-theory-and-application-91
-- titulo: Agriculture and Landscape in Vocational Training: Theory And Application
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-landscape-vocational-training-theory-and-application-91/
-- erro: nenhum
-
-### PASS geography-coastlines-landscape-online-courses-challenges-and-responses-107
-- titulo: Coastlines and Landscape in Online Courses: Challenges And Responses
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-landscape-online-courses-challenges-and-responses-107/
-- erro: nenhum
-
-### PASS biology-cells-zoology-community-workshops-evidence-and-practice-0
-- titulo: Cells and Zoology in Community Workshops: Evidence And Practice
+### PASS biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52
+- titulo: Bacteria and Immunology in Urban Neighbourhoods: Motivation And Engagement
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-cells-zoology-community-workshops-evidence-and-practice-0/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52/
 - erro: nenhum
 
-### PASS biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14
-- titulo: Adaptation and Zoology in Youth Programmes: Concepts And Misconceptions
+### PASS biology-heredity-neuroscience-evening-classes-methods-and-evidence-67
+- titulo: Heredity and Neuroscience in Evening Classes: Methods And Evidence
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-neuroscience-evening-classes-methods-and-evidence-67/
 - erro: nenhum
 
-### PASS biology-anatomy-zoology-museums-assessment-and-feedback-26
-- titulo: Anatomy and Zoology in Museums: Assessment And Feedback
+### PASS biology-rna-neuroscience-adult-education-history-and-development-78
+- titulo: Rna and Neuroscience in Adult Education: History And Development
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-anatomy-zoology-museums-assessment-and-feedback-26/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-rna-neuroscience-adult-education-history-and-development-78/
 - erro: nenhum
 
-### PASS biology-heredity-immunology-rural-communities-equity-and-access-39
-- titulo: Heredity and Immunology in Rural Communities: Equity And Access
+### PASS biology-immunology-reproduction-examination-preparation-theory-and-application-92
+- titulo: Immunology and Reproduction in Examination Preparation: Theory And Application
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-immunology-rural-communities-equity-and-access-39/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-immunology-reproduction-examination-preparation-theory-and-application-92/
+- erro: nenhum
+
+### PASS biology-dna-reproduction-project-weeks-challenges-and-responses-105
+- titulo: Dna and Reproduction in Project Weeks: Challenges And Responses
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-dna-reproduction-project-weeks-challenges-and-responses-105/
+- erro: nenhum
+
+### PASS biology-botany-heredity-science-fairs-design-and-evaluation-118
+- titulo: Botany and Heredity in Science Fairs: Design And Evaluation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-heredity-science-fairs-design-and-evaluation-118/
+- erro: nenhum
+
+### PASS biology-enzymes-heredity-reading-circles-language-and-representation-131
+- titulo: Enzymes and Heredity in Reading Circles: Language And Representation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-enzymes-heredity-reading-circles-language-and-representation-131/
+- erro: nenhum
+
+### PASS biology-botany-mutation-museums-data-and-interpretation-146
+- titulo: Botany and Mutation in Museums: Data And Interpretation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-mutation-museums-data-and-interpretation-146/
+- erro: nenhum
+
+### PASS biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156
+- titulo: Biodiversity and Mutation in Study Groups: Collaboration And Dialogue
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156/
+- erro: nenhum
+
+### PASS biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169
+- titulo: Genetics and Selection in Tutoring Programmes: Creativity And Problem Solving
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169/
+- erro: nenhum
+
+### PASS philosophy-ethics-justice-community-workshops-evidence-and-practice-0
+- titulo: Ethics and Justice in Community Workshops: Evidence And Practice
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-justice-community-workshops-evidence-and-practice-0/
+- erro: nenhum
+
+### PASS philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14
+- titulo: Mind and Justice in Youth Programmes: Concepts And Misconceptions
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14/
+- erro: nenhum
+
+### PASS philosophy-ethics-virtue-family-learning-assessment-and-feedback-27
+- titulo: Ethics and Virtue in Family Learning: Assessment And Feedback
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-virtue-family-learning-assessment-and-feedback-27/
+- erro: nenhum
+
+### PASS philosophy-language-virtue-workplace-training-equity-and-access-40
+- titulo: Language and Virtue in Workplace Training: Equity And Access
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-virtue-workplace-training-equity-and-access-40/
+- erro: nenhum
+
+### PASS philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52
+- titulo: Rationalism and Virtue in Urban Neighbourhoods: Motivation And Engagement
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52/
+- erro: nenhum
+
+### PASS philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71
+- titulo: Existentialism and Knowledge in Reading Circles: Methods And Evidence
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71/
+- erro: nenhum
+
+### PASS philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79
+- titulo: Rationalism and Knowledge in Tutoring Programmes: History And Development
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79/
+- erro: nenhum
+
+### PASS philosophy-language-truth-university-classrooms-theory-and-application-94
+- titulo: Language and Truth in University Classrooms: Theory And Application
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-truth-university-classrooms-theory-and-application-94/
+- erro: nenhum
+
+### PASS philosophy-empiricism-truth-project-weeks-challenges-and-responses-105
+- titulo: Empiricism and Truth in Project Weeks: Challenges And Responses
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-truth-project-weeks-challenges-and-responses-105/
+- erro: nenhum
+
+### PASS philosophy-belief-reason-peer-mentoring-design-and-evaluation-119
+- titulo: Belief and Reason in Peer Mentoring: Design And Evaluation
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-belief-reason-peer-mentoring-design-and-evaluation-119/
+- erro: nenhum
+
+### PASS philosophy-empiricism-belief-public-lectures-language-and-representation-132
+- titulo: Empiricism and Belief in Public Lectures: Language And Representation
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-belief-public-lectures-language-and-representation-132/
+- erro: nenhum
+
+### PASS philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144
+- titulo: Knowledge and Reason in Maker Spaces: Data And Interpretation
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144/
+- erro: nenhum
+
+### PASS philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157
+- titulo: Deontology and Reason in Evening Classes: Collaboration And Dialogue
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157/
+- erro: nenhum
+
+### PASS philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171
+- titulo: Knowledge and Language in Secondary Schools: Creativity And Problem Solving
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171/
+- erro: nenhum
+
+### PASS philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182
+- titulo: Dialectics and Language in Examination Preparation: Ethics And Responsibility
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182/
 - erro: nenhum

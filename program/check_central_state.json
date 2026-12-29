@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24808,
+  "catalog_total": 24842,
   "checked_total": 24472,
-  "failed": 20838,
-  "passed": 3634,
-  "remaining_never_checked": 336,
-  "updated_at": "2026-12-29T01:57:32Z"
+  "failed": 20813,
+  "passed": 3659,
+  "remaining_never_checked": 370,
+  "updated_at": "2026-12-29T02:10:17Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -36732,28 +36732,22 @@
   },
   "biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52/"
-   ],
+   "errors": [],
    "fingerprint": "f6f04ccc1e649014",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bacteria and Immunology in Urban Neighbourhoods: Motivation And Engagement"
   },
   "biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-biodiversity-mutation-study-groups-collaboration-and-dialogue-156/"
-   ],
+   "errors": [],
    "fingerprint": "f7a8a9198331bf69",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Biodiversity and Mutation in Study Groups: Collaboration And Dialogue"
   },
   "biology-board-games-and-food-webs-predators-prey-and-energy-transfer": {
@@ -36771,28 +36765,22 @@
   },
   "biology-botany-heredity-science-fairs-design-and-evaluation-118": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-heredity-science-fairs-design-and-evaluation-118/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-heredity-science-fairs-design-and-evaluation-118/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-heredity-science-fairs-design-and-evaluation-118/"
-   ],
+   "errors": [],
    "fingerprint": "a6ac15b20fe93bf7",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Botany and Heredity in Science Fairs: Design And Evaluation"
   },
   "biology-botany-mutation-museums-data-and-interpretation-146": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-mutation-museums-data-and-interpretation-146/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-mutation-museums-data-and-interpretation-146/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-botany-mutation-museums-data-and-interpretation-146/"
-   ],
+   "errors": [],
    "fingerprint": "42d5738aabd545ae",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Botany and Mutation in Museums: Data And Interpretation"
   },
   "biology-cells-zoology-community-workshops-evidence-and-practice-0": {
@@ -36807,41 +36795,32 @@
   },
   "biology-dna-reproduction-project-weeks-challenges-and-responses-105": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-dna-reproduction-project-weeks-challenges-and-responses-105/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-dna-reproduction-project-weeks-challenges-and-responses-105/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-dna-reproduction-project-weeks-challenges-and-responses-105/"
-   ],
+   "errors": [],
    "fingerprint": "5be17c0711da5bdb",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dna and Reproduction in Project Weeks: Challenges And Responses"
   },
   "biology-enzymes-heredity-reading-circles-language-and-representation-131": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-enzymes-heredity-reading-circles-language-and-representation-131/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-enzymes-heredity-reading-circles-language-and-representation-131/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-enzymes-heredity-reading-circles-language-and-representation-131/"
-   ],
+   "errors": [],
    "fingerprint": "a13365be9e2b0a81",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enzymes and Heredity in Reading Circles: Language And Representation"
   },
   "biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-genetics-selection-tutoring-programmes-creativity-and-problem-solving-169/"
-   ],
+   "errors": [],
    "fingerprint": "f1848aaeb3f4feb6",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Genetics and Selection in Tutoring Programmes: Creativity And Problem Solving"
   },
   "biology-heredity-immunology-rural-communities-equity-and-access-39": {
@@ -36856,41 +36835,32 @@
   },
   "biology-heredity-neuroscience-evening-classes-methods-and-evidence-67": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-neuroscience-evening-classes-methods-and-evidence-67/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-neuroscience-evening-classes-methods-and-evidence-67/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-neuroscience-evening-classes-methods-and-evidence-67/"
-   ],
+   "errors": [],
    "fingerprint": "93fb328ab8a0f3e7",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heredity and Neuroscience in Evening Classes: Methods And Evidence"
   },
   "biology-immunology-reproduction-examination-preparation-theory-and-application-92": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-immunology-reproduction-examination-preparation-theory-and-application-92/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-immunology-reproduction-examination-preparation-theory-and-application-92/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-immunology-reproduction-examination-preparation-theory-and-application-92/"
-   ],
+   "errors": [],
    "fingerprint": "846725640d866e50",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Immunology and Reproduction in Examination Preparation: Theory And Application"
   },
   "biology-rna-neuroscience-adult-education-history-and-development-78": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-rna-neuroscience-adult-education-history-and-development-78/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-rna-neuroscience-adult-education-history-and-development-78/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-rna-neuroscience-adult-education-history-and-development-78/"
-   ],
+   "errors": [],
    "fingerprint": "a443d44f5e6b02b8",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rna and Neuroscience in Adult Education: History And Development"
   },
   "bioluminescence-counterillumination-deep-sea-camouflage": {
@@ -210075,15 +210045,12 @@
   },
   "philosophy-belief-reason-peer-mentoring-design-and-evaluation-119": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-belief-reason-peer-mentoring-design-and-evaluation-119/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-belief-reason-peer-mentoring-design-and-evaluation-119/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-belief-reason-peer-mentoring-design-and-evaluation-119/"
-   ],
+   "errors": [],
    "fingerprint": "21b0ce33c37c2959",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Belief and Reason in Peer Mentoring: Design And Evaluation"
   },
   "philosophy-children-inquiry-community-thinking": {
@@ -210101,158 +210068,122 @@
   },
   "philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-deontology-reason-evening-classes-collaboration-and-dialogue-157/"
-   ],
+   "errors": [],
    "fingerprint": "3599e3f541062c53",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deontology and Reason in Evening Classes: Collaboration And Dialogue"
   },
   "philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-dialectics-language-examination-preparation-ethics-and-responsibility-182/"
-   ],
+   "errors": [],
    "fingerprint": "a9fbaa8fe7051245",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dialectics and Language in Examination Preparation: Ethics And Responsibility"
   },
   "philosophy-empiricism-belief-public-lectures-language-and-representation-132": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-belief-public-lectures-language-and-representation-132/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-belief-public-lectures-language-and-representation-132/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-belief-public-lectures-language-and-representation-132/"
-   ],
+   "errors": [],
    "fingerprint": "a6f157051dac2e21",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Empiricism and Belief in Public Lectures: Language And Representation"
   },
   "philosophy-empiricism-truth-project-weeks-challenges-and-responses-105": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-truth-project-weeks-challenges-and-responses-105/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-truth-project-weeks-challenges-and-responses-105/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-empiricism-truth-project-weeks-challenges-and-responses-105/"
-   ],
+   "errors": [],
    "fingerprint": "dc00e1e493a19d90",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Empiricism and Truth in Project Weeks: Challenges And Responses"
   },
   "philosophy-ethics-justice-community-workshops-evidence-and-practice-0": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-justice-community-workshops-evidence-and-practice-0/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-justice-community-workshops-evidence-and-practice-0/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-justice-community-workshops-evidence-and-practice-0/"
-   ],
+   "errors": [],
    "fingerprint": "5daa2cd9fcda41df",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethics and Justice in Community Workshops: Evidence And Practice"
   },
   "philosophy-ethics-virtue-family-learning-assessment-and-feedback-27": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-virtue-family-learning-assessment-and-feedback-27/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-virtue-family-learning-assessment-and-feedback-27/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-ethics-virtue-family-learning-assessment-and-feedback-27/"
-   ],
+   "errors": [],
    "fingerprint": "21e06f1d5c718008",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethics and Virtue in Family Learning: Assessment And Feedback"
   },
   "philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-existentialism-knowledge-reading-circles-methods-and-evidence-71/"
-   ],
+   "errors": [],
    "fingerprint": "cc27c2c9626a0206",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Existentialism and Knowledge in Reading Circles: Methods And Evidence"
   },
   "philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-language-secondary-schools-creativity-and-problem-solving-171/"
-   ],
+   "errors": [],
    "fingerprint": "56bf73af12f47c3b",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Knowledge and Language in Secondary Schools: Creativity And Problem Solving"
   },
   "philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-knowledge-reason-maker-spaces-data-and-interpretation-144/"
-   ],
+   "errors": [],
    "fingerprint": "2adfb6cf5b981fcf",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Knowledge and Reason in Maker Spaces: Data And Interpretation"
   },
   "philosophy-language-truth-university-classrooms-theory-and-application-94": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-truth-university-classrooms-theory-and-application-94/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-truth-university-classrooms-theory-and-application-94/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-truth-university-classrooms-theory-and-application-94/"
-   ],
+   "errors": [],
    "fingerprint": "12560b966869b19a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Language and Truth in University Classrooms: Theory And Application"
   },
   "philosophy-language-virtue-workplace-training-equity-and-access-40": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-virtue-workplace-training-equity-and-access-40/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-virtue-workplace-training-equity-and-access-40/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-language-virtue-workplace-training-equity-and-access-40/"
-   ],
+   "errors": [],
    "fingerprint": "294075ca87b6825a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Language and Virtue in Workplace Training: Equity And Access"
   },
   "philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-mind-justice-youth-programmes-concepts-and-misconceptions-14/"
-   ],
+   "errors": [],
    "fingerprint": "745999acbdf02fb9",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mind and Justice in Youth Programmes: Concepts And Misconceptions"
   },
   "philosophy-of-science-falsification-paradigms-and-progress": {
@@ -210270,28 +210201,22 @@
   },
   "philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-knowledge-tutoring-programmes-history-and-development-79/"
-   ],
+   "errors": [],
    "fingerprint": "7cb3817b9486248b",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rationalism and Knowledge in Tutoring Programmes: History And Development"
   },
   "philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:10:17Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/philosophy-rationalism-virtue-urban-neighbourhoods-motivation-and-engagement-52/"
-   ],
+   "errors": [],
    "fingerprint": "71c41e5d91dab293",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rationalism and Virtue in Urban Neighbourhoods: Motivation And Engagement"
   },
   "phishing-message-drills-at-work-and-the-cues-that-expose-a-forged-sender": {
