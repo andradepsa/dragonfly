@@ -1,38 +1,38 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 11:08:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 11:11:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 7
-- catalogo_total: 25683
+- catalogo_total: 25684
 - recent: 25
 - slugs: ambient-npc-barks-reactive-dialogue-open-world-games,battle-royale-shrinking-zone-rotation-loot-games,farming-simulation-seasons-crop-rotation-economy-games,match-three-cascades-board-readability-puzzle-games,tower-defense-wave-pacing-path-placement-games,turn-based-tactics-action-points-overwatch-games,weapon-recoil-spread-gun-feel-shooter-games
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 7
-- passaram: 3
-- falharam: 4
+- passaram: 7
+- falharam: 0
 - restantes: 0
 
 ## Prova
-- resultado: RESULT: 3/7 passed, 4 failed, remaining needing check: 0
+- resultado: RESULT: 7/7 passed, 0 failed, remaining needing check: 0
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### FAIL ambient-npc-barks-reactive-dialogue-open-world-games
+### PASS ambient-npc-barks-reactive-dialogue-open-world-games
 - titulo: Ambient NPC Barks and Reactive Dialogue: Living Streets, Repetition and Player Recognition
 - disciplina: Dragonfly Game
 - url: https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/
-- erro: JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']
+- erro: nenhum
 
-### FAIL battle-royale-shrinking-zone-rotation-loot-games
+### PASS battle-royale-shrinking-zone-rotation-loot-games
 - titulo: Battle Royale Shrinking Zones and Rotation: Loot Distribution, Edge Play and Endgame Pressure
 - disciplina: Dragonfly Game
 - url: https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/
-- erro: JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']
+- erro: nenhum
 
 ### PASS farming-simulation-seasons-crop-rotation-economy-games
 - titulo: Farming Simulation Seasons and Crop Rotation: Planning Horizons, Weather Risk and Gentle Economies
@@ -46,17 +46,17 @@ Data/hora: 2026-12-29 11:08:38 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/
 - erro: nenhum
 
-### FAIL tower-defense-wave-pacing-path-placement-games
-- titulo: Tower Defense Wave Pacing and Path Placement: Pressure, Economy and Last-Stand Moments
+### PASS tower-defense-wave-pacing-path-placement-games
+- titulo: Wave Rhythm and Tower Placement Geometry: Pressure, Economy and Last-Stand Moments
 - disciplina: Dragonfly Game
 - url: https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/
-- erro: JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']
+- erro: nenhum
 
-### FAIL turn-based-tactics-action-points-overwatch-games
+### PASS turn-based-tactics-action-points-overwatch-games
 - titulo: Turn-Based Tactics Action Points and Overwatch: Commitment, Reaction and Calculated Risk
 - disciplina: Dragonfly Game
 - url: https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/
-- erro: JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']
+- erro: nenhum
 
 ### PASS weapon-recoil-spread-gun-feel-shooter-games
 - titulo: Weapon Recoil, Spread and Gun Feel: Feedback, Mastery and Fairness in Shooter Games

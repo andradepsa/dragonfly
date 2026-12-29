@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25683,
+  "catalog_total": 25684,
   "checked_total": 24472,
-  "failed": 19280,
-  "passed": 5192,
-  "remaining_never_checked": 1211,
-  "updated_at": "2026-12-29T14:08:38Z"
+  "failed": 19276,
+  "passed": 5196,
+  "remaining_never_checked": 1212,
+  "updated_at": "2026-12-29T14:11:38Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13626,14 +13626,12 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T14:08:38Z",
+   "checked_at": "2026-12-29T14:11:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
-   ],
+   "errors": [],
    "fingerprint": "92f34b46256cd30b",
    "published_at": "2026-12-24T21:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ambient NPC Barks and Reactive Dialogue: Living Streets, Repetition and Player Recognition"
   },
   "ambiguity-lexical-structural-meaning": {
@@ -31413,14 +31411,12 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T14:08:38Z",
+   "checked_at": "2026-12-29T14:11:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
-   ],
+   "errors": [],
    "fingerprint": "1e73897674df119f",
    "published_at": "2026-12-24T21:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Battle Royale Shrinking Zones and Rotation: Loot Distribution, Edge Play and Endgame Pressure"
   },
   "battle-tours-poitiers-732-charles-martel-abd-al-rahman-frankish-power": {
@@ -110673,7 +110669,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T14:08:38Z",
+   "checked_at": "2026-12-29T14:11:38Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "084504bd4120129a",
@@ -174251,7 +174247,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T14:08:38Z",
+   "checked_at": "2026-12-29T14:11:38Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "d21e3b1bc8a851ad",
@@ -280579,15 +280575,13 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T14:08:38Z",
+   "checked_at": "2026-12-29T14:11:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
-   ],
-   "fingerprint": "93eeb24990044a0f",
+   "errors": [],
+   "fingerprint": "5370d207e6d3e0bf",
    "published_at": "2026-12-24T21:10:00Z",
-   "status": "fail",
-   "title": "Tower Defense Wave Pacing and Path Placement: Pressure, Economy and Last-Stand Moments"
+   "status": "pass",
+   "title": "Wave Rhythm and Tower Placement Geometry: Pressure, Economy and Last-Stand Moments"
   },
   "tower-hanoi-discs-moves-doubling-recurrence": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tower-hanoi-discs-moves-doubling-recurrence/",
@@ -284617,14 +284611,12 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T14:08:38Z",
+   "checked_at": "2026-12-29T14:11:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
-   ],
+   "errors": [],
    "fingerprint": "edbf23902c76ff60",
    "published_at": "2026-12-24T21:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Turn-Based Tactics Action Points and Overwatch: Commitment, Reaction and Calculated Risk"
   },
   "turn-taking-cues-in-training-session-evaluations": {
@@ -295298,7 +295290,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T14:08:38Z",
+   "checked_at": "2026-12-29T14:11:38Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "4999eed672a7a2a8",

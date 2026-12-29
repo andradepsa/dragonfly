@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 11:08:38 -03",
+  "gerado_em": "2026-12-29 11:11:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 7,
-    "catalogo_total": 25683,
+    "catalogo_total": 25684,
     "recent": 25,
     "slugs": "ambient-npc-barks-reactive-dialogue-open-world-games,battle-royale-shrinking-zone-rotation-loot-games,farming-simulation-seasons-crop-rotation-economy-games,match-three-cascades-board-readability-puzzle-games,tower-defense-wave-pacing-path-placement-games,turn-based-tactics-action-points-overwatch-games,weapon-recoil-spread-gun-feel-shooter-games",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 7,
-    "passaram": 3,
-    "falharam": 4,
+    "passaram": 7,
+    "falharam": 0,
     "restantes": 0
   },
   "prova": {
-    "resultado": "RESULT: 3/7 passed, 4 failed, remaining needing check: 0",
+    "resultado": "RESULT: 7/7 passed, 0 failed, remaining needing check: 0",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -27,34 +27,30 @@
       "title": "Ambient NPC Barks and Reactive Dialogue: Living Streets, Repetition and Player Recognition",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
-      ]
+      "erros": []
     },
     {
       "slug": "battle-royale-shrinking-zone-rotation-loot-games",
       "title": "Battle Royale Shrinking Zones and Rotation: Loot Distribution, Edge Play and Endgame Pressure",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
-      ]
+      "erros": []
     },
     {
       "slug": "farming-simulation-seasons-crop-rotation-economy-games",
@@ -88,37 +84,33 @@
     },
     {
       "slug": "tower-defense-wave-pacing-path-placement-games",
-      "title": "Tower Defense Wave Pacing and Path Placement: Pressure, Economy and Last-Stand Moments",
+      "title": "Wave Rhythm and Tower Placement Geometry: Pressure, Economy and Last-Stand Moments",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
-      ]
+      "erros": []
     },
     {
       "slug": "turn-based-tactics-action-points-overwatch-games",
       "title": "Turn-Based Tactics Action Points and Overwatch: Commitment, Reaction and Calculated Risk",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
-      ]
+      "erros": []
     },
     {
       "slug": "weapon-recoil-spread-gun-feel-shooter-games",
