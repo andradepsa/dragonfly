@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25553,
+  "catalog_total": 25563,
   "checked_total": 24472,
-  "failed": 19409,
-  "passed": 5063,
-  "remaining_never_checked": 1081,
-  "updated_at": "2026-12-29T11:56:30Z"
+  "failed": 19391,
+  "passed": 5081,
+  "remaining_never_checked": 1091,
+  "updated_at": "2026-12-29T12:13:29Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13644,7 +13644,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T11:56:30Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31449,7 +31449,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T11:56:30Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -99496,41 +99496,32 @@
   },
   "em-grupo-and-the-homework-solved-around-a-round-table": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-grupo-and-the-homework-solved-around-a-round-table/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-grupo-and-the-homework-solved-around-a-round-table/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-grupo-and-the-homework-solved-around-a-round-table/"
-   ],
+   "errors": [],
    "fingerprint": "da07eec448e8ecb1",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em grupo and the homework solved around a round table"
   },
   "em-movimento-and-the-train-windows-passing-green-meadows-at-speed": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-movimento-and-the-train-windows-passing-green-meadows-at-speed/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-movimento-and-the-train-windows-passing-green-meadows-at-speed/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-movimento-and-the-train-windows-passing-green-meadows-at-speed/"
-   ],
+   "errors": [],
    "fingerprint": "518dd88f0b3b0a8e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em movimento and the train windows passing green meadows at speed"
   },
   "em-ordem-and-the-tools-laid-in-a-row-before-work": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-ordem-and-the-tools-laid-in-a-row-before-work/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-ordem-and-the-tools-laid-in-a-row-before-work/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-ordem-and-the-tools-laid-in-a-row-before-work/"
-   ],
+   "errors": [],
    "fingerprint": "a73ed45c9938a357",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em ordem and the tools laid in a row before work"
   },
   "em-particular-and-the-spotlight-on-one-case-among-many": {
@@ -99587,15 +99578,12 @@
   },
   "em-silencio-and-the-minute-held-before-a-stadium-match-begins": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-silencio-and-the-minute-held-before-a-stadium-match-begins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-silencio-and-the-minute-held-before-a-stadium-match-begins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-silencio-and-the-minute-held-before-a-stadium-match-begins/"
-   ],
+   "errors": [],
    "fingerprint": "10d7856bfd84ee39",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em silencio and the minute held before a stadium match begins"
   },
   "em-tese-beside-na-pratica-and-the-gap-between-rule-and-routine": {
@@ -99662,15 +99650,12 @@
   },
   "em-voz-baixa-and-the-secret-shared-along-a-school-corridor": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-voz-baixa-and-the-secret-shared-along-a-school-corridor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-voz-baixa-and-the-secret-shared-along-a-school-corridor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-voz-baixa-and-the-secret-shared-along-a-school-corridor/"
-   ],
+   "errors": [],
    "fingerprint": "d09f7390a9d0a102",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em voz baixa and the secret shared along a school corridor"
   },
   "email-authentication-engineers-english-spf-dkim-dmarc-alignment": {
@@ -110820,7 +110805,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T11:56:30Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -174445,7 +174430,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T11:56:30Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -214175,15 +214160,12 @@
   },
   "por-azar-and-the-umbrella-turning-inside-out-in-wind": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-azar-and-the-umbrella-turning-inside-out-in-wind/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-azar-and-the-umbrella-turning-inside-out-in-wind/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-azar-and-the-umbrella-turning-inside-out-in-wind/"
-   ],
+   "errors": [],
    "fingerprint": "a47d17e1343884c4",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por azar and the umbrella turning inside out in wind"
   },
   "por-beside-para-in-purpose-exchange-route-and-cause-phrases": {
@@ -214227,54 +214209,42 @@
   },
   "por-conta-propria-and-the-shop-opened-without-partners-or-loans": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-conta-propria-and-the-shop-opened-without-partners-or-loans/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-conta-propria-and-the-shop-opened-without-partners-or-loans/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-conta-propria-and-the-shop-opened-without-partners-or-loans/"
-   ],
+   "errors": [],
    "fingerprint": "09a5e530501b67b7",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por conta propria and the shop opened without partners or loans"
   },
   "por-costume-and-the-tea-taken-at-a-steady-hour-daily": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-costume-and-the-tea-taken-at-a-steady-hour-daily/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-costume-and-the-tea-taken-at-a-steady-hour-daily/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-costume-and-the-tea-taken-at-a-steady-hour-daily/"
-   ],
+   "errors": [],
    "fingerprint": "8d4e746b84a9f6f3",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por costume and the tea taken at a steady hour daily"
   },
   "por-curiosidade-and-the-child-opening-a-drawer-in-an-attic": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-curiosidade-and-the-child-opening-a-drawer-in-an-attic/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-curiosidade-and-the-child-opening-a-drawer-in-an-attic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-curiosidade-and-the-child-opening-a-drawer-in-an-attic/"
-   ],
+   "errors": [],
    "fingerprint": "a6c83d6be653fe4d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por curiosidade and the child opening a drawer in an attic"
   },
   "por-descuido-and-the-gate-left-open-while-goats-wander-out": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-descuido-and-the-gate-left-open-while-goats-wander-out/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-descuido-and-the-gate-left-open-while-goats-wander-out/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-descuido-and-the-gate-left-open-while-goats-wander-out/"
-   ],
+   "errors": [],
    "fingerprint": "5797488fd06436cc",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por descuido and the gate left open while goats wander out"
   },
   "por-exemplo-and-the-instance-summoned-to-settle-a-kitchen-argument": {
@@ -214344,15 +214314,12 @@
   },
   "por-prazer-and-the-poems-read-aloud-after-supper-ends": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-prazer-and-the-poems-read-aloud-after-supper-ends/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-prazer-and-the-poems-read-aloud-after-supper-ends/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-prazer-and-the-poems-read-aloud-after-supper-ends/"
-   ],
+   "errors": [],
    "fingerprint": "9495863ee43fed0c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por prazer and the poems read aloud after supper ends"
   },
   "por-sinal-and-the-aside-that-adds-a-telling-detail": {
@@ -214370,15 +214337,12 @@
   },
   "por-sorte-and-the-coin-landing-heads-on-a-stone-step": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-sorte-and-the-coin-landing-heads-on-a-stone-step/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-sorte-and-the-coin-landing-heads-on-a-stone-step/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-sorte-and-the-coin-landing-heads-on-a-stone-step/"
-   ],
+   "errors": [],
    "fingerprint": "c66a1765ecc498e6",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por sorte and the coin landing heads on a stone step"
   },
   "por-ultimo-and-the-lamp-switched-on-after-the-doors-are-locked": {
@@ -214396,15 +214360,12 @@
   },
   "por-um-momento-and-the-crowd-holding-breath-before-a-verdict": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-momento-and-the-crowd-holding-breath-before-a-verdict/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-momento-and-the-crowd-holding-breath-before-a-verdict/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-momento-and-the-crowd-holding-breath-before-a-verdict/"
-   ],
+   "errors": [],
    "fingerprint": "e40d20fd691ad27f",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por um momento and the crowd holding breath before a verdict"
   },
   "por-um-triz-and-the-hairbreadth-escape-remembered-with-relief": {
@@ -247721,28 +247682,22 @@
   },
   "sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper/"
-   ],
+   "errors": [],
    "fingerprint": "29033f8854b2f645",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem cerimonia and the guest taking a second helping at supper"
   },
   "sem-dizer-nada-and-the-letter-returned-across-a-table-unopened": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-dizer-nada-and-the-letter-returned-across-a-table-unopened/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-dizer-nada-and-the-letter-returned-across-a-table-unopened/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-dizer-nada-and-the-letter-returned-across-a-table-unopened/"
-   ],
+   "errors": [],
    "fingerprint": "4c99e0b0f478431a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem dizer nada and the letter returned across a table unopened"
   },
   "sem-falar-and-the-chess-game-played-in-a-hushed-library": {
@@ -247760,41 +247715,32 @@
   },
   "sem-medo-and-the-child-crossing-a-dark-yard-at-night": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-medo-and-the-child-crossing-a-dark-yard-at-night/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-medo-and-the-child-crossing-a-dark-yard-at-night/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-medo-and-the-child-crossing-a-dark-yard-at-night/"
-   ],
+   "errors": [],
    "fingerprint": "cf52060a48ec8403",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem medo and the child crossing a dark yard at night"
   },
   "sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page/"
-   ],
+   "errors": [],
    "fingerprint": "837620f4c8fd80df",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem olhar and the typist keeping eyes on a printed page"
   },
   "sem-parar-and-the-drummer-beating-through-a-whole-street-parade": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-parar-and-the-drummer-beating-through-a-whole-street-parade/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-parar-and-the-drummer-beating-through-a-whole-street-parade/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-parar-and-the-drummer-beating-through-a-whole-street-parade/"
-   ],
+   "errors": [],
    "fingerprint": "759806f05a93ea93",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem parar and the drummer beating through a whole street parade"
   },
   "sem-pensar-and-the-hand-reaching-toward-a-hot-pan": {
@@ -280946,7 +280892,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T11:56:30Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -284984,7 +284930,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T11:56:30Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295671,7 +295617,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T11:56:30Z",
+   "checked_at": "2026-12-29T12:13:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

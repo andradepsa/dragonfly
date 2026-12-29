@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 08:56:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 09:13:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25553
+- catalogo_total: 25563
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 08:56:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20495
+- restantes: 20487
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20495
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20487
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 08:56:30 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS com-alegria-and-the-dancers-entering-a-square-at-harvest-time
-- titulo: Com alegria and the dancers entering a square at harvest time
+### PASS em-grupo-and-the-homework-solved-around-a-round-table
+- titulo: Em grupo and the homework solved around a round table
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-alegria-and-the-dancers-entering-a-square-at-harvest-time/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-grupo-and-the-homework-solved-around-a-round-table/
 - erro: nenhum
 
-### PASS com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope
-- titulo: Com carinho and the grandmother folding a letter into an envelope
+### PASS em-movimento-and-the-train-windows-passing-green-meadows-at-speed
+- titulo: Em movimento and the train windows passing green meadows at speed
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-movimento-and-the-train-windows-passing-green-meadows-at-speed/
 - erro: nenhum
 
-### PASS com-medo-and-the-cat-hidden-under-a-bed-during-thunder
-- titulo: Com medo and the cat hidden under a bed during thunder
+### PASS em-ordem-and-the-tools-laid-in-a-row-before-work
+- titulo: Em ordem and the tools laid in a row before work
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-medo-and-the-cat-hidden-under-a-bed-during-thunder/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-ordem-and-the-tools-laid-in-a-row-before-work/
 - erro: nenhum
 
-### PASS com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren
-- titulo: Com orgulho and the grandfather showing a medal to grandchildren
+### PASS em-silencio-and-the-minute-held-before-a-stadium-match-begins
+- titulo: Em silencio and the minute held before a stadium match begins
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-silencio-and-the-minute-held-before-a-stadium-match-begins/
 - erro: nenhum
 
-### PASS com-paciencia-and-the-angler-waiting-beside-a-slow-river
-- titulo: Com paciencia and the angler waiting beside a slow river
+### PASS em-voz-baixa-and-the-secret-shared-along-a-school-corridor
+- titulo: Em voz baixa and the secret shared along a school corridor
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-paciencia-and-the-angler-waiting-beside-a-slow-river/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-voz-baixa-and-the-secret-shared-along-a-school-corridor/
 - erro: nenhum
 
-### PASS com-raiva-and-the-door-shut-hard-after-a-heated-argument
-- titulo: Com raiva and the door shut hard after a heated argument
+### PASS por-azar-and-the-umbrella-turning-inside-out-in-wind
+- titulo: Por azar and the umbrella turning inside out in wind
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-raiva-and-the-door-shut-hard-after-a-heated-argument/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-azar-and-the-umbrella-turning-inside-out-in-wind/
 - erro: nenhum
 
-### PASS de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge
-- titulo: De boa vontade and the neighbour lending a ladder without charge
+### PASS por-conta-propria-and-the-shop-opened-without-partners-or-loans
+- titulo: Por conta propria and the shop opened without partners or loans
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-conta-propria-and-the-shop-opened-without-partners-or-loans/
 - erro: nenhum
 
-### PASS de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room
-- titulo: De cabeca baixa and the student leaving a hard exam room
+### PASS por-costume-and-the-tea-taken-at-a-steady-hour-daily
+- titulo: Por costume and the tea taken at a steady hour daily
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-costume-and-the-tea-taken-at-a-steady-hour-daily/
 - erro: nenhum
 
-### PASS de-certa-maneira-and-the-answer-that-agrees-only-halfway
-- titulo: De certa maneira and the answer that agrees only halfway
+### PASS por-curiosidade-and-the-child-opening-a-drawer-in-an-attic
+- titulo: Por curiosidade and the child opening a drawer in an attic
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-certa-maneira-and-the-answer-that-agrees-only-halfway/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-curiosidade-and-the-child-opening-a-drawer-in-an-attic/
 - erro: nenhum
 
-### PASS de-costas-and-the-guard-who-hears-steps-behind-the-gate
-- titulo: De costas and the guard who hears steps behind the gate
+### PASS por-descuido-and-the-gate-left-open-while-goats-wander-out
+- titulo: Por descuido and the gate left open while goats wander out
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-costas-and-the-guard-who-hears-steps-behind-the-gate/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-descuido-and-the-gate-left-open-while-goats-wander-out/
 - erro: nenhum
 
-### PASS de-graca-and-the-open-concert-drawing-a-square-at-dusk
-- titulo: De graca and the open concert drawing a square at dusk
+### PASS por-prazer-and-the-poems-read-aloud-after-supper-ends
+- titulo: Por prazer and the poems read aloud after supper ends
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-graca-and-the-open-concert-drawing-a-square-at-dusk/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-prazer-and-the-poems-read-aloud-after-supper-ends/
 - erro: nenhum
 
-### PASS de-longe-and-the-lighthouse-seen-across-a-wide-bay
-- titulo: De longe and the lighthouse seen across a wide bay
+### PASS por-sorte-and-the-coin-landing-heads-on-a-stone-step
+- titulo: Por sorte and the coin landing heads on a stone step
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-longe-and-the-lighthouse-seen-across-a-wide-bay/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-sorte-and-the-coin-landing-heads-on-a-stone-step/
 - erro: nenhum
 
-### PASS de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together
-- titulo: De maos dadas and the two children crossing a busy avenue together
+### PASS por-um-momento-and-the-crowd-holding-breath-before-a-verdict
+- titulo: Por um momento and the crowd holding breath before a verdict
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-momento-and-the-crowd-holding-breath-before-a-verdict/
 - erro: nenhum
 
-### PASS de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads
-- titulo: De mau humor and the driver waiting through slow rainy roads
+### PASS sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper
+- titulo: Sem cerimonia and the guest taking a second helping at supper
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper/
 - erro: nenhum
 
-### PASS de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door
-- titulo: De surpresa and the party hidden behind a dark kitchen door
+### PASS sem-dizer-nada-and-the-letter-returned-across-a-table-unopened
+- titulo: Sem dizer nada and the letter returned across a table unopened
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-dizer-nada-and-the-letter-returned-across-a-table-unopened/
 - erro: nenhum
 
-### PASS em-atraso-and-the-bus-arriving-after-a-school-bell-rings
-- titulo: Em atraso and the bus arriving after a school bell rings
+### PASS sem-medo-and-the-child-crossing-a-dark-yard-at-night
+- titulo: Sem medo and the child crossing a dark yard at night
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-atraso-and-the-bus-arriving-after-a-school-bell-rings/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-medo-and-the-child-crossing-a-dark-yard-at-night/
 - erro: nenhum
 
-### PASS em-espera-and-the-patients-seated-near-a-clinic-doorway
-- titulo: Em espera and the patients seated near a clinic doorway
+### PASS sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page
+- titulo: Sem olhar and the typist keeping eyes on a printed page
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-espera-and-the-patients-seated-near-a-clinic-doorway/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page/
 - erro: nenhum
 
-### PASS em-familia-and-the-sunday-lunch-at-a-grandmother-house
-- titulo: Em familia and the Sunday lunch at a grandmother house
+### PASS sem-parar-and-the-drummer-beating-through-a-whole-street-parade
+- titulo: Sem parar and the drummer beating through a whole street parade
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-familia-and-the-sunday-lunch-at-a-grandmother-house/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-parar-and-the-drummer-beating-through-a-whole-street-parade/
 - erro: nenhum
