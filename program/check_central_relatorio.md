@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 23:36:00 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 23:39:10 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24905
+- catalogo_total: 24911
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 23:36:00 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21108
+- restantes: 21089
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21108
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21089
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS when-servers-close-end-of-service-farewell-events-player-mourning
-- titulo: When Servers Close: End-of-Service Announcements, Farewell Events and Player Mourning in Online Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/when-servers-close-end-of-service-farewell-events-player-mourning/
-- erro: nenhum
-
-### PASS cartography-design-surveying-landmarks-incomplete-charts-exploration
-- titulo: Cartography Design: Surveying, Landmarks, Incomplete Charts and Exploration
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cartography-design-surveying-landmarks-incomplete-charts-exploration/
-- erro: nenhum
-
-### PASS decipherment-design-glyphs-grammar-translation-puzzles-ancient-languages
-- titulo: Decipherment Design: Glyphs, Grammar, Translation Puzzles and Ancient Languages
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/decipherment-design-glyphs-grammar-translation-puzzles-ancient-languages/
-- erro: nenhum
-
-### PASS necromancy-summoning-design-minion-control-corpse-economy-command-limits
-- titulo: Necromancy Summoning Design: Minion Control, Corpse Economy and Command Limits
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/necromancy-summoning-design-minion-control-corpse-economy-command-limits/
-- erro: nenhum
-
-### PASS shapeshifting-design-forms-abilities-identity-constraints-transformation
-- titulo: Shapeshifting Design: Forms, Abilities, Identity and Transformation Constraints
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/shapeshifting-design-forms-abilities-identity-constraints-transformation/
-- erro: nenhum
-
-### PASS submarine-simulation-design-depth-sonar-oxygen-silent-running
-- titulo: Submarine Simulation Design: Depth, Sonar, Oxygen and Silent Running
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/submarine-simulation-design-depth-sonar-oxygen-silent-running/
-- erro: nenhum
-
-### PASS zoo-management-design-enclosures-breeding-visitor-flow-animal-welfare
-- titulo: Zoo Management Design: Enclosures, Breeding, Visitor Flow and Animal Welfare
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/zoo-management-design-enclosures-breeding-visitor-flow-animal-welfare/
-- erro: nenhum
-
-### PASS accra-susu-collectors-daily-deposit-trust
-- titulo: Susu Collectors and Daily Deposit Trust in Accra Markets
+### PASS iceland-knitting-circles-lopapeysa-sweaters
+- titulo: Knitting Circles and Lopapeysa Sweaters in Iceland
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/accra-susu-collectors-daily-deposit-trust/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/iceland-knitting-circles-lopapeysa-sweaters/
 - erro: nenhum
 
-### PASS amsterdam-houseboat-mooring-rights-canals
-- titulo: Houseboat Residents and Mooring Rights on Amsterdam Canals
+### PASS istanbul-hamam-attendants-tellak-bathing-rituals
+- titulo: Hamam Attendants and Bathing Rituals in Istanbul
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/amsterdam-houseboat-mooring-rights-canals/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/istanbul-hamam-attendants-tellak-bathing-rituals/
 - erro: nenhum
 
-### PASS aotearoa-marae-tangihanga-funeral-gatherings
-- titulo: Marae Tangihanga and Funeral Gatherings in Aotearoa
+### PASS jakarta-ojek-online-basecamp-driver-shelter
+- titulo: Ojek Online Basecamps and Driver Shelter in Jakarta
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/aotearoa-marae-tangihanga-funeral-gatherings/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/jakarta-ojek-online-basecamp-driver-shelter/
 - erro: nenhum
 
-### PASS appalachia-coal-camp-company-stores-scrip
-- titulo: Coal Camp Company Stores and Scrip Debt in Appalachia
+### PASS japan-village-ko-funeral-mutual-aid
+- titulo: Village Ko Associations and Funeral Mutual Aid in Japan
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/appalachia-coal-camp-company-stores-scrip/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/japan-village-ko-funeral-mutual-aid/
 - erro: nenhum
 
-### PASS bali-subak-irrigation-temples-rice-terraces
-- titulo: Subak Irrigation Temples and Rice Terraces in Bali
+### PASS johannesburg-minibus-taxi-rank-marshals-queues
+- titulo: Minibus Taxi Rank Marshals and Queue Order in Johannesburg
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/bali-subak-irrigation-temples-rice-terraces/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/johannesburg-minibus-taxi-rank-marshals-queues/
 - erro: nenhum
 
-### PASS bangkok-motorcycle-taxi-vests-soi-queues
-- titulo: Motorcycle Taxi Vests and Soi Queues in Bangkok
+### PASS karachi-edhi-ambulance-drivers-volunteer-network
+- titulo: Edhi Ambulance Drivers and Volunteer Welfare in Karachi
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/bangkok-motorcycle-taxi-vests-soi-queues/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/karachi-edhi-ambulance-drivers-volunteer-network/
 - erro: nenhum
 
-### PASS barbagia-sardinia-centenarian-shepherds-care
-- titulo: Centenarian Shepherds and Village Care in Barbagia, Sardinia
+### PASS kibbutz-children-houses-communal-sleeping-israel
+- titulo: Kibbutz Children Houses and Communal Sleeping in Israel
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/barbagia-sardinia-centenarian-shepherds-care/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/kibbutz-children-houses-communal-sleeping-israel/
 - erro: nenhum
 
-### PASS berlin-kleingarten-allotment-colony-rules
-- titulo: Kleingarten Allotment Colonies and Rules in Berlin
+### PASS kibera-merry-go-round-savings-groups-nairobi
+- titulo: Merry-Go-Round Savings Groups in Kibera, Nairobi
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/berlin-kleingarten-allotment-colony-rules/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/kibera-merry-go-round-savings-groups-nairobi/
 - erro: nenhum
 
-### PASS bogota-transmilenio-vendors-bus-aisle-selling
-- titulo: TransMilenio Aisle Vendors and Informal Selling in Bogota
+### PASS kingston-sound-system-selectors-dancehall-credibility
+- titulo: Sound System Selectors and Dancehall Credibility in Kingston
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/bogota-transmilenio-vendors-bus-aisle-selling/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/kingston-sound-system-selectors-dancehall-credibility/
 - erro: nenhum
 
-### PASS budapest-ruin-bars-jewish-quarter-nightlife
-- titulo: Ruin Bars and Nightlife Claims in the Budapest Jewish Quarter
+### PASS kolkata-hand-pulled-rickshaw-wallahs-union
+- titulo: Hand-Pulled Rickshaw Wallahs and Union Politics in Kolkata
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/budapest-ruin-bars-jewish-quarter-nightlife/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/kolkata-hand-pulled-rickshaw-wallahs-union/
 - erro: nenhum
 
-### PASS cairo-zabbaleen-garbage-collectors-manshiyat-nasir
-- titulo: Zabbaleen Garbage Collectors of Manshiyat Nasir in Cairo
+### PASS korea-gye-rotating-credit-associations-trust
+- titulo: Gye Rotating Credit Associations and Trust in Korea
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/cairo-zabbaleen-garbage-collectors-manshiyat-nasir/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/korea-gye-rotating-credit-associations-trust/
 - erro: nenhum
 
-### PASS copenhagen-christiania-consensus-meetings-commune
-- titulo: Christiania Consensus Meetings and Commune Governance in Copenhagen
+### PASS kuala-lumpur-mamak-stalls-night-sociability
+- titulo: Mamak Stalls and Night Sociability in Kuala Lumpur
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/copenhagen-christiania-consensus-meetings-commune/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/kuala-lumpur-mamak-stalls-night-sociability/
 - erro: nenhum
 
-### PASS dakar-tontine-market-women-rotating-savings
-- titulo: Tontine Rotating Savings among Market Women in Dakar
+### PASS lagos-danfo-conductors-agbero-park-touts
+- titulo: Danfo Conductors, Agbero and Motor Park Order in Lagos
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/dakar-tontine-market-women-rotating-savings/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lagos-danfo-conductors-agbero-park-touts/
 - erro: nenhum
 
-### PASS detroit-vacant-lot-gardeners-neighborhood-claims
-- titulo: Vacant Lot Gardeners and Neighbourhood Claims in Detroit
+### PASS lahore-akhara-wrestlers-pahalwan-diet-discipline
+- titulo: Akhara Wrestlers and Pahalwan Discipline in Lahore
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/detroit-vacant-lot-gardeners-neighborhood-claims/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lahore-akhara-wrestlers-pahalwan-diet-discipline/
 - erro: nenhum
 
-### PASS dhaka-rickshaw-pullers-mahajan-debt-garages
-- titulo: Rickshaw Pullers, Mahajan Debt and Garage Life in Dhaka
+### PASS lancaster-amish-rumspringa-youth-choices
+- titulo: Amish Rumspringa and Youth Choices in Lancaster County
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/dhaka-rickshaw-pullers-mahajan-debt-garages/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lancaster-amish-rumspringa-youth-choices/
 - erro: nenhum
 
-### PASS glasgow-tenement-close-cleaning-rotas
-- titulo: Tenement Close Cleaning Rotas and Neighbour Obligation in Glasgow
+### PASS las-vegas-casino-dealers-tip-pooling-control
+- titulo: Casino Dealers, Tip Pooling and Emotional Control in Las Vegas
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/glasgow-tenement-close-cleaning-rotas/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/las-vegas-casino-dealers-tip-pooling-control/
 - erro: nenhum
 
-### PASS havana-bicitaxi-drivers-tourist-routes-licences
-- titulo: Bicitaxi Drivers, Tourist Routes and Licences in Havana
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/havana-bicitaxi-drivers-tourist-routes-licences/
+### PASS oedipus-rex-oracle-investigation-blindness-sophocles
+- titulo: Oedipus Rex and the Investigation That Convicts the King: Oracle, Evidence, and Blindness in Sophocles
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/oedipus-rex-oracle-investigation-blindness-sophocles/
 - erro: nenhum
 
-### PASS hawaii-outrigger-canoe-clubs-ohana-crews
-- titulo: Outrigger Canoe Clubs and Ohana Crews in Hawaii
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/hawaii-outrigger-canoe-clubs-ohana-crews/
+### PASS english-whatever-whenever-wherever-free-choice-concession
+- titulo: English Whatever Whenever and Wherever for Free Choice and Concession
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-whatever-whenever-wherever-free-choice-concession/
+- erro: nenhum
+
+### PASS altai-mountain-steppe-nomadism
+- titulo: Altai Mountain Steppe and Nomadic Pastoral Geographies
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/altai-mountain-steppe-nomadism/
+- erro: nenhum
+
+### PASS arabian-rub-al-khali-oasis-groundwater
+- titulo: Rub al Khali Oases and Fossil Groundwater Frontiers
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/arabian-rub-al-khali-oasis-groundwater/
+- erro: nenhum
+
+### PASS austral-patagonia-kelp-forest-coast
+- titulo: Austral Patagonian Kelp Forests and a Cold-Water Coast
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/austral-patagonia-kelp-forest-coast/
+- erro: nenhum
+
+### PASS azores-caldera-lakes-agriculture
+- titulo: Azores Caldera Lakes, Dairy Farming and Volcanic Water Quality
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-agriculture/
+- erro: nenhum
+
+### PASS canadian-shield-peatland-carbon
+- titulo: Canadian Shield Peatlands and Boreal Carbon Geography
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/canadian-shield-peatland-carbon/
+- erro: nenhum
+
+### PASS canary-islands-desalination-tourism-water
+- titulo: Canary Islands Desalination, Tourism and Arid Island Water
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/canary-islands-desalination-tourism-water/
+- erro: nenhum
+
+### PASS danakil-depression-salt-caravans
+- titulo: Danakil Depression Salt Caravans and Extreme Heat Livelihoods
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/danakil-depression-salt-caravans/
 - erro: nenhum
