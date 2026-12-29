@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 02:17:05 -03",
+  "gerado_em": "2026-12-29 02:24:29 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25255,
+    "catalogo_total": 25267,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20953
+    "restantes": 20947
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20953",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20947",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,70 +142,10 @@
       ]
     },
     {
-      "slug": "players-as-makers-modding-communities-total-conversions-ownership",
-      "title": "Players as Makers: Modding Communities, Total Conversions and Creative Ownership",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/players-as-makers-modding-communities-total-conversions-ownership/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "playful-rehabilitation-gamified-exercise-feedback-adherence-injury",
-      "title": "Playful Rehabilitation: Gamified Exercise, Feedback and Adherence after Injury",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/playful-rehabilitation-gamified-exercise-feedback-adherence-injury/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "saving-playable-history-emulation-archives-fragile-old-games",
-      "title": "Saving Playable History: Emulation, Archives and the Fragile Life of Old Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/saving-playable-history-emulation-archives-fragile-old-games/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "streaks-that-teach-gamified-language-practice-habit-vocabulary",
-      "title": "Streaks That Teach: Gamified Language Practice, Habit Loops and Durable Vocabulary",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/streaks-that-teach-gamified-language-practice-habit-vocabulary/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stirling-engine-displacer-phase-angle-power",
-      "title": "Displacer Phase Angle Setting Stirling Engine Power",
+      "slug": "aquarium-bubble-lift-filter-pumping",
+      "title": "Bubble Lift Pumps Circulating Aquarium Filter Water",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stirling-engine-displacer-phase-angle-power/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/aquarium-bubble-lift-filter-pumping/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "complex-formation-geothermal-brine-interference-effects",
-      "title": "Complex formation in geothermal brine: interference effects",
+      "slug": "redox-potential-steel-surface-film-safety-margins",
+      "title": "Redox potential in steel surface film: safety margins",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-geothermal-brine-interference-effects/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-steel-surface-film-safety-margins/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "ice-skate-blade-friction-melt-film",
-      "title": "Melt Films Lubricating Ice Skate Blades at Speed",
+      "slug": "shadow-stick-seasons-model-assessment",
+      "title": "Shadow Stick Measurements Assessing Seasons Models",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-blade-friction-melt-film/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/shadow-stick-seasons-model-assessment/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +187,70 @@
       "erros": []
     },
     {
-      "slug": "thermodynamics-of-mixing-activated-carbon-bed-environmental-fate",
-      "title": "Thermodynamics of mixing in activated carbon bed: environmental fate",
+      "slug": "circuit-bulb-ranking-diagnostic-tasks",
+      "title": "Bulb Ranking Tasks Diagnosing Circuit Reasoning Gaps",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/circuit-bulb-ranking-diagnostic-tasks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pendulum-bob-mass-misconception-laboratory",
+      "title": "Testing the Pendulum Bob Mass Misconception in Class",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pendulum-bob-mass-misconception-laboratory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stellar-flare-exoplanet-atmosphere-erosion",
+      "title": "Stellar Flares Eroding Close-In Exoplanet Atmospheres",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stellar-flare-exoplanet-atmosphere-erosion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rain-gauge-wind-undercatch-correction-factors",
+      "title": "Wind Undercatch Biasing Rain Gauge Totals Downward",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rain-gauge-wind-undercatch-correction-factors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hydrolysis-coral-reef-water-interference-effects",
+      "title": "Hydrolysis in coral reef water: interference effects",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermodynamics-of-mixing-activated-carbon-bed-environmental-fate/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-coral-reef-water-interference-effects/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "bimetallic-thermostat-strip-curvature-switching",
-      "title": "Bimetallic Strips Curving to Switch Thermostats",
+      "slug": "kitchen-scale-load-cell-creep-drift",
+      "title": "Load Cell Creep Drifting Kitchen Scale Readings",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-thermostat-strip-curvature-switching/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kitchen-scale-load-cell-creep-drift/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,40 +277,10 @@
       "erros": []
     },
     {
-      "slug": "loot-rarity-drop-rates-pity-systems-player-trust-monetisation",
-      "title": "Loot Rarity, Drop Rates and Pity Systems: Probability Design and Player Trust",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-drop-rates-pity-systems-player-trust-monetisation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stealth-game-enemy-perception-vision-hearing-alert-states",
-      "title": "Enemy Perception in Stealth Games: Vision Cones, Hearing and Alert States",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/stealth-game-enemy-perception-vision-hearing-alert-states/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "primordial-black-hole-microlensing-abundance-limits",
-      "title": "Microlensing Surveys Limiting Primordial Black Hole Abundance",
+      "slug": "lunar-libration-observing-window-cycles",
+      "title": "Lunar Libration Cycles Opening Hidden Limb Regions",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-microlensing-abundance-limits/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lunar-libration-observing-window-cycles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +292,55 @@
       "erros": []
     },
     {
-      "slug": "redox-potential-paint-coating-environmental-fate",
-      "title": "Redox potential in paint coating: environmental fate",
+      "slug": "input-buffering-remembered-presses-action-game-controls",
+      "title": "The remembered press: how games forgive early inputs",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "asteroid-occultation-star-shadow-timing",
+      "title": "Timing Asteroid Shadows Crossing Distant Stars",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-occultation-star-shadow-timing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "induction-cooktop-pan-detection-coil-sensing",
+      "title": "Induction Cooktop Coils Sensing Pan Presence and Size",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/induction-cooktop-pan-detection-coil-sensing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "solubility-equilibrium-river-estuary-ageing-and-degradation",
+      "title": "Solubility equilibrium in river estuary: ageing and degradation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-paint-coating-environmental-fate/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-river-estuary-ageing-and-degradation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +352,10 @@
       "erros": []
     },
     {
-      "slug": "cosmic-void-galaxy-underdensity-mapping",
-      "title": "Mapping Galaxy Underdensities Inside Cosmic Voids",
+      "slug": "ceiling-fan-capacitor-speed-tap-switching",
+      "title": "Capacitor Taps Setting Ceiling Fan Speed Steps",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-void-galaxy-underdensity-mapping/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ceiling-fan-capacitor-speed-tap-switching/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,40 +367,10 @@
       "erros": []
     },
     {
-      "slug": "corpus-informed-collocation-teaching-english-academic-writing",
-      "title": "Corpus-informed collocation teaching for English academic writing: patterns, noticing and use",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/corpus-informed-collocation-teaching-english-academic-writing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "river-basin-governance-transboundary-water-conflict-cooperation",
-      "title": "Governing transboundary rivers: cooperation, power and conflict over shared water",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/river-basin-governance-transboundary-water-conflict-cooperation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baryon-acoustic-oscillation-ruler-surveys",
-      "title": "Baryon Acoustic Oscillations as Cosmic Standard Rulers",
+      "slug": "geothermal-borehole-spacing-thermal-interference",
+      "title": "Borehole Spacing Preventing Thermal Interference in Heat Pumps",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/baryon-acoustic-oscillation-ruler-surveys/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/geothermal-borehole-spacing-thermal-interference/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +382,25 @@
       "erros": []
     },
     {
-      "slug": "fountain-pen-feed-capillary-ink-delivery",
-      "title": "Capillary Feed Channels Metering Fountain Pen Ink",
+      "slug": "catalysis-glacier-meltwater-scale-up-constraints",
+      "title": "Catalysis in glacier meltwater: scale-up constraints",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-glacier-meltwater-scale-up-constraints/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tidal-lagoon-sluice-generation-windows",
+      "title": "Tidal Lagoon Sluices Timing Generation to Grid Demand",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fountain-pen-feed-capillary-ink-delivery/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/tidal-lagoon-sluice-generation-windows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

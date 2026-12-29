@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25255,
+  "catalog_total": 25267,
   "checked_total": 24472,
-  "failed": 20165,
-  "passed": 4307,
-  "remaining_never_checked": 783,
-  "updated_at": "2026-12-29T05:17:05Z"
+  "failed": 20147,
+  "passed": 4325,
+  "remaining_never_checked": 795,
+  "updated_at": "2026-12-29T05:24:29Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13713,7 +13713,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T05:17:05Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -19919,15 +19919,12 @@
   },
   "aquarium-bubble-lift-filter-pumping": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/aquarium-bubble-lift-filter-pumping/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/aquarium-bubble-lift-filter-pumping/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/aquarium-bubble-lift-filter-pumping/"
-   ],
+   "errors": [],
    "fingerprint": "df2980b29cda96e9",
    "published_at": "2026-12-24T20:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bubble Lift Pumps Circulating Aquarium Filter Water"
   },
   "aquarium-divers-scrubbing-tank-glass-while-visitors-watch-from-dry-land": {
@@ -23451,15 +23448,12 @@
   },
   "asteroid-occultation-star-shadow-timing": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-occultation-star-shadow-timing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/asteroid-occultation-star-shadow-timing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/asteroid-occultation-star-shadow-timing/"
-   ],
+   "errors": [],
    "fingerprint": "d17038be5084a2a5",
    "published_at": "2026-12-24T20:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Timing Asteroid Shadows Crossing Distant Stars"
   },
   "asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves": {
@@ -31647,7 +31641,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T05:17:05Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -53912,15 +53906,12 @@
   },
   "catalysis-glacier-meltwater-scale-up-constraints": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-glacier-meltwater-scale-up-constraints/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-glacier-meltwater-scale-up-constraints/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-glacier-meltwater-scale-up-constraints/"
-   ],
+   "errors": [],
    "fingerprint": "cff360c8ad7fd055",
    "published_at": "2026-12-24T20:37:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Catalysis in glacier meltwater: scale-up constraints"
   },
   "catalysis-lake-sediment-reproducibility": {
@@ -54925,15 +54916,12 @@
   },
   "ceiling-fan-capacitor-speed-tap-switching": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ceiling-fan-capacitor-speed-tap-switching/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ceiling-fan-capacitor-speed-tap-switching/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ceiling-fan-capacitor-speed-tap-switching/"
-   ],
+   "errors": [],
    "fingerprint": "86cd55b8a898f14f",
    "published_at": "2026-12-24T20:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Capacitor Taps Setting Ceiling Fan Speed Steps"
   },
   "ceiling-fan-direction-winter-summer-room-comfort": {
@@ -62164,15 +62152,12 @@
   },
   "circuit-bulb-ranking-diagnostic-tasks": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/circuit-bulb-ranking-diagnostic-tasks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/circuit-bulb-ranking-diagnostic-tasks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/circuit-bulb-ranking-diagnostic-tasks/"
-   ],
+   "errors": [],
    "fingerprint": "2c6bb7ac3c1f4339",
    "published_at": "2026-12-24T20:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bulb Ranking Tasks Diagnosing Circuit Reasoning Gaps"
   },
   "circular-hydraulic-jump-kitchen-sink-surface-tension-gravity": {
@@ -111579,7 +111564,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T05:17:05Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -126393,15 +126378,12 @@
   },
   "geothermal-borehole-spacing-thermal-interference": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/geothermal-borehole-spacing-thermal-interference/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/geothermal-borehole-spacing-thermal-interference/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/geothermal-borehole-spacing-thermal-interference/"
-   ],
+   "errors": [],
    "fingerprint": "fb2732a12ab8777a",
    "published_at": "2026-12-24T20:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borehole Spacing Preventing Thermal Interference in Heat Pumps"
   },
   "geothermal-borehole-spacing-thermal-interference-seasonal-recharge-geography": {
@@ -145568,15 +145550,12 @@
   },
   "hydrolysis-coral-reef-water-interference-effects": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-coral-reef-water-interference-effects/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-coral-reef-water-interference-effects/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-coral-reef-water-interference-effects/"
-   ],
+   "errors": [],
    "fingerprint": "25ae8e6d8a9b8e78",
    "published_at": "2026-12-24T20:43:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrolysis in coral reef water: interference effects"
   },
   "hydrolysis-soil-pore-water-environmental-fate": {
@@ -148704,15 +148683,12 @@
   },
   "induction-cooktop-pan-detection-coil-sensing": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/induction-cooktop-pan-detection-coil-sensing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/induction-cooktop-pan-detection-coil-sensing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/induction-cooktop-pan-detection-coil-sensing/"
-   ],
+   "errors": [],
    "fingerprint": "ff522f84a4749791",
    "published_at": "2026-12-24T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Induction Cooktop Coils Sensing Pan Presence and Size"
   },
   "induction-hob-magnetic-coupling-and-pan-material-choice-for-efficient-cooking": {
@@ -149626,15 +149602,12 @@
   },
   "input-buffering-remembered-presses-action-game-controls": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/"
-   ],
+   "errors": [],
    "fingerprint": "aa552e263b0ad9e7",
    "published_at": "2026-12-24T20:41:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The remembered press: how games forgive early inputs"
   },
   "input-latency-and-timing-windows-buffering-coyote-time-and-generous-parry-frames": {
@@ -157827,15 +157800,12 @@
   },
   "kitchen-scale-load-cell-creep-drift": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/kitchen-scale-load-cell-creep-drift/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/kitchen-scale-load-cell-creep-drift/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/kitchen-scale-load-cell-creep-drift/"
-   ],
+   "errors": [],
    "fingerprint": "28628accad5aae32",
    "published_at": "2026-12-24T20:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Load Cell Creep Drifting Kitchen Scale Readings"
   },
   "kitchen-scales-cups-and-spoons-converting-recipe-measures-without-ruining-the-dough": {
@@ -169925,15 +169895,12 @@
   },
   "lunar-libration-observing-window-cycles": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/lunar-libration-observing-window-cycles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/lunar-libration-observing-window-cycles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/lunar-libration-observing-window-cycles/"
-   ],
+   "errors": [],
    "fingerprint": "4c1ca7386acb9244",
    "published_at": "2026-12-24T20:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lunar Libration Cycles Opening Hidden Limb Regions"
   },
   "lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters": {
@@ -175723,7 +175690,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T05:17:05Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -206074,15 +206041,12 @@
   },
   "pendulum-bob-mass-misconception-laboratory": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/pendulum-bob-mass-misconception-laboratory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/pendulum-bob-mass-misconception-laboratory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/pendulum-bob-mass-misconception-laboratory/"
-   ],
+   "errors": [],
    "fingerprint": "23e1a82984b2d80f",
    "published_at": "2026-12-24T20:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Testing the Pendulum Bob Mass Misconception in Class"
   },
   "pendulum-clock-period-as-the-brass-bob-slides-down-its-threaded-rod": {
@@ -226526,15 +226490,12 @@
   },
   "rain-gauge-wind-undercatch-correction-factors": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/rain-gauge-wind-undercatch-correction-factors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/rain-gauge-wind-undercatch-correction-factors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/rain-gauge-wind-undercatch-correction-factors/"
-   ],
+   "errors": [],
    "fingerprint": "e799185f9528201c",
    "published_at": "2026-12-24T20:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wind Undercatch Biasing Rain Gauge Totals Downward"
   },
   "rain-gutter-downpipe-capacity-during-intense-summer-storms": {
@@ -229569,15 +229530,12 @@
   },
   "redox-potential-steel-surface-film-safety-margins": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-steel-surface-film-safety-margins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-steel-surface-film-safety-margins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-steel-surface-film-safety-margins/"
-   ],
+   "errors": [],
    "fingerprint": "24b90e37ffbef592",
    "published_at": "2026-12-24T20:48:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Redox potential in steel surface film: safety margins"
   },
   "reduced-motion-preferences-respecting-vestibular-disorders-on-a-marketing-page": {
@@ -251629,15 +251587,12 @@
   },
   "shadow-stick-seasons-model-assessment": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/shadow-stick-seasons-model-assessment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/shadow-stick-seasons-model-assessment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/shadow-stick-seasons-model-assessment/"
-   ],
+   "errors": [],
    "fingerprint": "c58733dd2f98f8fe",
    "published_at": "2026-12-24T20:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shadow Stick Measurements Assessing Seasons Models"
   },
   "shadow-testing-a-recommendation-engine-on-recorded-user-sessions": {
@@ -259936,15 +259891,12 @@
   },
   "solubility-equilibrium-river-estuary-ageing-and-degradation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-river-estuary-ageing-and-degradation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-river-estuary-ageing-and-degradation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-river-estuary-ageing-and-degradation/"
-   ],
+   "errors": [],
    "fingerprint": "f3231e102c5abb2a",
    "published_at": "2026-12-24T20:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solubility equilibrium in river estuary: ageing and degradation"
   },
   "solution-uniqueness-verification-generated-pipe-puzzle-design": {
@@ -265675,15 +265627,12 @@
   },
   "stellar-flare-exoplanet-atmosphere-erosion": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/stellar-flare-exoplanet-atmosphere-erosion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/stellar-flare-exoplanet-atmosphere-erosion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/stellar-flare-exoplanet-atmosphere-erosion/"
-   ],
+   "errors": [],
    "fingerprint": "aaec26d5a768d8c1",
    "published_at": "2026-12-24T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stellar Flares Eroding Close-In Exoplanet Atmospheres"
   },
   "stellar-spectra-hydrogen-helium-stellar-atmospheres-review": {
@@ -280480,15 +280429,12 @@
   },
   "tidal-lagoon-sluice-generation-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/tidal-lagoon-sluice-generation-windows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/tidal-lagoon-sluice-generation-windows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/tidal-lagoon-sluice-generation-windows/"
-   ],
+   "errors": [],
    "fingerprint": "d558eae07ee71ac2",
    "published_at": "2026-12-24T20:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tidal Lagoon Sluices Timing Generation to Grid Demand"
   },
   "tidal-marsh-accretion-carbon-burial-sea-level": {
@@ -283067,7 +283013,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T05:17:05Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287126,7 +287072,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T05:17:05Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297876,7 +297822,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T05:17:05Z",
+   "checked_at": "2026-12-29T05:24:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

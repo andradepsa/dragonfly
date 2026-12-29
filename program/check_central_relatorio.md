@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 02:17:05 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 02:24:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25255
+- catalogo_total: 25267
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 02:17:05 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20953
+- restantes: 20947
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20953
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20947
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 02:17:05 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS players-as-makers-modding-communities-total-conversions-ownership
-- titulo: Players as Makers: Modding Communities, Total Conversions and Creative Ownership
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/players-as-makers-modding-communities-total-conversions-ownership/
-- erro: nenhum
-
-### PASS playful-rehabilitation-gamified-exercise-feedback-adherence-injury
-- titulo: Playful Rehabilitation: Gamified Exercise, Feedback and Adherence after Injury
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/playful-rehabilitation-gamified-exercise-feedback-adherence-injury/
-- erro: nenhum
-
-### PASS saving-playable-history-emulation-archives-fragile-old-games
-- titulo: Saving Playable History: Emulation, Archives and the Fragile Life of Old Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/saving-playable-history-emulation-archives-fragile-old-games/
-- erro: nenhum
-
-### PASS streaks-that-teach-gamified-language-practice-habit-vocabulary
-- titulo: Streaks That Teach: Gamified Language Practice, Habit Loops and Durable Vocabulary
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/streaks-that-teach-gamified-language-practice-habit-vocabulary/
-- erro: nenhum
-
-### PASS stirling-engine-displacer-phase-angle-power
-- titulo: Displacer Phase Angle Setting Stirling Engine Power
+### PASS aquarium-bubble-lift-filter-pumping
+- titulo: Bubble Lift Pumps Circulating Aquarium Filter Water
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stirling-engine-displacer-phase-angle-power/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/aquarium-bubble-lift-filter-pumping/
 - erro: nenhum
 
-### PASS complex-formation-geothermal-brine-interference-effects
-- titulo: Complex formation in geothermal brine: interference effects
+### PASS redox-potential-steel-surface-film-safety-margins
+- titulo: Redox potential in steel surface film: safety margins
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-geothermal-brine-interference-effects/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-steel-surface-film-safety-margins/
 - erro: nenhum
 
-### PASS ice-skate-blade-friction-melt-film
-- titulo: Melt Films Lubricating Ice Skate Blades at Speed
+### PASS shadow-stick-seasons-model-assessment
+- titulo: Shadow Stick Measurements Assessing Seasons Models
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-blade-friction-melt-film/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/shadow-stick-seasons-model-assessment/
 - erro: nenhum
 
-### PASS thermodynamics-of-mixing-activated-carbon-bed-environmental-fate
-- titulo: Thermodynamics of mixing in activated carbon bed: environmental fate
+### PASS circuit-bulb-ranking-diagnostic-tasks
+- titulo: Bulb Ranking Tasks Diagnosing Circuit Reasoning Gaps
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/circuit-bulb-ranking-diagnostic-tasks/
+- erro: nenhum
+
+### PASS pendulum-bob-mass-misconception-laboratory
+- titulo: Testing the Pendulum Bob Mass Misconception in Class
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/pendulum-bob-mass-misconception-laboratory/
+- erro: nenhum
+
+### PASS stellar-flare-exoplanet-atmosphere-erosion
+- titulo: Stellar Flares Eroding Close-In Exoplanet Atmospheres
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stellar-flare-exoplanet-atmosphere-erosion/
+- erro: nenhum
+
+### PASS rain-gauge-wind-undercatch-correction-factors
+- titulo: Wind Undercatch Biasing Rain Gauge Totals Downward
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/rain-gauge-wind-undercatch-correction-factors/
+- erro: nenhum
+
+### PASS hydrolysis-coral-reef-water-interference-effects
+- titulo: Hydrolysis in coral reef water: interference effects
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thermodynamics-of-mixing-activated-carbon-bed-environmental-fate/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrolysis-coral-reef-water-interference-effects/
 - erro: nenhum
 
-### PASS bimetallic-thermostat-strip-curvature-switching
-- titulo: Bimetallic Strips Curving to Switch Thermostats
+### PASS kitchen-scale-load-cell-creep-drift
+- titulo: Load Cell Creep Drifting Kitchen Scale Readings
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-thermostat-strip-curvature-switching/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/kitchen-scale-load-cell-creep-drift/
 - erro: nenhum
 
-### PASS loot-rarity-drop-rates-pity-systems-player-trust-monetisation
-- titulo: Loot Rarity, Drop Rates and Pity Systems: Probability Design and Player Trust
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/loot-rarity-drop-rates-pity-systems-player-trust-monetisation/
-- erro: nenhum
-
-### PASS stealth-game-enemy-perception-vision-hearing-alert-states
-- titulo: Enemy Perception in Stealth Games: Vision Cones, Hearing and Alert States
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/stealth-game-enemy-perception-vision-hearing-alert-states/
-- erro: nenhum
-
-### PASS primordial-black-hole-microlensing-abundance-limits
-- titulo: Microlensing Surveys Limiting Primordial Black Hole Abundance
+### PASS lunar-libration-observing-window-cycles
+- titulo: Lunar Libration Cycles Opening Hidden Limb Regions
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/primordial-black-hole-microlensing-abundance-limits/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lunar-libration-observing-window-cycles/
 - erro: nenhum
 
-### PASS redox-potential-paint-coating-environmental-fate
-- titulo: Redox potential in paint coating: environmental fate
+### PASS input-buffering-remembered-presses-action-game-controls
+- titulo: The remembered press: how games forgive early inputs
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/input-buffering-remembered-presses-action-game-controls/
+- erro: nenhum
+
+### PASS asteroid-occultation-star-shadow-timing
+- titulo: Timing Asteroid Shadows Crossing Distant Stars
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-occultation-star-shadow-timing/
+- erro: nenhum
+
+### PASS induction-cooktop-pan-detection-coil-sensing
+- titulo: Induction Cooktop Coils Sensing Pan Presence and Size
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/induction-cooktop-pan-detection-coil-sensing/
+- erro: nenhum
+
+### PASS solubility-equilibrium-river-estuary-ageing-and-degradation
+- titulo: Solubility equilibrium in river estuary: ageing and degradation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/redox-potential-paint-coating-environmental-fate/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-river-estuary-ageing-and-degradation/
 - erro: nenhum
 
-### PASS cosmic-void-galaxy-underdensity-mapping
-- titulo: Mapping Galaxy Underdensities Inside Cosmic Voids
+### PASS ceiling-fan-capacitor-speed-tap-switching
+- titulo: Capacitor Taps Setting Ceiling Fan Speed Steps
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cosmic-void-galaxy-underdensity-mapping/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ceiling-fan-capacitor-speed-tap-switching/
 - erro: nenhum
 
-### PASS corpus-informed-collocation-teaching-english-academic-writing
-- titulo: Corpus-informed collocation teaching for English academic writing: patterns, noticing and use
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/corpus-informed-collocation-teaching-english-academic-writing/
-- erro: nenhum
-
-### PASS river-basin-governance-transboundary-water-conflict-cooperation
-- titulo: Governing transboundary rivers: cooperation, power and conflict over shared water
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/river-basin-governance-transboundary-water-conflict-cooperation/
-- erro: nenhum
-
-### PASS baryon-acoustic-oscillation-ruler-surveys
-- titulo: Baryon Acoustic Oscillations as Cosmic Standard Rulers
+### PASS geothermal-borehole-spacing-thermal-interference
+- titulo: Borehole Spacing Preventing Thermal Interference in Heat Pumps
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/baryon-acoustic-oscillation-ruler-surveys/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/geothermal-borehole-spacing-thermal-interference/
 - erro: nenhum
 
-### PASS fountain-pen-feed-capillary-ink-delivery
-- titulo: Capillary Feed Channels Metering Fountain Pen Ink
+### PASS catalysis-glacier-meltwater-scale-up-constraints
+- titulo: Catalysis in glacier meltwater: scale-up constraints
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-glacier-meltwater-scale-up-constraints/
+- erro: nenhum
+
+### PASS tidal-lagoon-sluice-generation-windows
+- titulo: Tidal Lagoon Sluices Timing Generation to Grid Demand
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/fountain-pen-feed-capillary-ink-delivery/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/tidal-lagoon-sluice-generation-windows/
 - erro: nenhum
