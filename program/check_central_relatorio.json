@@ -1,32 +1,32 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 11:11:38 -03",
+  "gerado_em": "2026-12-29 12:22:37 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
-    "lote_conferido": 7,
-    "catalogo_total": 25684,
+    "lote_conferido": 25,
+    "catalogo_total": 25742,
     "recent": 25,
-    "slugs": "ambient-npc-barks-reactive-dialogue-open-world-games,battle-royale-shrinking-zone-rotation-loot-games,farming-simulation-seasons-crop-rotation-economy-games,match-three-cascades-board-readability-puzzle-games,tower-defense-wave-pacing-path-placement-games,turn-based-tactics-action-points-overwatch-games,weapon-recoil-spread-gun-feel-shooter-games",
+    "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
-    "conferidas": 7,
-    "passaram": 7,
+    "conferidas": 25,
+    "passaram": 25,
     "falharam": 0,
-    "restantes": 0
+    "restantes": 20533
   },
   "prova": {
-    "resultado": "RESULT: 7/7 passed, 0 failed, remaining needing check: 0",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20533",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "ambient-npc-barks-reactive-dialogue-open-world-games",
-      "title": "Ambient NPC Barks and Reactive Dialogue: Living Streets, Repetition and Player Recognition",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
+      "slug": "terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals",
+      "title": "Terahertz emission amplitude in zinc telluride electro optic crystals",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "battle-royale-shrinking-zone-rotation-loot-games",
-      "title": "Battle Royale Shrinking Zones and Rotation: Loot Distribution, Edge Play and Endgame Pressure",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
+      "slug": "topological-insulator-surface-state-spin-texture-in-bismuth-selenide",
+      "title": "Topological insulator surface state spin texture in bismuth selenide",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/topological-insulator-surface-state-spin-texture-in-bismuth-selenide/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "farming-simulation-seasons-crop-rotation-economy-games",
-      "title": "Farming Simulation Seasons and Crop Rotation: Planning Horizons, Weather Risk and Gentle Economies",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
+      "slug": "trapped-ion-gate-error-scaling-in-calcium-ion-chains",
+      "title": "Trapped ion gate error scaling in calcium ion chains",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/trapped-ion-gate-error-scaling-in-calcium-ion-chains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "match-three-cascades-board-readability-puzzle-games",
-      "title": "Match-Three Cascades and Board Readability: Luck, Planning and Satisfying Chain Reactions",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
+      "slug": "w-boson-mass-measurement-tension-in-hadron-collider-datasets",
+      "title": "W boson mass measurement tension in hadron collider datasets",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/w-boson-mass-measurement-tension-in-hadron-collider-datasets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "tower-defense-wave-pacing-path-placement-games",
-      "title": "Wave Rhythm and Tower Placement Geometry: Pressure, Economy and Last-Stand Moments",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
+      "slug": "white-dwarf-crystallisation-onset-in-old-stellar-populations",
+      "title": "White dwarf crystallisation onset in old stellar populations",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallisation-onset-in-old-stellar-populations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "turn-based-tactics-action-points-overwatch-games",
-      "title": "Turn-Based Tactics Action Points and Overwatch: Commitment, Reaction and Calculated Risk",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
+      "slug": "black-hole-shadow-diameter-in-m87-horizon-scale-imaging",
+      "title": "Black hole shadow diameter in M87 horizon scale imaging",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/black-hole-shadow-diameter-in-m87-horizon-scale-imaging/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,280 @@
       "erros": []
     },
     {
-      "slug": "weapon-recoil-spread-gun-feel-shooter-games",
-      "title": "Weapon Recoil, Spread and Gun Feel: Feedback, Mastery and Fairness in Shooter Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
+      "slug": "brownian-motion-tracking-accuracy-in-holographic-tweezer-arrays",
+      "title": "Brownian motion tracking accuracy in holographic tweezer arrays",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/brownian-motion-tracking-accuracy-in-holographic-tweezer-arrays/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "protoplanetary-disk-gap-opening-by-embedded-giant-planets",
+      "title": "Protoplanetary disk gap opening by embedded giant planets",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/protoplanetary-disk-gap-opening-by-embedded-giant-planets/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rotation-curve-mass-modelling-in-low-surface-brightness-galaxies",
+      "title": "Rotation curve mass modelling in low surface brightness galaxies",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rotation-curve-mass-modelling-in-low-surface-brightness-galaxies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "switchback-occurrence-rate-in-parker-solar-probe-perihelion-passes",
+      "title": "Switchback occurrence rate in Parker Solar Probe perihelion passes",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/switchback-occurrence-rate-in-parker-solar-probe-perihelion-passes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vortex-lattice-melting-boundary-in-niobium-titanium-superconducting-wires",
+      "title": "Vortex lattice melting boundary in niobium titanium superconducting wires",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/vortex-lattice-melting-boundary-in-niobium-titanium-superconducting-wires/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "weak-value-gain-sensitivity-in-optical-beam-displacement-sensors",
+      "title": "Weak value gain sensitivity in optical beam displacement sensors",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/weak-value-gain-sensitivity-in-optical-beam-displacement-sensors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh",
+      "title": "Acehnese pepper customs and port captain fees near Banda Aceh",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder",
+      "title": "Albanian clan kanun compensation and blood feud mediation near Shkoder",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "apache-ration-tickets-and-scout-pay-rolls-near-san-carlos",
+      "title": "Apache ration tickets and scout pay rolls near San Carlos",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/apache-ration-tickets-and-scout-pay-rolls-near-san-carlos/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom",
+      "title": "Boer republic landdrost court records and commando levies near Potchefstroom",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava",
+      "title": "Burmese ahmudan service groups and royal granary issues near Ava",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer",
+      "title": "Cheyenne dog soldier society camp police rosters near Lame Deer",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville",
+      "title": "Choctaw annuity goods distributions and district chief accounts near Doaksville",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua",
+      "title": "Guatemalan cochineal growers and indigo vat accounts near Antigua",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "iroquois-wampum-belt-records-and-council-protocols-near-onondaga",
+      "title": "Iroquois wampum belt records and council protocols near Onondaga",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/iroquois-wampum-belt-records-and-council-protocols-near-onondaga/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg",
+      "title": "Kazakh zhuz tribute herds and fort trade permits near Orenburg",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz",
+      "title": "Kurdish emirate fortress stores and tribal tribute near Rawandiz",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "makassarese-prau-trade-licences-and-debt-pledges-near-gowa",
+      "title": "Makassarese prau trade licences and debt pledges near Gowa",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/makassarese-prau-trade-licences-and-debt-pledges-near-gowa/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca",
+      "title": "Malay sultanate shahbandar customs and tin pledges near Malacca",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
