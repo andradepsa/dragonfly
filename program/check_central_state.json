@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25186,
+  "catalog_total": 25193,
   "checked_total": 24472,
-  "failed": 20273,
-  "passed": 4199,
-  "remaining_never_checked": 714,
-  "updated_at": "2026-12-29T04:43:10Z"
+  "failed": 20255,
+  "passed": 4217,
+  "remaining_never_checked": 721,
+  "updated_at": "2026-12-29T04:49:40Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4270,15 +4270,12 @@
   },
   "abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys/"
-   ],
+   "errors": [],
    "fingerprint": "e5a7d2445effe469",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Abandoned Mine Drainage and River Recovery in the Welsh Valleys"
   },
   "abandoned-railway-embankments-shelter-orchids-across-a-limestone-plain": {
@@ -9117,15 +9114,12 @@
   },
   "agroforestry-shade-coffee-and-bird-corridors-in-chiapas": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/agroforestry-shade-coffee-and-bird-corridors-in-chiapas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/agroforestry-shade-coffee-and-bird-corridors-in-chiapas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/agroforestry-shade-coffee-and-bird-corridors-in-chiapas/"
-   ],
+   "errors": [],
    "fingerprint": "567371b704f3ce47",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agroforestry Shade Coffee and Bird Corridors in Chiapas"
   },
   "agroforestry-shade-coffee-cacao-biodiversity-livelihoods": {
@@ -13719,7 +13713,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T04:43:10Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -29132,15 +29126,12 @@
   },
   "banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro/"
-   ],
+   "errors": [],
    "fingerprint": "650acc1aa8fb6878",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Banana-Coffee Agroforestry on the Southern Ash Mantle of Kilimanjaro"
   },
   "banana-groves-river-barges-ribeira-valley-1900-1970": {
@@ -31665,7 +31656,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T04:43:10Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -44214,15 +44205,12 @@
   },
   "brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors/"
-   ],
+   "errors": [],
    "fingerprint": "2917511f1ec89313",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brine Polygons and Efflorescent Crusts on Botswana Pan Floors"
   },
   "brine-shrimp-artemia-cysts-salt-lakes": {
@@ -49816,15 +49804,12 @@
   },
   "canal-freight-revival-and-urban-logistics-in-the-netherlands": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/canal-freight-revival-and-urban-logistics-in-the-netherlands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/canal-freight-revival-and-urban-logistics-in-the-netherlands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/canal-freight-revival-and-urban-logistics-in-the-netherlands/"
-   ],
+   "errors": [],
    "fingerprint": "9b32f94d85767e54",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Canal Freight Revival and Urban Logistics in the Netherlands"
   },
   "canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages": {
@@ -65821,15 +65806,12 @@
   },
   "coastal-squeeze-and-saltmarsh-loss-in-the-solent": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/coastal-squeeze-and-saltmarsh-loss-in-the-solent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/coastal-squeeze-and-saltmarsh-loss-in-the-solent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/coastal-squeeze-and-saltmarsh-loss-in-the-solent/"
-   ],
+   "errors": [],
    "fingerprint": "90961b4a7c4b6201",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coastal Squeeze and Saltmarsh Loss in the Solent"
   },
   "coastal-tourism-mangrove-protection": {
@@ -76115,15 +76097,12 @@
   },
   "coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar/"
-   ],
+   "errors": [],
    "fingerprint": "c6e675869c2dc422",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coral Reef Marine Reserves and Fisher Livelihoods in Zanzibar"
   },
   "coral-reefs-bleaching-symbiosis-and-marine-protection": {
@@ -87621,15 +87600,12 @@
   },
   "desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe/"
-   ],
+   "errors": [],
    "fingerprint": "9060a7265aadfa45",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Desertification Monitoring and Rangeland Enclosures in the Mongolian Steppe"
   },
   "desertification-sahel-land-restoration": {
@@ -111678,7 +111654,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T04:43:10Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -115737,15 +115713,12 @@
   },
   "fisheries-closed-seasons-and-octopus-refuges-in-madagascar": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fisheries-closed-seasons-and-octopus-refuges-in-madagascar/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fisheries-closed-seasons-and-octopus-refuges-in-madagascar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fisheries-closed-seasons-and-octopus-refuges-in-madagascar/"
-   ],
+   "errors": [],
    "fingerprint": "34059c4b4f4f3959",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fisheries Closed Seasons and Octopus Refuges in Madagascar"
   },
   "fisheries-collapse-marine-spatial-planning": {
@@ -117536,15 +117509,12 @@
   },
   "fog-interception-by-mossy-canopies-feeding-andean-cities": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fog-interception-by-mossy-canopies-feeding-andean-cities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fog-interception-by-mossy-canopies-feeding-andean-cities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fog-interception-by-mossy-canopies-feeding-andean-cities/"
-   ],
+   "errors": [],
    "fingerprint": "cd4e048512b9c21f",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fog Interception by Mossy Canopies Feeding Andean Cities"
   },
   "fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography": {
@@ -175906,7 +175876,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T04:43:10Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -196298,15 +196268,12 @@
   },
   "oil-palm-smallholders-and-riparian-buffers-in-sabah": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/oil-palm-smallholders-and-riparian-buffers-in-sabah/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/oil-palm-smallholders-and-riparian-buffers-in-sabah/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/oil-palm-smallholders-and-riparian-buffers-in-sabah/"
-   ],
+   "errors": [],
    "fingerprint": "b59fa2a12a13dd50",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oil Palm Smallholders and Riparian Buffers in Sabah"
   },
   "oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia": {
@@ -222703,15 +222670,12 @@
   },
   "public-toilet-provision-and-gendered-access-in-indian-cities": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/public-toilet-provision-and-gendered-access-in-indian-cities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/public-toilet-provision-and-gendered-access-in-indian-cities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/public-toilet-provision-and-gendered-access-in-indian-cities/"
-   ],
+   "errors": [],
    "fingerprint": "cdd766f61921ab32",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Public Toilet Provision and Gendered Access in Indian Cities"
   },
   "public-toilets-in-the-town-square-maintenance-safety-and-the-right-to-stay-in-public": {
@@ -227448,15 +227412,12 @@
   },
   "ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates/"
-   ],
+   "errors": [],
    "fingerprint": "be1de937be038cd0",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ranger-Led Mosaic Burning and Carbon Farming on Aboriginal Estates"
   },
   "ranked-choice-ballots-majority-legitimacy-spoilers": {
@@ -236776,15 +236737,12 @@
   },
   "riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries/"
-   ],
+   "errors": [],
    "fingerprint": "fa1f2b2422dcea6d",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Riverine Fish Refuges and Dry Season Pools in the Mekong Tributaries"
   },
   "riverine-midwives-keep-birth-register-municipal-office-refuses-stamp": {
@@ -283367,7 +283325,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T04:43:10Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -284569,15 +284527,12 @@
   },
   "transitional-justice-memorials-and-urban-space-in-belfast": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/transitional-justice-memorials-and-urban-space-in-belfast/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/transitional-justice-memorials-and-urban-space-in-belfast/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/transitional-justice-memorials-and-urban-space-in-belfast/"
-   ],
+   "errors": [],
    "fingerprint": "339e2c10b02315a2",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Transitional Justice Memorials and Urban Space in Belfast"
   },
   "transits-venus-1761-1769-global-observation-solar-parallax": {
@@ -287432,7 +287387,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T04:43:10Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -290643,15 +290598,12 @@
   },
   "urban-river-daylighting-and-flood-space-in-seoul-tributaries": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/urban-river-daylighting-and-flood-space-in-seoul-tributaries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/urban-river-daylighting-and-flood-space-in-seoul-tributaries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/urban-river-daylighting-and-flood-space-in-seoul-tributaries/"
-   ],
+   "errors": [],
    "fingerprint": "0597d7ac8ea5b993",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Urban River Daylighting and Flood Space in Seoul Tributaries"
   },
   "urban-river-swimming-spots-and-the-water-quality-signs-swimmers-trust": {
@@ -298188,7 +298140,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T04:43:10Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -299591,15 +299543,12 @@
   },
   "wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta/"
-   ],
+   "errors": [],
    "fingerprint": "f35fbec8afbbe478",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wetland Rice Methane and Alternate Wetting in the Vietnamese Delta"
   },
   "wetlands-flood-control-water-quality-and-wildlife": {
@@ -301086,15 +301035,12 @@
   },
   "wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:49:40Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal/"
-   ],
+   "errors": [],
    "fingerprint": "f3d6241a957a3623",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wildfire Fuel Breaks and Eucalyptus Plantations in Central Portugal"
   },
   "wildfire-prevention-mechanisms-general-knowledge": {
