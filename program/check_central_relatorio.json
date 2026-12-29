@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 02:30:47 -03",
+  "gerado_em": "2026-12-29 02:34:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25288,
+    "catalogo_total": 25295,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20950
+    "restantes": 20939
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20950",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20939",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "reaction-order-landfill-leachate-concentration-dependence",
-      "title": "Reaction order in landfill leachate: concentration dependence",
+      "slug": "oxidation-chemistry-drinking-water-spatial-heterogeneity",
+      "title": "Oxidation chemistry in drinking water: spatial heterogeneity",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-landfill-leachate-concentration-dependence/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-drinking-water-spatial-heterogeneity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "agrivoltaic-shade-lettuce-yield-trials",
-      "title": "Agrivoltaic Shade Patterns and Lettuce Yield Outcomes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/agrivoltaic-shade-lettuce-yield-trials/",
+      "slug": "chemical-equilibrium-shift-petroleum-reservoir-interference-effects",
+      "title": "Chemical equilibrium shift in petroleum reservoir: interference effects",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-equilibrium-shift-petroleum-reservoir-interference-effects/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -172,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "aircrew-cosmic-ray-dose-polar-routes",
-      "title": "Cosmic Ray Dose Accumulated by Aircrew on Polar Routes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/aircrew-cosmic-ray-dose-polar-routes/",
+      "slug": "oxidation-chemistry-wine-fermentation-ageing-and-degradation",
+      "title": "Oxidation chemistry in wine fermentation: ageing and degradation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-wine-fermentation-ageing-and-degradation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -187,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "granite-countertop-radon-emanation-kitchens",
-      "title": "Radon Emanation From Granite Kitchen Countertops Measured",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/granite-countertop-radon-emanation-kitchens/",
+      "slug": "chemical-kinetics-copper-piping-environmental-fate",
+      "title": "Chemical kinetics in copper piping: environmental fate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-copper-piping-environmental-fate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,10 +202,40 @@
       "erros": []
     },
     {
-      "slug": "daily-quest-reset-clocks-streaks-appointment-design",
-      "title": "The midnight appointment: reset clocks, streaks and the design of daily quests",
+      "slug": "chemical-kinetics-glacier-meltwater-calibration-strategy",
+      "title": "Chemical kinetics in glacier meltwater: calibration strategy",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-glacier-meltwater-calibration-strategy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "solubility-equilibrium-pharmaceutical-formulation-detection-limits",
+      "title": "Solubility equilibrium in pharmaceutical formulation: detection limits",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-pharmaceutical-formulation-detection-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design",
+      "title": "The ninety-pull promise: how pity counters turn gacha luck into a budget",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/daily-quest-reset-clocks-streaks-appointment-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,25 +247,10 @@
       "erros": []
     },
     {
-      "slug": "dental-cone-beam-collimation-dose-reduction",
-      "title": "Collimation Shrinking Dental Cone-Beam Scan Dose",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dental-cone-beam-collimation-dose-reduction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "combustion-chemistry-battery-electrolyte-temperature-dependence",
-      "title": "Combustion chemistry in battery electrolyte: temperature dependence",
+      "slug": "hydrogen-bonding-natural-gas-processing-concentration-dependence",
+      "title": "Hydrogen bonding in natural gas processing: concentration dependence",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-battery-electrolyte-temperature-dependence/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-natural-gas-processing-concentration-dependence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,25 +262,10 @@
       "erros": []
     },
     {
-      "slug": "solar-chimney-courtyard-ventilation-houses",
-      "title": "Solar Chimneys Driving Courtyard Ventilation Without Fans",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-chimney-courtyard-ventilation-houses/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "molecular-diffusion-aluminium-alloy-surface-ph-dependence",
-      "title": "Molecular diffusion in aluminium alloy surface: pH dependence",
+      "slug": "hydrogen-bonding-pharmaceutical-formulation-energy-cost",
+      "title": "Hydrogen bonding in pharmaceutical formulation: energy cost",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-aluminium-alloy-surface-ph-dependence/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-pharmaceutical-formulation-energy-cost/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "molecular-polarity-cement-pore-solution-calibration-strategy",
-      "title": "Molecular polarity in cement pore solution: calibration strategy",
+      "slug": "acid-base-equilibrium-olive-oil-energy-cost",
+      "title": "Acid-base equilibrium in olive oil: energy cost",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-polarity-cement-pore-solution-calibration-strategy/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acid-base-equilibrium-olive-oil-energy-cost/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,40 +292,10 @@
       "erros": []
     },
     {
-      "slug": "straw-bale-wall-moisture-buffering-homes",
-      "title": "Straw Bale Walls Buffering Indoor Humidity and Temperature",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/straw-bale-wall-moisture-buffering-homes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phase-change-wax-greenhouse-night-heating",
-      "title": "Phase-Change Wax Stores Releasing Greenhouse Heat Overnight",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/phase-change-wax-greenhouse-night-heating/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "membrane-transport-industrial-wastewater-detection-limits",
-      "title": "Membrane transport in industrial wastewater: detection limits",
+      "slug": "molecular-diffusion-paper-pulp-liquor-modelling-assumptions",
+      "title": "Molecular diffusion in paper pulp liquor: modelling assumptions",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/membrane-transport-industrial-wastewater-detection-limits/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-paper-pulp-liquor-modelling-assumptions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "isotope-fractionation-silica-gel-calibration-strategy",
-      "title": "Isotope fractionation in silica gel: calibration strategy",
+      "slug": "reaction-order-petroleum-reservoir-detection-limits",
+      "title": "Reaction order in petroleum reservoir: detection limits",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/isotope-fractionation-silica-gel-calibration-strategy/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-petroleum-reservoir-detection-limits/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "surface-tension-industrial-wastewater-energy-cost",
-      "title": "Surface tension in industrial wastewater: energy cost",
+      "slug": "colligative-properties-zeolite-bed-ionic-strength-effects",
+      "title": "Colligative properties in zeolite bed: ionic strength effects",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/surface-tension-industrial-wastewater-energy-cost/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/colligative-properties-zeolite-bed-ionic-strength-effects/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "gas-solubility-industrial-wastewater-temperature-dependence",
-      "title": "Gas solubility in industrial wastewater: temperature dependence",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gas-solubility-industrial-wastewater-temperature-dependence/",
+      "slug": "balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values",
+      "title": "Balatro joker ordering: Left-to-right trigger sequences multiplying chip and mult values",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +352,10 @@
       "erros": []
     },
     {
-      "slug": "buffer-capacity-textile-dye-bath-energy-cost",
-      "title": "Buffer capacity in textile dye bath: energy cost",
+      "slug": "combustion-chemistry-zeolite-bed-measurement-uncertainty",
+      "title": "Combustion chemistry in zeolite bed: measurement uncertainty",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-textile-dye-bath-energy-cost/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-zeolite-bed-measurement-uncertainty/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +367,40 @@
       "erros": []
     },
     {
-      "slug": "electrolyte-conductivity-blood-plasma-temporal-variability",
-      "title": "Electrolyte conductivity in blood plasma: temporal variability",
+      "slug": "catalysis-lake-sediment-reproducibility",
+      "title": "Catalysis in lake sediment: reproducibility",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electrolyte-conductivity-blood-plasma-temporal-variability/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-lake-sediment-reproducibility/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire",
+      "title": "Helldivers 2 stratagem codes: Directional input sequences calling support under fire",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "complex-formation-pharmaceutical-formulation-sensitivity-analysis",
+      "title": "Complex formation in pharmaceutical formulation: sensitivity analysis",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-pharmaceutical-formulation-sensitivity-analysis/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

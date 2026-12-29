@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25288,
+  "catalog_total": 25295,
   "checked_total": 24472,
-  "failed": 20129,
-  "passed": 4343,
-  "remaining_never_checked": 816,
-  "updated_at": "2026-12-29T05:30:47Z"
+  "failed": 20111,
+  "passed": 4361,
+  "remaining_never_checked": 823,
+  "updated_at": "2026-12-29T05:34:20Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5952,15 +5952,12 @@
   },
   "acid-base-equilibrium-olive-oil-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acid-base-equilibrium-olive-oil-energy-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/acid-base-equilibrium-olive-oil-energy-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/acid-base-equilibrium-olive-oil-energy-cost/"
-   ],
+   "errors": [],
    "fingerprint": "61e2650634f5d1de",
    "published_at": "2026-12-24T20:08:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acid-base equilibrium in olive oil: energy cost"
   },
   "acid-catalysed-ester-synthesis-from-benzoic-acid-and-methanol-in-heated-toluene": {
@@ -13707,7 +13704,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T05:30:47Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -28746,15 +28743,12 @@
   },
   "balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values/"
-   ],
+   "errors": [],
    "fingerprint": "53243044e735d89b",
    "published_at": "2026-12-24T20:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Balatro joker ordering: Left-to-right trigger sequences multiplying chip and mult values"
   },
   "bald-eagle-fish-piracy-nest-trees-and-ddt-recovery": {
@@ -31635,7 +31629,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T05:30:47Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -53907,15 +53901,12 @@
   },
   "catalysis-lake-sediment-reproducibility": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-lake-sediment-reproducibility/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-lake-sediment-reproducibility/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/catalysis-lake-sediment-reproducibility/"
-   ],
+   "errors": [],
    "fingerprint": "314e3350fd96bd66",
    "published_at": "2026-12-24T20:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Catalysis in lake sediment: reproducibility"
   },
   "catalytic-converters-oxidising-carbon-monoxide-on-platinum-palladium-surfaces": {
@@ -58659,41 +58650,32 @@
   },
   "chemical-equilibrium-shift-petroleum-reservoir-interference-effects": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-equilibrium-shift-petroleum-reservoir-interference-effects/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-equilibrium-shift-petroleum-reservoir-interference-effects/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-equilibrium-shift-petroleum-reservoir-interference-effects/"
-   ],
+   "errors": [],
    "fingerprint": "361cc59668b2797a",
    "published_at": "2026-12-24T20:17:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chemical equilibrium shift in petroleum reservoir: interference effects"
   },
   "chemical-kinetics-copper-piping-environmental-fate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-copper-piping-environmental-fate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-copper-piping-environmental-fate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-copper-piping-environmental-fate/"
-   ],
+   "errors": [],
    "fingerprint": "d33cecc5b99b460f",
    "published_at": "2026-12-24T20:15:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chemical kinetics in copper piping: environmental fate"
   },
   "chemical-kinetics-glacier-meltwater-calibration-strategy": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-glacier-meltwater-calibration-strategy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-glacier-meltwater-calibration-strategy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemical-kinetics-glacier-meltwater-calibration-strategy/"
-   ],
+   "errors": [],
    "fingerprint": "048dbe69a439cf4e",
    "published_at": "2026-12-24T20:14:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chemical kinetics in glacier meltwater: calibration strategy"
   },
   "chemical-plant-confined-space-entry-briefings-english-permits": {
@@ -67610,15 +67592,12 @@
   },
   "colligative-properties-zeolite-bed-ionic-strength-effects": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/colligative-properties-zeolite-bed-ionic-strength-effects/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/colligative-properties-zeolite-bed-ionic-strength-effects/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/colligative-properties-zeolite-bed-ionic-strength-effects/"
-   ],
+   "errors": [],
    "fingerprint": "691a10e14404cfe8",
    "published_at": "2026-12-24T20:05:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Colligative properties in zeolite bed: ionic strength effects"
   },
   "collins-hunger-games-katniss-arena-spectacle": {
@@ -68563,15 +68542,12 @@
   },
   "combustion-chemistry-zeolite-bed-measurement-uncertainty": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-zeolite-bed-measurement-uncertainty/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-zeolite-bed-measurement-uncertainty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/combustion-chemistry-zeolite-bed-measurement-uncertainty/"
-   ],
+   "errors": [],
    "fingerprint": "0a1dad458cece511",
    "published_at": "2026-12-24T20:04:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Combustion chemistry in zeolite bed: measurement uncertainty"
   },
   "combustion-engine-compression-ignition": {
@@ -70950,15 +70926,12 @@
   },
   "complex-formation-pharmaceutical-formulation-sensitivity-analysis": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-pharmaceutical-formulation-sensitivity-analysis/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-pharmaceutical-formulation-sensitivity-analysis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/complex-formation-pharmaceutical-formulation-sensitivity-analysis/"
-   ],
+   "errors": [],
    "fingerprint": "6407a7074e87bdfd",
    "published_at": "2026-12-24T20:03:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Complex formation in pharmaceutical formulation: sensitivity analysis"
   },
   "complex-numbers-polar-form-modulus-argument-de-moivre-roots": {
@@ -111543,7 +111516,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T05:30:47Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -122819,15 +122792,12 @@
   },
   "gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gacha-pity-systems-soft-hard-pity-fifty-fifty-guarantee-design/"
-   ],
+   "errors": [],
    "fingerprint": "5a51ccf03746916e",
    "published_at": "2026-12-24T20:13:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The ninety-pull promise: how pity counters turn gacha luck into a budget"
   },
   "gadamer-fusion-of-horizons-over-a-translated-war-diary": {
@@ -138788,15 +138758,12 @@
   },
   "helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/helldivers-2-stratagem-codes-directional-input-sequences-calling-support-under-fire/"
-   ],
+   "errors": [],
    "fingerprint": "1bf2646f7e6a3b4f",
    "published_at": "2026-12-24T20:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Helldivers 2 stratagem codes: Directional input sequences calling support under fire"
   },
   "hellenic-combining-forms-on-clinic-posters-and-cardio-meeting-neuro": {
@@ -145292,28 +145259,22 @@
   },
   "hydrogen-bonding-natural-gas-processing-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-natural-gas-processing-concentration-dependence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-natural-gas-processing-concentration-dependence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-natural-gas-processing-concentration-dependence/"
-   ],
+   "errors": [],
    "fingerprint": "148c73938078526a",
    "published_at": "2026-12-24T20:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrogen bonding in natural gas processing: concentration dependence"
   },
   "hydrogen-bonding-pharmaceutical-formulation-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-pharmaceutical-formulation-energy-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-pharmaceutical-formulation-energy-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-bonding-pharmaceutical-formulation-energy-cost/"
-   ],
+   "errors": [],
    "fingerprint": "e1d06f38bea0cc99",
    "published_at": "2026-12-24T20:11:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrogen bonding in pharmaceutical formulation: energy cost"
   },
   "hydrogen-discrete-spectrum-coloured-lines": {
@@ -175660,7 +175621,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T05:30:47Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -183278,15 +183239,12 @@
   },
   "molecular-diffusion-paper-pulp-liquor-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-paper-pulp-liquor-modelling-assumptions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-paper-pulp-liquor-modelling-assumptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/molecular-diffusion-paper-pulp-liquor-modelling-assumptions/"
-   ],
+   "errors": [],
    "fingerprint": "53d0337d3aadf5fb",
    "published_at": "2026-12-24T20:07:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Molecular diffusion in paper pulp liquor: modelling assumptions"
   },
   "molecular-dynamics-force-field-accuracy": {
@@ -200663,28 +200621,22 @@
   },
   "oxidation-chemistry-drinking-water-spatial-heterogeneity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-drinking-water-spatial-heterogeneity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-drinking-water-spatial-heterogeneity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-drinking-water-spatial-heterogeneity/"
-   ],
+   "errors": [],
    "fingerprint": "b691fae3872d81c6",
    "published_at": "2026-12-24T20:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oxidation chemistry in drinking water: spatial heterogeneity"
   },
   "oxidation-chemistry-wine-fermentation-ageing-and-degradation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-wine-fermentation-ageing-and-degradation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-wine-fermentation-ageing-and-degradation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/oxidation-chemistry-wine-fermentation-ageing-and-degradation/"
-   ],
+   "errors": [],
    "fingerprint": "f3bc31ee8fff13a3",
    "published_at": "2026-12-24T20:16:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oxidation chemistry in wine fermentation: ageing and degradation"
   },
   "oxygen-depolarised-cathode-caustic-production-in-membrane-cells": {
@@ -227666,15 +227618,12 @@
   },
   "reaction-order-petroleum-reservoir-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-petroleum-reservoir-detection-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-petroleum-reservoir-detection-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/reaction-order-petroleum-reservoir-detection-limits/"
-   ],
+   "errors": [],
    "fingerprint": "cf994c5a2d632e57",
    "published_at": "2026-12-24T20:06:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reaction order in petroleum reservoir: detection limits"
   },
   "reaction-stickers-english-chats-stance-timing-playful-ambiguity": {
@@ -259830,15 +259779,12 @@
   },
   "solubility-equilibrium-pharmaceutical-formulation-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-pharmaceutical-formulation-detection-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-pharmaceutical-formulation-detection-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/solubility-equilibrium-pharmaceutical-formulation-detection-limits/"
-   ],
+   "errors": [],
    "fingerprint": "358e54d30c90deea",
    "published_at": "2026-12-24T20:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solubility equilibrium in pharmaceutical formulation: detection limits"
   },
   "solubility-equilibrium-river-estuary-ageing-and-degradation": {
@@ -282959,7 +282905,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T05:30:47Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287018,7 +286964,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T05:30:47Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297768,7 +297714,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T05:30:47Z",
+   "checked_at": "2026-12-29T05:34:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
