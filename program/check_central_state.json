@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25573,
+  "catalog_total": 25579,
   "checked_total": 24472,
-  "failed": 19337,
-  "passed": 5135,
-  "remaining_never_checked": 1101,
-  "updated_at": "2026-12-29T12:36:35Z"
+  "failed": 19319,
+  "passed": 5153,
+  "remaining_never_checked": 1107,
+  "updated_at": "2026-12-29T12:45:41Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13629,7 +13629,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T12:36:35Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31425,7 +31425,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T12:36:35Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -110706,7 +110706,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T12:36:35Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -127569,15 +127569,12 @@
   },
   "glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate/"
-   ],
+   "errors": [],
    "fingerprint": "970e24837e10daaf",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glycerol chlorination with hydrogen chloride toward dichloropropanol intermediate"
   },
   "glycerol-hydrochlorination-toward-epichlorohydrin-and-water-removal": {
@@ -158436,15 +158433,12 @@
   },
   "lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup/"
-   ],
+   "errors": [],
    "fingerprint": "415068e0aa08b929",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lactose hydrolysis over beta galactosidase toward glucose galactose syrup"
   },
   "ladder-leaning-angle-gutter-cleaning-safety": {
@@ -164529,15 +164523,12 @@
   },
   "lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lignin-depolymerisation-through-reductive-catalysis-toward-phenolic-oil-fractions/"
-   ],
+   "errors": [],
    "fingerprint": "75bfd1765cded0bf",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lignin depolymerisation through reductive catalysis toward phenolic oil fractions"
   },
   "lilac-breasted-roller-colour-flash-rolling-display-savanna-perches": {
@@ -165624,15 +165615,12 @@
   },
   "lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder/"
-   ],
+   "errors": [],
    "fingerprint": "bb62b2e96f02572a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lithium carbonate precipitation from brine concentrate toward battery grade powder"
   },
   "lithium-dendrite-penetration-along-ceramic-solid-electrolyte-grain-boundaries": {
@@ -174322,7 +174310,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T12:36:35Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -177189,15 +177177,12 @@
   },
   "menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/menthol-synthesis-through-citral-cyclisation-toward-isopulegol-intermediate-alcohol/"
-   ],
+   "errors": [],
    "fingerprint": "f8ca93d34b495a35",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Menthol synthesis through citral cyclisation toward isopulegol intermediate alcohol"
   },
   "mention-etiquette-notification-burden-english-team-channels": {
@@ -178322,15 +178307,12 @@
   },
   "methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/methyl-acetate-carbonylation-toward-acetic-anhydride-over-rhodium-promoter/"
-   ],
+   "errors": [],
    "fingerprint": "00b3292cdecff6b0",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Methyl acetate carbonylation toward acetic anhydride over rhodium promoter"
   },
   "methyl-marks-on-messenger-rna-guide-decay-through-reader-proteins": {
@@ -207587,15 +207569,12 @@
   },
   "phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/phosphoric-acid-concentration-through-evaporation-toward-merchant-grade-acid/"
-   ],
+   "errors": [],
    "fingerprint": "6047695eed6d2221",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Phosphoric acid concentration through evaporation toward merchant grade acid"
   },
   "phosphorus-cycle-eutrophication-lakes-and-wastewater": {
@@ -213160,15 +213139,12 @@
   },
   "polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt/"
-   ],
+   "errors": [],
    "fingerprint": "7bd1a28e558a2119",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polycarbonate synthesis through diphenyl carbonate exchange toward bisphenol polymer melt"
   },
   "polycomb-repression-memory-maintaining-cell-identity-through-divisions": {
@@ -215564,15 +215540,12 @@
   },
   "potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "2bfaa520e5283ce1",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Potassium chloride crystallisation from carnallite brine toward potash crystals"
   },
   "potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry": {
@@ -236453,15 +236426,12 @@
   },
   "rosin-glycerol-reaction-toward-tackifying-resin-ester-product": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rosin-glycerol-reaction-toward-tackifying-resin-ester-product/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/rosin-glycerol-reaction-toward-tackifying-resin-ester-product/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/rosin-glycerol-reaction-toward-tackifying-resin-ester-product/"
-   ],
+   "errors": [],
    "fingerprint": "8445d33e1244ba71",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rosin glycerol reaction toward tackifying resin ester product"
   },
   "ross-paradox-and-permission-disjunction-introduction": {
@@ -252477,15 +252447,12 @@
   },
   "silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-rubber-vulcanisation-with-peroxide-toward-heat-resistant-gasket-compounds/"
-   ],
+   "errors": [],
    "fingerprint": "590aaa633b0bf266",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silicone rubber vulcanisation with peroxide toward heat resistant gasket compounds"
   },
   "silicone-sealant-acetic-acid-release-during-indoor-curing": {
@@ -256509,15 +256476,12 @@
   },
   "sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-acrylate-polymerisation-toward-superabsorbent-hydrogel-granules/"
-   ],
+   "errors": [],
    "fingerprint": "a40888588ffe3647",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sodium acrylate polymerisation toward superabsorbent hydrogel granules"
   },
   "sodium-bicarbonate-releasing-carbon-dioxide-in-batter-with-buttermilk-acid": {
@@ -258216,15 +258180,12 @@
   },
   "sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sorbitol-hydrogenolysis-over-ruthenium-carbon-toward-propylene-glycol-mixture/"
-   ],
+   "errors": [],
    "fingerprint": "61d0acba4f649de1",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sorbitol hydrogenolysis over ruthenium carbon toward propylene glycol mixture"
   },
   "sorites-heap-legal-threshold-vagueness-philosophy-review": {
@@ -262740,15 +262701,12 @@
   },
   "starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/starch-liquefaction-with-alpha-amylase-toward-maltodextrin-syrup-streams/"
-   ],
+   "errors": [],
    "fingerprint": "789516cb0e31b68b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Starch liquefaction with alpha amylase toward maltodextrin syrup streams"
   },
   "starcraft-build-orders-and-scouting-timing-attacks-expansions-and-worker-counts": {
@@ -268715,15 +268673,12 @@
   },
   "superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules/"
-   ],
+   "errors": [],
    "fingerprint": "2e86ea0afd584bfa",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Superphosphate curing through acidulation of phosphate rock toward granules"
   },
   "supervised-consumption-sites-public-health-neighbourhood-order": {
@@ -279162,15 +279117,12 @@
   },
   "titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/titanium-dioxide-sulphate-route-hydrolysis-toward-anatase-pigment-precursor/"
-   ],
+   "errors": [],
    "fingerprint": "cdcddb6447d04bb2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Titanium dioxide sulphate route hydrolysis toward anatase pigment precursor"
   },
   "titanium-hip-prosthesis-lightweight-strength-chemistry-review": {
@@ -280733,7 +280685,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T12:36:35Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -284771,7 +284723,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T12:36:35Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -284858,15 +284810,12 @@
   },
   "turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate/"
-   ],
+   "errors": [],
    "fingerprint": "accd7b5fb231fa0e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Turpentine isomerisation over acid clay toward camphene resin intermediate"
   },
   "turquoise-browed-motmot-tail-pendulum-burrow-nests-dry-forest": {
@@ -295455,7 +295404,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T12:36:35Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -300932,15 +300881,12 @@
   },
   "xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:45:41Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/xylene-isomerisation-over-platinum-mordenite-toward-para-xylene-enrichment/"
-   ],
+   "errors": [],
    "fingerprint": "58c3a176a8bc908a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Xylene isomerisation over platinum mordenite toward para xylene enrichment"
   },
   "xylophone-bar-undercut-arch-pitch-and-the-nodes-resting-on-cord-supports": {
