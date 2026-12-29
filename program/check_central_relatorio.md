@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 01:05:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 01:13:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25147
+- catalogo_total: 25150
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 01:05:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21075
+- restantes: 21053
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21075
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21053
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS inclusion-exclusion-principle-counting-overlaps-derangements
-- titulo: The Inclusion-Exclusion Principle: Counting with Overlaps, Unions and Derangements
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/inclusion-exclusion-principle-counting-overlaps-derangements/
+### PASS english-comparative-structures-degree-modification-argumentative-essays
+- titulo: English Comparative Structures and Degree Modification in Argumentative Essays
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-comparative-structures-degree-modification-argumentative-essays/
 - erro: nenhum
 
-### PASS riemann-sums-fundamental-theorem-calculus-definite-integrals
-- titulo: Riemann Sums and the Fundamental Theorem of Calculus: Definite Integrals as Accumulation
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/riemann-sums-fundamental-theorem-calculus-definite-integrals/
+### PASS english-countability-mass-nouns-quantifier-choice-academic-prose
+- titulo: English Countability, Mass Nouns and Quantifier Choice in Academic Prose
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-countability-mass-nouns-quantifier-choice-academic-prose/
 - erro: nenhum
 
-### PASS cpu-scheduling-round-robin-priority-starvation-quantum
-- titulo: CPU Scheduling: Round Robin, Priorities, Starvation and Time Quantum Choice
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cpu-scheduling-round-robin-priority-starvation-quantum/
+### PASS english-subject-verb-agreement-collective-nouns-formal-writing
+- titulo: English Subject Verb Agreement with Collective Nouns in Formal Writing
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-subject-verb-agreement-collective-nouns-formal-writing/
 - erro: nenhum
 
-### PASS dynamic-programming-memoisation-knapsack-overlapping-subproblems
-- titulo: Dynamic Programming: Memoisation, Knapsack and Overlapping Subproblems
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-programming-memoisation-knapsack-overlapping-subproblems/
+### PASS danube-delta-wetland-sedimentation-fisheries-livelihoods-romania
+- titulo: Danube Delta Wetland Sedimentation and Fisheries Livelihoods in Romania
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/danube-delta-wetland-sedimentation-fisheries-livelihoods-romania/
 - erro: nenhum
 
-### PASS finite-automata-regular-expressions-pattern-matching-states
-- titulo: Finite Automata and Regular Expressions: States, Transitions and Pattern Matching
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/finite-automata-regular-expressions-pattern-matching-states/
+### PASS great-salt-lake-shrinkage-dust-exposure-migratory-bird-habitat
+- titulo: Great Salt Lake Shrinkage, Dust Exposure and Migratory Bird Habitat
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/great-salt-lake-shrinkage-dust-exposure-migratory-bird-habitat/
 - erro: nenhum
 
-### PASS linked-lists-pointers-insertion-deletion-traversal-costs
-- titulo: Linked Lists: Pointers, Insertion, Deletion and Traversal Costs
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/linked-lists-pointers-insertion-deletion-traversal-costs/
+### PASS volga-river-flow-regulation-sturgeon-decline-caspian-inflow
+- titulo: Volga River Flow Regulation, Sturgeon Decline and Caspian Inflow
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/volga-river-flow-regulation-sturgeon-decline-caspian-inflow/
 - erro: nenhum
 
-### PASS stacks-queues-deques-lifo-fifo-applications
-- titulo: Stacks, Queues and Deques: LIFO and FIFO Discipline in Practice
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/stacks-queues-deques-lifo-fifo-applications/
-- erro: nenhum
-
-### PASS brothers-karamazov-ivan-alyosha-dmitri-inquisitor-dostoevsky
-- titulo: The Brothers Karamazov and the Returned Ticket: Ivan, Alyosha, Dmitri, and the Grand Inquisitor
+### PASS bras-cubas-dead-narrator-worm-whim-machado
+- titulo: The Posthumous Memoirs of Brás Cubas: A Dead Narrator, a Dedication to the Worm, and Whim as a System
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/brothers-karamazov-ivan-alyosha-dmitri-inquisitor-dostoevsky/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/bras-cubas-dead-narrator-worm-whim-machado/
 - erro: nenhum
 
-### PASS the-slum-cortico-joao-romao-bertoleza-rita-baiana-azevedo
-- titulo: The Slum and the Tenement That Devours: João Romão, Bertoleza, and Rita Baiana in Aluísio Azevedo
+### PASS scarlet-letter-hester-dimmesdale-chillingworth-hawthorne
+- titulo: The Scarlet Letter and the Public Sign: Hester Prynne, Dimmesdale, and a Community That Reads a Woman
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-slum-cortico-joao-romao-bertoleza-rita-baiana-azevedo/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/scarlet-letter-hester-dimmesdale-chillingworth-hawthorne/
 - erro: nenhum
 
-### PASS quantum-repeater-entanglement-swapping-memories
-- titulo: Entanglement Swapping Extending Quantum Repeater Distances
+### PASS cherenkov-ring-identification-neutrino-detectors
+- titulo: Cherenkov Rings Identifying Particles in Neutrino Detectors
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-repeater-entanglement-swapping-memories/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/cherenkov-ring-identification-neutrino-detectors/
 - erro: nenhum
 
-### PASS orchestra-pit-game-music-concerts-soundtrack-culture
-- titulo: From Headphones to Orchestra Pit: Game Music Concerts and Soundtrack Culture
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/orchestra-pit-game-music-concerts-soundtrack-culture/
+### PASS eigenvalues-eigenvectors-characteristic-polynomial-diagonalisation
+- titulo: Eigenvalues and Eigenvectors: Characteristic Polynomials, Diagonalisation and Invariant Directions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/eigenvalues-eigenvectors-characteristic-polynomial-diagonalisation/
 - erro: nenhum
 
-### PASS enzyme-kinetics-atmospheric-aerosol-safety-margins
-- titulo: Enzyme kinetics in atmospheric aerosol: safety margins
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/enzyme-kinetics-atmospheric-aerosol-safety-margins/
+### PASS euclidean-algorithm-greatest-common-divisor-remainders-bezout
+- titulo: The Euclidean Algorithm: Greatest Common Divisors, Remainders and Bezout Coefficients
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/euclidean-algorithm-greatest-common-divisor-remainders-bezout/
 - erro: nenhum
 
-### PASS billboards-inside-worlds-ingame-advertising-brand-play
-- titulo: Billboards inside Worlds: In-Game Advertising, Brands and the Playable Commercial
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/billboards-inside-worlds-ingame-advertising-brand-play/
+### PASS modular-arithmetic-congruences-fermat-euler-theorems
+- titulo: Modular Arithmetic: Congruences, Fermat and Euler Theorems and Residue Systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/modular-arithmetic-congruences-fermat-euler-theorems/
 - erro: nenhum
 
-### PASS costumes-in-the-hall-cosplay-conventions-fan-performance
-- titulo: Costumes in the Hall: Cosplay, Conventions and Fan Performance around Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/costumes-in-the-hall-cosplay-conventions-fan-performance/
+### PASS taylor-series-polynomial-approximation-remainder-error-bounds
+- titulo: Taylor Series: Polynomial Approximation, Remainder Terms and Honest Error Bounds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-series-polynomial-approximation-remainder-error-bounds/
 - erro: nenhum
 
-### PASS films-made-inside-games-machinima-fan-cinema-virtual-sets
-- titulo: Films Made Inside Games: Machinima, Fan Cinema and Virtual Sets
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/films-made-inside-games-machinima-fan-cinema-virtual-sets/
+### PASS garbage-collection-mark-sweep-generational-pause-times-heaps
+- titulo: Garbage Collection: Mark-Sweep Tracing, Generational Heaps and Pause-Time Trade-offs
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-mark-sweep-generational-pause-times-heaps/
 - erro: nenhum
 
-### PASS flash-in-the-browser-newgrounds-portals-free-web-games
-- titulo: Flash in the Browser: Newgrounds, Portals and the Free Web Game Era
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/flash-in-the-browser-newgrounds-portals-free-web-games/
+### PASS hash-tables-load-factor-probing-collision-resolution-resizing
+- titulo: Hash Tables: Load Factor, Probing Strategies, Collision Resolution and Resizing
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hash-tables-load-factor-probing-collision-resolution-resizing/
 - erro: nenhum
 
-### PASS from-controller-to-cinema-game-film-television-adaptations
-- titulo: From Controller to Cinema: Film and Television Adaptations of Video Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/from-controller-to-cinema-game-film-television-adaptations/
+### PASS tls-handshake-certificates-key-exchange-session-resumption
+- titulo: The TLS Handshake: Certificates, Key Exchange, Session Resumption and Latency
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tls-handshake-certificates-key-exchange-session-resumption/
 - erro: nenhum
 
-### PASS licence-to-play-console-bans-import-markets-regulation-china
-- titulo: Licence to Play: Console Bans, Import Markets and Game Regulation in China
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/licence-to-play-console-bans-import-markets-regulation-china/
+### PASS quicksort-pivot-selection-partitioning-worst-case-introsort
+- titulo: Quicksort: Pivot Selection, Partitioning Schemes, Worst Cases and Introsort Insurance
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quicksort-pivot-selection-partitioning-worst-case-introsort/
 - erro: nenhum
 
-### PASS maps-in-print-strategy-guides-walkthroughs-business-of-help
-- titulo: Maps in Print: Strategy Guides, Walkthroughs and the Business of Help
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/maps-in-print-strategy-guides-walkthroughs-business-of-help/
-- erro: nenhum
-
-### PASS paper-pixels-game-magazines-review-scores-print-culture
-- titulo: Paper Pixels: Game Magazines, Review Scores and Print Culture
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/paper-pixels-game-magazines-review-scores-print-culture/
-- erro: nenhum
-
-### PASS rent-it-for-the-weekend-video-rental-stores-game-discovery
-- titulo: Rent It for the Weekend: Video Rental Stores and the Discovery of Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rent-it-for-the-weekend-video-rental-stores-game-discovery/
-- erro: nenhum
-
-### PASS wired-rooms-lan-parties-cybercafes-local-network-play
-- titulo: Wired Rooms: LAN Parties, Cybercafés and the Social Life of Local Networks
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/wired-rooms-lan-parties-cybercafes-local-network-play/
-- erro: nenhum
-
-### PASS ferroelectric-hafnia-memory-switching-endurance
-- titulo: Ferroelectric Hafnia Memories Switching Without Fatigue
+### PASS concert-earplug-attenuation-hearing-dose
+- titulo: Earplug Attenuation Cutting Concert Hearing Dose
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ferroelectric-hafnia-memory-switching-endurance/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/concert-earplug-attenuation-hearing-dose/
 - erro: nenhum
 
-### PASS thirty-second-fun-hypercasual-mobile-advertising-user-acquisition
-- titulo: Thirty Seconds of Fun: Hypercasual Games, Advertising and User Acquisition
+### PASS invincibility-frames-recovery-windows-action-game-design
+- titulo: Brief immunity after harm: recovery windows that keep action readable
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/thirty-second-fun-hypercasual-mobile-advertising-user-acquisition/
+- url: https://andradepsa.github.io/dragonfly-game/articles/invincibility-frames-recovery-windows-action-game-design/
 - erro: nenhum
 
-### PASS other-credits-codevelopment-outsourcing-art-pipelines-games
-- titulo: The Other Credits: Co-Development, Outsourcing and Global Art Pipelines in Games
+### PASS avalanche-airbag-granular-buoyancy-survival
+- titulo: Avalanche Airbags Floating Victims by Granular Buoyancy
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/avalanche-airbag-granular-buoyancy-survival/
+- erro: nenhum
+
+### PASS backers-not-buyers-crowdfunding-games-kickstarter-promises-delivery
+- titulo: Backers, Not Buyers: Crowdfunding Games Between Promise and Delivery
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/other-credits-codevelopment-outsourcing-art-pipelines-games/
+- url: https://andradepsa.github.io/dragonfly-game/articles/backers-not-buyers-crowdfunding-games-kickstarter-promises-delivery/
+- erro: nenhum
+
+### PASS console-wars-sega-nintendo-marketing-exclusivity-platform-rivalry-history
+- titulo: Console Wars: Mascots, Exclusives and the Marketing of Platform Rivalry
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/console-wars-sega-nintendo-marketing-exclusivity-platform-rivalry-history/
+- erro: nenhum
+
+### PASS games-behind-glass-museums-art-legitimacy-playable-exhibitions
+- titulo: Games Behind Glass: Museums, Art Legitimacy and the Playable Exhibition
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/games-behind-glass-museums-art-legitimacy-playable-exhibitions/
+- erro: nenhum
+
+### PASS leaderboards-warehouse-floors-gamified-work-productivity-surveillance
+- titulo: Leaderboards on the Warehouse Floor: Gamified Work, Targets and Surveillance
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/leaderboards-warehouse-floors-gamified-work-productivity-surveillance/
+- erro: nenhum
+
+### PASS plastic-guitars-licensed-songs-rhythm-games-music-industry-boom-bust
+- titulo: Plastic Guitars and Licensed Songs: Rhythm Games and the Music Industry Boom
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/plastic-guitars-licensed-songs-rhythm-games-music-industry-boom-bust/
 - erro: nenhum
