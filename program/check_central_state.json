@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25535,
+  "catalog_total": 25553,
   "checked_total": 24472,
-  "failed": 19427,
-  "passed": 5045,
-  "remaining_never_checked": 1063,
-  "updated_at": "2026-12-29T11:13:48Z"
+  "failed": 19409,
+  "passed": 5063,
+  "remaining_never_checked": 1081,
+  "updated_at": "2026-12-29T11:53:51Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13644,7 +13644,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T11:13:48Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31449,7 +31449,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T11:13:48Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -67828,15 +67828,12 @@
   },
   "com-alegria-and-the-dancers-entering-a-square-at-harvest-time": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-alegria-and-the-dancers-entering-a-square-at-harvest-time/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/com-alegria-and-the-dancers-entering-a-square-at-harvest-time/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/com-alegria-and-the-dancers-entering-a-square-at-harvest-time/"
-   ],
+   "errors": [],
    "fingerprint": "dea197ba269a110e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Com alegria and the dancers entering a square at harvest time"
   },
   "com-calma-and-sem-pressa-in-manner-phrases-that-grade-conduct": {
@@ -67854,15 +67851,12 @@
   },
   "com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope/"
-   ],
+   "errors": [],
    "fingerprint": "1d98d81fa5bd653f",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Com carinho and the grandmother folding a letter into an envelope"
   },
   "com-certeza-and-the-certainty-booster-used-as-warm-agreement": {
@@ -67942,41 +67936,32 @@
   },
   "com-medo-and-the-cat-hidden-under-a-bed-during-thunder": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-medo-and-the-cat-hidden-under-a-bed-during-thunder/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/com-medo-and-the-cat-hidden-under-a-bed-during-thunder/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/com-medo-and-the-cat-hidden-under-a-bed-during-thunder/"
-   ],
+   "errors": [],
    "fingerprint": "3a9b3b6b0fb8d288",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Com medo and the cat hidden under a bed during thunder"
   },
   "com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren/"
-   ],
+   "errors": [],
    "fingerprint": "842bd0a049202f16",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Com orgulho and the grandfather showing a medal to grandchildren"
   },
   "com-paciencia-and-the-angler-waiting-beside-a-slow-river": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-paciencia-and-the-angler-waiting-beside-a-slow-river/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/com-paciencia-and-the-angler-waiting-beside-a-slow-river/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/com-paciencia-and-the-angler-waiting-beside-a-slow-river/"
-   ],
+   "errors": [],
    "fingerprint": "80632091ddc26afb",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Com paciencia and the angler waiting beside a slow river"
   },
   "com-quem-and-quem-com-in-questions-that-strand-a-preposition": {
@@ -67994,15 +67979,12 @@
   },
   "com-raiva-and-the-door-shut-hard-after-a-heated-argument": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-raiva-and-the-door-shut-hard-after-a-heated-argument/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/com-raiva-and-the-door-shut-hard-after-a-heated-argument/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/com-raiva-and-the-door-shut-hard-after-a-heated-argument/"
-   ],
+   "errors": [],
    "fingerprint": "a5848b71b2a53bd0",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Com raiva and the door shut hard after a heated argument"
   },
   "coma-awakening-personal-continuity-gaps": {
@@ -83325,15 +83307,12 @@
   },
   "de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge/"
-   ],
+   "errors": [],
    "fingerprint": "feb20f80d38ac0ce",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De boa vontade and the neighbour lending a ladder without charge"
   },
   "de-bruijn-sequences-lyndon-words-cycle-counts-census": {
@@ -83348,28 +83327,22 @@
   },
   "de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room/"
-   ],
+   "errors": [],
    "fingerprint": "be1fc63a40013ccc",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De cabeca baixa and the student leaving a hard exam room"
   },
   "de-certa-maneira-and-the-answer-that-agrees-only-halfway": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-certa-maneira-and-the-answer-that-agrees-only-halfway/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-certa-maneira-and-the-answer-that-agrees-only-halfway/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-certa-maneira-and-the-answer-that-agrees-only-halfway/"
-   ],
+   "errors": [],
    "fingerprint": "8f46ec97120b053e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De certa maneira and the answer that agrees only halfway"
   },
   "de-certeau-everyday-tactics-walking-and-the-practice-of-reading": {
@@ -83387,15 +83360,12 @@
   },
   "de-costas-and-the-guard-who-hears-steps-behind-the-gate": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-costas-and-the-guard-who-hears-steps-behind-the-gate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-costas-and-the-guard-who-hears-steps-behind-the-gate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-costas-and-the-guard-who-hears-steps-behind-the-gate/"
-   ],
+   "errors": [],
    "fingerprint": "7dfb2bde9e8fb399",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De costas and the guard who hears steps behind the gate"
   },
   "de-encontro-a-and-ao-encontro-de-in-a-residents-meeting-notice": {
@@ -83465,15 +83435,12 @@
   },
   "de-graca-and-the-open-concert-drawing-a-square-at-dusk": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-graca-and-the-open-concert-drawing-a-square-at-dusk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-graca-and-the-open-concert-drawing-a-square-at-dusk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-graca-and-the-open-concert-drawing-a-square-at-dusk/"
-   ],
+   "errors": [],
    "fingerprint": "7bd2407fd94a2b1a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De graca and the open concert drawing a square at dusk"
   },
   "de-icing-coordination-english-holdover-fluid-codes": {
@@ -83517,41 +83484,32 @@
   },
   "de-longe-and-the-lighthouse-seen-across-a-wide-bay": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-longe-and-the-lighthouse-seen-across-a-wide-bay/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-longe-and-the-lighthouse-seen-across-a-wide-bay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-longe-and-the-lighthouse-seen-across-a-wide-bay/"
-   ],
+   "errors": [],
    "fingerprint": "41316af9992a2197",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De longe and the lighthouse seen across a wide bay"
   },
   "de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together/"
-   ],
+   "errors": [],
    "fingerprint": "3f15ef2ae43a599e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De maos dadas and the two children crossing a busy avenue together"
   },
   "de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads/"
-   ],
+   "errors": [],
    "fingerprint": "cb8e544706d598f9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De mau humor and the driver waiting through slow rainy roads"
   },
   "de-modo-que-and-the-knot-tied-so-the-boat-stays-put": {
@@ -83647,15 +83605,12 @@
   },
   "de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door/"
-   ],
+   "errors": [],
    "fingerprint": "07e2feac21df9a33",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De surpresa and the party hidden behind a dark kitchen door"
   },
   "de-uma-vez-por-todas-and-the-fence-mended-beyond-another-patch": {
@@ -99462,15 +99417,12 @@
   },
   "em-atraso-and-the-bus-arriving-after-a-school-bell-rings": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-atraso-and-the-bus-arriving-after-a-school-bell-rings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-atraso-and-the-bus-arriving-after-a-school-bell-rings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-atraso-and-the-bus-arriving-after-a-school-bell-rings/"
-   ],
+   "errors": [],
    "fingerprint": "6127ccdc3cfe8c09",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em atraso and the bus arriving after a school bell rings"
   },
   "em-breve-and-the-letter-expected-before-the-month-turns": {
@@ -99511,28 +99463,22 @@
   },
   "em-espera-and-the-patients-seated-near-a-clinic-doorway": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-espera-and-the-patients-seated-near-a-clinic-doorway/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-espera-and-the-patients-seated-near-a-clinic-doorway/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-espera-and-the-patients-seated-near-a-clinic-doorway/"
-   ],
+   "errors": [],
    "fingerprint": "a9d0921eba530d11",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em espera and the patients seated near a clinic doorway"
   },
   "em-familia-and-the-sunday-lunch-at-a-grandmother-house": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-familia-and-the-sunday-lunch-at-a-grandmother-house/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/em-familia-and-the-sunday-lunch-at-a-grandmother-house/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/em-familia-and-the-sunday-lunch-at-a-grandmother-house/"
-   ],
+   "errors": [],
    "fingerprint": "e926408ad5444958",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Em familia and the Sunday lunch at a grandmother house"
   },
   "em-geral-and-the-broad-claim-that-admits-exceptions-quietly": {
@@ -110874,7 +110820,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T11:13:48Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -174499,7 +174445,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T11:13:48Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -281000,7 +280946,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T11:13:48Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285038,7 +284984,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T11:13:48Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295725,7 +295671,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T11:13:48Z",
+   "checked_at": "2026-12-29T11:53:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

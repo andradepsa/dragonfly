@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 08:13:48 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 08:53:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25535
+- catalogo_total: 25553
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 08:13:48 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS hales-jewett-theorem-and-combinatorial-lines-in-alphabet-cubes
-- titulo: Hales Jewett theorem and combinatorial lines in alphabet cubes
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hales-jewett-theorem-and-combinatorial-lines-in-alphabet-cubes/
+### PASS com-alegria-and-the-dancers-entering-a-square-at-harvest-time
+- titulo: Com alegria and the dancers entering a square at harvest time
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-alegria-and-the-dancers-entering-a-square-at-harvest-time/
 - erro: nenhum
 
-### PASS hartman-grobman-theorem-and-linearization-near-hyperbolic-equilibria-in-dynamics
-- titulo: Hartman Grobman theorem and linearization near hyperbolic equilibria in dynamics
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hartman-grobman-theorem-and-linearization-near-hyperbolic-equilibria-in-dynamics/
+### PASS com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope
+- titulo: Com carinho and the grandmother folding a letter into an envelope
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-carinho-and-the-grandmother-folding-a-letter-into-an-envelope/
 - erro: nenhum
 
-### PASS hindman-theorem-and-sums-of-sequences-in-ramsey-theory-of-integers
-- titulo: Hindman theorem and sums of sequences in Ramsey theory of integers
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hindman-theorem-and-sums-of-sequences-in-ramsey-theory-of-integers/
+### PASS com-medo-and-the-cat-hidden-under-a-bed-during-thunder
+- titulo: Com medo and the cat hidden under a bed during thunder
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-medo-and-the-cat-hidden-under-a-bed-during-thunder/
 - erro: nenhum
 
-### PASS katona-circle-method-and-intersecting-families-on-a-cyclic-ordering
-- titulo: Katona circle method and intersecting families on a cyclic ordering
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/katona-circle-method-and-intersecting-families-on-a-cyclic-ordering/
+### PASS com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren
+- titulo: Com orgulho and the grandfather showing a medal to grandchildren
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-orgulho-and-the-grandfather-showing-a-medal-to-grandchildren/
 - erro: nenhum
 
-### PASS klingenberg-injectivity-radius-estimates-in-riemannian-geometry-and-curvature
-- titulo: Klingenberg injectivity radius estimates in Riemannian geometry and curvature
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/klingenberg-injectivity-radius-estimates-in-riemannian-geometry-and-curvature/
+### PASS com-paciencia-and-the-angler-waiting-beside-a-slow-river
+- titulo: Com paciencia and the angler waiting beside a slow river
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-paciencia-and-the-angler-waiting-beside-a-slow-river/
 - erro: nenhum
 
-### PASS kolmogorov-zero-one-law-and-tail-events-in-probability-theory
-- titulo: Kolmogorov zero one law and tail events in probability theory
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kolmogorov-zero-one-law-and-tail-events-in-probability-theory/
+### PASS com-raiva-and-the-door-shut-hard-after-a-heated-argument
+- titulo: Com raiva and the door shut hard after a heated argument
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-raiva-and-the-door-shut-hard-after-a-heated-argument/
 - erro: nenhum
 
-### PASS levy-continuity-theorem-and-weak-convergence-of-probability-measures
-- titulo: Levy continuity theorem and weak convergence of probability measures
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/levy-continuity-theorem-and-weak-convergence-of-probability-measures/
+### PASS de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge
+- titulo: De boa vontade and the neighbour lending a ladder without charge
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge/
 - erro: nenhum
 
-### PASS lovasz-local-lemma-and-resampling-algorithms-for-rare-bad-events
-- titulo: Lovasz local lemma and resampling algorithms for rare bad events
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-local-lemma-and-resampling-algorithms-for-rare-bad-events/
+### PASS de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room
+- titulo: De cabeca baixa and the student leaving a hard exam room
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room/
 - erro: nenhum
 
-### PASS lusternik-schnirelmann-category-and-cup-length-bounds-on-manifolds
-- titulo: Lusternik Schnirelmann category and cup length bounds on manifolds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lusternik-schnirelmann-category-and-cup-length-bounds-on-manifolds/
+### PASS de-certa-maneira-and-the-answer-that-agrees-only-halfway
+- titulo: De certa maneira and the answer that agrees only halfway
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-certa-maneira-and-the-answer-that-agrees-only-halfway/
 - erro: nenhum
 
-### PASS nehari-manifold-method-and-ground-state-solutions-of-nonlinear-equations
-- titulo: Nehari manifold method and ground state solutions of nonlinear equations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/nehari-manifold-method-and-ground-state-solutions-of-nonlinear-equations/
+### PASS de-costas-and-the-guard-who-hears-steps-behind-the-gate
+- titulo: De costas and the guard who hears steps behind the gate
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-costas-and-the-guard-who-hears-steps-behind-the-gate/
 - erro: nenhum
 
-### PASS palais-smale-condition-and-compactness-loss-in-variational-problems
-- titulo: Palais Smale condition and compactness loss in variational problems
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/palais-smale-condition-and-compactness-loss-in-variational-problems/
+### PASS de-graca-and-the-open-concert-drawing-a-square-at-dusk
+- titulo: De graca and the open concert drawing a square at dusk
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-graca-and-the-open-concert-drawing-a-square-at-dusk/
 - erro: nenhum
 
-### PASS plunnecke-ruzsa-inequalities-and-sumset-growth-in-additive-combinatorics
-- titulo: Plunnecke Ruzsa inequalities and sumset growth in additive combinatorics
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/plunnecke-ruzsa-inequalities-and-sumset-growth-in-additive-combinatorics/
+### PASS de-longe-and-the-lighthouse-seen-across-a-wide-bay
+- titulo: De longe and the lighthouse seen across a wide bay
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-longe-and-the-lighthouse-seen-across-a-wide-bay/
 - erro: nenhum
 
-### PASS rauch-comparison-theorem-and-jacobi-variations-along-geodesics-in-geometry
-- titulo: Rauch comparison theorem and Jacobi variations along geodesics in geometry
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rauch-comparison-theorem-and-jacobi-variations-along-geodesics-in-geometry/
+### PASS de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together
+- titulo: De maos dadas and the two children crossing a busy avenue together
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-maos-dadas-and-the-two-children-crossing-a-busy-avenue-together/
 - erro: nenhum
 
-### PASS skorokhod-representation-theorem-and-coupling-constructions-in-probability-theory
-- titulo: Skorokhod representation theorem and coupling constructions in probability theory
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/skorokhod-representation-theorem-and-coupling-constructions-in-probability-theory/
+### PASS de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads
+- titulo: De mau humor and the driver waiting through slow rainy roads
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-mau-humor-and-the-driver-waiting-through-slow-rainy-roads/
 - erro: nenhum
 
-### PASS synge-theorem-and-topology-under-positive-sectional-curvature-in-geometry
-- titulo: Synge theorem and topology under positive sectional curvature in geometry
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/synge-theorem-and-topology-under-positive-sectional-curvature-in-geometry/
+### PASS de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door
+- titulo: De surpresa and the party hidden behind a dark kitchen door
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-surpresa-and-the-party-hidden-behind-a-dark-kitchen-door/
 - erro: nenhum
 
-### PASS vosper-theorem-and-critical-pairs-in-additive-combinatorics-over-prime-moduli
-- titulo: Vosper theorem and critical pairs in additive combinatorics over prime moduli
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/vosper-theorem-and-critical-pairs-in-additive-combinatorics-over-prime-moduli/
+### PASS em-atraso-and-the-bus-arriving-after-a-school-bell-rings
+- titulo: Em atraso and the bus arriving after a school bell rings
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-atraso-and-the-bus-arriving-after-a-school-bell-rings/
 - erro: nenhum
 
-### PASS donsker-invariance-principle-and-brownian-scaling-limits-for-random-walks
-- titulo: Donsker invariance principle and Brownian scaling limits for random walks
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/donsker-invariance-principle-and-brownian-scaling-limits-for-random-walks/
+### PASS em-espera-and-the-patients-seated-near-a-clinic-doorway
+- titulo: Em espera and the patients seated near a clinic doorway
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-espera-and-the-patients-seated-near-a-clinic-doorway/
 - erro: nenhum
 
-### PASS hopf-rinow-theorem-and-geodesic-completeness-in-riemannian-geometry
-- titulo: Hopf Rinow theorem and geodesic completeness in Riemannian geometry
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hopf-rinow-theorem-and-geodesic-completeness-in-riemannian-geometry/
+### PASS em-familia-and-the-sunday-lunch-at-a-grandmother-house
+- titulo: Em familia and the Sunday lunch at a grandmother house
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-familia-and-the-sunday-lunch-at-a-grandmother-house/
 - erro: nenhum
