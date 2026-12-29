@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25579,
+  "catalog_total": 25618,
   "checked_total": 24472,
-  "failed": 19319,
-  "passed": 5153,
-  "remaining_never_checked": 1107,
-  "updated_at": "2026-12-29T12:45:41Z"
+  "failed": 19301,
+  "passed": 5171,
+  "remaining_never_checked": 1146,
+  "updated_at": "2026-12-29T13:16:05Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5625,15 +5625,12 @@
   },
   "accretion-column-luminosity-oscillation-in-x-ray-pulsars": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/accretion-column-luminosity-oscillation-in-x-ray-pulsars/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/accretion-column-luminosity-oscillation-in-x-ray-pulsars/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/accretion-column-luminosity-oscillation-in-x-ray-pulsars/"
-   ],
+   "errors": [],
    "fingerprint": "7846a02f31d54153",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Accretion column luminosity oscillation in X ray pulsars"
   },
   "accretion-disc-spectra-around-white-dwarfs-in-cataclysmic-variables": {
@@ -13629,7 +13626,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T12:45:41Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -24168,15 +24165,12 @@
   },
   "atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes/"
-   ],
+   "errors": [],
    "fingerprint": "dbcec068a935b369",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Atmospheric neutrino mass ordering sensitivity in ice based telescopes"
   },
   "atmospheric-pressure-plasma-jet-reactive-species-delivery-to-liquids": {
@@ -24279,15 +24273,12 @@
   },
   "atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles/"
-   ],
+   "errors": [],
    "fingerprint": "5d494e7cba66198c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Atom interferometer phase sensitivity in cold rubidium ensembles"
   },
   "atomic-absorption-flame-graphite-furnace": {
@@ -30064,15 +30055,12 @@
   },
   "barium-sulphate-precipitation-toward-white-pigment-slurry-solids": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/barium-sulphate-precipitation-toward-white-pigment-slurry-solids/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/barium-sulphate-precipitation-toward-white-pigment-slurry-solids/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/barium-sulphate-precipitation-toward-white-pigment-slurry-solids/"
-   ],
+   "errors": [],
    "fingerprint": "2168582f3492407e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barium sulphate precipitation toward white pigment slurry solids"
   },
   "barium-titanate-grain-size-domain-wall-boundary-permittivity-maximum": {
@@ -31425,7 +31413,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T12:45:41Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -33216,15 +33204,12 @@
   },
   "bell-correlation-visibility-in-entangled-photon-pair-sources": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bell-correlation-visibility-in-entangled-photon-pair-sources/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bell-correlation-visibility-in-entangled-photon-pair-sources/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bell-correlation-visibility-in-entangled-photon-pair-sources/"
-   ],
+   "errors": [],
    "fingerprint": "88677ad2fb93b72e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bell correlation visibility in entangled photon pair sources"
   },
   "bell-founders-casting-pits-and-the-inscriptions-tuned-into-church-bells": {
@@ -33893,15 +33878,12 @@
   },
   "benzene-sulphonation-with-oleum-toward-benzenesulphonic-acid-intermediate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/benzene-sulphonation-with-oleum-toward-benzenesulphonic-acid-intermediate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/benzene-sulphonation-with-oleum-toward-benzenesulphonic-acid-intermediate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/benzene-sulphonation-with-oleum-toward-benzenesulphonic-acid-intermediate/"
-   ],
+   "errors": [],
    "fingerprint": "356671a8bc008902",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Benzene sulphonation with oleum toward benzenesulphonic acid intermediate"
   },
   "benzoate-preservatives-in-soft-drinks-and-benzene-traces": {
@@ -57324,15 +57306,12 @@
   },
   "charm-meson-mixing-parameter-constraints-from-decay-time-analyses": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/charm-meson-mixing-parameter-constraints-from-decay-time-analyses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/charm-meson-mixing-parameter-constraints-from-decay-time-analyses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/charm-meson-mixing-parameter-constraints-from-decay-time-analyses/"
-   ],
+   "errors": [],
    "fingerprint": "b06590e5f1597049",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charm meson mixing parameter constraints from decay time analyses"
   },
   "charqueadas-pelotas-salted-meat-economy-rio-grande-do-sul-1780-1889": {
@@ -66460,15 +66439,12 @@
   },
   "coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging/"
-   ],
+   "errors": [],
    "fingerprint": "343a58a43167bd15",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coherent anti Stokes Raman contrast in lipid droplet imaging"
   },
   "coherent-neutrino-scattering-on-argon-and-quenching-factor-calibration": {
@@ -82289,15 +82265,12 @@
   },
   "dark-photon-resonance-search-in-electron-positron-annihilation-scans": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/"
-   ],
+   "errors": [],
    "fingerprint": "1f2796c4a5a95504",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dark photon resonance search in electron positron annihilation scans"
   },
   "dark-photon-resonance-searches-in-cryogenic-haloscope-cavities-with-tunable-rods": {
@@ -91567,15 +91540,12 @@
   },
   "domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets/"
-   ],
+   "errors": [],
    "fingerprint": "9a6a8612a3ceeae3",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Domain wall creep exponent in cobalt platinum multilayer magnets"
   },
   "domain-wall-motion-nanowires": {
@@ -94627,15 +94597,12 @@
   },
   "dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas/"
-   ],
+   "errors": [],
    "fingerprint": "4285c98374661b44",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dust acoustic wave dispersion in strongly coupled complex plasmas"
   },
   "dust-bowl-soil-conservation-great-plains-1933-1941-wind-erosion": {
@@ -110706,7 +110673,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T12:45:41Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -137075,15 +137042,12 @@
   },
   "heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "e45face0868b74c4",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heavy fermion mass enhancement in ytterbium rhodium disilicide crystals"
   },
   "heavy-metals-in-river-sediments-from-industrial-effluent": {
@@ -137610,15 +137574,12 @@
   },
   "helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources/"
-   ],
+   "errors": [],
    "fingerprint": "9b588323e72669a5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Helicon wave antenna coupling resistance in argon plasma sources"
   },
   "heliconius-butterfly-mimicry-hybrid-speciation": {
@@ -144102,15 +144063,12 @@
   },
   "hydroformylation-of-propylene-over-rhodium-phosphine-toward-butyraldehyde-isomers": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydroformylation-of-propylene-over-rhodium-phosphine-toward-butyraldehyde-isomers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydroformylation-of-propylene-over-rhodium-phosphine-toward-butyraldehyde-isomers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydroformylation-of-propylene-over-rhodium-phosphine-toward-butyraldehyde-isomers/"
-   ],
+   "errors": [],
    "fingerprint": "33b795478829189a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydroformylation of propylene over rhodium phosphine toward butyraldehyde isomers"
   },
   "hydrogel-drug-delivery-swelling-control": {
@@ -170801,15 +170759,12 @@
   },
   "maleic-anhydride-hydrogenation-over-nickel-toward-gamma-butyrolactone-solvent": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/maleic-anhydride-hydrogenation-over-nickel-toward-gamma-butyrolactone-solvent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/maleic-anhydride-hydrogenation-over-nickel-toward-gamma-butyrolactone-solvent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/maleic-anhydride-hydrogenation-over-nickel-toward-gamma-butyrolactone-solvent/"
-   ],
+   "errors": [],
    "fingerprint": "7933616b6c6edd25",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maleic anhydride hydrogenation over nickel toward gamma butyrolactone solvent"
   },
   "maleo-geothermal-egg-burial-communal-grounds-and-sulawesi-forest": {
@@ -174310,7 +174265,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T12:45:41Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -213611,15 +213566,12 @@
   },
   "polyurethane-foam-rise-through-isocyanate-water-reaction-toward-cellular-insulation-panels": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-rise-through-isocyanate-water-reaction-toward-cellular-insulation-panels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-rise-through-isocyanate-water-reaction-toward-cellular-insulation-panels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-rise-through-isocyanate-water-reaction-toward-cellular-insulation-panels/"
-   ],
+   "errors": [],
    "fingerprint": "20c19791a3be8068",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polyurethane foam rise through isocyanate water reaction toward cellular insulation panels"
   },
   "polyvinyl-chloride-dehydrochlorination-during-thermal-recycling": {
@@ -280685,7 +280637,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T12:45:41Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -284723,7 +284675,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T12:45:41Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295404,7 +295356,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T12:45:41Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -300904,15 +300856,12 @@
   },
   "xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener/"
-   ],
+   "errors": [],
    "fingerprint": "d3c095bd31c7e4b8",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Xylose hydrogenation over nickel catalyst toward xylitol crystalline sweetener"
   },
   "yablo-proportionality-mental-causation-determinables": {
@@ -302342,15 +302291,12 @@
   },
   "zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T13:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder/"
-   ],
+   "errors": [],
    "fingerprint": "7e6f46e69ca711b9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zinc oxide calcination of carbonate ore toward pigment grade powder"
   },
   "zinc-oxide-sunscreen-ultraviolet-absorption-and-skin-protection": {
