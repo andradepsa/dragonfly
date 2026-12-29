@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 09:20:29 -03",
+  "gerado_em": "2026-12-29 09:24:59 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20472
+    "restantes": 20454
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20472",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20454",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,130 +142,10 @@
       ]
     },
     {
-      "slug": "sem-pensar-and-the-hand-reaching-toward-a-hot-pan",
-      "title": "Sem pensar and the hand reaching toward a hot pan",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race",
-      "title": "Sem perder tempo and the runner tying a shoe during a race",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon",
-      "title": "Com coragem and the speaker facing a hostile crowd at noon",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "de-joelhos-and-the-gardener-planting-beans-in-wet-soil",
-      "title": "De joelhos and the gardener planting beans in wet soil",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-joelhos-and-the-gardener-planting-beans-in-wet-soil/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "de-verdade-and-the-coin-tested-between-teeth-at-market",
-      "title": "De verdade and the coin tested between teeth at market",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-verdade-and-the-coin-tested-between-teeth-at-market/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "por-necessidade-and-the-well-dug-during-a-long-drought",
-      "title": "Por necessidade and the well dug during a long drought",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-necessidade-and-the-well-dug-during-a-long-drought/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-falar-and-the-chess-game-played-in-a-hushed-library",
-      "title": "Sem falar and the chess game played in a hushed library",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-falar-and-the-chess-game-played-in-a-hushed-library/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song",
-      "title": "Sem vergonha and the singer asking a crowd for one more song",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange",
-      "title": "A friend of mine from Lisbon in introductions at a language exchange",
+      "slug": "give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio",
+      "title": "Give the drummer a spare key in instructions at a rehearsal studio",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "a-small-round-wooden-table-in-orders-at-a-carpentry-workshop",
-      "title": "A small round wooden table in orders at a carpentry workshop",
+      "slug": "make-the-children-laugh-and-let-them-stay-in-a-library-story-hour",
+      "title": "Make the children laugh and let them stay in a library story hour",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/make-the-children-laugh-and-let-them-stay-in-a-library-story-hour/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio",
-      "title": "As steady as a metronome in rehearsals at a dance studio",
+      "slug": "near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night",
+      "title": "Near tears yet holding a cue in a rehearsal room before opening night",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal",
-      "title": "As though the room were empty in stage directions for a rehearsal",
+      "slug": "need-not-have-bought-tickets-in-regrets-at-a-museum-desk",
+      "title": "Need not have bought tickets in regrets at a museum desk",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/need-not-have-bought-tickets-in-regrets-at-a-museum-desk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "both-twins-carried-identical-keys-in-a-boarding-school-mystery",
-      "title": "Both twins carried identical keys in a boarding school mystery",
+      "slug": "paint-the-gate-green-in-a-work-list-at-a-community-garden",
+      "title": "Paint the gate green in a work list at a community garden",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/paint-the-gate-green-in-a-work-list-at-a-community-garden/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "children-at-school-while-parents-visit-the-school-in-a-village",
-      "title": "Children at school while parents visit the school in a village",
+      "slug": "put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk",
+      "title": "Put the meeting back until Monday in messages at a town hall desk",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "each-singer-kept-a-separate-folder-in-a-community-choir-archive",
-      "title": "Each singer kept a separate folder in a community choir archive",
+      "slug": "saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh",
+      "title": "Saw the heron rise at dawn in a birdwatcher notebook by a marsh",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour",
-      "title": "Elbowed her way through the crowd in a station concourse at rush hour",
+      "slug": "seem-to-know-the-answer-in-guesses-during-a-pub-quiz",
+      "title": "Seem to know the answer in guesses during a pub quiz",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/seem-to-know-the-answer-in-guesses-during-a-pub-quiz/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge",
-      "title": "Even if the road closes in contingency plans at a mountain refuge",
+      "slug": "so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village",
+      "title": "So narrow was the lane that buses waited in a mountain village",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +277,130 @@
       "erros": []
     },
     {
-      "slug": "even-though-the-hall-was-cold-in-apologies-before-a-winter-recital",
-      "title": "Even though the hall was cold in apologies before a winter recital",
+      "slug": "some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time",
+      "title": "Some soup for a guest in an inn kitchen at closing time",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn",
+      "title": "Such a warm welcome that strangers stayed in a border town inn",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse",
+      "title": "The door opened by itself in a caretaker log at a lighthouse",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide",
+      "title": "The oldest bridge ever crossed in tales told by a river guide",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter",
+      "title": "This novel reads well in reviews pinned at a bookshop counter",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "because-of-the-fog-and-because-the-fog-thickened-in-a-harbour-delay-notice",
+      "title": "Because of the fog and because the fog thickened in a harbour delay notice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/because-of-the-fog-and-because-the-fog-thickened-in-a-harbour-delay-notice/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "depend-on-the-tide-in-advice-given-to-kayakers-at-a-launch-ramp",
+      "title": "Depend on the tide in advice given to kayakers at a launch ramp",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/depend-on-the-tide-in-advice-given-to-kayakers-at-a-launch-ramp/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "easy-to-please-and-hard-to-read-in-notes-on-two-hotel-guests",
+      "title": "Easy to please and hard to read in notes on two hotel guests",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/easy-to-please-and-hard-to-read-in-notes-on-two-hotel-guests/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "unless-the-ferry-leaves-early-in-warnings-at-a-tidal-jetty",
+      "title": "Unless the ferry leaves early in warnings at a tidal jetty",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/unless-the-ferry-leaves-early-in-warnings-at-a-tidal-jetty/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

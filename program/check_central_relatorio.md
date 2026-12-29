@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 09:20:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 09:24:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 09:20:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20472
+- restantes: 20454
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20472
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20454
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 09:20:29 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS sem-pensar-and-the-hand-reaching-toward-a-hot-pan
-- titulo: Sem pensar and the hand reaching toward a hot pan
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/
-- erro: nenhum
-
-### PASS sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race
-- titulo: Sem perder tempo and the runner tying a shoe during a race
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/
-- erro: nenhum
-
-### PASS com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon
-- titulo: Com coragem and the speaker facing a hostile crowd at noon
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon/
-- erro: nenhum
-
-### PASS de-joelhos-and-the-gardener-planting-beans-in-wet-soil
-- titulo: De joelhos and the gardener planting beans in wet soil
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-joelhos-and-the-gardener-planting-beans-in-wet-soil/
-- erro: nenhum
-
-### PASS de-verdade-and-the-coin-tested-between-teeth-at-market
-- titulo: De verdade and the coin tested between teeth at market
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-verdade-and-the-coin-tested-between-teeth-at-market/
-- erro: nenhum
-
-### PASS por-necessidade-and-the-well-dug-during-a-long-drought
-- titulo: Por necessidade and the well dug during a long drought
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-necessidade-and-the-well-dug-during-a-long-drought/
-- erro: nenhum
-
-### PASS sem-falar-and-the-chess-game-played-in-a-hushed-library
-- titulo: Sem falar and the chess game played in a hushed library
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-falar-and-the-chess-game-played-in-a-hushed-library/
-- erro: nenhum
-
-### PASS sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song
-- titulo: Sem vergonha and the singer asking a crowd for one more song
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song/
-- erro: nenhum
-
-### PASS a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange
-- titulo: A friend of mine from Lisbon in introductions at a language exchange
+### PASS give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio
+- titulo: Give the drummer a spare key in instructions at a rehearsal studio
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/
+- url: https://andradepsa.github.io/dragonfly-english/articles/give-the-drummer-a-spare-key-in-instructions-at-a-rehearsal-studio/
 - erro: nenhum
 
-### PASS a-small-round-wooden-table-in-orders-at-a-carpentry-workshop
-- titulo: A small round wooden table in orders at a carpentry workshop
+### PASS make-the-children-laugh-and-let-them-stay-in-a-library-story-hour
+- titulo: Make the children laugh and let them stay in a library story hour
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/
+- url: https://andradepsa.github.io/dragonfly-english/articles/make-the-children-laugh-and-let-them-stay-in-a-library-story-hour/
 - erro: nenhum
 
-### PASS as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio
-- titulo: As steady as a metronome in rehearsals at a dance studio
+### PASS near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night
+- titulo: Near tears yet holding a cue in a rehearsal room before opening night
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/
+- url: https://andradepsa.github.io/dragonfly-english/articles/near-tears-yet-holding-a-cue-in-a-rehearsal-room-before-opening-night/
 - erro: nenhum
 
-### PASS as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal
-- titulo: As though the room were empty in stage directions for a rehearsal
+### PASS need-not-have-bought-tickets-in-regrets-at-a-museum-desk
+- titulo: Need not have bought tickets in regrets at a museum desk
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/
+- url: https://andradepsa.github.io/dragonfly-english/articles/need-not-have-bought-tickets-in-regrets-at-a-museum-desk/
 - erro: nenhum
 
-### PASS both-twins-carried-identical-keys-in-a-boarding-school-mystery
-- titulo: Both twins carried identical keys in a boarding school mystery
+### PASS paint-the-gate-green-in-a-work-list-at-a-community-garden
+- titulo: Paint the gate green in a work list at a community garden
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/
+- url: https://andradepsa.github.io/dragonfly-english/articles/paint-the-gate-green-in-a-work-list-at-a-community-garden/
 - erro: nenhum
 
-### PASS children-at-school-while-parents-visit-the-school-in-a-village
-- titulo: Children at school while parents visit the school in a village
+### PASS put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk
+- titulo: Put the meeting back until Monday in messages at a town hall desk
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/
+- url: https://andradepsa.github.io/dragonfly-english/articles/put-the-meeting-back-until-monday-in-messages-at-a-town-hall-desk/
 - erro: nenhum
 
-### PASS each-singer-kept-a-separate-folder-in-a-community-choir-archive
-- titulo: Each singer kept a separate folder in a community choir archive
+### PASS saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh
+- titulo: Saw the heron rise at dawn in a birdwatcher notebook by a marsh
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/
+- url: https://andradepsa.github.io/dragonfly-english/articles/saw-the-heron-rise-at-dawn-in-a-birdwatcher-notebook-by-a-marsh/
 - erro: nenhum
 
-### PASS elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour
-- titulo: Elbowed her way through the crowd in a station concourse at rush hour
+### PASS seem-to-know-the-answer-in-guesses-during-a-pub-quiz
+- titulo: Seem to know the answer in guesses during a pub quiz
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/
+- url: https://andradepsa.github.io/dragonfly-english/articles/seem-to-know-the-answer-in-guesses-during-a-pub-quiz/
 - erro: nenhum
 
-### PASS even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge
-- titulo: Even if the road closes in contingency plans at a mountain refuge
+### PASS so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village
+- titulo: So narrow was the lane that buses waited in a mountain village
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/
+- url: https://andradepsa.github.io/dragonfly-english/articles/so-narrow-was-the-lane-that-buses-waited-in-a-mountain-village/
 - erro: nenhum
 
-### PASS even-though-the-hall-was-cold-in-apologies-before-a-winter-recital
-- titulo: Even though the hall was cold in apologies before a winter recital
+### PASS some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time
+- titulo: Some soup for a guest in an inn kitchen at closing time
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/
+- url: https://andradepsa.github.io/dragonfly-english/articles/some-soup-for-a-guest-in-an-inn-kitchen-at-closing-time/
+- erro: nenhum
+
+### PASS such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn
+- titulo: Such a warm welcome that strangers stayed in a border town inn
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn/
+- erro: nenhum
+
+### PASS the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse
+- titulo: The door opened by itself in a caretaker log at a lighthouse
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/the-door-opened-by-itself-in-a-caretaker-log-at-a-lighthouse/
+- erro: nenhum
+
+### PASS the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide
+- titulo: The oldest bridge ever crossed in tales told by a river guide
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/the-oldest-bridge-ever-crossed-in-tales-told-by-a-river-guide/
+- erro: nenhum
+
+### PASS this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter
+- titulo: This novel reads well in reviews pinned at a bookshop counter
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter/
+- erro: nenhum
+
+### PASS because-of-the-fog-and-because-the-fog-thickened-in-a-harbour-delay-notice
+- titulo: Because of the fog and because the fog thickened in a harbour delay notice
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/because-of-the-fog-and-because-the-fog-thickened-in-a-harbour-delay-notice/
+- erro: nenhum
+
+### PASS depend-on-the-tide-in-advice-given-to-kayakers-at-a-launch-ramp
+- titulo: Depend on the tide in advice given to kayakers at a launch ramp
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/depend-on-the-tide-in-advice-given-to-kayakers-at-a-launch-ramp/
+- erro: nenhum
+
+### PASS easy-to-please-and-hard-to-read-in-notes-on-two-hotel-guests
+- titulo: Easy to please and hard to read in notes on two hotel guests
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/easy-to-please-and-hard-to-read-in-notes-on-two-hotel-guests/
+- erro: nenhum
+
+### PASS unless-the-ferry-leaves-early-in-warnings-at-a-tidal-jetty
+- titulo: Unless the ferry leaves early in warnings at a tidal jetty
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/unless-the-ferry-leaves-early-in-warnings-at-a-tidal-jetty/
 - erro: nenhum
