@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 03:18:04 -03",
+  "gerado_em": "2026-12-29 03:27:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25402,
+    "catalogo_total": 25407,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 21028
+    "restantes": 21015
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21028",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21015",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "thermus-aquaticus-taq-polymerase-hot-spring-enzyme",
-      "title": "Heat Stable Taq Polymerase from Thermus Aquaticus Enabled Routine DNA Amplification",
+      "slug": "desert-pupfish-thermal-tolerance-saline-springs-cyprinodon",
+      "title": "Desert Pupfish Tolerate Springs Swinging Between Cold Nights and Hot Saline Days",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thermus-aquaticus-taq-polymerase-hot-spring-enzyme/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/desert-pupfish-thermal-tolerance-saline-springs-cyprinodon/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms",
-      "title": "Animal Well bubble wand traversal: Riding a fragile bubble across hazard rooms",
+      "slug": "tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria",
+      "title": "Tunic instruction manual pages: Collecting fictional manual spreads that teach rules pictorially",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/animal-well-bubble-wand-traversal-riding-a-fragile-bubble-across-hazard-rooms/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -172,85 +172,10 @@
       "erros": []
     },
     {
-      "slug": "aromatic-substitution-polymer-membrane-concentration-dependence",
-      "title": "Aromatic substitution in polymer membrane: concentration dependence",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aromatic-substitution-polymer-membrane-concentration-dependence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man",
-      "title": "Blue Prince drafting rooms: Choosing which chamber appears behind each door of a shifting manor",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/blue-prince-drafting-rooms-choosing-which-chamber-appears-behind-each-door-of-a-shifting-man/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aim-assist-magnetism-friction-thumbstick-shooter-design",
-      "title": "The helpful thumbstick: magnetism, friction and the ethics of assisted aim",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/aim-assist-magnetism-friction-thumbstick-shooter-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "free-radical-chain-mine-drainage-ph-dependence",
-      "title": "Free-radical chain reactions in mine drainage: pH dependence",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/free-radical-chain-mine-drainage-ph-dependence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "corrosion-hydroponic-solution-kinetic-versus-thermodynamic-control",
-      "title": "Corrosion in hydroponic solution: kinetic versus thermodynamic control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/corrosion-hydroponic-solution-kinetic-versus-thermodynamic-control/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bowerbird-bower-construction-sexual-selection-ptilonorhynchus",
-      "title": "Male Bowerbirds Build Decorated Bowers That Females Judge as Extended Phenotypes",
+      "slug": "venus-flytrap-action-potentials-counting-prey-dionaea",
+      "title": "Venus Flytraps Count Trigger Hair Touches with Electrical Action Potentials",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bowerbird-bower-construction-sexual-selection-ptilonorhynchus/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/venus-flytrap-action-potentials-counting-prey-dionaea/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles",
-      "title": "Clair Obscur parry timing: Real-time dodges and parries inside turn-based battles",
+      "slug": "arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations",
+      "title": "Arkham Horror LCG chaos bag: Drawing tokens that modify skill tests during investigations",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/clair-obscur-parry-timing-real-time-dodges-and-parries-inside-turn-based-battles/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,55 +202,10 @@
       "erros": []
     },
     {
-      "slug": "phase-equilibrium-atmospheric-aerosol-environmental-fate",
-      "title": "Phase equilibrium in atmospheric aerosol: environmental fate",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/phase-equilibrium-atmospheric-aerosol-environmental-fate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ion-exchange-semiconductor-etch-bath-interference-effects",
-      "title": "Ion exchange in semiconductor etch bath: interference effects",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ion-exchange-semiconductor-etch-bath-interference-effects/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solvent-extraction-fermentation-broth-energy-cost",
-      "title": "Solvent extraction in fermentation broth: energy cost",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-extraction-fermentation-broth-energy-cost/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu",
-      "title": "Vampire Survivors weapon evolution: Pairing maxed weapons with passive items to trigger evolutions",
+      "slug": "telegraphing-enemy-attacks-windup-animation-audio-cues-fairness",
+      "title": "The honest wind-up: how telegraphed attacks turn reaction into reading in action games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/vampire-survivors-weapon-evolution-pairing-maxed-weapons-with-passive-items-to-trigger-evolu/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +217,25 @@
       "erros": []
     },
     {
-      "slug": "horseshoe-bat-interferon-constitutive-antiviral-tolerance",
-      "title": "Bat Immune Systems Tolerate Viruses Through Dampened Inflammation and Constant Interferons",
+      "slug": "spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader",
+      "title": "Spirit Island fear and blight: Asymmetric spirits defending an island from colonising invaders",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vaquita-porpoise-gillnet-mortality-totoaba-fishery",
+      "title": "Gillnets Set for Totoaba Drive the Vaquita Porpoise Toward Extinction",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-interferon-constitutive-antiviral-tolerance/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/vaquita-porpoise-gillnet-mortality-totoaba-fishery/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,25 +247,10 @@
       "erros": []
     },
     {
-      "slug": "bristlecone-pine-pinus-longaeva-millennial-growth-rings",
-      "title": "Bristlecone Pines Record Millennia of Climate in Narrow Annual Growth Rings",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-pinus-longaeva-millennial-growth-rings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders",
-      "title": "RimWorld storyteller pacing: Event directors spacing raids, diseases and traders",
+      "slug": "root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map",
+      "title": "Root woodland asymmetry: Four factions playing different games on one shared map",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/rimworld-storyteller-pacing-event-directors-spacing-raids-diseases-and-traders/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "ginkgo-biloba-living-fossil-dioecious-trees-resilience",
-      "title": "Ginkgo Trees Endure Pollution and Ageing with Remarkable Cambial Longevity",
+      "slug": "emiliania-coccolithophore-calcite-plates-ocean-carbon",
+      "title": "Emiliania Coccolithophores Armour Cells in Calcite Plates That Sink Carbon",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-biloba-living-fossil-dioecious-trees-resilience/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/emiliania-coccolithophore-calcite-plates-ocean-carbon/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +277,130 @@
       "erros": []
     },
     {
-      "slug": "outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels",
-      "title": "Outer Wilds knowledge gating: Progress through information rather than items or levels",
+      "slug": "twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars",
+      "title": "Twilight Imperium agenda phase: Voting laws that reshape a galactic empire between wars",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/outer-wilds-knowledge-gating-progress-through-information-rather-than-items-or-levels/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hummingbird-torpor-nocturnal-energy-savings-trochilidae",
+      "title": "Nightly Torpor Lets Hummingbirds Slash Metabolic Costs Between Feeding Days",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-torpor-nocturnal-energy-savings-trochilidae/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea",
+      "title": "Wyrmspan dragon sanctuary building: Excavating caves and enticing dragons into a guild tableau",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table",
+      "title": "Ark Nova conservation projects: Supporting species cards and association tasks in a zoo tableau",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus",
+      "title": "Mudskippers Walk, Climb and Breathe Through Skin on Exposed Mudflats",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed",
+      "title": "Heat pedal to the metal drafting: Hand management of heat cards through corners at speed",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coelacanth-lobe-finned-fish-deepwater-survival-latimeria",
+      "title": "Latimeria Coelacanths Reveal Lobe Finned Anatomy Once Known Only from Fossils",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lobe-finned-fish-deepwater-survival-latimeria/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan",
+      "title": "Dune Imperium deck and worker placement: Agent placement gated by card icons on a desert planet",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems",
+      "title": "Cascadia habitat corridors: Drafting tiles and wildlife tokens into connected ecosystems",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

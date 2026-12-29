@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25402,
+  "catalog_total": 25407,
   "checked_total": 24472,
-  "failed": 20093,
-  "passed": 4379,
-  "remaining_never_checked": 930,
-  "updated_at": "2026-12-29T06:18:04Z"
+  "failed": 20075,
+  "passed": 4397,
+  "remaining_never_checked": 935,
+  "updated_at": "2026-12-29T06:27:15Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13701,7 +13701,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T06:18:04Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -21465,15 +21465,12 @@
   },
   "ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/"
-   ],
+   "errors": [],
    "fingerprint": "dd210837bb20e6a4",
    "published_at": "2026-12-24T19:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ark Nova conservation projects: Supporting species cards and association tasks in a zoo tableau"
   },
   "arkham-horror-encounter-decks-and-doom-track-gates-clues-and-investigators-losing-sanity": {
@@ -21491,15 +21488,12 @@
   },
   "arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/"
-   ],
+   "errors": [],
    "fingerprint": "b93659b87ab9707a",
    "published_at": "2026-12-24T19:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arkham Horror LCG chaos bag: Drawing tokens that modify skill tests during investigations"
   },
   "arlindo-barbeitos-nzoji-dream": {
@@ -31620,7 +31614,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T06:18:04Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -53218,15 +53212,12 @@
   },
   "cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/"
-   ],
+   "errors": [],
    "fingerprint": "5740f2342f7c3a75",
    "published_at": "2026-12-24T19:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cascadia habitat corridors: Drafting tiles and wildlife tokens into connected ecosystems"
   },
   "cascadia-turbidites-megathrust-earthquake-history": {
@@ -66491,15 +66482,12 @@
   },
   "coelacanth-lobe-finned-fish-deepwater-survival-latimeria": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lobe-finned-fish-deepwater-survival-latimeria/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lobe-finned-fish-deepwater-survival-latimeria/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lobe-finned-fish-deepwater-survival-latimeria/"
-   ],
+   "errors": [],
    "fingerprint": "d649ea052e7896bd",
    "published_at": "2026-12-24T19:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Latimeria Coelacanths Reveal Lobe Finned Anatomy Once Known Only from Fossils"
   },
   "coelacanth-lobed-limb-movements-in-deep-reef-caves": {
@@ -87414,15 +87402,12 @@
   },
   "desert-pupfish-thermal-tolerance-saline-springs-cyprinodon": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/desert-pupfish-thermal-tolerance-saline-springs-cyprinodon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/desert-pupfish-thermal-tolerance-saline-springs-cyprinodon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/desert-pupfish-thermal-tolerance-saline-springs-cyprinodon/"
-   ],
+   "errors": [],
    "fingerprint": "18845b36e4885f50",
    "published_at": "2026-12-24T19:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Desert Pupfish Tolerate Springs Swinging Between Cold Nights and Hot Saline Days"
   },
   "desert-road-corrugations-grader-schedules-and-dust-raised-by-ore-trucks": {
@@ -95051,15 +95036,12 @@
   },
   "dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/"
-   ],
+   "errors": [],
    "fingerprint": "a0e840462cc2939d",
    "published_at": "2026-12-24T19:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dune Imperium deck and worker placement: Agent placement gated by card icons on a desert planet"
   },
   "dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge": {
@@ -100735,15 +100717,12 @@
   },
   "emiliania-coccolithophore-calcite-plates-ocean-carbon": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/emiliania-coccolithophore-calcite-plates-ocean-carbon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/emiliania-coccolithophore-calcite-plates-ocean-carbon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/emiliania-coccolithophore-calcite-plates-ocean-carbon/"
-   ],
+   "errors": [],
    "fingerprint": "19b5ee7ff5af198b",
    "published_at": "2026-12-24T19:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emiliania Coccolithophores Armour Cells in Calcite Plates That Sink Carbon"
   },
   "emiliania-huxleyi-coccolith-blooms-virus-collapse": {
@@ -111492,7 +111471,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T06:18:04Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -137780,15 +137759,12 @@
   },
   "heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/"
-   ],
+   "errors": [],
    "fingerprint": "6093302b4c1c5f20",
    "published_at": "2026-12-24T19:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heat pedal to the metal drafting: Hand management of heat cards through corners at speed"
   },
   "heat-pipe-capillary-limit-in-a-thin-laptop-cooling-module": {
@@ -144558,15 +144534,12 @@
   },
   "hummingbird-torpor-nocturnal-energy-savings-trochilidae": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-torpor-nocturnal-energy-savings-trochilidae/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-torpor-nocturnal-energy-savings-trochilidae/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-torpor-nocturnal-energy-savings-trochilidae/"
-   ],
+   "errors": [],
    "fingerprint": "a6ce51d7603b504a",
    "published_at": "2026-12-24T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nightly Torpor Lets Hummingbirds Slash Metabolic Costs Between Feeding Days"
   },
   "humor-laughter-incongruity-power-and-relief": {
@@ -175585,7 +175558,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T06:18:04Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -185870,15 +185843,12 @@
   },
   "mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus/"
-   ],
+   "errors": [],
    "fingerprint": "51e5f6e8c6d225ea",
    "published_at": "2026-12-24T19:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mudskippers Walk, Climb and Breathe Through Skin on Exposed Mudflats"
   },
   "mughal-charbagh-channels-and-marble-pavilion-screens-in-agra-gardens": {
@@ -237895,15 +237865,12 @@
   },
   "root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/"
-   ],
+   "errors": [],
    "fingerprint": "7d2dc1aca22e4fac",
    "published_at": "2026-12-24T19:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Root woodland asymmetry: Four factions playing different games on one shared map"
   },
   "roots-absorption-soil-water-minerals-anchorage-and-symbioses": {
@@ -262718,15 +262685,12 @@
   },
   "spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/"
-   ],
+   "errors": [],
    "fingerprint": "dee7a8535fd2ff30",
    "published_at": "2026-12-24T19:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spirit Island fear and blight: Asymmetric spirits defending an island from colonising invaders"
   },
   "spirodela-polyrhiza-greater-duckweed-frond-growth": {
@@ -274811,15 +274775,12 @@
   },
   "telegraphing-enemy-attacks-windup-animation-audio-cues-fairness": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/"
-   ],
+   "errors": [],
    "fingerprint": "116339cae1bc0461",
    "published_at": "2026-12-24T19:54:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The honest wind-up: how telegraphed attacks turn reaction into reading in action games"
   },
   "telehealth-patients-webcam-consultations-bodies-examined-screens": {
@@ -282854,7 +282815,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T06:18:04Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286535,15 +286496,12 @@
   },
   "tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/"
-   ],
+   "errors": [],
    "fingerprint": "0295761e591ebf5a",
    "published_at": "2026-12-24T19:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tunic instruction manual pages: Collecting fictional manual spreads that teach rules pictorially"
   },
   "tunicate-siphon-currents-and-cellulose-tunic-construction": {
@@ -286913,7 +286871,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T06:18:04Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -287216,15 +287174,12 @@
   },
   "twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/"
-   ],
+   "errors": [],
    "fingerprint": "4679d07dc2336f5c",
    "published_at": "2026-12-24T19:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twilight Imperium agenda phase: Voting laws that reshape a galactic empire between wars"
   },
   "twilight-struggle-influence-and-defcon-card-driven-cold-war-events-and-coup-attempts": {
@@ -291552,15 +291507,12 @@
   },
   "vaquita-porpoise-gillnet-mortality-totoaba-fishery": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/vaquita-porpoise-gillnet-mortality-totoaba-fishery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/vaquita-porpoise-gillnet-mortality-totoaba-fishery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/vaquita-porpoise-gillnet-mortality-totoaba-fishery/"
-   ],
+   "errors": [],
    "fingerprint": "ff0a9d1a61ccc53a",
    "published_at": "2026-12-24T19:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gillnets Set for Totoaba Drive the Vaquita Porpoise Toward Extinction"
   },
   "vargula-ostracod-bioluminescent-courtship-signals": {
@@ -292414,15 +292366,12 @@
   },
   "venus-flytrap-action-potentials-counting-prey-dionaea": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/venus-flytrap-action-potentials-counting-prey-dionaea/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/venus-flytrap-action-potentials-counting-prey-dionaea/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/venus-flytrap-action-potentials-counting-prey-dionaea/"
-   ],
+   "errors": [],
    "fingerprint": "3e82ea3ac27720e4",
    "published_at": "2026-12-24T19:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Venus Flytraps Count Trigger Hair Touches with Electrical Action Potentials"
   },
   "venus-flytrap-trigger-hairs-and-the-snap-that-seals-insect-prey": {
@@ -297660,7 +297609,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T06:18:04Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -302855,15 +302804,12 @@
   },
   "wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:27:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/"
-   ],
+   "errors": [],
    "fingerprint": "fc2522bfb9d2f0a2",
    "published_at": "2026-12-24T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wyrmspan dragon sanctuary building: Excavating caves and enticing dragons into a guild tableau"
   },
   "wythoff-pairs-million-beatty-partition-gaps-mex": {
