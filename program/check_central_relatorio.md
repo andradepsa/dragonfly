@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 00:49:49 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 00:56:18 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25087
+- catalogo_total: 25105
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 00:49:49 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21090
+- restantes: 21083
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21090
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21083
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS esmeraldas-afro-indigenous-zambo-polity
-- titulo: Esmeraldas and the Afro Indigenous Zambo Polity on the Ecuadorian Coast
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/esmeraldas-afro-indigenous-zambo-polity/
-- erro: nenhum
-
-### PASS florentine-calimala-guild-wool-finishing
-- titulo: The Florentine Calimala Guild and the Finishing of Imported Wool Cloth
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/florentine-calimala-guild-wool-finishing/
-- erro: nenhum
-
-### PASS fort-mose-free-black-militia-florida
-- titulo: Fort Mose and the Free Black Militia Defending Spanish Florida
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fort-mose-free-black-militia-florida/
-- erro: nenhum
-
-### PASS fountains-abbey-cistercian-sheep-granges
-- titulo: Fountains Abbey Granges and the Yorkshire Cistercian Wool Trade
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fountains-abbey-cistercian-sheep-granges/
-- erro: nenhum
-
-### PASS garifuna-deportation-roatan-st-vincent
-- titulo: Garifuna Deportation from St Vincent to Roatan Island
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/garifuna-deportation-roatan-st-vincent/
-- erro: nenhum
-
-### PASS ghent-weavers-revolt-artevelde-years
-- titulo: Ghent Weavers and the Artevelde Revolt Against the Count of Flanders
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ghent-weavers-revolt-artevelde-years/
-- erro: nenhum
-
-### PASS guam-chamorro-mission-san-vitores
-- titulo: The Spanish Mission among Chamorro Communities on Guam
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/guam-chamorro-mission-san-vitores/
-- erro: nenhum
-
-### PASS hoi-an-japanese-merchant-quarter-shuinsen
-- titulo: Japanese Shuinsen Merchants in the Hoi An Merchant Quarter
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hoi-an-japanese-merchant-quarter-shuinsen/
-- erro: nenhum
-
-### PASS iquique-santa-maria-nitrate-miners-massacre
-- titulo: Nitrate Miners and the Santa Maria School Massacre at Iquique in 1907
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/iquique-santa-maria-nitrate-miners-massacre/
-- erro: nenhum
-
-### PASS jaja-opobo-palm-oil-monopoly
-- titulo: King Jaja of Opobo and the Palm Oil Monopoly
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jaja-opobo-palm-oil-monopoly/
-- erro: nenhum
-
-### PASS jang-bogo-cheonghaejin-wando-sea-base
-- titulo: Jang Bogo and the Cheonghaejin Sea Base on Wando
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jang-bogo-cheonghaejin-wando-sea-base/
-- erro: nenhum
-
-### PASS lyon-canuts-silk-weavers-1831
-- titulo: Lyon Canuts Silk Weavers and the Insurrection of November 1831
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lyon-canuts-silk-weavers-1831/
-- erro: nenhum
-
-### PASS matsumae-domain-ainu-ezo-trade-posts
-- titulo: Matsumae Domain Trading Posts and Ainu Exchange in Ezo
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/matsumae-domain-ainu-ezo-trade-posts/
-- erro: nenhum
-
-### PASS mkwawa-hehe-resistance-german-east-africa
-- titulo: Chief Mkwawa and Hehe Resistance to German Rule
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mkwawa-hehe-resistance-german-east-africa/
-- erro: nenhum
-
-### PASS mocha-coffee-port-yemen-red-sea
-- titulo: Mocha and the Yemeni Coffee Trade on the Red Sea
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mocha-coffee-port-yemen-red-sea/
-- erro: nenhum
-
-### PASS moshoeshoe-thaba-bosiu-basotho-kingdom
-- titulo: Moshoeshoe Builds the Basotho Kingdom at Thaba Bosiu
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/moshoeshoe-thaba-bosiu-basotho-kingdom/
-- erro: nenhum
-
-### PASS nana-asmau-yan-taru-women-teachers
-- titulo: Nana Asmau and the Yan Taru Women Teachers of Sokoto
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nana-asmau-yan-taru-women-teachers/
-- erro: nenhum
-
-### PASS oaxaca-cochineal-mixtec-producers-trade
-- titulo: Oaxaca Cochineal and Mixtec Producers in the Atlantic Dye Trade
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-mixtec-producers-trade/
-- erro: nenhum
-
-### PASS caucasus-mountain-pastures-transhumance-land-abandonment-georgia
-- titulo: Caucasus Mountain Pastures Transhumance and Land Abandonment in Georgia
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/caucasus-mountain-pastures-transhumance-land-abandonment-georgia/
-- erro: nenhum
-
-### PASS tatra-mountains-avalanches-tourism-safety-forest-change-slovakia
-- titulo: Tatra Mountains Avalanches Tourism Safety and Forest Change in Slovakia
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tatra-mountains-avalanches-tourism-safety-forest-change-slovakia/
-- erro: nenhum
-
-### PASS zagros-oak-forests-drought-dust-rural-livelihoods-iran
-- titulo: Zagros Oak Forests Drought Dust and Rural Livelihoods in Iran
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/zagros-oak-forests-drought-dust-rural-livelihoods-iran/
-- erro: nenhum
-
-### PASS freelance-translators-and-reputation-scores-on-digital-marketplaces
-- titulo: Freelance Translators and Reputation Scores on Digital Marketplaces
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/freelance-translators-and-reputation-scores-on-digital-marketplaces/
-- erro: nenhum
-
-### PASS rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks
-- titulo: Rubber Erasers and Pencil Marks: Abrasion, Smearing and School Desks
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks/
-- erro: nenhum
-
-### PASS english-get-passive-adversity-informal-spoken-narratives
-- titulo: English Get Passive for Adversity in Informal Spoken Narratives
+### PASS english-zero-article-institutions-routines-transport-expressions
+- titulo: English Zero Article with Institutions Routines and Transport Expressions
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-get-passive-adversity-informal-spoken-narratives/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-zero-article-institutions-routines-transport-expressions/
 - erro: nenhum
 
-### PASS english-modal-perfect-deduction-past-events-evidence
-- titulo: English Modal Perfect Deduction about Past Events and Evidence
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-modal-perfect-deduction-past-events-evidence/
+### PASS iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management
+- titulo: Iceland Volcanic Eruptions Ash Aviation and Tourism Hazard Management
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management/
+- erro: nenhum
+
+### PASS complex-numbers-polar-form-modulus-argument-de-moivre-roots
+- titulo: Complex Numbers in Polar Form: Modulus, Argument, De Moivre Powers and Roots
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/complex-numbers-polar-form-modulus-argument-de-moivre-roots/
+- erro: nenhum
+
+### PASS determinants-matrix-inverses-signed-area-singularity-linear-systems
+- titulo: Determinants and Matrix Inverses: Signed Area, Singularity and Linear Systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/determinants-matrix-inverses-signed-area-singularity-linear-systems/
+- erro: nenhum
+
+### PASS sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying
+- titulo: The Sine and Cosine Laws: Triangle Solutions, Ambiguous Cases and Surveying
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying/
+- erro: nenhum
+
+### PASS graph-traversal-breadth-first-depth-first-topological-order
+- titulo: Graph Traversal: Breadth-First Search, Depth-First Search and Topological Order
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-traversal-breadth-first-depth-first-topological-order/
+- erro: nenhum
+
+### PASS hamming-codes-parity-checks-minimum-distance-single-error-correction
+- titulo: Hamming Codes: Parity Checks, Minimum Distance and Single-Error Correction
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hamming-codes-parity-checks-minimum-distance-single-error-correction/
+- erro: nenhum
+
+### PASS huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs
+- titulo: Huffman Coding: Prefix Codes, Entropy Bounds and Compression Trade-offs
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs/
+- erro: nenhum
+
+### PASS public-key-cryptography-rsa-diffie-hellman-factoring-assumptions
+- titulo: Public-Key Cryptography: RSA, Diffie-Hellman Exchange and Factoring Assumptions
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/public-key-cryptography-rsa-diffie-hellman-factoring-assumptions/
+- erro: nenhum
+
+### PASS threads-race-conditions-mutexes-deadlock-safe-shared-state
+- titulo: Threads and Race Conditions: Mutexes, Deadlock and Safe Shared State
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/threads-race-conditions-mutexes-deadlock-safe-shared-state/
+- erro: nenhum
+
+### PASS arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading
+- titulo: Arcade Vehicle Handling: Drift Physics, Collision Forgiveness and Track Reading
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading/
+- erro: nenhum
+
+### PASS character-creator-design-appearance-options-identity-expression-default-bias
+- titulo: Character Creator Design: Appearance Options, Identity Expression and Default Bias
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/character-creator-design-appearance-options-identity-expression-default-bias/
+- erro: nenhum
+
+### PASS dungeon-affix-design-rotating-modifiers-timed-runs-group-composition
+- titulo: Dungeon Affix Design: Rotating Modifiers, Timed Runs and Group Composition
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/dungeon-affix-design-rotating-modifiers-timed-runs-group-composition/
+- erro: nenhum
+
+### PASS extraction-shooter-design-stash-risk-extraction-points-gear-fear
+- titulo: Extraction Shooter Design: Stash Risk, Extraction Points and Gear Fear
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/extraction-shooter-design-stash-risk-extraction-points-gear-fear/
+- erro: nenhum
+
+### PASS fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options
+- titulo: Fighting Game Wakeup Pressure: Okizeme, Throw Breaks and Defensive Options
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options/
+- erro: nenhum
+
+### PASS horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys
+- titulo: Horde Mode Direction: Spawn Budgets, Special Enemies and Recovery Valleys
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys/
+- erro: nenhum
+
+### PASS survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves
+- titulo: Survival Horror Sanity Systems: Perception Distortion, Safe Rooms and Scarce Saves
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves/
+- erro: nenhum
+
+### PASS captains-of-the-sands-pedro-bala-bahia-amado
+- titulo: Captains of the Sands and the Children the City Abandons: Pedro Bala and Bahia in Amado
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/captains-of-the-sands-pedro-bala-bahia-amado/
+- erro: nenhum
+
+### PASS left-hand-darkness-genly-estraven-gender-leguin
+- titulo: The Left Hand of Darkness and the Envoy Who Misreads: Genly, Estraven, and Gender in Le Guin
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/left-hand-darkness-genly-estraven-gender-leguin/
+- erro: nenhum
+
+### PASS name-of-the-rose-william-adso-library-eco
+- titulo: The Name of the Rose and the Library That Kills: William, Adso, and Signs in Eco
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/name-of-the-rose-william-adso-library-eco/
+- erro: nenhum
+
+### PASS arithmetic-geometric-progressions-term-formulas-series-sums-limits
+- titulo: Arithmetic and Geometric Progressions: Term Formulas, Series Sums and Growth Limits
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/arithmetic-geometric-progressions-term-formulas-series-sums-limits/
+- erro: nenhum
+
+### PASS normal-distribution-standardisation-tail-areas-bell-curves-mislead
+- titulo: The Normal Distribution: Standardisation, Tail Areas and When Bell Curves Mislead
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/normal-distribution-standardisation-tail-areas-bell-curves-mislead/
+- erro: nenhum
+
+### PASS pythagorean-theorem-right-triangles-converse-distance-integer-triples
+- titulo: The Pythagorean Theorem: Right Triangles, Converse Tests, Distance and Integer Triples
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pythagorean-theorem-right-triangles-converse-distance-integer-triples/
+- erro: nenhum
+
+### PASS quadratic-formula-discriminant-completing-square-root-behaviour
+- titulo: The Quadratic Formula: Discriminants, Completing the Square and Root Behaviour
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/quadratic-formula-discriminant-completing-square-root-behaviour/
+- erro: nenhum
+
+### PASS vectors-dot-product-magnitude-angles-projections-work
+- titulo: Vectors and the Dot Product: Magnitude, Angles, Projections and Work
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/vectors-dot-product-magnitude-angles-projections-work/
 - erro: nenhum

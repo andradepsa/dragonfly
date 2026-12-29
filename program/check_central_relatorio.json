@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 00:49:49 -03",
+  "gerado_em": "2026-12-29 00:56:18 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25087,
+    "catalogo_total": 25105,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,364 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21090
+    "restantes": 21083
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21090",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21083",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "esmeraldas-afro-indigenous-zambo-polity",
-      "title": "Esmeraldas and the Afro Indigenous Zambo Polity on the Ecuadorian Coast",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/esmeraldas-afro-indigenous-zambo-polity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "florentine-calimala-guild-wool-finishing",
-      "title": "The Florentine Calimala Guild and the Finishing of Imported Wool Cloth",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/florentine-calimala-guild-wool-finishing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fort-mose-free-black-militia-florida",
-      "title": "Fort Mose and the Free Black Militia Defending Spanish Florida",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fort-mose-free-black-militia-florida/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fountains-abbey-cistercian-sheep-granges",
-      "title": "Fountains Abbey Granges and the Yorkshire Cistercian Wool Trade",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fountains-abbey-cistercian-sheep-granges/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "garifuna-deportation-roatan-st-vincent",
-      "title": "Garifuna Deportation from St Vincent to Roatan Island",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/garifuna-deportation-roatan-st-vincent/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ghent-weavers-revolt-artevelde-years",
-      "title": "Ghent Weavers and the Artevelde Revolt Against the Count of Flanders",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ghent-weavers-revolt-artevelde-years/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "guam-chamorro-mission-san-vitores",
-      "title": "The Spanish Mission among Chamorro Communities on Guam",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/guam-chamorro-mission-san-vitores/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hoi-an-japanese-merchant-quarter-shuinsen",
-      "title": "Japanese Shuinsen Merchants in the Hoi An Merchant Quarter",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hoi-an-japanese-merchant-quarter-shuinsen/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "iquique-santa-maria-nitrate-miners-massacre",
-      "title": "Nitrate Miners and the Santa Maria School Massacre at Iquique in 1907",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/iquique-santa-maria-nitrate-miners-massacre/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jaja-opobo-palm-oil-monopoly",
-      "title": "King Jaja of Opobo and the Palm Oil Monopoly",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/jaja-opobo-palm-oil-monopoly/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jang-bogo-cheonghaejin-wando-sea-base",
-      "title": "Jang Bogo and the Cheonghaejin Sea Base on Wando",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/jang-bogo-cheonghaejin-wando-sea-base/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lyon-canuts-silk-weavers-1831",
-      "title": "Lyon Canuts Silk Weavers and the Insurrection of November 1831",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lyon-canuts-silk-weavers-1831/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "matsumae-domain-ainu-ezo-trade-posts",
-      "title": "Matsumae Domain Trading Posts and Ainu Exchange in Ezo",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/matsumae-domain-ainu-ezo-trade-posts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mkwawa-hehe-resistance-german-east-africa",
-      "title": "Chief Mkwawa and Hehe Resistance to German Rule",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mkwawa-hehe-resistance-german-east-africa/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mocha-coffee-port-yemen-red-sea",
-      "title": "Mocha and the Yemeni Coffee Trade on the Red Sea",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mocha-coffee-port-yemen-red-sea/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "moshoeshoe-thaba-bosiu-basotho-kingdom",
-      "title": "Moshoeshoe Builds the Basotho Kingdom at Thaba Bosiu",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/moshoeshoe-thaba-bosiu-basotho-kingdom/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nana-asmau-yan-taru-women-teachers",
-      "title": "Nana Asmau and the Yan Taru Women Teachers of Sokoto",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nana-asmau-yan-taru-women-teachers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oaxaca-cochineal-mixtec-producers-trade",
-      "title": "Oaxaca Cochineal and Mixtec Producers in the Atlantic Dye Trade",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-mixtec-producers-trade/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "caucasus-mountain-pastures-transhumance-land-abandonment-georgia",
-      "title": "Caucasus Mountain Pastures Transhumance and Land Abandonment in Georgia",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/caucasus-mountain-pastures-transhumance-land-abandonment-georgia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tatra-mountains-avalanches-tourism-safety-forest-change-slovakia",
-      "title": "Tatra Mountains Avalanches Tourism Safety and Forest Change in Slovakia",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tatra-mountains-avalanches-tourism-safety-forest-change-slovakia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zagros-oak-forests-drought-dust-rural-livelihoods-iran",
-      "title": "Zagros Oak Forests Drought Dust and Rural Livelihoods in Iran",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/zagros-oak-forests-drought-dust-rural-livelihoods-iran/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "freelance-translators-and-reputation-scores-on-digital-marketplaces",
-      "title": "Freelance Translators and Reputation Scores on Digital Marketplaces",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/freelance-translators-and-reputation-scores-on-digital-marketplaces/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks",
-      "title": "Rubber Erasers and Pencil Marks: Abrasion, Smearing and School Desks",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-get-passive-adversity-informal-spoken-narratives",
-      "title": "English Get Passive for Adversity in Informal Spoken Narratives",
+      "slug": "english-zero-article-institutions-routines-transport-expressions",
+      "title": "English Zero Article with Institutions Routines and Transport Expressions",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-get-passive-adversity-informal-spoken-narratives/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-zero-article-institutions-routines-transport-expressions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +38,355 @@
       "erros": []
     },
     {
-      "slug": "english-modal-perfect-deduction-past-events-evidence",
-      "title": "English Modal Perfect Deduction about Past Events and Evidence",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-modal-perfect-deduction-past-events-evidence/",
+      "slug": "iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management",
+      "title": "Iceland Volcanic Eruptions Ash Aviation and Tourism Hazard Management",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "complex-numbers-polar-form-modulus-argument-de-moivre-roots",
+      "title": "Complex Numbers in Polar Form: Modulus, Argument, De Moivre Powers and Roots",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/complex-numbers-polar-form-modulus-argument-de-moivre-roots/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "determinants-matrix-inverses-signed-area-singularity-linear-systems",
+      "title": "Determinants and Matrix Inverses: Signed Area, Singularity and Linear Systems",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/determinants-matrix-inverses-signed-area-singularity-linear-systems/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying",
+      "title": "The Sine and Cosine Laws: Triangle Solutions, Ambiguous Cases and Surveying",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "graph-traversal-breadth-first-depth-first-topological-order",
+      "title": "Graph Traversal: Breadth-First Search, Depth-First Search and Topological Order",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-traversal-breadth-first-depth-first-topological-order/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hamming-codes-parity-checks-minimum-distance-single-error-correction",
+      "title": "Hamming Codes: Parity Checks, Minimum Distance and Single-Error Correction",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hamming-codes-parity-checks-minimum-distance-single-error-correction/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs",
+      "title": "Huffman Coding: Prefix Codes, Entropy Bounds and Compression Trade-offs",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "public-key-cryptography-rsa-diffie-hellman-factoring-assumptions",
+      "title": "Public-Key Cryptography: RSA, Diffie-Hellman Exchange and Factoring Assumptions",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/public-key-cryptography-rsa-diffie-hellman-factoring-assumptions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "threads-race-conditions-mutexes-deadlock-safe-shared-state",
+      "title": "Threads and Race Conditions: Mutexes, Deadlock and Safe Shared State",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/threads-race-conditions-mutexes-deadlock-safe-shared-state/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading",
+      "title": "Arcade Vehicle Handling: Drift Physics, Collision Forgiveness and Track Reading",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "character-creator-design-appearance-options-identity-expression-default-bias",
+      "title": "Character Creator Design: Appearance Options, Identity Expression and Default Bias",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/character-creator-design-appearance-options-identity-expression-default-bias/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dungeon-affix-design-rotating-modifiers-timed-runs-group-composition",
+      "title": "Dungeon Affix Design: Rotating Modifiers, Timed Runs and Group Composition",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-affix-design-rotating-modifiers-timed-runs-group-composition/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "extraction-shooter-design-stash-risk-extraction-points-gear-fear",
+      "title": "Extraction Shooter Design: Stash Risk, Extraction Points and Gear Fear",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/extraction-shooter-design-stash-risk-extraction-points-gear-fear/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options",
+      "title": "Fighting Game Wakeup Pressure: Okizeme, Throw Breaks and Defensive Options",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys",
+      "title": "Horde Mode Direction: Spawn Budgets, Special Enemies and Recovery Valleys",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves",
+      "title": "Survival Horror Sanity Systems: Perception Distortion, Safe Rooms and Scarce Saves",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "captains-of-the-sands-pedro-bala-bahia-amado",
+      "title": "Captains of the Sands and the Children the City Abandons: Pedro Bala and Bahia in Amado",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/captains-of-the-sands-pedro-bala-bahia-amado/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "left-hand-darkness-genly-estraven-gender-leguin",
+      "title": "The Left Hand of Darkness and the Envoy Who Misreads: Genly, Estraven, and Gender in Le Guin",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/left-hand-darkness-genly-estraven-gender-leguin/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "name-of-the-rose-william-adso-library-eco",
+      "title": "The Name of the Rose and the Library That Kills: William, Adso, and Signs in Eco",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/name-of-the-rose-william-adso-library-eco/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "arithmetic-geometric-progressions-term-formulas-series-sums-limits",
+      "title": "Arithmetic and Geometric Progressions: Term Formulas, Series Sums and Growth Limits",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/arithmetic-geometric-progressions-term-formulas-series-sums-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "normal-distribution-standardisation-tail-areas-bell-curves-mislead",
+      "title": "The Normal Distribution: Standardisation, Tail Areas and When Bell Curves Mislead",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/normal-distribution-standardisation-tail-areas-bell-curves-mislead/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pythagorean-theorem-right-triangles-converse-distance-integer-triples",
+      "title": "The Pythagorean Theorem: Right Triangles, Converse Tests, Distance and Integer Triples",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pythagorean-theorem-right-triangles-converse-distance-integer-triples/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quadratic-formula-discriminant-completing-square-root-behaviour",
+      "title": "The Quadratic Formula: Discriminants, Completing the Square and Root Behaviour",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quadratic-formula-discriminant-completing-square-root-behaviour/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vectors-dot-product-magnitude-angles-projections-work",
+      "title": "Vectors and the Dot Product: Magnitude, Angles, Projections and Work",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/vectors-dot-product-magnitude-angles-projections-work/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

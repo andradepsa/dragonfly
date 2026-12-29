@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25087,
+  "catalog_total": 25105,
   "checked_total": 24472,
-  "failed": 20463,
-  "passed": 4009,
-  "remaining_never_checked": 615,
-  "updated_at": "2026-12-29T03:49:49Z"
+  "failed": 20438,
+  "passed": 4034,
+  "remaining_never_checked": 633,
+  "updated_at": "2026-12-29T03:56:18Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -20453,15 +20453,12 @@
   },
   "arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading/"
-   ],
+   "errors": [],
    "fingerprint": "8ac2e364fa2a51bb",
    "published_at": "2026-12-24T21:25:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arcade Vehicle Handling: Drift Physics, Collision Forgiveness and Track Reading"
   },
   "arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard": {
@@ -21488,15 +21485,12 @@
   },
   "arithmetic-geometric-progressions-term-formulas-series-sums-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/arithmetic-geometric-progressions-term-formulas-series-sums-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/arithmetic-geometric-progressions-term-formulas-series-sums-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/arithmetic-geometric-progressions-term-formulas-series-sums-limits/"
-   ],
+   "errors": [],
    "fingerprint": "9b2c5b3c86ef3b9f",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arithmetic and Geometric Progressions: Term Formulas, Series Sums and Growth Limits"
   },
   "arizona-sky-islands-jaguar-corridor": {
@@ -51167,15 +51161,12 @@
   },
   "captains-of-the-sands-pedro-bala-bahia-amado": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/captains-of-the-sands-pedro-bala-bahia-amado/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/captains-of-the-sands-pedro-bala-bahia-amado/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/captains-of-the-sands-pedro-bala-bahia-amado/"
-   ],
+   "errors": [],
    "fingerprint": "1726fff1d29c9a1a",
    "published_at": "2026-12-24T21:23:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Captains of the Sands and the Children the City Abandons: Pedro Bala and Bahia in Amado"
   },
   "captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues": {
@@ -57423,15 +57414,12 @@
   },
   "character-creator-design-appearance-options-identity-expression-default-bias": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/character-creator-design-appearance-options-identity-expression-default-bias/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/character-creator-design-appearance-options-identity-expression-default-bias/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/character-creator-design-appearance-options-identity-expression-default-bias/"
-   ],
+   "errors": [],
    "fingerprint": "83cc82069cc4bfb3",
    "published_at": "2026-12-24T21:25:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Character Creator Design: Appearance Options, Identity Expression and Default Bias"
   },
   "character-creators-and-gender-options-pronouns-voices-and-body-sliders-uncoupled": {
@@ -71145,15 +71133,12 @@
   },
   "complex-numbers-polar-form-modulus-argument-de-moivre-roots": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/complex-numbers-polar-form-modulus-argument-de-moivre-roots/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/complex-numbers-polar-form-modulus-argument-de-moivre-roots/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/complex-numbers-polar-form-modulus-argument-de-moivre-roots/"
-   ],
+   "errors": [],
    "fingerprint": "b40f21745fcf89c3",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Complex Numbers in Polar Form: Modulus, Argument, De Moivre Powers and Roots"
   },
   "complex-plasma-void-formation-under-microgravity-conditions": {
@@ -88124,15 +88109,12 @@
   },
   "determinants-matrix-inverses-signed-area-singularity-linear-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/determinants-matrix-inverses-signed-area-singularity-linear-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/determinants-matrix-inverses-signed-area-singularity-linear-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/determinants-matrix-inverses-signed-area-singularity-linear-systems/"
-   ],
+   "errors": [],
    "fingerprint": "97a4bfa8ef5a7a05",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Determinants and Matrix Inverses: Signed Area, Singularity and Linear Systems"
   },
   "determiners-quantifiers-english-system": {
@@ -95484,15 +95466,12 @@
   },
   "dungeon-affix-design-rotating-modifiers-timed-runs-group-composition": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-affix-design-rotating-modifiers-timed-runs-group-composition/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dungeon-affix-design-rotating-modifiers-timed-runs-group-composition/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dungeon-affix-design-rotating-modifiers-timed-runs-group-composition/"
-   ],
+   "errors": [],
    "fingerprint": "4b6cb896ac0b0209",
    "published_at": "2026-12-24T21:25:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dungeon Affix Design: Rotating Modifiers, Timed Runs and Group Composition"
   },
   "dungeon-finder-automated-group-formation-design": {
@@ -104599,15 +104578,12 @@
   },
   "english-zero-article-institutions-routines-transport-expressions": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-zero-article-institutions-routines-transport-expressions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-zero-article-institutions-routines-transport-expressions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-zero-article-institutions-routines-transport-expressions/"
-   ],
+   "errors": [],
    "fingerprint": "0bc4ba3d02ac7bed",
    "published_at": "2026-12-24T21:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Zero Article with Institutions Routines and Transport Expressions"
   },
   "engraxates-shoeshine-boys-city-streets-brazil-1900-1970": {
@@ -109903,15 +109879,12 @@
   },
   "extraction-shooter-design-stash-risk-extraction-points-gear-fear": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/extraction-shooter-design-stash-risk-extraction-points-gear-fear/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/extraction-shooter-design-stash-risk-extraction-points-gear-fear/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/extraction-shooter-design-stash-risk-extraction-points-gear-fear/"
-   ],
+   "errors": [],
    "fingerprint": "37bd075c00c8c180",
    "published_at": "2026-12-24T21:25:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Extraction Shooter Design: Stash Risk, Extraction Points and Gear Fear"
   },
   "extractive-reserve-rubber-tappers-brazil-nut-trees-geography-review": {
@@ -114800,15 +114773,12 @@
   },
   "fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options/"
-   ],
+   "errors": [],
    "fingerprint": "bbffc96080c0cae3",
    "published_at": "2026-12-24T21:25:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fighting Game Wakeup Pressure: Okizeme, Throw Breaks and Defensive Options"
   },
   "figueiredo-raposa-uvas-aesop-slavery-freedom": {
@@ -131443,15 +131413,12 @@
   },
   "graph-traversal-breadth-first-depth-first-topological-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-traversal-breadth-first-depth-first-topological-order/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-traversal-breadth-first-depth-first-topological-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-traversal-breadth-first-depth-first-topological-order/"
-   ],
+   "errors": [],
    "fingerprint": "40864cb4d6c36b92",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graph Traversal: Breadth-First Search, Depth-First Search and Topological Order"
   },
   "grapheme-colour-synaesthesia-perceptual-contents": {
@@ -136124,15 +136091,12 @@
   },
   "hamming-codes-parity-checks-minimum-distance-single-error-correction": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hamming-codes-parity-checks-minimum-distance-single-error-correction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/hamming-codes-parity-checks-minimum-distance-single-error-correction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/hamming-codes-parity-checks-minimum-distance-single-error-correction/"
-   ],
+   "errors": [],
    "fingerprint": "57cdf8c1df404fd6",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hamming Codes: Parity Checks, Minimum Distance and Single-Error Correction"
   },
   "hamming-golay-perfect-codes-sphere-packing-tiling-census": {
@@ -142761,15 +142725,12 @@
   },
   "horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys/"
-   ],
+   "errors": [],
    "fingerprint": "19577ad314c75b91",
    "published_at": "2026-12-24T21:25:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Horde Mode Direction: Spawn Budgets, Special Enemies and Recovery Valleys"
   },
   "horizontal-transfer-antibiotic-resistance-plasmids": {
@@ -144374,15 +144335,12 @@
   },
   "huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs/"
-   ],
+   "errors": [],
    "fingerprint": "23634f66a06e46d1",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Huffman Coding: Prefix Codes, Entropy Bounds and Compression Trade-offs"
   },
   "huffman-coding-shrinking-weather-station-readings-before-satellite-transmission": {
@@ -147086,15 +147044,12 @@
   },
   "iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management/"
-   ],
+   "errors": [],
    "fingerprint": "a55e04f38a195d17",
    "published_at": "2026-12-24T21:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Iceland Volcanic Eruptions Ash Aviation and Tourism Hazard Management"
   },
   "icelandic-birch-restoration": {
@@ -163712,15 +163667,12 @@
   },
   "left-hand-darkness-genly-estraven-gender-leguin": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/left-hand-darkness-genly-estraven-gender-leguin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/left-hand-darkness-genly-estraven-gender-leguin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/left-hand-darkness-genly-estraven-gender-leguin/"
-   ],
+   "errors": [],
    "fingerprint": "61b026db15858cd3",
    "published_at": "2026-12-24T21:23:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Left Hand of Darkness and the Envoy Who Misreads: Genly, Estraven, and Gender in Le Guin"
   },
   "left-handedness-school-correction-tool-design-recognition-sociology": {
@@ -188748,15 +188700,12 @@
   },
   "name-of-the-rose-william-adso-library-eco": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/name-of-the-rose-william-adso-library-eco/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/name-of-the-rose-william-adso-library-eco/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/name-of-the-rose-william-adso-library-eco/"
-   ],
+   "errors": [],
    "fingerprint": "c878a53bb232476c",
    "published_at": "2026-12-24T21:23:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Name of the Rose and the Library That Kills: William, Adso, and Signs in Eco"
   },
   "name-readers-vigil-lists-counting-deaths-that-statistics-flatten": {
@@ -193789,15 +193738,12 @@
   },
   "normal-distribution-standardisation-tail-areas-bell-curves-mislead": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/normal-distribution-standardisation-tail-areas-bell-curves-mislead/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/normal-distribution-standardisation-tail-areas-bell-curves-mislead/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/normal-distribution-standardisation-tail-areas-bell-curves-mislead/"
-   ],
+   "errors": [],
    "fingerprint": "0b0f16d61b167f84",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Normal Distribution: Standardisation, Tail Areas and When Bell Curves Mislead"
   },
   "normal-magic-squares-order-four-pandiagonal-associative-determinant-census": {
@@ -222932,15 +222878,12 @@
   },
   "public-key-cryptography-rsa-diffie-hellman-factoring-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/public-key-cryptography-rsa-diffie-hellman-factoring-assumptions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/public-key-cryptography-rsa-diffie-hellman-factoring-assumptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/public-key-cryptography-rsa-diffie-hellman-factoring-assumptions/"
-   ],
+   "errors": [],
    "fingerprint": "f55b86d55cac18f2",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Public-Key Cryptography: RSA, Diffie-Hellman Exchange and Factoring Assumptions"
   },
   "public-key-signatures-on-seed-swap-records-exchanged-by-gardeners": {
@@ -223951,15 +223894,12 @@
   },
   "pythagorean-theorem-right-triangles-converse-distance-integer-triples": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pythagorean-theorem-right-triangles-converse-distance-integer-triples/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/pythagorean-theorem-right-triangles-converse-distance-integer-triples/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/pythagorean-theorem-right-triangles-converse-distance-integer-triples/"
-   ],
+   "errors": [],
    "fingerprint": "37d052129b8f36ec",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Pythagorean Theorem: Right Triangles, Converse Tests, Distance and Integer Triples"
   },
   "pythagorean-triples-rope-triangle-right-angles": {
@@ -224232,15 +224172,12 @@
   },
   "quadratic-formula-discriminant-completing-square-root-behaviour": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quadratic-formula-discriminant-completing-square-root-behaviour/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/quadratic-formula-discriminant-completing-square-root-behaviour/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/quadratic-formula-discriminant-completing-square-root-behaviour/"
-   ],
+   "errors": [],
    "fingerprint": "591d069dd2a8cd8b",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Quadratic Formula: Discriminants, Completing the Square and Root Behaviour"
   },
   "quadratic-reciprocity-and-legendre-symbol-values-across-odd-primes": {
@@ -255888,15 +255825,12 @@
   },
   "sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying/"
-   ],
+   "errors": [],
    "fingerprint": "c0cfe9f68fead735",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Sine and Cosine Laws: Triangle Solutions, Ambiguous Cases and Surveying"
   },
   "sine-law-river-width-triangulation-baseline": {
@@ -272180,15 +272114,12 @@
   },
   "survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves/"
-   ],
+   "errors": [],
    "fingerprint": "8c43ec57fe5890d2",
    "published_at": "2026-12-24T21:25:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Survival Horror Sanity Systems: Perception Distortion, Safe Rooms and Scarce Saves"
   },
   "suspect-would-have-fled-woods-news-modalization": {
@@ -280714,15 +280645,12 @@
   },
   "threads-race-conditions-mutexes-deadlock-safe-shared-state": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/threads-race-conditions-mutexes-deadlock-safe-shared-state/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/threads-race-conditions-mutexes-deadlock-safe-shared-state/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/threads-race-conditions-mutexes-deadlock-safe-shared-state/"
-   ],
+   "errors": [],
    "fingerprint": "1b5b5f08676494b1",
    "published_at": "2026-12-24T21:27:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Threads and Race Conditions: Mutexes, Deadlock and Safe Shared State"
   },
   "threat-intelligence-analysts-english-indicator-confidence-warning-briefs": {
@@ -293015,15 +292943,12 @@
   },
   "vectors-dot-product-magnitude-angles-projections-work": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/vectors-dot-product-magnitude-angles-projections-work/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:56:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/vectors-dot-product-magnitude-angles-projections-work/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/vectors-dot-product-magnitude-angles-projections-work/"
-   ],
+   "errors": [],
    "fingerprint": "2f908a52b1bafe4f",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vectors and the Dot Product: Magnitude, Angles, Projections and Work"
   },
   "vedanta-self-inquiry-who-am-i": {
