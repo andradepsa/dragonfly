@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 14:54:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 15:26:04 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25870
+- catalogo_total: 25920
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 14:54:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20436
+- restantes: 20461
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20436
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20461
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS resting-eyes-by-gazing-toward-distant-rooftops-hourly
-- titulo: Resting eyes by gazing toward distant rooftops hourly
+### PASS pruning-lavender-stems-after-summer-blooms-fade
+- titulo: Pruning lavender stems after summer blooms fade
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/resting-eyes-by-gazing-toward-distant-rooftops-hourly/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-lavender-stems-after-summer-blooms-fade/
 - erro: nenhum
 
-### PASS rising-bread-dough-beneath-a-damp-tea-towel
-- titulo: Rising bread dough beneath a damp tea towel
+### PASS removing-limescale-crust-inside-an-electric-kettle
+- titulo: Removing limescale crust inside an electric kettle
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rising-bread-dough-beneath-a-damp-tea-towel/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-limescale-crust-inside-an-electric-kettle/
 - erro: nenhum
 
-### PASS roasting-garlic-heads-wrapped-in-parchment-parcels
-- titulo: Roasting garlic heads wrapped in parchment parcels
+### PASS sanding-a-sticking-wooden-drawer-runner-smooth
+- titulo: Sanding a sticking wooden drawer runner smooth
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/roasting-garlic-heads-wrapped-in-parchment-parcels/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sanding-a-sticking-wooden-drawer-runner-smooth/
 - erro: nenhum
 
-### PASS rotating-pantry-tins-so-older-cans-stand-ahead
-- titulo: Rotating pantry tins so older cans stand ahead
+### PASS staking-tall-helianthus-stems-against-summer-storms
+- titulo: Staking tall helianthus stems against summer storms
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rotating-pantry-tins-so-older-cans-stand-ahead/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-tall-helianthus-stems-against-summer-storms/
 - erro: nenhum
 
-### PASS scrubbing-hands-thoroughly-after-handling-raw-chicken
-- titulo: Scrubbing hands thoroughly after handling raw chicken
+### PASS tying-cucumber-vines-to-bamboo-canes-with-twine
+- titulo: Tying cucumber vines to bamboo canes with twine
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/scrubbing-hands-thoroughly-after-handling-raw-chicken/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-cucumber-vines-to-bamboo-canes-with-twine/
 - erro: nenhum
 
-### PASS skimming-foam-from-simmering-bone-broth-with-a-ladle
-- titulo: Skimming foam from simmering bone broth with a ladle
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/skimming-foam-from-simmering-bone-broth-with-a-ladle/
+### PASS active-learning-for-fossil-photograph-classification-in-museum-stores
+- titulo: Active learning for fossil photograph classification in museum stores
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-for-fossil-photograph-classification-in-museum-stores/
 - erro: nenhum
 
-### PASS snipping-spent-rose-heads-above-outward-buds
-- titulo: Snipping spent rose heads above outward buds
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/snipping-spent-rose-heads-above-outward-buds/
+### PASS approximate-nearest-neighbours-for-bird-song-archive-retrieval
+- titulo: Approximate nearest neighbours for bird song archive retrieval
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-nearest-neighbours-for-bird-song-archive-retrieval/
 - erro: nenhum
 
-### PASS soaking-paintbrushes-in-soapy-water-after-decorating-walls
-- titulo: Soaking paintbrushes in soapy water after decorating walls
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/soaking-paintbrushes-in-soapy-water-after-decorating-walls/
+### PASS backpressure-signalling-for-wildfire-camera-mesh-uplinks
+- titulo: Backpressure signalling for wildfire camera mesh uplinks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/backpressure-signalling-for-wildfire-camera-mesh-uplinks/
 - erro: nenhum
 
-### PASS soaking-tired-feet-in-warm-salted-water
-- titulo: Soaking tired feet in warm salted water
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/soaking-tired-feet-in-warm-salted-water/
+### PASS bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits
+- titulo: Bin packing for humanitarian relief pallet loading under weight limits
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits/
 - erro: nenhum
 
-### PASS sowing-radish-seeds-in-shallow-drills-between-lettuce
-- titulo: Sowing radish seeds in shallow drills between lettuce
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-radish-seeds-in-shallow-drills-between-lettuce/
+### PASS bloom-filters-for-duplicate-accession-screening-in-community-seed-banks
+- titulo: Bloom filters for duplicate accession screening in community seed banks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/
 - erro: nenhum
 
-### PASS splitting-crowded-hosta-crowns-in-early-spring
-- titulo: Splitting crowded hosta crowns in early spring
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-crowded-hosta-crowns-in-early-spring/
+### PASS byzantine-fault-tolerance-for-cooperative-grain-silo-receipts
+- titulo: Byzantine fault tolerance for cooperative grain silo receipts
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/
 - erro: nenhum
 
-### PASS sprouting-seed-potatoes-in-egg-boxes-near-glass
-- titulo: Sprouting seed potatoes in egg boxes near glass
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sprouting-seed-potatoes-in-egg-boxes-near-glass/
+### PASS cache-replacement-policies-for-offline-clinic-tablet-formularies
+- titulo: Cache replacement policies for offline clinic tablet formularies
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/
 - erro: nenhum
 
-### PASS steeping-loose-tea-leaves-in-a-warmed-ceramic-pot
-- titulo: Steeping loose tea leaves in a warmed ceramic pot
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/steeping-loose-tea-leaves-in-a-warmed-ceramic-pot/
+### PASS certificate-transparency-monitoring-for-municipal-permit-portals
+- titulo: Certificate transparency monitoring for municipal permit portals
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-transparency-monitoring-for-municipal-permit-portals/
 - erro: nenhum
 
-### PASS stretching-neck-muscles-gently-during-desk-work-breaks
-- titulo: Stretching neck muscles gently during desk work breaks
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-neck-muscles-gently-during-desk-work-breaks/
+### PASS circuit-breakers-for-payment-retries-at-market-stall-terminals
+- titulo: Circuit breakers for payment retries at market stall terminals
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/
 - erro: nenhum
 
-### PASS swapping-a-cracked-toilet-seat-using-wing-nuts
-- titulo: Swapping a cracked toilet seat using wing nuts
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/swapping-a-cracked-toilet-seat-using-wing-nuts/
+### PASS columnar-storage-for-orchard-yield-ledger-analytics-over-decades
+- titulo: Columnar storage for orchard yield ledger analytics over decades
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/
 - erro: nenhum
 
-### PASS tempering-mustard-seeds-in-hot-oil-for-dal
-- titulo: Tempering mustard seeds in hot oil for dal
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tempering-mustard-seeds-in-hot-oil-for-dal/
+### PASS consistent-hashing-for-mirror-placement-in-community-radio-archives
+- titulo: Consistent hashing for mirror placement in community radio archives
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/
 - erro: nenhum
 
-### PASS tightening-loose-door-hinges-with-longer-screws
-- titulo: Tightening loose door hinges with longer screws
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tightening-loose-door-hinges-with-longer-screws/
+### PASS constraint-programming-for-examination-timetables-with-accessibility-needs
+- titulo: Constraint programming for examination timetables with accessibility needs
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/
 - erro: nenhum
 
-### PASS trimming-toenails-straight-across-after-a-warm-shower
-- titulo: Trimming toenails straight across after a warm shower
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-toenails-straight-across-after-a-warm-shower/
+### PASS count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry
+- titulo: Count min sketches for burst accounting in harbour crane telemetry
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/
 - erro: nenhum
 
-### PASS tucking-straw-around-strawberry-plants-before-ripening
-- titulo: Tucking straw around strawberry plants before ripening
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tucking-straw-around-strawberry-plants-before-ripening/
+### PASS crdt-editing-for-offline-field-archaeology-notebooks
+- titulo: CRDT editing for offline field archaeology notebooks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-editing-for-offline-field-archaeology-notebooks/
 - erro: nenhum
 
-### PASS vacuuming-condenser-coils-behind-a-kitchen-appliance
-- titulo: Vacuuming condenser coils behind a kitchen appliance
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/vacuuming-condenser-coils-behind-a-kitchen-appliance/
+### PASS deadlock-detection-in-automated-warehouse-shuttle-fleets
+- titulo: Deadlock detection in automated warehouse shuttle fleets
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/
 - erro: nenhum
 
-### PASS warming-tortillas-on-a-dry-cast-iron-comal
-- titulo: Warming tortillas on a dry cast iron comal
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/warming-tortillas-on-a-dry-cast-iron-comal/
+### PASS differential-privacy-for-bus-passenger-origin-destination-counts
+- titulo: Differential privacy for bus passenger origin destination counts
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-for-bus-passenger-origin-destination-counts/
 - erro: nenhum
 
-### PASS watching-a-sleeping-baby-breathe-during-afternoon-naps
-- titulo: Watching a sleeping baby breathe during afternoon naps
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/watching-a-sleeping-baby-breathe-during-afternoon-naps/
+### PASS dns-prefetching-for-weather-kiosks-in-mountain-refuges
+- titulo: DNS prefetching for weather kiosks in mountain refuges
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/
 - erro: nenhum
 
-### PASS zesting-lemons-over-ricotta-pancakes-at-breakfast
-- titulo: Zesting lemons over ricotta pancakes at breakfast
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/zesting-lemons-over-ricotta-pancakes-at-breakfast/
+### PASS event-sourcing-for-museum-loan-provenance-tracking
+- titulo: Event sourcing for museum loan provenance tracking
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/event-sourcing-for-museum-loan-provenance-tracking/
 - erro: nenhum
 
-### PASS cooling-a-sponge-cake-upside-down-on-a-rack
-- titulo: Cooling a sponge cake upside down on a rack
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooling-a-sponge-cake-upside-down-on-a-rack/
+### PASS fair-queueing-for-shared-telescope-image-transfers-between-observatories
+- titulo: Fair queueing for shared telescope image transfers between observatories
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/
 - erro: nenhum
 
-### PASS harvesting-courgettes-young-before-seeds-harden-inside
-- titulo: Harvesting courgettes young before seeds harden inside
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/harvesting-courgettes-young-before-seeds-harden-inside/
+### PASS garbage-collection-tuning-for-lottery-draw-result-systems
+- titulo: Garbage collection tuning for lottery draw result systems
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-tuning-for-lottery-draw-result-systems/
 - erro: nenhum

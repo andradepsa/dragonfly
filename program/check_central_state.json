@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25870,
+  "catalog_total": 25920,
   "checked_total": 24472,
-  "failed": 19026,
-  "passed": 5446,
-  "remaining_never_checked": 1398,
-  "updated_at": "2026-12-29T17:54:30Z"
+  "failed": 19001,
+  "passed": 5471,
+  "remaining_never_checked": 1448,
+  "updated_at": "2026-12-29T18:26:04Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6488,15 +6488,12 @@
   },
   "active-learning-for-fossil-photograph-classification-in-museum-stores": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-for-fossil-photograph-classification-in-museum-stores/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-for-fossil-photograph-classification-in-museum-stores/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-for-fossil-photograph-classification-in-museum-stores/"
-   ],
+   "errors": [],
    "fingerprint": "d114ed6363389dd9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Active learning for fossil photograph classification in museum stores"
   },
   "active-learning-physics-classrooms": {
@@ -19453,15 +19450,12 @@
   },
   "approximate-nearest-neighbours-for-bird-song-archive-retrieval": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-nearest-neighbours-for-bird-song-archive-retrieval/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-nearest-neighbours-for-bird-song-archive-retrieval/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-nearest-neighbours-for-bird-song-archive-retrieval/"
-   ],
+   "errors": [],
    "fingerprint": "5769e6cf21b52618",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Approximate nearest neighbours for bird song archive retrieval"
   },
   "approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities": {
@@ -27349,15 +27343,12 @@
   },
   "backpressure-signalling-for-wildfire-camera-mesh-uplinks": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/backpressure-signalling-for-wildfire-camera-mesh-uplinks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/backpressure-signalling-for-wildfire-camera-mesh-uplinks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/backpressure-signalling-for-wildfire-camera-mesh-uplinks/"
-   ],
+   "errors": [],
    "fingerprint": "18624245e9906c30",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Backpressure signalling for wildfire camera mesh uplinks"
   },
   "backup-restoration-testers-english-recovery-objectives-isolated-restores": {
@@ -35637,15 +35628,12 @@
   },
   "bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits/"
-   ],
+   "errors": [],
    "fingerprint": "861bbb6beae4bc96",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bin packing for humanitarian relief pallet loading under weight limits"
   },
   "binary-asteroid-spin-up-by-thermal-torque-and-equatorial-ridge-growth": {
@@ -38407,15 +38395,12 @@
   },
   "bloom-filters-for-duplicate-accession-screening-in-community-seed-banks": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/"
-   ],
+   "errors": [],
    "fingerprint": "15361fb8e8785524",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bloom filters for duplicate accession screening in community seed banks"
   },
   "bloom-filters-probabilistic-membership": {
@@ -46799,15 +46784,12 @@
   },
   "byzantine-fault-tolerance-for-cooperative-grain-silo-receipts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/"
-   ],
+   "errors": [],
    "fingerprint": "80ff1167dd9b3778",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Byzantine fault tolerance for cooperative grain silo receipts"
   },
   "byzantine-grain-convoys-and-constantinople-bread-ration-lists": {
@@ -47353,15 +47335,12 @@
   },
   "cache-replacement-policies-for-offline-clinic-tablet-formularies": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/"
-   ],
+   "errors": [],
    "fingerprint": "b2c74b8f8226e04c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cache replacement policies for offline clinic tablet formularies"
   },
   "cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage": {
@@ -55680,15 +55659,12 @@
   },
   "certificate-transparency-monitoring-for-municipal-permit-portals": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-transparency-monitoring-for-municipal-permit-portals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-transparency-monitoring-for-municipal-permit-portals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-transparency-monitoring-for-municipal-permit-portals/"
-   ],
+   "errors": [],
    "fingerprint": "9e8be75b5ebe10d9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Certificate transparency monitoring for municipal permit portals"
   },
   "certified-timber-lots-bidding-clear-cut-cards": {
@@ -61546,15 +61522,12 @@
   },
   "circuit-breakers-for-payment-retries-at-market-stall-terminals": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/"
-   ],
+   "errors": [],
    "fingerprint": "2fbdb7d4e767b113",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Circuit breakers for payment retries at market stall terminals"
   },
   "circuit-breakers-stopping-retry-storms-when-a-payment-gateway-slows-down": {
@@ -67495,15 +67468,12 @@
   },
   "columnar-storage-for-orchard-yield-ledger-analytics-over-decades": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/"
-   ],
+   "errors": [],
    "fingerprint": "7aaa1f7e408db56d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Columnar storage for orchard yield ledger analytics over decades"
   },
   "columnar-storage-vectorised-execution-design-tradeoffs-decision-criteria": {
@@ -72462,15 +72432,12 @@
   },
   "consistent-hashing-for-mirror-placement-in-community-radio-archives": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/"
-   ],
+   "errors": [],
    "fingerprint": "48dc1e72f4e0f82a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Consistent hashing for mirror placement in community radio archives"
   },
   "consistent-hashing-placing-avatar-images-across-a-game-asset-cluster": {
@@ -72798,15 +72765,12 @@
   },
   "constraint-programming-for-examination-timetables-with-accessibility-needs": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/"
-   ],
+   "errors": [],
    "fingerprint": "50c67fc654f7c72f",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Constraint programming for examination timetables with accessibility needs"
   },
   "constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors": {
@@ -76695,15 +76659,12 @@
   },
   "count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/"
-   ],
+   "errors": [],
    "fingerprint": "35fd2e42c5f2f9e8",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Count min sketches for burst accounting in harbour crane telemetry"
   },
   "count-sketch-estimates-of-heavy-hitters-in-water-meter-pulse-streams": {
@@ -77860,15 +77821,12 @@
   },
   "crdt-editing-for-offline-field-archaeology-notebooks": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-editing-for-offline-field-archaeology-notebooks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-editing-for-offline-field-archaeology-notebooks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-editing-for-offline-field-archaeology-notebooks/"
-   ],
+   "errors": [],
    "fingerprint": "30e8ad2ed0075e5a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "CRDT editing for offline field archaeology notebooks"
   },
   "crdt-text-merging-for-shared-laboratory-notebooks-at-remote-stations": {
@@ -83492,15 +83450,12 @@
   },
   "deadlock-detection-in-automated-warehouse-shuttle-fleets": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/"
-   ],
+   "errors": [],
    "fingerprint": "f322e3821cef3ad5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deadlock detection in automated warehouse shuttle fleets"
   },
   "deadlock-detection-when-two-database-transactions-lock-accounts-in-opposite-order": {
@@ -88409,15 +88364,12 @@
   },
   "differential-privacy-for-bus-passenger-origin-destination-counts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-for-bus-passenger-origin-destination-counts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-for-bus-passenger-origin-destination-counts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-for-bus-passenger-origin-destination-counts/"
-   ],
+   "errors": [],
    "fingerprint": "5890d5559cd92ab3",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Differential privacy for bus passenger origin destination counts"
   },
   "differential-privacy-protects-individuals-in-aggregate-statistics": {
@@ -90838,15 +90790,12 @@
   },
   "dns-prefetching-for-weather-kiosks-in-mountain-refuges": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/"
-   ],
+   "errors": [],
    "fingerprint": "b41f91b12a735bcf",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "DNS prefetching for weather kiosks in mountain refuges"
   },
   "dns-resolution-recursive-queries-caching-ttl-record-types": {
@@ -107091,15 +107040,12 @@
   },
   "event-sourcing-for-museum-loan-provenance-tracking": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/event-sourcing-for-museum-loan-provenance-tracking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/event-sourcing-for-museum-loan-provenance-tracking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/event-sourcing-for-museum-loan-provenance-tracking/"
-   ],
+   "errors": [],
    "fingerprint": "50e93fc8ceab8d74",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Event sourcing for museum loan provenance tracking"
   },
   "event-sourcing-rebuilding-account-balances-from-immutable-deposit-and-withdrawal-events": {
@@ -109133,15 +109079,12 @@
   },
   "fair-queueing-for-shared-telescope-image-transfers-between-observatories": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/"
-   ],
+   "errors": [],
    "fingerprint": "4720a0929f47d18a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fair queueing for shared telescope image transfers between observatories"
   },
   "fair-trade-auditors-farm-inspections-paperwork-proving-ethical-production": {
@@ -122621,15 +122564,12 @@
   },
   "garbage-collection-tuning-for-lottery-draw-result-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-tuning-for-lottery-draw-result-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-tuning-for-lottery-draw-result-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-tuning-for-lottery-draw-result-systems/"
-   ],
+   "errors": [],
    "fingerprint": "1431feeb93eb760b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Garbage collection tuning for lottery draw result systems"
   },
   "garbage-collector-pause-budgets-for-theatre-lighting-control-consoles": {
@@ -219359,15 +219299,12 @@
   },
   "pruning-lavender-stems-after-summer-blooms-fade": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-lavender-stems-after-summer-blooms-fade/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-lavender-stems-after-summer-blooms-fade/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-lavender-stems-after-summer-blooms-fade/"
-   ],
+   "errors": [],
    "fingerprint": "c7eda213aa59c9d4",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pruning lavender stems after summer blooms fade"
   },
   "pruning-rose-canes-above-an-outward-bud-in-early-spring": {
@@ -228852,15 +228789,12 @@
   },
   "removing-limescale-crust-inside-an-electric-kettle": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-limescale-crust-inside-an-electric-kettle/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-limescale-crust-inside-an-electric-kettle/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-limescale-crust-inside-an-electric-kettle/"
-   ],
+   "errors": [],
    "fingerprint": "f51f4865c9497f83",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Removing limescale crust inside an electric kettle"
   },
   "renamed-street-delivery-apps-old-name-maps": {
@@ -239824,15 +239758,12 @@
   },
   "sanding-a-sticking-wooden-drawer-runner-smooth": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sanding-a-sticking-wooden-drawer-runner-smooth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sanding-a-sticking-wooden-drawer-runner-smooth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sanding-a-sticking-wooden-drawer-runner-smooth/"
-   ],
+   "errors": [],
    "fingerprint": "2af895707906914c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sanding a sticking wooden drawer runner smooth"
   },
   "sanding-oak-boards-before-applying-hardwax-oil-with-a-cloth-pad": {
@@ -261618,15 +261549,12 @@
   },
   "staking-tall-helianthus-stems-against-summer-storms": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-tall-helianthus-stems-against-summer-storms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-tall-helianthus-stems-against-summer-storms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-tall-helianthus-stems-against-summer-storms/"
-   ],
+   "errors": [],
    "fingerprint": "1d72633994cae861",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Staking tall helianthus stems against summer storms"
   },
   "stale-bread-crumb-firming-through-starch-retrogradation-and-brief-reheating": {
@@ -284604,15 +284532,12 @@
   },
   "tying-cucumber-vines-to-bamboo-canes-with-twine": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-cucumber-vines-to-bamboo-canes-with-twine/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:26:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-cucumber-vines-to-bamboo-canes-with-twine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-cucumber-vines-to-bamboo-canes-with-twine/"
-   ],
+   "errors": [],
    "fingerprint": "05f68703fc993feb",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tying cucumber vines to bamboo canes with twine"
   },
   "type-ia-supernova-near-infrared-secondary-maximum-timing-and-nickel-mass": {

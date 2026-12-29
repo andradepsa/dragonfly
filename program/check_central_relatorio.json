@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 14:54:30 -03",
+  "gerado_em": "2026-12-29 15:26:04 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25870,
+    "catalogo_total": 25920,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20436
+    "restantes": 20461
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20436",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20461",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "resting-eyes-by-gazing-toward-distant-rooftops-hourly",
-      "title": "Resting eyes by gazing toward distant rooftops hourly",
+      "slug": "pruning-lavender-stems-after-summer-blooms-fade",
+      "title": "Pruning lavender stems after summer blooms fade",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/resting-eyes-by-gazing-toward-distant-rooftops-hourly/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-lavender-stems-after-summer-blooms-fade/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "rising-bread-dough-beneath-a-damp-tea-towel",
-      "title": "Rising bread dough beneath a damp tea towel",
+      "slug": "removing-limescale-crust-inside-an-electric-kettle",
+      "title": "Removing limescale crust inside an electric kettle",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rising-bread-dough-beneath-a-damp-tea-towel/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-limescale-crust-inside-an-electric-kettle/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "roasting-garlic-heads-wrapped-in-parchment-parcels",
-      "title": "Roasting garlic heads wrapped in parchment parcels",
+      "slug": "sanding-a-sticking-wooden-drawer-runner-smooth",
+      "title": "Sanding a sticking wooden drawer runner smooth",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/roasting-garlic-heads-wrapped-in-parchment-parcels/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sanding-a-sticking-wooden-drawer-runner-smooth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "rotating-pantry-tins-so-older-cans-stand-ahead",
-      "title": "Rotating pantry tins so older cans stand ahead",
+      "slug": "staking-tall-helianthus-stems-against-summer-storms",
+      "title": "Staking tall helianthus stems against summer storms",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rotating-pantry-tins-so-older-cans-stand-ahead/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-tall-helianthus-stems-against-summer-storms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "scrubbing-hands-thoroughly-after-handling-raw-chicken",
-      "title": "Scrubbing hands thoroughly after handling raw chicken",
+      "slug": "tying-cucumber-vines-to-bamboo-canes-with-twine",
+      "title": "Tying cucumber vines to bamboo canes with twine",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/scrubbing-hands-thoroughly-after-handling-raw-chicken/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-cucumber-vines-to-bamboo-canes-with-twine/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "skimming-foam-from-simmering-bone-broth-with-a-ladle",
-      "title": "Skimming foam from simmering bone broth with a ladle",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/skimming-foam-from-simmering-bone-broth-with-a-ladle/",
+      "slug": "active-learning-for-fossil-photograph-classification-in-museum-stores",
+      "title": "Active learning for fossil photograph classification in museum stores",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-for-fossil-photograph-classification-in-museum-stores/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "snipping-spent-rose-heads-above-outward-buds",
-      "title": "Snipping spent rose heads above outward buds",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/snipping-spent-rose-heads-above-outward-buds/",
+      "slug": "approximate-nearest-neighbours-for-bird-song-archive-retrieval",
+      "title": "Approximate nearest neighbours for bird song archive retrieval",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-nearest-neighbours-for-bird-song-archive-retrieval/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "soaking-paintbrushes-in-soapy-water-after-decorating-walls",
-      "title": "Soaking paintbrushes in soapy water after decorating walls",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soaking-paintbrushes-in-soapy-water-after-decorating-walls/",
+      "slug": "backpressure-signalling-for-wildfire-camera-mesh-uplinks",
+      "title": "Backpressure signalling for wildfire camera mesh uplinks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/backpressure-signalling-for-wildfire-camera-mesh-uplinks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "soaking-tired-feet-in-warm-salted-water",
-      "title": "Soaking tired feet in warm salted water",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soaking-tired-feet-in-warm-salted-water/",
+      "slug": "bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits",
+      "title": "Bin packing for humanitarian relief pallet loading under weight limits",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "sowing-radish-seeds-in-shallow-drills-between-lettuce",
-      "title": "Sowing radish seeds in shallow drills between lettuce",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-radish-seeds-in-shallow-drills-between-lettuce/",
+      "slug": "bloom-filters-for-duplicate-accession-screening-in-community-seed-banks",
+      "title": "Bloom filters for duplicate accession screening in community seed banks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "splitting-crowded-hosta-crowns-in-early-spring",
-      "title": "Splitting crowded hosta crowns in early spring",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-crowded-hosta-crowns-in-early-spring/",
+      "slug": "byzantine-fault-tolerance-for-cooperative-grain-silo-receipts",
+      "title": "Byzantine fault tolerance for cooperative grain silo receipts",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "sprouting-seed-potatoes-in-egg-boxes-near-glass",
-      "title": "Sprouting seed potatoes in egg boxes near glass",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sprouting-seed-potatoes-in-egg-boxes-near-glass/",
+      "slug": "cache-replacement-policies-for-offline-clinic-tablet-formularies",
+      "title": "Cache replacement policies for offline clinic tablet formularies",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "steeping-loose-tea-leaves-in-a-warmed-ceramic-pot",
-      "title": "Steeping loose tea leaves in a warmed ceramic pot",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/steeping-loose-tea-leaves-in-a-warmed-ceramic-pot/",
+      "slug": "certificate-transparency-monitoring-for-municipal-permit-portals",
+      "title": "Certificate transparency monitoring for municipal permit portals",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-transparency-monitoring-for-municipal-permit-portals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "stretching-neck-muscles-gently-during-desk-work-breaks",
-      "title": "Stretching neck muscles gently during desk work breaks",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-neck-muscles-gently-during-desk-work-breaks/",
+      "slug": "circuit-breakers-for-payment-retries-at-market-stall-terminals",
+      "title": "Circuit breakers for payment retries at market stall terminals",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "swapping-a-cracked-toilet-seat-using-wing-nuts",
-      "title": "Swapping a cracked toilet seat using wing nuts",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/swapping-a-cracked-toilet-seat-using-wing-nuts/",
+      "slug": "columnar-storage-for-orchard-yield-ledger-analytics-over-decades",
+      "title": "Columnar storage for orchard yield ledger analytics over decades",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "tempering-mustard-seeds-in-hot-oil-for-dal",
-      "title": "Tempering mustard seeds in hot oil for dal",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tempering-mustard-seeds-in-hot-oil-for-dal/",
+      "slug": "consistent-hashing-for-mirror-placement-in-community-radio-archives",
+      "title": "Consistent hashing for mirror placement in community radio archives",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "tightening-loose-door-hinges-with-longer-screws",
-      "title": "Tightening loose door hinges with longer screws",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tightening-loose-door-hinges-with-longer-screws/",
+      "slug": "constraint-programming-for-examination-timetables-with-accessibility-needs",
+      "title": "Constraint programming for examination timetables with accessibility needs",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "trimming-toenails-straight-across-after-a-warm-shower",
-      "title": "Trimming toenails straight across after a warm shower",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-toenails-straight-across-after-a-warm-shower/",
+      "slug": "count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry",
+      "title": "Count min sketches for burst accounting in harbour crane telemetry",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "tucking-straw-around-strawberry-plants-before-ripening",
-      "title": "Tucking straw around strawberry plants before ripening",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tucking-straw-around-strawberry-plants-before-ripening/",
+      "slug": "crdt-editing-for-offline-field-archaeology-notebooks",
+      "title": "CRDT editing for offline field archaeology notebooks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-editing-for-offline-field-archaeology-notebooks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "vacuuming-condenser-coils-behind-a-kitchen-appliance",
-      "title": "Vacuuming condenser coils behind a kitchen appliance",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vacuuming-condenser-coils-behind-a-kitchen-appliance/",
+      "slug": "deadlock-detection-in-automated-warehouse-shuttle-fleets",
+      "title": "Deadlock detection in automated warehouse shuttle fleets",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "warming-tortillas-on-a-dry-cast-iron-comal",
-      "title": "Warming tortillas on a dry cast iron comal",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/warming-tortillas-on-a-dry-cast-iron-comal/",
+      "slug": "differential-privacy-for-bus-passenger-origin-destination-counts",
+      "title": "Differential privacy for bus passenger origin destination counts",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-for-bus-passenger-origin-destination-counts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "watching-a-sleeping-baby-breathe-during-afternoon-naps",
-      "title": "Watching a sleeping baby breathe during afternoon naps",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/watching-a-sleeping-baby-breathe-during-afternoon-naps/",
+      "slug": "dns-prefetching-for-weather-kiosks-in-mountain-refuges",
+      "title": "DNS prefetching for weather kiosks in mountain refuges",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "zesting-lemons-over-ricotta-pancakes-at-breakfast",
-      "title": "Zesting lemons over ricotta pancakes at breakfast",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/zesting-lemons-over-ricotta-pancakes-at-breakfast/",
+      "slug": "event-sourcing-for-museum-loan-provenance-tracking",
+      "title": "Event sourcing for museum loan provenance tracking",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/event-sourcing-for-museum-loan-provenance-tracking/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "cooling-a-sponge-cake-upside-down-on-a-rack",
-      "title": "Cooling a sponge cake upside down on a rack",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooling-a-sponge-cake-upside-down-on-a-rack/",
+      "slug": "fair-queueing-for-shared-telescope-image-transfers-between-observatories",
+      "title": "Fair queueing for shared telescope image transfers between observatories",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "harvesting-courgettes-young-before-seeds-harden-inside",
-      "title": "Harvesting courgettes young before seeds harden inside",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/harvesting-courgettes-young-before-seeds-harden-inside/",
+      "slug": "garbage-collection-tuning-for-lottery-draw-result-systems",
+      "title": "Garbage collection tuning for lottery draw result systems",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-tuning-for-lottery-draw-result-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
