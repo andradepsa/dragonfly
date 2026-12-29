@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25533,
+  "catalog_total": 25535,
   "checked_total": 24472,
-  "failed": 19463,
-  "passed": 5009,
-  "remaining_never_checked": 1061,
-  "updated_at": "2026-12-29T11:03:30Z"
+  "failed": 19445,
+  "passed": 5027,
+  "remaining_never_checked": 1063,
+  "updated_at": "2026-12-29T11:11:02Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13644,7 +13644,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T11:03:30Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -13731,15 +13731,12 @@
   },
   "ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry/"
-   ],
+   "errors": [],
    "fingerprint": "becfb56ada2abfae",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ambrosetti Rabinowitz mountain pass theorem and saddle point geometry"
   },
   "ambulance-drivers-annotate-flood-maps-with-streets-that-vanish-under-brown-water": {
@@ -23960,15 +23957,12 @@
   },
   "atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "8d538a81a1bf6376",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Atiyah Singer index theorem and elliptic operators on compact manifolds"
   },
   "atlantic-bluefin-tuna-warm-blood-ocean-crossings-and-quota-recovery": {
@@ -31455,7 +31449,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T11:03:30Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -37045,15 +37039,12 @@
   },
   "bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "b3d8b6e19749c6cf",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bishop Phelps theorem and support points on convex sets in normed spaces"
   },
   "bismarck-social-insurance-sickness-accident-pensions-1883-1889": {
@@ -40888,15 +40879,12 @@
   },
   "borel-cantelli-lemmas-and-almost-sure-convergence-of-events": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/borel-cantelli-lemmas-and-almost-sure-convergence-of-events/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/borel-cantelli-lemmas-and-almost-sure-convergence-of-events/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/borel-cantelli-lemmas-and-almost-sure-convergence-of-events/"
-   ],
+   "errors": [],
    "fingerprint": "bc75734874c216a0",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borel Cantelli lemmas and almost sure convergence of events"
   },
   "borel-regulator-maps-and-k-groups-of-number-rings": {
@@ -45663,15 +45651,12 @@
   },
   "burkholder-davis-gundy-inequalities-and-martingale-square-functions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/burkholder-davis-gundy-inequalities-and-martingale-square-functions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/burkholder-davis-gundy-inequalities-and-martingale-square-functions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/burkholder-davis-gundy-inequalities-and-martingale-square-functions/"
-   ],
+   "errors": [],
    "fingerprint": "665edd8c62be2076",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Burkholder Davis Gundy inequalities and martingale square functions"
   },
   "burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava": {
@@ -77931,15 +77916,12 @@
   },
   "crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations/"
-   ],
+   "errors": [],
    "fingerprint": "9d29e97198dccde6",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crandall Rabinowitz bifurcation theorem and simple eigenvalue crossing in nonlinear equations"
   },
   "crane-boom-luffing-rope-tension-and-load-radius-chart-limits": {
@@ -92201,15 +92183,12 @@
   },
   "doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability/"
-   ],
+   "errors": [],
    "fingerprint": "d89b48c437049c5c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Doob optional stopping theorem and bounded martingale sampling in probability"
   },
   "doom-modding-culture-first-person-shooters": {
@@ -94459,15 +94438,12 @@
   },
   "duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry/"
-   ],
+   "errors": [],
    "fingerprint": "0134f36c2a379cf3",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Duistermaat Heckman theorem and moment map measures in symplectic geometry"
   },
   "dumbarton-oaks-1944-security-council-veto-design": {
@@ -94590,15 +94566,12 @@
   },
   "dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "ebf96d8ba3dc72c1",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dunford Pettis theorem and weak compactness criteria in Banach spaces"
   },
   "dung-beetle-celestial-navigation-ball-rolling": {
@@ -97699,15 +97672,12 @@
   },
   "ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "bb7935e3d48d6cca",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ekeland variational principle and perturbed minimization in complete metric spaces"
   },
   "ekg-sequence-prime-delay-census-two-hundred-thousand": {
@@ -105237,15 +105207,12 @@
   },
   "erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics/"
-   ],
+   "errors": [],
    "fingerprint": "9f275d04118a5915",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Erdos Ko Rado theorem and intersecting families of subsets in combinatorics"
   },
   "erdos-szekeres-monotone-subsequences-and-patience-sorting-piles": {
@@ -110910,7 +110877,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T11:03:30Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -123869,15 +123836,12 @@
   },
   "gating-backtracking-metroidvania-level-design-ability-keys-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gating-backtracking-metroidvania-level-design-ability-keys-memory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gating-backtracking-metroidvania-level-design-ability-keys-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gating-backtracking-metroidvania-level-design-ability-keys-memory/"
-   ],
+   "errors": [],
    "fingerprint": "6438601b2a7a5a38",
    "published_at": "2026-12-24T10:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gating and Backtracking in Metroidvania Level Design: Ability Keys and Spatial Memory"
   },
   "gattermann-koch-formylation-of-toluene-toward-tolualdehyde-under-carbon-monoxide": {
@@ -130451,15 +130415,12 @@
   },
   "graphon-limits-and-homomorphism-densities-in-dense-graph-sequences": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graphon-limits-and-homomorphism-densities-in-dense-graph-sequences/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/graphon-limits-and-homomorphism-densities-in-dense-graph-sequences/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/graphon-limits-and-homomorphism-densities-in-dense-graph-sequences/"
-   ],
+   "errors": [],
    "fingerprint": "8785665661b3962c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graphon limits and homomorphism densities in dense graph sequences"
   },
   "grappling-hook-traversal-momentum-swing-physics-platformers": {
@@ -132187,15 +132148,12 @@
   },
   "gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds/"
-   ],
+   "errors": [],
    "fingerprint": "71d0cd3fa99ae0f4",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gromov compactness theorem and convergence of metric spaces under curvature bounds"
   },
   "gromov-hyperbolic-groups-and-boundary-homeomorphisms-under-quasi-isometry": {
@@ -174574,7 +174532,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T11:03:30Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -211706,15 +211664,12 @@
   },
   "playable-tutorials-player-onboarding-teaching-mechanics-safe-failure": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/playable-tutorials-player-onboarding-teaching-mechanics-safe-failure/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/playable-tutorials-player-onboarding-teaching-mechanics-safe-failure/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/playable-tutorials-player-onboarding-teaching-mechanics-safe-failure/"
-   ],
+   "errors": [],
    "fingerprint": "1b4e9a99dad0c445",
    "published_at": "2026-12-24T10:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Playable Tutorials and Player Onboarding: Teaching Mechanics Through Safe Failure"
   },
   "player-burnout-esports-career-longevity": {
@@ -259138,15 +259093,12 @@
   },
   "sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse/"
-   ],
+   "errors": [],
    "fingerprint": "baa67abcb2d7c18f",
    "published_at": "2026-12-24T10:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sources and Sinks in Colony Simulation Economies: Scarcity, Stockpiles and Collapse"
   },
   "sourdough-lactobacilli-acidification-bread-flavour": {
@@ -267784,15 +267736,12 @@
   },
   "suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories/"
-   ],
+   "errors": [],
    "fingerprint": "5858aa2cb18873ec",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Suffix array construction for viral genome kmer indexing in outbreak laboratories"
   },
   "suffix-array-construction-memory-tradeoffs-for-a-newspaper-text-archive": {
@@ -281102,7 +281051,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T11:03:30Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -282660,15 +282609,12 @@
   },
   "trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend/"
-   ],
+   "errors": [],
    "fingerprint": "72a7988d6daa1aab",
    "published_at": "2026-12-24T10:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trap detection checks in horror exploration games: Why players hoard resources they never spend"
   },
   "trap-jaw-ant-mandible-strikes-powered-by-latch-mediated-spring-actuation": {
@@ -285143,7 +285089,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T11:03:30Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295833,7 +295779,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T11:03:30Z",
+   "checked_at": "2026-12-29T11:11:02Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

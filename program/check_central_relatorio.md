@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 08:03:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 08:11:02 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25533
+- catalogo_total: 25535
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 08:03:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20529
+- restantes: 20513
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20529
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20513
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 08:03:30 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts
-- titulo: Raft snapshot transfer for lighthouse controller configuration replication along rocky coasts
+### PASS suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories
+- titulo: Suffix array construction for viral genome kmer indexing in outbreak laboratories
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-array-construction-for-viral-genome-kmer-indexing-in-outbreak-laboratories/
 - erro: nenhum
 
-### PASS reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows
-- titulo: Reed Solomon erasure coding for polar station data vault replication over satellite windows
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows/
+### PASS trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend
+- titulo: Trap detection checks in horror exploration games: Why players hoard resources they never spend
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/trap-detection-checks-in-horror-exploration-games-why-players-hoard-resources-they-never-spend/
 - erro: nenhum
 
-### PASS reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments
-- titulo: Reservoir sampling for river turbidity probe telemetry on upland catchments
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments/
+### PASS playable-tutorials-player-onboarding-teaching-mechanics-safe-failure
+- titulo: Playable Tutorials and Player Onboarding: Teaching Mechanics Through Safe Failure
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/playable-tutorials-player-onboarding-teaching-mechanics-safe-failure/
 - erro: nenhum
 
-### PASS reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches
-- titulo: Reverse compensation sequencing for interlibrary loan fulfilment across county branches
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches/
+### PASS gating-backtracking-metroidvania-level-design-ability-keys-memory
+- titulo: Gating and Backtracking in Metroidvania Level Design: Ability Keys and Spatial Memory
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/gating-backtracking-metroidvania-level-design-ability-keys-memory/
 - erro: nenhum
 
-### PASS secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification
-- titulo: Secure enclave attestation for electronic ballot box controller software verification
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification/
+### PASS sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse
+- titulo: Sources and Sinks in Colony Simulation Economies: Scarcity, Stockpiles and Collapse
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/sources-sinks-colony-simulation-economies-scarcity-stockpiles-collapse/
 - erro: nenhum
 
-### PASS snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week
-- titulo: Snapshot isolation checks for examination marking grade entry during results week
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week/
+### PASS ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry
+- titulo: Ambrosetti Rabinowitz mountain pass theorem and saddle point geometry
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ambrosetti-rabinowitz-mountain-pass-theorem-and-saddle-point-geometry/
 - erro: nenhum
 
-### PASS stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics
-- titulo: Stride prefetch detection for genomic variant browser track loading in research clinics
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics/
+### PASS atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds
+- titulo: Atiyah Singer index theorem and elliptic operators on compact manifolds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/atiyah-singer-index-theorem-and-elliptic-operators-on-compact-manifolds/
 - erro: nenhum
 
-### PASS tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons
-- titulo: Tiered compaction scheduling for weather radar sweep archives during storm seasons
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons/
+### PASS bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces
+- titulo: Bishop Phelps theorem and support points on convex sets in normed spaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bishop-phelps-theorem-and-support-points-on-convex-sets-in-normed-spaces/
 - erro: nenhum
 
-### PASS tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets
-- titulo: TinyLFU cache admission for offline map tile caches on ambulance tablets
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets/
+### PASS borel-cantelli-lemmas-and-almost-sure-convergence-of-events
+- titulo: Borel Cantelli lemmas and almost sure convergence of events
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/borel-cantelli-lemmas-and-almost-sure-convergence-of-events/
 - erro: nenhum
 
-### PASS tls-session-ticket-rotation-for-bus-stop-display-controller-fleets
-- titulo: TLS session ticket rotation for bus stop display controller fleets
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-ticket-rotation-for-bus-stop-display-controller-fleets/
+### PASS burkholder-davis-gundy-inequalities-and-martingale-square-functions
+- titulo: Burkholder Davis Gundy inequalities and martingale square functions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/burkholder-davis-gundy-inequalities-and-martingale-square-functions/
 - erro: nenhum
 
-### PASS token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings
-- titulo: Token bucket rate limiting for livestock auction bidding gateways on market mornings
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings/
+### PASS crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations
+- titulo: Crandall Rabinowitz bifurcation theorem and simple eigenvalue crossing in nonlinear equations
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/crandall-rabinowitz-bifurcation-theorem-and-simple-eigenvalue-crossing-in-nonlinear-equations/
 - erro: nenhum
 
-### PASS vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation
-- titulo: Vector clock conflict resolution for offline midwife visit notes synchronisation
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation/
+### PASS doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability
+- titulo: Doob optional stopping theorem and bounded martingale sampling in probability
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/doob-optional-stopping-theorem-and-bounded-martingale-sampling-in-probability/
 - erro: nenhum
 
-### PASS work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters
-- titulo: Work stealing schedulers for satellite image tile processing across ground station clusters
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters/
+### PASS duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry
+- titulo: Duistermaat Heckman theorem and moment map measures in symplectic geometry
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/duistermaat-heckman-theorem-and-moment-map-measures-in-symplectic-geometry/
 - erro: nenhum
 
-### PASS write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions
-- titulo: Write ahead log compaction for railway signalling event recorders at rural junctions
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions/
+### PASS dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces
+- titulo: Dunford Pettis theorem and weak compactness criteria in Banach spaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dunford-pettis-theorem-and-weak-compactness-criteria-in-banach-spaces/
 - erro: nenhum
 
-### PASS corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing
-- titulo: Corpus reduction by coverage for protocol parsers in medical device testing
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing/
+### PASS ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces
+- titulo: Ekeland variational principle and perturbed minimization in complete metric spaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ekeland-variational-principle-and-perturbed-minimization-in-complete-metric-spaces/
 - erro: nenhum
 
-### PASS navigable-small-world-graphs-for-herbarium-specimen-image-retrieval
-- titulo: Navigable small world graphs for herbarium specimen image retrieval
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/navigable-small-world-graphs-for-herbarium-specimen-image-retrieval/
+### PASS erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics
+- titulo: Erdos Ko Rado theorem and intersecting families of subsets in combinatorics
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics/
 - erro: nenhum
 
-### PASS property-based-testing-generators-for-railway-fare-rule-engines
-- titulo: Property based testing generators for railway fare rule engines
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-generators-for-railway-fare-rule-engines/
+### PASS graphon-limits-and-homomorphism-densities-in-dense-graph-sequences
+- titulo: Graphon limits and homomorphism densities in dense graph sequences
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/graphon-limits-and-homomorphism-densities-in-dense-graph-sequences/
 - erro: nenhum
 
-### PASS quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios
-- titulo: QUIC connection migration for train passenger wifi session continuity between trackside radios
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios/
+### PASS gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds
+- titulo: Gromov compactness theorem and convergence of metric spaces under curvature bounds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-compactness-theorem-and-convergence-of-metric-spaces-under-curvature-bounds/
 - erro: nenhum
