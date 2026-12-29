@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 13:03:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 13:16:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25824
+- catalogo_total: 25825
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 13:03:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20540
+- restantes: 20516
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20540
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20516
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS climbing-perch-opercular-chambers-surviving-overland-drought-journeys
-- titulo: Climbing perch opercular chambers surviving overland drought journeys
+### PASS seadragon-concealment-appendages-swaying-among-kelp-canopy-growth
+- titulo: Seadragon concealment appendages swaying among kelp canopy growth
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/climbing-perch-opercular-chambers-surviving-overland-drought-journeys/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/seadragon-concealment-appendages-swaying-among-kelp-canopy-growth/
 - erro: nenhum
 
-### PASS clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally
-- titulo: Clubmoss strobili releasing spores from microphyll axils seasonally
+### PASS seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats
+- titulo: Seagrass meadow carbon burial beneath dense rhizome mats
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats/
 - erro: nenhum
 
-### PASS coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water
-- titulo: Coelacanth lipid rich swim bladder buoyancy in deep water
+### PASS shipworm-gut-symbionts-digesting-cellulose-from-bored-timber
+- titulo: Shipworm gut symbionts digesting cellulose from bored timber
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/shipworm-gut-symbionts-digesting-cellulose-from-bored-timber/
 - erro: nenhum
 
-### PASS coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts
-- titulo: Coral polyp skeleton deposition under aragonite saturation shifts
+### PASS silkworm-silk-protein-spinning-through-spinneret-duct-alignment
+- titulo: Silkworm silk protein spinning through spinneret duct alignment
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/silkworm-silk-protein-spinning-through-spinneret-duct-alignment/
 - erro: nenhum
 
-### PASS ephemeroptera-subimago-moult-enabling-brief-adult-mating-season
-- titulo: Ephemeroptera subimago moult enabling brief adult mating season
+### PASS slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths
+- titulo: Slime mould plasmodium network optimisation seeking shortest food paths
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ephemeroptera-subimago-moult-enabling-brief-adult-mating-season/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths/
 - erro: nenhum
 
-### PASS giant-sequoia-bark-insulating-cambium-during-crown-blazes
-- titulo: Giant sequoia bark insulating cambium during crown blazes
+### PASS smut-fungus-galls-replacing-cereal-grains-with-spore-masses
+- titulo: Smut fungus galls replacing cereal grains with spore masses
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/giant-sequoia-bark-insulating-cambium-during-crown-blazes/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/smut-fungus-galls-replacing-cereal-grains-with-spore-masses/
 - erro: nenhum
 
-### PASS horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage
-- titulo: Horsetail silica ridged stems resisting herbivore grazing damage
+### PASS snowshoe-hare-winter-whitening-under-photoperiod-control-signals
+- titulo: Snowshoe hare winter whitening under photoperiod control signals
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/snowshoe-hare-winter-whitening-under-photoperiod-control-signals/
 - erro: nenhum
 
-### PASS kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts
-- titulo: Kissing bug gut symbionts provisioning B vitamins to hosts
+### PASS squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly
+- titulo: Squid chromatophore radial muscles expanding pigment sacs rapidly
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly/
 - erro: nenhum
 
-### PASS lamprey-oral-disc-suction-rasping-host-tissue-for-blood
-- titulo: Lamprey oral disc suction rasping host tissue for blood
+### PASS synanceia-venom-spines-injecting-toxins-through-dorsal-grooves
+- titulo: Synanceia venom spines injecting toxins through dorsal grooves
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lamprey-oral-disc-suction-rasping-host-tissue-for-blood/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/synanceia-venom-spines-injecting-toxins-through-dorsal-grooves/
 - erro: nenhum
 
-### PASS lancelet-notochord-swimming-burrowing-in-coarse-sand-beds
-- titulo: Lancelet notochord swimming burrowing in coarse sand beds
+### PASS syngnathus-male-brood-pouch-nutrient-transfer-to-embryos
+- titulo: Syngnathus male brood pouch nutrient transfer to embryos
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lancelet-notochord-swimming-burrowing-in-coarse-sand-beds/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/syngnathus-male-brood-pouch-nutrient-transfer-to-embryos/
 - erro: nenhum
 
-### PASS lantern-photophore-countershading-erasing-silhouettes-viewed-from-below
-- titulo: Lantern photophore countershading erasing silhouettes viewed from below
+### PASS tunicate-siphon-currents-and-cellulose-tunic-construction
+- titulo: Tunicate siphon currents and cellulose tunic construction
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lantern-photophore-countershading-erasing-silhouettes-viewed-from-below/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tunicate-siphon-currents-and-cellulose-tunic-construction/
 - erro: nenhum
 
-### PASS mantis-raptorial-forelegs-folding-spines-around-captured-prey
-- titulo: Mantis raptorial forelegs folding spines around captured prey
+### PASS wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport
+- titulo: Wolf spider maternal egg sac carrying and spiderling transport
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mantis-raptorial-forelegs-folding-spines-around-captured-prey/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport/
 - erro: nenhum
 
-### PASS monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks
-- titulo: Monarch cardenolide sequestration deterring vertebrate predator attacks
+### PASS wollemi-pine-coppice-shoots-resprouting-after-blaze-damage
+- titulo: Wollemi pine coppice shoots resprouting after blaze damage
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-coppice-shoots-resprouting-after-blaze-damage/
 - erro: nenhum
 
-### PASS moss-protonema-threads-colonising-bare-damp-soil-surfaces
-- titulo: Moss protonema threads colonising bare damp soil surfaces
+### PASS yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress
+- titulo: Yeast cell aggregation settling protecting cells from ethanol stress
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/moss-protonema-threads-colonising-bare-damp-soil-surfaces/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress/
 - erro: nenhum
 
-### PASS moth-ear-ultrasound-evasion-triggering-diving-escape-responses
-- titulo: Moth ear ultrasound evasion triggering diving escape responses
+### PASS crinoid-feather-arms-trapping-plankton-from-passing-currents
+- titulo: Crinoid feather arms trapping plankton from passing currents
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/moth-ear-ultrasound-evasion-triggering-diving-escape-responses/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/crinoid-feather-arms-trapping-plankton-from-passing-currents/
 - erro: nenhum
 
-### PASS mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud
-- titulo: Mudskipper pelvic appendage crutching across exposed tidal mud
+### PASS endophyte-fungi-colonising-leaves-without-visible-disease-symptoms
+- titulo: Endophyte fungi colonising leaves without visible disease symptoms
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/endophyte-fungi-colonising-leaves-without-visible-disease-symptoms/
 - erro: nenhum
 
-### PASS odonate-nymph-rectal-gills-pumping-water-for-respiration
-- titulo: Odonate nymph rectal gills pumping water for respiration
+### PASS giant-clam-mantle-iridocytes-scattering-light-to-symbionts
+- titulo: Giant clam mantle iridocytes scattering light to symbionts
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/odonate-nymph-rectal-gills-pumping-water-for-respiration/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/giant-clam-mantle-iridocytes-scattering-light-to-symbionts/
 - erro: nenhum
 
-### PASS orb-weaver-web-tension-tuning-prey-vibration-signal-transmission
-- titulo: Orb weaver web tension tuning prey vibration signal transmission
+### PASS katydid-ear-tympana-tuning-ultrasound-bat-detection-sensitivity
+- titulo: Katydid ear tympana tuning ultrasound bat detection sensitivity
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/orb-weaver-web-tension-tuning-prey-vibration-signal-transmission/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/katydid-ear-tympana-tuning-ultrasound-bat-detection-sensitivity/
 - erro: nenhum
 
-### PASS oyster-reef-beds-clearing-estuarine-water-column-turbidity
-- titulo: Oyster reef beds clearing estuarine water column turbidity
+### PASS kelp-holdfast-anchoring-blades-against-storm-wave-drag
+- titulo: Kelp holdfast anchoring blades against storm wave drag
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/oyster-reef-beds-clearing-estuarine-water-column-turbidity/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/kelp-holdfast-anchoring-blades-against-storm-wave-drag/
 - erro: nenhum
 
-### PASS portuguese-man-o-war-gas-sac-sailing-across-surface-currents
-- titulo: Portuguese man o war gas sac sailing across surface currents
+### PASS plecoptera-nymph-gill-tufts-extracting-oxygen-from-cold-rapids
+- titulo: Plecoptera nymph gill tufts extracting oxygen from cold rapids
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/portuguese-man-o-war-gas-sac-sailing-across-surface-currents/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/plecoptera-nymph-gill-tufts-extracting-oxygen-from-cold-rapids/
 - erro: nenhum
 
-### PASS powdery-mildew-conidia-chains-spreading-across-leaf-surfaces
-- titulo: Powdery mildew conidia chains spreading across leaf surfaces
+### PASS polar-bear-guard-hairs-scattering-light-over-black-skin
+- titulo: Polar bear guard hairs scattering light over black skin
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/powdery-mildew-conidia-chains-spreading-across-leaf-surfaces/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/polar-bear-guard-hairs-scattering-light-over-black-skin/
 - erro: nenhum
 
-### PASS pterois-venomous-dorsal-rays-deterring-reef-predator-attacks
-- titulo: Pterois venomous dorsal rays deterring reef predator attacks
+### PASS quorum-sensing-autoinducers-coordinating-bacterial-luminescence-gene-expression
+- titulo: Quorum sensing autoinducers coordinating bacterial luminescence gene expression
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pterois-venomous-dorsal-rays-deterring-reef-predator-attacks/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/quorum-sensing-autoinducers-coordinating-bacterial-luminescence-gene-expression/
 - erro: nenhum
 
-### PASS rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells
-- titulo: Rust fungus haustoria siphoning nutrients from living host cells
+### PASS sand-dollar-lunule-slots-stabilising-bodies-in-surf-zones
+- titulo: Sand dollar lunule slots stabilising bodies in surf zones
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sand-dollar-lunule-slots-stabilising-bodies-in-surf-zones/
 - erro: nenhum
 
-### PASS saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues
-- titulo: Saltmarsh cordgrass aerenchyma oxygenating buried rhizome tissues
+### PASS sea-anemone-pedal-disc-adhesion-resisting-wave-surge-forces
+- titulo: Sea anemone pedal disc adhesion resisting wave surge forces
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-anemone-pedal-disc-adhesion-resisting-wave-surge-forces/
 - erro: nenhum
 
-### PASS sargassum-air-bladders-buoying-mats-across-atlantic-gyres
-- titulo: Sargassum air bladders buoying mats across Atlantic gyres
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sargassum-air-bladders-buoying-mats-across-atlantic-gyres/
+### PASS anselm-argues-being-beside-a-painter-sketching-an-unseen-tower
+- titulo: Anselm argues being beside a painter sketching an unseen tower
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-argues-being-beside-a-painter-sketching-an-unseen-tower/
 - erro: nenhum
