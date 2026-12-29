@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 00:33:23 -03",
+  "gerado_em": "2026-12-29 00:38:40 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25011,
+    "catalogo_total": 25022,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21089
+    "restantes": 21075
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21089",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21075",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "enemy-weak-point-design-armour-breaks-elemental-reactions-target-prioritisation",
-      "title": "Enemy Weak Point Design: Armour Breaks, Elemental Reactions and Target Prioritisation",
+      "slug": "you-own-nothing-digital-licences-delisting-fragile-ownership-games",
+      "title": "You Own Nothing: Digital Licences, Delisting and the Fragile Ownership of Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/enemy-weak-point-design-armour-breaks-elemental-reactions-target-prioritisation/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/you-own-nothing-digital-licences-delisting-fragile-ownership-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "merchant-haggling-design-price-anchors-loyalty-discounts-stock-scarcity",
-      "title": "Merchant Haggling Design: Price Anchors, Loyalty Discounts and Stock Scarcity",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/merchant-haggling-design-price-anchors-loyalty-discounts-stock-scarcity/",
+      "slug": "grading-apologies-from-desculpa-to-sinto-muito",
+      "title": "Grading Apologies from Desculpa to Sinto Muito",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/grading-apologies-from-desculpa-to-sinto-muito/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "procedural-quest-generation-objective-assembly-reward-scaling-narrative-coherence",
-      "title": "Procedural Quest Generation: Objective Assembly, Reward Scaling and Narrative Coherence",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-generation-objective-assembly-reward-scaling-narrative-coherence/",
+      "slug": "andar-plus-gerund-and-dispersed-activity",
+      "title": "Andar plus Gerund and Dispersed Activity",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/andar-plus-gerund-and-dispersed-activity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "social-stealth-design-disguises-suspicion-zones-witness-memory",
-      "title": "Social Stealth Design: Disguises, Suspicion Zones and Witness Memory",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/social-stealth-design-disguises-suspicion-zones-witness-memory/",
+      "slug": "arabic-loanwords-and-the-al-prefix-fossil",
+      "title": "Arabic Loanwords and the Al- Prefix Fossil",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/arabic-loanwords-and-the-al-prefix-fossil/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "status-effect-design-poison-stacks-cleansing-windows-resistance-curves",
-      "title": "Status Effect Design: Poison Stacks, Cleansing Windows and Resistance Curves",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/status-effect-design-poison-stacks-cleansing-windows-resistance-curves/",
+      "slug": "mesoclisis-as-a-surviving-formal-register-marker",
+      "title": "Mesoclisis as a Surviving Formal Register Marker",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/mesoclisis-as-a-surviving-formal-register-marker/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,85 @@
       "erros": []
     },
     {
-      "slug": "english-adjective-order-size-age-material-descriptive-writing",
-      "title": "English Adjective Order Size Age and Material in Descriptive Writing",
+      "slug": "narrow-focus-and-pitch-accents-on-constituents",
+      "title": "Narrow Focus and Pitch Accents on Constituents",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/narrow-focus-and-pitch-accents-on-constituents/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "portunhol-at-the-brazilian-uruguayan-border",
+      "title": "Portunhol at the Brazilian-Uruguayan Border",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portunhol-at-the-brazilian-uruguayan-border/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "proclisis-and-enclisis-as-atlantic-syntax-dividers",
+      "title": "Proclisis and Enclisis as Atlantic Syntax Dividers",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/proclisis-and-enclisis-as-atlantic-syntax-dividers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "voltar-a-plus-infinitive-and-presupposed-repetition",
+      "title": "Voltar A plus Infinitive and Presupposed Repetition",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-a-plus-infinitive-and-presupposed-repetition/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clitic-climbing-with-restructuring-verbs-in-european-portuguese",
+      "title": "Clitic Climbing with Restructuring Verbs in European Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/clitic-climbing-with-restructuring-verbs-in-european-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mobile-flashcards-notifications-and-microlearning-on-commutes",
+      "title": "Mobile Flashcards, Notifications and Microlearning on Commutes",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-adjective-order-size-age-material-descriptive-writing/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mobile-flashcards-notifications-and-microlearning-on-commutes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "atlas-mountains-snowpack-water-security-morocco",
-      "title": "Atlas Mountains Snowpack and Water Security in Morocco",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/atlas-mountains-snowpack-water-security-morocco/",
+      "slug": "book-reviews-plot-summary-and-evaluative-adjectives",
+      "title": "Book Reviews, Plot Summary and Evaluative Adjectives",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/book-reviews-plot-summary-and-evaluative-adjectives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "carpathian-forest-logging-wolves-rural-livelihoods-romania",
-      "title": "Carpathian Forest Logging Wolves and Rural Livelihoods in Romania",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/carpathian-forest-logging-wolves-rural-livelihoods-romania/",
+      "slug": "colour-terms-metaphor-and-evaluation-in-fashion-journalism",
+      "title": "Colour Terms, Metaphor and Evaluation in Fashion Journalism",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/colour-terms-metaphor-and-evaluation-in-fashion-journalism/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "galapagos-invasive-species-island-ecosystems-tourism-ecuador",
-      "title": "Galapagos Invasive Species Island Ecosystems and Tourism in Ecuador",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/galapagos-invasive-species-island-ecosystems-tourism-ecuador/",
+      "slug": "cover-letters-achievement-verbs-and-the-selling-of-experience",
+      "title": "Cover Letters, Achievement Verbs and the Selling of Experience",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cover-letters-achievement-verbs-and-the-selling-of-experience/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "linear-regression-least-squares-residuals-correlation-prediction",
-      "title": "Linear Regression: Least Squares, Residuals, Correlation and Prediction",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/linear-regression-least-squares-residuals-correlation-prediction/",
+      "slug": "refusals-postponement-and-softeners-in-invitations-between-friends",
+      "title": "Refusals, Postponement and Softeners in Invitations Between Friends",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/refusals-postponement-and-softeners-in-invitations-between-friends/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "permutations-combinations-counting-principles-arrangements-selections",
-      "title": "Permutations and Combinations: Counting Principles, Arrangements and Selections",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/permutations-combinations-counting-principles-arrangements-selections/",
+      "slug": "accent-intelligibility-and-comprehensibility-in-international-classrooms",
+      "title": "Accent, Intelligibility and Comprehensibility in International Classrooms",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/accent-intelligibility-and-comprehensibility-in-international-classrooms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "proof-by-induction-base-step-inductive-hypothesis-dominoes",
-      "title": "Proof by Induction: Base Step, Inductive Hypothesis and Falling Dominoes",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/proof-by-induction-base-step-inductive-hypothesis-dominoes/",
+      "slug": "comparative-constructions-and-the-rhetoric-of-product-reviews",
+      "title": "Comparative Constructions and the Rhetoric of Product Reviews",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/comparative-constructions-and-the-rhetoric-of-product-reviews/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "floating-point-ieee-754-rounding-precision-loss",
-      "title": "Floating Point and IEEE 754: Rounding, Precision and Loss",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/floating-point-ieee-754-rounding-precision-loss/",
+      "slug": "final-consonants-plural-endings-and-the-grammar-listeners-hear",
+      "title": "Final Consonants, Plural Endings and the Grammar Listeners Hear",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/final-consonants-plural-endings-and-the-grammar-listeners-hear/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "heaps-priority-queues-heapify-extract-min-scheduling",
-      "title": "Heaps and Priority Queues: Heapify, Extract-Min and Scheduling",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/heaps-priority-queues-heapify-extract-min-scheduling/",
+      "slug": "fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory",
+      "title": "Fronted Negative Phrases, Auxiliary Reversal and Rhetorical Emphasis in Oratory",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "radix-sort-counting-sort-linear-time-stability",
-      "title": "Radix Sort and Counting Sort: Linear Time, Digits and Stability",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/radix-sort-counting-sort-linear-time-stability/",
+      "slug": "podcast-introductions-signposting-and-listener-loyalty",
+      "title": "Podcast Introductions, Signposting and Listener Loyalty",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/podcast-introductions-signposting-and-listener-loyalty/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "tries-prefix-trees-autocomplete-memory-tradeoffs",
-      "title": "Tries and Prefix Trees: Autocomplete, Lookup and Memory Tradeoffs",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tries-prefix-trees-autocomplete-memory-tradeoffs/",
+      "slug": "world-englishes-local-norms-and-the-ownership-of-correctness",
+      "title": "World Englishes, Local Norms and the Ownership of Correctness",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/world-englishes-local-norms-and-the-ownership-of-correctness/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "union-find-disjoint-sets-path-compression-union-by-rank",
-      "title": "Union-Find: Disjoint Sets, Path Compression and Union by Rank",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/union-find-disjoint-sets-path-compression-union-by-rank/",
+      "slug": "multilingual-classrooms-translanguaging-and-the-use-of-home-languages",
+      "title": "Multilingual Classrooms, Translanguaging and the Use of Home Languages",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/multilingual-classrooms-translanguaging-and-the-use-of-home-languages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "avatars-on-stream-vtubers-persona-labour-game-spectatorship",
-      "title": "Avatars on Stream: VTubers, Persona Labour and Game Spectatorship",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/avatars-on-stream-vtubers-persona-labour-game-spectatorship/",
+      "slug": "technical-terms-in-nursing-handovers-and-the-risk-of-near-synonyms",
+      "title": "Technical Terms in Nursing Handovers and the Risk of Near-Synonyms",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/technical-terms-in-nursing-handovers-and-the-risk-of-near-synonyms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "cozy-as-market-wholesome-games-cottagecore-soft-aesthetic-economy",
-      "title": "Cozy as a Market: Wholesome Games, Cottagecore and the Soft Aesthetic Economy",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cozy-as-market-wholesome-games-cottagecore-soft-aesthetic-economy/",
+      "slug": "clil-lessons-where-science-content-and-language-aims-compete",
+      "title": "CLIL Lessons Where Science Content and Language Aims Compete",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/clil-lessons-where-science-content-and-language-aims-compete/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,85 +383,10 @@
       "erros": []
     },
     {
-      "slug": "git-gud-difficulty-discourse-elitism-belonging-player-culture",
-      "title": "Git Gud: Difficulty Discourse, Elitism and Belonging in Player Culture",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/git-gud-difficulty-discourse-elitism-belonging-player-culture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "odds-on-the-match-esports-betting-skin-gambling-regulation-play",
-      "title": "Odds on the Match: Esports Betting, Skin Gambling and the Regulation of Play",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/odds-on-the-match-esports-betting-skin-gambling-regulation-play/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "platinum-chasers-achievement-hunting-completionism-status-players",
-      "title": "Platinum Chasers: Achievement Hunting, Completionism and Status among Players",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/platinum-chasers-achievement-hunting-completionism-status-players/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "playing-for-charity-marathon-streams-donation-spectacle-games-good",
-      "title": "Playing for Charity: Marathon Streams, Donation Spectacle and Games for Good",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/playing-for-charity-marathon-streams-donation-spectacle-games-good/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stars-at-war-review-bombing-user-scores-platform-reputation-games",
-      "title": "Stars at War: Review Bombing, User Scores and Platform Reputation in Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/stars-at-war-review-bombing-user-scores-platform-reputation-games/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "subsidised-studios-tax-credits-regional-clusters-geography-game-production",
-      "title": "Subsidised Studios: Tax Credits, Regional Clusters and the Geography of Game Production",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/subsidised-studios-tax-credits-regional-clusters-geography-game-production/",
+      "slug": "legal-doublets-and-archaic-words-in-contracts-read-by-non-lawyers",
+      "title": "Legal Doublets and Archaic Words in Contracts Read by Non-Lawyers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/legal-doublets-and-archaic-words-in-contracts-read-by-non-lawyers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

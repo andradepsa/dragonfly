@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 00:33:23 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 00:38:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25011
+- catalogo_total: 25022
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 00:33:23 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21089
+- restantes: 21075
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21089
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21075
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS enemy-weak-point-design-armour-breaks-elemental-reactions-target-prioritisation
-- titulo: Enemy Weak Point Design: Armour Breaks, Elemental Reactions and Target Prioritisation
+### PASS you-own-nothing-digital-licences-delisting-fragile-ownership-games
+- titulo: You Own Nothing: Digital Licences, Delisting and the Fragile Ownership of Games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/enemy-weak-point-design-armour-breaks-elemental-reactions-target-prioritisation/
+- url: https://andradepsa.github.io/dragonfly-game/articles/you-own-nothing-digital-licences-delisting-fragile-ownership-games/
 - erro: nenhum
 
-### PASS merchant-haggling-design-price-anchors-loyalty-discounts-stock-scarcity
-- titulo: Merchant Haggling Design: Price Anchors, Loyalty Discounts and Stock Scarcity
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/merchant-haggling-design-price-anchors-loyalty-discounts-stock-scarcity/
+### PASS grading-apologies-from-desculpa-to-sinto-muito
+- titulo: Grading Apologies from Desculpa to Sinto Muito
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/grading-apologies-from-desculpa-to-sinto-muito/
 - erro: nenhum
 
-### PASS procedural-quest-generation-objective-assembly-reward-scaling-narrative-coherence
-- titulo: Procedural Quest Generation: Objective Assembly, Reward Scaling and Narrative Coherence
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-generation-objective-assembly-reward-scaling-narrative-coherence/
+### PASS andar-plus-gerund-and-dispersed-activity
+- titulo: Andar plus Gerund and Dispersed Activity
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/andar-plus-gerund-and-dispersed-activity/
 - erro: nenhum
 
-### PASS social-stealth-design-disguises-suspicion-zones-witness-memory
-- titulo: Social Stealth Design: Disguises, Suspicion Zones and Witness Memory
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/social-stealth-design-disguises-suspicion-zones-witness-memory/
+### PASS arabic-loanwords-and-the-al-prefix-fossil
+- titulo: Arabic Loanwords and the Al- Prefix Fossil
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/arabic-loanwords-and-the-al-prefix-fossil/
 - erro: nenhum
 
-### PASS status-effect-design-poison-stacks-cleansing-windows-resistance-curves
-- titulo: Status Effect Design: Poison Stacks, Cleansing Windows and Resistance Curves
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/status-effect-design-poison-stacks-cleansing-windows-resistance-curves/
+### PASS mesoclisis-as-a-surviving-formal-register-marker
+- titulo: Mesoclisis as a Surviving Formal Register Marker
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/mesoclisis-as-a-surviving-formal-register-marker/
 - erro: nenhum
 
-### PASS english-adjective-order-size-age-material-descriptive-writing
-- titulo: English Adjective Order Size Age and Material in Descriptive Writing
+### PASS narrow-focus-and-pitch-accents-on-constituents
+- titulo: Narrow Focus and Pitch Accents on Constituents
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/narrow-focus-and-pitch-accents-on-constituents/
+- erro: nenhum
+
+### PASS portunhol-at-the-brazilian-uruguayan-border
+- titulo: Portunhol at the Brazilian-Uruguayan Border
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portunhol-at-the-brazilian-uruguayan-border/
+- erro: nenhum
+
+### PASS proclisis-and-enclisis-as-atlantic-syntax-dividers
+- titulo: Proclisis and Enclisis as Atlantic Syntax Dividers
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/proclisis-and-enclisis-as-atlantic-syntax-dividers/
+- erro: nenhum
+
+### PASS voltar-a-plus-infinitive-and-presupposed-repetition
+- titulo: Voltar A plus Infinitive and Presupposed Repetition
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-a-plus-infinitive-and-presupposed-repetition/
+- erro: nenhum
+
+### PASS clitic-climbing-with-restructuring-verbs-in-european-portuguese
+- titulo: Clitic Climbing with Restructuring Verbs in European Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/clitic-climbing-with-restructuring-verbs-in-european-portuguese/
+- erro: nenhum
+
+### PASS mobile-flashcards-notifications-and-microlearning-on-commutes
+- titulo: Mobile Flashcards, Notifications and Microlearning on Commutes
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-adjective-order-size-age-material-descriptive-writing/
+- url: https://andradepsa.github.io/dragonfly-english/articles/mobile-flashcards-notifications-and-microlearning-on-commutes/
 - erro: nenhum
 
-### PASS atlas-mountains-snowpack-water-security-morocco
-- titulo: Atlas Mountains Snowpack and Water Security in Morocco
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/atlas-mountains-snowpack-water-security-morocco/
+### PASS book-reviews-plot-summary-and-evaluative-adjectives
+- titulo: Book Reviews, Plot Summary and Evaluative Adjectives
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/book-reviews-plot-summary-and-evaluative-adjectives/
 - erro: nenhum
 
-### PASS carpathian-forest-logging-wolves-rural-livelihoods-romania
-- titulo: Carpathian Forest Logging Wolves and Rural Livelihoods in Romania
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/carpathian-forest-logging-wolves-rural-livelihoods-romania/
+### PASS colour-terms-metaphor-and-evaluation-in-fashion-journalism
+- titulo: Colour Terms, Metaphor and Evaluation in Fashion Journalism
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/colour-terms-metaphor-and-evaluation-in-fashion-journalism/
 - erro: nenhum
 
-### PASS galapagos-invasive-species-island-ecosystems-tourism-ecuador
-- titulo: Galapagos Invasive Species Island Ecosystems and Tourism in Ecuador
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/galapagos-invasive-species-island-ecosystems-tourism-ecuador/
+### PASS cover-letters-achievement-verbs-and-the-selling-of-experience
+- titulo: Cover Letters, Achievement Verbs and the Selling of Experience
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cover-letters-achievement-verbs-and-the-selling-of-experience/
 - erro: nenhum
 
-### PASS linear-regression-least-squares-residuals-correlation-prediction
-- titulo: Linear Regression: Least Squares, Residuals, Correlation and Prediction
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/linear-regression-least-squares-residuals-correlation-prediction/
+### PASS refusals-postponement-and-softeners-in-invitations-between-friends
+- titulo: Refusals, Postponement and Softeners in Invitations Between Friends
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/refusals-postponement-and-softeners-in-invitations-between-friends/
 - erro: nenhum
 
-### PASS permutations-combinations-counting-principles-arrangements-selections
-- titulo: Permutations and Combinations: Counting Principles, Arrangements and Selections
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/permutations-combinations-counting-principles-arrangements-selections/
+### PASS accent-intelligibility-and-comprehensibility-in-international-classrooms
+- titulo: Accent, Intelligibility and Comprehensibility in International Classrooms
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/accent-intelligibility-and-comprehensibility-in-international-classrooms/
 - erro: nenhum
 
-### PASS proof-by-induction-base-step-inductive-hypothesis-dominoes
-- titulo: Proof by Induction: Base Step, Inductive Hypothesis and Falling Dominoes
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/proof-by-induction-base-step-inductive-hypothesis-dominoes/
+### PASS comparative-constructions-and-the-rhetoric-of-product-reviews
+- titulo: Comparative Constructions and the Rhetoric of Product Reviews
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/comparative-constructions-and-the-rhetoric-of-product-reviews/
 - erro: nenhum
 
-### PASS floating-point-ieee-754-rounding-precision-loss
-- titulo: Floating Point and IEEE 754: Rounding, Precision and Loss
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/floating-point-ieee-754-rounding-precision-loss/
+### PASS final-consonants-plural-endings-and-the-grammar-listeners-hear
+- titulo: Final Consonants, Plural Endings and the Grammar Listeners Hear
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/final-consonants-plural-endings-and-the-grammar-listeners-hear/
 - erro: nenhum
 
-### PASS heaps-priority-queues-heapify-extract-min-scheduling
-- titulo: Heaps and Priority Queues: Heapify, Extract-Min and Scheduling
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/heaps-priority-queues-heapify-extract-min-scheduling/
+### PASS fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory
+- titulo: Fronted Negative Phrases, Auxiliary Reversal and Rhetorical Emphasis in Oratory
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory/
 - erro: nenhum
 
-### PASS radix-sort-counting-sort-linear-time-stability
-- titulo: Radix Sort and Counting Sort: Linear Time, Digits and Stability
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/radix-sort-counting-sort-linear-time-stability/
+### PASS podcast-introductions-signposting-and-listener-loyalty
+- titulo: Podcast Introductions, Signposting and Listener Loyalty
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/podcast-introductions-signposting-and-listener-loyalty/
 - erro: nenhum
 
-### PASS tries-prefix-trees-autocomplete-memory-tradeoffs
-- titulo: Tries and Prefix Trees: Autocomplete, Lookup and Memory Tradeoffs
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tries-prefix-trees-autocomplete-memory-tradeoffs/
+### PASS world-englishes-local-norms-and-the-ownership-of-correctness
+- titulo: World Englishes, Local Norms and the Ownership of Correctness
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/world-englishes-local-norms-and-the-ownership-of-correctness/
 - erro: nenhum
 
-### PASS union-find-disjoint-sets-path-compression-union-by-rank
-- titulo: Union-Find: Disjoint Sets, Path Compression and Union by Rank
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/union-find-disjoint-sets-path-compression-union-by-rank/
+### PASS multilingual-classrooms-translanguaging-and-the-use-of-home-languages
+- titulo: Multilingual Classrooms, Translanguaging and the Use of Home Languages
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/multilingual-classrooms-translanguaging-and-the-use-of-home-languages/
 - erro: nenhum
 
-### PASS avatars-on-stream-vtubers-persona-labour-game-spectatorship
-- titulo: Avatars on Stream: VTubers, Persona Labour and Game Spectatorship
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/avatars-on-stream-vtubers-persona-labour-game-spectatorship/
+### PASS technical-terms-in-nursing-handovers-and-the-risk-of-near-synonyms
+- titulo: Technical Terms in Nursing Handovers and the Risk of Near-Synonyms
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/technical-terms-in-nursing-handovers-and-the-risk-of-near-synonyms/
 - erro: nenhum
 
-### PASS cozy-as-market-wholesome-games-cottagecore-soft-aesthetic-economy
-- titulo: Cozy as a Market: Wholesome Games, Cottagecore and the Soft Aesthetic Economy
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cozy-as-market-wholesome-games-cottagecore-soft-aesthetic-economy/
+### PASS clil-lessons-where-science-content-and-language-aims-compete
+- titulo: CLIL Lessons Where Science Content and Language Aims Compete
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/clil-lessons-where-science-content-and-language-aims-compete/
 - erro: nenhum
 
-### PASS git-gud-difficulty-discourse-elitism-belonging-player-culture
-- titulo: Git Gud: Difficulty Discourse, Elitism and Belonging in Player Culture
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/git-gud-difficulty-discourse-elitism-belonging-player-culture/
-- erro: nenhum
-
-### PASS odds-on-the-match-esports-betting-skin-gambling-regulation-play
-- titulo: Odds on the Match: Esports Betting, Skin Gambling and the Regulation of Play
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/odds-on-the-match-esports-betting-skin-gambling-regulation-play/
-- erro: nenhum
-
-### PASS platinum-chasers-achievement-hunting-completionism-status-players
-- titulo: Platinum Chasers: Achievement Hunting, Completionism and Status among Players
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/platinum-chasers-achievement-hunting-completionism-status-players/
-- erro: nenhum
-
-### PASS playing-for-charity-marathon-streams-donation-spectacle-games-good
-- titulo: Playing for Charity: Marathon Streams, Donation Spectacle and Games for Good
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/playing-for-charity-marathon-streams-donation-spectacle-games-good/
-- erro: nenhum
-
-### PASS stars-at-war-review-bombing-user-scores-platform-reputation-games
-- titulo: Stars at War: Review Bombing, User Scores and Platform Reputation in Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/stars-at-war-review-bombing-user-scores-platform-reputation-games/
-- erro: nenhum
-
-### PASS subsidised-studios-tax-credits-regional-clusters-geography-game-production
-- titulo: Subsidised Studios: Tax Credits, Regional Clusters and the Geography of Game Production
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/subsidised-studios-tax-credits-regional-clusters-geography-game-production/
+### PASS legal-doublets-and-archaic-words-in-contracts-read-by-non-lawyers
+- titulo: Legal Doublets and Archaic Words in Contracts Read by Non-Lawyers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/legal-doublets-and-archaic-words-in-contracts-read-by-non-lawyers/
 - erro: nenhum
