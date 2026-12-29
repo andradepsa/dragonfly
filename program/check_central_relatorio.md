@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 07:50:42 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 07:56:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25527
+- catalogo_total: 23671
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 07:50:42 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20559
+- restantes: 18906
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20559
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 18906
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 07:50:42 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS tensioning-a-chainsaw-chain-and-clearing-the-bar-groove
-- titulo: Tensioning a chainsaw chain and clearing the bar groove
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tensioning-a-chainsaw-chain-and-clearing-the-bar-groove/
+### PASS greedy-interval-scheduling-for-observatory-telescope-time-allocation-queues
+- titulo: Greedy interval scheduling for observatory telescope time allocation queues
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/greedy-interval-scheduling-for-observatory-telescope-time-allocation-queues/
 - erro: nenhum
 
-### PASS adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links
-- titulo: Adaptive Huffman coding for deep sea buoy message compression over acoustic links
+### PASS hash-banding-for-duplicate-melody-detection-in-folk-song-archives
+- titulo: Hash banding for duplicate melody detection in folk song archives
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hash-banding-for-duplicate-melody-detection-in-folk-song-archives/
 - erro: nenhum
 
-### PASS b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms
-- titulo: B tree page split thresholds for land registry parcel index maintenance during housing booms
+### PASS homomorphic-encryption-aggregation-for-smart-meter-neighbourhood-load-totals
+- titulo: Homomorphic encryption aggregation for smart meter neighbourhood load totals
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-encryption-aggregation-for-smart-meter-neighbourhood-load-totals/
 - erro: nenhum
 
-### PASS banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts
-- titulo: Banded edit distance alignment for OCR correction of parish register transcripts
+### PASS hyperloglog-cardinality-estimation-for-pollinator-sightings-in-citizen-science-applications
+- titulo: HyperLogLog cardinality estimation for pollinator sightings in citizen science applications
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hyperloglog-cardinality-estimation-for-pollinator-sightings-in-citizen-science-applications/
 - erro: nenhum
 
-### PASS bgp-route-flap-damping-for-regional-internet-exchange-route-servers
-- titulo: BGP route flap damping for regional internet exchange route servers
+### PASS idempotency-key-retention-for-toll-gantry-charge-submissions-on-motorway-corridors
+- titulo: Idempotency key retention for toll gantry charge submissions on motorway corridors
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-flap-damping-for-regional-internet-exchange-route-servers/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-key-retention-for-toll-gantry-charge-submissions-on-motorway-corridors/
 - erro: nenhum
 
-### PASS bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats
-- titulo: Bidirectional Dijkstra search for canal lock passage planning for narrowboats
+### PASS knapsack-dynamic-programming-for-food-bank-parcel-packing-under-van-capacity-limits
+- titulo: Knapsack dynamic programming for food bank parcel packing under van capacity limits
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/knapsack-dynamic-programming-for-food-bank-parcel-packing-under-van-capacity-limits/
 - erro: nenhum
 
-### PASS certificate-pinning-fallback-for-home-dialysis-monitor-update-channels
-- titulo: Certificate pinning fallback for home dialysis monitor update channels
+### PASS lease-fencing-tokens-for-irrigation-pump-controller-ownership-across-shared-boreholes
+- titulo: Lease fencing tokens for irrigation pump controller ownership across shared boreholes
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-pinning-fallback-for-home-dialysis-monitor-update-channels/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lease-fencing-tokens-for-irrigation-pump-controller-ownership-across-shared-boreholes/
 - erro: nenhum
 
-### PASS circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways
-- titulo: Circuit breaker half open probing for mountain refuge reservation payment gateways
+### PASS lock-free-ring-buffers-for-seismic-station-digitiser-sample-queues-in-volcanic-observatories
+- titulo: Lock free ring buffers for seismic station digitiser sample queues in volcanic observatories
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lock-free-ring-buffers-for-seismic-station-digitiser-sample-queues-in-volcanic-observatories/
 - erro: nenhum
 
-### PASS count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges
-- titulo: Count min sketch estimation for turnstile passenger flows in metro interchanges
+### PASS memory-hard-password-hashing-for-library-member-account-credential-stores
+- titulo: Memory hard password hashing for library member account credential stores
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/memory-hard-password-hashing-for-library-member-account-credential-stores/
 - erro: nenhum
 
-### PASS crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams
-- titulo: CRDT counter merging for community orchard harvest tallies shared by volunteer teams
+### PASS merkle-tree-reconciliation-for-seed-vault-accession-inventories-after-harvest-intake
+- titulo: Merkle tree reconciliation for seed vault accession inventories after harvest intake
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-reconciliation-for-seed-vault-accession-inventories-after-harvest-intake/
 - erro: nenhum
 
-### PASS cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates
-- titulo: Cuckoo filter screening for duplicate container declarations at harbour customs gates
+### PASS multicast-tree-pruning-for-stadium-replay-distribution-networks-on-match-days
+- titulo: Multicast tree pruning for stadium replay distribution networks on match days
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/multicast-tree-pruning-for-stadium-replay-distribution-networks-on-match-days/
 - erro: nenhum
 
-### PASS dns-response-validation-caching-for-school-network-resolvers-during-examination-periods
-- titulo: DNS response validation caching for school network resolvers during examination periods
+### PASS nat-traversal-hole-punching-for-peer-video-calls-used-by-sign-language-interpreters
+- titulo: NAT traversal hole punching for peer video calls used by sign language interpreters
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dns-response-validation-caching-for-school-network-resolvers-during-examination-periods/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/nat-traversal-hole-punching-for-peer-video-calls-used-by-sign-language-interpreters/
 - erro: nenhum
 
-### PASS dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland
-- titulo: Dynamic minimum spanning tree maintenance for rural fibre duct planning across farmland
+### PASS operational-transformation-for-collaborative-tide-table-editing-by-harbour-pilots
+- titulo: Operational transformation for collaborative tide table editing by harbour pilots
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/operational-transformation-for-collaborative-tide-table-editing-by-harbour-pilots/
 - erro: nenhum
 
-### PASS earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs
-- titulo: Earliest deadline first scheduling for drone delivery corridor slot allocation over suburbs
+### PASS optimistic-concurrency-control-for-theatre-seat-reservation-holds-on-opening-nights
+- titulo: Optimistic concurrency control for theatre seat reservation holds on opening nights
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/optimistic-concurrency-control-for-theatre-seat-reservation-holds-on-opening-nights/
 - erro: nenhum
 
-### PASS exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics
-- titulo: Exponential backoff with jitter for vaccine cold box tracker uploads from rural clinics
+### PASS outbox-relay-ordering-for-pharmacy-prescription-dispensing-queues-in-hospital-wards
+- titulo: Outbox relay ordering for pharmacy prescription dispensing queues in hospital wards
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/outbox-relay-ordering-for-pharmacy-prescription-dispensing-queues-in-hospital-wards/
 - erro: nenhum
 
-### PASS fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district
-- titulo: Fountain codes for firmware broadcast to street lighting controllers across a city district
+### PASS paxos-ballot-contention-for-airport-baggage-sorter-controller-elections-during-peak-departures
+- titulo: Paxos ballot contention for airport baggage sorter controller elections during peak departures
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-for-airport-baggage-sorter-controller-elections-during-peak-departures/
 - erro: nenhum
 
-### PASS gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms
-- titulo: Gossip failure detection for glacier crevasse sensor relays during winter storms
+### PASS prerequisite-cycle-detection-for-university-timetable-validation-at-term-planning
+- titulo: Prerequisite cycle detection for university timetable validation at term planning
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/prerequisite-cycle-detection-for-university-timetable-validation-at-term-planning/
 - erro: nenhum
 
-### PASS graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers
-- titulo: Graph colouring register allocation for weather balloon payload firmware compilers
+### PASS priority-inheritance-for-infusion-pump-firmware-task-scheduling-in-intensive-care-units
+- titulo: Priority inheritance for infusion pump firmware task scheduling in intensive care units
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/priority-inheritance-for-infusion-pump-firmware-task-scheduling-in-intensive-care-units/
 - erro: nenhum
