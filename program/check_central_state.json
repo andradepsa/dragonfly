@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24138,
+  "catalog_total": 25483,
   "checked_total": 24472,
-  "failed": 19823,
-  "passed": 4649,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-29T08:14:16Z"
+  "failed": 19805,
+  "passed": 4667,
+  "remaining_never_checked": 1011,
+  "updated_at": "2026-12-29T08:23:54Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6513,15 +6513,12 @@
   },
   "active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/active-galactic-nucleus-jet-knot-proper-motion-acceleration-patterns/"
-   ],
+   "errors": [],
    "fingerprint": "14da0f126e6d211f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Active galactic nucleus jet knot proper motion acceleration patterns"
   },
   "active-learning-annotation-portuguese-uncertainty-sampling": {
@@ -13665,7 +13662,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T08:14:16Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -26549,15 +26546,12 @@
   },
   "axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/axion-haloscope-resonant-cavity-tuning-noise-during-dark-matter-scans/"
-   ],
+   "errors": [],
    "fingerprint": "200404afac4ddf73",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Axion haloscope resonant cavity tuning noise during dark matter scans"
   },
   "axion-insulator-response-in-manganese-bismuth-telluride-septuple-layer-stacks": {
@@ -31539,7 +31533,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T08:14:16Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -33392,15 +33386,12 @@
   },
   "bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bell-inequality-violation-loophole-closure-with-entangled-atom-ensembles/"
-   ],
+   "errors": [],
    "fingerprint": "2c6dd0b3818248cb",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bell inequality violation loophole closure with entangled atom ensembles"
   },
   "bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024": {
@@ -35902,15 +35893,12 @@
   },
   "binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients/"
-   ],
+   "errors": [],
    "fingerprint": "37e1f43fb04f7ff7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Binary merger gravitational memory displacement extraction amid detector noise transients"
   },
   "binary-pulsar-orbital-decay": {
@@ -37173,28 +37161,22 @@
   },
   "bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bismuth-antimony-thermoelectric-drag-peak-movement-with-carrier-density-tuning/"
-   ],
+   "errors": [],
    "fingerprint": "fdc4a36b71cb7a56",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bismuth antimony thermoelectric drag peak movement with carrier density tuning"
   },
   "bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bismuth-selenide-surface-dirac-cone-warping-anisotropy-from-spin-photoemission-maps/"
-   ],
+   "errors": [],
    "fingerprint": "1d9f20ad5267600f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bismuth selenide surface Dirac cone warping anisotropy from spin photoemission maps"
   },
   "bispo-episcopus-overseer-bishop-portuguese": {
@@ -56414,15 +56396,12 @@
   },
   "chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/chalcogenide-waveguide-acoustic-gain-bandwidth-narrowing-under-strain-gradients/"
-   ],
+   "errors": [],
    "fingerprint": "86c4bcad04180f00",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chalcogenide waveguide acoustic gain bandwidth narrowing under strain gradients"
   },
   "chalk-abbreviations-mechanic-workshop-price-board-customer-trust": {
@@ -57524,15 +57503,12 @@
   },
   "charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/charm-baryon-lifetime-ratios-probing-spectator-quark-decay-dynamics/"
-   ],
+   "errors": [],
    "fingerprint": "07ea953450ef597d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charm baryon lifetime ratios probing spectator quark decay dynamics"
   },
   "charm-meson-mixing-parameter-constraints-from-decay-time-analyses": {
@@ -66939,15 +66915,12 @@
   },
   "cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cold-atom-fermi-gas-pairing-gap-spectroscopy-across-unitarity-crossover/"
-   ],
+   "errors": [],
    "fingerprint": "30edcd8c5e19c11f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cold atom Fermi gas pairing gap spectroscopy across unitarity crossover"
   },
   "cold-atom-gravimeter-fringe-contrast-under-platform-vibration-noise": {
@@ -76892,15 +76865,12 @@
   },
   "cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-dipole-orientation-wander-between-northern-and-southern-observatory-arrays/"
-   ],
+   "errors": [],
    "fingerprint": "a8411fc2d0959b27",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cosmic ray dipole orientation wander between northern and southern observatory arrays"
   },
   "cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies": {
@@ -90973,15 +90943,12 @@
   },
   "diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra/"
-   ],
+   "errors": [],
    "fingerprint": "f1e200d67cd4cdd5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diverted tokamak edge pedestal collapse onset under resonant perturbation spectra"
   },
   "dividing-crowded-perennial-clumps-in-autumn-to-renew-the-border": {
@@ -108227,15 +108194,12 @@
   },
   "exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/exciton-condensation-momentum-resolved-signatures-in-double-layer-graphene/"
-   ],
+   "errors": [],
    "fingerprint": "922eaab91c56d9aa",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exciton condensation momentum resolved signatures in double layer graphene"
   },
   "exciton-polariton-condensation-in-gallium-arsenide-microcavities-at-low-temperature": {
@@ -108595,15 +108559,12 @@
   },
   "exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-upper-atmosphere-helium-escape-stream-velocity-structure-during-transit-ingress/"
-   ],
+   "errors": [],
    "fingerprint": "ae086524561e8b34",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exoplanet upper atmosphere helium escape stream velocity structure during transit ingress"
   },
   "exoplanets-transit-radial-velocity": {
@@ -111222,7 +111183,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T08:14:16Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -111449,15 +111410,12 @@
   },
   "fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fast-radio-burst-repeater-waiting-time-clustering-across-observing-windows/"
-   ],
+   "errors": [],
    "fingerprint": "76e924dcba8f4db1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fast radio burst repeater waiting time clustering across observing windows"
   },
   "fast-radio-bursts-magnetars": {
@@ -157471,15 +157429,12 @@
   },
   "kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-digestion-of-protein-sample-with-sulfuric-acid-catalyst/"
-   ],
+   "errors": [],
    "fingerprint": "012484a06ccb4808",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kjeldahl nitrogen digestion of protein sample with sulfuric acid catalyst"
   },
   "kjeldahl-nitrogen-titre-conversion-factor-protein-inference-ledger": {
@@ -175120,7 +175075,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T08:14:16Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -193314,15 +193269,12 @@
   },
   "nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/nozaki-hiyama-kishi-coupling-of-vinyl-iodide-with-aldehyde-chromium-nickel/"
-   ],
+   "errors": [],
    "fingerprint": "81cfc5f97443d7a2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nozaki Hiyama Kishi coupling of vinyl iodide with aldehyde chromium nickel"
   },
   "nozick-and-entitlement-beside-a-beachcomber-gathering-shells-at-low-tide": {
@@ -200335,15 +200287,12 @@
   },
   "paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/paal-knorr-pyrrole-synthesis-from-hexanedione-and-ammonium-acetate/"
-   ],
+   "errors": [],
    "fingerprint": "c6c7d36cfe3230f5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paal Knorr pyrrole synthesis from hexanedione and ammonium acetate"
   },
   "pablo-neruda-odes-common-things-everyday-praise-review": {
@@ -270832,15 +270781,12 @@
   },
   "swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/swern-oxidation-of-primary-alcohol-toward-aldehyde-with-oxalyl-chloride/"
-   ],
+   "errors": [],
    "fingerprint": "656c6611380793c8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Swern oxidation of primary alcohol toward aldehyde with oxalyl chloride"
   },
   "swiftlet-saliva-nests-cemented-onto-vertical-cave-walls": {
@@ -282113,7 +282059,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T08:14:16Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286166,7 +286112,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T08:14:16Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296874,7 +296820,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T08:14:16Z",
+   "checked_at": "2026-12-29T08:23:54Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
