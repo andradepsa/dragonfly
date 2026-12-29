@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 07:56:51 -03",
+  "gerado_em": "2026-12-29 08:03:30 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23671,
+    "catalogo_total": 25533,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 18906
+    "restantes": 20529
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 18906",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20529",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "greedy-interval-scheduling-for-observatory-telescope-time-allocation-queues",
-      "title": "Greedy interval scheduling for observatory telescope time allocation queues",
+      "slug": "raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts",
+      "title": "Raft snapshot transfer for lighthouse controller configuration replication along rocky coasts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/greedy-interval-scheduling-for-observatory-telescope-time-allocation-queues/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "hash-banding-for-duplicate-melody-detection-in-folk-song-archives",
-      "title": "Hash banding for duplicate melody detection in folk song archives",
+      "slug": "reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows",
+      "title": "Reed Solomon erasure coding for polar station data vault replication over satellite windows",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hash-banding-for-duplicate-melody-detection-in-folk-song-archives/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -172,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "homomorphic-encryption-aggregation-for-smart-meter-neighbourhood-load-totals",
-      "title": "Homomorphic encryption aggregation for smart meter neighbourhood load totals",
+      "slug": "reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments",
+      "title": "Reservoir sampling for river turbidity probe telemetry on upland catchments",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-encryption-aggregation-for-smart-meter-neighbourhood-load-totals/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -187,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "hyperloglog-cardinality-estimation-for-pollinator-sightings-in-citizen-science-applications",
-      "title": "HyperLogLog cardinality estimation for pollinator sightings in citizen science applications",
+      "slug": "reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches",
+      "title": "Reverse compensation sequencing for interlibrary loan fulfilment across county branches",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hyperloglog-cardinality-estimation-for-pollinator-sightings-in-citizen-science-applications/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "idempotency-key-retention-for-toll-gantry-charge-submissions-on-motorway-corridors",
-      "title": "Idempotency key retention for toll gantry charge submissions on motorway corridors",
+      "slug": "secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification",
+      "title": "Secure enclave attestation for electronic ballot box controller software verification",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-key-retention-for-toll-gantry-charge-submissions-on-motorway-corridors/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "knapsack-dynamic-programming-for-food-bank-parcel-packing-under-van-capacity-limits",
-      "title": "Knapsack dynamic programming for food bank parcel packing under van capacity limits",
+      "slug": "snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week",
+      "title": "Snapshot isolation checks for examination marking grade entry during results week",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/knapsack-dynamic-programming-for-food-bank-parcel-packing-under-van-capacity-limits/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "lease-fencing-tokens-for-irrigation-pump-controller-ownership-across-shared-boreholes",
-      "title": "Lease fencing tokens for irrigation pump controller ownership across shared boreholes",
+      "slug": "stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics",
+      "title": "Stride prefetch detection for genomic variant browser track loading in research clinics",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lease-fencing-tokens-for-irrigation-pump-controller-ownership-across-shared-boreholes/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "lock-free-ring-buffers-for-seismic-station-digitiser-sample-queues-in-volcanic-observatories",
-      "title": "Lock free ring buffers for seismic station digitiser sample queues in volcanic observatories",
+      "slug": "tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons",
+      "title": "Tiered compaction scheduling for weather radar sweep archives during storm seasons",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lock-free-ring-buffers-for-seismic-station-digitiser-sample-queues-in-volcanic-observatories/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "memory-hard-password-hashing-for-library-member-account-credential-stores",
-      "title": "Memory hard password hashing for library member account credential stores",
+      "slug": "tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets",
+      "title": "TinyLFU cache admission for offline map tile caches on ambulance tablets",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/memory-hard-password-hashing-for-library-member-account-credential-stores/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "merkle-tree-reconciliation-for-seed-vault-accession-inventories-after-harvest-intake",
-      "title": "Merkle tree reconciliation for seed vault accession inventories after harvest intake",
+      "slug": "tls-session-ticket-rotation-for-bus-stop-display-controller-fleets",
+      "title": "TLS session ticket rotation for bus stop display controller fleets",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-reconciliation-for-seed-vault-accession-inventories-after-harvest-intake/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-ticket-rotation-for-bus-stop-display-controller-fleets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "multicast-tree-pruning-for-stadium-replay-distribution-networks-on-match-days",
-      "title": "Multicast tree pruning for stadium replay distribution networks on match days",
+      "slug": "token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings",
+      "title": "Token bucket rate limiting for livestock auction bidding gateways on market mornings",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multicast-tree-pruning-for-stadium-replay-distribution-networks-on-match-days/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "nat-traversal-hole-punching-for-peer-video-calls-used-by-sign-language-interpreters",
-      "title": "NAT traversal hole punching for peer video calls used by sign language interpreters",
+      "slug": "vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation",
+      "title": "Vector clock conflict resolution for offline midwife visit notes synchronisation",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/nat-traversal-hole-punching-for-peer-video-calls-used-by-sign-language-interpreters/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "operational-transformation-for-collaborative-tide-table-editing-by-harbour-pilots",
-      "title": "Operational transformation for collaborative tide table editing by harbour pilots",
+      "slug": "work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters",
+      "title": "Work stealing schedulers for satellite image tile processing across ground station clusters",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/operational-transformation-for-collaborative-tide-table-editing-by-harbour-pilots/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "optimistic-concurrency-control-for-theatre-seat-reservation-holds-on-opening-nights",
-      "title": "Optimistic concurrency control for theatre seat reservation holds on opening nights",
+      "slug": "write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions",
+      "title": "Write ahead log compaction for railway signalling event recorders at rural junctions",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/optimistic-concurrency-control-for-theatre-seat-reservation-holds-on-opening-nights/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +352,10 @@
       "erros": []
     },
     {
-      "slug": "outbox-relay-ordering-for-pharmacy-prescription-dispensing-queues-in-hospital-wards",
-      "title": "Outbox relay ordering for pharmacy prescription dispensing queues in hospital wards",
+      "slug": "corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing",
+      "title": "Corpus reduction by coverage for protocol parsers in medical device testing",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/outbox-relay-ordering-for-pharmacy-prescription-dispensing-queues-in-hospital-wards/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +367,10 @@
       "erros": []
     },
     {
-      "slug": "paxos-ballot-contention-for-airport-baggage-sorter-controller-elections-during-peak-departures",
-      "title": "Paxos ballot contention for airport baggage sorter controller elections during peak departures",
+      "slug": "navigable-small-world-graphs-for-herbarium-specimen-image-retrieval",
+      "title": "Navigable small world graphs for herbarium specimen image retrieval",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-for-airport-baggage-sorter-controller-elections-during-peak-departures/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/navigable-small-world-graphs-for-herbarium-specimen-image-retrieval/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +382,10 @@
       "erros": []
     },
     {
-      "slug": "prerequisite-cycle-detection-for-university-timetable-validation-at-term-planning",
-      "title": "Prerequisite cycle detection for university timetable validation at term planning",
+      "slug": "property-based-testing-generators-for-railway-fare-rule-engines",
+      "title": "Property based testing generators for railway fare rule engines",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/prerequisite-cycle-detection-for-university-timetable-validation-at-term-planning/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-generators-for-railway-fare-rule-engines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +397,10 @@
       "erros": []
     },
     {
-      "slug": "priority-inheritance-for-infusion-pump-firmware-task-scheduling-in-intensive-care-units",
-      "title": "Priority inheritance for infusion pump firmware task scheduling in intensive care units",
+      "slug": "quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios",
+      "title": "QUIC connection migration for train passenger wifi session continuity between trackside radios",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/priority-inheritance-for-infusion-pump-firmware-task-scheduling-in-intensive-care-units/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

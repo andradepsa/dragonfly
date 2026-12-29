@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23671,
+  "catalog_total": 25533,
   "checked_total": 24472,
-  "failed": 19481,
-  "passed": 4991,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-29T10:56:51Z"
+  "failed": 19463,
+  "passed": 5009,
+  "remaining_never_checked": 1061,
+  "updated_at": "2026-12-29T11:03:30Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13644,7 +13644,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T10:56:51Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31455,7 +31455,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T10:56:51Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -76224,15 +76224,12 @@
   },
   "corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/corpus-reduction-by-coverage-for-protocol-parsers-in-medical-device-testing/"
-   ],
+   "errors": [],
    "fingerprint": "f0784502c7deb24c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Corpus reduction by coverage for protocol parsers in medical device testing"
   },
   "corpus-tools-english-learning-data-driven": {
@@ -110913,7 +110910,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T10:56:51Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -174577,7 +174574,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T10:56:51Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -187987,15 +187984,12 @@
   },
   "navigable-small-world-graphs-for-herbarium-specimen-image-retrieval": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/navigable-small-world-graphs-for-herbarium-specimen-image-retrieval/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/navigable-small-world-graphs-for-herbarium-specimen-image-retrieval/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/navigable-small-world-graphs-for-herbarium-specimen-image-retrieval/"
-   ],
+   "errors": [],
    "fingerprint": "fa088a47e6d17f94",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Navigable small world graphs for herbarium specimen image retrieval"
   },
   "navigation-app-flooded-road-trust-automation": {
@@ -219542,15 +219536,12 @@
   },
   "property-based-testing-generators-for-railway-fare-rule-engines": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-generators-for-railway-fare-rule-engines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-generators-for-railway-fare-rule-engines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/property-based-testing-generators-for-railway-fare-rule-engines/"
-   ],
+   "errors": [],
    "fingerprint": "709f8c77c6008788",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Property based testing generators for railway fare rule engines"
   },
   "property-based-testing-shrinking-failing-shopping-cart-sequences-to-minimal-cases": {
@@ -223271,15 +223262,12 @@
   },
   "quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/quic-connection-migration-for-train-passenger-wifi-session-continuity-between-trackside-radios/"
-   ],
+   "errors": [],
    "fingerprint": "c14811d19486131d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "QUIC connection migration for train passenger wifi session continuity between trackside radios"
   },
   "quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings": {
@@ -224571,15 +224559,12 @@
   },
   "raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-transfer-for-lighthouse-controller-configuration-replication-along-rocky-coasts/"
-   ],
+   "errors": [],
    "fingerprint": "f2811e07a21674cc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raft snapshot transfer for lighthouse controller configuration replication along rocky coasts"
   },
   "rag-and-bone-collectors-street-cries-and-the-sorting-yards-behind-the-terraces": {
@@ -228158,15 +228143,12 @@
   },
   "reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/reed-solomon-erasure-coding-for-polar-station-data-vault-replication-over-satellite-windows/"
-   ],
+   "errors": [],
    "fingerprint": "132a02e15796a432",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reed Solomon erasure coding for polar station data vault replication over satellite windows"
   },
   "reed-solomon-erasure-coding-rebuilding-lost-shards-in-a-photo-archive": {
@@ -231547,15 +231529,12 @@
   },
   "reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-for-river-turbidity-probe-telemetry-on-upland-catchments/"
-   ],
+   "errors": [],
    "fingerprint": "fec1ab57974cb450",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reservoir sampling for river turbidity probe telemetry on upland catchments"
   },
   "reservoir-sampling-passenger-counts-on-a-night-bus-route": {
@@ -232953,15 +232932,12 @@
   },
   "reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/reverse-compensation-sequencing-for-interlibrary-loan-fulfilment-across-county-branches/"
-   ],
+   "errors": [],
    "fingerprint": "bdd9c4cbd7a4dc47",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reverse compensation sequencing for interlibrary loan fulfilment across county branches"
   },
   "reverse-geocoding-location-privacy": {
@@ -246766,15 +246742,12 @@
   },
   "secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-attestation-for-electronic-ballot-box-controller-software-verification/"
-   ],
+   "errors": [],
    "fingerprint": "797d7a25ba5509e1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Secure enclave attestation for electronic ballot box controller software verification"
   },
   "secure-enclave-key-wrapping-for-payment-terminals-in-market-stalls": {
@@ -255778,15 +255751,12 @@
   },
   "snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/snapshot-isolation-checks-for-examination-marking-grade-entry-during-results-week/"
-   ],
+   "errors": [],
    "fingerprint": "b43369237a0052fd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Snapshot isolation checks for examination marking grade entry during results week"
   },
   "snapshot-isolation-write-skew-in-a-rota-swapping-application-for-nurses": {
@@ -266438,15 +266408,12 @@
   },
   "stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetch-detection-for-genomic-variant-browser-track-loading-in-research-clinics/"
-   ],
+   "errors": [],
    "fingerprint": "cf9c06dfe1b7ef75",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stride prefetch detection for genomic variant browser track loading in research clinics"
   },
   "stride-prefetcher-confidence-threshold-degree-coverage-traffic-timeliness": {
@@ -278773,15 +278740,12 @@
   },
   "tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tiered-compaction-scheduling-for-weather-radar-sweep-archives-during-storm-seasons/"
-   ],
+   "errors": [],
    "fingerprint": "6da0677c76085f79",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tiered compaction scheduling for weather radar sweep archives during storm seasons"
   },
   "tiered-tasks-mixed-proficiency-english-classrooms-differentiation": {
@@ -279440,15 +279404,12 @@
   },
   "tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tinylfu-cache-admission-for-offline-map-tile-caches-on-ambulance-tablets/"
-   ],
+   "errors": [],
    "fingerprint": "67bbc4229d46f4f4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "TinyLFU cache admission for offline map tile caches on ambulance tablets"
   },
   "tipo-assim-podcast-hedging-numbers-review": {
@@ -279818,15 +279779,12 @@
   },
   "tls-session-ticket-rotation-for-bus-stop-display-controller-fleets": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-ticket-rotation-for-bus-stop-display-controller-fleets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-ticket-rotation-for-bus-stop-display-controller-fleets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tls-session-ticket-rotation-for-bus-stop-display-controller-fleets/"
-   ],
+   "errors": [],
    "fingerprint": "ba913c9ae136e857",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "TLS session ticket rotation for bus stop display controller fleets"
   },
   "tls-zero-round-trip-resumption-replay-risks-for-early-application-data": {
@@ -280059,15 +280017,12 @@
   },
   "token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-rate-limiting-for-livestock-auction-bidding-gateways-on-market-mornings/"
-   ],
+   "errors": [],
    "fingerprint": "d34bc1120aebe4f2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Token bucket rate limiting for livestock auction bidding gateways on market mornings"
   },
   "token-bucket-shaping-for-school-examination-submission-portals": {
@@ -281147,7 +281102,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T10:56:51Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285188,7 +285143,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T10:56:51Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -290117,15 +290072,12 @@
   },
   "vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-conflict-resolution-for-offline-midwife-visit-notes-synchronisation/"
-   ],
+   "errors": [],
    "fingerprint": "1a302083a8a4a983",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vector clock conflict resolution for offline midwife visit notes synchronisation"
   },
   "vector-clock-pruning-for-collaborative-tide-chart-annotation-by-sailing-instructors": {
@@ -295881,7 +295833,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T10:56:51Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -300361,15 +300313,12 @@
   },
   "work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/work-stealing-schedulers-for-satellite-image-tile-processing-across-ground-station-clusters/"
-   ],
+   "errors": [],
    "fingerprint": "a2506dc32b250505",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Work stealing schedulers for satellite image tile processing across ground station clusters"
   },
   "worker-placement-blocking-and-turn-order-claiming-action-spaces-before-rivals": {
@@ -300767,15 +300716,12 @@
   },
   "write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T11:03:30Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-log-compaction-for-railway-signalling-event-recorders-at-rural-junctions/"
-   ],
+   "errors": [],
    "fingerprint": "5d5cfef50fc060e8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Write ahead log compaction for railway signalling event recorders at rural junctions"
   },
   "write-ahead-log-group-commit-for-theatre-ticket-sales-bursts": {
