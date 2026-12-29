@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25517,
+  "catalog_total": 25520,
   "checked_total": 24472,
-  "failed": 19553,
-  "passed": 4919,
-  "remaining_never_checked": 1045,
-  "updated_at": "2026-12-29T10:23:08Z"
+  "failed": 19535,
+  "passed": 4937,
+  "remaining_never_checked": 1048,
+  "updated_at": "2026-12-29T10:34:10Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13647,7 +13647,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T10:23:08Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31464,7 +31464,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T10:23:08Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -110961,7 +110961,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T10:23:08Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -127467,15 +127467,12 @@
   },
   "glazing-bisque-mugs-by-dipping-and-wiping-the-foot": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-bisque-mugs-by-dipping-and-wiping-the-foot/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-bisque-mugs-by-dipping-and-wiping-the-foot/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-bisque-mugs-by-dipping-and-wiping-the-foot/"
-   ],
+   "errors": [],
    "fingerprint": "38d6e2328a81d5fa",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glazing bisque mugs by dipping and wiping the foot"
   },
   "glide-insertion-peixe-caixa-diphthong-review": {
@@ -134764,15 +134761,12 @@
   },
   "haltering-a-nervous-horse-in-a-quiet-stable-yard": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/haltering-a-nervous-horse-in-a-quiet-stable-yard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/haltering-a-nervous-horse-in-a-quiet-stable-yard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/haltering-a-nervous-horse-in-a-quiet-stable-yard/"
-   ],
+   "errors": [],
    "fingerprint": "08767c97215962d4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Haltering a nervous horse in a quiet stable yard"
   },
   "hamburg-america-line-ballin-atlantic-liners-1899-1914": {
@@ -135431,15 +135425,12 @@
   },
   "hanging-a-garden-gate-so-it-swings-level-and-true": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-garden-gate-so-it-swings-level-and-true/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-garden-gate-so-it-swings-level-and-true/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-garden-gate-so-it-swings-level-and-true/"
-   ],
+   "errors": [],
    "fingerprint": "a9b0aef0ae85b766",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hanging a garden gate so it swings level and true"
   },
   "hanging-a-hammock-between-two-sturdy-garden-trees": {
@@ -159090,15 +159081,12 @@
   },
   "laminating-croissant-dough-around-a-butter-block": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laminating-croissant-dough-around-a-butter-block/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/laminating-croissant-dough-around-a-butter-block/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/laminating-croissant-dough-around-a-butter-block/"
-   ],
+   "errors": [],
    "fingerprint": "9b441007f4e418e9",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laminating croissant dough around a butter block"
   },
   "lamplighter-old-square-chronicle-reading": {
@@ -161142,15 +161130,12 @@
   },
   "layering-a-blackberry-cane-tip-into-moist-soil": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/layering-a-blackberry-cane-tip-into-moist-soil/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/layering-a-blackberry-cane-tip-into-moist-soil/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/layering-a-blackberry-cane-tip-into-moist-soil/"
-   ],
+   "errors": [],
    "fingerprint": "cc6bca4d994dbaf3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Layering a blackberry cane tip into moist soil"
   },
   "laying-a-dry-stone-wall-without-mortar-on-a-hillside-field-edge": {
@@ -163337,15 +163322,12 @@
   },
   "levelling-a-washing-machine-on-adjustable-feet": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/levelling-a-washing-machine-on-adjustable-feet/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/levelling-a-washing-machine-on-adjustable-feet/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/levelling-a-washing-machine-on-adjustable-feet/"
-   ],
+   "errors": [],
    "fingerprint": "cd4a1ced9daae1d0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Levelling a washing machine on adjustable feet"
   },
   "levenshtein-distance-catching-misspelled-surnames-in-electoral-roll-searches": {
@@ -170734,15 +170716,12 @@
   },
   "making-a-paper-lampshade-around-a-wire-ring-frame": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-a-paper-lampshade-around-a-wire-ring-frame/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-a-paper-lampshade-around-a-wire-ring-frame/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-a-paper-lampshade-around-a-wire-ring-frame/"
-   ],
+   "errors": [],
    "fingerprint": "7c316bcd7cd14940",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Making a paper lampshade around a wire ring frame"
   },
   "making-a-simple-bird-bath-from-a-shallow-terracotta-saucer": {
@@ -174679,7 +174658,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T10:23:08Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -195035,15 +195014,12 @@
   },
   "oiling-the-bobbin-race-of-a-mechanical-sewing-machine": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-the-bobbin-race-of-a-mechanical-sewing-machine/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-the-bobbin-race-of-a-mechanical-sewing-machine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-the-bobbin-race-of-a-mechanical-sewing-machine/"
-   ],
+   "errors": [],
    "fingerprint": "0217a03fccdcb6ce",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oiling the bobbin race of a mechanical sewing machine"
   },
   "okapi-rainforest-stripes-hearing-and-conservation": {
@@ -203352,15 +203328,12 @@
   },
   "patching-a-torn-wetsuit-knee-with-neoprene-glue": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-torn-wetsuit-knee-with-neoprene-glue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-torn-wetsuit-knee-with-neoprene-glue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-torn-wetsuit-knee-with-neoprene-glue/"
-   ],
+   "errors": [],
    "fingerprint": "17d5daa9913cbdc8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Patching a torn wetsuit knee with neoprene glue"
   },
   "patching-an-inflatable-bed-so-it-holds-air-all-night": {
@@ -210686,15 +210659,12 @@
   },
   "planing-a-sticking-internal-door-on-the-hinge-side": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/planing-a-sticking-internal-door-on-the-hinge-side/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/planing-a-sticking-internal-door-on-the-hinge-side/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/planing-a-sticking-internal-door-on-the-hinge-side/"
-   ],
+   "errors": [],
    "fingerprint": "996e61909b26bbbc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Planing a sticking internal door on the hinge side"
   },
   "plankton-diel-vertical-migration-carbon-pump": {
@@ -223242,15 +223212,12 @@
   },
   "quench-hardening-a-small-carbon-steel-punch-in-oil": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quench-hardening-a-small-carbon-steel-punch-in-oil/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/quench-hardening-a-small-carbon-steel-punch-in-oil/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/quench-hardening-a-small-carbon-steel-punch-in-oil/"
-   ],
+   "errors": [],
    "fingerprint": "640e48691a7a0613",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quench hardening a small carbon steel punch in oil"
   },
   "quer-dizer-ou-melhor-self-repair": {
@@ -229975,15 +229942,12 @@
   },
   "removing-chewing-gum-from-carpet-pile-with-ice-cubes": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-chewing-gum-from-carpet-pile-with-ice-cubes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-chewing-gum-from-carpet-pile-with-ice-cubes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-chewing-gum-from-carpet-pile-with-ice-cubes/"
-   ],
+   "errors": [],
    "fingerprint": "5964fc5f0d28a535",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Removing chewing gum from carpet pile with ice cubes"
   },
   "removing-limescale-crust-inside-an-electric-kettle": {
@@ -230047,15 +230011,12 @@
   },
   "rendering-duck-fat-slowly-and-straining-it-clear": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rendering-duck-fat-slowly-and-straining-it-clear/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/rendering-duck-fat-slowly-and-straining-it-clear/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/rendering-duck-fat-slowly-and-straining-it-clear/"
-   ],
+   "errors": [],
    "fingerprint": "484939a7d74313cd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rendering duck fat slowly and straining it clear"
   },
   "rendezvous-hashing-choosing-cache-nodes-without-a-shared-ring": {
@@ -230605,15 +230566,12 @@
   },
   "repairing-a-rotten-fence-post-with-a-concrete-spur": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-rotten-fence-post-with-a-concrete-spur/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-rotten-fence-post-with-a-concrete-spur/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-rotten-fence-post-with-a-concrete-spur/"
-   ],
+   "errors": [],
    "fingerprint": "e5c9ec7752579809",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Repairing a rotten fence post with a concrete spur"
   },
   "repairing-a-torn-coat-instead-of-buying-new-and-the-dignity-of-mending": {
@@ -230924,15 +230882,12 @@
   },
   "replacing-worn-ferrules-on-walking-poles-for-hill-paths": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-worn-ferrules-on-walking-poles-for-hill-paths/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-worn-ferrules-on-walking-poles-for-hill-paths/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-worn-ferrules-on-walking-poles-for-hill-paths/"
-   ],
+   "errors": [],
    "fingerprint": "d687903ee416cb5f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Replacing worn ferrules on walking poles for hill paths"
   },
   "replacing-worn-shoelaces-with-elastic-no-tie-laces": {
@@ -231340,15 +231295,12 @@
   },
   "reproofing-a-tent-flysheet-with-a-spray-on-coating": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/reproofing-a-tent-flysheet-with-a-spray-on-coating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/reproofing-a-tent-flysheet-with-a-spray-on-coating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/reproofing-a-tent-flysheet-with-a-spray-on-coating/"
-   ],
+   "errors": [],
    "fingerprint": "e9ff5662998ceb79",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reproofing a tent flysheet with a spray on coating"
   },
   "republic-proclamation-photograph-retouched-erase-frame-caption-restore": {
@@ -233326,15 +233278,12 @@
   },
   "rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/rewaxing-a-waxed-cotton-rain-jacket-on-a-kitchen-table/"
-   ],
+   "errors": [],
    "fingerprint": "9e8e66d657d5b87d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rewaxing a waxed cotton rain jacket on a kitchen table"
   },
   "rewilding-trophic-restoration-passive-recovery-ecosystems": {
@@ -249280,15 +249229,12 @@
   },
   "servicing-a-cup-and-cone-hub-with-fresh-ball-bearings": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-cup-and-cone-hub-with-fresh-ball-bearings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-cup-and-cone-hub-with-fresh-ball-bearings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-cup-and-cone-hub-with-fresh-ball-bearings/"
-   ],
+   "errors": [],
    "fingerprint": "18118b887a4c5cbc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Servicing a cup and cone hub with fresh ball bearings"
   },
   "servicing-a-petrol-mower-blade-and-air-filter-in-spring": {
@@ -281354,7 +281300,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T10:23:08Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285398,7 +285344,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T10:23:08Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296094,7 +296040,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T10:23:08Z",
+   "checked_at": "2026-12-29T10:34:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
