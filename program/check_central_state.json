@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25108,
+  "catalog_total": 25147,
   "checked_total": 24472,
-  "failed": 20413,
-  "passed": 4059,
-  "remaining_never_checked": 636,
-  "updated_at": "2026-12-29T03:57:50Z"
+  "failed": 20388,
+  "passed": 4084,
+  "remaining_never_checked": 675,
+  "updated_at": "2026-12-29T04:05:39Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -35920,15 +35920,12 @@
   },
   "billboards-inside-worlds-ingame-advertising-brand-play": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/billboards-inside-worlds-ingame-advertising-brand-play/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/billboards-inside-worlds-ingame-advertising-brand-play/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/billboards-inside-worlds-ingame-advertising-brand-play/"
-   ],
+   "errors": [],
    "fingerprint": "43760dd248477298",
    "published_at": "2026-12-24T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Billboards inside Worlds: In-Game Advertising, Brands and the Playable Commercial"
   },
   "billiard-cue-ball-striking-stationary-red-ball-collision-review": {
@@ -44622,15 +44619,12 @@
   },
   "brothers-karamazov-ivan-alyosha-dmitri-inquisitor-dostoevsky": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/brothers-karamazov-ivan-alyosha-dmitri-inquisitor-dostoevsky/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/brothers-karamazov-ivan-alyosha-dmitri-inquisitor-dostoevsky/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/brothers-karamazov-ivan-alyosha-dmitri-inquisitor-dostoevsky/"
-   ],
+   "errors": [],
    "fingerprint": "afed4d7113543ecd",
    "published_at": "2026-12-24T21:18:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Brothers Karamazov and the Returned Ticket: Ivan, Alyosha, Dmitri, and the Grand Inquisitor"
   },
   "brothers-karamazov-tavern-debates-guilt-and-a-murdered-father": {
@@ -77441,15 +77435,12 @@
   },
   "costumes-in-the-hall-cosplay-conventions-fan-performance": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/costumes-in-the-hall-cosplay-conventions-fan-performance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/costumes-in-the-hall-cosplay-conventions-fan-performance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/costumes-in-the-hall-cosplay-conventions-fan-performance/"
-   ],
+   "errors": [],
    "fingerprint": "9c5b44f2c5bee8fa",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Costumes in the Hall: Cosplay, Conventions and Fan Performance around Games"
   },
   "cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis": {
@@ -78455,15 +78446,12 @@
   },
   "cpu-scheduling-round-robin-priority-starvation-quantum": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cpu-scheduling-round-robin-priority-starvation-quantum/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/cpu-scheduling-round-robin-priority-starvation-quantum/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/cpu-scheduling-round-robin-priority-starvation-quantum/"
-   ],
+   "errors": [],
    "fingerprint": "20907edb94b8dd39",
    "published_at": "2026-12-24T21:18:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "CPU Scheduling: Round Robin, Priorities, Starvation and Time Quantum Choice"
   },
   "crab-burrow-networks-and-creek-bank-retreat-near-khulna": {
@@ -96102,15 +96090,12 @@
   },
   "dynamic-programming-memoisation-knapsack-overlapping-subproblems": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-programming-memoisation-knapsack-overlapping-subproblems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-programming-memoisation-knapsack-overlapping-subproblems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-programming-memoisation-knapsack-overlapping-subproblems/"
-   ],
+   "errors": [],
    "fingerprint": "f8438220b38a2656",
    "published_at": "2026-12-24T21:18:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dynamic Programming: Memoisation, Knapsack and Overlapping Subproblems"
   },
   "dynamic-programming-route-plans-for-a-night-courier-crossing-the-city": {
@@ -105216,15 +105201,12 @@
   },
   "enzyme-kinetics-atmospheric-aerosol-safety-margins": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/enzyme-kinetics-atmospheric-aerosol-safety-margins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/enzyme-kinetics-atmospheric-aerosol-safety-margins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/enzyme-kinetics-atmospheric-aerosol-safety-margins/"
-   ],
+   "errors": [],
    "fingerprint": "7ff7c4c952afe049",
    "published_at": "2026-12-24T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enzyme kinetics in atmospheric aerosol: safety margins"
   },
   "enzyme-kinetics-substrates-inhibitors-and-regulation": {
@@ -113584,15 +113566,12 @@
   },
   "ferroelectric-hafnia-memory-switching-endurance": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ferroelectric-hafnia-memory-switching-endurance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ferroelectric-hafnia-memory-switching-endurance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ferroelectric-hafnia-memory-switching-endurance/"
-   ],
+   "errors": [],
    "fingerprint": "c8b9f31eb0c72471",
    "published_at": "2026-12-24T21:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ferroelectric Hafnia Memories Switching Without Fatigue"
   },
   "ferroelectric-tunnel-junction-electroresistance-in-hafnia-based-barriers": {
@@ -115027,15 +115006,12 @@
   },
   "films-made-inside-games-machinima-fan-cinema-virtual-sets": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/films-made-inside-games-machinima-fan-cinema-virtual-sets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/films-made-inside-games-machinima-fan-cinema-virtual-sets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/films-made-inside-games-machinima-fan-cinema-virtual-sets/"
-   ],
+   "errors": [],
    "fingerprint": "91060f80b1bd3253",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Films Made Inside Games: Machinima, Fan Cinema and Virtual Sets"
   },
   "filtration-chlorine-water-quality-water-park-management-game-design": {
@@ -115164,15 +115140,12 @@
   },
   "finite-automata-regular-expressions-pattern-matching-states": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/finite-automata-regular-expressions-pattern-matching-states/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/finite-automata-regular-expressions-pattern-matching-states/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/finite-automata-regular-expressions-pattern-matching-states/"
-   ],
+   "errors": [],
    "fingerprint": "61565d4b2af47948",
    "published_at": "2026-12-24T21:18:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Finite Automata and Regular Expressions: States, Transitions and Pattern Matching"
   },
   "finite-element-stiffness-matrices-for-one-dimensional-poisson-boundary-problems": {
@@ -116480,15 +116453,12 @@
   },
   "flash-in-the-browser-newgrounds-portals-free-web-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/flash-in-the-browser-newgrounds-portals-free-web-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/flash-in-the-browser-newgrounds-portals-free-web-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/flash-in-the-browser-newgrounds-portals-free-web-games/"
-   ],
+   "errors": [],
    "fingerprint": "025036d521d4fd34",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flash in the Browser: Newgrounds, Portals and the Free Web Game Era"
   },
   "flashlight-app-location-permission-consent-fatigue-game-audit": {
@@ -121903,15 +121873,12 @@
   },
   "from-controller-to-cinema-game-film-television-adaptations": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/from-controller-to-cinema-game-film-television-adaptations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/from-controller-to-cinema-game-film-television-adaptations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/from-controller-to-cinema-game-film-television-adaptations/"
-   ],
+   "errors": [],
    "fingerprint": "a5bd17acf5574e4a",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Controller to Cinema: Film and Television Adaptations of Video Games"
   },
   "front-desk-yang-mia-motel-immigrant": {
@@ -148256,15 +148223,12 @@
   },
   "inclusion-exclusion-principle-counting-overlaps-derangements": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/inclusion-exclusion-principle-counting-overlaps-derangements/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/inclusion-exclusion-principle-counting-overlaps-derangements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/inclusion-exclusion-principle-counting-overlaps-derangements/"
-   ],
+   "errors": [],
    "fingerprint": "30d7e83b7fb851a1",
    "published_at": "2026-12-24T21:18:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Inclusion-Exclusion Principle: Counting with Overlaps, Unions and Derangements"
   },
   "inclusive-and-the-guest-list-that-stretches-to-the-neighbours": {
@@ -165624,15 +165588,12 @@
   },
   "licence-to-play-console-bans-import-markets-regulation-china": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/licence-to-play-console-bans-import-markets-regulation-china/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/licence-to-play-console-bans-import-markets-regulation-china/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/licence-to-play-console-bans-import-markets-regulation-china/"
-   ],
+   "errors": [],
    "fingerprint": "8f240c5d029fa69b",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Licence to Play: Console Bans, Import Markets and Game Regulation in China"
   },
   "license-plate-readers-innocent-driver-retention": {
@@ -166801,15 +166762,12 @@
   },
   "linked-lists-pointers-insertion-deletion-traversal-costs": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/linked-lists-pointers-insertion-deletion-traversal-costs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/linked-lists-pointers-insertion-deletion-traversal-costs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/linked-lists-pointers-insertion-deletion-traversal-costs/"
-   ],
+   "errors": [],
    "fingerprint": "bca4c21bcf0ef408",
    "published_at": "2026-12-24T21:18:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Linked Lists: Pointers, Insertion, Deletion and Traversal Costs"
   },
   "linking-english-tests-cefr-standard-setting-procedures": {
@@ -174100,15 +174058,12 @@
   },
   "maps-in-print-strategy-guides-walkthroughs-business-of-help": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/maps-in-print-strategy-guides-walkthroughs-business-of-help/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/maps-in-print-strategy-guides-walkthroughs-business-of-help/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/maps-in-print-strategy-guides-walkthroughs-business-of-help/"
-   ],
+   "errors": [],
    "fingerprint": "42b4c26186632ac2",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maps in Print: Strategy Guides, Walkthroughs and the Business of Help"
   },
   "mapungubwe-gold-cattle-indian-ocean-exchange": {
@@ -199357,15 +199312,12 @@
   },
   "orchestra-pit-game-music-concerts-soundtrack-culture": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/orchestra-pit-game-music-concerts-soundtrack-culture/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/orchestra-pit-game-music-concerts-soundtrack-culture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/orchestra-pit-game-music-concerts-soundtrack-culture/"
-   ],
+   "errors": [],
    "fingerprint": "a49be505595afe84",
    "published_at": "2026-12-24T21:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Headphones to Orchestra Pit: Game Music Concerts and Soundtrack Culture"
   },
   "orchestra-seating-chart-rearranged-after-late-cancellations-and-instrument-balance": {
@@ -200467,15 +200419,12 @@
   },
   "other-credits-codevelopment-outsourcing-art-pipelines-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/other-credits-codevelopment-outsourcing-art-pipelines-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/other-credits-codevelopment-outsourcing-art-pipelines-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/other-credits-codevelopment-outsourcing-art-pipelines-games/"
-   ],
+   "errors": [],
    "fingerprint": "ad22780233fd74bf",
    "published_at": "2026-12-24T21:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Other Credits: Co-Development, Outsourcing and Global Art Pipelines in Games"
   },
   "other-minds-empathy-understanding-language-and-care": {
@@ -202867,15 +202816,12 @@
   },
   "paper-pixels-game-magazines-review-scores-print-culture": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/paper-pixels-game-magazines-review-scores-print-culture/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/paper-pixels-game-magazines-review-scores-print-culture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/paper-pixels-game-magazines-review-scores-print-culture/"
-   ],
+   "errors": [],
    "fingerprint": "fafe48b7657d87b5",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paper Pixels: Game Magazines, Review Scores and Print Culture"
   },
   "paper-plane-dihedral-winglet-and-glide-ratio-in-a-hall": {
@@ -224677,15 +224623,12 @@
   },
   "quantum-repeater-entanglement-swapping-memories": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-repeater-entanglement-swapping-memories/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/quantum-repeater-entanglement-swapping-memories/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/quantum-repeater-entanglement-swapping-memories/"
-   ],
+   "errors": [],
    "fingerprint": "d9096cb3f4cfbb22",
    "published_at": "2026-12-24T21:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Entanglement Swapping Extending Quantum Repeater Distances"
   },
   "quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control": {
@@ -232203,15 +232146,12 @@
   },
   "rent-it-for-the-weekend-video-rental-stores-game-discovery": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rent-it-for-the-weekend-video-rental-stores-game-discovery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rent-it-for-the-weekend-video-rental-stores-game-discovery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rent-it-for-the-weekend-video-rental-stores-game-discovery/"
-   ],
+   "errors": [],
    "fingerprint": "22e1dd333f391e8e",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rent It for the Weekend: Video Rental Stores and the Discovery of Games"
   },
   "rent-stabilization-tenant-security-housing-supply": {
@@ -236156,15 +236096,12 @@
   },
   "riemann-sums-fundamental-theorem-calculus-definite-integrals": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/riemann-sums-fundamental-theorem-calculus-definite-integrals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/riemann-sums-fundamental-theorem-calculus-definite-integrals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/riemann-sums-fundamental-theorem-calculus-definite-integrals/"
-   ],
+   "errors": [],
    "fingerprint": "120a7c824bc3eb90",
    "published_at": "2026-12-24T21:18:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Riemann Sums and the Fundamental Theorem of Calculus: Definite Integrals as Accumulation"
   },
   "rietdijk-putnam-argument-and-relativistic-becoming": {
@@ -264945,15 +264882,12 @@
   },
   "stacks-queues-deques-lifo-fifo-applications": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stacks-queues-deques-lifo-fifo-applications/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/stacks-queues-deques-lifo-fifo-applications/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/stacks-queues-deques-lifo-fifo-applications/"
-   ],
+   "errors": [],
    "fingerprint": "ede5f078aaca229e",
    "published_at": "2026-12-24T21:18:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stacks, Queues and Deques: LIFO and FIFO Discipline in Practice"
   },
   "stadium-facial-recognition-base-rate-alert-queue-threshold-audit": {
@@ -279226,15 +279160,12 @@
   },
   "the-slum-cortico-joao-romao-bertoleza-rita-baiana-azevedo": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-slum-cortico-joao-romao-bertoleza-rita-baiana-azevedo/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-slum-cortico-joao-romao-bertoleza-rita-baiana-azevedo/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-slum-cortico-joao-romao-bertoleza-rita-baiana-azevedo/"
-   ],
+   "errors": [],
    "fingerprint": "f0048f9a016c8686",
    "published_at": "2026-12-24T21:18:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Slum and the Tenement That Devours: João Romão, Bertoleza, and Rita Baiana in Aluísio Azevedo"
   },
   "the-smart-speaker-wake-word-that-fires-during-television-dialogue-and-records-the-room": {
@@ -280377,15 +280308,12 @@
   },
   "thirty-second-fun-hypercasual-mobile-advertising-user-acquisition": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/thirty-second-fun-hypercasual-mobile-advertising-user-acquisition/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/thirty-second-fun-hypercasual-mobile-advertising-user-acquisition/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/thirty-second-fun-hypercasual-mobile-advertising-user-acquisition/"
-   ],
+   "errors": [],
    "fingerprint": "4dc6f9d9d7317a7d",
    "published_at": "2026-12-24T21:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thirty Seconds of Fun: Hypercasual Games, Advertising and User Acquisition"
   },
   "this-novel-reads-well-in-reviews-pinned-at-a-bookshop-counter": {
@@ -302296,15 +302224,12 @@
   },
   "wired-rooms-lan-parties-cybercafes-local-network-play": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/wired-rooms-lan-parties-cybercafes-local-network-play/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:05:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/wired-rooms-lan-parties-cybercafes-local-network-play/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/wired-rooms-lan-parties-cybercafes-local-network-play/"
-   ],
+   "errors": [],
    "fingerprint": "ddbb2c07189de19e",
    "published_at": "2026-12-24T21:16:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wired Rooms: LAN Parties, Cybercafés and the Social Life of Local Networks"
   },
   "wiredu-african-philosophy-consensus-and-democracy": {
