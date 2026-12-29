@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25920,
+  "catalog_total": 25939,
   "checked_total": 24472,
-  "failed": 19001,
-  "passed": 5471,
-  "remaining_never_checked": 1448,
-  "updated_at": "2026-12-29T18:26:04Z"
+  "failed": 18976,
+  "passed": 5496,
+  "remaining_never_checked": 1467,
+  "updated_at": "2026-12-29T18:43:44Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -25875,15 +25875,12 @@
   },
   "autoscaling-for-election-results-night-public-dashboards": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/autoscaling-for-election-results-night-public-dashboards/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/autoscaling-for-election-results-night-public-dashboards/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/autoscaling-for-election-results-night-public-dashboards/"
-   ],
+   "errors": [],
    "fingerprint": "40704985d219ea85",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Autoscaling for election results night public dashboards"
   },
   "autoscaling-lag-traffic-spike-response-design-tradeoffs-decision-criteria": {
@@ -71872,15 +71869,12 @@
   },
   "conformal-prediction-for-solar-inverter-fault-alert-triage": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/conformal-prediction-for-solar-inverter-fault-alert-triage/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/conformal-prediction-for-solar-inverter-fault-alert-triage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/conformal-prediction-for-solar-inverter-fault-alert-triage/"
-   ],
+   "errors": [],
    "fingerprint": "d0a108d8da9e1a9b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conformal prediction for solar inverter fault alert triage"
   },
   "conformal-prediction-intervals-for-river-level-forecasts-at-a-gauging-station": {
@@ -124306,15 +124300,12 @@
   },
   "genetic-algorithms-for-irrigation-canal-gate-sequencing": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/"
-   ],
+   "errors": [],
    "fingerprint": "66f244fe0d6b7852",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Genetic algorithms for irrigation canal gate sequencing"
   },
   "genetic-criticism-drafts-avant-texte-process": {
@@ -128354,15 +128345,12 @@
   },
   "gossip-protocols-for-avalanche-beacon-status-dissemination": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/"
-   ],
+   "errors": [],
    "fingerprint": "63e895b0767fa464",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gossip protocols for avalanche beacon status dissemination"
   },
   "gossip-protocols-spreading-sensor-calibrations-across-orchard-gateways": {
@@ -129677,15 +129665,12 @@
   },
   "graph-partitioning-for-power-grid-contingency-simulation-studies": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/"
-   ],
+   "errors": [],
    "fingerprint": "7d4892f71af5dd36",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graph partitioning for power grid contingency simulation studies"
   },
   "graph-theory-eulerian-paths-bridges": {
@@ -140395,15 +140380,12 @@
   },
   "homomorphic-tallying-for-cooperative-shareholder-vote-counting": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/"
-   ],
+   "errors": [],
    "fingerprint": "98c74d89fc60398e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Homomorphic tallying for cooperative shareholder vote counting"
   },
   "homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops": {
@@ -145237,15 +145219,12 @@
   },
   "idempotency-keys-for-donation-platform-webhook-handling": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-keys-for-donation-platform-webhook-handling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-keys-for-donation-platform-webhook-handling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-keys-for-donation-platform-webhook-handling/"
-   ],
+   "errors": [],
    "fingerprint": "76d4c53175a3508f",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Idempotency keys for donation platform webhook handling"
   },
   "idempotency-keys-preventing-duplicate-charges-after-a-mobile-checkout-timeout": {
@@ -149842,15 +149821,12 @@
   },
   "inverted-indexes-for-oral-history-transcript-search-in-local-archives": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/"
-   ],
+   "errors": [],
    "fingerprint": "3578baab3925b941",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Inverted indexes for oral history transcript search in local archives"
   },
   "invincibility-frames-recovery-windows-action-game-design": {
@@ -153474,15 +153450,12 @@
   },
   "just-in-time-compilation-for-railway-signalling-rule-engines": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/just-in-time-compilation-for-railway-signalling-rule-engines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/just-in-time-compilation-for-railway-signalling-rule-engines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/just-in-time-compilation-for-railway-signalling-rule-engines/"
-   ],
+   "errors": [],
    "fingerprint": "7a5161b8e8b8cea5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Just in time compilation for railway signalling rule engines"
   },
   "just-in-time-compilation-warming-a-spreadsheet-macro-engine": {
@@ -160979,15 +160952,12 @@
   },
   "learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/"
-   ],
+   "errors": [],
    "fingerprint": "e306c21983cf805e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Learned parcel indexes for land registry lookup desks and surveyors"
   },
   "learner-autonomy-english-out-of-class-practice-planning": {
@@ -165703,15 +165673,12 @@
   },
   "load-balancing-for-livestreamed-graduation-ceremonies-at-universities": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/load-balancing-for-livestreamed-graduation-ceremonies-at-universities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/load-balancing-for-livestreamed-graduation-ceremonies-at-universities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/load-balancing-for-livestreamed-graduation-ceremonies-at-universities/"
-   ],
+   "errors": [],
    "fingerprint": "310397cefe6f791b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Load balancing for livestreamed graduation ceremonies at universities"
   },
   "load-shedding-when-a-smoke-plume-map-draws-a-sudden-crowd-online": {
@@ -217916,15 +217883,12 @@
   },
   "program-slicing-for-legacy-payroll-rule-audits-in-public-agencies": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/program-slicing-for-legacy-payroll-rule-audits-in-public-agencies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/program-slicing-for-legacy-payroll-rule-audits-in-public-agencies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/program-slicing-for-legacy-payroll-rule-audits-in-public-agencies/"
-   ],
+   "errors": [],
    "fingerprint": "24603ca22cce9fb9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Program slicing for legacy payroll rule audits in public agencies"
   },
   "programmed-movement-and-prediction-plotting-orders-before-simultaneous-execution": {
@@ -225007,15 +224971,12 @@
   },
   "rate-limiting-password-resets-for-housing-association-tenant-portals": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiting-password-resets-for-housing-association-tenant-portals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiting-password-resets-for-housing-association-tenant-portals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiting-password-resets-for-housing-association-tenant-portals/"
-   ],
+   "errors": [],
    "fingerprint": "d621392106aea9b5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rate limiting password resets for housing association tenant portals"
   },
   "rate-monotonic-earliest-deadline-first-utilisation-task-count-schedulability": {
@@ -239719,15 +239680,12 @@
   },
   "sandboxing-plugins-for-genealogy-record-transcription-tools": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sandboxing-plugins-for-genealogy-record-transcription-tools/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/sandboxing-plugins-for-genealogy-record-transcription-tools/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/sandboxing-plugins-for-genealogy-record-transcription-tools/"
-   ],
+   "errors": [],
    "fingerprint": "83d04d186c1ddc18",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sandboxing plugins for genealogy record transcription tools"
   },
   "sandboxing-untrusted-plugins-in-a-community-radio-automation-suite": {
@@ -241060,15 +241018,12 @@
   },
   "scheduling-heuristics-for-operating-theatre-sterilisation-cycles": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/scheduling-heuristics-for-operating-theatre-sterilisation-cycles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/scheduling-heuristics-for-operating-theatre-sterilisation-cycles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/scheduling-heuristics-for-operating-theatre-sterilisation-cycles/"
-   ],
+   "errors": [],
    "fingerprint": "4783b52a27f05b8b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scheduling heuristics for operating theatre sterilisation cycles"
   },
   "scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights": {
@@ -245671,15 +245626,12 @@
   },
   "secure-enclaves-for-genomic-variant-matching-between-hospitals": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclaves-for-genomic-variant-matching-between-hospitals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclaves-for-genomic-variant-matching-between-hospitals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclaves-for-genomic-variant-matching-between-hospitals/"
-   ],
+   "errors": [],
    "fingerprint": "0eb47eae9615e6c2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Secure enclaves for genomic variant matching between hospitals"
   },
   "secure-multiparty-computation-overhead-in-joint-salary-benchmarking": {
@@ -259163,15 +259115,12 @@
   },
   "speech-diarisation-for-courtroom-hearing-archive-indexing": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-for-courtroom-hearing-archive-indexing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-for-courtroom-hearing-archive-indexing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-for-courtroom-hearing-archive-indexing/"
-   ],
+   "errors": [],
    "fingerprint": "1f25b244b701a8b4",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Speech diarisation for courtroom hearing archive indexing"
   },
   "speech-therapists-helping-adults-relearn-words-after-stroke": {
@@ -264096,15 +264045,12 @@
   },
   "stream-joins-for-river-flood-sensor-fusion-across-catchments": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stream-joins-for-river-flood-sensor-fusion-across-catchments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/stream-joins-for-river-flood-sensor-fusion-across-catchments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/stream-joins-for-river-flood-sensor-fusion-across-catchments/"
-   ],
+   "errors": [],
    "fingerprint": "445fe24add999b08",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stream joins for river flood sensor fusion across catchments"
   },
   "stream-vbyte-decoding-posting-gaps-with-control-bytes-and-simd-shuffles": {
@@ -278750,15 +278696,12 @@
   },
   "token-bucket-shaping-for-school-examination-submission-portals": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-shaping-for-school-examination-submission-portals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-shaping-for-school-examination-submission-portals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-shaping-for-school-examination-submission-portals/"
-   ],
+   "errors": [],
    "fingerprint": "4802741efcb483b5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Token bucket shaping for school examination submission portals"
   },
   "token-embeddings-placing-synonyms-near-each-other-in-a-legal-document-search": {
@@ -280879,15 +280822,12 @@
   },
   "transformer-summarisation-for-council-meeting-minutes-drafting": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transformer-summarisation-for-council-meeting-minutes-drafting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/transformer-summarisation-for-council-meeting-minutes-drafting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/transformer-summarisation-for-council-meeting-minutes-drafting/"
-   ],
+   "errors": [],
    "fingerprint": "203096cbf349b59c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Transformer summarisation for council meeting minutes drafting"
   },
   "transgender-athlete-inclusion-school-sport-fairness": {
@@ -284568,15 +284508,12 @@
   },
   "type-inference-for-spreadsheet-formula-migration-into-databases": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formula-migration-into-databases/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formula-migration-into-databases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formula-migration-into-databases/"
-   ],
+   "errors": [],
    "fingerprint": "c1352e5966176cd1",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Type inference for spreadsheet formula migration into databases"
   },
   "type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers": {
@@ -288775,15 +288712,12 @@
   },
   "vector-clocks-for-veterinary-record-synchronisation-across-clinics": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clocks-for-veterinary-record-synchronisation-across-clinics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clocks-for-veterinary-record-synchronisation-across-clinics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clocks-for-veterinary-record-synchronisation-across-clinics/"
-   ],
+   "errors": [],
    "fingerprint": "f5036e786528af05",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vector clocks for veterinary record synchronisation across clinics"
   },
   "vector-clocks-ordering-edits-to-a-trail-maintenance-map-synced-each-week": {
@@ -288899,15 +288833,12 @@
   },
   "vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts/"
-   ],
+   "errors": [],
    "fingerprint": "00090d8ba67d66c7",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vehicle routing for mobile library vans in sparse rural districts"
   },
   "vehicle-suspension-damping-comfort": {
@@ -289813,15 +289744,12 @@
   },
   "vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works/"
-   ],
+   "errors": [],
    "fingerprint": "dd82545e1dabbddf",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vibration anomaly triage for pumps at municipal water treatment works"
   },
   "vibrio-cholerae-copepod-reservoirs-coastal-water": {
@@ -299388,15 +299316,12 @@
   },
   "write-ahead-logging-for-pharmacy-dispensing-robot-controllers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-logging-for-pharmacy-dispensing-robot-controllers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T18:43:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-logging-for-pharmacy-dispensing-robot-controllers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-logging-for-pharmacy-dispensing-robot-controllers/"
-   ],
+   "errors": [],
    "fingerprint": "85f3103659c1e877",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Write ahead logging for pharmacy dispensing robot controllers"
   },
   "write-skew-detection-in-serialisable-booking-for-village-sports-hall-courts": {

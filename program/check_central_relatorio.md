@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 15:26:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 15:43:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25920
+- catalogo_total: 25939
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 15:26:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20461
+- restantes: 20455
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20461
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20455
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS pruning-lavender-stems-after-summer-blooms-fade
-- titulo: Pruning lavender stems after summer blooms fade
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-lavender-stems-after-summer-blooms-fade/
-- erro: nenhum
-
-### PASS removing-limescale-crust-inside-an-electric-kettle
-- titulo: Removing limescale crust inside an electric kettle
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/removing-limescale-crust-inside-an-electric-kettle/
-- erro: nenhum
-
-### PASS sanding-a-sticking-wooden-drawer-runner-smooth
-- titulo: Sanding a sticking wooden drawer runner smooth
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sanding-a-sticking-wooden-drawer-runner-smooth/
-- erro: nenhum
-
-### PASS staking-tall-helianthus-stems-against-summer-storms
-- titulo: Staking tall helianthus stems against summer storms
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-tall-helianthus-stems-against-summer-storms/
-- erro: nenhum
-
-### PASS tying-cucumber-vines-to-bamboo-canes-with-twine
-- titulo: Tying cucumber vines to bamboo canes with twine
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-cucumber-vines-to-bamboo-canes-with-twine/
-- erro: nenhum
-
-### PASS active-learning-for-fossil-photograph-classification-in-museum-stores
-- titulo: Active learning for fossil photograph classification in museum stores
+### PASS genetic-algorithms-for-irrigation-canal-gate-sequencing
+- titulo: Genetic algorithms for irrigation canal gate sequencing
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-for-fossil-photograph-classification-in-museum-stores/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/
 - erro: nenhum
 
-### PASS approximate-nearest-neighbours-for-bird-song-archive-retrieval
-- titulo: Approximate nearest neighbours for bird song archive retrieval
+### PASS gossip-protocols-for-avalanche-beacon-status-dissemination
+- titulo: Gossip protocols for avalanche beacon status dissemination
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-nearest-neighbours-for-bird-song-archive-retrieval/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/
 - erro: nenhum
 
-### PASS backpressure-signalling-for-wildfire-camera-mesh-uplinks
-- titulo: Backpressure signalling for wildfire camera mesh uplinks
+### PASS graph-partitioning-for-power-grid-contingency-simulation-studies
+- titulo: Graph partitioning for power grid contingency simulation studies
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/backpressure-signalling-for-wildfire-camera-mesh-uplinks/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/
 - erro: nenhum
 
-### PASS bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits
-- titulo: Bin packing for humanitarian relief pallet loading under weight limits
+### PASS homomorphic-tallying-for-cooperative-shareholder-vote-counting
+- titulo: Homomorphic tallying for cooperative shareholder vote counting
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bin-packing-for-humanitarian-relief-pallet-loading-under-weight-limits/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/
 - erro: nenhum
 
-### PASS bloom-filters-for-duplicate-accession-screening-in-community-seed-banks
-- titulo: Bloom filters for duplicate accession screening in community seed banks
+### PASS idempotency-keys-for-donation-platform-webhook-handling
+- titulo: Idempotency keys for donation platform webhook handling
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filters-for-duplicate-accession-screening-in-community-seed-banks/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-keys-for-donation-platform-webhook-handling/
 - erro: nenhum
 
-### PASS byzantine-fault-tolerance-for-cooperative-grain-silo-receipts
-- titulo: Byzantine fault tolerance for cooperative grain silo receipts
+### PASS inverted-indexes-for-oral-history-transcript-search-in-local-archives
+- titulo: Inverted indexes for oral history transcript search in local archives
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/byzantine-fault-tolerance-for-cooperative-grain-silo-receipts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/
 - erro: nenhum
 
-### PASS cache-replacement-policies-for-offline-clinic-tablet-formularies
-- titulo: Cache replacement policies for offline clinic tablet formularies
+### PASS just-in-time-compilation-for-railway-signalling-rule-engines
+- titulo: Just in time compilation for railway signalling rule engines
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-policies-for-offline-clinic-tablet-formularies/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/just-in-time-compilation-for-railway-signalling-rule-engines/
 - erro: nenhum
 
-### PASS certificate-transparency-monitoring-for-municipal-permit-portals
-- titulo: Certificate transparency monitoring for municipal permit portals
+### PASS learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors
+- titulo: Learned parcel indexes for land registry lookup desks and surveyors
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-transparency-monitoring-for-municipal-permit-portals/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/
 - erro: nenhum
 
-### PASS circuit-breakers-for-payment-retries-at-market-stall-terminals
-- titulo: Circuit breakers for payment retries at market stall terminals
+### PASS load-balancing-for-livestreamed-graduation-ceremonies-at-universities
+- titulo: Load balancing for livestreamed graduation ceremonies at universities
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breakers-for-payment-retries-at-market-stall-terminals/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/load-balancing-for-livestreamed-graduation-ceremonies-at-universities/
 - erro: nenhum
 
-### PASS columnar-storage-for-orchard-yield-ledger-analytics-over-decades
-- titulo: Columnar storage for orchard yield ledger analytics over decades
+### PASS program-slicing-for-legacy-payroll-rule-audits-in-public-agencies
+- titulo: Program slicing for legacy payroll rule audits in public agencies
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-storage-for-orchard-yield-ledger-analytics-over-decades/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/program-slicing-for-legacy-payroll-rule-audits-in-public-agencies/
 - erro: nenhum
 
-### PASS consistent-hashing-for-mirror-placement-in-community-radio-archives
-- titulo: Consistent hashing for mirror placement in community radio archives
+### PASS rate-limiting-password-resets-for-housing-association-tenant-portals
+- titulo: Rate limiting password resets for housing association tenant portals
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-for-mirror-placement-in-community-radio-archives/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiting-password-resets-for-housing-association-tenant-portals/
 - erro: nenhum
 
-### PASS constraint-programming-for-examination-timetables-with-accessibility-needs
-- titulo: Constraint programming for examination timetables with accessibility needs
+### PASS sandboxing-plugins-for-genealogy-record-transcription-tools
+- titulo: Sandboxing plugins for genealogy record transcription tools
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-programming-for-examination-timetables-with-accessibility-needs/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sandboxing-plugins-for-genealogy-record-transcription-tools/
 - erro: nenhum
 
-### PASS count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry
-- titulo: Count min sketches for burst accounting in harbour crane telemetry
+### PASS scheduling-heuristics-for-operating-theatre-sterilisation-cycles
+- titulo: Scheduling heuristics for operating theatre sterilisation cycles
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketches-for-burst-accounting-in-harbour-crane-telemetry/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/scheduling-heuristics-for-operating-theatre-sterilisation-cycles/
 - erro: nenhum
 
-### PASS crdt-editing-for-offline-field-archaeology-notebooks
-- titulo: CRDT editing for offline field archaeology notebooks
+### PASS secure-enclaves-for-genomic-variant-matching-between-hospitals
+- titulo: Secure enclaves for genomic variant matching between hospitals
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-editing-for-offline-field-archaeology-notebooks/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclaves-for-genomic-variant-matching-between-hospitals/
 - erro: nenhum
 
-### PASS deadlock-detection-in-automated-warehouse-shuttle-fleets
-- titulo: Deadlock detection in automated warehouse shuttle fleets
+### PASS speech-diarisation-for-courtroom-hearing-archive-indexing
+- titulo: Speech diarisation for courtroom hearing archive indexing
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/deadlock-detection-in-automated-warehouse-shuttle-fleets/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-for-courtroom-hearing-archive-indexing/
 - erro: nenhum
 
-### PASS differential-privacy-for-bus-passenger-origin-destination-counts
-- titulo: Differential privacy for bus passenger origin destination counts
+### PASS stream-joins-for-river-flood-sensor-fusion-across-catchments
+- titulo: Stream joins for river flood sensor fusion across catchments
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-for-bus-passenger-origin-destination-counts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/stream-joins-for-river-flood-sensor-fusion-across-catchments/
 - erro: nenhum
 
-### PASS dns-prefetching-for-weather-kiosks-in-mountain-refuges
-- titulo: DNS prefetching for weather kiosks in mountain refuges
+### PASS token-bucket-shaping-for-school-examination-submission-portals
+- titulo: Token bucket shaping for school examination submission portals
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dns-prefetching-for-weather-kiosks-in-mountain-refuges/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-shaping-for-school-examination-submission-portals/
 - erro: nenhum
 
-### PASS event-sourcing-for-museum-loan-provenance-tracking
-- titulo: Event sourcing for museum loan provenance tracking
+### PASS transformer-summarisation-for-council-meeting-minutes-drafting
+- titulo: Transformer summarisation for council meeting minutes drafting
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/event-sourcing-for-museum-loan-provenance-tracking/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/transformer-summarisation-for-council-meeting-minutes-drafting/
 - erro: nenhum
 
-### PASS fair-queueing-for-shared-telescope-image-transfers-between-observatories
-- titulo: Fair queueing for shared telescope image transfers between observatories
+### PASS type-inference-for-spreadsheet-formula-migration-into-databases
+- titulo: Type inference for spreadsheet formula migration into databases
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/fair-queueing-for-shared-telescope-image-transfers-between-observatories/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formula-migration-into-databases/
 - erro: nenhum
 
-### PASS garbage-collection-tuning-for-lottery-draw-result-systems
-- titulo: Garbage collection tuning for lottery draw result systems
+### PASS vector-clocks-for-veterinary-record-synchronisation-across-clinics
+- titulo: Vector clocks for veterinary record synchronisation across clinics
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/garbage-collection-tuning-for-lottery-draw-result-systems/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clocks-for-veterinary-record-synchronisation-across-clinics/
+- erro: nenhum
+
+### PASS vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts
+- titulo: Vehicle routing for mobile library vans in sparse rural districts
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts/
+- erro: nenhum
+
+### PASS vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works
+- titulo: Vibration anomaly triage for pumps at municipal water treatment works
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works/
+- erro: nenhum
+
+### PASS write-ahead-logging-for-pharmacy-dispensing-robot-controllers
+- titulo: Write ahead logging for pharmacy dispensing robot controllers
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-logging-for-pharmacy-dispensing-robot-controllers/
+- erro: nenhum
+
+### PASS autoscaling-for-election-results-night-public-dashboards
+- titulo: Autoscaling for election results night public dashboards
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/autoscaling-for-election-results-night-public-dashboards/
+- erro: nenhum
+
+### PASS conformal-prediction-for-solar-inverter-fault-alert-triage
+- titulo: Conformal prediction for solar inverter fault alert triage
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/conformal-prediction-for-solar-inverter-fault-alert-triage/
 - erro: nenhum
