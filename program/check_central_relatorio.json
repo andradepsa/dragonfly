@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 14:17:57 -03",
+  "gerado_em": "2026-12-29 14:54:30 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25861,
+    "catalogo_total": 25870,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,184 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20452
+    "restantes": 20436
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20452",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20436",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "mohun-biswas-chasing-a-house-through-borrowed-rooms-in-a-novel-by-v-s-naipaul",
-      "title": "Mohun Biswas chasing a house through borrowed rooms in a novel by V S Naipaul",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/mohun-biswas-chasing-a-house-through-borrowed-rooms-in-a-novel-by-v-s-naipaul/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "montaigne-weighing-custom-against-reason-in-a-tower-study-essay",
-      "title": "Montaigne weighing custom against reason in a tower study essay",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/montaigne-weighing-custom-against-reason-in-a-tower-study-essay/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "morris-bober-trusting-a-stranger-behind-a-grocery-counter-in-a-novel-by-bernard-malamud",
-      "title": "Morris Bober trusting a stranger behind a grocery counter in a novel by Bernard Malamud",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/morris-bober-trusting-a-stranger-behind-a-grocery-counter-in-a-novel-by-bernard-malamud/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "moses-herzog-drafting-unsent-letters-on-a-train-in-a-novel-by-saul-bellow",
-      "title": "Moses Herzog drafting unsent letters on a train in a novel by Saul Bellow",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/moses-herzog-drafting-unsent-letters-on-a-train-in-a-novel-by-saul-bellow/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phedre-naming-a-stepson-desire-before-a-nurse-in-a-tragedy-by-jean-racine",
-      "title": "Phedre naming a stepson desire before a nurse in a tragedy by Jean Racine",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/phedre-naming-a-stepson-desire-before-a-nurse-in-a-tragedy-by-jean-racine/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rastignac-vowing-to-conquer-paris-above-a-graveyard-in-a-novel-by-honore-de-balzac",
-      "title": "Rastignac vowing to conquer Paris above a graveyard in a novel by Honore de Balzac",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/rastignac-vowing-to-conquer-paris-above-a-graveyard-in-a-novel-by-honore-de-balzac/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-cyclist-pausing-inside-an-empty-church-in-a-poem-by-philip-larkin",
-      "title": "A cyclist pausing inside an empty church in a poem by Philip Larkin",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-cyclist-pausing-inside-an-empty-church-in-a-poem-by-philip-larkin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "connie-hearing-a-screen-door-rattle-at-noon-in-a-story-by-joyce-carol-oates",
-      "title": "Connie hearing a screen door rattle at noon in a story by Joyce Carol Oates",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/connie-hearing-a-screen-door-rattle-at-noon-in-a-story-by-joyce-carol-oates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "elesin-delaying-a-ritual-death-amid-market-women-in-a-play-by-wole-soyinka",
-      "title": "Elesin delaying a ritual death amid market women in a play by Wole Soyinka",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/elesin-delaying-a-ritual-death-amid-market-women-in-a-play-by-wole-soyinka/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "harry-angstrom-running-past-a-basketball-court-in-a-novel-by-john-updike",
-      "title": "Harry Angstrom running past a basketball court in a novel by John Updike",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/harry-angstrom-running-past-a-basketball-court-in-a-novel-by-john-updike/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "time-winged-chariot-hurrying-near-in-a-seduction-argument-by-andrew-marvell",
-      "title": "Time winged chariot hurrying near in a seduction argument by Andrew Marvell",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/time-winged-chariot-hurrying-near-in-a-seduction-argument-by-andrew-marvell/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "airing-woollen-blankets-on-a-balcony-railing-weekly",
-      "title": "Airing woollen blankets on a balcony railing weekly",
+      "slug": "resting-eyes-by-gazing-toward-distant-rooftops-hourly",
+      "title": "Resting eyes by gazing toward distant rooftops hourly",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/airing-woollen-blankets-on-a-balcony-railing-weekly/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/resting-eyes-by-gazing-toward-distant-rooftops-hourly/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "applying-sunscreen-to-ears-neck-and-hands-outdoors",
-      "title": "Applying sunscreen to ears neck and hands outdoors",
+      "slug": "rising-bread-dough-beneath-a-damp-tea-towel",
+      "title": "Rising bread dough beneath a damp tea towel",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/applying-sunscreen-to-ears-neck-and-hands-outdoors/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rising-bread-dough-beneath-a-damp-tea-towel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "brushing-a-long-haired-dog-before-bath-time",
-      "title": "Brushing a long haired dog before bath time",
+      "slug": "roasting-garlic-heads-wrapped-in-parchment-parcels",
+      "title": "Roasting garlic heads wrapped in parchment parcels",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-long-haired-dog-before-bath-time/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/roasting-garlic-heads-wrapped-in-parchment-parcels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "composting-grass-clippings-mixed-with-shredded-cardboard",
-      "title": "Composting grass clippings mixed with shredded cardboard",
+      "slug": "rotating-pantry-tins-so-older-cans-stand-ahead",
+      "title": "Rotating pantry tins so older cans stand ahead",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/composting-grass-clippings-mixed-with-shredded-cardboard/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rotating-pantry-tins-so-older-cans-stand-ahead/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "cooling-a-small-burn-under-cool-tap-water",
-      "title": "Cooling a small burn under cool tap water",
+      "slug": "scrubbing-hands-thoroughly-after-handling-raw-chicken",
+      "title": "Scrubbing hands thoroughly after handling raw chicken",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooling-a-small-burn-under-cool-tap-water/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/scrubbing-hands-thoroughly-after-handling-raw-chicken/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "dusting-bookshelf-tops-using-a-damp-cotton-cloth",
-      "title": "Dusting bookshelf tops using a damp cotton cloth",
+      "slug": "skimming-foam-from-simmering-bone-broth-with-a-ladle",
+      "title": "Skimming foam from simmering bone broth with a ladle",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dusting-bookshelf-tops-using-a-damp-cotton-cloth/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/skimming-foam-from-simmering-bone-broth-with-a-ladle/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "earthing-up-potato-stems-as-shoots-grow-taller",
-      "title": "Earthing up potato stems as shoots grow taller",
+      "slug": "snipping-spent-rose-heads-above-outward-buds",
+      "title": "Snipping spent rose heads above outward buds",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/earthing-up-potato-stems-as-shoots-grow-taller/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/snipping-spent-rose-heads-above-outward-buds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "gauging-tyre-pressure-ahead-of-a-long-drive",
-      "title": "Gauging tyre pressure ahead of a long drive",
+      "slug": "soaking-paintbrushes-in-soapy-water-after-decorating-walls",
+      "title": "Soaking paintbrushes in soapy water after decorating walls",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/gauging-tyre-pressure-ahead-of-a-long-drive/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soaking-paintbrushes-in-soapy-water-after-decorating-walls/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "kneading-pizza-dough-on-a-semolina-dusted-board",
-      "title": "Kneading pizza dough on a semolina dusted board",
+      "slug": "soaking-tired-feet-in-warm-salted-water",
+      "title": "Soaking tired feet in warm salted water",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/kneading-pizza-dough-on-a-semolina-dusted-board/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soaking-tired-feet-in-warm-salted-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "marinating-tofu-cubes-in-soy-and-ginger-sauce",
-      "title": "Marinating tofu cubes in soy and ginger sauce",
+      "slug": "sowing-radish-seeds-in-shallow-drills-between-lettuce",
+      "title": "Sowing radish seeds in shallow drills between lettuce",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/marinating-tofu-cubes-in-soy-and-ginger-sauce/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-radish-seeds-in-shallow-drills-between-lettuce/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "netting-blueberry-bushes-against-hungry-blackbirds-in-june",
-      "title": "Netting blueberry bushes against hungry blackbirds in June",
+      "slug": "splitting-crowded-hosta-crowns-in-early-spring",
+      "title": "Splitting crowded hosta crowns in early spring",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/netting-blueberry-bushes-against-hungry-blackbirds-in-june/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-crowded-hosta-crowns-in-early-spring/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "pickling-red-onion-rings-in-warm-vinegar-brine",
-      "title": "Pickling red onion rings in warm vinegar brine",
+      "slug": "sprouting-seed-potatoes-in-egg-boxes-near-glass",
+      "title": "Sprouting seed potatoes in egg boxes near glass",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pickling-red-onion-rings-in-warm-vinegar-brine/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sprouting-seed-potatoes-in-egg-boxes-near-glass/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "pricking-out-lettuce-seedlings-into-modular-trays",
-      "title": "Pricking out lettuce seedlings into modular trays",
+      "slug": "steeping-loose-tea-leaves-in-a-warmed-ceramic-pot",
+      "title": "Steeping loose tea leaves in a warmed ceramic pot",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pricking-out-lettuce-seedlings-into-modular-trays/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/steeping-loose-tea-leaves-in-a-warmed-ceramic-pot/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +218,175 @@
       "erros": []
     },
     {
-      "slug": "rehanging-a-crooked-picture-frame-on-two-hooks",
-      "title": "Rehanging a crooked picture frame on two hooks",
+      "slug": "stretching-neck-muscles-gently-during-desk-work-breaks",
+      "title": "Stretching neck muscles gently during desk work breaks",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rehanging-a-crooked-picture-frame-on-two-hooks/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-neck-muscles-gently-during-desk-work-breaks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "swapping-a-cracked-toilet-seat-using-wing-nuts",
+      "title": "Swapping a cracked toilet seat using wing nuts",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/swapping-a-cracked-toilet-seat-using-wing-nuts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tempering-mustard-seeds-in-hot-oil-for-dal",
+      "title": "Tempering mustard seeds in hot oil for dal",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tempering-mustard-seeds-in-hot-oil-for-dal/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tightening-loose-door-hinges-with-longer-screws",
+      "title": "Tightening loose door hinges with longer screws",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tightening-loose-door-hinges-with-longer-screws/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trimming-toenails-straight-across-after-a-warm-shower",
+      "title": "Trimming toenails straight across after a warm shower",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-toenails-straight-across-after-a-warm-shower/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tucking-straw-around-strawberry-plants-before-ripening",
+      "title": "Tucking straw around strawberry plants before ripening",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tucking-straw-around-strawberry-plants-before-ripening/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vacuuming-condenser-coils-behind-a-kitchen-appliance",
+      "title": "Vacuuming condenser coils behind a kitchen appliance",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vacuuming-condenser-coils-behind-a-kitchen-appliance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "warming-tortillas-on-a-dry-cast-iron-comal",
+      "title": "Warming tortillas on a dry cast iron comal",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/warming-tortillas-on-a-dry-cast-iron-comal/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "watching-a-sleeping-baby-breathe-during-afternoon-naps",
+      "title": "Watching a sleeping baby breathe during afternoon naps",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/watching-a-sleeping-baby-breathe-during-afternoon-naps/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zesting-lemons-over-ricotta-pancakes-at-breakfast",
+      "title": "Zesting lemons over ricotta pancakes at breakfast",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/zesting-lemons-over-ricotta-pancakes-at-breakfast/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cooling-a-sponge-cake-upside-down-on-a-rack",
+      "title": "Cooling a sponge cake upside down on a rack",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooling-a-sponge-cake-upside-down-on-a-rack/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "harvesting-courgettes-young-before-seeds-harden-inside",
+      "title": "Harvesting courgettes young before seeds harden inside",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/harvesting-courgettes-young-before-seeds-harden-inside/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
