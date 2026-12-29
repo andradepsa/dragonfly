@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 01:29:38 -03",
+  "gerado_em": "2026-12-29 01:34:56 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25179,
+    "catalogo_total": 25185,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 21021
+    "restantes": 21009
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21021",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21009",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "lima-coastal-desert-water",
-      "title": "Lima in a Coastal Desert: Water Geography of a Rainless Capital",
+      "slug": "zurich-lake-urban-waterfront",
+      "title": "Zurich Lake Waterfront, Housing Pressure and a Financial City by Water",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lima-coastal-desert-water/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/zurich-lake-urban-waterfront/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "lyon-rhone-saone-confluence",
-      "title": "Lyon Rhone-Saone Confluence and the Geography of a River Crossroads",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lyon-rhone-saone-confluence/",
+      "slug": "companion-characters-ai-trust-banter-combat-support-games",
+      "title": "Companion Characters: Trust, Banter and Combat Support in Party Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/companion-characters-ai-trust-banter-combat-support-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -172,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "marseille-mediterranean-port-urban",
-      "title": "Marseille Mediterranean Port and the Segregated Geography of a Gateway City",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/marseille-mediterranean-port-urban/",
+      "slug": "grappling-hook-traversal-momentum-swing-physics-platformers",
+      "title": "Grappling Hooks and Swing Physics: Momentum Traversal in Platform Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-momentum-swing-physics-platformers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -187,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "mexico-city-lacustrine-subsidence",
-      "title": "Mexico City on a Drained Lakebed: Subsidence and Water Geography",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mexico-city-lacustrine-subsidence/",
+      "slug": "destructible-environments-physics-puzzles-emergent-solutions-games",
+      "title": "Destructible Environments and Physics Puzzles: Emergent Solutions in Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/destructible-environments-physics-puzzles-emergent-solutions-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "mumbai-monsoon-coastal-megacity",
-      "title": "Mumbai Monsoon Flooding on a Narrow Coastal Peninsula",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mumbai-monsoon-coastal-megacity/",
+      "slug": "aim-assist-hitbox-design-shooter-input-fairness-controller-mouse",
+      "title": "Aim Assist and Hitbox Design: Input Fairness Between Controller and Mouse in Shooters",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/aim-assist-hitbox-design-shooter-input-fairness-controller-mouse/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "nantes-loire-estuary-wetlands",
-      "title": "Nantes Loire Estuary Wetlands and the Remaking of an Atlantic Port",
+      "slug": "dryland-salinisation-irrigation-groundwater-central-asia",
+      "title": "Dryland Salinisation, Irrigation and Groundwater Decline in Central Asia",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/nantes-loire-estuary-wetlands/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dryland-salinisation-irrigation-groundwater-central-asia/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "new-orleans-levee-subsidence",
-      "title": "New Orleans Levees, Subsidence and Unequal Flood Risk",
+      "slug": "glacial-lake-outburst-flood-risk-himalayan-communities",
+      "title": "Glacial Lake Outburst Flood Risk for Himalayan Mountain Communities",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/new-orleans-levee-subsidence/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/glacial-lake-outburst-flood-risk-himalayan-communities/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "oslo-fjord-urban-waterfront",
-      "title": "Oslo Fjord Waterfront Regeneration and Public Access to the Sea",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/oslo-fjord-urban-waterfront/",
+      "slug": "concert-hall-reverberation-occupied-seating",
+      "title": "Occupied Seating Shortening Concert Hall Reverberation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/concert-hall-reverberation-occupied-seating/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "palermo-sicily-water-scarcity-urban",
-      "title": "Palermo Water Scarcity and Urban Geography in Western Sicily",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/palermo-sicily-water-scarcity-urban/",
+      "slug": "violin-soundpost-bridge-tone-coupling",
+      "title": "Soundpost Position Coupling Violin Bridge Tone",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/violin-soundpost-bridge-tone-coupling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "porto-douro-river-urban-terraces",
-      "title": "Porto Douro Terraces, Port Wine and a River City Facing Tourism",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/porto-douro-river-urban-terraces/",
+      "slug": "barren-lives-fabiano-drought-baleia-silence-ramos",
+      "title": "Barren Lives in the Backlands: Fabiano, Drought, Baleia, and the Language of Silence",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/barren-lives-fabiano-drought-baleia-silence-ramos/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "quito-volcanic-hazard-urban",
-      "title": "Quito Volcanic and Landslide Hazards in an Andean Capital",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/quito-volcanic-hazard-urban/",
+      "slug": "hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare",
+      "title": "Hamlet at Elsinore: The Ghost, Contested Evidence, and the Ethics of Delayed Revenge",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "rotterdam-port-flood-adaptation",
-      "title": "Rotterdam Port and the Geography of Living with River and Sea Floods",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rotterdam-port-flood-adaptation/",
+      "slug": "pride-prejudice-free-indirect-letters-entail-austen",
+      "title": "Pride and Prejudice: Free Indirect Style, Letters, and the Economics of the Entail",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/pride-prejudice-free-indirect-letters-entail-austen/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "santiago-air-pollution-basin",
-      "title": "Santiago Air Pollution in an Andean Basin City",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/santiago-air-pollution-basin/",
+      "slug": "waiting-for-godot-vladimir-estragon-absurd-repetition-beckett",
+      "title": "Waiting for Godot: Vladimir, Estragon, and the Comedy of Repetition Without Arrival",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/waiting-for-godot-vladimir-estragon-absurd-repetition-beckett/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "seville-guadalquivir-heat-river",
-      "title": "Seville Guadalquivir River, Extreme Heat and Urban Adaptation",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/seville-guadalquivir-heat-river/",
+      "slug": "circle-theorems-inscribed-angles-subtending-the-same-chord",
+      "title": "Circle Theorems: Inscribed Angles Subtending the Same Chord",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +352,10 @@
       "erros": []
     },
     {
-      "slug": "stockholm-archipelago-urban-water",
-      "title": "Stockholm Archipelago, Lake Malaren and the Geography of Clean Urban Water",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/stockholm-archipelago-urban-water/",
+      "slug": "newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly",
+      "title": "Newsletter Welcome Sequences Onboarding Subscribers and Setting Expectations Clearly",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +367,10 @@
       "erros": []
     },
     {
-      "slug": "tokyo-earthquake-urban-resilience",
-      "title": "Tokyo Earthquake Resilience in a Dense Bay Metropolis",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tokyo-earthquake-urban-resilience/",
+      "slug": "pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships",
+      "title": "Pen Pal Letter Exchanges and Audience Awareness in School Partnerships",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +382,10 @@
       "erros": []
     },
     {
-      "slug": "valencia-turia-floodplain-urban",
-      "title": "Valencia Turia Floodplain, the Dried Riverbed Park and Mediterranean Floods",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/valencia-turia-floodplain-urban/",
+      "slug": "breathiness-and-voice-quality-in-meditation-app-narration-recordings",
+      "title": "Breathiness and Voice Quality in Meditation App Narration Recordings",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/breathiness-and-voice-quality-in-meditation-app-narration-recordings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +397,10 @@
       "erros": []
     },
     {
-      "slug": "venice-lagoon-subsidence-tourism",
-      "title": "Venice Lagoon Subsidence, Flooding and the Geography of Mass Tourism",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/venice-lagoon-subsidence-tourism/",
+      "slug": "dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation",
+      "title": "Dark L and Clear L Distribution in British Broadcast Pronunciation",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

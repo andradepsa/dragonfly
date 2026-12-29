@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25179,
+  "catalog_total": 25185,
   "checked_total": 24472,
-  "failed": 20309,
-  "passed": 4163,
-  "remaining_never_checked": 707,
-  "updated_at": "2026-12-29T04:29:38Z"
+  "failed": 20291,
+  "passed": 4181,
+  "remaining_never_checked": 713,
+  "updated_at": "2026-12-29T04:34:56Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -9624,15 +9624,12 @@
   },
   "aim-assist-hitbox-design-shooter-input-fairness-controller-mouse": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/aim-assist-hitbox-design-shooter-input-fairness-controller-mouse/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/aim-assist-hitbox-design-shooter-input-fairness-controller-mouse/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/aim-assist-hitbox-design-shooter-input-fairness-controller-mouse/"
-   ],
+   "errors": [],
    "fingerprint": "b25ffcc0f691fabc",
    "published_at": "2026-12-24T21:04:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aim Assist and Hitbox Design: Input Fairness Between Controller and Mouse in Shooters"
   },
   "aim-assist-magnetism-friction-thumbstick-shooter-design": {
@@ -13725,7 +13722,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T04:29:38Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -30579,15 +30576,12 @@
   },
   "barren-lives-fabiano-drought-baleia-silence-ramos": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/barren-lives-fabiano-drought-baleia-silence-ramos/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/barren-lives-fabiano-drought-baleia-silence-ramos/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/barren-lives-fabiano-drought-baleia-silence-ramos/"
-   ],
+   "errors": [],
    "fingerprint": "3cdf4c4400ff2e97",
    "published_at": "2026-12-24T21:00:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barren Lives in the Backlands: Fabiano, Drought, Baleia, and the Language of Silence"
   },
   "barrett-browning-sonnets-portuguese-43-counting-love": {
@@ -31677,7 +31671,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T04:29:38Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -43676,15 +43670,12 @@
   },
   "breathiness-and-voice-quality-in-meditation-app-narration-recordings": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/breathiness-and-voice-quality-in-meditation-app-narration-recordings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/breathiness-and-voice-quality-in-meditation-app-narration-recordings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/breathiness-and-voice-quality-in-meditation-app-narration-recordings/"
-   ],
+   "errors": [],
    "fingerprint": "f17d585d503d2b2f",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Breathiness and Voice Quality in Meditation App Narration Recordings"
   },
   "breathing-kagome-lattice-magnetism-in-herbertsmithite-zinc-substitution-series": {
@@ -62162,15 +62153,12 @@
   },
   "circle-theorems-inscribed-angles-subtending-the-same-chord": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/"
-   ],
+   "errors": [],
    "fingerprint": "5a26e14c07ac713b",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Circle Theorems: Inscribed Angles Subtending the Same Chord"
   },
   "circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways": {
@@ -70514,15 +70502,12 @@
   },
   "companion-characters-ai-trust-banter-combat-support-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/companion-characters-ai-trust-banter-combat-support-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/companion-characters-ai-trust-banter-combat-support-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/companion-characters-ai-trust-banter-combat-support-games/"
-   ],
+   "errors": [],
    "fingerprint": "030e343986c13cf1",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Companion Characters: Trust, Banter and Combat Support in Party Games"
   },
   "companion-characters-attachment-ai-partners": {
@@ -72028,15 +72013,12 @@
   },
   "concert-hall-reverberation-occupied-seating": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/concert-hall-reverberation-occupied-seating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/concert-hall-reverberation-occupied-seating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/concert-hall-reverberation-occupied-seating/"
-   ],
+   "errors": [],
    "fingerprint": "b6b811302a0ebead",
    "published_at": "2026-12-24T21:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Occupied Seating Shortening Concert Hall Reverberation"
   },
   "concert-hall-reverberation-volume-absorption-seat-count": {
@@ -82868,15 +82850,12 @@
   },
   "dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation/"
-   ],
+   "errors": [],
    "fingerprint": "9550da2678fc1a39",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dark L and Clear L Distribution in British Broadcast Pronunciation"
   },
   "dark-matter-direct-detection-underground": {
@@ -87869,15 +87848,12 @@
   },
   "destructible-environments-physics-puzzles-emergent-solutions-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/destructible-environments-physics-puzzles-emergent-solutions-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/destructible-environments-physics-puzzles-emergent-solutions-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/destructible-environments-physics-puzzles-emergent-solutions-games/"
-   ],
+   "errors": [],
    "fingerprint": "c6728083f6c41fa2",
    "published_at": "2026-12-24T21:04:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Destructible Environments and Physics Puzzles: Emergent Solutions in Games"
   },
   "destructible-terrain-digging-tunnels-collapse-readability": {
@@ -94927,15 +94903,12 @@
   },
   "dryland-salinisation-irrigation-groundwater-central-asia": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dryland-salinisation-irrigation-groundwater-central-asia/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dryland-salinisation-irrigation-groundwater-central-asia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dryland-salinisation-irrigation-groundwater-central-asia/"
-   ],
+   "errors": [],
    "fingerprint": "e044752df41044ef",
    "published_at": "2026-12-24T21:02:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dryland Salinisation, Irrigation and Groundwater Decline in Central Asia"
   },
   "du-chatelet-physics-happiness-leibniz-newton": {
@@ -111723,7 +111696,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T04:29:38Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -127972,15 +127945,12 @@
   },
   "glacial-lake-outburst-flood-risk-himalayan-communities": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/glacial-lake-outburst-flood-risk-himalayan-communities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/glacial-lake-outburst-flood-risk-himalayan-communities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/glacial-lake-outburst-flood-risk-himalayan-communities/"
-   ],
+   "errors": [],
    "fingerprint": "4bc927dec339ab06",
    "published_at": "2026-12-24T21:02:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glacial Lake Outburst Flood Risk for Himalayan Mountain Communities"
   },
   "glacial-moraines-kettle-ponds-and-cattle-grazing-in-a-mountain-valley": {
@@ -131469,15 +131439,12 @@
   },
   "grappling-hook-traversal-momentum-swing-physics-platformers": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-momentum-swing-physics-platformers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-momentum-swing-physics-platformers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-momentum-swing-physics-platformers/"
-   ],
+   "errors": [],
    "fingerprint": "a6416181cd21bda4",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grappling Hooks and Swing Physics: Momentum Traversal in Platform Games"
   },
   "grappling-hook-traversal-swing-physics-anchor-momentum-readability": {
@@ -135831,15 +135798,12 @@
   },
   "hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/"
-   ],
+   "errors": [],
    "fingerprint": "f4b7b26c79e27c2a",
    "published_at": "2026-12-24T21:00:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hamlet at Elsinore: The Ghost, Contested Evidence, and the Ethics of Delayed Revenge"
   },
   "hamlet-soliloquies-delay-and-revenge-in-shakespeare-tragedy": {
@@ -175966,7 +175930,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T04:29:38Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -191257,15 +191221,12 @@
   },
   "newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly/"
-   ],
+   "errors": [],
    "fingerprint": "43b175034c8f695c",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Newsletter Welcome Sequences Onboarding Subscribers and Setting Expectations Clearly"
   },
   "newspaper-boys-street-selling-childhood-brazil-1880-1940": {
@@ -206287,15 +206248,12 @@
   },
   "pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships/"
-   ],
+   "errors": [],
    "fingerprint": "db42dbdb9724b9be",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pen Pal Letter Exchanges and Audience Awareness in School Partnerships"
   },
   "pena-feather-pity-penalty-polysemy-portuguese": {
@@ -219391,15 +219349,12 @@
   },
   "pride-prejudice-free-indirect-letters-entail-austen": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/pride-prejudice-free-indirect-letters-entail-austen/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/pride-prejudice-free-indirect-letters-entail-austen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/pride-prejudice-free-indirect-letters-entail-austen/"
-   ],
+   "errors": [],
    "fingerprint": "4725ec06437aa6b4",
    "published_at": "2026-12-24T21:00:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pride and Prejudice: Free Indirect Style, Letters, and the Economics of the Entail"
   },
   "primary-cilia-hedgehog-signalling-vertebrate-patterning": {
@@ -283457,7 +283412,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T04:29:38Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287525,7 +287480,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T04:29:38Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -294480,15 +294435,12 @@
   },
   "violin-soundpost-bridge-tone-coupling": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/violin-soundpost-bridge-tone-coupling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/violin-soundpost-bridge-tone-coupling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/violin-soundpost-bridge-tone-coupling/"
-   ],
+   "errors": [],
    "fingerprint": "0978fda78b9dc961",
    "published_at": "2026-12-24T21:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Soundpost Position Coupling Violin Bridge Tone"
   },
   "viral-vector-gene-therapy-aav-delivery": {
@@ -296413,15 +296365,12 @@
   },
   "waiting-for-godot-vladimir-estragon-absurd-repetition-beckett": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/waiting-for-godot-vladimir-estragon-absurd-repetition-beckett/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/waiting-for-godot-vladimir-estragon-absurd-repetition-beckett/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/waiting-for-godot-vladimir-estragon-absurd-repetition-beckett/"
-   ],
+   "errors": [],
    "fingerprint": "0c2e323a64571618",
    "published_at": "2026-12-24T21:00:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Waiting for Godot: Vladimir, Estragon, and the Comedy of Repetition Without Arrival"
   },
   "waiting-rooms-existential-time-bureaucracy": {
@@ -298287,7 +298236,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T04:29:38Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -305632,15 +305581,12 @@
   },
   "zurich-lake-urban-waterfront": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/zurich-lake-urban-waterfront/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:34:56Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/zurich-lake-urban-waterfront/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/zurich-lake-urban-waterfront/"
-   ],
+   "errors": [],
    "fingerprint": "879aa720a7adeb31",
    "published_at": "2026-12-24T21:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zurich Lake Waterfront, Housing Pressure and a Financial City by Water"
   }
  }

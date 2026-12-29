@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 01:29:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 01:34:56 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25179
+- catalogo_total: 25185
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 01:29:38 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 21021
+- restantes: 21009
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21021
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21009
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 01:29:38 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS lima-coastal-desert-water
-- titulo: Lima in a Coastal Desert: Water Geography of a Rainless Capital
+### PASS zurich-lake-urban-waterfront
+- titulo: Zurich Lake Waterfront, Housing Pressure and a Financial City by Water
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/lima-coastal-desert-water/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/zurich-lake-urban-waterfront/
 - erro: nenhum
 
-### PASS lyon-rhone-saone-confluence
-- titulo: Lyon Rhone-Saone Confluence and the Geography of a River Crossroads
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/lyon-rhone-saone-confluence/
+### PASS companion-characters-ai-trust-banter-combat-support-games
+- titulo: Companion Characters: Trust, Banter and Combat Support in Party Games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/companion-characters-ai-trust-banter-combat-support-games/
 - erro: nenhum
 
-### PASS marseille-mediterranean-port-urban
-- titulo: Marseille Mediterranean Port and the Segregated Geography of a Gateway City
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/marseille-mediterranean-port-urban/
+### PASS grappling-hook-traversal-momentum-swing-physics-platformers
+- titulo: Grappling Hooks and Swing Physics: Momentum Traversal in Platform Games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-momentum-swing-physics-platformers/
 - erro: nenhum
 
-### PASS mexico-city-lacustrine-subsidence
-- titulo: Mexico City on a Drained Lakebed: Subsidence and Water Geography
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mexico-city-lacustrine-subsidence/
+### PASS destructible-environments-physics-puzzles-emergent-solutions-games
+- titulo: Destructible Environments and Physics Puzzles: Emergent Solutions in Games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/destructible-environments-physics-puzzles-emergent-solutions-games/
 - erro: nenhum
 
-### PASS mumbai-monsoon-coastal-megacity
-- titulo: Mumbai Monsoon Flooding on a Narrow Coastal Peninsula
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mumbai-monsoon-coastal-megacity/
+### PASS aim-assist-hitbox-design-shooter-input-fairness-controller-mouse
+- titulo: Aim Assist and Hitbox Design: Input Fairness Between Controller and Mouse in Shooters
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/aim-assist-hitbox-design-shooter-input-fairness-controller-mouse/
 - erro: nenhum
 
-### PASS nantes-loire-estuary-wetlands
-- titulo: Nantes Loire Estuary Wetlands and the Remaking of an Atlantic Port
+### PASS dryland-salinisation-irrigation-groundwater-central-asia
+- titulo: Dryland Salinisation, Irrigation and Groundwater Decline in Central Asia
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/nantes-loire-estuary-wetlands/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/dryland-salinisation-irrigation-groundwater-central-asia/
 - erro: nenhum
 
-### PASS new-orleans-levee-subsidence
-- titulo: New Orleans Levees, Subsidence and Unequal Flood Risk
+### PASS glacial-lake-outburst-flood-risk-himalayan-communities
+- titulo: Glacial Lake Outburst Flood Risk for Himalayan Mountain Communities
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/new-orleans-levee-subsidence/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/glacial-lake-outburst-flood-risk-himalayan-communities/
 - erro: nenhum
 
-### PASS oslo-fjord-urban-waterfront
-- titulo: Oslo Fjord Waterfront Regeneration and Public Access to the Sea
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/oslo-fjord-urban-waterfront/
+### PASS concert-hall-reverberation-occupied-seating
+- titulo: Occupied Seating Shortening Concert Hall Reverberation
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/concert-hall-reverberation-occupied-seating/
 - erro: nenhum
 
-### PASS palermo-sicily-water-scarcity-urban
-- titulo: Palermo Water Scarcity and Urban Geography in Western Sicily
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/palermo-sicily-water-scarcity-urban/
+### PASS violin-soundpost-bridge-tone-coupling
+- titulo: Soundpost Position Coupling Violin Bridge Tone
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/violin-soundpost-bridge-tone-coupling/
 - erro: nenhum
 
-### PASS porto-douro-river-urban-terraces
-- titulo: Porto Douro Terraces, Port Wine and a River City Facing Tourism
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/porto-douro-river-urban-terraces/
+### PASS barren-lives-fabiano-drought-baleia-silence-ramos
+- titulo: Barren Lives in the Backlands: Fabiano, Drought, Baleia, and the Language of Silence
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/barren-lives-fabiano-drought-baleia-silence-ramos/
 - erro: nenhum
 
-### PASS quito-volcanic-hazard-urban
-- titulo: Quito Volcanic and Landslide Hazards in an Andean Capital
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/quito-volcanic-hazard-urban/
+### PASS hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare
+- titulo: Hamlet at Elsinore: The Ghost, Contested Evidence, and the Ethics of Delayed Revenge
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/
 - erro: nenhum
 
-### PASS rotterdam-port-flood-adaptation
-- titulo: Rotterdam Port and the Geography of Living with River and Sea Floods
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/rotterdam-port-flood-adaptation/
+### PASS pride-prejudice-free-indirect-letters-entail-austen
+- titulo: Pride and Prejudice: Free Indirect Style, Letters, and the Economics of the Entail
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/pride-prejudice-free-indirect-letters-entail-austen/
 - erro: nenhum
 
-### PASS santiago-air-pollution-basin
-- titulo: Santiago Air Pollution in an Andean Basin City
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/santiago-air-pollution-basin/
+### PASS waiting-for-godot-vladimir-estragon-absurd-repetition-beckett
+- titulo: Waiting for Godot: Vladimir, Estragon, and the Comedy of Repetition Without Arrival
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/waiting-for-godot-vladimir-estragon-absurd-repetition-beckett/
 - erro: nenhum
 
-### PASS seville-guadalquivir-heat-river
-- titulo: Seville Guadalquivir River, Extreme Heat and Urban Adaptation
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/seville-guadalquivir-heat-river/
+### PASS circle-theorems-inscribed-angles-subtending-the-same-chord
+- titulo: Circle Theorems: Inscribed Angles Subtending the Same Chord
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/
 - erro: nenhum
 
-### PASS stockholm-archipelago-urban-water
-- titulo: Stockholm Archipelago, Lake Malaren and the Geography of Clean Urban Water
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/stockholm-archipelago-urban-water/
+### PASS newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly
+- titulo: Newsletter Welcome Sequences Onboarding Subscribers and Setting Expectations Clearly
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly/
 - erro: nenhum
 
-### PASS tokyo-earthquake-urban-resilience
-- titulo: Tokyo Earthquake Resilience in a Dense Bay Metropolis
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tokyo-earthquake-urban-resilience/
+### PASS pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships
+- titulo: Pen Pal Letter Exchanges and Audience Awareness in School Partnerships
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships/
 - erro: nenhum
 
-### PASS valencia-turia-floodplain-urban
-- titulo: Valencia Turia Floodplain, the Dried Riverbed Park and Mediterranean Floods
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/valencia-turia-floodplain-urban/
+### PASS breathiness-and-voice-quality-in-meditation-app-narration-recordings
+- titulo: Breathiness and Voice Quality in Meditation App Narration Recordings
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/breathiness-and-voice-quality-in-meditation-app-narration-recordings/
 - erro: nenhum
 
-### PASS venice-lagoon-subsidence-tourism
-- titulo: Venice Lagoon Subsidence, Flooding and the Geography of Mass Tourism
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/venice-lagoon-subsidence-tourism/
+### PASS dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation
+- titulo: Dark L and Clear L Distribution in British Broadcast Pronunciation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation/
 - erro: nenhum
