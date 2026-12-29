@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 10:16:05 -03",
+  "gerado_em": "2026-12-29 10:50:15 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25618,
+    "catalogo_total": 25661,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20452
+    "restantes": 20477
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20452",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20477",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,115 +142,10 @@
       ]
     },
     {
-      "slug": "xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener",
-      "title": "Xylose hydrogenation over nickel catalyst toward xylitol crystalline sweetener",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder",
-      "title": "Zinc oxide calcination of carbonate ore toward pigment grade powder",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "barium-sulphate-precipitation-toward-white-pigment-slurry-solids",
-      "title": "Barium sulphate precipitation toward white pigment slurry solids",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/barium-sulphate-precipitation-toward-white-pigment-slurry-solids/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "benzene-sulphonation-with-oleum-toward-benzenesulphonic-acid-intermediate",
-      "title": "Benzene sulphonation with oleum toward benzenesulphonic acid intermediate",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/benzene-sulphonation-with-oleum-toward-benzenesulphonic-acid-intermediate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hydroformylation-of-propylene-over-rhodium-phosphine-toward-butyraldehyde-isomers",
-      "title": "Hydroformylation of propylene over rhodium phosphine toward butyraldehyde isomers",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydroformylation-of-propylene-over-rhodium-phosphine-toward-butyraldehyde-isomers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maleic-anhydride-hydrogenation-over-nickel-toward-gamma-butyrolactone-solvent",
-      "title": "Maleic anhydride hydrogenation over nickel toward gamma butyrolactone solvent",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/maleic-anhydride-hydrogenation-over-nickel-toward-gamma-butyrolactone-solvent/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polyurethane-foam-rise-through-isocyanate-water-reaction-toward-cellular-insulation-panels",
-      "title": "Polyurethane foam rise through isocyanate water reaction toward cellular insulation panels",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-rise-through-isocyanate-water-reaction-toward-cellular-insulation-panels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "accretion-column-luminosity-oscillation-in-x-ray-pulsars",
-      "title": "Accretion column luminosity oscillation in X ray pulsars",
+      "slug": "infrared-spectral-blanketing-by-heavy-r-process-ejecta",
+      "title": "Infrared spectral blanketing by heavy r process ejecta",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/accretion-column-luminosity-oscillation-in-x-ray-pulsars/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/infrared-spectral-blanketing-by-heavy-r-process-ejecta/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes",
-      "title": "Atmospheric neutrino mass ordering sensitivity in ice based telescopes",
+      "slug": "interstellar-dust-extinction-curve-toward-hot-subdwarf-stars",
+      "title": "Interstellar dust extinction curve toward hot subdwarf stars",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atmospheric-neutrino-mass-ordering-sensitivity-in-ice-based-telescopes/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-extinction-curve-toward-hot-subdwarf-stars/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles",
-      "title": "Atom interferometer phase sensitivity in cold rubidium ensembles",
+      "slug": "ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas",
+      "title": "Ion temperature gradient turbulence saturation in stellarator plasmas",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atom-interferometer-phase-sensitivity-in-cold-rubidium-ensembles/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "bell-correlation-visibility-in-entangled-photon-pair-sources",
-      "title": "Bell correlation visibility in entangled photon pair sources",
+      "slug": "laser-induced-breakdown-threshold-in-transparent-dielectric-solids",
+      "title": "Laser induced breakdown threshold in transparent dielectric solids",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bell-correlation-visibility-in-entangled-photon-pair-sources/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-induced-breakdown-threshold-in-transparent-dielectric-solids/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "charm-meson-mixing-parameter-constraints-from-decay-time-analyses",
-      "title": "Charm meson mixing parameter constraints from decay time analyses",
+      "slug": "near-infrared-absorption-band-shape-in-water-vapour-spectroscopy",
+      "title": "Near infrared absorption band shape in water vapour spectroscopy",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/charm-meson-mixing-parameter-constraints-from-decay-time-analyses/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/near-infrared-absorption-band-shape-in-water-vapour-spectroscopy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging",
-      "title": "Coherent anti Stokes Raman contrast in lipid droplet imaging",
+      "slug": "nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals",
+      "title": "Nematic susceptibility anisotropy in barium iron arsenide pnictide crystals",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/coherent-anti-stokes-raman-contrast-in-lipid-droplet-imaging/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "dark-photon-resonance-search-in-electron-positron-annihilation-scans",
-      "title": "Dark photon resonance search in electron positron annihilation scans",
+      "slug": "nuclear-spin-coherence-in-silicon-carbide-colour-centres",
+      "title": "Nuclear spin coherence in silicon carbide colour centres",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dark-photon-resonance-search-in-electron-positron-annihilation-scans/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nuclear-spin-coherence-in-silicon-carbide-colour-centres/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets",
-      "title": "Domain wall creep exponent in cobalt platinum multilayer magnets",
+      "slug": "photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms",
+      "title": "Photon bunching statistics in resonant emission from single trapped atoms",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas",
-      "title": "Dust acoustic wave dispersion in strongly coupled complex plasmas",
+      "slug": "photonic-qubit-loss-tolerance-in-measurement-based-computing",
+      "title": "Photonic qubit loss tolerance in measurement based computing",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dust-acoustic-wave-dispersion-in-strongly-coupled-complex-plasmas/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-qubit-loss-tolerance-in-measurement-based-computing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals",
-      "title": "Heavy fermion mass enhancement in ytterbium rhodium disilicide crystals",
+      "slug": "planetary-nebula-expansion-velocity-in-evolved-low-mass-stars",
+      "title": "Planetary nebula expansion velocity in evolved low mass stars",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heavy-fermion-mass-enhancement-in-ytterbium-rhodium-disilicide-crystals/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/planetary-nebula-expansion-velocity-in-evolved-low-mass-stars/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +292,115 @@
       "erros": []
     },
     {
-      "slug": "helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources",
-      "title": "Helicon wave antenna coupling resistance in argon plasma sources",
+      "slug": "primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps",
+      "title": "Primordial gravitational wave curl pattern search in polarised sky maps",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/helicon-wave-antenna-coupling-resistance-in-argon-plasma-sources/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "proton-decay-lifetime-search-in-water-cherenkov-detectors",
+      "title": "Proton decay lifetime search in water Cherenkov detectors",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/proton-decay-lifetime-search-in-water-cherenkov-detectors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses",
+      "title": "Quantum annealing freeze out dynamics in transverse Ising spin glasses",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals",
+      "title": "Quantum dot blinking intermittency in cadmium selenide nanocrystals",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators",
+      "title": "Quantum noise squeezing spectrum in optomechanical membrane resonators",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "random-laser-mode-competition-in-disordered-zinc-oxide-powders",
+      "title": "Random laser mode competition in disordered zinc oxide powders",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/random-laser-mode-competition-in-disordered-zinc-oxide-powders/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures",
+      "title": "Solar prominence eruption onset in sheared arcade magnetic structures",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces",
+      "title": "Sum frequency upconversion yield in gallium arsenide metasurfaces",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
