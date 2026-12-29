@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25201,
+  "catalog_total": 25210,
   "checked_total": 24472,
-  "failed": 20237,
-  "passed": 4235,
-  "remaining_never_checked": 729,
-  "updated_at": "2026-12-29T04:55:20Z"
+  "failed": 20219,
+  "passed": 4253,
+  "remaining_never_checked": 738,
+  "updated_at": "2026-12-29T05:02:04Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13713,7 +13713,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T04:55:20Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -21854,15 +21854,12 @@
   },
   "arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire/"
-   ],
+   "errors": [],
    "fingerprint": "e29bf201ee7bd74a",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arrow of God: A Moon Calendar and a Priest Caught by Empire"
   },
   "arrows-in-the-local-pub-darts-leagues-team-culture": {
@@ -31653,7 +31650,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T04:55:20Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -34444,15 +34441,12 @@
   },
   "berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin/"
-   ],
+   "errors": [],
    "fingerprint": "a2607e3c6a7a8ba8",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Berlin Alexanderplatz: Trams, Slaughterhouses and a Prisoner Against Berlin"
   },
   "berlin-conference-1884-1885-africa-partition-colonial-borders": {
@@ -45140,15 +45134,12 @@
   },
   "buddenbrooks-a-grain-firm-music-and-four-generations-of-decline": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/buddenbrooks-a-grain-firm-music-and-four-generations-of-decline/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/buddenbrooks-a-grain-firm-music-and-four-generations-of-decline/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/buddenbrooks-a-grain-firm-music-and-four-generations-of-decline/"
-   ],
+   "errors": [],
    "fingerprint": "ab52896b4a976593",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buddenbrooks: A Grain Firm, Music and Four Generations of Decline"
   },
   "buddha-suffering-desire-compassion-and-liberation": {
@@ -59808,15 +59799,12 @@
   },
   "childcare-workers-wages-and-turnover-in-private-nurseries": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/childcare-workers-wages-and-turnover-in-private-nurseries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/childcare-workers-wages-and-turnover-in-private-nurseries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/childcare-workers-wages-and-turnover-in-private-nurseries/"
-   ],
+   "errors": [],
    "fingerprint": "845fbc1a2877b431",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Childcare Workers Wages and Turnover in Private Nurseries"
   },
   "childfree-adults-pronatalist-pressure-defences-a-chosen-life": {
@@ -70352,15 +70340,12 @@
   },
   "commuting-distance-after-displacement-to-urban-fringes": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/commuting-distance-after-displacement-to-urban-fringes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/commuting-distance-after-displacement-to-urban-fringes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/commuting-distance-after-displacement-to-urban-fringes/"
-   ],
+   "errors": [],
    "fingerprint": "d1600850142afb4c",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Commuting Distance after Displacement to Urban Fringes"
   },
   "commuting-time-poverty-transit-access": {
@@ -91006,15 +90991,12 @@
   },
   "disgrace-unwanted-dogs-and-a-professor-learning-disgrace": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/disgrace-unwanted-dogs-and-a-professor-learning-disgrace/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/disgrace-unwanted-dogs-and-a-professor-learning-disgrace/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/disgrace-unwanted-dogs-and-a-professor-learning-disgrace/"
-   ],
+   "errors": [],
    "fingerprint": "545e558df10f1498",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Disgrace: Unwanted Dogs and a Professor Learning Disgrace"
   },
   "dishwasher-rinse-aid-sheeting-glassware-spots-review": {
@@ -111636,7 +111618,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T04:55:20Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -112082,15 +112064,12 @@
   },
   "faust-a-pact-gretchen-and-the-restlessness-of-striving": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/faust-a-pact-gretchen-and-the-restlessness-of-striving/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/faust-a-pact-gretchen-and-the-restlessness-of-striving/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/faust-a-pact-gretchen-and-the-restlessness-of-striving/"
-   ],
+   "errors": [],
    "fingerprint": "7a2a81c974b8fa7d",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Faust: A Pact, Gretchen and the Restlessness of Striving"
   },
   "faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe": {
@@ -127651,15 +127630,12 @@
   },
   "girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere/"
-   ],
+   "errors": [],
    "fingerprint": "259fba2a05276a0a",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Girl Woman Other: Twelve Women, Fusion Fiction and a Theatre Premiere"
   },
   "girls-mathematics-steering-expectations-school": {
@@ -135749,15 +135725,12 @@
   },
   "hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays/"
-   ],
+   "errors": [],
    "fingerprint": "2ceedfa15097ee69",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hamlet: The Ghost, the Mousetrap and a Prince Who Delays"
   },
   "hammer-orchids-trick-male-wasps-into-pollinating-with-a-false-female-flower": {
@@ -148973,15 +148946,12 @@
   },
   "infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction/"
-   ],
+   "errors": [],
    "fingerprint": "16390ba920e9730c",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Infinite Jest: A Lethal Film, Endnotes and Entertainment as Addiction"
   },
   "infinite-scroll-attention-autonomy-philosophy-review": {
@@ -158158,15 +158128,12 @@
   },
   "klara-and-the-sun-an-artificial-friend-praying-to-the-sun": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/klara-and-the-sun-an-artificial-friend-praying-to-the-sun/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/klara-and-the-sun-an-artificial-friend-praying-to-the-sun/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/klara-and-the-sun-an-artificial-friend-praying-to-the-sun/"
-   ],
+   "errors": [],
    "fingerprint": "5af50569567dc144",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Klara and the Sun: An Artificial Friend Praying to the Sun"
   },
   "klingenberg-injectivity-radius-estimates-in-riemannian-geometry-and-curvature": {
@@ -172381,15 +172348,12 @@
   },
   "malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna/"
-   ],
+   "errors": [],
    "fingerprint": "2f6982f7cc6cb775",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Malina: A Telephone, a Wall and a Woman Swallowed by Vienna"
   },
   "mall-security-guards-loitering-youth-negotiated-public-order": {
@@ -175843,7 +175807,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T04:55:20Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -176894,15 +176858,12 @@
   },
   "meatpacking-line-speed-and-worker-turnover-in-rural-plants": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/meatpacking-line-speed-and-worker-turnover-in-rural-plants/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/meatpacking-line-speed-and-worker-turnover-in-rural-plants/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/meatpacking-line-speed-and-worker-turnover-in-rural-plants/"
-   ],
+   "errors": [],
    "fingerprint": "11c584c007871002",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Meatpacking Line Speed and Worker Turnover in Rural Plants"
   },
   "mech-customization-design-hardpoints-heat-management-loadout-identity": {
@@ -180280,15 +180241,12 @@
   },
   "michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion/"
-   ],
+   "errors": [],
    "fingerprint": "5009b0bb6c346000",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Michael Kohlhaas: Two Horses and a Just Claim Turned to Rebellion"
   },
   "michael-scott-lock-free-queue-helping-a-print-spooler-under-contention": {
@@ -213267,15 +213225,12 @@
   },
   "playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess/"
-   ],
+   "errors": [],
    "fingerprint": "31af44c70e7d5dc0",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Playa Crack Networks and Talus Slope Sorting in the Yellow River Loess"
   },
   "playa-lakes-ephemeral-wetland-ecology": {
@@ -233133,15 +233088,12 @@
   },
   "reservoir-13-thirteen-years-of-seasons-around-a-missing-girl": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/reservoir-13-thirteen-years-of-seasons-around-a-missing-girl/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/reservoir-13-thirteen-years-of-seasons-around-a-missing-girl/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/reservoir-13-thirteen-years-of-seasons-around-a-missing-girl/"
-   ],
+   "errors": [],
    "fingerprint": "16f6f5dcb4503e16",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reservoir 13: Thirteen Years of Seasons Around a Missing Girl"
   },
   "reservoir-dam-caretakers-drought-northeast-brazil-1900-1970": {
@@ -236216,15 +236168,12 @@
   },
   "riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast/"
-   ],
+   "errors": [],
    "fingerprint": "c1be712f9ad2d455",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Riparian Buffer Widths and Watershed Payment Contracts in the Madagascar East Coast"
   },
   "riparian-buffers-stream-temperature-sediment-nutrients": {
@@ -250309,15 +250258,12 @@
   },
   "sentimental-education-paris-1848-and-a-life-spent-almost-arriving": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sentimental-education-paris-1848-and-a-life-spent-almost-arriving/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/sentimental-education-paris-1848-and-a-life-spent-almost-arriving/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/sentimental-education-paris-1848-and-a-life-spent-almost-arriving/"
-   ],
+   "errors": [],
    "fingerprint": "f11b5171a585e0c9",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sentimental Education: Paris, 1848 and a Life Spent Almost Arriving"
   },
   "sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train": {
@@ -283271,7 +283217,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T04:55:20Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287333,7 +287279,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T04:55:20Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -298086,7 +298032,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T04:55:20Z",
+   "checked_at": "2026-12-29T05:02:04Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

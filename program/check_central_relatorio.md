@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 01:55:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 02:02:04 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25201
+- catalogo_total: 25210
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 01:55:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20971
+- restantes: 20962
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20971
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20962
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 01:55:20 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS sand-mining-and-riverbed-incision-in-the-son-river
-- titulo: Sand Mining and Riverbed Incision in the Son River
+### PASS riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast
+- titulo: Riparian Buffer Widths and Watershed Payment Contracts in the Madagascar East Coast
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/sand-mining-and-riverbed-incision-in-the-son-river/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast/
 - erro: nenhum
 
-### PASS illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios
-- titulo: Illegal Logging Roads and Forest Fragmentation in Madre de Dios
+### PASS playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess
+- titulo: Playa Crack Networks and Talus Slope Sorting in the Yellow River Loess
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess/
 - erro: nenhum
 
-### PASS salt-weathering-honeycombs-on-maltese-limestone-shores
-- titulo: Salt Weathering Honeycombs on Maltese Limestone Shores
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/salt-weathering-honeycombs-on-maltese-limestone-shores/
+### PASS commuting-distance-after-displacement-to-urban-fringes
+- titulo: Commuting Distance after Displacement to Urban Fringes
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/commuting-distance-after-displacement-to-urban-fringes/
 - erro: nenhum
 
-### PASS eucalyptus-plantation-water-use-in-kwazulu-natal
-- titulo: Eucalyptus Plantation Water Use in KwaZulu-Natal
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/eucalyptus-plantation-water-use-in-kwazulu-natal/
+### PASS childcare-workers-wages-and-turnover-in-private-nurseries
+- titulo: Childcare Workers Wages and Turnover in Private Nurseries
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/childcare-workers-wages-and-turnover-in-private-nurseries/
 - erro: nenhum
 
-### PASS firewood-plantations-and-soil-recovery-in-malawi-highlands
-- titulo: Firewood Plantations and Soil Recovery in Malawi Highlands
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/firewood-plantations-and-soil-recovery-in-malawi-highlands/
+### PASS meatpacking-line-speed-and-worker-turnover-in-rural-plants
+- titulo: Meatpacking Line Speed and Worker Turnover in Rural Plants
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/meatpacking-line-speed-and-worker-turnover-in-rural-plants/
 - erro: nenhum
 
-### PASS salmon-hatchery-straying-into-wild-rivers-of-british-columbia
-- titulo: Salmon Hatchery Straying into Wild Rivers of British Columbia
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/salmon-hatchery-straying-into-wild-rivers-of-british-columbia/
+### PASS girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere
+- titulo: Girl Woman Other: Twelve Women, Fusion Fiction and a Theatre Premiere
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere/
 - erro: nenhum
 
-### PASS delta-lobe-switching-at-wax-lake-in-louisiana
-- titulo: Delta Lobe Switching at Wax Lake in Louisiana
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/delta-lobe-switching-at-wax-lake-in-louisiana/
+### PASS michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion
+- titulo: Michael Kohlhaas: Two Horses and a Just Claim Turned to Rebellion
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion/
 - erro: nenhum
 
-### PASS desalination-brine-discharge-and-seagrass-near-perth
-- titulo: Desalination Brine Discharge and Seagrass near Perth
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/desalination-brine-discharge-and-seagrass-near-perth/
+### PASS reservoir-13-thirteen-years-of-seasons-around-a-missing-girl
+- titulo: Reservoir 13: Thirteen Years of Seasons Around a Missing Girl
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/reservoir-13-thirteen-years-of-seasons-around-a-missing-girl/
 - erro: nenhum
 
-### PASS artisanal-cobalt-mining-and-child-labour-in-kolwezi
-- titulo: Artisanal Cobalt Mining and Child Labour in Kolwezi
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/artisanal-cobalt-mining-and-child-labour-in-kolwezi/
+### PASS arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire
+- titulo: Arrow of God: A Moon Calendar and a Priest Caught by Empire
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire/
 - erro: nenhum
 
-### PASS chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs
-- titulo: Chalk Dry Valleys and Periglacial Deposits of the South Downs
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs/
+### PASS buddenbrooks-a-grain-firm-music-and-four-generations-of-decline
+- titulo: Buddenbrooks: A Grain Firm, Music and Four Generations of Decline
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/buddenbrooks-a-grain-firm-music-and-four-generations-of-decline/
 - erro: nenhum
 
-### PASS charcoal-kiln-supply-chains-around-lusaka
-- titulo: Charcoal Kiln Supply Chains Around Lusaka
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/charcoal-kiln-supply-chains-around-lusaka/
+### PASS faust-a-pact-gretchen-and-the-restlessness-of-striving
+- titulo: Faust: A Pact, Gretchen and the Restlessness of Striving
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/faust-a-pact-gretchen-and-the-restlessness-of-striving/
 - erro: nenhum
 
-### PASS lynx-reintroduction-and-deer-management-in-the-scottish-highlands
-- titulo: Lynx Reintroduction and Deer Management in the Scottish Highlands
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/lynx-reintroduction-and-deer-management-in-the-scottish-highlands/
+### PASS infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction
+- titulo: Infinite Jest: A Lethal Film, Endnotes and Entertainment as Addiction
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction/
 - erro: nenhum
 
-### PASS mud-volcano-seeps-and-saline-flows-in-gobustan
-- titulo: Mud Volcano Seeps and Saline Flows in Gobustan
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mud-volcano-seeps-and-saline-flows-in-gobustan/
+### PASS berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin
+- titulo: Berlin Alexanderplatz: Trams, Slaughterhouses and a Prisoner Against Berlin
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin/
 - erro: nenhum
 
-### PASS pangolin-trade-routes-through-cameroon-forest-towns
-- titulo: Pangolin Trade Routes Through Cameroon Forest Towns
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/pangolin-trade-routes-through-cameroon-forest-towns/
+### PASS hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays
+- titulo: Hamlet: The Ghost, the Mousetrap and a Prince Who Delays
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays/
 - erro: nenhum
 
-### PASS seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay
-- titulo: Seagrass Meadow Restoration and Dugong Habitat in Shark Bay
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay/
+### PASS malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna
+- titulo: Malina: A Telephone, a Wall and a Woman Swallowed by Vienna
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna/
 - erro: nenhum
 
-### PASS shark-fin-landing-and-trade-in-sulawesi-ports
-- titulo: Shark Fin Landing and Trade in Sulawesi Ports
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/shark-fin-landing-and-trade-in-sulawesi-ports/
+### PASS sentimental-education-paris-1848-and-a-life-spent-almost-arriving
+- titulo: Sentimental Education: Paris, 1848 and a Life Spent Almost Arriving
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sentimental-education-paris-1848-and-a-life-spent-almost-arriving/
 - erro: nenhum
 
-### PASS invasive-pine-spread-across-patagonian-steppe
-- titulo: Invasive Pine Spread Across Patagonian Steppe
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/invasive-pine-spread-across-patagonian-steppe/
+### PASS disgrace-unwanted-dogs-and-a-professor-learning-disgrace
+- titulo: Disgrace: Unwanted Dogs and a Professor Learning Disgrace
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/disgrace-unwanted-dogs-and-a-professor-learning-disgrace/
 - erro: nenhum
 
-### PASS mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast
-- titulo: Mangrove Carbon Credits and Fisher Access on the Kenya Coast
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast/
+### PASS klara-and-the-sun-an-artificial-friend-praying-to-the-sun
+- titulo: Klara and the Sun: An Artificial Friend Praying to the Sun
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/klara-and-the-sun-an-artificial-friend-praying-to-the-sun/
 - erro: nenhum
