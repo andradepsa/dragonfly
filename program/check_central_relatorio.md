@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 22:17:09 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 22:20:31 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 22:17:09 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21277
+- restantes: 21252
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21277
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21252
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS server-merge-realm-population-identity-design
-- titulo: Server merges and realm population: identity, guilds, and economy in MMORPG design
+### PASS level-scaling-open-world-progression-design
+- titulo: Level Scaling in Open-World RPG/MMORPG Progression: Bands, Downscaling, Upscaling, Gear, Zones, Parties, Rewards, Power Fantasy, Legacy Mode
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/server-merge-realm-population-identity-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/level-scaling-open-world-progression-design/
 - erro: nenhum
 
-### PASS night-market-vendors-saturday-library-hours-bus-terminal
-- titulo: Night market vendors arguing for Saturday library hours near the bus terminal
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/night-market-vendors-saturday-library-hours-bus-terminal/
+### PASS personal-loot-allocation-raid-design
+- titulo: Personal Loot MMORPG Raid: Master/Group Loot, Independent/Bonus Roll, Trade Window, Council, Bad-Luck/Duplicate Protection, Off-Spec, Split Runs, Trust Fairness
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/personal-loot-allocation-raid-design/
 - erro: nenhum
 
-### PASS character-creation-race-class-restriction-design
-- titulo: Character creation as a population policy: race and class restrictions, faction locks, appearance, names and starting zones in MMORPGs
+### PASS war-mode-opt-in-open-world-pvp-design
+- titulo: War Mode Opt-In Open-World PvP in MMORPGs: Bonuses, Faction Imbalance, Sharding, Bounties, Griefing, and Toggling
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/character-creation-race-class-restriction-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/war-mode-opt-in-open-world-pvp-design/
 - erro: nenhum
 
-### PASS rested-experience-offline-accrual-design
-- titulo: Rested Experience and Offline Accrual Bonuses in MMORPGs: Saturation Thresholds, Catch-Up Ratios, and Absolute Progression Gaps
+### PASS guild-bank-permissions-withdrawal-limits-design
+- titulo: Guild Bank Permissions and Withdrawal Limits: Tabs, Audit Logs, Repairs, and Trust in MMORPGs
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rested-experience-offline-accrual-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/guild-bank-permissions-withdrawal-limits-design/
 - erro: nenhum
 
-### PASS caravan-trade-route-risk-reward-design
-- titulo: Caravan Trade Routes in MMORPGs: Cargo Value, Ambush Risk, Escort Labour, and Player-Driven Logistics
+### PASS raid-lockout-weekly-reset-progression-design
+- titulo: Raid Lockouts and Weekly Resets: Loot Eligibility, Split Runs, and Schedule Pressure in MMORPGs
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/caravan-trade-route-risk-reward-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/raid-lockout-weekly-reset-progression-design/
 - erro: nenhum
 
-### PASS holiday-event-design-limited-time-mmorpg
-- titulo: Holiday Events in MMORPGs: Limited-Time Currency, Daily Caps, Catch-Up Routes, and the Fear of Missing Out
+### PASS weekly-reward-vault-choice-architecture-design
+- titulo: Weekly Reward Vaults as Choice Architecture: Slots, Bad-Luck Protection, and the Calendar of Play
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/holiday-event-design-limited-time-mmorpg/
+- url: https://andradepsa.github.io/dragonfly-game/articles/weekly-reward-vault-choice-architecture-design/
 - erro: nenhum
 
-### PASS mount-systems-speed-flying-collection-design
-- titulo: Mount Systems in MMORPGs: Ground Speed, Flying Unlocks, Collection Prestige, and the Shrinking World
+### PASS dungeon-finder-automated-group-formation-design
+- titulo: The Queue as Social Infrastructure: Dungeon Finder Design, Role Scarcity, and Automated Group Formation
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mount-systems-speed-flying-collection-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/dungeon-finder-automated-group-formation-design/
 - erro: nenhum
 
-### PASS attunement-questline-access-design
-- titulo: Attunement Questlines as Access Design in MMORPGs: Chain Length, Account-Wide Unlocks, and Recruitment Friction
+### PASS in-game-mail-cash-on-delivery-trade-design
+- titulo: Trust in the Mailbox: Cash-on-Delivery Trade and Asynchronous Transfer Design in MMORPGs
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/attunement-questline-access-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/in-game-mail-cash-on-delivery-trade-design/
 - erro: nenhum
 
-### PASS auction-house-market-design
-- titulo: Auction House Market Design in MMORPGs: Deposits, Fees, Undercutting, Price History, and Cross-Realm Pooling
+### PASS critical-hit-chance-damage-variance-design
+- titulo: Critical hits by design: chance, multiplier and damage variance without surrendering agency
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/auction-house-market-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/critical-hit-chance-damage-variance-design/
 - erro: nenhum
 
-### PASS set-bonus-tier-gear-design
-- titulo: Breakpoint Economics in MMORPG Gear Design: Two-Piece and Four-Piece Tier Set Bonuses, Off-Set Pieces, and Catalyst Conversion
+### PASS elemental-reactions-combination-systems-design
+- titulo: Elemental reaction and combination systems: priming, triggering, cooldowns, readability and balance
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/set-bonus-tier-gear-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/elemental-reactions-combination-systems-design/
 - erro: nenhum
 
-### PASS gathering-node-respawn-competition-design
-- titulo: Sharing the herb patch: gathering node respawn, competition, phasing and personal nodes, herb and ore routes, bots, and shared tapping in MMORPG design
+### PASS vendor-dynamic-pricing-stock-economy-design
+- titulo: Vendor dynamic pricing and stock in game economies: supply, demand, memory, and fair regional markets
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/gathering-node-respawn-competition-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/vendor-dynamic-pricing-stock-economy-design/
 - erro: nenhum
 
-### PASS pet-battle-team-composition-design
-- titulo: Three pets, one queue: pet battle team composition, type counters, breeds and stats, ability cooldowns, and PvP queue meta in MMORPG collector design
+### PASS controller-deadzone-stick-drift-calibration-design
+- titulo: Controller stick deadzones and stick drift: axial and radial calibration for precise, accessible play
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/pet-battle-team-composition-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/controller-deadzone-stick-drift-calibration-design/
 - erro: nenhum
 
-### PASS stat-squish-item-level-compression-design
-- titulo: Smaller numbers, same hero: stat squish, item level compression, exponential growth curves, legacy soloing, and number readability in MMORPG design
+### PASS image-upscaling-frame-generation-latency-artifacts-design
+- titulo: Image upscaling and frame generation in games: latency, artifacts and reconstruction design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/stat-squish-item-level-compression-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/image-upscaling-frame-generation-latency-artifacts-design/
 - erro: nenhum
 
-### PASS timewalking-legacy-dungeon-scaling-design
-- titulo: Timewalking scaled legacy dungeons: gear scaling templates, reward currencies, queue incentives, and nostalgia rotation in MMORPG design
+### PASS respawn-timers-wave-respawn-team-shooter-design
+- titulo: Respawn timers and wave respawning in team shooters: regrouping, asymmetry and comeback design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/timewalking-legacy-dungeon-scaling-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/respawn-timers-wave-respawn-team-shooter-design/
 - erro: nenhum
 
-### PASS crowd-control-diminishing-returns-pvp-design
-- titulo: Budgeting helplessness: crowd control diminishing returns, category sharing, trinket cooldowns, and counterplay windows in PvP
+### PASS posture-stagger-meters-boss-weak-points-action-design
+- titulo: Posture and stagger meters in action games: poise, boss weak points and break states
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/crowd-control-diminishing-returns-pvp-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/posture-stagger-meters-boss-weak-points-action-design/
 - erro: nenhum
 
-### PASS interrupt-dispel-rotation-coordination-design
-- titulo: Whose interrupt is it: cast bars, cooldown ladders, dispel priority, and backup discipline in group PvE design
+### PASS proximity-voice-chat-spatial-audio-multiplayer-design
+- titulo: Proximity voice chat and spatial audio communication design in multiplayer games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/interrupt-dispel-rotation-coordination-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/proximity-voice-chat-spatial-audio-multiplayer-design/
 - erro: nenhum
 
-### PASS threat-table-taunt-swap-tank-design
-- titulo: Holding the line by numbers: threat tables, taunt fixates, and tank-swap windows in MMORPG encounter design
+### PASS railway-network-route-building-ticket-contracts-design
+- titulo: Railway network route-building games: ticket contracts, connectivity, blocking and endgame scoring
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/threat-table-taunt-swap-tank-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/railway-network-route-building-ticket-contracts-design/
 - erro: nenhum
 
-### PASS world-sharding-phasing-population-layer-design
-- titulo: One zone, many worlds: sharding, phasing, population layers, and social visibility in MMORPG design
+### PASS weapon-wheel-radial-menu-selection-time-accessibility-design
+- titulo: Weapon wheel and radial menu design: selection time, muscle memory, slow-motion and accessibility
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/world-sharding-phasing-population-layer-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/weapon-wheel-radial-menu-selection-time-accessibility-design/
 - erro: nenhum
 
-### PASS heirloom-scaling-account-bound-gear-design
-- titulo: Heirloom Scaling and Account-Bound Leveling Gear in MMORPGs: Experience Bonuses, Upgrade Tiers, and Quest-Reward Value
+### PASS zipline-traversal-speed-height-network-open-world-design
+- titulo: Zipline traversal in open-world games: speed, height advantage, network placement and vulnerability
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/heirloom-scaling-account-bound-gear-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/zipline-traversal-speed-height-network-open-world-design/
 - erro: nenhum
 
-### PASS world-quest-emissary-rotation-design
-- titulo: Rotating without obligating: world quest emissary bundles, expiration timers, map density, and anti-burnout caps in MMORPGs
+### PASS card-game-mulligan-opening-hand-design
+- titulo: Card game mulligan rules and opening hand design: variance, agency, redraw costs and playable starts
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/world-quest-emissary-rotation-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/card-game-mulligan-opening-hand-design/
 - erro: nenhum
 
-### PASS battleground-objective-scoring-team-pvp-design
-- titulo: Battleground Objective Scoring in Team PvP: Capture-the-Flag, Node Control, Comebacks, Premades, and Anti-AFK Design
+### PASS pinball-table-layout-flipper-physics-design
+- titulo: Pinball table layout and flipper physics: shot geometry, drain fairness and the design of legible risk
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/battleground-objective-scoring-team-pvp-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/pinball-table-layout-flipper-physics-design/
 - erro: nenhum
 
-### PASS faction-renown-reputation-progression-design
-- titulo: Faction Renown and Reputation Progression Design in MMORPGs: Unlock Pacing, Account-Wide Trust, Paragon Caches, Catch-Up Mechanics, and Alt Friendliness
+### PASS rhythm-game-note-charts-timing-windows-design
+- titulo: Rhythm game note charts and timing windows: latency calibration, readable patterns and fair difficulty
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/faction-renown-reputation-progression-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/rhythm-game-note-charts-timing-windows-design/
 - erro: nenhum
 
-### PASS mythic-keystone-timed-dungeon-scaling-design
-- titulo: Mythic Keystone Timed Dungeon Scaling Design in MMORPGs: Key Levels, Weekly Affixes, Timers, Death Penalties, Loot Scaling, Routes, Rating, and Leavers
+### PASS flight-simulator-stall-spin-recovery-design
+- titulo: Stall, Spin and Recovery Modelling in Flight Simulator Game Design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mythic-keystone-timed-dungeon-scaling-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/flight-simulator-stall-spin-recovery-design/
 - erro: nenhum
 
-### PASS world-boss-spawn-tagging-loot-design
-- titulo: World Boss Design in MMORPGs: Spawn Windows, Tagging and Faction Credit, Scaling, Griefing, Loot, and Weekly Lockouts
+### PASS turn-based-initiative-order-action-economy-design
+- titulo: Initiative Order and Action Economy in Turn-Based Game Design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/world-boss-spawn-tagging-loot-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/turn-based-initiative-order-action-economy-design/
 - erro: nenhum
 
-### PASS crafting-orders-commission-market-design
-- titulo: Crafting Orders and Commission Markets in MMORPGs: Public, Personal, and Guild Orders, Quality Tiers, Recrafting, and Crafter Reputation
+### PASS city-builder-zoning-land-value-services-design
+- titulo: Zoning, Land Value and Municipal Services in City-Builder Game Design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/crafting-orders-commission-market-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/city-builder-zoning-land-value-services-design/
 - erro: nenhum
