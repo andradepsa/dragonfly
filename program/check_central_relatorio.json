@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 00:43:30 -03",
+  "gerado_em": "2026-12-29 00:45:01 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25053,
+    "catalogo_total": 25055,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21206
+    "restantes": 21083
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21206",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21083",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "ethiopian-simien-highland-erosion",
-      "title": "Simien Highlands Erosion, Geladas and Mountain Farming",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-simien-highland-erosion/",
+      "slug": "publishing-in-english-citation-advantage-and-scholars-writing-in-other-languages",
+      "title": "Publishing in English, Citation Advantage and Scholars Writing in Other Languages",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/publishing-in-english-citation-advantage-and-scholars-writing-in-other-languages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "falkland-peatland-sheep-farming",
-      "title": "Falkland Peatlands, Sheep Farming and Carbon in a Windy Archipelago",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/falkland-peatland-sheep-farming/",
+      "slug": "conditional-sentences-beyond-the-three-textbook-types-in-spoken-advice",
+      "title": "Conditional Sentences Beyond the Three Textbook Types in Spoken Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/conditional-sentences-beyond-the-three-textbook-types-in-spoken-advice/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "gobi-desertification-dust-storms",
-      "title": "Gobi Desertification, Dust Storms and Steppe Degradation",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gobi-desertification-dust-storms/",
+      "slug": "indian-english-polite-formulas-and-bureaucratic-correspondence",
+      "title": "Indian English, Polite Formulas and Bureaucratic Correspondence",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/indian-english-polite-formulas-and-bureaucratic-correspondence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "karakoram-glacier-surge-villages",
-      "title": "Karakoram Glacier Surges and Mountain Village Risk",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/karakoram-glacier-surge-villages/",
+      "slug": "pronunciation-dictionaries-ipa-symbols-and-learner-autonomy",
+      "title": "Pronunciation Dictionaries, IPA Symbols and Learner Autonomy",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pronunciation-dictionaries-ipa-symbols-and-learner-autonomy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "kilimanjaro-glacier-water-towers",
-      "title": "Kilimanjaro Glaciers, Forest Belts and Downstream Water",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kilimanjaro-glacier-water-towers/",
+      "slug": "south-african-english-multilingual-cities-and-school-language-policy",
+      "title": "South African English, Multilingual Cities and School Language Policy",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/south-african-english-multilingual-cities-and-school-language-policy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "namib-fog-desert-dune-ecology",
-      "title": "Namib Fog Desert: Dunes, Beetles and Water from Air",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/namib-fog-desert-dune-ecology/",
+      "slug": "tourism-english-hospitality-scripts-and-encounters-with-difference",
+      "title": "Tourism English, Hospitality Scripts and Encounters with Difference",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/tourism-english-hospitality-scripts-and-encounters-with-difference/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "niger-inland-delta-pastoral-fisheries",
-      "title": "Niger Inland Delta: Pastoral Mobility and Floodplain Fisheries",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/niger-inland-delta-pastoral-fisheries/",
+      "slug": "academic-vocabulary-coverage-and-the-threshold-for-reading-journal-articles",
+      "title": "Academic Vocabulary Coverage and the Threshold for Reading Journal Articles",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/academic-vocabulary-coverage-and-the-threshold-for-reading-journal-articles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "orinoco-llanos-seasonal-savanna",
-      "title": "Orinoco Llanos Seasonal Savanna and the Geography of Wet-Dry Extremes",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/orinoco-llanos-seasonal-savanna/",
+      "slug": "canadian-english-spelling-choices-and-proximity-to-american-media",
+      "title": "Canadian English, Spelling Choices and Proximity to American Media",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/canadian-english-spelling-choices-and-proximity-to-american-media/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "rapa-nui-erosion-heritage-landscape",
-      "title": "Rapa Nui Erosion, Heritage and a Remote Island Landscape",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rapa-nui-erosion-heritage-landscape/",
+      "slug": "idioms-of-the-body-in-sports-commentary-and-health-advice",
+      "title": "Idioms of the Body in Sports Commentary and Health Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/idioms-of-the-body-in-sports-commentary-and-health-advice/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "rwenzori-glacier-valley-farming",
-      "title": "Rwenzori Glaciers and Valley Farming in the Mountains of the Moon",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-glacier-valley-farming/",
+      "slug": "poetry-in-the-language-classroom-sound-patterns-and-memorisation",
+      "title": "Poetry in the Language Classroom, Sound Patterns and Memorisation",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/poetry-in-the-language-classroom-sound-patterns-and-memorisation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "sahara-dust-atlantic-nutrient-transport",
-      "title": "Saharan Dust across the Atlantic: Nutrients, Health and Climate",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sahara-dust-atlantic-nutrient-transport/",
+      "slug": "museum-labels-accessible-language-and-layers-of-interpretation",
+      "title": "Museum Labels, Accessible Language and Layers of Interpretation",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/museum-labels-accessible-language-and-layers-of-interpretation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "coordinate-geometry-gradients-intercepts-distance-midpoints-lines",
-      "title": "Coordinate Geometry: Gradients, Intercepts, Distance and Midpoints of Lines",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coordinate-geometry-gradients-intercepts-distance-midpoints-lines/",
+      "slug": "english-degree-adverbs-gradable-ungradable-adjectives",
+      "title": "English Degree Adverbs with Gradable and Ungradable Adjectives",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-degree-adverbs-gradable-ungradable-adjectives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "boolean-logic-truth-tables-gates-karnaugh-simplification",
-      "title": "Boolean Logic: Truth Tables, Gates and Karnaugh Simplification",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/boolean-logic-truth-tables-gates-karnaugh-simplification/",
+      "slug": "english-ellipsis-short-answers-coordinated-clauses",
+      "title": "English Ellipsis in Short Answers and Coordinated Clauses for Fluency",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-ellipsis-short-answers-coordinated-clauses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "database-transactions-acid-isolation-locking-deadlock-recovery",
-      "title": "Database Transactions: ACID, Isolation, Locking, Deadlock and Recovery",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/database-transactions-acid-isolation-locking-deadlock-recovery/",
+      "slug": "english-quantifiers-few-little-plenty-scope-usage",
+      "title": "English Quantifiers Few Little and Plenty and Scope in Usage",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-quantifiers-few-little-plenty-scope-usage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "git-version-control-commits-branches-merging-conflicts-history",
-      "title": "Git Version Control: Commits, Branches, Merging, Conflicts and History",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/git-version-control-commits-branches-merging-conflicts-history/",
+      "slug": "language-policy-mother-tongue-schooling-and-early-english-exposure",
+      "title": "Language Policy, Mother-Tongue Schooling and Early English Exposure",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-policy-mother-tongue-schooling-and-early-english-exposure/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "neural-networks-perceptrons-activation-backpropagation-gradient-descent",
-      "title": "Neural Networks: Perceptrons, Activation, Backpropagation and Gradient Descent",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/neural-networks-perceptrons-activation-backpropagation-gradient-descent/",
+      "slug": "2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene",
+      "title": "2-Bromobutane elimination with potassium tert-butoxide favouring the less substituted alkene",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "rest-apis-endpoints-methods-status-codes-idempotency-pagination",
-      "title": "REST APIs: Endpoints, Methods, Status Codes, Idempotency and Pagination",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rest-apis-endpoints-methods-status-codes-idempotency-pagination/",
+      "slug": "hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers",
+      "title": "HKUST-1 copper trimesate framework porosity from paddlewheel nodes and carboxylate linkers",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "essen-in-october-board-game-trade-fairs-publisher-hall-economics",
-      "title": "Essen in October: Board-Game Trade Fairs, Publisher Hall Economics and the Annual Release Cycle",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/essen-in-october-board-game-trade-fairs-publisher-hall-economics/",
+      "slug": "acadian-aboiteau-dikes-grand-pre",
+      "title": "Acadian Aboiteau Dikes and Marshland Farming at Grand Pre",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/acadian-aboiteau-dikes-grand-pre/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity",
-      "title": "Printed for a Fortnight: Limited-Run Physical Releases and Manufactured Scarcity for Indie Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/printed-for-a-fortnight-limited-run-physical-releases-indie-scarcity/",
+      "slug": "belfast-dock-strike-jim-larkin-1907",
+      "title": "Jim Larkin and the Belfast Dock Strike of 1907",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/belfast-dock-strike-jim-larkin-1907/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "pulling-for-characters-gacha-banners-collection-pressure-mobile",
-      "title": "Pulling for Characters: Gacha Banners, Collection Pressure and Mobile Monetisation",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/pulling-for-characters-gacha-banners-collection-pressure-mobile/",
+      "slug": "bisbee-deportation-arizona-copper-miners-1917",
+      "title": "The Bisbee Deportation and the Expulsion of Arizona Copper Miners in 1917",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bisbee-deportation-arizona-copper-miners-1917/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals",
-      "title": "Weekly Brackets in Borrowed Rooms: Grassroots Fighting-Game Locals and Community Venues",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/weekly-brackets-borrowed-rooms-grassroots-fighting-game-locals/",
+      "slug": "cananea-copper-strike-sonora-1906",
+      "title": "The Cananea Copper Strike and Cross-Border Repression in Sonora in 1906",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cananea-copper-strike-sonora-1906/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies",
-      "title": "Alchemy Brewing Design: Ingredient Discovery, Toxicity and Potion Economies",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/alchemy-brewing-design-ingredient-discovery-toxicity-potion-economies/",
+      "slug": "caral-supe-valley-circular-plazas",
+      "title": "Caral Circular Plazas and Cotton Exchange in the Supe Valley",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/caral-supe-valley-circular-plazas/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "detective-investigation-design-clue-linking-deduction-false-leads",
-      "title": "Detective Investigation Design: Clue Linking, Deduction and False Leads",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/detective-investigation-design-clue-linking-deduction-false-leads/",
+      "slug": "chilembwe-uprising-nyasaland-providence-mission",
+      "title": "John Chilembwe and the 1915 Nyasaland Uprising",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chilembwe-uprising-nyasaland-providence-mission/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "football-management-design-transfer-markets-scouting-squad-morale",
-      "title": "Football Management Design: Transfer Markets, Scouting and Squad Morale",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/football-management-design-transfer-markets-scouting-squad-morale/",
+      "slug": "cienaga-banana-massacre-united-fruit-1928",
+      "title": "Banana Workers and the Cienaga Massacre in Colombia in 1928",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cienaga-banana-massacre-united-fruit-1928/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "guild-management-design-roles-treasury-raid-scheduling-member-retention",
-      "title": "Guild Management Design: Roles, Treasury, Raid Scheduling and Member Retention",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/guild-management-design-roles-treasury-raid-scheduling-member-retention/",
+      "slug": "enriquillo-rebellion-hispaniola-mountain-refuge",
+      "title": "Enriquillo and the Taino Mountain Rebellion in Colonial Hispaniola",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/enriquillo-rebellion-hispaniola-mountain-refuge/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
