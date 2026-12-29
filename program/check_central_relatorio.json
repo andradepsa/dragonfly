@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 02:07:20 -03",
+  "gerado_em": "2026-12-29 02:11:51 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25239,
+    "catalogo_total": 21671,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20973
+    "restantes": 17629
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20973",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 17629",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,100 +142,10 @@
       ]
     },
     {
-      "slug": "pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts",
-      "title": "Pedro Paramo: A Town of Murmurs Where the Dead Still Owe Debts",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "persepolis-bread-swans-a-veil-and-revolution-in-panels",
-      "title": "Persepolis: Bread Swans, a Veil and Revolution in Panels",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/persepolis-bread-swans-a-veil-and-revolution-in-panels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "love-medicine-linked-stories-and-love-medicine-on-the-reservation",
-      "title": "Love Medicine: Linked Stories and Love Medicine on the Reservation",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/love-medicine-linked-stories-and-love-medicine-on-the-reservation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-underground-railroad-a-literal-railroad-running-under-slavery",
-      "title": "The Underground Railroad: A Literal Railroad Running Under Slavery",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-underground-railroad-a-literal-railroad-running-under-slavery/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-magic-mountain-snow-x-rays-and-time-suspended-in-a-sanatorium",
-      "title": "The Magic Mountain: Snow, X-Rays and Time Suspended in a Sanatorium",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-magic-mountain-snow-x-rays-and-time-suspended-in-a-sanatorium/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl",
-      "title": "Ghost Sonata: A House of Secrets, a Mummy in a Cupboard and a Hyacinth Girl",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware",
-      "title": "Kernel Bypass Packet Processing for Software Routers on Commodity Hardware",
+      "slug": "post-quantum-key-exchange-migration-planning-for-long-lived-health-records",
+      "title": "Post Quantum Key Exchange Migration Planning for Long Lived Health Records",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/post-quantum-key-exchange-migration-planning-for-long-lived-health-records/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "network-function-virtualisation-placement-for-virtual-firewalls-in-branch-offices",
-      "title": "Network Function Virtualisation Placement for Virtual Firewalls in Branch Offices",
+      "slug": "wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries",
+      "title": "Wavelet Tree Rank Queries for Compressed Text Indexes in Digital Libraries",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/network-function-virtualisation-placement-for-virtual-firewalls-in-branch-offices/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "collaborative-whiteboard-moderation-tools-for-large-undergraduate-design-critiques",
-      "title": "Collaborative Whiteboard Moderation Tools for Large Undergraduate Design Critiques",
+      "slug": "dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps",
+      "title": "Dijkstra Variants with Potentials for Multi Criterion Journey Planning in Transit Apps",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/collaborative-whiteboard-moderation-tools-for-large-undergraduate-design-critiques/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "federated-query-optimisation-across-heterogeneous-museum-collection-databases",
-      "title": "Federated Query Optimisation Across Heterogeneous Museum Collection Databases",
+      "slug": "neural-machine-translation-quality-for-indigenous-language-revitalisation-archives",
+      "title": "Neural Machine Translation Quality for Indigenous Language Revitalisation Archives",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/federated-query-optimisation-across-heterogeneous-museum-collection-databases/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/neural-machine-translation-quality-for-indigenous-language-revitalisation-archives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "search-result-snippet-design-for-health-information-seekers-with-low-literacy",
-      "title": "Search Result Snippet Design for Health Information Seekers with Low Literacy",
+      "slug": "cryptographic-agility-inventories-for-quarry-blasting-permit-registers",
+      "title": "Cryptographic Agility Inventories for Quarry Blasting Permit Registers",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/search-result-snippet-design-for-health-information-seekers-with-low-literacy/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cryptographic-agility-inventories-for-quarry-blasting-permit-registers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "incident-postmortem-action-item-completion-rates-in-site-reliability-engineering-teams",
-      "title": "Incident Postmortem Action Item Completion Rates in Site Reliability Engineering Teams",
+      "slug": "olap-cube-sparsity-handling-for-tram-energy-consumption-records",
+      "title": "OLAP Cube Sparsity Handling for Tram Energy Consumption Records",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/incident-postmortem-action-item-completion-rates-in-site-reliability-engineering-teams/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/olap-cube-sparsity-handling-for-tram-energy-consumption-records/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "graph-database-traversal-performance-for-supply-chain-traceability-investigations",
-      "title": "Graph Database Traversal Performance for Supply Chain Traceability Investigations",
+      "slug": "webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi",
+      "title": "WebRTC Congestion Control Behaviour on Congested Hotel Conference Wi Fi",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-database-traversal-performance-for-supply-chain-traceability-investigations/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment",
-      "title": "IPv6 Transition Mechanisms in University Networks with Legacy Laboratory Equipment",
+      "slug": "feature-toggle-lifecycle-governance-for-campsite-reservation-engines",
+      "title": "Feature Toggle Lifecycle Governance for Campsite Reservation Engines",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/feature-toggle-lifecycle-governance-for-campsite-reservation-engines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks",
-      "title": "Mesh Routing Protocol Overhead in Disaster Response Ad Hoc Networks",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks/",
+      "slug": "belt-throughput-inserter-stack-sizes-and-lane-balancing",
+      "title": "Belt Throughput Inserter Stack Sizes and Lane Balancing",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/belt-throughput-inserter-stack-sizes-and-lane-balancing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "pair-programming-rotation-policies-and-knowledge-spread-in-distributed-product-squads",
-      "title": "Pair Programming Rotation Policies and Knowledge Spread in Distributed Product Squads",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/pair-programming-rotation-policies-and-knowledge-spread-in-distributed-product-squads/",
+      "slug": "coupon-collector-problem-expected-time-variance-completion",
+      "title": "The Coupon Collector Problem: Expected Completion Time, Variance and the Costly Final Items",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coupon-collector-problem-expected-time-variance-completion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "trunk-based-development-adoption-in-regulated-medical-device-software-teams",
-      "title": "Trunk Based Development Adoption in Regulated Medical Device Software Teams",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/trunk-based-development-adoption-in-regulated-medical-device-software-teams/",
+      "slug": "fourier-series-gibbs-phenomenon-overshoot-ringing-filters",
+      "title": "Fourier Series and the Gibbs Phenomenon: Overshoot, Ringing and Filter Design Choices",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-phenomenon-overshoot-ringing-filters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +307,100 @@
       "erros": []
     },
     {
-      "slug": "convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment",
-      "title": "Convex Hull Trick Maintenance for Dynamic Programming in Inventory Replenishment",
+      "slug": "consistent-hashing-ring-placement-virtual-nodes-rebalancing",
+      "title": "Consistent Hashing for Distributed Placement: Rings, Virtual Nodes and Rebalancing Costs",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-ring-placement-virtual-nodes-rebalancing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "merkle-trees-inclusion-proofs-tamper-evident-logs",
+      "title": "Merkle Trees and Inclusion Proofs: Tamper-Evident Logs, Certificate Transparency and Verification",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-trees-inclusion-proofs-tamper-evident-logs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "webassembly-sandbox-linear-memory-capabilities-validation",
+      "title": "WebAssembly Sandboxing: Linear Memory, Capability Imports, Validation and Portable Performance",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandbox-linear-memory-capabilities-validation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "crunch-not-feature-labour-deadlines-human-cost-shipping-games",
+      "title": "Crunch Is Not a Feature: Labour, Deadlines and the Human Cost of Shipping Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/crunch-not-feature-labour-deadlines-human-cost-shipping-games/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "frames-against-clock-speedrunning-glitches-social-records",
+      "title": "Frames Against the Clock: Speedrunning, Glitches and the Social Life of Records",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/frames-against-clock-speedrunning-glitches-social-records/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "long-tail-digital-shelf-storefronts-discoverability-indie-studios",
+      "title": "The Long Tail on the Digital Shelf: Storefronts, Discoverability and Independent Studios",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/long-tail-digital-shelf-storefronts-discoverability-indie-studios/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lost-found-translation-game-localization-humour-cultural-adaptation",
+      "title": "Lost and Found in Translation: Game Localization, Humour and Cultural Adaptation",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/lost-found-translation-game-localization-humour-cultural-adaptation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

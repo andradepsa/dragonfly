@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 02:07:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 02:11:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25239
+- catalogo_total: 21671
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 02:07:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20973
+- restantes: 17629
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20973
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 17629
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 02:07:20 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts
-- titulo: Pedro Paramo: A Town of Murmurs Where the Dead Still Owe Debts
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts/
-- erro: nenhum
-
-### PASS persepolis-bread-swans-a-veil-and-revolution-in-panels
-- titulo: Persepolis: Bread Swans, a Veil and Revolution in Panels
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/persepolis-bread-swans-a-veil-and-revolution-in-panels/
-- erro: nenhum
-
-### PASS love-medicine-linked-stories-and-love-medicine-on-the-reservation
-- titulo: Love Medicine: Linked Stories and Love Medicine on the Reservation
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/love-medicine-linked-stories-and-love-medicine-on-the-reservation/
-- erro: nenhum
-
-### PASS the-underground-railroad-a-literal-railroad-running-under-slavery
-- titulo: The Underground Railroad: A Literal Railroad Running Under Slavery
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-underground-railroad-a-literal-railroad-running-under-slavery/
-- erro: nenhum
-
-### PASS the-magic-mountain-snow-x-rays-and-time-suspended-in-a-sanatorium
-- titulo: The Magic Mountain: Snow, X-Rays and Time Suspended in a Sanatorium
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-magic-mountain-snow-x-rays-and-time-suspended-in-a-sanatorium/
-- erro: nenhum
-
-### PASS ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl
-- titulo: Ghost Sonata: A House of Secrets, a Mummy in a Cupboard and a Hyacinth Girl
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl/
-- erro: nenhum
-
-### PASS kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware
-- titulo: Kernel Bypass Packet Processing for Software Routers on Commodity Hardware
+### PASS post-quantum-key-exchange-migration-planning-for-long-lived-health-records
+- titulo: Post Quantum Key Exchange Migration Planning for Long Lived Health Records
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/post-quantum-key-exchange-migration-planning-for-long-lived-health-records/
 - erro: nenhum
 
-### PASS network-function-virtualisation-placement-for-virtual-firewalls-in-branch-offices
-- titulo: Network Function Virtualisation Placement for Virtual Firewalls in Branch Offices
+### PASS wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries
+- titulo: Wavelet Tree Rank Queries for Compressed Text Indexes in Digital Libraries
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/network-function-virtualisation-placement-for-virtual-firewalls-in-branch-offices/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/wavelet-tree-rank-queries-for-compressed-text-indexes-in-digital-libraries/
 - erro: nenhum
 
-### PASS collaborative-whiteboard-moderation-tools-for-large-undergraduate-design-critiques
-- titulo: Collaborative Whiteboard Moderation Tools for Large Undergraduate Design Critiques
+### PASS dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps
+- titulo: Dijkstra Variants with Potentials for Multi Criterion Journey Planning in Transit Apps
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/collaborative-whiteboard-moderation-tools-for-large-undergraduate-design-critiques/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dijkstra-variants-with-potentials-for-multi-criterion-journey-planning-in-transit-apps/
 - erro: nenhum
 
-### PASS federated-query-optimisation-across-heterogeneous-museum-collection-databases
-- titulo: Federated Query Optimisation Across Heterogeneous Museum Collection Databases
+### PASS neural-machine-translation-quality-for-indigenous-language-revitalisation-archives
+- titulo: Neural Machine Translation Quality for Indigenous Language Revitalisation Archives
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/federated-query-optimisation-across-heterogeneous-museum-collection-databases/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/neural-machine-translation-quality-for-indigenous-language-revitalisation-archives/
 - erro: nenhum
 
-### PASS search-result-snippet-design-for-health-information-seekers-with-low-literacy
-- titulo: Search Result Snippet Design for Health Information Seekers with Low Literacy
+### PASS cryptographic-agility-inventories-for-quarry-blasting-permit-registers
+- titulo: Cryptographic Agility Inventories for Quarry Blasting Permit Registers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/search-result-snippet-design-for-health-information-seekers-with-low-literacy/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cryptographic-agility-inventories-for-quarry-blasting-permit-registers/
 - erro: nenhum
 
-### PASS incident-postmortem-action-item-completion-rates-in-site-reliability-engineering-teams
-- titulo: Incident Postmortem Action Item Completion Rates in Site Reliability Engineering Teams
+### PASS olap-cube-sparsity-handling-for-tram-energy-consumption-records
+- titulo: OLAP Cube Sparsity Handling for Tram Energy Consumption Records
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/incident-postmortem-action-item-completion-rates-in-site-reliability-engineering-teams/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/olap-cube-sparsity-handling-for-tram-energy-consumption-records/
 - erro: nenhum
 
-### PASS graph-database-traversal-performance-for-supply-chain-traceability-investigations
-- titulo: Graph Database Traversal Performance for Supply Chain Traceability Investigations
+### PASS webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi
+- titulo: WebRTC Congestion Control Behaviour on Congested Hotel Conference Wi Fi
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-database-traversal-performance-for-supply-chain-traceability-investigations/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi/
 - erro: nenhum
 
-### PASS ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment
-- titulo: IPv6 Transition Mechanisms in University Networks with Legacy Laboratory Equipment
+### PASS feature-toggle-lifecycle-governance-for-campsite-reservation-engines
+- titulo: Feature Toggle Lifecycle Governance for Campsite Reservation Engines
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/feature-toggle-lifecycle-governance-for-campsite-reservation-engines/
 - erro: nenhum
 
-### PASS mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks
-- titulo: Mesh Routing Protocol Overhead in Disaster Response Ad Hoc Networks
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks/
+### PASS belt-throughput-inserter-stack-sizes-and-lane-balancing
+- titulo: Belt Throughput Inserter Stack Sizes and Lane Balancing
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/belt-throughput-inserter-stack-sizes-and-lane-balancing/
 - erro: nenhum
 
-### PASS pair-programming-rotation-policies-and-knowledge-spread-in-distributed-product-squads
-- titulo: Pair Programming Rotation Policies and Knowledge Spread in Distributed Product Squads
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/pair-programming-rotation-policies-and-knowledge-spread-in-distributed-product-squads/
+### PASS coupon-collector-problem-expected-time-variance-completion
+- titulo: The Coupon Collector Problem: Expected Completion Time, Variance and the Costly Final Items
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/coupon-collector-problem-expected-time-variance-completion/
 - erro: nenhum
 
-### PASS trunk-based-development-adoption-in-regulated-medical-device-software-teams
-- titulo: Trunk Based Development Adoption in Regulated Medical Device Software Teams
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/trunk-based-development-adoption-in-regulated-medical-device-software-teams/
+### PASS fourier-series-gibbs-phenomenon-overshoot-ringing-filters
+- titulo: Fourier Series and the Gibbs Phenomenon: Overshoot, Ringing and Filter Design Choices
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fourier-series-gibbs-phenomenon-overshoot-ringing-filters/
 - erro: nenhum
 
-### PASS convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment
-- titulo: Convex Hull Trick Maintenance for Dynamic Programming in Inventory Replenishment
+### PASS consistent-hashing-ring-placement-virtual-nodes-rebalancing
+- titulo: Consistent Hashing for Distributed Placement: Rings, Virtual Nodes and Rebalancing Costs
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/consistent-hashing-ring-placement-virtual-nodes-rebalancing/
+- erro: nenhum
+
+### PASS merkle-trees-inclusion-proofs-tamper-evident-logs
+- titulo: Merkle Trees and Inclusion Proofs: Tamper-Evident Logs, Certificate Transparency and Verification
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-trees-inclusion-proofs-tamper-evident-logs/
+- erro: nenhum
+
+### PASS webassembly-sandbox-linear-memory-capabilities-validation
+- titulo: WebAssembly Sandboxing: Linear Memory, Capability Imports, Validation and Portable Performance
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webassembly-sandbox-linear-memory-capabilities-validation/
+- erro: nenhum
+
+### PASS crunch-not-feature-labour-deadlines-human-cost-shipping-games
+- titulo: Crunch Is Not a Feature: Labour, Deadlines and the Human Cost of Shipping Games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/crunch-not-feature-labour-deadlines-human-cost-shipping-games/
+- erro: nenhum
+
+### PASS frames-against-clock-speedrunning-glitches-social-records
+- titulo: Frames Against the Clock: Speedrunning, Glitches and the Social Life of Records
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/frames-against-clock-speedrunning-glitches-social-records/
+- erro: nenhum
+
+### PASS long-tail-digital-shelf-storefronts-discoverability-indie-studios
+- titulo: The Long Tail on the Digital Shelf: Storefronts, Discoverability and Independent Studios
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/long-tail-digital-shelf-storefronts-discoverability-indie-studios/
+- erro: nenhum
+
+### PASS lost-found-translation-game-localization-humour-cultural-adaptation
+- titulo: Lost and Found in Translation: Game Localization, Humour and Cultural Adaptation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/lost-found-translation-game-localization-humour-cultural-adaptation/
 - erro: nenhum
