@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 00:23:02 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 00:26:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24994
+- catalogo_total: 25008
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 00:23:02 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21122
+- restantes: 21111
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21122
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21111
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS heist-mission-design-casing-alarms-loot-escape-coordination
-- titulo: Heist Mission Design: Casing, Alarms, Loot and Escape Coordination
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/heist-mission-design-casing-alarms-loot-escape-coordination/
-- erro: nenhum
-
-### PASS mech-customization-design-hardpoints-heat-management-loadout-identity
-- titulo: Mech Customization Design: Hardpoints, Heat Management and Loadout Identity
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mech-customization-design-hardpoints-heat-management-loadout-identity/
-- erro: nenhum
-
-### PASS railway-network-design-signalling-timetables-congestion-freight
-- titulo: Railway Network Design: Signalling, Timetables, Congestion and Freight
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/railway-network-design-signalling-timetables-congestion-freight/
-- erro: nenhum
-
-### PASS spellcrafting-design-rune-combinations-mana-costs-experimental-magic
-- titulo: Spellcrafting Design: Rune Combinations, Mana Costs and Experimental Magic
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/spellcrafting-design-rune-combinations-mana-costs-experimental-magic/
-- erro: nenhum
-
-### PASS trap-design-trigger-zones-telegraphs-counterplay-dungeon-encounters
-- titulo: Trap Design: Trigger Zones, Telegraphs, Counterplay and Dungeon Encounters
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/trap-design-trigger-zones-telegraphs-counterplay-dungeon-encounters/
-- erro: nenhum
-
-### PASS push-your-luck-with-escalating-stakes-in-euro-style-strategy-games-when-monetisation-distorts
-- titulo: Push your luck with escalating stakes in euro style strategy games: When monetisation distorts design incentives
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/push-your-luck-with-escalating-stakes-in-euro-style-strategy-games-when-monetisation-distorts/
-- erro: nenhum
-
-### PASS maus-vladek-art-panels-spiegelman
-- titulo: Maus and the Drawn Testimony: Vladek, Art, and Animal Masks in Spiegelman
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/maus-vladek-art-panels-spiegelman/
-- erro: nenhum
-
-### PASS o-quinze-drought-conceicao-vicente-queiroz
-- titulo: O Quinze and the Drought Road: Conceição, Vicente, and the Sertão in Rachel de Queiroz
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/o-quinze-drought-conceicao-vicente-queiroz/
-- erro: nenhum
-
-### PASS differential-equations-exponential-decay-logistic-growth-models
-- titulo: Differential Equations: Exponential Decay, Logistic Growth and Models
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/differential-equations-exponential-decay-logistic-growth-models/
-- erro: nenhum
-
-### PASS inequalities-am-gm-cauchy-jensen-bounds-optimisation
-- titulo: Inequalities: AM-GM, Cauchy-Schwarz, Jensen and Optimisation Bounds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/inequalities-am-gm-cauchy-jensen-bounds-optimisation/
-- erro: nenhum
-
-### PASS set-operations-unions-intersections-complements-venn-counting
-- titulo: Set Operations: Unions, Intersections, Complements and Venn Counting
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/set-operations-unions-intersections-complements-venn-counting/
-- erro: nenhum
-
-### PASS a-star-search-heuristics-admissibility-pathfinding-priorities
-- titulo: A-Star Search: Heuristics, Admissibility and Pathfinding Priorities
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/a-star-search-heuristics-admissibility-pathfinding-priorities/
-- erro: nenhum
-
-### PASS compilers-lexing-parsing-abstract-syntax-trees-code-generation
-- titulo: Compilers: Lexing, Parsing, Abstract Syntax Trees and Code Generation
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/compilers-lexing-parsing-abstract-syntax-trees-code-generation/
-- erro: nenhum
-
-### PASS file-systems-inodes-block-allocation-journaling-crash-recovery
-- titulo: File Systems: Inodes, Block Allocation, Journaling and Crash Recovery
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/file-systems-inodes-block-allocation-journaling-crash-recovery/
-- erro: nenhum
-
-### PASS ip-subnetting-cidr-prefixes-host-counts-routing-tables
-- titulo: IP Subnetting: CIDR Prefixes, Host Counts and Routing Tables
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ip-subnetting-cidr-prefixes-host-counts-routing-tables/
-- erro: nenhum
-
-### PASS active-reload-design-timing-bars-jam-penalties-combat-rhythm
-- titulo: Active Reload Design: Timing Bars, Jam Penalties and Combat Rhythm
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/active-reload-design-timing-bars-jam-penalties-combat-rhythm/
-- erro: nenhum
-
-### PASS creature-taming-design-trust-building-feeding-rituals-mount-bonding
-- titulo: Creature Taming Design: Trust Building, Feeding Rituals and Mount Bonding
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/creature-taming-design-trust-building-feeding-rituals-mount-bonding/
-- erro: nenhum
-
-### PASS hacking-minigame-design-intrusion-timers-trace-risk-information-rewards
-- titulo: Hacking Minigame Design: Intrusion Timers, Trace Risk and Information Rewards
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/hacking-minigame-design-intrusion-timers-trace-risk-information-rewards/
-- erro: nenhum
-
-### PASS hunting-tracking-design-animal-trails-scent-cones-bait-placement
-- titulo: Hunting and Tracking Design: Animal Trails, Scent Cones and Bait Placement
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/hunting-tracking-design-animal-trails-scent-cones-bait-placement/
-- erro: nenhum
-
-### PASS nemesis-rival-design-enemy-memory-promotion-hierarchies-personal-vendettas
-- titulo: Nemesis Rival Design: Enemy Memory, Promotion Hierarchies and Personal Vendettas
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/nemesis-rival-design-enemy-memory-promotion-hierarchies-personal-vendettas/
-- erro: nenhum
-
-### PASS parkour-traversal-design-vaulting-wall-running-momentum-preservation
-- titulo: Parkour Traversal Design: Vaulting, Wall Running and Momentum Preservation
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/parkour-traversal-design-vaulting-wall-running-momentum-preservation/
-- erro: nenhum
-
-### PASS wanted-level-design-police-escalation-evasion-routes-civilian-witnesses
-- titulo: Wanted Level Design: Police Escalation, Evasion Routes and Civilian Witnesses
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/wanted-level-design-police-escalation-evasion-routes-civilian-witnesses/
-- erro: nenhum
-
-### PASS english-either-neither-agreement-alternatives-choices
-- titulo: English Either and Neither for Agreement Alternatives and Choices
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-either-neither-agreement-alternatives-choices/
-- erro: nenhum
-
-### PASS english-wish-if-only-regret-unreal-present-past
-- titulo: English Wish and If Only for Regret and Unreal Present and Past
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-wish-if-only-regret-unreal-present-past/
-- erro: nenhum
-
-### PASS dead-sea-shrinkage-sinkholes-tourism-jordan-israel
-- titulo: Dead Sea Shrinkage Sinkholes and Tourism in Jordan and Israel
+### PASS drakensberg-grasslands-fire-water-lesotho-south-africa
+- titulo: Drakensberg Grasslands Fire and Water in Lesotho and South Africa
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/dead-sea-shrinkage-sinkholes-tourism-jordan-israel/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/drakensberg-grasslands-fire-water-lesotho-south-africa/
+- erro: nenhum
+
+### PASS pamir-glaciers-water-pastoral-communities-tajikistan
+- titulo: Pamir Glaciers Water and Pastoral Communities in Tajikistan
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pamir-glaciers-water-pastoral-communities-tajikistan/
+- erro: nenhum
+
+### PASS serengeti-migration-corridors-fencing-tourism-tanzania-kenya
+- titulo: Serengeti Migration Corridors Fencing and Tourism in Tanzania and Kenya
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/serengeti-migration-corridors-fencing-tourism-tanzania-kenya/
+- erro: nenhum
+
+### PASS taklamakan-desert-oases-sand-encroachment-xinjiang
+- titulo: Taklamakan Desert Oases and Sand Encroachment in Xinjiang
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/taklamakan-desert-oases-sand-encroachment-xinjiang/
+- erro: nenhum
+
+### PASS grappling-hook-traversal-swing-physics-anchor-momentum-readability
+- titulo: Swinging on a readable line: grappling hooks, anchors, and momentum
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-swing-physics-anchor-momentum-readability/
+- erro: nenhum
+
+### PASS antigone-creon-haemon-unburied-brother-sophocles
+- titulo: Antigone and the Unburied Brother: Creon, Haemon, and Civil Disobedience in Sophocles
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/antigone-creon-haemon-unburied-brother-sophocles/
+- erro: nenhum
+
+### PASS vanity-fair-becky-sharp-amelia-waterloo-thackeray
+- titulo: Vanity Fair and the Market of Vanities: Becky Sharp, Amelia, and Waterloo in Thackeray
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/vanity-fair-becky-sharp-amelia-waterloo-thackeray/
+- erro: nenhum
+
+### PASS vehicle-drifting-handling-design-slip-angle-counter-steer
+- titulo: Sideways on purpose: drifting and vehicle handling design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/vehicle-drifting-handling-design-slip-angle-counter-steer/
+- erro: nenhum
+
+### PASS pet-companion-ai-care-autonomy-trust-game-design
+- titulo: A creature that needs you: pet companion artificial intelligence, care, autonomy, and trust
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/pet-companion-ai-care-autonomy-trust-game-design/
+- erro: nenhum
+
+### PASS destructible-terrain-digging-tunnels-collapse-readability
+- titulo: Digging through the level: destructible terrain, tunnels and collapse that stay readable
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/destructible-terrain-digging-tunnels-collapse-readability/
+- erro: nenhum
+
+### PASS conditional-probability-independence-tree-diagrams-updating
+- titulo: Conditional Probability: Independence, Tree Diagrams and Updating
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/conditional-probability-independence-tree-diagrams-updating/
+- erro: nenhum
+
+### PASS integrals-area-under-curves-antiderivatives-accumulation
+- titulo: Integrals: Area Under Curves, Antiderivatives and Accumulation
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/integrals-area-under-curves-antiderivatives-accumulation/
+- erro: nenhum
+
+### PASS mean-median-mode-quartiles-centre-spread-outliers
+- titulo: Mean, Median, Mode and Quartiles: Centre, Spread and Outliers
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mean-median-mode-quartiles-centre-spread-outliers/
+- erro: nenhum
+
+### PASS percentages-ratios-proportional-reasoning-change-comparisons
+- titulo: Percentages and Ratios: Proportional Reasoning, Change and Comparisons
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/percentages-ratios-proportional-reasoning-change-comparisons/
+- erro: nenhum
+
+### PASS polynomials-roots-factor-theorem-graph-behaviour
+- titulo: Polynomials: Roots, the Factor Theorem and Graph Behaviour
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/polynomials-roots-factor-theorem-graph-behaviour/
+- erro: nenhum
+
+### PASS big-o-notation-asymptotic-growth-input-scaling
+- titulo: Big O Notation: Asymptotic Growth and Input Scaling
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/big-o-notation-asymptotic-growth-input-scaling/
+- erro: nenhum
+
+### PASS greedy-algorithms-local-choices-exchange-arguments-optimality
+- titulo: Greedy Algorithms: Local Choices, Exchange Arguments and Optimality
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/greedy-algorithms-local-choices-exchange-arguments-optimality/
+- erro: nenhum
+
+### PASS recursion-base-cases-call-stacks-divide-problems
+- titulo: Recursion: Base Cases, Call Stacks and Dividing Problems
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/recursion-base-cases-call-stacks-divide-problems/
+- erro: nenhum
+
+### PASS sql-joins-relational-queries-keys-aggregation
+- titulo: SQL Joins: Relational Queries, Keys and Aggregation
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sql-joins-relational-queries-keys-aggregation/
+- erro: nenhum
+
+### PASS unit-testing-test-doubles-coverage-regression-safety
+- titulo: Unit Testing: Test Doubles, Coverage and Regression Safety
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/unit-testing-test-doubles-coverage-regression-safety/
+- erro: nenhum
+
+### PASS fans-translate-first-fan-translation-patches-unreleased-games-volunteer-labour
+- titulo: Fans Translate First: Fan Translation Patches, Unreleased Games and Volunteer Language Labour
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/fans-translate-first-fan-translation-patches-unreleased-games-volunteer-labour/
+- erro: nenhum
+
+### PASS one-lobby-many-machines-crossplay-platform-walls-friendship-consoles
+- titulo: One Lobby, Many Machines: Crossplay, Platform Walls and Friendship across Consoles
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/one-lobby-many-machines-crossplay-platform-walls-friendship-consoles/
+- erro: nenhum
+
+### PASS week-of-demos-online-demo-festivals-wishlists-indie-discoverability
+- titulo: A Week of Demos: Online Demo Festivals, Wishlists and Indie Discoverability
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/week-of-demos-online-demo-festivals-wishlists-indie-discoverability/
+- erro: nenhum
+
+### PASS base-building-structural-integrity-load-bearing-raid-damage-repair-priorities
+- titulo: Base Building Structural Integrity: Load Bearing, Raid Damage and Repair Priorities
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/base-building-structural-integrity-load-bearing-raid-damage-repair-priorities/
+- erro: nenhum
+
+### PASS enemy-respawn-design-cleared-areas-world-repopulation-farming-incentives
+- titulo: Enemy Respawn Design: Cleared Areas, World Repopulation and Farming Incentives
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/enemy-respawn-design-cleared-areas-world-repopulation-farming-incentives/
 - erro: nenhum
