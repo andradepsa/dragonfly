@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 03:38:25 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 03:43:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25442
+- catalogo_total: 25443
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 03:38:25 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 21014
+- restantes: 20997
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21014
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20997
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 03:38:25 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS halobacterium-bacteriorhodopsin-light-driven-proton-pumping
-- titulo: Bacteriorhodopsin Turns Halobacterium Membranes into Light Driven Proton Pumps
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/halobacterium-bacteriorhodopsin-light-driven-proton-pumping/
-- erro: nenhum
-
-### PASS into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike
-- titulo: Into the Breach telegraphed attacks: Enemy intentions shown a turn before they strike
+### PASS coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters
+- titulo: Coding games with visual blocks: Drag-and-drop logic controlling robots and characters
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/into-the-breach-telegraphed-attacks-enemy-intentions-shown-a-turn-before-they-strike/
+- url: https://andradepsa.github.io/dragonfly-game/articles/coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters/
 - erro: nenhum
 
-### PASS deinococcus-radiodurans-dna-repair-radiation-resistance
-- titulo: Genome Redundancy and RecA Repair Make Deinococcus Radiodurans Nearly Indestructible
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-dna-repair-radiation-resistance/
-- erro: nenhum
-
-### PASS valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds
-- titulo: Valorant ultimate economy: Tracking orb points and ultimate readiness across rounds
+### PASS pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s
+- titulo: Pinball tilt mechanisms and anti-cheating: Pendulum switches ending balls when cabinets are shaken
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/valorant-ultimate-economy-tracking-orb-points-and-ultimate-readiness-across-rounds/
+- url: https://andradepsa.github.io/dragonfly-game/articles/pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s/
 - erro: nenhum
 
-### PASS hagfish-slime-thread-skeins-predator-defence-myxine
-- titulo: Unravelling Thread Skeins Turn Hagfish Mucus into Instant Defensive Slime
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hagfish-slime-thread-skeins-predator-defence-myxine/
-- erro: nenhum
-
-### PASS rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo
-- titulo: Rocket League boost starvation: Denying opponent boost pads to control tempo
+### PASS play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne
+- titulo: Play-by-mail turn sheets: Postal moderation of multiplayer strategy games before home internet
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rocket-league-boost-starvation-denying-opponent-boost-pads-to-control-tempo/
+- url: https://andradepsa.github.io/dragonfly-game/articles/play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne/
 - erro: nenhum
 
-### PASS platypus-electroreception-bill-prey-detection-ornithorhynchus
-- titulo: Electroreceptors in the Platypus Bill Locate Buried Prey in Turbid Rivers
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/platypus-electroreception-bill-prey-detection-ornithorhynchus/
-- erro: nenhum
-
-### PASS fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses
-- titulo: Fighting game frame traps: Attack strings leaving deliberate gaps to bait button presses
+### PASS link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro
+- titulo: Link cable trading cultures: Wired handheld connections enabling creature exchange in playgrounds
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fighting-game-frame-traps-attack-strings-leaving-deliberate-gaps-to-bait-button-presses/
+- url: https://andradepsa.github.io/dragonfly-game/articles/link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro/
 - erro: nenhum
 
-### PASS painted-turtle-anoxia-shell-buffering-lactate-chrysemys
-- titulo: Shell Carbonate Buffering Lets Painted Turtles Endure Months Without Oxygen
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/painted-turtle-anoxia-shell-buffering-lactate-chrysemys/
-- erro: nenhum
-
-### PASS northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island
-- titulo: Northgard clan asymmetry: Distinct Viking clans expanding across a hostile island
+### PASS arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters
+- titulo: Arcade token economies: Proprietary tokens, prize tickets and redemption counters
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/northgard-clan-asymmetry-distinct-viking-clans-expanding-across-a-hostile-island/
+- url: https://andradepsa.github.io/dragonfly-game/articles/arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters/
 - erro: nenhum
 
-### PASS notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing
-- titulo: Antifreeze Glycoproteins Keep Notothenioid Blood Liquid in Subzero Antarctic Seas
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/notothenioid-antifreeze-glycoproteins-antarctic-blood-freezing/
-- erro: nenhum
-
-### PASS speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners
-- titulo: Speedrun route randomiser races: Seeded item placement raced live by multiple runners
+### PASS diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f
+- titulo: Diegetic save points and rest sites: Bonfires, typewriters and benches marking safety inside fiction
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners/
+- url: https://andradepsa.github.io/dragonfly-game/articles/diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f/
 - erro: nenhum
 
-### PASS turritopsis-medusa-transdifferentiation-life-cycle-reversal
-- titulo: Transdifferentiation Returns Turritopsis Medusae to Polyps and Reverses the Jellyfish Life Cycle
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-medusa-transdifferentiation-life-cycle-reversal/
-- erro: nenhum
-
-### PASS eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces
-- titulo: Eye gaze menu navigation: Dwell selection and gaze cursors in strategy interfaces
+### PASS crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del
+- titulo: Crowdfunding stretch goals and scope creep: Funding milestones adding features that delay delivery
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/eye-gaze-menu-navigation-dwell-selection-and-gaze-cursors-in-strategy-interfaces/
+- url: https://andradepsa.github.io/dragonfly-game/articles/crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del/
 - erro: nenhum
 
-### PASS cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning
-- titulo: Cognitive load in quest journals: Chunking objectives and recapping story beats for returning players
+### PASS diegetic-interface-hud-legibility-spine-light-wrist-map
+- titulo: Diegetic interfaces and the price of looking away: spine lights, wrist maps and the legibility budget of the heads-up display
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cognitive-load-in-quest-journals-chunking-objectives-and-recapping-story-beats-for-returning/
+- url: https://andradepsa.github.io/dragonfly-game/articles/diegetic-interface-hud-legibility-spine-light-wrist-map/
 - erro: nenhum
 
-### PASS typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games
-- titulo: Typing games and touch typing fluency: Letter drills disguised as racing and defence games
+### PASS mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking
+- titulo: Mahjong tile discards in university esports societies: How visible costs reshape risk taking
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games/
+- url: https://andradepsa.github.io/dragonfly-game/articles/mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking/
 - erro: nenhum
 
-### PASS fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles
-- titulo: Fraction walls in puzzle games: Visual part-whole models embedded in platform puzzles
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fraction-walls-in-puzzle-games-visual-part-whole-models-embedded-in-platform-puzzles/
+### PASS agamben-process-philosophy-through-memory-and-forgetting
+- titulo: Agamben on Process Philosophy Through Memory and Forgetting: Arguments, Evidence and Implications
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-process-philosophy-through-memory-and-forgetting/
 - erro: nenhum
 
-### PASS historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity
-- titulo: Historical empathy through diary games: Playing ordinary routines under wartime scarcity
+### PASS fishing-minigame-design-casting-tension-collection-completion
+- titulo: Fishing Minigame Design: Casting, Tension Gauges and Collection Completion
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/historical-empathy-through-diary-games-playing-ordinary-routines-under-wartime-scarcity/
+- url: https://andradepsa.github.io/dragonfly-game/articles/fishing-minigame-design-casting-tension-collection-completion/
+- erro: nenhum
+
+### PASS comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states
+- titulo: Comeback mechanics for trailing players in rehabilitation exercise games: Why failure states motivate another attempt
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states/
+- erro: nenhum
+
+### PASS input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes
+- titulo: Input buffering for combos in racing game championships: How speedrunning rewrites intended routes
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes/
+- erro: nenhum
+
+### PASS auto-battler-design-draft-synergy-economy-positioning-shared-pool
+- titulo: Auto battlers as delegated agency: shop choices, trait thresholds, interest pricing, formation geometry
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/auto-battler-design-draft-synergy-economy-positioning-shared-pool/
+- erro: nenhum
+
+### PASS rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation
+- titulo: Rummy discard reading in science fair game exhibits: How community norms police exploitation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation/
+- erro: nenhum
+
+### PASS idle-incremental-games-prestige-reset-exponential-growth-waiting-design
+- titulo: Idle and incremental games: prestige resets, exponential growth and the design of waiting
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/idle-incremental-games-prestige-reset-exponential-growth-waiting-design/
+- erro: nenhum
+
+### PASS match-three-cascade-design-board-refill-special-pieces-difficulty
+- titulo: Match-three cascade design: board refill, special pieces and difficulty
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/match-three-cascade-design-board-refill-special-pieces-difficulty/
+- erro: nenhum
+
+### PASS tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes
+- titulo: Tile laying with shared edges in asymmetric multiplayer matches: How matchmaking quality shapes retention
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes/
 - erro: nenhum

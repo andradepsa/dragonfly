@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25442,
+  "catalog_total": 25443,
   "checked_total": 24472,
-  "failed": 20039,
-  "passed": 4433,
-  "remaining_never_checked": 970,
-  "updated_at": "2026-12-29T06:38:25Z"
+  "failed": 20021,
+  "passed": 4451,
+  "remaining_never_checked": 971,
+  "updated_at": "2026-12-29T06:43:01Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -8606,15 +8606,12 @@
   },
   "agamben-process-philosophy-through-memory-and-forgetting": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-process-philosophy-through-memory-and-forgetting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-process-philosophy-through-memory-and-forgetting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-process-philosophy-through-memory-and-forgetting/"
-   ],
+   "errors": [],
    "fingerprint": "d508c7b616808fb2",
    "published_at": "2026-12-24T18:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agamben on Process Philosophy Through Memory and Forgetting: Arguments, Evidence and Implications"
   },
   "agar-gels-setting-coconut-desserts-through-helical-junction-zones": {
@@ -13698,7 +13695,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T06:38:25Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -20394,15 +20391,12 @@
   },
   "arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/arcade-token-economies-proprietary-tokens-prize-tickets-and-redemption-counters/"
-   ],
+   "errors": [],
    "fingerprint": "281891c5509c6a12",
    "published_at": "2026-12-24T19:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arcade token economies: Proprietary tokens, prize tickets and redemption counters"
   },
   "arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading": {
@@ -25681,15 +25675,12 @@
   },
   "auto-battler-design-draft-synergy-economy-positioning-shared-pool": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/auto-battler-design-draft-synergy-economy-positioning-shared-pool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-design-draft-synergy-economy-positioning-shared-pool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-design-draft-synergy-economy-positioning-shared-pool/"
-   ],
+   "errors": [],
    "fingerprint": "8c58d7acf1bf7c61",
    "published_at": "2026-12-24T17:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Auto battlers as delegated agency: shop choices, trait thresholds, interest pricing, formation geometry"
   },
   "auto-battler-interest-economy-saving-rolling-level-timing-design": {
@@ -31608,7 +31599,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T06:38:25Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -66382,15 +66373,12 @@
   },
   "coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/coding-games-with-visual-blocks-drag-and-drop-logic-controlling-robots-and-characters/"
-   ],
+   "errors": [],
    "fingerprint": "e5aef71d45f7a440",
    "published_at": "2026-12-24T19:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coding games with visual blocks: Drag-and-drop logic controlling robots and characters"
   },
   "coding-pair-programming-english-classroom-talk": {
@@ -68530,15 +68518,12 @@
   },
   "comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/comeback-mechanics-for-trailing-players-in-rehabilitation-exercise-games-why-failure-states/"
-   ],
+   "errors": [],
    "fingerprint": "ee6108b64e0e94d5",
    "published_at": "2026-12-24T18:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Comeback mechanics for trailing players in rehabilitation exercise games: Why failure states motivate another attempt"
   },
   "comeback-window-army-trade-real-time-strategy-design": {
@@ -79595,15 +79580,12 @@
   },
   "crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/crowdfunding-stretch-goals-and-scope-creep-funding-milestones-adding-features-that-delay-del/"
-   ],
+   "errors": [],
    "fingerprint": "7bc4de34eed5bd7e",
    "published_at": "2026-12-24T19:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crowdfunding stretch goals and scope creep: Funding milestones adding features that delay delivery"
   },
   "crown-ether-potassium-selectivity-in-liquid-membrane-sensors": {
@@ -89002,28 +88984,22 @@
   },
   "diegetic-interface-hud-legibility-spine-light-wrist-map": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/diegetic-interface-hud-legibility-spine-light-wrist-map/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/diegetic-interface-hud-legibility-spine-light-wrist-map/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/diegetic-interface-hud-legibility-spine-light-wrist-map/"
-   ],
+   "errors": [],
    "fingerprint": "a0304fd38f17c24f",
    "published_at": "2026-12-24T19:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diegetic interfaces and the price of looking away: spine lights, wrist maps and the legibility budget of the heads-up display"
   },
   "diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/diegetic-save-points-and-rest-sites-bonfires-typewriters-and-benches-marking-safety-inside-f/"
-   ],
+   "errors": [],
    "fingerprint": "08c435b29c4116fa",
    "published_at": "2026-12-24T19:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diegetic save points and rest sites: Bonfires, typewriters and benches marking safety inside fiction"
   },
   "dielectrophoretic-crossover-frequency-clausius-mossotti-cell-membrane-capacitance-diagnostic": {
@@ -111450,7 +111426,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T06:38:25Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -115684,15 +115660,12 @@
   },
   "fishing-minigame-design-casting-tension-collection-completion": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fishing-minigame-design-casting-tension-collection-completion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fishing-minigame-design-casting-tension-collection-completion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fishing-minigame-design-casting-tension-collection-completion/"
-   ],
+   "errors": [],
    "fingerprint": "09c065951d799bca",
    "published_at": "2026-12-24T18:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fishing Minigame Design: Casting, Tension Gauges and Collection Completion"
   },
   "fishing-minigames-timing-tension-rarity-collection-design": {
@@ -146682,15 +146655,12 @@
   },
   "idle-incremental-games-prestige-reset-exponential-growth-waiting-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/idle-incremental-games-prestige-reset-exponential-growth-waiting-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/idle-incremental-games-prestige-reset-exponential-growth-waiting-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/idle-incremental-games-prestige-reset-exponential-growth-waiting-design/"
-   ],
+   "errors": [],
    "fingerprint": "90b3c239fd375247",
    "published_at": "2026-12-24T17:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Idle and incremental games: prestige resets, exponential growth and the design of waiting"
   },
   "if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue": {
@@ -149424,15 +149394,12 @@
   },
   "input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/input-buffering-for-combos-in-racing-game-championships-how-speedrunning-rewrites-intended-routes/"
-   ],
+   "errors": [],
    "fingerprint": "6ef37f2f2347561a",
    "published_at": "2026-12-24T18:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Input buffering for combos in racing game championships: How speedrunning rewrites intended routes"
   },
   "input-buffering-remembered-presses-action-game-controls": {
@@ -166146,15 +166113,12 @@
   },
   "link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/link-cable-trading-cultures-wired-handheld-connections-enabling-creature-exchange-in-playgro/"
-   ],
+   "errors": [],
    "fingerprint": "9104c33ba9b8b42a",
    "published_at": "2026-12-24T19:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Link cable trading cultures: Wired handheld connections enabling creature exchange in playgrounds"
   },
   "link-cut-trees-maintaining-a-dynamic-forest-of-river-tributary-sensors": {
@@ -171260,15 +171224,12 @@
   },
   "mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mahjong-tile-discards-in-university-esports-societies-how-visible-costs-reshape-risk-taking/"
-   ],
+   "errors": [],
    "fingerprint": "a2e8990fd9a9a1b2",
    "published_at": "2026-12-24T18:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mahjong tile discards in university esports societies: How visible costs reshape risk taking"
   },
   "mahjong-tile-efficiency-and-defensive-folding-ukeire-counts-furiten-and-reading-discards": {
@@ -175503,20 +175464,17 @@
   },
   "match-three-cascade-design-board-refill-special-pieces-difficulty": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascade-design-board-refill-special-pieces-difficulty/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/match-three-cascade-design-board-refill-special-pieces-difficulty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/match-three-cascade-design-board-refill-special-pieces-difficulty/"
-   ],
+   "errors": [],
    "fingerprint": "cc2ea4481cab2a55",
    "published_at": "2026-12-24T17:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Match-three cascade design: board refill, special pieces and difficulty"
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T06:38:25Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -210976,15 +210934,12 @@
   },
   "pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/pinball-tilt-mechanisms-and-anti-cheating-pendulum-switches-ending-balls-when-cabinets-are-s/"
-   ],
+   "errors": [],
    "fingerprint": "88a16da36cf1751c",
    "published_at": "2026-12-24T19:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pinball tilt mechanisms and anti-cheating: Pendulum switches ending balls when cabinets are shaken"
   },
   "pinch-zoom-on-a-phone-map-and-the-older-adult-reading-street-names-without-glasses": {
@@ -212814,15 +212769,12 @@
   },
   "play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/play-by-mail-turn-sheets-postal-moderation-of-multiplayer-strategy-games-before-home-interne/"
-   ],
+   "errors": [],
    "fingerprint": "09f7ba6519b8c8d3",
    "published_at": "2026-12-24T19:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Play-by-mail turn sheets: Postal moderation of multiplayer strategy games before home internet"
   },
   "play-games-rules-freedom-childhood-and-culture": {
@@ -239212,15 +239164,12 @@
   },
   "rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rummy-discard-reading-in-science-fair-game-exhibits-how-community-norms-police-exploitation/"
-   ],
+   "errors": [],
    "fingerprint": "77993352bfd0abf5",
    "published_at": "2026-12-24T17:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rummy discard reading in science fair game exhibits: How community norms police exploitation"
   },
   "rumour-repetition-truth-illusion-social-feeds": {
@@ -280496,15 +280445,12 @@
   },
   "tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tile-laying-with-shared-edges-in-asymmetric-multiplayer-matches-how-matchmaking-quality-shapes/"
-   ],
+   "errors": [],
    "fingerprint": "3222384c8fb8a41b",
    "published_at": "2026-12-24T17:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tile laying with shared edges in asymmetric multiplayer matches: How matchmaking quality shapes retention"
   },
   "tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970": {
@@ -282722,7 +282668,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T06:38:25Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286778,7 +286724,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T06:38:25Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297504,7 +297450,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T06:38:25Z",
+   "checked_at": "2026-12-29T06:43:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
