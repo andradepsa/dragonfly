@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 25573,
   "checked_total": 24472,
-  "failed": 19355,
-  "passed": 5117,
+  "failed": 19337,
+  "passed": 5135,
   "remaining_never_checked": 1101,
-  "updated_at": "2026-12-29T12:26:45Z"
+  "updated_at": "2026-12-29T12:36:35Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5821,15 +5821,12 @@
   },
   "acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate/"
-   ],
+   "errors": [],
    "fingerprint": "9100c0ac9ccee279",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acetone cyanohydrin conversion toward methyl methacrylate monomer intermediate"
   },
   "acetylcholinesterase-synaptic-cleft-signal-termination": {
@@ -6189,15 +6186,12 @@
   },
   "acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/acrolein-oxidation-over-molybdenum-vanadium-oxide-toward-acrylic-acid/"
-   ],
+   "errors": [],
    "fingerprint": "3daf36a7816ef849",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acrolein oxidation over molybdenum vanadium oxide toward acrylic acid"
   },
   "acronym-plural-gender-ongs-cpis-onu-inss": {
@@ -6267,15 +6261,12 @@
   },
   "acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-polymerisation-in-aqueous-solution-toward-polyacrylamide-hydrogel-network/"
-   ],
+   "errors": [],
    "fingerprint": "f37da6db3950ae86",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acrylamide polymerisation in aqueous solution toward polyacrylamide hydrogel network"
   },
   "acrylic-acid-propylene-oxidation-dimer-formation-in-absorber-bottoms": {
@@ -13638,7 +13629,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T12:26:45Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -15991,15 +15982,12 @@
   },
   "aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aniline-alkylation-with-methanol-over-alumina-toward-dimethylaniline-product/"
-   ],
+   "errors": [],
    "fingerprint": "27ca82e82d7406b3",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aniline alkylation with methanol over alumina toward dimethylaniline product"
   },
   "aniline-production-nitrobenzene-hydrogenation-copper-catalyst-selectivity-drift": {
@@ -31437,7 +31425,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T12:26:45Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -46693,15 +46681,12 @@
   },
   "butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer/"
-   ],
+   "errors": [],
    "fingerprint": "58b9b34933bbb7ea",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Butyl rubber cationic polymerisation at low temperature toward isobutylene copolymer"
   },
   "butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds": {
@@ -48075,15 +48060,12 @@
   },
   "calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbide-hydrolysis-toward-acetylene-gas-and-lime-slurry/"
-   ],
+   "errors": [],
    "fingerprint": "3493ec3029a9c616",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calcium carbide hydrolysis toward acetylene gas and lime slurry"
   },
   "calcium-carbide-lamps-generating-acetylene-gas-for-cave-exploration": {
@@ -49141,15 +49123,12 @@
   },
   "camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "139c18258863d196",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Camphor synthesis through isoborneol oxidation toward bicyclic ketone crystals"
   },
   "campo-grande-border-prosody-radio-advertisements": {
@@ -54847,15 +54826,12 @@
   },
   "cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution/"
-   ],
+   "errors": [],
    "fingerprint": "b0e9d74905b5d2a0",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cellulose hydrolysis with concentrated acid toward glucose sugar solution"
   },
   "cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets": {
@@ -60332,15 +60308,12 @@
   },
   "chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chloroprene-polymerisation-through-emulsion-radicals-toward-polychloroprene-latex/"
-   ],
+   "errors": [],
    "fingerprint": "22e79e0bf96e40d4",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chloroprene polymerisation through emulsion radicals toward polychloroprene latex"
   },
   "choanoflagellate-rosette-colonies-and-cadherin-mediated-cell-adhesion": {
@@ -62056,15 +62029,12 @@
   },
   "citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/citral-hydrogenation-over-palladium-toward-citronellal-fragrance-intermediate/"
-   ],
+   "errors": [],
    "fingerprint": "20e41698b108ef48",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Citral hydrogenation over palladium toward citronellal fragrance intermediate"
   },
   "citrate-builders-chelating-calcium-in-automatic-laundry-powders": {
@@ -65511,15 +65481,12 @@
   },
   "cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-hydroxide-precipitation-from-sulphate-liquor-toward-battery-intermediate-cake/"
-   ],
+   "errors": [],
    "fingerprint": "f908e656bfd2c855",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cobalt hydroxide precipitation from sulphate liquor toward battery intermediate cake"
   },
   "cobalt-mining-electric-vehicle-supply-chains": {
@@ -80030,15 +79997,12 @@
   },
   "cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cumene-oxidation-toward-hydroperoxide-intermediate-in-phenol-manufacture/"
-   ],
+   "errors": [],
    "fingerprint": "967b29e35c9888c2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cumene oxidation toward hydroperoxide intermediate in phenol manufacture"
   },
   "cummings-anyone-lived-ballad-syntax-seasons": {
@@ -81056,15 +81020,12 @@
   },
   "cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution/"
-   ],
+   "errors": [],
    "fingerprint": "c4eeceb62743ccd8",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cyclohexanone oxime rearrangement in oleum toward caprolactam salt solution"
   },
   "cyclone-embankments-polder-bangladesh": {
@@ -89365,15 +89326,12 @@
   },
   "dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/dimethyl-terephthalate-ester-exchange-with-ethylene-glycol-toward-polyester-oligomer/"
-   ],
+   "errors": [],
    "fingerprint": "07f5b3d4bd3a62b2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dimethyl terephthalate ester exchange with ethylene glycol toward polyester oligomer"
   },
   "diminutive-augmentative-morphology-portuguese-reading": {
@@ -104347,15 +104305,12 @@
   },
   "epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/epichlorohydrin-synthesis-through-allyl-chloride-hypochlorination-toward-epoxy-precursor/"
-   ],
+   "errors": [],
    "fingerprint": "3794e68d239bf1f1",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Epichlorohydrin synthesis through allyl chloride hypochlorination toward epoxy precursor"
   },
   "epictetus-on-control-beside-an-air-traffic-controller-guiding-planes-through-fog": {
@@ -106450,15 +106405,12 @@
   },
   "ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oxide-hydration-over-ion-exchange-resin-toward-monoethylene-glycol/"
-   ],
+   "errors": [],
    "fingerprint": "8863f9b158ffdc03",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethylene oxide hydration over ion exchange resin toward monoethylene glycol"
   },
   "ethylene-oxide-selectivity-on-promoted-silver-catalysts": {
@@ -106476,15 +106428,12 @@
   },
   "ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-propylene-rubber-polymerisation-over-vanadium-catalyst-toward-amorphous-elastomer/"
-   ],
+   "errors": [],
    "fingerprint": "a4682d263cc83277",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethylene propylene rubber polymerisation over vanadium catalyst toward amorphous elastomer"
   },
   "etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola": {
@@ -110757,7 +110706,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T12:26:45Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -127525,15 +127474,12 @@
   },
   "glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup/"
-   ],
+   "errors": [],
    "fingerprint": "235d0a5432b50473",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glucose reduction with hydrogen over Raney nickel toward sorbitol syrup"
   },
   "glucose-test-strips-reading-blood-sugar-through-enzymes": {
@@ -174376,7 +174322,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T12:26:45Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -280787,7 +280733,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T12:26:45Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -284825,7 +284771,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T12:26:45Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295509,7 +295455,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T12:26:45Z",
+   "checked_at": "2026-12-29T12:36:35Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
