@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 09:13:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 09:20:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25563
+- catalogo_total: 25566
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 09:13:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20487
+- restantes: 20472
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20487
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20472
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 09:13:29 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS em-grupo-and-the-homework-solved-around-a-round-table
-- titulo: Em grupo and the homework solved around a round table
+### PASS sem-pensar-and-the-hand-reaching-toward-a-hot-pan
+- titulo: Sem pensar and the hand reaching toward a hot pan
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-grupo-and-the-homework-solved-around-a-round-table/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/
 - erro: nenhum
 
-### PASS em-movimento-and-the-train-windows-passing-green-meadows-at-speed
-- titulo: Em movimento and the train windows passing green meadows at speed
+### PASS sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race
+- titulo: Sem perder tempo and the runner tying a shoe during a race
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-movimento-and-the-train-windows-passing-green-meadows-at-speed/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/
 - erro: nenhum
 
-### PASS em-ordem-and-the-tools-laid-in-a-row-before-work
-- titulo: Em ordem and the tools laid in a row before work
+### PASS com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon
+- titulo: Com coragem and the speaker facing a hostile crowd at noon
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-ordem-and-the-tools-laid-in-a-row-before-work/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon/
 - erro: nenhum
 
-### PASS em-silencio-and-the-minute-held-before-a-stadium-match-begins
-- titulo: Em silencio and the minute held before a stadium match begins
+### PASS de-joelhos-and-the-gardener-planting-beans-in-wet-soil
+- titulo: De joelhos and the gardener planting beans in wet soil
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-silencio-and-the-minute-held-before-a-stadium-match-begins/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-joelhos-and-the-gardener-planting-beans-in-wet-soil/
 - erro: nenhum
 
-### PASS em-voz-baixa-and-the-secret-shared-along-a-school-corridor
-- titulo: Em voz baixa and the secret shared along a school corridor
+### PASS de-verdade-and-the-coin-tested-between-teeth-at-market
+- titulo: De verdade and the coin tested between teeth at market
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-voz-baixa-and-the-secret-shared-along-a-school-corridor/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-verdade-and-the-coin-tested-between-teeth-at-market/
 - erro: nenhum
 
-### PASS por-azar-and-the-umbrella-turning-inside-out-in-wind
-- titulo: Por azar and the umbrella turning inside out in wind
+### PASS por-necessidade-and-the-well-dug-during-a-long-drought
+- titulo: Por necessidade and the well dug during a long drought
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-azar-and-the-umbrella-turning-inside-out-in-wind/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-necessidade-and-the-well-dug-during-a-long-drought/
 - erro: nenhum
 
-### PASS por-conta-propria-and-the-shop-opened-without-partners-or-loans
-- titulo: Por conta propria and the shop opened without partners or loans
+### PASS sem-falar-and-the-chess-game-played-in-a-hushed-library
+- titulo: Sem falar and the chess game played in a hushed library
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-conta-propria-and-the-shop-opened-without-partners-or-loans/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-falar-and-the-chess-game-played-in-a-hushed-library/
 - erro: nenhum
 
-### PASS por-costume-and-the-tea-taken-at-a-steady-hour-daily
-- titulo: Por costume and the tea taken at a steady hour daily
+### PASS sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song
+- titulo: Sem vergonha and the singer asking a crowd for one more song
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-costume-and-the-tea-taken-at-a-steady-hour-daily/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song/
 - erro: nenhum
 
-### PASS por-curiosidade-and-the-child-opening-a-drawer-in-an-attic
-- titulo: Por curiosidade and the child opening a drawer in an attic
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-curiosidade-and-the-child-opening-a-drawer-in-an-attic/
+### PASS a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange
+- titulo: A friend of mine from Lisbon in introductions at a language exchange
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/
 - erro: nenhum
 
-### PASS por-descuido-and-the-gate-left-open-while-goats-wander-out
-- titulo: Por descuido and the gate left open while goats wander out
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-descuido-and-the-gate-left-open-while-goats-wander-out/
+### PASS a-small-round-wooden-table-in-orders-at-a-carpentry-workshop
+- titulo: A small round wooden table in orders at a carpentry workshop
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/
 - erro: nenhum
 
-### PASS por-prazer-and-the-poems-read-aloud-after-supper-ends
-- titulo: Por prazer and the poems read aloud after supper ends
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-prazer-and-the-poems-read-aloud-after-supper-ends/
+### PASS as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio
+- titulo: As steady as a metronome in rehearsals at a dance studio
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/
 - erro: nenhum
 
-### PASS por-sorte-and-the-coin-landing-heads-on-a-stone-step
-- titulo: Por sorte and the coin landing heads on a stone step
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-sorte-and-the-coin-landing-heads-on-a-stone-step/
+### PASS as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal
+- titulo: As though the room were empty in stage directions for a rehearsal
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/
 - erro: nenhum
 
-### PASS por-um-momento-and-the-crowd-holding-breath-before-a-verdict
-- titulo: Por um momento and the crowd holding breath before a verdict
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-momento-and-the-crowd-holding-breath-before-a-verdict/
+### PASS both-twins-carried-identical-keys-in-a-boarding-school-mystery
+- titulo: Both twins carried identical keys in a boarding school mystery
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/
 - erro: nenhum
 
-### PASS sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper
-- titulo: Sem cerimonia and the guest taking a second helping at supper
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-cerimonia-and-the-guest-taking-a-second-helping-at-supper/
+### PASS children-at-school-while-parents-visit-the-school-in-a-village
+- titulo: Children at school while parents visit the school in a village
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/
 - erro: nenhum
 
-### PASS sem-dizer-nada-and-the-letter-returned-across-a-table-unopened
-- titulo: Sem dizer nada and the letter returned across a table unopened
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-dizer-nada-and-the-letter-returned-across-a-table-unopened/
+### PASS each-singer-kept-a-separate-folder-in-a-community-choir-archive
+- titulo: Each singer kept a separate folder in a community choir archive
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/
 - erro: nenhum
 
-### PASS sem-medo-and-the-child-crossing-a-dark-yard-at-night
-- titulo: Sem medo and the child crossing a dark yard at night
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-medo-and-the-child-crossing-a-dark-yard-at-night/
+### PASS elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour
+- titulo: Elbowed her way through the crowd in a station concourse at rush hour
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/
 - erro: nenhum
 
-### PASS sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page
-- titulo: Sem olhar and the typist keeping eyes on a printed page
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-olhar-and-the-typist-keeping-eyes-on-a-printed-page/
+### PASS even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge
+- titulo: Even if the road closes in contingency plans at a mountain refuge
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/
 - erro: nenhum
 
-### PASS sem-parar-and-the-drummer-beating-through-a-whole-street-parade
-- titulo: Sem parar and the drummer beating through a whole street parade
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-parar-and-the-drummer-beating-through-a-whole-street-parade/
+### PASS even-though-the-hall-was-cold-in-apologies-before-a-winter-recital
+- titulo: Even though the hall was cold in apologies before a winter recital
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/
 - erro: nenhum

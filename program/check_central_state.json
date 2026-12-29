@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25563,
+  "catalog_total": 25566,
   "checked_total": 24472,
-  "failed": 19391,
-  "passed": 5081,
-  "remaining_never_checked": 1091,
-  "updated_at": "2026-12-29T12:13:29Z"
+  "failed": 19373,
+  "passed": 5099,
+  "remaining_never_checked": 1094,
+  "updated_at": "2026-12-29T12:20:29Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -1315,15 +1315,12 @@
   },
   "a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/a-friend-of-mine-from-lisbon-in-introductions-at-a-language-exchange/"
-   ],
+   "errors": [],
    "fingerprint": "7dc9b637fe245858",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A friend of mine from Lisbon in introductions at a language exchange"
   },
   "a-funeral-celebrant-writing-a-eulogy-for-a-man-nobody-praises": {
@@ -3261,15 +3258,12 @@
   },
   "a-small-round-wooden-table-in-orders-at-a-carpentry-workshop": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/a-small-round-wooden-table-in-orders-at-a-carpentry-workshop/"
-   ],
+   "errors": [],
    "fingerprint": "7583cbbcf92e07a9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A small round wooden table in orders at a carpentry workshop"
   },
   "a-software-engineer-asked-to-hide-a-defect-before-a-product-launch": {
@@ -13644,7 +13638,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T12:13:29Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -22247,28 +22241,22 @@
   },
   "as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/as-steady-as-a-metronome-in-rehearsals-at-a-dance-studio/"
-   ],
+   "errors": [],
    "fingerprint": "3d790a966f222365",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "As steady as a metronome in rehearsals at a dance studio"
   },
   "as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/as-though-the-room-were-empty-in-stage-directions-for-a-rehearsal/"
-   ],
+   "errors": [],
    "fingerprint": "12ec8271d8b8a914",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "As though the room were empty in stage directions for a rehearsal"
   },
   "asante-empire-and-gold-coast-politics": {
@@ -31449,7 +31437,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T12:13:29Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -41460,15 +41448,12 @@
   },
   "both-twins-carried-identical-keys-in-a-boarding-school-mystery": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/both-twins-carried-identical-keys-in-a-boarding-school-mystery/"
-   ],
+   "errors": [],
    "fingerprint": "d8faaec6d3d3235c",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Both twins carried identical keys in a boarding school mystery"
   },
   "botryllus-schlosseri-allorecognition-blastogenesis-stem-cell-competition-regeneration": {
@@ -59536,15 +59521,12 @@
   },
   "children-at-school-while-parents-visit-the-school-in-a-village": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/children-at-school-while-parents-visit-the-school-in-a-village/"
-   ],
+   "errors": [],
    "fingerprint": "5955337f5b64c899",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Children at school while parents visit the school in a village"
   },
   "children-blood-bone-magic-yoruba-gods-return": {
@@ -67887,15 +67869,12 @@
   },
   "com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/com-coragem-and-the-speaker-facing-a-hostile-crowd-at-noon/"
-   ],
+   "errors": [],
    "fingerprint": "f1aee8a2510a2487",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Com coragem and the speaker facing a hostile crowd at noon"
   },
   "com-jeito-and-the-tailor-easing-a-needle-through-thick-cloth": {
@@ -83471,15 +83450,12 @@
   },
   "de-joelhos-and-the-gardener-planting-beans-in-wet-soil": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-joelhos-and-the-gardener-planting-beans-in-wet-soil/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-joelhos-and-the-gardener-planting-beans-in-wet-soil/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-joelhos-and-the-gardener-planting-beans-in-wet-soil/"
-   ],
+   "errors": [],
    "fingerprint": "f5601726240279a1",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De joelhos and the gardener planting beans in wet soil"
   },
   "de-longe-and-the-lighthouse-seen-across-a-wide-bay": {
@@ -83628,15 +83604,12 @@
   },
   "de-verdade-and-the-coin-tested-between-teeth-at-market": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-verdade-and-the-coin-tested-between-teeth-at-market/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/de-verdade-and-the-coin-tested-between-teeth-at-market/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/de-verdade-and-the-coin-tested-between-teeth-at-market/"
-   ],
+   "errors": [],
    "fingerprint": "d9ecbf2363a10cd2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "De verdade and the coin tested between teeth at market"
   },
   "deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine": {
@@ -95590,15 +95563,12 @@
   },
   "each-singer-kept-a-separate-folder-in-a-community-choir-archive": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/each-singer-kept-a-separate-folder-in-a-community-choir-archive/"
-   ],
+   "errors": [],
    "fingerprint": "434600578566de33",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Each singer kept a separate folder in a community choir archive"
   },
   "ear-hearing-balance-sound-and-brain": {
@@ -97706,15 +97676,12 @@
   },
   "elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/elbowed-her-way-through-the-crowd-in-a-station-concourse-at-rush-hour/"
-   ],
+   "errors": [],
    "fingerprint": "816c7e4650502014",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elbowed her way through the crowd in a station concourse at rush hour"
   },
   "elden-ring-exploring-the-lands-between-on-horseback-between-legacy-dungeons": {
@@ -107372,28 +107339,22 @@
   },
   "even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/even-if-the-road-closes-in-contingency-plans-at-a-mountain-refuge/"
-   ],
+   "errors": [],
    "fingerprint": "75db820ee46fba54",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Even if the road closes in contingency plans at a mountain refuge"
   },
   "even-though-the-hall-was-cold-in-apologies-before-a-winter-recital": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/even-though-the-hall-was-cold-in-apologies-before-a-winter-recital/"
-   ],
+   "errors": [],
    "fingerprint": "91f5b548b18d3c6d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Even though the hall was cold in apologies before a winter recital"
   },
   "evening-classes-clerks-shorthand-and-self-improvement-after-work": {
@@ -110805,7 +110766,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T12:13:29Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -174430,7 +174391,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T12:13:29Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -214275,15 +214236,12 @@
   },
   "por-necessidade-and-the-well-dug-during-a-long-drought": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-necessidade-and-the-well-dug-during-a-long-drought/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/por-necessidade-and-the-well-dug-during-a-long-drought/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/por-necessidade-and-the-well-dug-during-a-long-drought/"
-   ],
+   "errors": [],
    "fingerprint": "895ad75e6baa1452",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por necessidade and the well dug during a long drought"
   },
   "por-outro-lado-and-the-second-side-weighed-in-an-argument": {
@@ -247702,15 +247660,12 @@
   },
   "sem-falar-and-the-chess-game-played-in-a-hushed-library": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-falar-and-the-chess-game-played-in-a-hushed-library/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-falar-and-the-chess-game-played-in-a-hushed-library/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-falar-and-the-chess-game-played-in-a-hushed-library/"
-   ],
+   "errors": [],
    "fingerprint": "f5c7f21b5426796d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem falar and the chess game played in a hushed library"
   },
   "sem-medo-and-the-child-crossing-a-dark-yard-at-night": {
@@ -247745,28 +247700,22 @@
   },
   "sem-pensar-and-the-hand-reaching-toward-a-hot-pan": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-pensar-and-the-hand-reaching-toward-a-hot-pan/"
-   ],
+   "errors": [],
    "fingerprint": "0da37bac4fc49cd5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem pensar and the hand reaching toward a hot pan"
   },
   "sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-perder-tempo-and-the-runner-tying-a-shoe-during-a-race/"
-   ],
+   "errors": [],
    "fingerprint": "e8ea15ccae4b9e43",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem perder tempo and the runner tying a shoe during a race"
   },
   "sem-problema-and-the-clerk-changing-a-ticket-without-a-fee": {
@@ -247794,15 +247743,12 @@
   },
   "sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sem-vergonha-and-the-singer-asking-a-crowd-for-one-more-song/"
-   ],
+   "errors": [],
    "fingerprint": "946a9f1e673a770e",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sem vergonha and the singer asking a crowd for one more song"
   },
   "semelparity-salmon-reproductive-suicide-evolution": {
@@ -280892,7 +280838,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T12:13:29Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -284930,7 +284876,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T12:13:29Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295617,7 +295563,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T12:13:29Z",
+   "checked_at": "2026-12-29T12:20:29Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
