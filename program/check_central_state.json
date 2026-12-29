@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 25509,
   "checked_total": 24472,
-  "failed": 19607,
-  "passed": 4865,
+  "failed": 19589,
+  "passed": 4883,
   "remaining_never_checked": 1037,
-  "updated_at": "2026-12-29T09:58:48Z"
+  "updated_at": "2026-12-29T10:03:57Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -9215,15 +9215,12 @@
   },
   "ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun/"
-   ],
+   "errors": [],
    "fingerprint": "a22b3375be5aba86",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ah Q turning a beating into a spiritual victory in a novella by Lu Xun"
   },
   "aharonov-bohm-effect-phase": {
@@ -11430,15 +11427,12 @@
   },
   "alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll/"
-   ],
+   "errors": [],
    "fingerprint": "1421b04836345242",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alice following a waistcoated rabbit underground in a tale by Lewis Carroll"
   },
   "alice-sant-anna-whale-tail-ear-poetry-listening": {
@@ -13659,7 +13653,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T09:58:48Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -20771,15 +20765,12 @@
   },
   "archivists-tying-baptism-registers-with-tape-in-a-stone-vault": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/archivists-tying-baptism-registers-with-tape-in-a-stone-vault/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/archivists-tying-baptism-registers-with-tape-in-a-stone-vault/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/archivists-tying-baptism-registers-with-tape-in-a-stone-vault/"
-   ],
+   "errors": [],
    "fingerprint": "6e747941437b7f7f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Archivists tying baptism registers with tape in a stone vault"
   },
   "arctic-amplification-albedo-feedback": {
@@ -30457,15 +30448,12 @@
   },
   "bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville/"
-   ],
+   "errors": [],
    "fingerprint": "6e8b4a865ea0bd6d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bartleby refusing tasks behind a screen in a story by Herman Melville"
   },
   "bartleby-the-scrivener-and-a-refusal-that-empties-an-office-in-melville": {
@@ -30770,15 +30758,12 @@
   },
   "basket-makers-soaking-willow-withies-beside-a-slow-chalk-stream": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/basket-makers-soaking-willow-withies-beside-a-slow-chalk-stream/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/basket-makers-soaking-willow-withies-beside-a-slow-chalk-stream/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/basket-makers-soaking-willow-withies-beside-a-slow-chalk-stream/"
-   ],
+   "errors": [],
    "fingerprint": "79708a11dda7497e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Basket makers soaking willow withies beside a slow chalk stream"
   },
   "basket-makers-steaming-willow-rods-in-a-riverside-workshop": {
@@ -31494,7 +31479,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T09:58:48Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -49898,15 +49883,12 @@
   },
   "candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire/"
-   ],
+   "errors": [],
    "fingerprint": "14279d8efb997145",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Candide resolving to cultivate a garden in a tale by Voltaire"
   },
   "candiota-coal-thermoelectric-power-rio-grande-do-sul-1950-1990": {
@@ -67415,15 +67397,12 @@
   },
   "colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez/"
-   ],
+   "errors": [],
    "fingerprint": "47738bff3a767c28",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Colonel Aureliano Buendia making little gold fishes in a novel by Gabriel Garcia Marquez"
   },
   "colonial-blacksmith-tool-mark-repair-ledger-audit-history": {
@@ -76656,15 +76635,12 @@
   },
   "cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo/"
-   ],
+   "errors": [],
    "fingerprint": "1fe974ab5e69da69",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cosette carrying a heavy bucket through woods in Les Miserables by Victor Hugo"
   },
   "cosmetic-economies-and-status-goods-skins-rarity-colours-and-trading-markets": {
@@ -89836,15 +89812,12 @@
   },
   "dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes/"
-   ],
+   "errors": [],
    "fingerprint": "9d6db44dc9f154d4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dionysus rowing across a frog filled lake in The Frogs by Aristophanes"
   },
   "diophantine-equations-integer-solutions": {
@@ -92528,15 +92501,12 @@
   },
   "dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde/"
-   ],
+   "errors": [],
    "fingerprint": "5732c82eea1ffe39",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dorian Gray hiding a changing portrait upstairs in a novel by Oscar Wilde"
   },
   "dork-diaries-tales-not-fabulous-russell": {
@@ -97071,15 +97041,12 @@
   },
   "edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas/"
-   ],
+   "errors": [],
    "fingerprint": "b4b6bc645fa10d99",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Edmond Dantes escaping an island prison by sea in a novel by Alexandre Dumas"
   },
   "edmond-dantes-prison-education-and-revenge-in-the-count-of-monte-cristo": {
@@ -100432,15 +100399,12 @@
   },
   "emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert/"
-   ],
+   "errors": [],
    "fingerprint": "11b35311b0f85ac5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emma Bovary dancing at a country ball in a novel by Gustave Flaubert"
   },
   "emma-woodhouse-wounding-miss-bates-with-a-joke-at-a-box-hill-picnic": {
@@ -109327,15 +109291,12 @@
   },
   "fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos/"
-   ],
+   "errors": [],
    "fingerprint": "ec2a6ab36bfedd66",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fabiano crossing cracked earth with his family in Barren Lives by Graciliano Ramos"
   },
   "fable-talking-animals-moral-does-not-match-story": {
@@ -111045,7 +111006,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T09:58:48Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -111495,15 +111456,12 @@
   },
   "faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe/"
-   ],
+   "errors": [],
    "fingerprint": "d3009eee24ea8af0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Faust bargaining with Mephistopheles in a study in a drama by Johann Wolfgang von Goethe"
   },
   "favela-upgrading-tenure-regularisation": {
@@ -119000,15 +118958,12 @@
   },
   "foster-parents-exchanging-school-news-at-a-playground-gate-each-afternoon": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/foster-parents-exchanging-school-news-at-a-playground-gate-each-afternoon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/foster-parents-exchanging-school-news-at-a-playground-gate-each-afternoon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/foster-parents-exchanging-school-news-at-a-playground-gate-each-afternoon/"
-   ],
+   "errors": [],
    "fingerprint": "40cabd94215e8101",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Foster parents exchanging school news at a playground gate each afternoon"
   },
   "foto-moto-and-onibus-in-clipped-words-that-outgrew-longer-forms": {
@@ -174802,7 +174757,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T09:58:48Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -218831,15 +218786,12 @@
   },
   "probation-workers-knocking-on-doors-during-evening-home-visits-in-estates": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/probation-workers-knocking-on-doors-during-evening-home-visits-in-estates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/probation-workers-knocking-on-doors-during-evening-home-visits-in-estates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/probation-workers-knocking-on-doors-during-evening-home-visits-in-estates/"
-   ],
+   "errors": [],
    "fingerprint": "95b8c5c4390a64b4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Probation workers knocking on doors during evening home visits in estates"
   },
   "probiotic-colonisation-resistance-gut-pathogens": {
@@ -281510,7 +281462,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T09:58:48Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285554,7 +285506,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T09:58:48Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -294806,15 +294758,12 @@
   },
   "warders-unlocking-landing-gates-inside-a-victorian-prison-wing-at-dawn": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/warders-unlocking-landing-gates-inside-a-victorian-prison-wing-at-dawn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/warders-unlocking-landing-gates-inside-a-victorian-prison-wing-at-dawn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/warders-unlocking-landing-gates-inside-a-victorian-prison-wing-at-dawn/"
-   ],
+   "errors": [],
    "fingerprint": "74e7f4282b84ca66",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Warders unlocking landing gates inside a Victorian prison wing at dawn"
   },
   "wardrobe-door-swing-clearance-along-a-narrow-bedroom-passage": {
@@ -296253,7 +296202,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T09:58:48Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -298928,15 +298877,12 @@
   },
   "widowers-learning-cookery-together-around-a-community-kitchen-stove": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/widowers-learning-cookery-together-around-a-community-kitchen-stove/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:03:57Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/widowers-learning-cookery-together-around-a-community-kitchen-stove/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/widowers-learning-cookery-together-around-a-community-kitchen-stove/"
-   ],
+   "errors": [],
    "fingerprint": "35f9aff023db35b0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Widowers learning cookery together around a community kitchen stove"
   },
   "widows-groups-shared-laughter-permission-enjoy-life-again": {
