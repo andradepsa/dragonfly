@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25526,
+  "catalog_total": 25527,
   "checked_total": 24472,
-  "failed": 19517,
-  "passed": 4955,
-  "remaining_never_checked": 1054,
-  "updated_at": "2026-12-29T10:43:51Z"
+  "failed": 19499,
+  "passed": 4973,
+  "remaining_never_checked": 1055,
+  "updated_at": "2026-12-29T10:50:42Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6827,15 +6827,12 @@
   },
   "adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-huffman-coding-for-deep-sea-buoy-message-compression-over-acoustic-links/"
-   ],
+   "errors": [],
    "fingerprint": "e42b1783c49882d5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adaptive Huffman coding for deep sea buoy message compression over acoustic links"
   },
   "adaptive-introgression-neanderthal-immune-alleles": {
@@ -13647,7 +13644,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T10:43:51Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -27052,15 +27049,12 @@
   },
   "b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-page-split-thresholds-for-land-registry-parcel-index-maintenance-during-housing-booms/"
-   ],
+   "errors": [],
    "fingerprint": "dc6212ac8cb94fe7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "B tree page split thresholds for land registry parcel index maintenance during housing booms"
   },
   "b-tree-page-splits-inside-a-pharmacy-stock-ledger-on-modest-hardware": {
@@ -29118,15 +29112,12 @@
   },
   "banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/banded-edit-distance-alignment-for-ocr-correction-of-parish-register-transcripts/"
-   ],
+   "errors": [],
    "fingerprint": "ef2b68d9bedd3474",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Banded edit distance alignment for OCR correction of parish register transcripts"
   },
   "banded-krait-snake-eating-habits-banded-warning-and-nocturnal-hunting": {
@@ -31464,7 +31455,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T10:43:51Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -34643,15 +34634,12 @@
   },
   "bgp-route-flap-damping-for-regional-internet-exchange-route-servers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-flap-damping-for-regional-internet-exchange-route-servers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-flap-damping-for-regional-internet-exchange-route-servers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-flap-damping-for-regional-internet-exchange-route-servers/"
-   ],
+   "errors": [],
    "fingerprint": "8a36e2bfe8f276c5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "BGP route flap damping for regional internet exchange route servers"
   },
   "bhabha-hybridity-mimicry-colonial-discourse-ambivalence": {
@@ -35276,15 +35264,12 @@
   },
   "bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bidirectional-dijkstra-search-for-canal-lock-passage-planning-for-narrowboats/"
-   ],
+   "errors": [],
    "fingerprint": "91dfe5ade4185ca1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bidirectional Dijkstra search for canal lock passage planning for narrowboats"
   },
   "bidirectional-type-checking-guiding-error-messages-in-a-data-pipeline-language": {
@@ -55865,15 +55850,12 @@
   },
   "certificate-pinning-fallback-for-home-dialysis-monitor-update-channels": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-pinning-fallback-for-home-dialysis-monitor-update-channels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-pinning-fallback-for-home-dialysis-monitor-update-channels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/certificate-pinning-fallback-for-home-dialysis-monitor-update-channels/"
-   ],
+   "errors": [],
    "fingerprint": "a32aa764119a93f6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Certificate pinning fallback for home dialysis monitor update channels"
   },
   "certificate-transparency-logs-auditing-publicly-trusted-certificates-for-domains": {
@@ -61761,15 +61743,12 @@
   },
   "circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/circuit-breaker-half-open-probing-for-mountain-refuge-reservation-payment-gateways/"
-   ],
+   "errors": [],
    "fingerprint": "88d240d57ac8e55c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Circuit breaker half open probing for mountain refuge reservation payment gateways"
   },
   "circuit-breaker-labels-english-tripped-switches-reset": {
@@ -76969,15 +76948,12 @@
   },
   "count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/count-min-sketch-estimation-for-turnstile-passenger-flows-in-metro-interchanges/"
-   ],
+   "errors": [],
    "fingerprint": "fed55b1308ba69af",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Count min sketch estimation for turnstile passenger flows in metro interchanges"
   },
   "count-min-sketch-heavy-hitter-detection-on-campus-networks": {
@@ -78127,15 +78103,12 @@
   },
   "crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-community-orchard-harvest-tallies-shared-by-volunteer-teams/"
-   ],
+   "errors": [],
    "fingerprint": "b738ccabbbaaa322",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "CRDT counter merging for community orchard harvest tallies shared by volunteer teams"
   },
   "crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets": {
@@ -79869,15 +79842,12 @@
   },
   "cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates/"
-   ],
+   "errors": [],
    "fingerprint": "331dcede27f6a0a7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cuckoo filter screening for duplicate container declarations at harbour customs gates"
   },
   "cuckoo-hashing-bucket-size-load-factor-displacement-stash": {
@@ -91262,15 +91232,12 @@
   },
   "dns-response-validation-caching-for-school-network-resolvers-during-examination-periods": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dns-response-validation-caching-for-school-network-resolvers-during-examination-periods/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/dns-response-validation-caching-for-school-network-resolvers-during-examination-periods/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/dns-response-validation-caching-for-school-network-resolvers-during-examination-periods/"
-   ],
+   "errors": [],
    "fingerprint": "af02255f20ddc250",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "DNS response validation caching for school network resolvers during examination periods"
   },
   "dobsonfly-hellgrammite-larvae-oxygenated-streams": {
@@ -95284,15 +95251,12 @@
   },
   "dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/dynamic-minimum-spanning-tree-maintenance-for-rural-fibre-duct-planning-across-farmland/"
-   ],
+   "errors": [],
    "fingerprint": "3922a793466cd595",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dynamic minimum spanning tree maintenance for rural fibre duct planning across farmland"
   },
   "dynamic-pricing-groceries-essential-goods": {
@@ -95802,15 +95766,12 @@
   },
   "earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/earliest-deadline-first-scheduling-for-drone-delivery-corridor-slot-allocation-over-suburbs/"
-   ],
+   "errors": [],
    "fingerprint": "c85b0f2576e28b30",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Earliest deadline first scheduling for drone delivery corridor slot allocation over suburbs"
   },
   "early-access-and-unfinished-releases-roadmaps-refunds-and-development-transparency": {
@@ -108715,15 +108676,12 @@
   },
   "exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/exponential-backoff-with-jitter-for-vaccine-cold-box-tracker-uploads-from-rural-clinics/"
-   ],
+   "errors": [],
    "fingerprint": "aa2eb7d298a42633",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exponential backoff with jitter for vaccine cold box tracker uploads from rural clinics"
   },
   "exponential-cost-curves-generator-tiers-automation-unlocks-idle-incremental-game-design": {
@@ -110955,7 +110913,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T10:43:51Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -119111,15 +119069,12 @@
   },
   "fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/fountain-codes-for-firmware-broadcast-to-street-lighting-controllers-across-a-city-district/"
-   ],
+   "errors": [],
    "fingerprint": "5102c534509f2892",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fountain codes for firmware broadcast to street lighting controllers across a city district"
   },
   "fountain-jet-height-and-landing-distance-in-a-paved-town-square": {
@@ -128889,15 +128844,12 @@
   },
   "gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms/"
-   ],
+   "errors": [],
    "fingerprint": "0f22e0e56ba6a960",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gossip failure detection for glacier crevasse sensor relays during winter storms"
   },
   "gossip-membership-among-harbour-tide-sensors-mounted-on-solar-buoys": {
@@ -130208,15 +130160,12 @@
   },
   "graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers/"
-   ],
+   "errors": [],
    "fingerprint": "cb4bcc582853dad0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graph colouring register allocation for weather balloon payload firmware compilers"
   },
   "graph-colouring-timetables-for-exam-rooms-and-invigilator-rosters": {
@@ -174652,7 +174601,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T10:43:51Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -274102,15 +274051,12 @@
   },
   "tensioning-a-chainsaw-chain-and-clearing-the-bar-groove": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tensioning-a-chainsaw-chain-and-clearing-the-bar-groove/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tensioning-a-chainsaw-chain-and-clearing-the-bar-groove/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tensioning-a-chainsaw-chain-and-clearing-the-bar-groove/"
-   ],
+   "errors": [],
    "fingerprint": "520d6c0c19746374",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tensioning a chainsaw chain and clearing the bar groove"
   },
   "tensor-product-universal-property-and-bilinear-map-factorization": {
@@ -281255,7 +281201,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T10:43:51Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285296,7 +285242,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T10:43:51Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295989,7 +295935,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T10:43:51Z",
+   "checked_at": "2026-12-29T10:50:42Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
