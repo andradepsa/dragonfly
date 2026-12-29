@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 07:11:59 -03",
+  "gerado_em": "2026-12-29 07:23:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25512,
+    "catalogo_total": 25517,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20616
+    "restantes": 20603
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20616",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20603",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,265 +142,265 @@
       ]
     },
     {
-      "slug": "hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann",
-      "title": "Hans Castorp lingering in a mountain sanatorium in The Magic Mountain by Thomas Mann",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston",
-      "title": "Janie Crawford beneath a blossoming pear tree in a novel by Zora Neale Hurston",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin",
-      "title": "Jia Baoyu carrying a magic jade at birth in Dream of the Red Chamber by Cao Xueqin",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare",
-      "title": "Lady Macbeth rubbing imagined blood from her hands in a tragedy by William Shakespeare",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus",
-      "title": "Meursault facing glare on an Algerian beach in The Stranger by Albert Camus",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri",
-      "title": "Paolo and Francesca circling on infernal winds in the Inferno by Dante Alighieri",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa",
-      "title": "Riobaldo recounting jagunco campaigns by a river in a novel by Joao Guimaraes Rosa",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre",
-      "title": "Roquentin staring at a chestnut root in Nausea by Jean Paul Sartre",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi",
-      "title": "Rostam recognising a dying son too late in the Shahnameh by Ferdowsi",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi",
-      "title": "Rumi hearing separation in a reed flute in the Masnavi by Jalaluddin Rumi",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes",
-      "title": "Sancho Panza governing a supposed island in a novel by Miguel de Cervantes",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin",
-      "title": "Tatyana Larina writing a confession by candlelight in Eugene Onegin by Alexander Pushkin",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago",
-      "title": "A city struck by white blindness in a novel by Jose Saramago",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson",
-      "title": "A fly interposing at a deathbed in a poem by Emily Dickinson",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar",
-      "title": "An axolotl watching visitors through aquarium glass in a story by Julio Cortazar",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov",
-      "title": "Oblomov receiving visitors from his sofa in a novel by Ivan Goncharov",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights",
-      "title": "Scheherazade pausing a tale at daybreak in One Thousand and One Nights",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "backflushing-an-espresso-machine-group-head-weekly",
-      "title": "Backflushing an espresso machine group head weekly",
+      "slug": "balancing-radiator-lockshield-valves-room-by-room",
+      "title": "Balancing radiator lockshield valves room by room",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/backflushing-an-espresso-machine-group-head-weekly/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/balancing-radiator-lockshield-valves-room-by-room/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carding-washed-wool-fleece-into-rolags-for-spinning",
+      "title": "Carding washed wool fleece into rolags for spinning",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/carding-washed-wool-fleece-into-rolags-for-spinning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carving-a-linocut-block-and-printing-greeting-cards",
+      "title": "Carving a linocut block and printing greeting cards",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/carving-a-linocut-block-and-printing-greeting-cards/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "changing-a-car-cabin-pollen-filter-behind-the-glovebox",
+      "title": "Changing a car cabin pollen filter behind the glovebox",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-cabin-pollen-filter-behind-the-glovebox/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush",
+      "title": "Cleaning a blocked fridge drain hole with a pipe brush",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper",
+      "title": "Cleaning algae from aquarium glass with a magnetic scraper",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cleaning-lint-from-tumble-dryer-condenser-fins-safely",
+      "title": "Cleaning lint from tumble dryer condenser fins safely",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-lint-from-tumble-dryer-condenser-fins-safely/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clearing-blocked-jets-in-a-dishwasher-spray-arm",
+      "title": "Clearing blocked jets in a dishwasher spray arm",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/clearing-blocked-jets-in-a-dishwasher-spray-arm/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "collecting-eggs-and-candling-them-for-cracks-at-dusk",
+      "title": "Collecting eggs and candling them for cracks at dusk",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-eggs-and-candling-them-for-cracks-at-dusk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cutting-in-paint-along-a-ceiling-line-without-tape",
+      "title": "Cutting in paint along a ceiling line without tape",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-in-paint-along-a-ceiling-line-without-tape/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "eco-printing-leaves-onto-silk-with-iron-mordant-water",
+      "title": "Eco printing leaves onto silk with iron mordant water",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/eco-printing-leaves-onto-silk-with-iron-mordant-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "felting-a-wool-pouch-around-a-resist-with-soapy-water",
+      "title": "Felting a wool pouch around a resist with soapy water",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/felting-a-wool-pouch-around-a-resist-with-soapy-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "filleting-a-round-fish-and-removing-pin-bones",
+      "title": "Filleting a round fish and removing pin bones",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/filleting-a-round-fish-and-removing-pin-bones/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "firing-a-raku-kiln-and-reducing-pots-in-sawdust",
+      "title": "Firing a raku kiln and reducing pots in sawdust",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/firing-a-raku-kiln-and-reducing-pots-in-sawdust/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fitting-brush-seals-to-a-draughty-sash-window",
+      "title": "Fitting brush seals to a draughty sash window",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-brush-seals-to-a-draughty-sash-window/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fitting-laminate-flooring-with-expansion-gaps-at-walls",
+      "title": "Fitting laminate flooring with expansion gaps at walls",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-laminate-flooring-with-expansion-gaps-at-walls/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "flaring-a-brake-pipe-end-with-a-handheld-flaring-tool",
+      "title": "Flaring a brake pipe end with a handheld flaring tool",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/flaring-a-brake-pipe-end-with-a-handheld-flaring-tool/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "forging-a-simple-hook-from-mild-steel-bar-stock",
+      "title": "Forging a simple hook from mild steel bar stock",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/forging-a-simple-hook-from-mild-steel-bar-stock/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

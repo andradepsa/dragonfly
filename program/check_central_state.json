@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25512,
+  "catalog_total": 25517,
   "checked_total": 24472,
-  "failed": 19571,
-  "passed": 4901,
-  "remaining_never_checked": 1040,
-  "updated_at": "2026-12-29T10:11:59Z"
+  "failed": 19553,
+  "passed": 4919,
+  "remaining_never_checked": 1045,
+  "updated_at": "2026-12-29T10:23:08Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13647,7 +13647,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T10:11:59Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -28589,15 +28589,12 @@
   },
   "balancing-radiator-lockshield-valves-room-by-room": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/balancing-radiator-lockshield-valves-room-by-room/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/balancing-radiator-lockshield-valves-room-by-room/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/balancing-radiator-lockshield-valves-room-by-room/"
-   ],
+   "errors": [],
    "fingerprint": "4100fafc3bc365c3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Balancing radiator lockshield valves room by room"
   },
   "balatro-joker-ordering-left-to-right-trigger-sequences-multiplying-chip-and-mult-values": {
@@ -31467,7 +31464,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T10:11:59Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -51659,15 +51656,12 @@
   },
   "carding-washed-wool-fleece-into-rolags-for-spinning": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/carding-washed-wool-fleece-into-rolags-for-spinning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/carding-washed-wool-fleece-into-rolags-for-spinning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/carding-washed-wool-fleece-into-rolags-for-spinning/"
-   ],
+   "errors": [],
    "fingerprint": "0758e2ab405484fe",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carding washed wool fleece into rolags for spinning"
   },
   "care-dependence-relationships-ethics-and-society": {
@@ -52896,15 +52890,12 @@
   },
   "carving-a-linocut-block-and-printing-greeting-cards": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/carving-a-linocut-block-and-printing-greeting-cards/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/carving-a-linocut-block-and-printing-greeting-cards/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/carving-a-linocut-block-and-printing-greeting-cards/"
-   ],
+   "errors": [],
    "fingerprint": "0b00b3671b8a6dc8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carving a linocut block and printing greeting cards"
   },
   "carving-a-pumpkin-lantern-with-a-battery-candle-inside": {
@@ -56709,15 +56700,12 @@
   },
   "changing-a-car-cabin-pollen-filter-behind-the-glovebox": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-cabin-pollen-filter-behind-the-glovebox/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-cabin-pollen-filter-behind-the-glovebox/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-cabin-pollen-filter-behind-the-glovebox/"
-   ],
+   "errors": [],
    "fingerprint": "d595214292013bcc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Changing a car cabin pollen filter behind the glovebox"
   },
   "changing-a-car-wheel-on-level-ground-safely": {
@@ -63411,15 +63399,12 @@
   },
   "cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush/"
-   ],
+   "errors": [],
    "fingerprint": "6ee77fd8f2626257",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cleaning a blocked fridge drain hole with a pipe brush"
   },
   "cleaning-a-fish-tank-filter-sponge-in-removed-tank-water": {
@@ -63463,15 +63448,12 @@
   },
   "cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper/"
-   ],
+   "errors": [],
    "fingerprint": "fa4d64dd302b12e8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cleaning algae from aquarium glass with a magnetic scraper"
   },
   "cleaning-aquarium-filter-media-without-killing-beneficial-bacteria": {
@@ -63502,15 +63484,12 @@
   },
   "cleaning-lint-from-tumble-dryer-condenser-fins-safely": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-lint-from-tumble-dryer-condenser-fins-safely/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-lint-from-tumble-dryer-condenser-fins-safely/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-lint-from-tumble-dryer-condenser-fins-safely/"
-   ],
+   "errors": [],
    "fingerprint": "ed76c5a4b8f7646e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cleaning lint from tumble dryer condenser fins safely"
   },
   "cleaning-mould-from-bathroom-grout-with-steady-ventilation": {
@@ -63606,15 +63585,12 @@
   },
   "clearing-blocked-jets-in-a-dishwasher-spray-arm": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/clearing-blocked-jets-in-a-dishwasher-spray-arm/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/clearing-blocked-jets-in-a-dishwasher-spray-arm/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/clearing-blocked-jets-in-a-dishwasher-spray-arm/"
-   ],
+   "errors": [],
    "fingerprint": "926ad6b08969ad81",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clearing blocked jets in a dishwasher spray arm"
   },
   "cleft-e-que-focus-review": {
@@ -67018,15 +66994,12 @@
   },
   "collecting-eggs-and-candling-them-for-cracks-at-dusk": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-eggs-and-candling-them-for-cracks-at-dusk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-eggs-and-candling-them-for-cracks-at-dusk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-eggs-and-candling-them-for-cracks-at-dusk/"
-   ],
+   "errors": [],
    "fingerprint": "9db5a338f9a2e0de",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Collecting eggs and candling them for cracks at dusk"
   },
   "collecting-fallen-leaves-into-wire-cages-for-leaf-mould": {
@@ -80742,15 +80715,12 @@
   },
   "cutting-in-paint-along-a-ceiling-line-without-tape": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-in-paint-along-a-ceiling-line-without-tape/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-in-paint-along-a-ceiling-line-without-tape/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-in-paint-along-a-ceiling-line-without-tape/"
-   ],
+   "errors": [],
    "fingerprint": "a9eb7a230f026f91",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cutting in paint along a ceiling line without tape"
   },
   "cutting-onions-eyes-water-lachrymatory-factor-synthase": {
@@ -96652,15 +96622,12 @@
   },
   "eco-printing-leaves-onto-silk-with-iron-mordant-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/eco-printing-leaves-onto-silk-with-iron-mordant-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/eco-printing-leaves-onto-silk-with-iron-mordant-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/eco-printing-leaves-onto-silk-with-iron-mordant-water/"
-   ],
+   "errors": [],
    "fingerprint": "ad3ad134abe1971e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eco printing leaves onto silk with iron mordant water"
   },
   "ecocritical-slow-violence-nixon-environmental-justice": {
@@ -110994,7 +110961,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T10:11:59Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -112028,15 +111995,12 @@
   },
   "felting-a-wool-pouch-around-a-resist-with-soapy-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/felting-a-wool-pouch-around-a-resist-with-soapy-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/felting-a-wool-pouch-around-a-resist-with-soapy-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/felting-a-wool-pouch-around-a-resist-with-soapy-water/"
-   ],
+   "errors": [],
    "fingerprint": "c4d528f11a7fd45e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Felting a wool pouch around a resist with soapy water"
   },
   "female-mechanics-customer-scepticism-diagnostic-skill-made-visible": {
@@ -113997,15 +113961,12 @@
   },
   "filleting-a-round-fish-and-removing-pin-bones": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/filleting-a-round-fish-and-removing-pin-bones/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/filleting-a-round-fish-and-removing-pin-bones/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/filleting-a-round-fish-and-removing-pin-bones/"
-   ],
+   "errors": [],
    "fingerprint": "5caf4801d37d8df0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Filleting a round fish and removing pin bones"
   },
   "filleting-a-whole-mackerel-for-grilling-over-charcoal": {
@@ -114723,15 +114684,12 @@
   },
   "firing-a-raku-kiln-and-reducing-pots-in-sawdust": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/firing-a-raku-kiln-and-reducing-pots-in-sawdust/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/firing-a-raku-kiln-and-reducing-pots-in-sawdust/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/firing-a-raku-kiln-and-reducing-pots-in-sawdust/"
-   ],
+   "errors": [],
    "fingerprint": "a8287058910312c8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Firing a raku kiln and reducing pots in sawdust"
   },
   "firn-aquifers-greenland-perennial-meltwater-storage": {
@@ -115345,15 +115303,12 @@
   },
   "fitting-brush-seals-to-a-draughty-sash-window": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-brush-seals-to-a-draughty-sash-window/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-brush-seals-to-a-draughty-sash-window/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-brush-seals-to-a-draughty-sash-window/"
-   ],
+   "errors": [],
    "fingerprint": "9e23e995eac2342f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fitting brush seals to a draughty sash window"
   },
   "fitting-hill-footwear-for-broad-feet-and-steep-downhill-days": {
@@ -115371,15 +115326,12 @@
   },
   "fitting-laminate-flooring-with-expansion-gaps-at-walls": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-laminate-flooring-with-expansion-gaps-at-walls/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-laminate-flooring-with-expansion-gaps-at-walls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-laminate-flooring-with-expansion-gaps-at-walls/"
-   ],
+   "errors": [],
    "fingerprint": "301f623aa8fcc4fa",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fitting laminate flooring with expansion gaps at walls"
   },
   "fitting-new-windscreen-wiper-blades-before-the-rainy-season": {
@@ -115566,15 +115518,12 @@
   },
   "flaring-a-brake-pipe-end-with-a-handheld-flaring-tool": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/flaring-a-brake-pipe-end-with-a-handheld-flaring-tool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/flaring-a-brake-pipe-end-with-a-handheld-flaring-tool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/flaring-a-brake-pipe-end-with-a-handheld-flaring-tool/"
-   ],
+   "errors": [],
    "fingerprint": "2bc33dd2d319d68a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flaring a brake pipe end with a handheld flaring tool"
   },
   "flash-attention-tiling-sram-blocks-for-a-long-document-classifier": {
@@ -118287,15 +118236,12 @@
   },
   "forging-a-simple-hook-from-mild-steel-bar-stock": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/forging-a-simple-hook-from-mild-steel-bar-stock/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/forging-a-simple-hook-from-mild-steel-bar-stock/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/forging-a-simple-hook-from-mild-steel-bar-stock/"
-   ],
+   "errors": [],
    "fingerprint": "d95512a37b53deb2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forging a simple hook from mild steel bar stock"
   },
   "forgiveness-apology-repair-after-wrongdoing": {
@@ -174733,7 +174679,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T10:11:59Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -281408,7 +281354,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T10:11:59Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285452,7 +285398,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T10:11:59Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296148,7 +296094,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T10:11:59Z",
+   "checked_at": "2026-12-29T10:23:08Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

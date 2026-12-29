@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 07:11:59 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 07:23:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25512
+- catalogo_total: 25517
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 07:11:59 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20616
+- restantes: 20603
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20616
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20603
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 07:11:59 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann
-- titulo: Hans Castorp lingering in a mountain sanatorium in The Magic Mountain by Thomas Mann
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann/
-- erro: nenhum
-
-### PASS janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston
-- titulo: Janie Crawford beneath a blossoming pear tree in a novel by Zora Neale Hurston
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston/
-- erro: nenhum
-
-### PASS jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin
-- titulo: Jia Baoyu carrying a magic jade at birth in Dream of the Red Chamber by Cao Xueqin
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin/
-- erro: nenhum
-
-### PASS lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare
-- titulo: Lady Macbeth rubbing imagined blood from her hands in a tragedy by William Shakespeare
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare/
-- erro: nenhum
-
-### PASS meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus
-- titulo: Meursault facing glare on an Algerian beach in The Stranger by Albert Camus
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus/
-- erro: nenhum
-
-### PASS paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri
-- titulo: Paolo and Francesca circling on infernal winds in the Inferno by Dante Alighieri
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri/
-- erro: nenhum
-
-### PASS riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa
-- titulo: Riobaldo recounting jagunco campaigns by a river in a novel by Joao Guimaraes Rosa
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa/
-- erro: nenhum
-
-### PASS roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre
-- titulo: Roquentin staring at a chestnut root in Nausea by Jean Paul Sartre
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre/
-- erro: nenhum
-
-### PASS rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi
-- titulo: Rostam recognising a dying son too late in the Shahnameh by Ferdowsi
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi/
-- erro: nenhum
-
-### PASS rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi
-- titulo: Rumi hearing separation in a reed flute in the Masnavi by Jalaluddin Rumi
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi/
-- erro: nenhum
-
-### PASS sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes
-- titulo: Sancho Panza governing a supposed island in a novel by Miguel de Cervantes
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes/
-- erro: nenhum
-
-### PASS tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin
-- titulo: Tatyana Larina writing a confession by candlelight in Eugene Onegin by Alexander Pushkin
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin/
-- erro: nenhum
-
-### PASS a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago
-- titulo: A city struck by white blindness in a novel by Jose Saramago
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago/
-- erro: nenhum
-
-### PASS a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson
-- titulo: A fly interposing at a deathbed in a poem by Emily Dickinson
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson/
-- erro: nenhum
-
-### PASS an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar
-- titulo: An axolotl watching visitors through aquarium glass in a story by Julio Cortazar
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar/
-- erro: nenhum
-
-### PASS oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov
-- titulo: Oblomov receiving visitors from his sofa in a novel by Ivan Goncharov
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov/
-- erro: nenhum
-
-### PASS scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights
-- titulo: Scheherazade pausing a tale at daybreak in One Thousand and One Nights
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights/
-- erro: nenhum
-
-### PASS backflushing-an-espresso-machine-group-head-weekly
-- titulo: Backflushing an espresso machine group head weekly
+### PASS balancing-radiator-lockshield-valves-room-by-room
+- titulo: Balancing radiator lockshield valves room by room
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/backflushing-an-espresso-machine-group-head-weekly/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/balancing-radiator-lockshield-valves-room-by-room/
+- erro: nenhum
+
+### PASS carding-washed-wool-fleece-into-rolags-for-spinning
+- titulo: Carding washed wool fleece into rolags for spinning
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/carding-washed-wool-fleece-into-rolags-for-spinning/
+- erro: nenhum
+
+### PASS carving-a-linocut-block-and-printing-greeting-cards
+- titulo: Carving a linocut block and printing greeting cards
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/carving-a-linocut-block-and-printing-greeting-cards/
+- erro: nenhum
+
+### PASS changing-a-car-cabin-pollen-filter-behind-the-glovebox
+- titulo: Changing a car cabin pollen filter behind the glovebox
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/changing-a-car-cabin-pollen-filter-behind-the-glovebox/
+- erro: nenhum
+
+### PASS cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush
+- titulo: Cleaning a blocked fridge drain hole with a pipe brush
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-blocked-fridge-drain-hole-with-a-pipe-brush/
+- erro: nenhum
+
+### PASS cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper
+- titulo: Cleaning algae from aquarium glass with a magnetic scraper
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-algae-from-aquarium-glass-with-a-magnetic-scraper/
+- erro: nenhum
+
+### PASS cleaning-lint-from-tumble-dryer-condenser-fins-safely
+- titulo: Cleaning lint from tumble dryer condenser fins safely
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-lint-from-tumble-dryer-condenser-fins-safely/
+- erro: nenhum
+
+### PASS clearing-blocked-jets-in-a-dishwasher-spray-arm
+- titulo: Clearing blocked jets in a dishwasher spray arm
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/clearing-blocked-jets-in-a-dishwasher-spray-arm/
+- erro: nenhum
+
+### PASS collecting-eggs-and-candling-them-for-cracks-at-dusk
+- titulo: Collecting eggs and candling them for cracks at dusk
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-eggs-and-candling-them-for-cracks-at-dusk/
+- erro: nenhum
+
+### PASS cutting-in-paint-along-a-ceiling-line-without-tape
+- titulo: Cutting in paint along a ceiling line without tape
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cutting-in-paint-along-a-ceiling-line-without-tape/
+- erro: nenhum
+
+### PASS eco-printing-leaves-onto-silk-with-iron-mordant-water
+- titulo: Eco printing leaves onto silk with iron mordant water
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/eco-printing-leaves-onto-silk-with-iron-mordant-water/
+- erro: nenhum
+
+### PASS felting-a-wool-pouch-around-a-resist-with-soapy-water
+- titulo: Felting a wool pouch around a resist with soapy water
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/felting-a-wool-pouch-around-a-resist-with-soapy-water/
+- erro: nenhum
+
+### PASS filleting-a-round-fish-and-removing-pin-bones
+- titulo: Filleting a round fish and removing pin bones
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/filleting-a-round-fish-and-removing-pin-bones/
+- erro: nenhum
+
+### PASS firing-a-raku-kiln-and-reducing-pots-in-sawdust
+- titulo: Firing a raku kiln and reducing pots in sawdust
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/firing-a-raku-kiln-and-reducing-pots-in-sawdust/
+- erro: nenhum
+
+### PASS fitting-brush-seals-to-a-draughty-sash-window
+- titulo: Fitting brush seals to a draughty sash window
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-brush-seals-to-a-draughty-sash-window/
+- erro: nenhum
+
+### PASS fitting-laminate-flooring-with-expansion-gaps-at-walls
+- titulo: Fitting laminate flooring with expansion gaps at walls
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fitting-laminate-flooring-with-expansion-gaps-at-walls/
+- erro: nenhum
+
+### PASS flaring-a-brake-pipe-end-with-a-handheld-flaring-tool
+- titulo: Flaring a brake pipe end with a handheld flaring tool
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/flaring-a-brake-pipe-end-with-a-handheld-flaring-tool/
+- erro: nenhum
+
+### PASS forging-a-simple-hook-from-mild-steel-bar-stock
+- titulo: Forging a simple hook from mild steel bar stock
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/forging-a-simple-hook-from-mild-steel-bar-stock/
 - erro: nenhum
