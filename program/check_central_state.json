@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25445,
+  "catalog_total": 23984,
   "checked_total": 24472,
-  "failed": 19985,
-  "passed": 4487,
-  "remaining_never_checked": 973,
-  "updated_at": "2026-12-29T06:58:18Z"
+  "failed": 19967,
+  "passed": 4505,
+  "remaining_never_checked": 0,
+  "updated_at": "2026-12-29T07:03:27Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6818,15 +6818,12 @@
   },
   "adams-spectral-sequence-and-stable-homotopy-groups-of-spheres": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/adams-spectral-sequence-and-stable-homotopy-groups-of-spheres/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/adams-spectral-sequence-and-stable-homotopy-groups-of-spheres/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/adams-spectral-sequence-and-stable-homotopy-groups-of-spheres/"
-   ],
+   "errors": [],
    "fingerprint": "eb7b682053ccf6f9",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adams spectral sequence and stable homotopy groups of spheres"
   },
   "adaptation-minor-character-expansion-ethics": {
@@ -12308,15 +12305,12 @@
   },
   "alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics/"
-   ],
+   "errors": [],
    "fingerprint": "c94f85675b45a0d7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alon combinatorial Nullstellensatz and polynomial method in combinatorics"
   },
   "alpha-decay-heavy-nucleus-lighter": {
@@ -13692,7 +13686,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T06:58:18Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -16816,15 +16810,12 @@
   },
   "anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories/"
-   ],
+   "errors": [],
    "fingerprint": "6d7b802427c6d213",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anosov closing lemma and periodic orbits near recurrent trajectories"
   },
   "anote-protocolo-ouvidoria-digits-existence": {
@@ -21649,15 +21640,12 @@
   },
   "arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds/"
-   ],
+   "errors": [],
    "fingerprint": "155c2d42279ffddc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arnold conjecture and Hamiltonian periodic orbits on symplectic manifolds"
   },
   "aroma-encapsulation-spray-drying-maltodextrin-wall-oxidation": {
@@ -24780,15 +24768,12 @@
   },
   "aubry-mather-theory-and-minimizing-measures-on-torus-dynamics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/aubry-mather-theory-and-minimizing-measures-on-torus-dynamics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/aubry-mather-theory-and-minimizing-measures-on-torus-dynamics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/aubry-mather-theory-and-minimizing-measures-on-torus-dynamics/"
-   ],
+   "errors": [],
    "fingerprint": "e75af3d7e7fba990",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aubry Mather theory and minimizing measures on torus dynamics"
   },
   "auction-algorithms-and-epsilon-scaling-for-large-assignment-problems": {
@@ -28936,15 +28921,12 @@
   },
   "balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models/"
-   ],
+   "errors": [],
    "fingerprint": "8452366747f3935d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Balog Szemeredi Gowers theorem and additive energy in graph models"
   },
   "balsa-tree-fast-growth-light-wood": {
@@ -31593,7 +31575,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T06:58:18Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -37836,15 +37818,12 @@
   },
   "blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares/"
-   ],
+   "errors": [],
    "fingerprint": "63a7fa4027a244b1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blakers Massey theorem and connectivity of homotopy pushout squares"
   },
   "blanching-green-beans-before-freezing-them-in-bags": {
@@ -41959,15 +41938,12 @@
   },
   "bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics/"
-   ],
+   "errors": [],
    "fingerprint": "08f55d628a8faba1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bourgain Furstenberg Katz Tao sum product estimates in arithmetic combinatorics"
   },
   "bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences": {
@@ -42024,15 +42000,12 @@
   },
   "bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems/"
-   ],
+   "errors": [],
    "fingerprint": "3a19193488635523",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bowen pressure and dimension theory in conformal dynamical systems"
   },
   "bowerbird-bower-construction-sexual-selection-ptilonorhynchus": {
@@ -54131,15 +54104,12 @@
   },
   "cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups/"
-   ],
+   "errors": [],
    "fingerprint": "fa3087ad0cdac78b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cauchy Davenport theorem and sumset lower bounds in cyclic groups"
   },
   "caulerpa-taxifolia-invasive-siphonous-algae-mediterranean": {
@@ -59281,15 +59251,12 @@
   },
   "chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems/"
-   ],
+   "errors": [],
    "fingerprint": "1682af502e9a5d60",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chevalley Warning theorem and zeros of polynomials over prime residue systems"
   },
   "cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer": {
@@ -82164,15 +82131,12 @@
   },
   "dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions/"
-   ],
+   "errors": [],
    "fingerprint": "cd2a6a271f50e980",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dani Margulis linearization and recurrence estimates near cusp excursions"
   },
   "daniel-munduruku-meu-vo-apolinario": {
@@ -92472,15 +92436,12 @@
   },
   "donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections/"
-   ],
+   "errors": [],
    "fingerprint": "f0c3faf6e6348cbc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Donaldson polynomial invariants and moduli spaces of anti self dual connections"
   },
   "donana-aquifer-strawberry-irrigation-wetlands": {
@@ -98056,15 +98017,12 @@
   },
   "eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras/"
-   ],
+   "errors": [],
    "fingerprint": "56fe8a26bebdbab4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eilenberg Moore spectral sequence and Tor terms over graded algebras"
   },
   "ein-gedi-sinkholes-and-dead-sea-shoreline-collapse-hazards": {
@@ -105683,15 +105641,12 @@
   },
   "erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic/"
-   ],
+   "errors": [],
    "fingerprint": "772c7dcd15a3a2e5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Erdos Heilbronn problem and restricted sumsets in modular arithmetic"
   },
   "erdos-ko-rado-theorem-and-intersecting-families-of-subsets-in-combinatorics": {
@@ -111390,7 +111345,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T06:58:18Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -120935,15 +120890,12 @@
   },
   "freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory/"
-   ],
+   "errors": [],
    "fingerprint": "512c796b4feddd54",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Freudenthal suspension theorem and stable range in homotopy theory"
   },
   "frevo-carnival-recife-street-orchestras-1907-1950": {
@@ -122304,15 +122256,12 @@
   },
   "furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices/"
-   ],
+   "errors": [],
    "fingerprint": "3c372662e5b147c9",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Furstenberg Kesten theorem and top Lyapunov exponent of random matrices"
   },
   "fuse-overloaded-socket-appliances": {
@@ -135840,15 +135789,12 @@
   },
   "handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing/"
-   ],
+   "errors": [],
    "fingerprint": "355d06b7bfad8521",
    "published_at": "2026-12-24T11:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Handicap systems for mixed skill in streamed playthroughs with audiences: When feedback timing changes learning curves"
   },
   "handwashing-hygiene-infection-prevention": {
@@ -175402,7 +175348,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T06:58:18Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -282566,7 +282512,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T06:58:18Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286622,7 +286568,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T06:58:18Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -297348,7 +297294,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T06:58:18Z",
+   "checked_at": "2026-12-29T07:03:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

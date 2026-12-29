@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 03:58:18 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 04:03:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25445
+- catalogo_total: 23984
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 03:58:18 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20963
+- restantes: 19758
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20963
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 19758
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 03:58:18 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS harmonic-series-diverges-slowly-integral-tests-euler-constant
-- titulo: Why the Harmonic Series Diverges Slowly: Integral Tests, Euler Constants and Classroom Estimates
+### PASS handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing
+- titulo: Handicap systems for mixed skill in streamed playthroughs with audiences: When feedback timing changes learning curves
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/handicap-systems-for-mixed-skill-in-streamed-playthroughs-with-audiences-when-feedback-timing/
+- erro: nenhum
+
+### PASS adams-spectral-sequence-and-stable-homotopy-groups-of-spheres
+- titulo: Adams spectral sequence and stable homotopy groups of spheres
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/harmonic-series-diverges-slowly-integral-tests-euler-constant/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/adams-spectral-sequence-and-stable-homotopy-groups-of-spheres/
 - erro: nenhum
 
-### PASS bayes-theorem-medical-screening-base-rates-predictive-value
-- titulo: Bayes Theorem in Medical Screening: Base Rates, Sensitivity and Positive Predictive Value
+### PASS alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics
+- titulo: Alon combinatorial Nullstellensatz and polynomial method in combinatorics
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bayes-theorem-medical-screening-base-rates-predictive-value/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics/
 - erro: nenhum
 
-### PASS high-variability-phonetic-training-english-vowel-perception-learners
-- titulo: High-variability phonetic training for English vowel perception: talkers, feedback and transfer
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/high-variability-phonetic-training-english-vowel-perception-learners/
+### PASS anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories
+- titulo: Anosov closing lemma and periodic orbits near recurrent trajectories
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/anosov-closing-lemma-and-periodic-orbits-near-recurrent-trajectories/
 - erro: nenhum
 
-### PASS language-related-episodes-collaborative-writing-english-pairs
-- titulo: Language-related episodes in collaborative English writing: what pair talk reveals and teaches
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/language-related-episodes-collaborative-writing-english-pairs/
+### PASS arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds
+- titulo: Arnold conjecture and Hamiltonian periodic orbits on symplectic manifolds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/arnold-conjecture-and-hamiltonian-periodic-orbits-on-symplectic-manifolds/
 - erro: nenhum
 
-### PASS lexical-coverage-thresholds-english-reading-text-selection
-- titulo: Lexical coverage and English reading: choosing texts learners can actually understand
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/lexical-coverage-thresholds-english-reading-text-selection/
+### PASS aubry-mather-theory-and-minimizing-measures-on-torus-dynamics
+- titulo: Aubry Mather theory and minimizing measures on torus dynamics
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/aubry-mather-theory-and-minimizing-measures-on-torus-dynamics/
 - erro: nenhum
 
-### PASS willingness-to-communicate-english-classrooms-situational-confidence
-- titulo: Willingness to communicate in English classrooms: situational confidence, interlocutors and task design
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/willingness-to-communicate-english-classrooms-situational-confidence/
+### PASS balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models
+- titulo: Balog Szemeredi Gowers theorem and additive energy in graph models
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/balog-szemeredi-gowers-theorem-and-additive-energy-in-graph-models/
 - erro: nenhum
 
-### PASS nuclear-stress-english-information-focus-pronunciation-teaching
-- titulo: Nuclear stress in English: teaching prominence for new, given and contrastive information
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/nuclear-stress-english-information-focus-pronunciation-teaching/
+### PASS blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares
+- titulo: Blakers Massey theorem and connectivity of homotopy pushout squares
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/blakers-massey-theorem-and-connectivity-of-homotopy-pushout-squares/
 - erro: nenhum
 
-### PASS mekong-delta-subsidence-sediment-starvation-sea-level
-- titulo: Mekong Delta Subsidence, Sediment Starvation and Sea-Level Rise
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mekong-delta-subsidence-sediment-starvation-sea-level/
+### PASS bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics
+- titulo: Bourgain Furstenberg Katz Tao sum product estimates in arithmetic combinatorics
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics/
 - erro: nenhum
 
-### PASS lithium-brine-atacama-salt-flats-water-indigenous-territory
-- titulo: Lithium Brine in Atacama Salt Flats: Water and Indigenous Territory
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/lithium-brine-atacama-salt-flats-water-indigenous-territory/
+### PASS bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems
+- titulo: Bowen pressure and dimension theory in conformal dynamical systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bowen-pressure-and-dimension-theory-in-conformal-dynamical-systems/
 - erro: nenhum
 
-### PASS hour-of-the-star-macabea-rodrigo-narrator-lispector
-- titulo: The Hour of the Star: Macabéa, Rodrigo S. M., and the Ethics of Narrating a Poor Life
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/hour-of-the-star-macabea-rodrigo-narrator-lispector/
+### PASS cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups
+- titulo: Cauchy Davenport theorem and sumset lower bounds in cyclic groups
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cauchy-davenport-theorem-and-sumset-lower-bounds-in-cyclic-groups/
 - erro: nenhum
 
-### PASS tale-of-genji-heian-court-women-writing-murasaki
-- titulo: The Tale of Genji: Court Women, Waka Poems, and the Invention of Interior Life in Heian Japan
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/tale-of-genji-heian-court-women-writing-murasaki/
+### PASS chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems
+- titulo: Chevalley Warning theorem and zeros of polynomials over prime residue systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chevalley-warning-theorem-and-zeros-of-polynomials-over-prime-residue-systems/
 - erro: nenhum
 
-### PASS differential-privacy-epsilon-budgets-mechanisms-deployment
-- titulo: Differential Privacy, Epsilon Budgets and the Mechanisms Behind Private Data Analysis
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-epsilon-budgets-mechanisms-deployment/
+### PASS dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions
+- titulo: Dani Margulis linearization and recurrence estimates near cusp excursions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dani-margulis-linearization-and-recurrence-estimates-near-cusp-excursions/
 - erro: nenhum
 
-### PASS lsm-tree-storage-engines-compaction-amplification-tradeoffs
-- titulo: Log-Structured Merge Trees and the Compaction Trade-Offs of Modern Storage Engines
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-storage-engines-compaction-amplification-tradeoffs/
+### PASS donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections
+- titulo: Donaldson polynomial invariants and moduli spaces of anti self dual connections
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/donaldson-polynomial-invariants-and-moduli-spaces-of-anti-self-dual-connections/
 - erro: nenhum
 
-### PASS raft-consensus-leader-election-log-replication-understandability
-- titulo: Raft Consensus, Leader Election and the Understandability of Replicated Logs
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-consensus-leader-election-log-replication-understandability/
+### PASS eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras
+- titulo: Eilenberg Moore spectral sequence and Tor terms over graded algebras
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras/
 - erro: nenhum
 
-### PASS ebpf-kernel-extensions-verifier-safety-observability-security
-- titulo: eBPF Kernel Extensions, Verifier Safety and the New Observability Stack
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ebpf-kernel-extensions-verifier-safety-observability-security/
+### PASS erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic
+- titulo: Erdos Heilbronn problem and restricted sumsets in modular arithmetic
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/erdos-heilbronn-problem-and-restricted-sumsets-in-modular-arithmetic/
 - erro: nenhum
 
-### PASS franchised-leagues-fragile-spectacle-esports-professionalization
-- titulo: Franchised Leagues and Fragile Spectacle: The Professionalization of Esports after 2016
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/franchised-leagues-fragile-spectacle-esports-professionalization/
+### PASS freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory
+- titulo: Freudenthal suspension theorem and stable range in homotopy theory
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/freudenthal-suspension-theorem-and-stable-range-in-homotopy-theory/
 - erro: nenhum
 
-### PASS constraint-discovery-puzzle-game-design-rules-insight-fair-solutions
-- titulo: Constraint and Discovery in Puzzle Game Design: Rules, Insight and Fair Solutions
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/constraint-discovery-puzzle-game-design-rules-insight-fair-solutions/
-- erro: nenhum
-
-### PASS balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay
-- titulo: Balancing Asymmetric Multiplayer Games: Roles, Win Rates and Counterplay
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay/
+### PASS furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices
+- titulo: Furstenberg Kesten theorem and top Lyapunov exponent of random matrices
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/furstenberg-kesten-theorem-and-top-lyapunov-exponent-of-random-matrices/
 - erro: nenhum
