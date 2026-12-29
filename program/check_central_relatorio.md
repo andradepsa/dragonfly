@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 03:49:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 03:58:18 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 03:49:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20981
+- restantes: 20963
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20981
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20963
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 03:49:12 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS alarm-states-in-guard-patrols-in-virtual-reality-arcades-when-difficulty-spikes-teach-or-exclude
-- titulo: Alarm states in guard patrols in virtual reality arcades: When difficulty spikes teach or exclude
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/alarm-states-in-guard-patrols-in-virtual-reality-arcades-when-difficulty-spikes-teach-or-exclude/
-- erro: nenhum
-
-### PASS deckbuilding-thinning-synergy-card-removal-engine-design
-- titulo: Deckbuilding and dilution: thinning, synergy and card removal as engine design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/deckbuilding-thinning-synergy-card-removal-engine-design/
-- erro: nenhum
-
-### PASS fog-of-war-hidden-information-scouting-memory-decay
-- titulo: Fog of war and hidden information: scouting, memory decay and decisions under partial visibility
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-hidden-information-scouting-memory-decay/
-- erro: nenhum
-
-### PASS new-game-plus-replay-design-carried-power-remixed-encounters
-- titulo: New Game Plus and replay design: carried power, remixed encounters and second-run mastery
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/new-game-plus-replay-design-carried-power-remixed-encounters/
-- erro: nenhum
-
-### PASS cozy-games-safety-abundance-softness-care-design
-- titulo: Cozy play as a contract of care: safety, abundance and softness
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cozy-games-safety-abundance-softness-care-design/
-- erro: nenhum
-
-### PASS photo-mode-virtual-photography-free-camera-composition-community
-- titulo: Photo mode and virtual photography: free camera, composition and community in video games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/photo-mode-virtual-photography-free-camera-composition-community/
-- erro: nenhum
-
-### PASS simondon-metaphor-in-public-deliberation
-- titulo: Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/simondon-metaphor-in-public-deliberation/
-- erro: nenhum
-
-### PASS hitstop-freeze-frames-impact-feel-timing-readability-action-games
-- titulo: Hitstop and freeze frames: impact feel, timing and readability in action games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/hitstop-freeze-frames-impact-feel-timing-readability-action-games/
-- erro: nenhum
-
-### PASS size-changing-traversal-in-sports-simulation-leagues-how-memory-load-limits-strategic-depth
-- titulo: Size changing traversal in sports simulation leagues: How memory load limits strategic depth
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/size-changing-traversal-in-sports-simulation-leagues-how-memory-load-limits-strategic-depth/
-- erro: nenhum
-
-### PASS save-scumming-save-reload-design-randomness-failure-recovery-player-agency
-- titulo: Save-scumming and save/reload design: randomness, failure recovery and player agency in video games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/save-scumming-save-reload-design-randomness-failure-recovery-player-agency/
-- erro: nenhum
-
-### PASS medina-phenomenal-consciousness-in-therapeutic-settings
-- titulo: Medina on Phenomenal Consciousness In Therapeutic Settings: Arguments, Evidence and Implications
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/medina-phenomenal-consciousness-in-therapeutic-settings/
-- erro: nenhum
-
-### PASS first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help
-- titulo: The first ten minutes: tutorial and onboarding design, context-sensitive instruction, freedom and help on demand in video games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help/
-- erro: nenhum
-
-### PASS environmental-justice-ski-resorts-in-austria-in-scientific-practice
-- titulo: Environmental Justice among Ski Resorts in Austria In Scientific Practice: Concepts, Cases and Consequences
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/environmental-justice-ski-resorts-in-austria-in-scientific-practice/
-- erro: nenhum
-
-### PASS formation-tactics-in-sports-games-in-massively-multiplayer-raids-why-aesthetic-polish-changes
-- titulo: Formation tactics in sports games in massively multiplayer raids: Why aesthetic polish changes perceived fairness
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/formation-tactics-in-sports-games-in-massively-multiplayer-raids-why-aesthetic-polish-changes/
-- erro: nenhum
-
-### PASS blackjack-card-counting-in-mobile-puzzle-games-how-social-pressure-alters-optimal-play
-- titulo: Blackjack card counting in mobile puzzle games: How social pressure alters optimal play
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/blackjack-card-counting-in-mobile-puzzle-games-how-social-pressure-alters-optimal-play/
-- erro: nenhum
-
-### PASS weekly-mutator-rotations-in-hospital-play-therapy-sessions-how-translation-choices-alter-rule
-- titulo: Weekly mutator rotations in hospital play therapy sessions: How translation choices alter rule clarity
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/weekly-mutator-rotations-in-hospital-play-therapy-sessions-how-translation-choices-alter-rule/
-- erro: nenhum
-
-### PASS bribery-options-in-dialogue-in-senior-centre-game-afternoons-how-onboarding-hints-fade-without
-- titulo: Bribery options in dialogue in senior centre game afternoons: How onboarding hints fade without confusion
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/bribery-options-in-dialogue-in-senior-centre-game-afternoons-how-onboarding-hints-fade-without/
-- erro: nenhum
-
-### PASS benford-law-auditing-numbers-first-digits-scale-invariance
-- titulo: Benford Law in Auditing Numbers: First Digits, Scale Invariance and False Alarm Control
+### PASS harmonic-series-diverges-slowly-integral-tests-euler-constant
+- titulo: Why the Harmonic Series Diverges Slowly: Integral Tests, Euler Constants and Classroom Estimates
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/benford-law-auditing-numbers-first-digits-scale-invariance/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/harmonic-series-diverges-slowly-integral-tests-euler-constant/
+- erro: nenhum
+
+### PASS bayes-theorem-medical-screening-base-rates-predictive-value
+- titulo: Bayes Theorem in Medical Screening: Base Rates, Sensitivity and Positive Predictive Value
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bayes-theorem-medical-screening-base-rates-predictive-value/
+- erro: nenhum
+
+### PASS high-variability-phonetic-training-english-vowel-perception-learners
+- titulo: High-variability phonetic training for English vowel perception: talkers, feedback and transfer
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/high-variability-phonetic-training-english-vowel-perception-learners/
+- erro: nenhum
+
+### PASS language-related-episodes-collaborative-writing-english-pairs
+- titulo: Language-related episodes in collaborative English writing: what pair talk reveals and teaches
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/language-related-episodes-collaborative-writing-english-pairs/
+- erro: nenhum
+
+### PASS lexical-coverage-thresholds-english-reading-text-selection
+- titulo: Lexical coverage and English reading: choosing texts learners can actually understand
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/lexical-coverage-thresholds-english-reading-text-selection/
+- erro: nenhum
+
+### PASS willingness-to-communicate-english-classrooms-situational-confidence
+- titulo: Willingness to communicate in English classrooms: situational confidence, interlocutors and task design
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/willingness-to-communicate-english-classrooms-situational-confidence/
+- erro: nenhum
+
+### PASS nuclear-stress-english-information-focus-pronunciation-teaching
+- titulo: Nuclear stress in English: teaching prominence for new, given and contrastive information
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/nuclear-stress-english-information-focus-pronunciation-teaching/
+- erro: nenhum
+
+### PASS mekong-delta-subsidence-sediment-starvation-sea-level
+- titulo: Mekong Delta Subsidence, Sediment Starvation and Sea-Level Rise
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/mekong-delta-subsidence-sediment-starvation-sea-level/
+- erro: nenhum
+
+### PASS lithium-brine-atacama-salt-flats-water-indigenous-territory
+- titulo: Lithium Brine in Atacama Salt Flats: Water and Indigenous Territory
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lithium-brine-atacama-salt-flats-water-indigenous-territory/
+- erro: nenhum
+
+### PASS hour-of-the-star-macabea-rodrigo-narrator-lispector
+- titulo: The Hour of the Star: Macabéa, Rodrigo S. M., and the Ethics of Narrating a Poor Life
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/hour-of-the-star-macabea-rodrigo-narrator-lispector/
+- erro: nenhum
+
+### PASS tale-of-genji-heian-court-women-writing-murasaki
+- titulo: The Tale of Genji: Court Women, Waka Poems, and the Invention of Interior Life in Heian Japan
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/tale-of-genji-heian-court-women-writing-murasaki/
+- erro: nenhum
+
+### PASS differential-privacy-epsilon-budgets-mechanisms-deployment
+- titulo: Differential Privacy, Epsilon Budgets and the Mechanisms Behind Private Data Analysis
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-epsilon-budgets-mechanisms-deployment/
+- erro: nenhum
+
+### PASS lsm-tree-storage-engines-compaction-amplification-tradeoffs
+- titulo: Log-Structured Merge Trees and the Compaction Trade-Offs of Modern Storage Engines
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-storage-engines-compaction-amplification-tradeoffs/
+- erro: nenhum
+
+### PASS raft-consensus-leader-election-log-replication-understandability
+- titulo: Raft Consensus, Leader Election and the Understandability of Replicated Logs
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-consensus-leader-election-log-replication-understandability/
+- erro: nenhum
+
+### PASS ebpf-kernel-extensions-verifier-safety-observability-security
+- titulo: eBPF Kernel Extensions, Verifier Safety and the New Observability Stack
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ebpf-kernel-extensions-verifier-safety-observability-security/
+- erro: nenhum
+
+### PASS franchised-leagues-fragile-spectacle-esports-professionalization
+- titulo: Franchised Leagues and Fragile Spectacle: The Professionalization of Esports after 2016
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/franchised-leagues-fragile-spectacle-esports-professionalization/
+- erro: nenhum
+
+### PASS constraint-discovery-puzzle-game-design-rules-insight-fair-solutions
+- titulo: Constraint and Discovery in Puzzle Game Design: Rules, Insight and Fair Solutions
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/constraint-discovery-puzzle-game-design-rules-insight-fair-solutions/
+- erro: nenhum
+
+### PASS balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay
+- titulo: Balancing Asymmetric Multiplayer Games: Roles, Win Rates and Counterplay
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay/
 - erro: nenhum

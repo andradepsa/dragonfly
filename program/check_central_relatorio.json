@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 03:49:12 -03",
+  "gerado_em": "2026-12-29 03:58:18 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20981
+    "restantes": 20963
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20981",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20963",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,265 +142,265 @@
       ]
     },
     {
-      "slug": "alarm-states-in-guard-patrols-in-virtual-reality-arcades-when-difficulty-spikes-teach-or-exclude",
-      "title": "Alarm states in guard patrols in virtual reality arcades: When difficulty spikes teach or exclude",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/alarm-states-in-guard-patrols-in-virtual-reality-arcades-when-difficulty-spikes-teach-or-exclude/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "deckbuilding-thinning-synergy-card-removal-engine-design",
-      "title": "Deckbuilding and dilution: thinning, synergy and card removal as engine design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/deckbuilding-thinning-synergy-card-removal-engine-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fog-of-war-hidden-information-scouting-memory-decay",
-      "title": "Fog of war and hidden information: scouting, memory decay and decisions under partial visibility",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-hidden-information-scouting-memory-decay/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "new-game-plus-replay-design-carried-power-remixed-encounters",
-      "title": "New Game Plus and replay design: carried power, remixed encounters and second-run mastery",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/new-game-plus-replay-design-carried-power-remixed-encounters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cozy-games-safety-abundance-softness-care-design",
-      "title": "Cozy play as a contract of care: safety, abundance and softness",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cozy-games-safety-abundance-softness-care-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photo-mode-virtual-photography-free-camera-composition-community",
-      "title": "Photo mode and virtual photography: free camera, composition and community in video games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/photo-mode-virtual-photography-free-camera-composition-community/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "simondon-metaphor-in-public-deliberation",
-      "title": "Simondon on Metaphor In Public Deliberation: History, Meaning and Social Practice",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/simondon-metaphor-in-public-deliberation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hitstop-freeze-frames-impact-feel-timing-readability-action-games",
-      "title": "Hitstop and freeze frames: impact feel, timing and readability in action games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/hitstop-freeze-frames-impact-feel-timing-readability-action-games/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "size-changing-traversal-in-sports-simulation-leagues-how-memory-load-limits-strategic-depth",
-      "title": "Size changing traversal in sports simulation leagues: How memory load limits strategic depth",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/size-changing-traversal-in-sports-simulation-leagues-how-memory-load-limits-strategic-depth/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "save-scumming-save-reload-design-randomness-failure-recovery-player-agency",
-      "title": "Save-scumming and save/reload design: randomness, failure recovery and player agency in video games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/save-scumming-save-reload-design-randomness-failure-recovery-player-agency/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "medina-phenomenal-consciousness-in-therapeutic-settings",
-      "title": "Medina on Phenomenal Consciousness In Therapeutic Settings: Arguments, Evidence and Implications",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/medina-phenomenal-consciousness-in-therapeutic-settings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help",
-      "title": "The first ten minutes: tutorial and onboarding design, context-sensitive instruction, freedom and help on demand in video games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/first-ten-minutes-tutorial-onboarding-context-sensitive-instruction-freedom-help/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "environmental-justice-ski-resorts-in-austria-in-scientific-practice",
-      "title": "Environmental Justice among Ski Resorts in Austria In Scientific Practice: Concepts, Cases and Consequences",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/environmental-justice-ski-resorts-in-austria-in-scientific-practice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "formation-tactics-in-sports-games-in-massively-multiplayer-raids-why-aesthetic-polish-changes",
-      "title": "Formation tactics in sports games in massively multiplayer raids: Why aesthetic polish changes perceived fairness",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/formation-tactics-in-sports-games-in-massively-multiplayer-raids-why-aesthetic-polish-changes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blackjack-card-counting-in-mobile-puzzle-games-how-social-pressure-alters-optimal-play",
-      "title": "Blackjack card counting in mobile puzzle games: How social pressure alters optimal play",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/blackjack-card-counting-in-mobile-puzzle-games-how-social-pressure-alters-optimal-play/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "weekly-mutator-rotations-in-hospital-play-therapy-sessions-how-translation-choices-alter-rule",
-      "title": "Weekly mutator rotations in hospital play therapy sessions: How translation choices alter rule clarity",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/weekly-mutator-rotations-in-hospital-play-therapy-sessions-how-translation-choices-alter-rule/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bribery-options-in-dialogue-in-senior-centre-game-afternoons-how-onboarding-hints-fade-without",
-      "title": "Bribery options in dialogue in senior centre game afternoons: How onboarding hints fade without confusion",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/bribery-options-in-dialogue-in-senior-centre-game-afternoons-how-onboarding-hints-fade-without/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "benford-law-auditing-numbers-first-digits-scale-invariance",
-      "title": "Benford Law in Auditing Numbers: First Digits, Scale Invariance and False Alarm Control",
+      "slug": "harmonic-series-diverges-slowly-integral-tests-euler-constant",
+      "title": "Why the Harmonic Series Diverges Slowly: Integral Tests, Euler Constants and Classroom Estimates",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/benford-law-auditing-numbers-first-digits-scale-invariance/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/harmonic-series-diverges-slowly-integral-tests-euler-constant/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bayes-theorem-medical-screening-base-rates-predictive-value",
+      "title": "Bayes Theorem in Medical Screening: Base Rates, Sensitivity and Positive Predictive Value",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bayes-theorem-medical-screening-base-rates-predictive-value/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "high-variability-phonetic-training-english-vowel-perception-learners",
+      "title": "High-variability phonetic training for English vowel perception: talkers, feedback and transfer",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/high-variability-phonetic-training-english-vowel-perception-learners/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "language-related-episodes-collaborative-writing-english-pairs",
+      "title": "Language-related episodes in collaborative English writing: what pair talk reveals and teaches",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-related-episodes-collaborative-writing-english-pairs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lexical-coverage-thresholds-english-reading-text-selection",
+      "title": "Lexical coverage and English reading: choosing texts learners can actually understand",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/lexical-coverage-thresholds-english-reading-text-selection/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "willingness-to-communicate-english-classrooms-situational-confidence",
+      "title": "Willingness to communicate in English classrooms: situational confidence, interlocutors and task design",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/willingness-to-communicate-english-classrooms-situational-confidence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nuclear-stress-english-information-focus-pronunciation-teaching",
+      "title": "Nuclear stress in English: teaching prominence for new, given and contrastive information",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/nuclear-stress-english-information-focus-pronunciation-teaching/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mekong-delta-subsidence-sediment-starvation-sea-level",
+      "title": "Mekong Delta Subsidence, Sediment Starvation and Sea-Level Rise",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mekong-delta-subsidence-sediment-starvation-sea-level/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lithium-brine-atacama-salt-flats-water-indigenous-territory",
+      "title": "Lithium Brine in Atacama Salt Flats: Water and Indigenous Territory",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lithium-brine-atacama-salt-flats-water-indigenous-territory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hour-of-the-star-macabea-rodrigo-narrator-lispector",
+      "title": "The Hour of the Star: Macabéa, Rodrigo S. M., and the Ethics of Narrating a Poor Life",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/hour-of-the-star-macabea-rodrigo-narrator-lispector/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tale-of-genji-heian-court-women-writing-murasaki",
+      "title": "The Tale of Genji: Court Women, Waka Poems, and the Invention of Interior Life in Heian Japan",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/tale-of-genji-heian-court-women-writing-murasaki/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "differential-privacy-epsilon-budgets-mechanisms-deployment",
+      "title": "Differential Privacy, Epsilon Budgets and the Mechanisms Behind Private Data Analysis",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-epsilon-budgets-mechanisms-deployment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lsm-tree-storage-engines-compaction-amplification-tradeoffs",
+      "title": "Log-Structured Merge Trees and the Compaction Trade-Offs of Modern Storage Engines",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-storage-engines-compaction-amplification-tradeoffs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "raft-consensus-leader-election-log-replication-understandability",
+      "title": "Raft Consensus, Leader Election and the Understandability of Replicated Logs",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-consensus-leader-election-log-replication-understandability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ebpf-kernel-extensions-verifier-safety-observability-security",
+      "title": "eBPF Kernel Extensions, Verifier Safety and the New Observability Stack",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ebpf-kernel-extensions-verifier-safety-observability-security/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "franchised-leagues-fragile-spectacle-esports-professionalization",
+      "title": "Franchised Leagues and Fragile Spectacle: The Professionalization of Esports after 2016",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/franchised-leagues-fragile-spectacle-esports-professionalization/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "constraint-discovery-puzzle-game-design-rules-insight-fair-solutions",
+      "title": "Constraint and Discovery in Puzzle Game Design: Rules, Insight and Fair Solutions",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/constraint-discovery-puzzle-game-design-rules-insight-fair-solutions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay",
+      "title": "Balancing Asymmetric Multiplayer Games: Roles, Win Rates and Counterplay",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
