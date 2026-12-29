@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 06:04:11 -03",
+  "gerado_em": "2026-12-29 06:11:50 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25490,
+    "catalogo_total": 25492,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20738
+    "restantes": 20722
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20738",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20722",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,250 +142,10 @@
       ]
     },
     {
-      "slug": "fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus",
-      "title": "Fynbos fire return intervals and protea seed banks near Hermanus",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gibber-plain-pavement-and-opal-workings-near-coober-pedy",
-      "title": "Gibber plain pavement and opal workings near Coober Pedy",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gibber-plain-pavement-and-opal-workings-near-coober-pedy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj",
-      "title": "Haor basin flash floods and boro rice harvests near Sunamganj",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "laterite-plateau-runoff-and-millet-fields-near-niamey",
-      "title": "Laterite plateau runoff and millet fields near Niamey",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-runoff-and-millet-fields-near-niamey/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oak-montado-shade-and-cork-stripping-cycles-near-evora",
-      "title": "Oak montado shade and cork stripping cycles near Evora",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/oak-montado-shade-and-cork-stripping-cycles-near-evora/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "outwash-sandur-channels-below-vatnajokull-near-skaftafell",
-      "title": "Outwash sandur channels below Vatnajokull near Skaftafell",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/outwash-sandur-channels-below-vatnajokull-near-skaftafell/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paramo-cushion-plants-and-frailejon-rosettes-near-papallacta",
-      "title": "Paramo cushion plants and frailejon rosettes near Papallacta",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/paramo-cushion-plants-and-frailejon-rosettes-near-papallacta/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raised-bog-pool-patterns-and-peat-cutting-near-parnu",
-      "title": "Raised bog pool patterns and peat cutting near Parnu",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/raised-bog-pool-patterns-and-peat-cutting-near-parnu/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "recession-farming-on-shrinking-lake-margins-near-bol",
-      "title": "Recession farming on shrinking lake margins near Bol",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/recession-farming-on-shrinking-lake-margins-near-bol/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles",
-      "title": "Salt marsh grazing and flamingo lagoons in the Camargue near Arles",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spiny-forest-clearing-and-zebu-grazing-near-toliara",
-      "title": "Spiny forest clearing and zebu grazing near Toliara",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/spiny-forest-clearing-and-zebu-grazing-near-toliara/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok",
-      "title": "Succulent Karoo quartz patches and dwarf shrub grazing near Springbok",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk",
-      "title": "Thermokarst lake drainage on permafrost lowlands near Yakutsk",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tidal-flat-cockle-beds-and-mussel-banks-near-harlingen",
-      "title": "Tidal flat cockle beds and mussel banks near Harlingen",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tidal-flat-cockle-beds-and-mussel-banks-near-harlingen/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu",
-      "title": "Zambezi floodplain oxbow fisheries and reed fences near Mongu",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro",
-      "title": "Salt pan evaporation ponds and wader roosts near Aveiro",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aardvark-tongue-mucus-harvesting-ants-from-termite-mounds",
-      "title": "Aardvark tongue mucus harvesting ants from termite mounds",
+      "slug": "arapaima-scale-armour-resisting-piranha-tooth-punctures",
+      "title": "Arapaima scale armour resisting piranha tooth punctures",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/aardvark-tongue-mucus-harvesting-ants-from-termite-mounds/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/arapaima-scale-armour-resisting-piranha-tooth-punctures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +157,250 @@
       "erros": []
     },
     {
-      "slug": "anisoptera-nymph-labial-mask-shooting-toward-pond-prey",
-      "title": "Anisoptera nymph labial mask shooting toward pond prey",
+      "slug": "basilisk-lizard-toe-fringes-running-across-pond-surfaces",
+      "title": "Basilisk lizard toe fringes running across pond surfaces",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/anisoptera-nymph-labial-mask-shooting-toward-pond-prey/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/basilisk-lizard-toe-fringes-running-across-pond-surfaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bristlecone-pine-resin-ducts-enduring-millennial-drought-stress",
+      "title": "Bristlecone pine resin ducts enduring millennial drought stress",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-resin-ducts-enduring-millennial-drought-stress/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cassowary-casque-pushing-through-dense-rainforest-undergrowth",
+      "title": "Cassowary casque pushing through dense rainforest undergrowth",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cassowary-casque-pushing-through-dense-rainforest-undergrowth/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ceratioid-lure-symbionts-glowing-in-abyssal-darkness",
+      "title": "Ceratioid lure symbionts glowing in abyssal darkness",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ceratioid-lure-symbionts-glowing-in-abyssal-darkness/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coast-redwood-fog-drip-harvesting-through-needle-canopies",
+      "title": "Coast redwood fog drip harvesting through needle canopies",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coast-redwood-fog-drip-harvesting-through-needle-canopies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coconut-crab-claw-force-cracking-hard-pandanus-nuts",
+      "title": "Coconut crab claw force cracking hard pandanus nuts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coconut-crab-claw-force-cracking-hard-pandanus-nuts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cuckoo-chick-eviction-pushing-host-eggs-over-nest-rims",
+      "title": "Cuckoo chick eviction pushing host eggs over nest rims",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cuckoo-chick-eviction-pushing-host-eggs-over-nest-rims/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "earthworm-calciferous-glands-neutralising-acidic-leaf-litter-meals",
+      "title": "Earthworm calciferous glands neutralising acidic leaf litter meals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/earthworm-calciferous-glands-neutralising-acidic-leaf-litter-meals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "elephant-infrasound-communication-through-ground-borne-vibrations",
+      "title": "Elephant infrasound communication through ground borne vibrations",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/elephant-infrasound-communication-through-ground-borne-vibrations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fratercula-beak-grooves-gripping-rows-of-sand-eels",
+      "title": "Fratercula beak grooves gripping rows of sand eels",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/fratercula-beak-grooves-gripping-rows-of-sand-eels/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "geobacter-nanowire-pili-conducting-electrons-to-iron-minerals",
+      "title": "Geobacter nanowire pili conducting electrons to iron minerals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/geobacter-nanowire-pili-conducting-electrons-to-iron-minerals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "giant-lobelia-rosette-insulation-against-nightly-frost-cycles",
+      "title": "Giant lobelia rosette insulation against nightly frost cycles",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/giant-lobelia-rosette-insulation-against-nightly-frost-cycles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gila-monster-venom-peptides-slowing-gut-emptying-after-meals",
+      "title": "Gila monster venom peptides slowing gut emptying after meals",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/gila-monster-venom-peptides-slowing-gut-emptying-after-meals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hammerhead-cephalofoil-electroreceptor-spacing-widening-sensory-swath",
+      "title": "Hammerhead cephalofoil electroreceptor spacing widening sensory swath",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hammerhead-cephalofoil-electroreceptor-spacing-widening-sensory-swath/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "harpy-eagle-talon-grip-exerting-crushing-pressure-on-sloths",
+      "title": "Harpy eagle talon grip exerting crushing pressure on sloths",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/harpy-eagle-talon-grip-exerting-crushing-pressure-on-sloths/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hawk-moth-proboscis-uncoiling-into-deep-orchid-spurs",
+      "title": "Hawk moth proboscis uncoiling into deep orchid spurs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hawk-moth-proboscis-uncoiling-into-deep-orchid-spurs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hellbender-skin-folds-absorbing-oxygen-in-cold-streams",
+      "title": "Hellbender skin folds absorbing oxygen in cold streams",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hellbender-skin-folds-absorbing-oxygen-in-cold-streams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

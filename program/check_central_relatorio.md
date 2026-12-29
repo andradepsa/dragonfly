@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 06:04:11 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 06:11:50 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25490
+- catalogo_total: 25492
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 06:04:11 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20738
+- restantes: 20722
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20738
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20722
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 06:04:11 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus
-- titulo: Fynbos fire return intervals and protea seed banks near Hermanus
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus/
-- erro: nenhum
-
-### PASS gibber-plain-pavement-and-opal-workings-near-coober-pedy
-- titulo: Gibber plain pavement and opal workings near Coober Pedy
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/gibber-plain-pavement-and-opal-workings-near-coober-pedy/
-- erro: nenhum
-
-### PASS haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj
-- titulo: Haor basin flash floods and boro rice harvests near Sunamganj
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj/
-- erro: nenhum
-
-### PASS laterite-plateau-runoff-and-millet-fields-near-niamey
-- titulo: Laterite plateau runoff and millet fields near Niamey
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-runoff-and-millet-fields-near-niamey/
-- erro: nenhum
-
-### PASS oak-montado-shade-and-cork-stripping-cycles-near-evora
-- titulo: Oak montado shade and cork stripping cycles near Evora
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/oak-montado-shade-and-cork-stripping-cycles-near-evora/
-- erro: nenhum
-
-### PASS outwash-sandur-channels-below-vatnajokull-near-skaftafell
-- titulo: Outwash sandur channels below Vatnajokull near Skaftafell
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/outwash-sandur-channels-below-vatnajokull-near-skaftafell/
-- erro: nenhum
-
-### PASS paramo-cushion-plants-and-frailejon-rosettes-near-papallacta
-- titulo: Paramo cushion plants and frailejon rosettes near Papallacta
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/paramo-cushion-plants-and-frailejon-rosettes-near-papallacta/
-- erro: nenhum
-
-### PASS raised-bog-pool-patterns-and-peat-cutting-near-parnu
-- titulo: Raised bog pool patterns and peat cutting near Parnu
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/raised-bog-pool-patterns-and-peat-cutting-near-parnu/
-- erro: nenhum
-
-### PASS recession-farming-on-shrinking-lake-margins-near-bol
-- titulo: Recession farming on shrinking lake margins near Bol
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/recession-farming-on-shrinking-lake-margins-near-bol/
-- erro: nenhum
-
-### PASS salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles
-- titulo: Salt marsh grazing and flamingo lagoons in the Camargue near Arles
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles/
-- erro: nenhum
-
-### PASS spiny-forest-clearing-and-zebu-grazing-near-toliara
-- titulo: Spiny forest clearing and zebu grazing near Toliara
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/spiny-forest-clearing-and-zebu-grazing-near-toliara/
-- erro: nenhum
-
-### PASS succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok
-- titulo: Succulent Karoo quartz patches and dwarf shrub grazing near Springbok
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok/
-- erro: nenhum
-
-### PASS thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk
-- titulo: Thermokarst lake drainage on permafrost lowlands near Yakutsk
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk/
-- erro: nenhum
-
-### PASS tidal-flat-cockle-beds-and-mussel-banks-near-harlingen
-- titulo: Tidal flat cockle beds and mussel banks near Harlingen
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tidal-flat-cockle-beds-and-mussel-banks-near-harlingen/
-- erro: nenhum
-
-### PASS zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu
-- titulo: Zambezi floodplain oxbow fisheries and reed fences near Mongu
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu/
-- erro: nenhum
-
-### PASS salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro
-- titulo: Salt pan evaporation ponds and wader roosts near Aveiro
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro/
-- erro: nenhum
-
-### PASS aardvark-tongue-mucus-harvesting-ants-from-termite-mounds
-- titulo: Aardvark tongue mucus harvesting ants from termite mounds
+### PASS arapaima-scale-armour-resisting-piranha-tooth-punctures
+- titulo: Arapaima scale armour resisting piranha tooth punctures
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/aardvark-tongue-mucus-harvesting-ants-from-termite-mounds/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/arapaima-scale-armour-resisting-piranha-tooth-punctures/
 - erro: nenhum
 
-### PASS anisoptera-nymph-labial-mask-shooting-toward-pond-prey
-- titulo: Anisoptera nymph labial mask shooting toward pond prey
+### PASS basilisk-lizard-toe-fringes-running-across-pond-surfaces
+- titulo: Basilisk lizard toe fringes running across pond surfaces
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/anisoptera-nymph-labial-mask-shooting-toward-pond-prey/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/basilisk-lizard-toe-fringes-running-across-pond-surfaces/
+- erro: nenhum
+
+### PASS bristlecone-pine-resin-ducts-enduring-millennial-drought-stress
+- titulo: Bristlecone pine resin ducts enduring millennial drought stress
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-resin-ducts-enduring-millennial-drought-stress/
+- erro: nenhum
+
+### PASS cassowary-casque-pushing-through-dense-rainforest-undergrowth
+- titulo: Cassowary casque pushing through dense rainforest undergrowth
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cassowary-casque-pushing-through-dense-rainforest-undergrowth/
+- erro: nenhum
+
+### PASS ceratioid-lure-symbionts-glowing-in-abyssal-darkness
+- titulo: Ceratioid lure symbionts glowing in abyssal darkness
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ceratioid-lure-symbionts-glowing-in-abyssal-darkness/
+- erro: nenhum
+
+### PASS coast-redwood-fog-drip-harvesting-through-needle-canopies
+- titulo: Coast redwood fog drip harvesting through needle canopies
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/coast-redwood-fog-drip-harvesting-through-needle-canopies/
+- erro: nenhum
+
+### PASS coconut-crab-claw-force-cracking-hard-pandanus-nuts
+- titulo: Coconut crab claw force cracking hard pandanus nuts
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/coconut-crab-claw-force-cracking-hard-pandanus-nuts/
+- erro: nenhum
+
+### PASS cuckoo-chick-eviction-pushing-host-eggs-over-nest-rims
+- titulo: Cuckoo chick eviction pushing host eggs over nest rims
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cuckoo-chick-eviction-pushing-host-eggs-over-nest-rims/
+- erro: nenhum
+
+### PASS earthworm-calciferous-glands-neutralising-acidic-leaf-litter-meals
+- titulo: Earthworm calciferous glands neutralising acidic leaf litter meals
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/earthworm-calciferous-glands-neutralising-acidic-leaf-litter-meals/
+- erro: nenhum
+
+### PASS elephant-infrasound-communication-through-ground-borne-vibrations
+- titulo: Elephant infrasound communication through ground borne vibrations
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/elephant-infrasound-communication-through-ground-borne-vibrations/
+- erro: nenhum
+
+### PASS fratercula-beak-grooves-gripping-rows-of-sand-eels
+- titulo: Fratercula beak grooves gripping rows of sand eels
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/fratercula-beak-grooves-gripping-rows-of-sand-eels/
+- erro: nenhum
+
+### PASS geobacter-nanowire-pili-conducting-electrons-to-iron-minerals
+- titulo: Geobacter nanowire pili conducting electrons to iron minerals
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/geobacter-nanowire-pili-conducting-electrons-to-iron-minerals/
+- erro: nenhum
+
+### PASS giant-lobelia-rosette-insulation-against-nightly-frost-cycles
+- titulo: Giant lobelia rosette insulation against nightly frost cycles
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/giant-lobelia-rosette-insulation-against-nightly-frost-cycles/
+- erro: nenhum
+
+### PASS gila-monster-venom-peptides-slowing-gut-emptying-after-meals
+- titulo: Gila monster venom peptides slowing gut emptying after meals
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/gila-monster-venom-peptides-slowing-gut-emptying-after-meals/
+- erro: nenhum
+
+### PASS hammerhead-cephalofoil-electroreceptor-spacing-widening-sensory-swath
+- titulo: Hammerhead cephalofoil electroreceptor spacing widening sensory swath
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hammerhead-cephalofoil-electroreceptor-spacing-widening-sensory-swath/
+- erro: nenhum
+
+### PASS harpy-eagle-talon-grip-exerting-crushing-pressure-on-sloths
+- titulo: Harpy eagle talon grip exerting crushing pressure on sloths
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/harpy-eagle-talon-grip-exerting-crushing-pressure-on-sloths/
+- erro: nenhum
+
+### PASS hawk-moth-proboscis-uncoiling-into-deep-orchid-spurs
+- titulo: Hawk moth proboscis uncoiling into deep orchid spurs
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hawk-moth-proboscis-uncoiling-into-deep-orchid-spurs/
+- erro: nenhum
+
+### PASS hellbender-skin-folds-absorbing-oxygen-in-cold-streams
+- titulo: Hellbender skin folds absorbing oxygen in cold streams
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hellbender-skin-folds-absorbing-oxygen-in-cold-streams/
 - erro: nenhum
