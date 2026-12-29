@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 04:24:51 -03",
+  "gerado_em": "2026-12-29 04:33:12 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25462,
+    "catalogo_total": 25467,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20890
+    "restantes": 20877
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20890",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20877",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,160 +142,10 @@
       ]
     },
     {
-      "slug": "sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride",
-      "title": "Sair bem and the wedding cake surviving a bumpy van ride",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sem-problema-and-the-clerk-changing-a-ticket-without-a-fee",
-      "title": "Sem problema and the clerk changing a ticket without a fee",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sem-problema-and-the-clerk-changing-a-ticket-without-a-fee/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train",
-      "title": "Sentir falta and the migrant hearing a hometown accent on a train",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck",
-      "title": "Ter frio and the swimmer shivering on a windy pool deck",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels",
-      "title": "Ter pressa and the courier weaving through market crowds with parcels",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away",
-      "title": "Voltar para casa and the sailor seeing harbour lights after months away",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-direita-and-the-driver-turning-beside-a-bakery-at-a-junction",
-      "title": "A direita and the driver turning beside a bakery at a junction",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-direita-and-the-driver-turning-beside-a-bakery-at-a-junction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fora-de-and-the-dog-waiting-beyond-a-school-gate",
-      "title": "Fora de and the dog waiting beyond a school gate",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fora-de-and-the-dog-waiting-beyond-a-school-gate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tudo-bem-and-the-neighbour-answering-a-greeting-over-a-fence",
-      "title": "Tudo bem and the neighbour answering a greeting over a fence",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tudo-bem-and-the-neighbour-answering-a-greeting-over-a-fence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ultima-vez-and-the-elder-locking-a-shop-after-forty-years",
-      "title": "Ultima vez and the elder locking a shop after forty years",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ultima-vez-and-the-elder-locking-a-shop-after-forty-years/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery",
-      "title": "After she had counted the till she locked the shop in routines at a corner grocery",
+      "slug": "it-has-been-raining-since-dawn-in-reports-from-a-moorland-weather-station",
+      "title": "It has been raining since dawn in reports from a moorland weather station",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/it-has-been-raining-since-dawn-in-reports-from-a-moorland-weather-station/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio",
-      "title": "By the time the kiln cools the glaze will have settled in notes from a pottery studio",
+      "slug": "it-was-the-night-porter-who-found-the-keys-in-reports-from-a-railway-hotel",
+      "title": "It was the night porter who found the keys in reports from a railway hotel",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/it-was-the-night-porter-who-found-the-keys-in-reports-from-a-railway-hotel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock",
-      "title": "Cannot lift the crate let alone carry it in refusals at a warehouse dock",
+      "slug": "only-after-the-frost-lifted-did-seedlings-emerge-in-logs-from-a-rooftop-greenhouse",
+      "title": "Only after the frost lifted did seedlings emerge in logs from a rooftop greenhouse",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/only-after-the-frost-lifted-did-seedlings-emerge-in-logs-from-a-rooftop-greenhouse/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk",
-      "title": "Could you tell me where the archive is in requests at a county library desk",
+      "slug": "rather-than-queue-twice-she-bought-both-tickets-in-choices-at-a-ferry-terminal",
+      "title": "Rather than queue twice she bought both tickets in choices at a ferry terminal",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/rather-than-queue-twice-she-bought-both-tickets-in-choices-at-a-ferry-terminal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath",
-      "title": "He paused to tie his bootlace in walks along a canal towpath",
+      "slug": "she-is-used-to-rising-before-dawn-in-routines-of-a-dairy-farmer",
+      "title": "She is used to rising before dawn in routines of a dairy farmer",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/she-is-used-to-rising-before-dawn-in-routines-of-a-dairy-farmer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "he-prefers-cycling-to-driving-in-habits-of-a-district-nurse",
-      "title": "He prefers cycling to driving in habits of a district nurse",
+      "slug": "she-whispered-so-that-the-baby-would-sleep-in-evenings-at-a-terraced-house",
+      "title": "She whispered so that the baby would sleep in evenings at a terraced house",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/he-prefers-cycling-to-driving-in-habits-of-a-district-nurse/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/she-whispered-so-that-the-baby-would-sleep-in-evenings-at-a-terraced-house/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper",
-      "title": "If the hall were larger we would invite the whole street in plans for a harvest supper",
+      "slug": "swimming-before-breakfast-cleared-her-head-in-routines-at-a-lakeside-hostel",
+      "title": "Swimming before breakfast cleared her head in routines at a lakeside hostel",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/swimming-before-breakfast-cleared-her-head-in-routines-at-a-lakeside-hostel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +247,160 @@
       "erros": []
     },
     {
-      "slug": "if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club",
-      "title": "If the map had been clearer we would not have missed the ford in recollections of a walking club",
+      "slug": "take-a-torch-in-case-the-lane-floods-in-advice-from-a-hill-farmer",
+      "title": "Take a torch in case the lane floods in advice from a hill farmer",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/take-a-torch-in-case-the-lane-floods-in-advice-from-a-hill-farmer/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-bridge-is-said-to-date-from-roman-times-in-guidebooks-at-a-river-crossing",
+      "title": "The bridge is said to date from Roman times in guidebooks at a river crossing",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-bridge-is-said-to-date-from-roman-times-in-guidebooks-at-a-river-crossing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-train-stops-at-milltown-does-it-not-in-questions-on-a-branch-line-platform",
+      "title": "The train stops at Milltown does it not in questions on a branch line platform",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-train-stops-at-milltown-does-it-not-in-questions-on-a-branch-line-platform/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-twins-blamed-each-other-for-the-broken-gate-in-quarrels-on-a-farm-lane",
+      "title": "The twins blamed each other for the broken gate in quarrels on a farm lane",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-twins-blamed-each-other-for-the-broken-gate-in-quarrels-on-a-farm-lane/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "unless-the-wind-drops-the-boats-stay-ashore-in-briefings-at-a-sailing-club",
+      "title": "Unless the wind drops the boats stay ashore in briefings at a sailing club",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/unless-the-wind-drops-the-boats-stay-ashore-in-briefings-at-a-sailing-club/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "watch-out-the-ladder-is-going-to-slip-in-warnings-at-a-theatre-workshop",
+      "title": "Watch out the ladder is going to slip in warnings at a theatre workshop",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/watch-out-the-ladder-is-going-to-slip-in-warnings-at-a-theatre-workshop/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "what-the-stew-needs-is-another-hour-in-advice-from-a-canteen-cook",
+      "title": "What the stew needs is another hour in advice from a canteen cook",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/what-the-stew-needs-is-another-hour-in-advice-from-a-canteen-cook/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-more-the-choir-rehearses-the-steadier-the-harmony-in-evenings-at-a-parish-hall",
+      "title": "The more the choir rehearses the steadier the harmony in evenings at a parish hall",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-more-the-choir-rehearses-the-steadier-the-harmony-in-evenings-at-a-parish-hall/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "whose-umbrella-drips-beside-the-door-in-questions-at-a-lost-property-office",
+      "title": "Whose umbrella drips beside the door in questions at a lost property office",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/whose-umbrella-drips-beside-the-door-in-questions-at-a-lost-property-office/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "as-soon-as-the-dough-rises-we-light-the-oven-in-mornings-at-a-bakery-yard",
+      "title": "As soon as the dough rises we light the oven in mornings at a bakery yard",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/as-soon-as-the-dough-rises-we-light-the-oven-in-mornings-at-a-bakery-yard/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-footprints-must-have-faded-overnight-in-guesses-by-a-beach-warden",
+      "title": "The footprints must have faded overnight in guesses by a beach warden",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/the-footprints-must-have-faded-overnight-in-guesses-by-a-beach-warden/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
