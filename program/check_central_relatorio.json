@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 13:16:20 -03",
+  "gerado_em": "2026-12-29 13:28:24 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25825,
+    "catalogo_total": 25827,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,379 +14,379 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20516
+    "restantes": 20493
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20516",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20493",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "seadragon-concealment-appendages-swaying-among-kelp-canopy-growth",
-      "title": "Seadragon concealment appendages swaying among kelp canopy growth",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seadragon-concealment-appendages-swaying-among-kelp-canopy-growth/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats",
-      "title": "Seagrass meadow carbon burial beneath dense rhizome mats",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadow-carbon-burial-beneath-dense-rhizome-mats/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shipworm-gut-symbionts-digesting-cellulose-from-bored-timber",
-      "title": "Shipworm gut symbionts digesting cellulose from bored timber",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shipworm-gut-symbionts-digesting-cellulose-from-bored-timber/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "silkworm-silk-protein-spinning-through-spinneret-duct-alignment",
-      "title": "Silkworm silk protein spinning through spinneret duct alignment",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/silkworm-silk-protein-spinning-through-spinneret-duct-alignment/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths",
-      "title": "Slime mould plasmodium network optimisation seeking shortest food paths",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/slime-mould-plasmodium-network-optimisation-seeking-shortest-food-paths/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "smut-fungus-galls-replacing-cereal-grains-with-spore-masses",
-      "title": "Smut fungus galls replacing cereal grains with spore masses",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/smut-fungus-galls-replacing-cereal-grains-with-spore-masses/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "snowshoe-hare-winter-whitening-under-photoperiod-control-signals",
-      "title": "Snowshoe hare winter whitening under photoperiod control signals",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snowshoe-hare-winter-whitening-under-photoperiod-control-signals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly",
-      "title": "Squid chromatophore radial muscles expanding pigment sacs rapidly",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/squid-chromatophore-radial-muscles-expanding-pigment-sacs-rapidly/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "synanceia-venom-spines-injecting-toxins-through-dorsal-grooves",
-      "title": "Synanceia venom spines injecting toxins through dorsal grooves",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/synanceia-venom-spines-injecting-toxins-through-dorsal-grooves/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "syngnathus-male-brood-pouch-nutrient-transfer-to-embryos",
-      "title": "Syngnathus male brood pouch nutrient transfer to embryos",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/syngnathus-male-brood-pouch-nutrient-transfer-to-embryos/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tunicate-siphon-currents-and-cellulose-tunic-construction",
-      "title": "Tunicate siphon currents and cellulose tunic construction",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tunicate-siphon-currents-and-cellulose-tunic-construction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport",
-      "title": "Wolf spider maternal egg sac carrying and spiderling transport",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wolf-spider-maternal-egg-sac-carrying-and-spiderling-transport/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wollemi-pine-coppice-shoots-resprouting-after-blaze-damage",
-      "title": "Wollemi pine coppice shoots resprouting after blaze damage",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-coppice-shoots-resprouting-after-blaze-damage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress",
-      "title": "Yeast cell aggregation settling protecting cells from ethanol stress",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/yeast-cell-aggregation-settling-protecting-cells-from-ethanol-stress/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crinoid-feather-arms-trapping-plankton-from-passing-currents",
-      "title": "Crinoid feather arms trapping plankton from passing currents",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/crinoid-feather-arms-trapping-plankton-from-passing-currents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "endophyte-fungi-colonising-leaves-without-visible-disease-symptoms",
-      "title": "Endophyte fungi colonising leaves without visible disease symptoms",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/endophyte-fungi-colonising-leaves-without-visible-disease-symptoms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "giant-clam-mantle-iridocytes-scattering-light-to-symbionts",
-      "title": "Giant clam mantle iridocytes scattering light to symbionts",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/giant-clam-mantle-iridocytes-scattering-light-to-symbionts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "katydid-ear-tympana-tuning-ultrasound-bat-detection-sensitivity",
-      "title": "Katydid ear tympana tuning ultrasound bat detection sensitivity",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/katydid-ear-tympana-tuning-ultrasound-bat-detection-sensitivity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kelp-holdfast-anchoring-blades-against-storm-wave-drag",
-      "title": "Kelp holdfast anchoring blades against storm wave drag",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/kelp-holdfast-anchoring-blades-against-storm-wave-drag/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "plecoptera-nymph-gill-tufts-extracting-oxygen-from-cold-rapids",
-      "title": "Plecoptera nymph gill tufts extracting oxygen from cold rapids",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/plecoptera-nymph-gill-tufts-extracting-oxygen-from-cold-rapids/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polar-bear-guard-hairs-scattering-light-over-black-skin",
-      "title": "Polar bear guard hairs scattering light over black skin",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/polar-bear-guard-hairs-scattering-light-over-black-skin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quorum-sensing-autoinducers-coordinating-bacterial-luminescence-gene-expression",
-      "title": "Quorum sensing autoinducers coordinating bacterial luminescence gene expression",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/quorum-sensing-autoinducers-coordinating-bacterial-luminescence-gene-expression/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sand-dollar-lunule-slots-stabilising-bodies-in-surf-zones",
-      "title": "Sand dollar lunule slots stabilising bodies in surf zones",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sand-dollar-lunule-slots-stabilising-bodies-in-surf-zones/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sea-anemone-pedal-disc-adhesion-resisting-wave-surge-forces",
-      "title": "Sea anemone pedal disc adhesion resisting wave surge forces",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-anemone-pedal-disc-adhesion-resisting-wave-surge-forces/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anselm-argues-being-beside-a-painter-sketching-an-unseen-tower",
-      "title": "Anselm argues being beside a painter sketching an unseen tower",
+      "slug": "aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam",
+      "title": "Aquinas and natural law beside a miller judging a broken dam",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-argues-being-beside-a-painter-sketching-an-unseen-tower/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/aquinas-and-natural-law-beside-a-miller-judging-a-broken-dam/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square",
+      "title": "Arendt and action beside neighbours debating a new well in a town square",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-and-action-beside-neighbours-debating-a-new-well-in-a-town-square/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road",
+      "title": "Beauvoir and freedom beside a cyclist repairing a puncture on a country road",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-and-freedom-beside-a-cyclist-repairing-a-puncture-on-a-country-road/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream",
+      "title": "Dewey and experience beside children building a dam in a schoolyard stream",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dewey-and-experience-beside-children-building-a-dam-in-a-schoolyard-stream/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden",
+      "title": "Epicurus sharing bread and olives with neighbours in a walled garden",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/epicurus-sharing-bread-and-olives-with-neighbours-in-a-walled-garden/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons",
+      "title": "Foucault and discipline beside a school porter ringing bells between lessons",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/foucault-and-discipline-beside-a-school-porter-ringing-bells-between-lessons/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks",
+      "title": "Heidegger and care beside a signalman watching fog cover the tracks",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/heidegger-and-care-beside-a-signalman-watching-fog-cover-the-tracks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river",
+      "title": "Heraclitus and becoming beside a ferryman poling across a brown river",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/heraclitus-and-becoming-beside-a-ferryman-poling-across-a-brown-river/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them",
+      "title": "Husserl and bracketing beside a botanist sketching leaves without naming them",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/husserl-and-bracketing-beside-a-botanist-sketching-leaves-without-naming-them/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse",
+      "title": "James and the will to believe beside a mountaineer crossing a crevasse",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/james-and-the-will-to-believe-beside-a-mountaineer-crossing-a-crevasse/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock",
+      "title": "Kant and autonomy beside a clockmaker regulating a tower clock",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kant-and-autonomy-beside-a-clockmaker-regulating-a-tower-clock/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours",
+      "title": "Kierkegaard and despair beside a clerk copying ledgers after hours",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak",
+      "title": "Levinas and the face beside a nurse washing a patient who cannot speak",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges",
+      "title": "Locke and property beside a gardener enclosing a common plot with hedges",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds",
+      "title": "Marcus Aurelius and mortality beside a camp surgeon dressing wounds",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/marcus-aurelius-and-mortality-beside-a-camp-surgeon-dressing-wounds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy",
+      "title": "Marx and alienation beside a seamstress sewing coats she cannot buy",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/marx-and-alienation-beside-a-seamstress-sewing-coats-she-cannot-buy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mill-and-liberty-beside-a-bookseller-shelving-banned-pamphlets",
+      "title": "Mill and liberty beside a bookseller shelving banned pamphlets",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/mill-and-liberty-beside-a-bookseller-shelving-banned-pamphlets/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nozick-and-entitlement-beside-a-beachcomber-gathering-shells-at-low-tide",
+      "title": "Nozick and entitlement beside a beachcomber gathering shells at low tide",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nozick-and-entitlement-beside-a-beachcomber-gathering-shells-at-low-tide/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parmenides-and-being-beside-a-mason-squaring-a-granite-block",
+      "title": "Parmenides and being beside a mason squaring a granite block",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/parmenides-and-being-beside-a-mason-squaring-a-granite-block/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peirce-and-inquiry-beside-a-telegraph-operator-decoding-a-garbled-message",
+      "title": "Peirce and inquiry beside a telegraph operator decoding a garbled message",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/peirce-and-inquiry-beside-a-telegraph-operator-decoding-a-garbled-message/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seneca-and-anger-beside-a-scribe-copying-decrees-before-dusk",
+      "title": "Seneca and anger beside a scribe copying decrees before dusk",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/seneca-and-anger-beside-a-scribe-copying-decrees-before-dusk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spinoza-and-substance-beside-a-lens-grinder-polishing-glass-discs",
+      "title": "Spinoza and substance beside a lens grinder polishing glass discs",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/spinoza-and-substance-beside-a-lens-grinder-polishing-glass-discs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "butler-and-gender-beside-tailors-measuring-suits-for-a-stage-production",
+      "title": "Butler and gender beside tailors measuring suits for a stage production",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/butler-and-gender-beside-tailors-measuring-suits-for-a-stage-production/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "descartes-and-the-cogito-beside-a-watchmaker-dismantling-a-broken-movement",
+      "title": "Descartes and the cogito beside a watchmaker dismantling a broken movement",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/descartes-and-the-cogito-beside-a-watchmaker-dismantling-a-broken-movement/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hegel-and-lordship-beside-a-valet-laying-out-clothes-at-dawn",
+      "title": "Hegel and lordship beside a valet laying out clothes at dawn",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/hegel-and-lordship-beside-a-valet-laying-out-clothes-at-dawn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
