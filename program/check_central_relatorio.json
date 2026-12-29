@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 00:45:01 -03",
+  "gerado_em": "2026-12-29 00:49:49 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25055,
+    "catalogo_total": 25087,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,274 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21083
+    "restantes": 21090
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21083",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21090",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "publishing-in-english-citation-advantage-and-scholars-writing-in-other-languages",
-      "title": "Publishing in English, Citation Advantage and Scholars Writing in Other Languages",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/publishing-in-english-citation-advantage-and-scholars-writing-in-other-languages/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "conditional-sentences-beyond-the-three-textbook-types-in-spoken-advice",
-      "title": "Conditional Sentences Beyond the Three Textbook Types in Spoken Advice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/conditional-sentences-beyond-the-three-textbook-types-in-spoken-advice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "indian-english-polite-formulas-and-bureaucratic-correspondence",
-      "title": "Indian English, Polite Formulas and Bureaucratic Correspondence",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/indian-english-polite-formulas-and-bureaucratic-correspondence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pronunciation-dictionaries-ipa-symbols-and-learner-autonomy",
-      "title": "Pronunciation Dictionaries, IPA Symbols and Learner Autonomy",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pronunciation-dictionaries-ipa-symbols-and-learner-autonomy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "south-african-english-multilingual-cities-and-school-language-policy",
-      "title": "South African English, Multilingual Cities and School Language Policy",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/south-african-english-multilingual-cities-and-school-language-policy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tourism-english-hospitality-scripts-and-encounters-with-difference",
-      "title": "Tourism English, Hospitality Scripts and Encounters with Difference",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tourism-english-hospitality-scripts-and-encounters-with-difference/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "academic-vocabulary-coverage-and-the-threshold-for-reading-journal-articles",
-      "title": "Academic Vocabulary Coverage and the Threshold for Reading Journal Articles",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/academic-vocabulary-coverage-and-the-threshold-for-reading-journal-articles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "canadian-english-spelling-choices-and-proximity-to-american-media",
-      "title": "Canadian English, Spelling Choices and Proximity to American Media",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/canadian-english-spelling-choices-and-proximity-to-american-media/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "idioms-of-the-body-in-sports-commentary-and-health-advice",
-      "title": "Idioms of the Body in Sports Commentary and Health Advice",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/idioms-of-the-body-in-sports-commentary-and-health-advice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "poetry-in-the-language-classroom-sound-patterns-and-memorisation",
-      "title": "Poetry in the Language Classroom, Sound Patterns and Memorisation",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/poetry-in-the-language-classroom-sound-patterns-and-memorisation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "museum-labels-accessible-language-and-layers-of-interpretation",
-      "title": "Museum Labels, Accessible Language and Layers of Interpretation",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/museum-labels-accessible-language-and-layers-of-interpretation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-degree-adverbs-gradable-ungradable-adjectives",
-      "title": "English Degree Adverbs with Gradable and Ungradable Adjectives",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-degree-adverbs-gradable-ungradable-adjectives/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-ellipsis-short-answers-coordinated-clauses",
-      "title": "English Ellipsis in Short Answers and Coordinated Clauses for Fluency",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-ellipsis-short-answers-coordinated-clauses/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-quantifiers-few-little-plenty-scope-usage",
-      "title": "English Quantifiers Few Little and Plenty and Scope in Usage",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-quantifiers-few-little-plenty-scope-usage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "language-policy-mother-tongue-schooling-and-early-english-exposure",
-      "title": "Language Policy, Mother-Tongue Schooling and Early English Exposure",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-policy-mother-tongue-schooling-and-early-english-exposure/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene",
-      "title": "2-Bromobutane elimination with potassium tert-butoxide favouring the less substituted alkene",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/2-bromobutane-elimination-with-potassium-tert-butoxide-favouring-the-less-substituted-alkene/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers",
-      "title": "HKUST-1 copper trimesate framework porosity from paddlewheel nodes and carboxylate linkers",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acadian-aboiteau-dikes-grand-pre",
-      "title": "Acadian Aboiteau Dikes and Marshland Farming at Grand Pre",
+      "slug": "esmeraldas-afro-indigenous-zambo-polity",
+      "title": "Esmeraldas and the Afro Indigenous Zambo Polity on the Ecuadorian Coast",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/acadian-aboiteau-dikes-grand-pre/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/esmeraldas-afro-indigenous-zambo-polity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "belfast-dock-strike-jim-larkin-1907",
-      "title": "Jim Larkin and the Belfast Dock Strike of 1907",
+      "slug": "florentine-calimala-guild-wool-finishing",
+      "title": "The Florentine Calimala Guild and the Finishing of Imported Wool Cloth",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/belfast-dock-strike-jim-larkin-1907/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/florentine-calimala-guild-wool-finishing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "bisbee-deportation-arizona-copper-miners-1917",
-      "title": "The Bisbee Deportation and the Expulsion of Arizona Copper Miners in 1917",
+      "slug": "fort-mose-free-black-militia-florida",
+      "title": "Fort Mose and the Free Black Militia Defending Spanish Florida",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bisbee-deportation-arizona-copper-miners-1917/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fort-mose-free-black-militia-florida/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "cananea-copper-strike-sonora-1906",
-      "title": "The Cananea Copper Strike and Cross-Border Repression in Sonora in 1906",
+      "slug": "fountains-abbey-cistercian-sheep-granges",
+      "title": "Fountains Abbey Granges and the Yorkshire Cistercian Wool Trade",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cananea-copper-strike-sonora-1906/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fountains-abbey-cistercian-sheep-granges/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "caral-supe-valley-circular-plazas",
-      "title": "Caral Circular Plazas and Cotton Exchange in the Supe Valley",
+      "slug": "garifuna-deportation-roatan-st-vincent",
+      "title": "Garifuna Deportation from St Vincent to Roatan Island",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/caral-supe-valley-circular-plazas/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/garifuna-deportation-roatan-st-vincent/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "chilembwe-uprising-nyasaland-providence-mission",
-      "title": "John Chilembwe and the 1915 Nyasaland Uprising",
+      "slug": "ghent-weavers-revolt-artevelde-years",
+      "title": "Ghent Weavers and the Artevelde Revolt Against the Count of Flanders",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chilembwe-uprising-nyasaland-providence-mission/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ghent-weavers-revolt-artevelde-years/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "cienaga-banana-massacre-united-fruit-1928",
-      "title": "Banana Workers and the Cienaga Massacre in Colombia in 1928",
+      "slug": "guam-chamorro-mission-san-vitores",
+      "title": "The Spanish Mission among Chamorro Communities on Guam",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cienaga-banana-massacre-united-fruit-1928/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/guam-chamorro-mission-san-vitores/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +128,265 @@
       "erros": []
     },
     {
-      "slug": "enriquillo-rebellion-hispaniola-mountain-refuge",
-      "title": "Enriquillo and the Taino Mountain Rebellion in Colonial Hispaniola",
+      "slug": "hoi-an-japanese-merchant-quarter-shuinsen",
+      "title": "Japanese Shuinsen Merchants in the Hoi An Merchant Quarter",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/enriquillo-rebellion-hispaniola-mountain-refuge/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hoi-an-japanese-merchant-quarter-shuinsen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "iquique-santa-maria-nitrate-miners-massacre",
+      "title": "Nitrate Miners and the Santa Maria School Massacre at Iquique in 1907",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/iquique-santa-maria-nitrate-miners-massacre/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jaja-opobo-palm-oil-monopoly",
+      "title": "King Jaja of Opobo and the Palm Oil Monopoly",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/jaja-opobo-palm-oil-monopoly/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jang-bogo-cheonghaejin-wando-sea-base",
+      "title": "Jang Bogo and the Cheonghaejin Sea Base on Wando",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/jang-bogo-cheonghaejin-wando-sea-base/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lyon-canuts-silk-weavers-1831",
+      "title": "Lyon Canuts Silk Weavers and the Insurrection of November 1831",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lyon-canuts-silk-weavers-1831/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "matsumae-domain-ainu-ezo-trade-posts",
+      "title": "Matsumae Domain Trading Posts and Ainu Exchange in Ezo",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/matsumae-domain-ainu-ezo-trade-posts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mkwawa-hehe-resistance-german-east-africa",
+      "title": "Chief Mkwawa and Hehe Resistance to German Rule",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mkwawa-hehe-resistance-german-east-africa/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mocha-coffee-port-yemen-red-sea",
+      "title": "Mocha and the Yemeni Coffee Trade on the Red Sea",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mocha-coffee-port-yemen-red-sea/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "moshoeshoe-thaba-bosiu-basotho-kingdom",
+      "title": "Moshoeshoe Builds the Basotho Kingdom at Thaba Bosiu",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/moshoeshoe-thaba-bosiu-basotho-kingdom/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nana-asmau-yan-taru-women-teachers",
+      "title": "Nana Asmau and the Yan Taru Women Teachers of Sokoto",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nana-asmau-yan-taru-women-teachers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oaxaca-cochineal-mixtec-producers-trade",
+      "title": "Oaxaca Cochineal and Mixtec Producers in the Atlantic Dye Trade",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-mixtec-producers-trade/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "caucasus-mountain-pastures-transhumance-land-abandonment-georgia",
+      "title": "Caucasus Mountain Pastures Transhumance and Land Abandonment in Georgia",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/caucasus-mountain-pastures-transhumance-land-abandonment-georgia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tatra-mountains-avalanches-tourism-safety-forest-change-slovakia",
+      "title": "Tatra Mountains Avalanches Tourism Safety and Forest Change in Slovakia",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tatra-mountains-avalanches-tourism-safety-forest-change-slovakia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zagros-oak-forests-drought-dust-rural-livelihoods-iran",
+      "title": "Zagros Oak Forests Drought Dust and Rural Livelihoods in Iran",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/zagros-oak-forests-drought-dust-rural-livelihoods-iran/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "freelance-translators-and-reputation-scores-on-digital-marketplaces",
+      "title": "Freelance Translators and Reputation Scores on Digital Marketplaces",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/freelance-translators-and-reputation-scores-on-digital-marketplaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks",
+      "title": "Rubber Erasers and Pencil Marks: Abrasion, Smearing and School Desks",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-get-passive-adversity-informal-spoken-narratives",
+      "title": "English Get Passive for Adversity in Informal Spoken Narratives",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-get-passive-adversity-informal-spoken-narratives/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-modal-perfect-deduction-past-events-evidence",
+      "title": "English Modal Perfect Deduction about Past Events and Evidence",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-modal-perfect-deduction-past-events-evidence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
