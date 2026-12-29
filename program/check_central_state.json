@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 25490,
   "checked_total": 24472,
-  "failed": 19733,
-  "passed": 4739,
+  "failed": 19715,
+  "passed": 4757,
   "remaining_never_checked": 1018,
-  "updated_at": "2026-12-29T08:57:15Z"
+  "updated_at": "2026-12-29T09:04:11Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4183,15 +4183,12 @@
   },
   "aardvark-tongue-mucus-harvesting-ants-from-termite-mounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/aardvark-tongue-mucus-harvesting-ants-from-termite-mounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/aardvark-tongue-mucus-harvesting-ants-from-termite-mounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/aardvark-tongue-mucus-harvesting-ants-from-termite-mounds/"
-   ],
+   "errors": [],
    "fingerprint": "30954ed0b62da818",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aardvark tongue mucus harvesting ants from termite mounds"
   },
   "abacate-ahuacatl-avocado-name-journey": {
@@ -13662,7 +13659,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T08:57:15Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -16356,15 +16353,12 @@
   },
   "anisoptera-nymph-labial-mask-shooting-toward-pond-prey": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/anisoptera-nymph-labial-mask-shooting-toward-pond-prey/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/anisoptera-nymph-labial-mask-shooting-toward-pond-prey/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/anisoptera-nymph-labial-mask-shooting-toward-pond-prey/"
-   ],
+   "errors": [],
    "fingerprint": "b3a6c5e0e489f017",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anisoptera nymph labial mask shooting toward pond prey"
   },
   "anita-malfatti-1917-exhibition-lobato-paranoia-review": {
@@ -31524,7 +31518,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T08:57:15Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111138,7 +111132,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T08:57:15Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -122256,15 +122250,12 @@
   },
   "fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fynbos-fire-return-intervals-and-protea-seed-banks-near-hermanus/"
-   ],
+   "errors": [],
    "fingerprint": "4a53cebe48cabfdf",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fynbos fire return intervals and protea seed banks near Hermanus"
   },
   "fynbos-invasive-pine-clearing-water-yield": {
@@ -126672,15 +126663,12 @@
   },
   "gibber-plain-pavement-and-opal-workings-near-coober-pedy": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/gibber-plain-pavement-and-opal-workings-near-coober-pedy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/gibber-plain-pavement-and-opal-workings-near-coober-pedy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/gibber-plain-pavement-and-opal-workings-near-coober-pedy/"
-   ],
+   "errors": [],
    "fingerprint": "f70c67f50b5c90b6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gibber plain pavement and opal workings near Coober Pedy"
   },
   "gibberellin-aleurone-amylase-barley-seed-germination": {
@@ -135811,15 +135799,12 @@
   },
   "haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/haor-basin-flash-floods-and-boro-rice-harvests-near-sunamganj/"
-   ],
+   "errors": [],
    "fingerprint": "1e1ced6fdd00c171",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Haor basin flash floods and boro rice harvests near Sunamganj"
   },
   "happiness-wellbeing-meaning-relationships": {
@@ -160762,15 +160747,12 @@
   },
   "laterite-plateau-runoff-and-millet-fields-near-niamey": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-runoff-and-millet-fields-near-niamey/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-runoff-and-millet-fields-near-niamey/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-runoff-and-millet-fields-near-niamey/"
-   ],
+   "errors": [],
    "fingerprint": "4e682dbdae93a8fd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laterite plateau runoff and millet fields near Niamey"
   },
   "latex-paint-coalescence-film-formation-chemistry-review": {
@@ -174982,7 +174964,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T08:57:15Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -194090,15 +194072,12 @@
   },
   "oak-montado-shade-and-cork-stripping-cycles-near-evora": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/oak-montado-shade-and-cork-stripping-cycles-near-evora/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/oak-montado-shade-and-cork-stripping-cycles-near-evora/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/oak-montado-shade-and-cork-stripping-cycles-near-evora/"
-   ],
+   "errors": [],
    "fingerprint": "e75cbceab8bf08ee",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oak montado shade and cork stripping cycles near Evora"
   },
   "oasis-effect-advection-irrigated-landscapes": {
@@ -199593,15 +199572,12 @@
   },
   "outwash-sandur-channels-below-vatnajokull-near-skaftafell": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/outwash-sandur-channels-below-vatnajokull-near-skaftafell/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/outwash-sandur-channels-below-vatnajokull-near-skaftafell/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/outwash-sandur-channels-below-vatnajokull-near-skaftafell/"
-   ],
+   "errors": [],
    "fingerprint": "86f8ac0f6dfc8646",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Outwash sandur channels below Vatnajokull near Skaftafell"
   },
   "ouvi-dizer-que-and-the-report-that-names-the-ear-but-not-the-source": {
@@ -201992,15 +201968,12 @@
   },
   "paramo-cushion-plants-and-frailejon-rosettes-near-papallacta": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/paramo-cushion-plants-and-frailejon-rosettes-near-papallacta/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/paramo-cushion-plants-and-frailejon-rosettes-near-papallacta/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/paramo-cushion-plants-and-frailejon-rosettes-near-papallacta/"
-   ],
+   "errors": [],
    "fingerprint": "b664296fa20b3880",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paramo cushion plants and frailejon rosettes near Papallacta"
   },
   "paramo-frailejon-water-regulation-andes": {
@@ -225820,15 +225793,12 @@
   },
   "raised-bog-pool-patterns-and-peat-cutting-near-parnu": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/raised-bog-pool-patterns-and-peat-cutting-near-parnu/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/raised-bog-pool-patterns-and-peat-cutting-near-parnu/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/raised-bog-pool-patterns-and-peat-cutting-near-parnu/"
-   ],
+   "errors": [],
    "fingerprint": "d79f3405db9320aa",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raised bog pool patterns and peat cutting near Parnu"
   },
   "raised-fields-at-tiwanaku-draining-frost-from-highland-potato-plots": {
@@ -227676,15 +227646,12 @@
   },
   "recession-farming-on-shrinking-lake-margins-near-bol": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/recession-farming-on-shrinking-lake-margins-near-bol/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/recession-farming-on-shrinking-lake-margins-near-bol/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/recession-farming-on-shrinking-lake-margins-near-bol/"
-   ],
+   "errors": [],
    "fingerprint": "d721ded7df17b1a2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Recession farming on shrinking lake margins near Bol"
   },
   "rechargeable-remote-control-batteries-winter-cold-voltage-sag-review": {
@@ -240704,15 +240671,12 @@
   },
   "salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/salt-marsh-grazing-and-flamingo-lagoons-in-the-camargue-near-arles/"
-   ],
+   "errors": [],
    "fingerprint": "e71805e8f8a5f00b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salt marsh grazing and flamingo lagoons in the Camargue near Arles"
   },
   "salt-marsh-lateral-erosion-wave-attenuation-restoration": {
@@ -240743,15 +240707,12 @@
   },
   "salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/salt-pan-evaporation-ponds-and-wader-roosts-near-aveiro/"
-   ],
+   "errors": [],
    "fingerprint": "ab7b8ee110e2514e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salt pan evaporation ponds and wader roosts near Aveiro"
   },
   "salt-pan-workers-raking-crystals-under-a-fierce-summer-sun": {
@@ -261799,15 +261760,12 @@
   },
   "spiny-forest-clearing-and-zebu-grazing-near-toliara": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/spiny-forest-clearing-and-zebu-grazing-near-toliara/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/spiny-forest-clearing-and-zebu-grazing-near-toliara/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/spiny-forest-clearing-and-zebu-grazing-near-toliara/"
-   ],
+   "errors": [],
    "fingerprint": "8485d5e27b5c8b07",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spiny forest clearing and zebu grazing near Toliara"
   },
   "spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader": {
@@ -268248,15 +268206,12 @@
   },
   "succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok/"
-   ],
+   "errors": [],
    "fingerprint": "2e7cc9813946cfe9",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Succulent Karoo quartz patches and dwarf shrub grazing near Springbok"
   },
   "such-a-warm-welcome-that-strangers-stayed-in-a-border-town-inn": {
@@ -278238,15 +278193,12 @@
   },
   "thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/thermokarst-lake-drainage-on-permafrost-lowlands-near-yakutsk/"
-   ],
+   "errors": [],
    "fingerprint": "291da4f11c82754a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermokarst lake drainage on permafrost lowlands near Yakutsk"
   },
   "thermokarst-subsidence-under-roads-in-yakutia-permafrost-country": {
@@ -279273,15 +279225,12 @@
   },
   "tidal-flat-cockle-beds-and-mussel-banks-near-harlingen": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tidal-flat-cockle-beds-and-mussel-banks-near-harlingen/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tidal-flat-cockle-beds-and-mussel-banks-near-harlingen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tidal-flat-cockle-beds-and-mussel-banks-near-harlingen/"
-   ],
+   "errors": [],
    "fingerprint": "18e2ed5bfee315a6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tidal flat cockle beds and mussel banks near Harlingen"
   },
   "tidal-lagoon-sluice-generation-windows": {
@@ -281861,7 +281810,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T08:57:15Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285911,7 +285860,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T08:57:15Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296616,7 +296565,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T08:57:15Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -303014,15 +302963,12 @@
   },
   "zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:04:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/zambezi-floodplain-oxbow-fisheries-and-reed-fences-near-mongu/"
-   ],
+   "errors": [],
    "fingerprint": "4a2daf9aba0833d0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zambezi floodplain oxbow fisheries and reed fences near Mongu"
   },
   "zambezi-kariba-cahora-bassa-floodplain": {
