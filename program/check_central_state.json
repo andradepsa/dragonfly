@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25509,
+  "catalog_total": 25512,
   "checked_total": 24472,
-  "failed": 19589,
-  "passed": 4883,
-  "remaining_never_checked": 1037,
-  "updated_at": "2026-12-29T10:03:57Z"
+  "failed": 19571,
+  "passed": 4901,
+  "remaining_never_checked": 1040,
+  "updated_at": "2026-12-29T10:11:59Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -729,15 +729,12 @@
   },
   "a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago/"
-   ],
+   "errors": [],
    "fingerprint": "cd9cc1490659a890",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A city struck by white blindness in a novel by Jose Saramago"
   },
   "a-class-testing-whether-background-music-helps-or-hinders-homework": {
@@ -1226,15 +1223,12 @@
   },
   "a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson/"
-   ],
+   "errors": [],
    "fingerprint": "d4725a3e5b6b2f5b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A fly interposing at a deathbed in a poem by Emily Dickinson"
   },
   "a-football-scout-overlooks-girls-training-on-the-same-muddy-pitch-as-boys": {
@@ -13653,7 +13647,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T10:03:57Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -14555,15 +14549,12 @@
   },
   "an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar/"
-   ],
+   "errors": [],
    "fingerprint": "8fded880d700cf9c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An axolotl watching visitors through aquarium glass in a story by Julio Cortazar"
   },
   "an-elderly-woman-without-documents-claims-her-benefit-after-a-legal-aid-drive": {
@@ -27367,15 +27358,12 @@
   },
   "backflushing-an-espresso-machine-group-head-weekly": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/backflushing-an-espresso-machine-group-head-weekly/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/backflushing-an-espresso-machine-group-head-weekly/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/backflushing-an-espresso-machine-group-head-weekly/"
-   ],
+   "errors": [],
    "fingerprint": "73f4d61960f4de79",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Backflushing an espresso machine group head weekly"
   },
   "backgammon-doubling-cube-decisions-offering-accepting-and-beavering-the-cube": {
@@ -31479,7 +31467,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T10:03:57Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111006,7 +110994,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T10:03:57Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -135585,15 +135573,12 @@
   },
   "hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann/"
-   ],
+   "errors": [],
    "fingerprint": "8120e4e5cb0cbcc8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hans Castorp lingering in a mountain sanatorium in The Magic Mountain by Thomas Mann"
   },
   "hans-castorp-staying-seven-years-above-a-sanatorium-valley": {
@@ -152617,15 +152602,12 @@
   },
   "janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston/"
-   ],
+   "errors": [],
    "fingerprint": "ea2d435dcc5f4cc2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Janie Crawford beneath a blossoming pear tree in a novel by Zora Neale Hurston"
   },
   "janie-pear-tree-horizon-and-a-hurricane-in-their-eyes-were-watching-god": {
@@ -153180,15 +153162,12 @@
   },
   "jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin/"
-   ],
+   "errors": [],
    "fingerprint": "ab8f6ec75fef66a0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jia Baoyu carrying a magic jade at birth in Dream of the Red Chamber by Cao Xueqin"
   },
   "jingle-lyric-repetition-in-running-club-briefings": {
@@ -158877,15 +158856,12 @@
   },
   "lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare/"
-   ],
+   "errors": [],
    "fingerprint": "b3b04cde6e9a3ab6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lady Macbeth rubbing imagined blood from her hands in a tragedy by William Shakespeare"
   },
   "laennec-stethoscope-auscultation-paris-1816-1819": {
@@ -174757,7 +174733,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T10:03:57Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -178988,15 +178964,12 @@
   },
   "meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus/"
-   ],
+   "errors": [],
    "fingerprint": "ae1825c26eeccfaf",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Meursault facing glare on an Algerian beach in The Stranger by Albert Camus"
   },
   "meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly": {
@@ -194061,15 +194034,12 @@
   },
   "oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov/"
-   ],
+   "errors": [],
    "fingerprint": "741e379d00d4f251",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oblomov receiving visitors from his sofa in a novel by Ivan Goncharov"
   },
   "oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey": {
@@ -201181,15 +201151,12 @@
   },
   "paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri/"
-   ],
+   "errors": [],
    "fingerprint": "a2e323c81c725b14",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paolo and Francesca circling on infernal winds in the Inferno by Dante Alighieri"
   },
   "paper-acid-hydrolysis-cellulose-depolymerisation-in-archive-storage": {
@@ -234706,15 +234673,12 @@
   },
   "riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa/"
-   ],
+   "errors": [],
    "fingerprint": "4afb9dfbe28ba545",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Riobaldo recounting jagunco campaigns by a river in a novel by Joao Guimaraes Rosa"
   },
   "riobamba-marsupial-frog-dorsal-pouch-brooding-pouch-development": {
@@ -236881,15 +236845,12 @@
   },
   "roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre/"
-   ],
+   "errors": [],
    "fingerprint": "3fdfc1fd8762840e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Roquentin staring at a chestnut root in Nausea by Jean Paul Sartre"
   },
   "roraima-guyana-border-rupununi-cattle-1904-1966": {
@@ -237099,15 +237060,12 @@
   },
   "rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi/"
-   ],
+   "errors": [],
    "fingerprint": "80645285b19815e1",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rostam recognising a dying son too late in the Shahnameh by Ferdowsi"
   },
   "rosy-boa-slow-nocturnal-hunting-along-rock-crevices-canyon-walls-boulder-piles-and-desert-scrub": {
@@ -238156,15 +238114,12 @@
   },
   "rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi/"
-   ],
+   "errors": [],
    "fingerprint": "d0820715915a37c7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rumi hearing separation in a reed flute in the Masnavi by Jalaluddin Rumi"
   },
   "ruminant-foregut-fermentation-cellulose-digestion": {
@@ -240890,15 +240845,12 @@
   },
   "sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes/"
-   ],
+   "errors": [],
    "fingerprint": "8323fdaa6a932f71",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sancho Panza governing a supposed island in a novel by Miguel de Cervantes"
   },
   "sanctuary-municipal-identity-cards-city-services": {
@@ -242449,15 +242401,12 @@
   },
   "scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights/"
-   ],
+   "errors": [],
    "fingerprint": "a5742b2d93808e17",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scheherazade pausing a tale at daybreak in One Thousand and One Nights"
   },
   "schelling-nature-philosophy-potencies-organism-productivity": {
@@ -272299,15 +272248,12 @@
   },
   "tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin/"
-   ],
+   "errors": [],
    "fingerprint": "f83e8844ea100f67",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tatyana Larina writing a confession by candlelight in Eugene Onegin by Alexander Pushkin"
   },
   "tau-lepton-anomalous-magnetic-moment-sensitivity-in-ultra-peripheral-heavy-ion-collisions": {
@@ -281462,7 +281408,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T10:03:57Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285506,7 +285452,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T10:03:57Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296202,7 +296148,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T10:03:57Z",
+   "checked_at": "2026-12-29T10:11:59Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

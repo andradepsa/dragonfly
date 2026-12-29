@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 07:03:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 07:11:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25509
+- catalogo_total: 25512
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 07:03:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20631
+- restantes: 20616
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20631
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20616
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 07:03:57 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS widowers-learning-cookery-together-around-a-community-kitchen-stove
-- titulo: Widowers learning cookery together around a community kitchen stove
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/widowers-learning-cookery-together-around-a-community-kitchen-stove/
-- erro: nenhum
-
-### PASS archivists-tying-baptism-registers-with-tape-in-a-stone-vault
-- titulo: Archivists tying baptism registers with tape in a stone vault
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/archivists-tying-baptism-registers-with-tape-in-a-stone-vault/
-- erro: nenhum
-
-### PASS basket-makers-soaking-willow-withies-beside-a-slow-chalk-stream
-- titulo: Basket makers soaking willow withies beside a slow chalk stream
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/basket-makers-soaking-willow-withies-beside-a-slow-chalk-stream/
-- erro: nenhum
-
-### PASS foster-parents-exchanging-school-news-at-a-playground-gate-each-afternoon
-- titulo: Foster parents exchanging school news at a playground gate each afternoon
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/foster-parents-exchanging-school-news-at-a-playground-gate-each-afternoon/
-- erro: nenhum
-
-### PASS probation-workers-knocking-on-doors-during-evening-home-visits-in-estates
-- titulo: Probation workers knocking on doors during evening home visits in estates
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/probation-workers-knocking-on-doors-during-evening-home-visits-in-estates/
-- erro: nenhum
-
-### PASS warders-unlocking-landing-gates-inside-a-victorian-prison-wing-at-dawn
-- titulo: Warders unlocking landing gates inside a Victorian prison wing at dawn
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/warders-unlocking-landing-gates-inside-a-victorian-prison-wing-at-dawn/
-- erro: nenhum
-
-### PASS ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun
-- titulo: Ah Q turning a beating into a spiritual victory in a novella by Lu Xun
+### PASS hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann
+- titulo: Hans Castorp lingering in a mountain sanatorium in The Magic Mountain by Thomas Mann
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-lingering-in-a-mountain-sanatorium-in-the-magic-mountain-by-thomas-mann/
 - erro: nenhum
 
-### PASS alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll
-- titulo: Alice following a waistcoated rabbit underground in a tale by Lewis Carroll
+### PASS janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston
+- titulo: Janie Crawford beneath a blossoming pear tree in a novel by Zora Neale Hurston
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/alice-following-a-waistcoated-rabbit-underground-in-a-tale-by-lewis-carroll/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston/
 - erro: nenhum
 
-### PASS bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville
-- titulo: Bartleby refusing tasks behind a screen in a story by Herman Melville
+### PASS jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin
+- titulo: Jia Baoyu carrying a magic jade at birth in Dream of the Red Chamber by Cao Xueqin
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bartleby-refusing-tasks-behind-a-screen-in-a-story-by-herman-melville/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin/
 - erro: nenhum
 
-### PASS candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire
-- titulo: Candide resolving to cultivate a garden in a tale by Voltaire
+### PASS lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare
+- titulo: Lady Macbeth rubbing imagined blood from her hands in a tragedy by William Shakespeare
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/candide-resolving-to-cultivate-a-garden-in-a-tale-by-voltaire/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/lady-macbeth-rubbing-imagined-blood-from-her-hands-in-a-tragedy-by-william-shakespeare/
 - erro: nenhum
 
-### PASS colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez
-- titulo: Colonel Aureliano Buendia making little gold fishes in a novel by Gabriel Garcia Marquez
+### PASS meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus
+- titulo: Meursault facing glare on an Algerian beach in The Stranger by Albert Camus
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/colonel-aureliano-buendia-making-little-gold-fishes-in-a-novel-by-gabriel-garcia-marquez/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/meursault-facing-glare-on-an-algerian-beach-in-the-stranger-by-albert-camus/
 - erro: nenhum
 
-### PASS cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo
-- titulo: Cosette carrying a heavy bucket through woods in Les Miserables by Victor Hugo
+### PASS paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri
+- titulo: Paolo and Francesca circling on infernal winds in the Inferno by Dante Alighieri
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/cosette-carrying-a-heavy-bucket-through-woods-in-les-miserables-by-victor-hugo/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/paolo-and-francesca-circling-on-infernal-winds-in-the-inferno-by-dante-alighieri/
 - erro: nenhum
 
-### PASS dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes
-- titulo: Dionysus rowing across a frog filled lake in The Frogs by Aristophanes
+### PASS riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa
+- titulo: Riobaldo recounting jagunco campaigns by a river in a novel by Joao Guimaraes Rosa
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/dionysus-rowing-across-a-frog-filled-lake-in-the-frogs-by-aristophanes/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/riobaldo-recounting-jagunco-campaigns-by-a-river-in-a-novel-by-joao-guimaraes-rosa/
 - erro: nenhum
 
-### PASS dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde
-- titulo: Dorian Gray hiding a changing portrait upstairs in a novel by Oscar Wilde
+### PASS roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre
+- titulo: Roquentin staring at a chestnut root in Nausea by Jean Paul Sartre
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/dorian-gray-hiding-a-changing-portrait-upstairs-in-a-novel-by-oscar-wilde/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre/
 - erro: nenhum
 
-### PASS edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas
-- titulo: Edmond Dantes escaping an island prison by sea in a novel by Alexandre Dumas
+### PASS rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi
+- titulo: Rostam recognising a dying son too late in the Shahnameh by Ferdowsi
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/edmond-dantes-escaping-an-island-prison-by-sea-in-a-novel-by-alexandre-dumas/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi/
 - erro: nenhum
 
-### PASS emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert
-- titulo: Emma Bovary dancing at a country ball in a novel by Gustave Flaubert
+### PASS rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi
+- titulo: Rumi hearing separation in a reed flute in the Masnavi by Jalaluddin Rumi
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/rumi-hearing-separation-in-a-reed-flute-in-the-masnavi-by-jalaluddin-rumi/
 - erro: nenhum
 
-### PASS fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos
-- titulo: Fabiano crossing cracked earth with his family in Barren Lives by Graciliano Ramos
+### PASS sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes
+- titulo: Sancho Panza governing a supposed island in a novel by Miguel de Cervantes
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/fabiano-crossing-cracked-earth-with-his-family-in-barren-lives-by-graciliano-ramos/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sancho-panza-governing-a-supposed-island-in-a-novel-by-miguel-de-cervantes/
 - erro: nenhum
 
-### PASS faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe
-- titulo: Faust bargaining with Mephistopheles in a study in a drama by Johann Wolfgang von Goethe
+### PASS tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin
+- titulo: Tatyana Larina writing a confession by candlelight in Eugene Onegin by Alexander Pushkin
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/faust-bargaining-with-mephistopheles-in-a-study-in-a-drama-by-johann-wolfgang-von-goethe/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin/
+- erro: nenhum
+
+### PASS a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago
+- titulo: A city struck by white blindness in a novel by Jose Saramago
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago/
+- erro: nenhum
+
+### PASS a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson
+- titulo: A fly interposing at a deathbed in a poem by Emily Dickinson
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-fly-interposing-at-a-deathbed-in-a-poem-by-emily-dickinson/
+- erro: nenhum
+
+### PASS an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar
+- titulo: An axolotl watching visitors through aquarium glass in a story by Julio Cortazar
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/an-axolotl-watching-visitors-through-aquarium-glass-in-a-story-by-julio-cortazar/
+- erro: nenhum
+
+### PASS oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov
+- titulo: Oblomov receiving visitors from his sofa in a novel by Ivan Goncharov
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov/
+- erro: nenhum
+
+### PASS scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights
+- titulo: Scheherazade pausing a tale at daybreak in One Thousand and One Nights
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights/
+- erro: nenhum
+
+### PASS backflushing-an-espresso-machine-group-head-weekly
+- titulo: Backflushing an espresso machine group head weekly
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/backflushing-an-espresso-machine-group-head-weekly/
 - erro: nenhum
