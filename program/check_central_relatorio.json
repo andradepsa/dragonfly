@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 01:49:40 -03",
+  "gerado_em": "2026-12-29 01:55:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25193,
+    "catalogo_total": 25201,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 20981
+    "restantes": 20971
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20981",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20971",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro",
-      "title": "Banana-Coffee Agroforestry on the Southern Ash Mantle of Kilimanjaro",
+      "slug": "sand-mining-and-riverbed-incision-in-the-son-river",
+      "title": "Sand Mining and Riverbed Incision in the Son River",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sand-mining-and-riverbed-incision-in-the-son-river/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "fog-interception-by-mossy-canopies-feeding-andean-cities",
-      "title": "Fog Interception by Mossy Canopies Feeding Andean Cities",
+      "slug": "illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios",
+      "title": "Illegal Logging Roads and Forest Fragmentation in Madre de Dios",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fog-interception-by-mossy-canopies-feeding-andean-cities/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -172,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates",
-      "title": "Ranger-Led Mosaic Burning and Carbon Farming on Aboriginal Estates",
+      "slug": "salt-weathering-honeycombs-on-maltese-limestone-shores",
+      "title": "Salt Weathering Honeycombs on Maltese Limestone Shores",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/salt-weathering-honeycombs-on-maltese-limestone-shores/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -187,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal",
-      "title": "Wildfire Fuel Breaks and Eucalyptus Plantations in Central Portugal",
+      "slug": "eucalyptus-plantation-water-use-in-kwazulu-natal",
+      "title": "Eucalyptus Plantation Water Use in KwaZulu-Natal",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/eucalyptus-plantation-water-use-in-kwazulu-natal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors",
-      "title": "Brine Polygons and Efflorescent Crusts on Botswana Pan Floors",
+      "slug": "firewood-plantations-and-soil-recovery-in-malawi-highlands",
+      "title": "Firewood Plantations and Soil Recovery in Malawi Highlands",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/firewood-plantations-and-soil-recovery-in-malawi-highlands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "canal-freight-revival-and-urban-logistics-in-the-netherlands",
-      "title": "Canal Freight Revival and Urban Logistics in the Netherlands",
+      "slug": "salmon-hatchery-straying-into-wild-rivers-of-british-columbia",
+      "title": "Salmon Hatchery Straying into Wild Rivers of British Columbia",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/canal-freight-revival-and-urban-logistics-in-the-netherlands/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/salmon-hatchery-straying-into-wild-rivers-of-british-columbia/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "coastal-squeeze-and-saltmarsh-loss-in-the-solent",
-      "title": "Coastal Squeeze and Saltmarsh Loss in the Solent",
+      "slug": "delta-lobe-switching-at-wax-lake-in-louisiana",
+      "title": "Delta Lobe Switching at Wax Lake in Louisiana",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/coastal-squeeze-and-saltmarsh-loss-in-the-solent/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/delta-lobe-switching-at-wax-lake-in-louisiana/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "fisheries-closed-seasons-and-octopus-refuges-in-madagascar",
-      "title": "Fisheries Closed Seasons and Octopus Refuges in Madagascar",
+      "slug": "desalination-brine-discharge-and-seagrass-near-perth",
+      "title": "Desalination Brine Discharge and Seagrass near Perth",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fisheries-closed-seasons-and-octopus-refuges-in-madagascar/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/desalination-brine-discharge-and-seagrass-near-perth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "public-toilet-provision-and-gendered-access-in-indian-cities",
-      "title": "Public Toilet Provision and Gendered Access in Indian Cities",
+      "slug": "artisanal-cobalt-mining-and-child-labour-in-kolwezi",
+      "title": "Artisanal Cobalt Mining and Child Labour in Kolwezi",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/public-toilet-provision-and-gendered-access-in-indian-cities/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/artisanal-cobalt-mining-and-child-labour-in-kolwezi/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe",
-      "title": "Desertification Monitoring and Rangeland Enclosures in the Mongolian Steppe",
+      "slug": "chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs",
+      "title": "Chalk Dry Valleys and Periglacial Deposits of the South Downs",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "transitional-justice-memorials-and-urban-space-in-belfast",
-      "title": "Transitional Justice Memorials and Urban Space in Belfast",
+      "slug": "charcoal-kiln-supply-chains-around-lusaka",
+      "title": "Charcoal Kiln Supply Chains Around Lusaka",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/transitional-justice-memorials-and-urban-space-in-belfast/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/charcoal-kiln-supply-chains-around-lusaka/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "urban-river-daylighting-and-flood-space-in-seoul-tributaries",
-      "title": "Urban River Daylighting and Flood Space in Seoul Tributaries",
+      "slug": "lynx-reintroduction-and-deer-management-in-the-scottish-highlands",
+      "title": "Lynx Reintroduction and Deer Management in the Scottish Highlands",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/urban-river-daylighting-and-flood-space-in-seoul-tributaries/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lynx-reintroduction-and-deer-management-in-the-scottish-highlands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta",
-      "title": "Wetland Rice Methane and Alternate Wetting in the Vietnamese Delta",
+      "slug": "mud-volcano-seeps-and-saline-flows-in-gobustan",
+      "title": "Mud Volcano Seeps and Saline Flows in Gobustan",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mud-volcano-seeps-and-saline-flows-in-gobustan/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys",
-      "title": "Abandoned Mine Drainage and River Recovery in the Welsh Valleys",
+      "slug": "pangolin-trade-routes-through-cameroon-forest-towns",
+      "title": "Pangolin Trade Routes Through Cameroon Forest Towns",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pangolin-trade-routes-through-cameroon-forest-towns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +352,10 @@
       "erros": []
     },
     {
-      "slug": "coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar",
-      "title": "Coral Reef Marine Reserves and Fisher Livelihoods in Zanzibar",
+      "slug": "seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay",
+      "title": "Seagrass Meadow Restoration and Dugong Habitat in Shark Bay",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +367,10 @@
       "erros": []
     },
     {
-      "slug": "riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries",
-      "title": "Riverine Fish Refuges and Dry Season Pools in the Mekong Tributaries",
+      "slug": "shark-fin-landing-and-trade-in-sulawesi-ports",
+      "title": "Shark Fin Landing and Trade in Sulawesi Ports",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/shark-fin-landing-and-trade-in-sulawesi-ports/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +382,10 @@
       "erros": []
     },
     {
-      "slug": "agroforestry-shade-coffee-and-bird-corridors-in-chiapas",
-      "title": "Agroforestry Shade Coffee and Bird Corridors in Chiapas",
+      "slug": "invasive-pine-spread-across-patagonian-steppe",
+      "title": "Invasive Pine Spread Across Patagonian Steppe",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/agroforestry-shade-coffee-and-bird-corridors-in-chiapas/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/invasive-pine-spread-across-patagonian-steppe/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +397,10 @@
       "erros": []
     },
     {
-      "slug": "oil-palm-smallholders-and-riparian-buffers-in-sabah",
-      "title": "Oil Palm Smallholders and Riparian Buffers in Sabah",
+      "slug": "mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast",
+      "title": "Mangrove Carbon Credits and Fisher Access on the Kenya Coast",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/oil-palm-smallholders-and-riparian-buffers-in-sabah/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

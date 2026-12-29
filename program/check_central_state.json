@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25193,
+  "catalog_total": 25201,
   "checked_total": 24472,
-  "failed": 20255,
-  "passed": 4217,
-  "remaining_never_checked": 721,
-  "updated_at": "2026-12-29T04:49:40Z"
+  "failed": 20237,
+  "passed": 4235,
+  "remaining_never_checked": 729,
+  "updated_at": "2026-12-29T04:55:20Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13713,7 +13713,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T04:49:40Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -22249,15 +22249,12 @@
   },
   "artisanal-cobalt-mining-and-child-labour-in-kolwezi": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/artisanal-cobalt-mining-and-child-labour-in-kolwezi/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/artisanal-cobalt-mining-and-child-labour-in-kolwezi/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/artisanal-cobalt-mining-and-child-labour-in-kolwezi/"
-   ],
+   "errors": [],
    "fingerprint": "a8a79606e02567f1",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Artisanal Cobalt Mining and Child Labour in Kolwezi"
   },
   "artistic-forgery-authenticity-historical-contact": {
@@ -31656,7 +31653,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T04:49:40Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -56638,15 +56635,12 @@
   },
   "chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs/"
-   ],
+   "errors": [],
    "fingerprint": "282dda4cd4a43c3e",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chalk Dry Valleys and Periglacial Deposits of the South Downs"
   },
   "chalk-fizzing-vinegar-limestone-chip-barely-bubbles": {
@@ -57463,15 +57457,12 @@
   },
   "charcoal-kiln-supply-chains-around-lusaka": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/charcoal-kiln-supply-chains-around-lusaka/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/charcoal-kiln-supply-chains-around-lusaka/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/charcoal-kiln-supply-chains-around-lusaka/"
-   ],
+   "errors": [],
    "fingerprint": "001f69058763759b",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charcoal Kiln Supply Chains Around Lusaka"
   },
   "charcoal-sacks-weighed-roadside-depot-city-barbecue-shops": {
@@ -86175,15 +86166,12 @@
   },
   "delta-lobe-switching-at-wax-lake-in-louisiana": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/delta-lobe-switching-at-wax-lake-in-louisiana/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/delta-lobe-switching-at-wax-lake-in-louisiana/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/delta-lobe-switching-at-wax-lake-in-louisiana/"
-   ],
+   "errors": [],
    "fingerprint": "87a08473115a9af5",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Delta Lobe Switching at Wax Lake in Louisiana"
   },
   "delta-rice-paddies-freshwater-lenses-and-village-drinking-wells": {
@@ -87251,15 +87239,12 @@
   },
   "desalination-brine-discharge-and-seagrass-near-perth": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/desalination-brine-discharge-and-seagrass-near-perth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/desalination-brine-discharge-and-seagrass-near-perth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/desalination-brine-discharge-and-seagrass-near-perth/"
-   ],
+   "errors": [],
    "fingerprint": "f52e447580b5ec7b",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Desalination Brine Discharge and Seagrass near Perth"
   },
   "desalination-brine-disposal-and-coastal-salinity": {
@@ -107437,15 +107422,12 @@
   },
   "eucalyptus-plantation-water-use-in-kwazulu-natal": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/eucalyptus-plantation-water-use-in-kwazulu-natal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/eucalyptus-plantation-water-use-in-kwazulu-natal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/eucalyptus-plantation-water-use-in-kwazulu-natal/"
-   ],
+   "errors": [],
    "fingerprint": "8f241ee3d2cfb85e",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eucalyptus Plantation Water Use in KwaZulu-Natal"
   },
   "eucanaa-ferraz-desassombro-poetry-city-light": {
@@ -111654,7 +111636,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T04:49:40Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -115390,15 +115372,12 @@
   },
   "firewood-plantations-and-soil-recovery-in-malawi-highlands": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/firewood-plantations-and-soil-recovery-in-malawi-highlands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/firewood-plantations-and-soil-recovery-in-malawi-highlands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/firewood-plantations-and-soil-recovery-in-malawi-highlands/"
-   ],
+   "errors": [],
    "fingerprint": "62679b58028198d1",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Firewood Plantations and Soil Recovery in Malawi Highlands"
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
@@ -147139,15 +147118,12 @@
   },
   "illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios/"
-   ],
+   "errors": [],
    "fingerprint": "a24453c20f816e52",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Illegal Logging Roads and Forest Fragmentation in Madre de Dios"
   },
   "illegal-river-sand-extraction-bridge-collapse-geography-review": {
@@ -151368,15 +151344,12 @@
   },
   "invasive-pine-spread-across-patagonian-steppe": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/invasive-pine-spread-across-patagonian-steppe/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/invasive-pine-spread-across-patagonian-steppe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/invasive-pine-spread-across-patagonian-steppe/"
-   ],
+   "errors": [],
    "fingerprint": "59ac24351f157627",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Invasive Pine Spread Across Patagonian Steppe"
   },
   "invasive-predator-island-bird-extinction-risk": {
@@ -170317,15 +170290,12 @@
   },
   "lynx-reintroduction-and-deer-management-in-the-scottish-highlands": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/lynx-reintroduction-and-deer-management-in-the-scottish-highlands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/lynx-reintroduction-and-deer-management-in-the-scottish-highlands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/lynx-reintroduction-and-deer-management-in-the-scottish-highlands/"
-   ],
+   "errors": [],
    "fingerprint": "2f03e8859420a8c2",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lynx Reintroduction and Deer Management in the Scottish Highlands"
   },
   "lynx-snow-hunting-rabbits-and-reintroduction": {
@@ -172968,15 +172938,12 @@
   },
   "mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast/"
-   ],
+   "errors": [],
    "fingerprint": "ea5f31d9e0d48674",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mangrove Carbon Credits and Fisher Access on the Kenya Coast"
   },
   "mangrove-charcoal-kilns-and-tidal-creeks-near-the-rufiji-delta": {
@@ -175876,7 +175843,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T04:49:40Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -186123,15 +186090,12 @@
   },
   "mud-volcano-seeps-and-saline-flows-in-gobustan": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mud-volcano-seeps-and-saline-flows-in-gobustan/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mud-volcano-seeps-and-saline-flows-in-gobustan/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mud-volcano-seeps-and-saline-flows-in-gobustan/"
-   ],
+   "errors": [],
    "fingerprint": "3ba4a8b299397eef",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mud Volcano Seeps and Saline Flows in Gobustan"
   },
   "muddy-children-common-knowledge-epistemic-logic": {
@@ -202408,15 +202372,12 @@
   },
   "pangolin-trade-routes-through-cameroon-forest-towns": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/pangolin-trade-routes-through-cameroon-forest-towns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/pangolin-trade-routes-through-cameroon-forest-towns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/pangolin-trade-routes-through-cameroon-forest-towns/"
-   ],
+   "errors": [],
    "fingerprint": "407ee954a739c4e4",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pangolin Trade Routes Through Cameroon Forest Towns"
   },
   "panning-for-tin-gravel-in-a-stream-below-old-mine-workings": {
@@ -241650,15 +241611,12 @@
   },
   "salmon-hatchery-straying-into-wild-rivers-of-british-columbia": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/salmon-hatchery-straying-into-wild-rivers-of-british-columbia/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/salmon-hatchery-straying-into-wild-rivers-of-british-columbia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/salmon-hatchery-straying-into-wild-rivers-of-british-columbia/"
-   ],
+   "errors": [],
    "fingerprint": "7f6d48c938c39233",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salmon Hatchery Straying into Wild Rivers of British Columbia"
   },
   "salmon-migration-rivers-ocean-homing-and-dams": {
@@ -242078,15 +242036,12 @@
   },
   "salt-weathering-honeycombs-on-maltese-limestone-shores": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/salt-weathering-honeycombs-on-maltese-limestone-shores/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/salt-weathering-honeycombs-on-maltese-limestone-shores/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/salt-weathering-honeycombs-on-maltese-limestone-shores/"
-   ],
+   "errors": [],
    "fingerprint": "f4dfb4e8e594039d",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salt Weathering Honeycombs on Maltese Limestone Shores"
   },
   "salt-workers-salineiros-salt-pans-brazil-1850-1960": {
@@ -242554,15 +242509,12 @@
   },
   "sand-mining-and-riverbed-incision-in-the-son-river": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/sand-mining-and-riverbed-incision-in-the-son-river/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/sand-mining-and-riverbed-incision-in-the-son-river/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/sand-mining-and-riverbed-incision-in-the-son-river/"
-   ],
+   "errors": [],
    "fingerprint": "51053278893995df",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sand Mining and Riverbed Incision in the Son River"
   },
   "sand-pile-angle-of-repose-cone-volume-grain-store": {
@@ -247530,15 +247482,12 @@
   },
   "seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay/"
-   ],
+   "errors": [],
    "fingerprint": "4523912b925375f7",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seagrass Meadow Restoration and Dugong Habitat in Shark Bay"
   },
   "seagrass-meadow-sediment-carbon-disturbance-recovery": {
@@ -252438,15 +252387,12 @@
   },
   "shark-fin-landing-and-trade-in-sulawesi-ports": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/shark-fin-landing-and-trade-in-sulawesi-ports/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/shark-fin-landing-and-trade-in-sulawesi-ports/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/shark-fin-landing-and-trade-in-sulawesi-ports/"
-   ],
+   "errors": [],
    "fingerprint": "aab7341585377835",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shark Fin Landing and Trade in Sulawesi Ports"
   },
   "shark-finning-and-apex-predator-loss-in-tropical-reef-ecosystems": {
@@ -283325,7 +283271,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T04:49:40Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287387,7 +287333,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T04:49:40Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -298140,7 +298086,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T04:49:40Z",
+   "checked_at": "2026-12-29T04:55:20Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 01:49:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 01:55:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25193
+- catalogo_total: 25201
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 01:49:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20981
+- restantes: 20971
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20981
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20971
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 01:49:40 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro
-- titulo: Banana-Coffee Agroforestry on the Southern Ash Mantle of Kilimanjaro
+### PASS sand-mining-and-riverbed-incision-in-the-son-river
+- titulo: Sand Mining and Riverbed Incision in the Son River
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/banana-coffee-agroforestry-on-the-southern-ash-mantle-of-kilimanjaro/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sand-mining-and-riverbed-incision-in-the-son-river/
 - erro: nenhum
 
-### PASS fog-interception-by-mossy-canopies-feeding-andean-cities
-- titulo: Fog Interception by Mossy Canopies Feeding Andean Cities
+### PASS illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios
+- titulo: Illegal Logging Roads and Forest Fragmentation in Madre de Dios
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fog-interception-by-mossy-canopies-feeding-andean-cities/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios/
 - erro: nenhum
 
-### PASS ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates
-- titulo: Ranger-Led Mosaic Burning and Carbon Farming on Aboriginal Estates
+### PASS salt-weathering-honeycombs-on-maltese-limestone-shores
+- titulo: Salt Weathering Honeycombs on Maltese Limestone Shores
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/ranger-led-mosaic-burning-and-carbon-farming-on-aboriginal-estates/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/salt-weathering-honeycombs-on-maltese-limestone-shores/
 - erro: nenhum
 
-### PASS wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal
-- titulo: Wildfire Fuel Breaks and Eucalyptus Plantations in Central Portugal
+### PASS eucalyptus-plantation-water-use-in-kwazulu-natal
+- titulo: Eucalyptus Plantation Water Use in KwaZulu-Natal
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/wildfire-fuel-breaks-and-eucalyptus-plantations-in-central-portugal/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/eucalyptus-plantation-water-use-in-kwazulu-natal/
 - erro: nenhum
 
-### PASS brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors
-- titulo: Brine Polygons and Efflorescent Crusts on Botswana Pan Floors
+### PASS firewood-plantations-and-soil-recovery-in-malawi-highlands
+- titulo: Firewood Plantations and Soil Recovery in Malawi Highlands
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/brine-polygons-and-efflorescent-crusts-on-botswana-pan-floors/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/firewood-plantations-and-soil-recovery-in-malawi-highlands/
 - erro: nenhum
 
-### PASS canal-freight-revival-and-urban-logistics-in-the-netherlands
-- titulo: Canal Freight Revival and Urban Logistics in the Netherlands
+### PASS salmon-hatchery-straying-into-wild-rivers-of-british-columbia
+- titulo: Salmon Hatchery Straying into Wild Rivers of British Columbia
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/canal-freight-revival-and-urban-logistics-in-the-netherlands/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/salmon-hatchery-straying-into-wild-rivers-of-british-columbia/
 - erro: nenhum
 
-### PASS coastal-squeeze-and-saltmarsh-loss-in-the-solent
-- titulo: Coastal Squeeze and Saltmarsh Loss in the Solent
+### PASS delta-lobe-switching-at-wax-lake-in-louisiana
+- titulo: Delta Lobe Switching at Wax Lake in Louisiana
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/coastal-squeeze-and-saltmarsh-loss-in-the-solent/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/delta-lobe-switching-at-wax-lake-in-louisiana/
 - erro: nenhum
 
-### PASS fisheries-closed-seasons-and-octopus-refuges-in-madagascar
-- titulo: Fisheries Closed Seasons and Octopus Refuges in Madagascar
+### PASS desalination-brine-discharge-and-seagrass-near-perth
+- titulo: Desalination Brine Discharge and Seagrass near Perth
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fisheries-closed-seasons-and-octopus-refuges-in-madagascar/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/desalination-brine-discharge-and-seagrass-near-perth/
 - erro: nenhum
 
-### PASS public-toilet-provision-and-gendered-access-in-indian-cities
-- titulo: Public Toilet Provision and Gendered Access in Indian Cities
+### PASS artisanal-cobalt-mining-and-child-labour-in-kolwezi
+- titulo: Artisanal Cobalt Mining and Child Labour in Kolwezi
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/public-toilet-provision-and-gendered-access-in-indian-cities/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/artisanal-cobalt-mining-and-child-labour-in-kolwezi/
 - erro: nenhum
 
-### PASS desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe
-- titulo: Desertification Monitoring and Rangeland Enclosures in the Mongolian Steppe
+### PASS chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs
+- titulo: Chalk Dry Valleys and Periglacial Deposits of the South Downs
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs/
 - erro: nenhum
 
-### PASS transitional-justice-memorials-and-urban-space-in-belfast
-- titulo: Transitional Justice Memorials and Urban Space in Belfast
+### PASS charcoal-kiln-supply-chains-around-lusaka
+- titulo: Charcoal Kiln Supply Chains Around Lusaka
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/transitional-justice-memorials-and-urban-space-in-belfast/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/charcoal-kiln-supply-chains-around-lusaka/
 - erro: nenhum
 
-### PASS urban-river-daylighting-and-flood-space-in-seoul-tributaries
-- titulo: Urban River Daylighting and Flood Space in Seoul Tributaries
+### PASS lynx-reintroduction-and-deer-management-in-the-scottish-highlands
+- titulo: Lynx Reintroduction and Deer Management in the Scottish Highlands
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/urban-river-daylighting-and-flood-space-in-seoul-tributaries/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lynx-reintroduction-and-deer-management-in-the-scottish-highlands/
 - erro: nenhum
 
-### PASS wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta
-- titulo: Wetland Rice Methane and Alternate Wetting in the Vietnamese Delta
+### PASS mud-volcano-seeps-and-saline-flows-in-gobustan
+- titulo: Mud Volcano Seeps and Saline Flows in Gobustan
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/wetland-rice-methane-and-alternate-wetting-in-the-vietnamese-delta/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/mud-volcano-seeps-and-saline-flows-in-gobustan/
 - erro: nenhum
 
-### PASS abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys
-- titulo: Abandoned Mine Drainage and River Recovery in the Welsh Valleys
+### PASS pangolin-trade-routes-through-cameroon-forest-towns
+- titulo: Pangolin Trade Routes Through Cameroon Forest Towns
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/abandoned-mine-drainage-and-river-recovery-in-the-welsh-valleys/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pangolin-trade-routes-through-cameroon-forest-towns/
 - erro: nenhum
 
-### PASS coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar
-- titulo: Coral Reef Marine Reserves and Fisher Livelihoods in Zanzibar
+### PASS seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay
+- titulo: Seagrass Meadow Restoration and Dugong Habitat in Shark Bay
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/coral-reef-marine-reserves-and-fisher-livelihoods-in-zanzibar/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay/
 - erro: nenhum
 
-### PASS riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries
-- titulo: Riverine Fish Refuges and Dry Season Pools in the Mekong Tributaries
+### PASS shark-fin-landing-and-trade-in-sulawesi-ports
+- titulo: Shark Fin Landing and Trade in Sulawesi Ports
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/riverine-fish-refuges-and-dry-season-pools-in-the-mekong-tributaries/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/shark-fin-landing-and-trade-in-sulawesi-ports/
 - erro: nenhum
 
-### PASS agroforestry-shade-coffee-and-bird-corridors-in-chiapas
-- titulo: Agroforestry Shade Coffee and Bird Corridors in Chiapas
+### PASS invasive-pine-spread-across-patagonian-steppe
+- titulo: Invasive Pine Spread Across Patagonian Steppe
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/agroforestry-shade-coffee-and-bird-corridors-in-chiapas/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/invasive-pine-spread-across-patagonian-steppe/
 - erro: nenhum
 
-### PASS oil-palm-smallholders-and-riparian-buffers-in-sabah
-- titulo: Oil Palm Smallholders and Riparian Buffers in Sabah
+### PASS mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast
+- titulo: Mangrove Carbon Credits and Fisher Access on the Kenya Coast
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/oil-palm-smallholders-and-riparian-buffers-in-sabah/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/mangrove-carbon-credits-and-fisher-access-on-the-kenya-coast/
 - erro: nenhum
