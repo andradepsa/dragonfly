@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26096,
+  "catalog_total": 26109,
   "checked_total": 24472,
-  "failed": 18851,
-  "passed": 5621,
-  "remaining_never_checked": 1624,
-  "updated_at": "2026-12-29T20:46:47Z"
+  "failed": 18826,
+  "passed": 5646,
+  "remaining_never_checked": 1637,
+  "updated_at": "2026-12-29T21:08:12Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5808,15 +5808,12 @@
   },
   "acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride/"
-   ],
+   "errors": [],
    "fingerprint": "6f68dacb05f6159c",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acetylene hydrochlorination over mercuric chloride toward vinyl chloride"
   },
   "acetylene-selective-hydrogenation-palladium-silver-catalyst-ageing": {
@@ -10655,15 +10652,12 @@
   },
   "aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "27b8cf29024b9fe7",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aldol condensation between acetone and benzaldehyde toward dibenzalacetone crystals"
   },
   "aldol-condensation-of-acetone-with-benzaldehyde-under-dilute-sodium-hydroxide-catalysis": {
@@ -11509,15 +11503,12 @@
   },
   "alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd/"
-   ],
+   "errors": [],
    "fingerprint": "9f5a10548cbfe0bb",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alkaline hydrolysis of tallow triglycerides toward sodium soap curd"
   },
   "alkaline-pastes-swelling-hair-cuticles-before-permanent-waving-treatments": {
@@ -12836,15 +12827,12 @@
   },
   "alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal/"
-   ],
+   "errors": [],
    "fingerprint": "3339092803967a17",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alumina electrolysis in cryolite melt toward molten aluminium metal"
   },
   "aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps": {
@@ -14058,15 +14046,12 @@
   },
   "ammonium-nitrate-melt-prilling-in-tower-granulation-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonium-nitrate-melt-prilling-in-tower-granulation-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ammonium-nitrate-melt-prilling-in-tower-granulation-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ammonium-nitrate-melt-prilling-in-tower-granulation-systems/"
-   ],
+   "errors": [],
    "fingerprint": "d48514f474d4d2f3",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ammonium nitrate melt prilling in tower granulation systems"
   },
   "amnesia-after-injury-and-whether-the-remembered-self-survives": {
@@ -16233,15 +16218,12 @@
   },
   "anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains/"
-   ],
+   "errors": [],
    "fingerprint": "d302710727e581ac",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anionic polymerisation of styrene with butyllithium toward narrow dispersity chains"
   },
   "anisoptera-nymph-labial-mask-shooting-toward-pond-prey": {
@@ -81714,15 +81696,12 @@
   },
   "dare-not-knock-twice-in-a-dare-whispered-outside-a-haunted-barn": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dare-not-knock-twice-in-a-dare-whispered-outside-a-haunted-barn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dare-not-knock-twice-in-a-dare-whispered-outside-a-haunted-barn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dare-not-knock-twice-in-a-dare-whispered-outside-a-haunted-barn/"
-   ],
+   "errors": [],
    "fingerprint": "4944faa28ba167c0",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dare not knock twice in a dare whispered outside a haunted barn"
   },
   "dario-fo-accidental-death-anarchist-farce-police": {
@@ -144271,15 +144250,12 @@
   },
   "i-wish-i-had-saved-the-seeds-in-a-gardener-letter-after-a-dry-summer": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/i-wish-i-had-saved-the-seeds-in-a-gardener-letter-after-a-dry-summer/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/i-wish-i-had-saved-the-seeds-in-a-gardener-letter-after-a-dry-summer/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/i-wish-i-had-saved-the-seeds-in-a-gardener-letter-after-a-dry-summer/"
-   ],
+   "errors": [],
    "fingerprint": "050352195cc3402f",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "I wish I had saved the seeds in a gardener letter after a dry summer"
   },
   "i2c-clock-stretching-delays-on-a-greenhouse-sensor-bus": {
@@ -145066,15 +145042,12 @@
   },
   "if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue/"
-   ],
+   "errors": [],
    "fingerprint": "0c47e9daf4741118",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "If only the bridge were open in laments from a stranded bus queue"
   },
   "if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper": {
@@ -145099,15 +145072,12 @@
   },
   "if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor/"
-   ],
+   "errors": [],
    "fingerprint": "cab460f63084e320",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "If you had saved more you would be calm now in advice from a debt counsellor"
   },
   "igloo-block-courses-shrinking-circumference-cold-trap-entrance-tunnel": {
@@ -145866,15 +145836,12 @@
   },
   "in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk/"
-   ],
+   "errors": [],
    "fingerprint": "0cdeb6bdcb03c1b8",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "In order to catch the dawn bus in notes pinned above a hostel bunk"
   },
   "in-store-performance-events-footfall-record-store-management-game-design": {
@@ -166659,15 +166626,12 @@
   },
   "looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse/"
-   ],
+   "errors": [],
    "fingerprint": "d14221679aa66e84",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Looking forward to seeing you in postcards from a seaside guesthouse"
   },
   "lookup-table-conversation-test-understanding": {
@@ -173993,15 +173957,12 @@
   },
   "may-as-well-walk-home-in-shrugs-at-a-cancelled-night-bus-stop": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/may-as-well-walk-home-in-shrugs-at-a-cancelled-night-bus-stop/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/may-as-well-walk-home-in-shrugs-at-a-cancelled-night-bus-stop/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/may-as-well-walk-home-in-shrugs-at-a-cancelled-night-bus-stop/"
-   ],
+   "errors": [],
    "fingerprint": "9ed5dd8f8c7ab0e7",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "May as well walk home in shrugs at a cancelled night bus stop"
   },
   "maya-cacao-bean-currency-and-market-tribute-tallies": {
@@ -190338,15 +190299,12 @@
   },
   "no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium/"
-   ],
+   "errors": [],
    "fingerprint": "1173d90549aab38c",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "No sooner had the gates opened than the crowd surged at a stadium"
   },
   "nobel-prize-selection-nomination-committees-fifty-year-secrecy-ceremony": {
@@ -191297,28 +191255,22 @@
   },
   "not-only-did-the-choir-sing-but-it-also-marched-through-the-market": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/not-only-did-the-choir-sing-but-it-also-marched-through-the-market/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/not-only-did-the-choir-sing-but-it-also-marched-through-the-market/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/not-only-did-the-choir-sing-but-it-also-marched-through-the-market/"
-   ],
+   "errors": [],
    "fingerprint": "008e3b81fd361fdc",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Not only did the choir sing but it also marched through the market"
   },
   "not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary/"
-   ],
+   "errors": [],
    "fingerprint": "e0a4ec0360c23e1d",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Not until the tide turned did the boats leave a muddy estuary"
   },
   "notam-briefings-english-private-pilots-validity-codes": {
@@ -197690,15 +197642,12 @@
   },
   "ought-to-have-warned-us-in-complaints-after-a-burst-water-main": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/ought-to-have-warned-us-in-complaints-after-a-burst-water-main/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/ought-to-have-warned-us-in-complaints-after-a-burst-water-main/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/ought-to-have-warned-us-in-complaints-after-a-burst-water-main/"
-   ],
+   "errors": [],
    "fingerprint": "735414e9744f3ab9",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ought to have warned us in complaints after a burst water main"
   },
   "ouro-preto-school-of-mines-1876-engineering-education-brazil": {
@@ -249224,15 +249173,12 @@
   },
   "she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court/"
-   ],
+   "errors": [],
    "fingerprint": "5657f68ae6ef4b67",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "She said she was tired in a witness summary read aloud in court"
   },
   "she-whispered-so-that-the-baby-would-sleep-in-evenings-at-a-terraced-house": {
@@ -254551,15 +254497,12 @@
   },
   "so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table/"
-   ],
+   "errors": [],
    "fingerprint": "2dbe179ffebde358",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "So do I and neither do I in chat across a train compartment table"
   },
   "so-ele-veio-ele-so-veio-and-the-scope-of-so": {
@@ -267578,15 +267521,12 @@
   },
   "supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door/"
-   ],
+   "errors": [],
    "fingerprint": "cb9f1d036e0b7364",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Supposed to arrive at noon in a delivery note taped to a warehouse door"
   },
   "suprachiasmatic-neurons-synchronise-daily-rhythms-through-vip-signalling": {
@@ -274422,15 +274362,12 @@
   },
   "the-more-clay-you-centre-the-steadier-the-bowl-grows-in-a-pottery-studio": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/the-more-clay-you-centre-the-steadier-the-bowl-grows-in-a-pottery-studio/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/the-more-clay-you-centre-the-steadier-the-bowl-grows-in-a-pottery-studio/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/the-more-clay-you-centre-the-steadier-the-bowl-grows-in-a-pottery-studio/"
-   ],
+   "errors": [],
    "fingerprint": "1c6b8e17d0107f34",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The more clay you centre the steadier the bowl grows in a pottery studio"
   },
   "the-more-the-choir-rehearses-the-steadier-the-harmony-in-evenings-at-a-parish-hall": {
@@ -278719,15 +278656,12 @@
   },
   "too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway/"
-   ],
+   "errors": [],
    "fingerprint": "f5e6c171e288ab8b",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Too heavy to carry and light enough to drag in a removals van doorway"
   },
   "too-small-to-collect-neodymium-losses-earbuds-household-waste": {
@@ -297043,15 +296977,12 @@
   },
   "will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school/"
-   ],
+   "errors": [],
    "fingerprint": "af4eae60a2d8b9ae",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Will have been teaching for decades in a retirement speech at a rural school"
   },
   "will-you-be-staying-for-supper-in-polite-inquiries-at-a-guest-house": {
@@ -298820,15 +298751,12 @@
   },
   "would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts/"
-   ],
+   "errors": [],
    "fingerprint": "f745f2b1e57c07bb",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Would rather stay late in bakery roster talks about dawn shifts"
   },
   "wound-healing-inflammation-angiogenesis-scars-and-repair": {
@@ -299972,15 +299900,12 @@
   },
   "you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:08:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk/"
-   ],
+   "errors": [],
    "fingerprint": "7185b63c524026f0",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "You did lock the gate did you not beside a stable yard at dusk"
   },
   "you-own-nothing-digital-licences-delisting-fragile-ownership-games": {
