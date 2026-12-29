@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 15:43:44 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 16:46:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25939
+- catalogo_total: 26010
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 15:43:44 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20455
+- restantes: 20501
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20455
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20501
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS genetic-algorithms-for-irrigation-canal-gate-sequencing
-- titulo: Genetic algorithms for irrigation canal gate sequencing
+### PASS federated-keyboard-models-for-speakers-of-minority-languages-on-phones
+- titulo: Federated keyboard models for speakers of minority languages on phones
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/federated-keyboard-models-for-speakers-of-minority-languages-on-phones/
 - erro: nenhum
 
-### PASS gossip-protocols-for-avalanche-beacon-status-dissemination
-- titulo: Gossip protocols for avalanche beacon status dissemination
+### PASS formal-verification-of-elevator-group-control-dispatch-logic
+- titulo: Formal verification of elevator group control dispatch logic
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/formal-verification-of-elevator-group-control-dispatch-logic/
 - erro: nenhum
 
-### PASS graph-partitioning-for-power-grid-contingency-simulation-studies
-- titulo: Graph partitioning for power grid contingency simulation studies
+### PASS simulated-annealing-for-antenna-placement-on-hospital-rooftops
+- titulo: Simulated annealing for antenna placement on hospital rooftops
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-for-antenna-placement-on-hospital-rooftops/
 - erro: nenhum
 
-### PASS homomorphic-tallying-for-cooperative-shareholder-vote-counting
-- titulo: Homomorphic tallying for cooperative shareholder vote counting
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/
+### PASS boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning
+- titulo: Boggle word chains in community game nights: Why scarcity sharpens long term planning
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning/
 - erro: nenhum
 
-### PASS idempotency-keys-for-donation-platform-webhook-handling
-- titulo: Idempotency keys for donation platform webhook handling
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-keys-for-donation-platform-webhook-handling/
+### PASS beauvoir-epistemic-injustice-in-post-conflict-settings
+- titulo: Beauvoir on Epistemic Injustice In Post-conflict Settings: Readings, Contexts and Critique
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-epistemic-injustice-in-post-conflict-settings/
 - erro: nenhum
 
-### PASS inverted-indexes-for-oral-history-transcript-search-in-local-archives
-- titulo: Inverted indexes for oral history transcript search in local archives
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/
+### PASS spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation
+- titulo: Spatial audio clues in puzzle adventure games: How accessibility options widen participation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation/
 - erro: nenhum
 
-### PASS just-in-time-compilation-for-railway-signalling-rule-engines
-- titulo: Just in time compilation for railway signalling rule engines
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/just-in-time-compilation-for-railway-signalling-rule-engines/
+### PASS rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences
+- titulo: Rewind mechanics with limited charges in history classroom simulations: How streaming audiences influence design updates
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences/
 - erro: nenhum
 
-### PASS learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors
-- titulo: Learned parcel indexes for land registry lookup desks and surveyors
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/
+### PASS income-inequality-hutterite-colonies-in-manitoba-in-plural-societies
+- titulo: Income Inequality among Hutterite Colonies in Manitoba In Plural Societies: Readings, Contexts and Critique
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/income-inequality-hutterite-colonies-in-manitoba-in-plural-societies/
 - erro: nenhum
 
-### PASS load-balancing-for-livestreamed-graduation-ceremonies-at-universities
-- titulo: Load balancing for livestreamed graduation ceremonies at universities
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/load-balancing-for-livestreamed-graduation-ceremonies-at-universities/
+### PASS modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust
+- titulo: Modding toolkits for levels in stealth infiltration games: Why transparent odds build trust
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust/
 - erro: nenhum
 
-### PASS program-slicing-for-legacy-payroll-rule-audits-in-public-agencies
-- titulo: Program slicing for legacy payroll rule audits in public agencies
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/program-slicing-for-legacy-payroll-rule-audits-in-public-agencies/
+### PASS raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction
+- titulo: Raid lockout timers in two player duel games: How house rules emerge from friction
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction/
 - erro: nenhum
 
-### PASS rate-limiting-password-resets-for-housing-association-tenant-portals
-- titulo: Rate limiting password resets for housing association tenant portals
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiting-password-resets-for-housing-association-tenant-portals/
+### PASS referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief
+- titulo: Referee decision reviews in solo board game modes: How pacing controls tension and relief
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief/
 - erro: nenhum
 
-### PASS sandboxing-plugins-for-genealogy-record-transcription-tools
-- titulo: Sandboxing plugins for genealogy record transcription tools
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sandboxing-plugins-for-genealogy-record-transcription-tools/
+### PASS azema-yor-embedding-and-skorokhod-embedding-of-probability-laws
+- titulo: Azema Yor embedding and Skorokhod embedding of probability laws
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/azema-yor-embedding-and-skorokhod-embedding-of-probability-laws/
 - erro: nenhum
 
-### PASS scheduling-heuristics-for-operating-theatre-sterilisation-cycles
-- titulo: Scheduling heuristics for operating theatre sterilisation cycles
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/scheduling-heuristics-for-operating-theatre-sterilisation-cycles/
+### PASS bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials
+- titulo: Bass embedding and embedding laws in Brownian motion via potentials
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials/
 - erro: nenhum
 
-### PASS secure-enclaves-for-genomic-variant-matching-between-hospitals
-- titulo: Secure enclaves for genomic variant matching between hospitals
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclaves-for-genomic-variant-matching-between-hospitals/
+### PASS benjamin-ono-equation-and-algebraic-decay-of-traveling-waves
+- titulo: Benjamin Ono equation and algebraic decay of traveling waves
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/benjamin-ono-equation-and-algebraic-decay-of-traveling-waves/
 - erro: nenhum
 
-### PASS speech-diarisation-for-courtroom-hearing-archive-indexing
-- titulo: Speech diarisation for courtroom hearing archive indexing
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-for-courtroom-hearing-archive-indexing/
+### PASS bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory
+- titulo: Bergelson Leibman polynomial van der Waerden theorems in ergodic theory
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory/
 - erro: nenhum
 
-### PASS stream-joins-for-river-flood-sensor-fusion-across-catchments
-- titulo: Stream joins for river flood sensor fusion across catchments
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/stream-joins-for-river-flood-sensor-fusion-across-catchments/
+### PASS bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences
+- titulo: Bourgain maximal theorem and pointwise ergodic theorems along polynomial sequences
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences/
 - erro: nenhum
 
-### PASS token-bucket-shaping-for-school-examination-submission-portals
-- titulo: Token bucket shaping for school examination submission portals
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-shaping-for-school-examination-submission-portals/
+### PASS boussinesq-systems-and-long-wave-asymptotics-for-water-waves
+- titulo: Boussinesq systems and long wave asymptotics for water waves
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/boussinesq-systems-and-long-wave-asymptotics-for-water-waves/
 - erro: nenhum
 
-### PASS transformer-summarisation-for-council-meeting-minutes-drafting
-- titulo: Transformer summarisation for council meeting minutes drafting
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/transformer-summarisation-for-council-meeting-minutes-drafting/
+### PASS camassa-holm-equation-and-peakon-stability-under-perturbations
+- titulo: Camassa Holm equation and peakon stability under perturbations
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/camassa-holm-equation-and-peakon-stability-under-perturbations/
 - erro: nenhum
 
-### PASS type-inference-for-spreadsheet-formula-migration-into-databases
-- titulo: Type inference for spreadsheet formula migration into databases
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formula-migration-into-databases/
+### PASS carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces
+- titulo: Carleson embedding theorem and tent spaces over upper half spaces
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces/
 - erro: nenhum
 
-### PASS vector-clocks-for-veterinary-record-synchronisation-across-clinics
-- titulo: Vector clocks for veterinary record synchronisation across clinics
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clocks-for-veterinary-record-synchronisation-across-clinics/
+### PASS chacon-walsh-embedding-and-randomized-stopping-times-for-martingales
+- titulo: Chacon Walsh embedding and randomized stopping times for martingales
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/chacon-walsh-embedding-and-randomized-stopping-times-for-martingales/
 - erro: nenhum
 
-### PASS vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts
-- titulo: Vehicle routing for mobile library vans in sparse rural districts
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts/
+### PASS clark-ocone-formula-and-martingale-representation-in-brownian-markets
+- titulo: Clark Ocone formula and martingale representation in Brownian markets
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/clark-ocone-formula-and-martingale-representation-in-brownian-markets/
 - erro: nenhum
 
-### PASS vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works
-- titulo: Vibration anomaly triage for pumps at municipal water treatment works
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works/
+### PASS coifman-inequality-and-sharp-maximal-function-estimates
+- titulo: Coifman inequality and sharp maximal function estimates
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/coifman-inequality-and-sharp-maximal-function-estimates/
 - erro: nenhum
 
-### PASS write-ahead-logging-for-pharmacy-dispensing-robot-controllers
-- titulo: Write ahead logging for pharmacy dispensing robot controllers
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-logging-for-pharmacy-dispensing-robot-controllers/
+### PASS corona-theorem-and-bezout-equations-in-bounded-analytic-functions
+- titulo: Corona theorem and Bezout equations in bounded analytic functions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/corona-theorem-and-bezout-equations-in-bounded-analytic-functions/
 - erro: nenhum
 
-### PASS autoscaling-for-election-results-night-public-dashboards
-- titulo: Autoscaling for election results night public dashboards
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/autoscaling-for-election-results-night-public-dashboards/
+### PASS cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis
+- titulo: Cotlar Stein lemma and almost orthogonality in harmonic analysis
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis/
 - erro: nenhum
 
-### PASS conformal-prediction-for-solar-inverter-fault-alert-triage
-- titulo: Conformal prediction for solar inverter fault alert triage
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/conformal-prediction-for-solar-inverter-fault-alert-triage/
+### PASS davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions
+- titulo: Davey Stewartson system and lump solutions in two spatial dimensions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions/
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 15:43:44 -03",
+  "gerado_em": "2026-12-29 16:46:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25939,
+    "catalogo_total": 26010,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20455
+    "restantes": 20501
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20455",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20501",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "genetic-algorithms-for-irrigation-canal-gate-sequencing",
-      "title": "Genetic algorithms for irrigation canal gate sequencing",
+      "slug": "federated-keyboard-models-for-speakers-of-minority-languages-on-phones",
+      "title": "Federated keyboard models for speakers of minority languages on phones",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/genetic-algorithms-for-irrigation-canal-gate-sequencing/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/federated-keyboard-models-for-speakers-of-minority-languages-on-phones/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "gossip-protocols-for-avalanche-beacon-status-dissemination",
-      "title": "Gossip protocols for avalanche beacon status dissemination",
+      "slug": "formal-verification-of-elevator-group-control-dispatch-logic",
+      "title": "Formal verification of elevator group control dispatch logic",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gossip-protocols-for-avalanche-beacon-status-dissemination/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/formal-verification-of-elevator-group-control-dispatch-logic/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "graph-partitioning-for-power-grid-contingency-simulation-studies",
-      "title": "Graph partitioning for power grid contingency simulation studies",
+      "slug": "simulated-annealing-for-antenna-placement-on-hospital-rooftops",
+      "title": "Simulated annealing for antenna placement on hospital rooftops",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-partitioning-for-power-grid-contingency-simulation-studies/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-for-antenna-placement-on-hospital-rooftops/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "homomorphic-tallying-for-cooperative-shareholder-vote-counting",
-      "title": "Homomorphic tallying for cooperative shareholder vote counting",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-cooperative-shareholder-vote-counting/",
+      "slug": "boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning",
+      "title": "Boggle word chains in community game nights: Why scarcity sharpens long term planning",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/boggle-word-chains-in-community-game-nights-why-scarcity-sharpens-long-term-planning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "idempotency-keys-for-donation-platform-webhook-handling",
-      "title": "Idempotency keys for donation platform webhook handling",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/idempotency-keys-for-donation-platform-webhook-handling/",
+      "slug": "beauvoir-epistemic-injustice-in-post-conflict-settings",
+      "title": "Beauvoir on Epistemic Injustice In Post-conflict Settings: Readings, Contexts and Critique",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-epistemic-injustice-in-post-conflict-settings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "inverted-indexes-for-oral-history-transcript-search-in-local-archives",
-      "title": "Inverted indexes for oral history transcript search in local archives",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/inverted-indexes-for-oral-history-transcript-search-in-local-archives/",
+      "slug": "spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation",
+      "title": "Spatial audio clues in puzzle adventure games: How accessibility options widen participation",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/spatial-audio-clues-in-puzzle-adventure-games-how-accessibility-options-widen-participation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "just-in-time-compilation-for-railway-signalling-rule-engines",
-      "title": "Just in time compilation for railway signalling rule engines",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/just-in-time-compilation-for-railway-signalling-rule-engines/",
+      "slug": "rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences",
+      "title": "Rewind mechanics with limited charges in history classroom simulations: How streaming audiences influence design updates",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rewind-mechanics-with-limited-charges-in-history-classroom-simulations-how-streaming-audiences/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors",
-      "title": "Learned parcel indexes for land registry lookup desks and surveyors",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/learned-parcel-indexes-for-land-registry-lookup-desks-and-surveyors/",
+      "slug": "income-inequality-hutterite-colonies-in-manitoba-in-plural-societies",
+      "title": "Income Inequality among Hutterite Colonies in Manitoba In Plural Societies: Readings, Contexts and Critique",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/income-inequality-hutterite-colonies-in-manitoba-in-plural-societies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "load-balancing-for-livestreamed-graduation-ceremonies-at-universities",
-      "title": "Load balancing for livestreamed graduation ceremonies at universities",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/load-balancing-for-livestreamed-graduation-ceremonies-at-universities/",
+      "slug": "modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust",
+      "title": "Modding toolkits for levels in stealth infiltration games: Why transparent odds build trust",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/modding-toolkits-for-levels-in-stealth-infiltration-games-why-transparent-odds-build-trust/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "program-slicing-for-legacy-payroll-rule-audits-in-public-agencies",
-      "title": "Program slicing for legacy payroll rule audits in public agencies",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/program-slicing-for-legacy-payroll-rule-audits-in-public-agencies/",
+      "slug": "raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction",
+      "title": "Raid lockout timers in two player duel games: How house rules emerge from friction",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/raid-lockout-timers-in-two-player-duel-games-how-house-rules-emerge-from-friction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "rate-limiting-password-resets-for-housing-association-tenant-portals",
-      "title": "Rate limiting password resets for housing association tenant portals",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rate-limiting-password-resets-for-housing-association-tenant-portals/",
+      "slug": "referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief",
+      "title": "Referee decision reviews in solo board game modes: How pacing controls tension and relief",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/referee-decision-reviews-in-solo-board-game-modes-how-pacing-controls-tension-and-relief/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "sandboxing-plugins-for-genealogy-record-transcription-tools",
-      "title": "Sandboxing plugins for genealogy record transcription tools",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sandboxing-plugins-for-genealogy-record-transcription-tools/",
+      "slug": "azema-yor-embedding-and-skorokhod-embedding-of-probability-laws",
+      "title": "Azema Yor embedding and Skorokhod embedding of probability laws",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/azema-yor-embedding-and-skorokhod-embedding-of-probability-laws/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "scheduling-heuristics-for-operating-theatre-sterilisation-cycles",
-      "title": "Scheduling heuristics for operating theatre sterilisation cycles",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/scheduling-heuristics-for-operating-theatre-sterilisation-cycles/",
+      "slug": "bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials",
+      "title": "Bass embedding and embedding laws in Brownian motion via potentials",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bass-embedding-and-embedding-laws-in-brownian-motion-via-potentials/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "secure-enclaves-for-genomic-variant-matching-between-hospitals",
-      "title": "Secure enclaves for genomic variant matching between hospitals",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclaves-for-genomic-variant-matching-between-hospitals/",
+      "slug": "benjamin-ono-equation-and-algebraic-decay-of-traveling-waves",
+      "title": "Benjamin Ono equation and algebraic decay of traveling waves",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/benjamin-ono-equation-and-algebraic-decay-of-traveling-waves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "speech-diarisation-for-courtroom-hearing-archive-indexing",
-      "title": "Speech diarisation for courtroom hearing archive indexing",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-for-courtroom-hearing-archive-indexing/",
+      "slug": "bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory",
+      "title": "Bergelson Leibman polynomial van der Waerden theorems in ergodic theory",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bergelson-leibman-polynomial-van-der-waerden-theorems-in-ergodic-theory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "stream-joins-for-river-flood-sensor-fusion-across-catchments",
-      "title": "Stream joins for river flood sensor fusion across catchments",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stream-joins-for-river-flood-sensor-fusion-across-catchments/",
+      "slug": "bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences",
+      "title": "Bourgain maximal theorem and pointwise ergodic theorems along polynomial sequences",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-maximal-theorem-and-pointwise-ergodic-theorems-along-polynomial-sequences/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "token-bucket-shaping-for-school-examination-submission-portals",
-      "title": "Token bucket shaping for school examination submission portals",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/token-bucket-shaping-for-school-examination-submission-portals/",
+      "slug": "boussinesq-systems-and-long-wave-asymptotics-for-water-waves",
+      "title": "Boussinesq systems and long wave asymptotics for water waves",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/boussinesq-systems-and-long-wave-asymptotics-for-water-waves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "transformer-summarisation-for-council-meeting-minutes-drafting",
-      "title": "Transformer summarisation for council meeting minutes drafting",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transformer-summarisation-for-council-meeting-minutes-drafting/",
+      "slug": "camassa-holm-equation-and-peakon-stability-under-perturbations",
+      "title": "Camassa Holm equation and peakon stability under perturbations",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/camassa-holm-equation-and-peakon-stability-under-perturbations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "type-inference-for-spreadsheet-formula-migration-into-databases",
-      "title": "Type inference for spreadsheet formula migration into databases",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formula-migration-into-databases/",
+      "slug": "carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces",
+      "title": "Carleson embedding theorem and tent spaces over upper half spaces",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-embedding-theorem-and-tent-spaces-over-upper-half-spaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "vector-clocks-for-veterinary-record-synchronisation-across-clinics",
-      "title": "Vector clocks for veterinary record synchronisation across clinics",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clocks-for-veterinary-record-synchronisation-across-clinics/",
+      "slug": "chacon-walsh-embedding-and-randomized-stopping-times-for-martingales",
+      "title": "Chacon Walsh embedding and randomized stopping times for martingales",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/chacon-walsh-embedding-and-randomized-stopping-times-for-martingales/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts",
-      "title": "Vehicle routing for mobile library vans in sparse rural districts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vehicle-routing-for-mobile-library-vans-in-sparse-rural-districts/",
+      "slug": "clark-ocone-formula-and-martingale-representation-in-brownian-markets",
+      "title": "Clark Ocone formula and martingale representation in Brownian markets",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/clark-ocone-formula-and-martingale-representation-in-brownian-markets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works",
-      "title": "Vibration anomaly triage for pumps at municipal water treatment works",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vibration-anomaly-triage-for-pumps-at-municipal-water-treatment-works/",
+      "slug": "coifman-inequality-and-sharp-maximal-function-estimates",
+      "title": "Coifman inequality and sharp maximal function estimates",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coifman-inequality-and-sharp-maximal-function-estimates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "write-ahead-logging-for-pharmacy-dispensing-robot-controllers",
-      "title": "Write ahead logging for pharmacy dispensing robot controllers",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/write-ahead-logging-for-pharmacy-dispensing-robot-controllers/",
+      "slug": "corona-theorem-and-bezout-equations-in-bounded-analytic-functions",
+      "title": "Corona theorem and Bezout equations in bounded analytic functions",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/corona-theorem-and-bezout-equations-in-bounded-analytic-functions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "autoscaling-for-election-results-night-public-dashboards",
-      "title": "Autoscaling for election results night public dashboards",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/autoscaling-for-election-results-night-public-dashboards/",
+      "slug": "cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis",
+      "title": "Cotlar Stein lemma and almost orthogonality in harmonic analysis",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/cotlar-stein-lemma-and-almost-orthogonality-in-harmonic-analysis/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "conformal-prediction-for-solar-inverter-fault-alert-triage",
-      "title": "Conformal prediction for solar inverter fault alert triage",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/conformal-prediction-for-solar-inverter-fault-alert-triage/",
+      "slug": "davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions",
+      "title": "Davey Stewartson system and lump solutions in two spatial dimensions",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
