@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25503,
+  "catalog_total": 25505,
   "checked_total": 24472,
-  "failed": 19661,
-  "passed": 4811,
-  "remaining_never_checked": 1031,
-  "updated_at": "2026-12-29T09:29:23Z"
+  "failed": 19643,
+  "passed": 4829,
+  "remaining_never_checked": 1033,
+  "updated_at": "2026-12-29T09:42:34Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13659,7 +13659,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T09:29:23Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -15121,15 +15121,12 @@
   },
   "anaximander-drawing-a-coastline-around-the-boundless-apeiron": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/anaximander-drawing-a-coastline-around-the-boundless-apeiron/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/anaximander-drawing-a-coastline-around-the-boundless-apeiron/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/anaximander-drawing-a-coastline-around-the-boundless-apeiron/"
-   ],
+   "errors": [],
    "fingerprint": "9b9750fbd8a42ff5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anaximander drawing a coastline around the boundless apeiron"
   },
   "ancestor-veneration-memory-kinship-obligation": {
@@ -25118,15 +25115,12 @@
   },
   "augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time/"
-   ],
+   "errors": [],
    "fingerprint": "f812b41fc2b27490",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Augustine counting psalm verses while a church bell marks passing time"
   },
   "augustine-on-memory-inside-a-granary-where-sacks-are-counted-by-touch": {
@@ -26368,15 +26362,12 @@
   },
   "averroes-reconciling-star-tables-with-scripture-in-a-court-observatory": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-reconciling-star-tables-with-scripture-in-a-court-observatory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-reconciling-star-tables-with-scripture-in-a-court-observatory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-reconciling-star-tables-with-scripture-in-a-court-observatory/"
-   ],
+   "errors": [],
    "fingerprint": "2dfed309079da8bb",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Averroes reconciling star tables with scripture in a court observatory"
   },
   "avian-air-sac-unidirectional-lung-ventilation": {
@@ -31509,7 +31500,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T09:29:23Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -34201,15 +34192,12 @@
   },
   "berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees/"
-   ],
+   "errors": [],
    "fingerprint": "a0063d479f07a429",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Berkeley listening for a courtyard tree that nobody currently sees"
   },
   "berkeley-perception-matter-mind-and-existence": {
@@ -49377,15 +49365,12 @@
   },
   "camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat/"
-   ],
+   "errors": [],
    "fingerprint": "98c054e13d74db03",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Camus pushing a boulder up a quarry slope under noon heat"
   },
   "camus-sisyphus-repetitive-work-philosophy-review": {
@@ -61572,15 +61557,12 @@
   },
   "cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition/"
-   ],
+   "errors": [],
    "fingerprint": "6ba7abcbff4eecef",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cicero weighing duty toward a republic that rewards loud ambition"
   },
   "cida-pedrosa-solo-para-vialejo-poetry-recife": {
@@ -72371,15 +72353,12 @@
   },
   "confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table/"
-   ],
+   "errors": [],
    "fingerprint": "a21dcff1544fc636",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Confucius seating guests so courtesy becomes visible around a banquet table"
   },
   "confusion-log-question-marks-margin-reading": {
@@ -85937,15 +85916,12 @@
   },
   "democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room/"
-   ],
+   "errors": [],
    "fingerprint": "1a7256660338a257",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Democritus watching dust motes turn inside a sunlit mill room"
   },
   "demographic-transition-fertility-mortality-stages": {
@@ -110568,15 +110544,12 @@
   },
   "fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue/"
-   ],
+   "errors": [],
    "fingerprint": "46297210974e498f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fanon meeting a border guard gaze inside a crowded clinic queue"
   },
   "fanon-on-recognition-when-a-border-guard-mangles-a-traveller-name": {
@@ -111099,7 +111072,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T09:29:23Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -122348,15 +122321,12 @@
   },
   "gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century/"
-   ],
+   "errors": [],
    "fingerprint": "283107e745a93e9b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gadamer translating an old harbour chart for sailors from another century"
   },
   "gadolinium-loaded-water-cherenkov-neutron-capture-tagging-efficiency": {
@@ -134068,15 +134038,12 @@
   },
   "habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room/"
-   ],
+   "errors": [],
    "fingerprint": "9ea9023c9b42b77b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Habermas hearing newspapers read aloud in a smoky London tavern room"
   },
   "habit-formation-cues-environment-design-behaviour": {
@@ -168957,15 +168924,12 @@
   },
   "lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town/"
-   ],
+   "errors": [],
    "fingerprint": "2d6cfad7939d9349",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lucretius hearing rain swerve across roof tiles above a sleeping town"
   },
   "lucy-honeychurch-piano-beethoven-and-a-view-over-tuscan-hills": {
@@ -170749,15 +170713,12 @@
   },
   "maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity/"
-   ],
+   "errors": [],
    "fingerprint": "5cb01dc5e0e52e83",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maimonides erasing epithets from a scroll to guard divine unity"
   },
   "mainland-serow-rugged-karst-forests-asia": {
@@ -174886,7 +174847,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T09:29:23Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -187116,15 +187077,12 @@
   },
   "nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl/"
-   ],
+   "errors": [],
    "fingerprint": "a054ff441aa31b91",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nagarjuna questioning a monk who clings to a begging bowl"
   },
   "nagarjuna-social-epistemology-through-work-and-labour": {
@@ -194563,15 +194521,12 @@
   },
   "ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities/"
-   ],
+   "errors": [],
    "fingerprint": "fa828c77385f93a8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ockham trimming glosses from a manuscript crowded with needless entities"
   },
   "octenyl-succinic-anhydride-starch-degree-of-substitution-control": {
@@ -203090,15 +203045,12 @@
   },
   "pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn/"
-   ],
+   "errors": [],
    "fingerprint": "953219affea11c22",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pascal weighing a wager across a dice table in a roadside inn"
   },
   "paschen-breakdown-voltage-minimum-in-air-gaps-at-reduced-pressure": {
@@ -237564,15 +237516,12 @@
   },
   "rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision/"
-   ],
+   "errors": [],
    "fingerprint": "5ad74596fb69b54a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rousseau hearing a village vote turn private hunger toward common provision"
   },
   "route-building-and-network-bonuses-connecting-cities-for-tickets-and-longest-path": {
@@ -238896,15 +238845,12 @@
   },
   "russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere/"
-   ],
+   "errors": [],
    "fingerprint": "2109d32f65a1c4cd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Russell searching a catalogue for a king who never reigned anywhere"
   },
   "russell-theory-descriptions-king-france": {
@@ -281654,7 +281600,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T09:29:23Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285701,7 +285647,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T09:29:23Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296406,7 +296352,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T09:29:23Z",
+   "checked_at": "2026-12-29T09:42:34Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

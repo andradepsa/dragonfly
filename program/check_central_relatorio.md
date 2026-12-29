@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 06:29:23 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 06:42:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25503
+- catalogo_total: 25505
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 06:29:23 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20697
+- restantes: 20681
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20697
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20681
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 06:29:23 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS sea-turtle-magnetic-map-navigation-returning-to-natal-beaches
-- titulo: Sea turtle magnetic map navigation returning to natal beaches
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-turtle-magnetic-map-navigation-returning-to-natal-beaches/
+### PASS anaximander-drawing-a-coastline-around-the-boundless-apeiron
+- titulo: Anaximander drawing a coastline around the boundless apeiron
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anaximander-drawing-a-coastline-around-the-boundless-apeiron/
 - erro: nenhum
 
-### PASS seahorse-tail-grasping-seagrass-blades-in-surge-zones
-- titulo: Seahorse tail grasping seagrass blades in surge zones
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/seahorse-tail-grasping-seagrass-blades-in-surge-zones/
+### PASS augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time
+- titulo: Augustine counting psalm verses while a church bell marks passing time
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-counting-psalm-verses-while-a-church-bell-marks-passing-time/
 - erro: nenhum
 
-### PASS secretary-bird-stomping-strikes-crushing-snake-vertebrae
-- titulo: Secretary bird stomping strikes crushing snake vertebrae
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/secretary-bird-stomping-strikes-crushing-snake-vertebrae/
+### PASS averroes-reconciling-star-tables-with-scripture-in-a-court-observatory
+- titulo: Averroes reconciling star tables with scripture in a court observatory
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-reconciling-star-tables-with-scripture-in-a-court-observatory/
 - erro: nenhum
 
-### PASS sugar-glider-patagium-gliding-between-eucalypt-crowns
-- titulo: Sugar glider patagium gliding between eucalypt crowns
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sugar-glider-patagium-gliding-between-eucalypt-crowns/
+### PASS berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees
+- titulo: Berkeley listening for a courtyard tree that nobody currently sees
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-listening-for-a-courtyard-tree-that-nobody-currently-sees/
 - erro: nenhum
 
-### PASS surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets
-- titulo: Surinam toad dorsal skin pockets incubating eggs to froglets
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/surinam-toad-dorsal-skin-pockets-incubating-eggs-to-froglets/
+### PASS camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat
+- titulo: Camus pushing a boulder up a quarry slope under noon heat
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/camus-pushing-a-boulder-up-a-quarry-slope-under-noon-heat/
 - erro: nenhum
 
-### PASS swiftlet-saliva-nests-cemented-onto-vertical-cave-walls
-- titulo: Swiftlet saliva nests cemented onto vertical cave walls
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/swiftlet-saliva-nests-cemented-onto-vertical-cave-walls/
+### PASS cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition
+- titulo: Cicero weighing duty toward a republic that rewards loud ambition
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-weighing-duty-toward-a-republic-that-rewards-loud-ambition/
 - erro: nenhum
 
-### PASS tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy
-- titulo: Tank bromeliad rosettes housing frog nurseries in canopy
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tank-bromeliad-rosettes-housing-frog-nurseries-in-canopy/
+### PASS confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table
+- titulo: Confucius seating guests so courtesy becomes visible around a banquet table
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-seating-guests-so-courtesy-becomes-visible-around-a-banquet-table/
 - erro: nenhum
 
-### PASS tarsier-enormous-eyes-and-ultrasonic-communication-calls
-- titulo: Tarsier enormous eyes and ultrasonic communication calls
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tarsier-enormous-eyes-and-ultrasonic-communication-calls/
+### PASS democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room
+- titulo: Democritus watching dust motes turn inside a sunlit mill room
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-watching-dust-motes-turn-inside-a-sunlit-mill-room/
 - erro: nenhum
 
-### PASS thresher-shark-tail-slap-stunning-sardine-schools
-- titulo: Thresher shark tail slap stunning sardine schools
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/thresher-shark-tail-slap-stunning-sardine-schools/
+### PASS fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue
+- titulo: Fanon meeting a border guard gaze inside a crowded clinic queue
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-meeting-a-border-guard-gaze-inside-a-crowded-clinic-queue/
 - erro: nenhum
 
-### PASS tuatara-parietal-eye-sensing-seasonal-day-length-changes
-- titulo: Tuatara parietal eye sensing seasonal day length changes
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tuatara-parietal-eye-sensing-seasonal-day-length-changes/
+### PASS gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century
+- titulo: Gadamer translating an old harbour chart for sailors from another century
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-translating-an-old-harbour-chart-for-sailors-from-another-century/
 - erro: nenhum
 
-### PASS barnacle-cyprid-settlement-choice-on-textured-rock-surfaces
-- titulo: Barnacle cyprid settlement choice on textured rock surfaces
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cyprid-settlement-choice-on-textured-rock-surfaces/
+### PASS habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room
+- titulo: Habermas hearing newspapers read aloud in a smoky London tavern room
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-hearing-newspapers-read-aloud-in-a-smoky-london-tavern-room/
 - erro: nenhum
 
-### PASS marmot-hibernation-arousal-cycles-rewarming-brown-adipose-tissue
-- titulo: Marmot hibernation arousal cycles rewarming brown adipose tissue
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/marmot-hibernation-arousal-cycles-rewarming-brown-adipose-tissue/
+### PASS lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town
+- titulo: Lucretius hearing rain swerve across roof tiles above a sleeping town
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-hearing-rain-swerve-across-roof-tiles-above-a-sleeping-town/
 - erro: nenhum
 
-### PASS mouse-lemur-torpor-fattening-before-dry-season-scarcity
-- titulo: Mouse lemur torpor fattening before dry season scarcity
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mouse-lemur-torpor-fattening-before-dry-season-scarcity/
+### PASS maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity
+- titulo: Maimonides erasing epithets from a scroll to guard divine unity
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-erasing-epithets-from-a-scroll-to-guard-divine-unity/
 - erro: nenhum
 
-### PASS naked-mole-rat-burrow-carbon-dioxide-tolerance-and-acid-sensing-neurons
-- titulo: Naked mole rat burrow carbon dioxide tolerance and acid sensing neurons
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/naked-mole-rat-burrow-carbon-dioxide-tolerance-and-acid-sensing-neurons/
+### PASS nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl
+- titulo: Nagarjuna questioning a monk who clings to a begging bowl
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-questioning-a-monk-who-clings-to-a-begging-bowl/
 - erro: nenhum
 
-### PASS peregrine-falcon-stoop-aerodynamics-and-nictitating-membrane-protection
-- titulo: Peregrine falcon stoop aerodynamics and nictitating membrane protection
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/peregrine-falcon-stoop-aerodynamics-and-nictitating-membrane-protection/
+### PASS ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities
+- titulo: Ockham trimming glosses from a manuscript crowded with needless entities
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-trimming-glosses-from-a-manuscript-crowded-with-needless-entities/
 - erro: nenhum
 
-### PASS remora-suction-disc-attachment-riding-shark-and-turtle-hosts
-- titulo: Remora suction disc attachment riding shark and turtle hosts
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/remora-suction-disc-attachment-riding-shark-and-turtle-hosts/
+### PASS pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn
+- titulo: Pascal weighing a wager across a dice table in a roadside inn
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/pascal-weighing-a-wager-across-a-dice-table-in-a-roadside-inn/
 - erro: nenhum
 
-### PASS shoebill-bill-clattering-over-papyrus-swamp-hunting-grounds
-- titulo: Shoebill bill clattering over papyrus swamp hunting grounds
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/shoebill-bill-clattering-over-papyrus-swamp-hunting-grounds/
+### PASS rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision
+- titulo: Rousseau hearing a village vote turn private hunger toward common provision
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-hearing-a-village-vote-turn-private-hunger-toward-common-provision/
 - erro: nenhum
 
-### PASS whale-shark-sieve-pads-trapping-krill-and-small-schooling-prey
-- titulo: Whale shark sieve pads trapping krill and small schooling prey
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/whale-shark-sieve-pads-trapping-krill-and-small-schooling-prey/
+### PASS russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere
+- titulo: Russell searching a catalogue for a king who never reigned anywhere
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/russell-searching-a-catalogue-for-a-king-who-never-reigned-anywhere/
 - erro: nenhum
