@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25812,
+  "catalog_total": 25823,
   "checked_total": 24472,
-  "failed": 19226,
-  "passed": 5246,
-  "remaining_never_checked": 1340,
-  "updated_at": "2026-12-29T15:38:31Z"
+  "failed": 19201,
+  "passed": 5271,
+  "remaining_never_checked": 1351,
+  "updated_at": "2026-12-29T15:50:41Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -21484,15 +21484,12 @@
   },
   "armoured-algal-thecal-plates-and-red-tide-toxin-production": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/armoured-algal-thecal-plates-and-red-tide-toxin-production/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/armoured-algal-thecal-plates-and-red-tide-toxin-production/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/armoured-algal-thecal-plates-and-red-tide-toxin-production/"
-   ],
+   "errors": [],
    "fingerprint": "12481cfa28f9e9bb",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Armoured algal thecal plates and red tide toxin production"
   },
   "army-ant-living-bridges-spanning-gaps-over-forest-litter": {
@@ -42021,15 +42018,12 @@
   },
   "brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily/"
-   ],
+   "errors": [],
    "fingerprint": "387ab08ece6dccf2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brachiopod lophophore feeding inside hinged shell valves daily"
   },
   "brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food": {
@@ -45305,15 +45299,12 @@
   },
   "bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels/"
-   ],
+   "errors": [],
    "fingerprint": "3962297697750ae9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bullet ant venom peptides prolonging pain through sodium channels"
   },
   "bullet-pattern-readability-safe-lanes-bullet-hell-design": {
@@ -56310,15 +56301,12 @@
   },
   "chameleon-iridophore-crystal-lattices-tuning-skin-colour-change": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/chameleon-iridophore-crystal-lattices-tuning-skin-colour-change/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/chameleon-iridophore-crystal-lattices-tuning-skin-colour-change/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/chameleon-iridophore-crystal-lattices-tuning-skin-colour-change/"
-   ],
+   "errors": [],
    "fingerprint": "5767d9a5255b686d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chameleon iridophore crystal lattices tuning skin colour change"
   },
   "chameleon-tongue-projection-capturing-insects-at-body-length-range": {
@@ -61307,15 +61295,12 @@
   },
   "cicada-tymbal-buckling-producing-loud-calling-song-pulses": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cicada-tymbal-buckling-producing-loud-calling-song-pulses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cicada-tymbal-buckling-producing-loud-calling-song-pulses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cicada-tymbal-buckling-producing-loud-calling-song-pulses/"
-   ],
+   "errors": [],
    "fingerprint": "09a4c5d3013c13d5",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cicada tymbal buckling producing loud calling song pulses"
   },
   "cicada-wings-pierce-bacteria-with-nanoscale-pillars": {
@@ -129334,15 +129319,12 @@
   },
   "grand-staircase-slot-canyons-and-slickrock-domes-near-escalante": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/grand-staircase-slot-canyons-and-slickrock-domes-near-escalante/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/grand-staircase-slot-canyons-and-slickrock-domes-near-escalante/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/grand-staircase-slot-canyons-and-slickrock-domes-near-escalante/"
-   ],
+   "errors": [],
    "fingerprint": "f466fc302f3bebe2",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grand Staircase slot canyons and slickrock domes near Escalante"
   },
   "grand-strategy-diplomacy-ai-trust-memory-betrayal-design": {
@@ -131957,15 +131939,12 @@
   },
   "gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point/"
-   ],
+   "errors": [],
    "fingerprint": "e1283ebfe3eed8d8",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gros Morne tablelands mantle rocks and fjord shores near Woody Point"
   },
   "gross-zagier-formula-and-heights-of-heegner-points": {
@@ -141399,15 +141378,12 @@
   },
   "hortobagy-puszta-grassland-and-crane-roosts-near-debrecen": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/hortobagy-puszta-grassland-and-crane-roosts-near-debrecen/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/hortobagy-puszta-grassland-and-crane-roosts-near-debrecen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/hortobagy-puszta-grassland-and-crane-roosts-near-debrecen/"
-   ],
+   "errors": [],
    "fingerprint": "d782837a3f6c9f90",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hortobagy puszta grassland and crane roosts near Debrecen"
   },
   "hospice-nurses-english-comfort-goals-family-meetings": {
@@ -154709,15 +154685,12 @@
   },
   "kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu/"
-   ],
+   "errors": [],
    "fingerprint": "06cc7099f263689d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kata Tjuta domes and gorge waterholes near Mutitjulu"
   },
   "katabatic-drainage-cold-air-pooling-valleys": {
@@ -157209,15 +157182,12 @@
   },
   "komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang/"
-   ],
+   "errors": [],
    "fingerprint": "ca9cc3975de94797",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Komodo savanna hills and dragon prey meadows near Loh Liang"
   },
   "kona-lows-hawaii-winter-rainfall-flooding": {
@@ -157969,15 +157939,12 @@
   },
   "la-gomera-laurel-ravines-and-terraced-palms-near-hermigua": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/la-gomera-laurel-ravines-and-terraced-palms-near-hermigua/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/la-gomera-laurel-ravines-and-terraced-palms-near-hermigua/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/la-gomera-laurel-ravines-and-terraced-palms-near-hermigua/"
-   ],
+   "errors": [],
    "fingerprint": "4a6ce8e3683d429d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "La Gomera laurel ravines and terraced palms near Hermigua"
   },
   "la-mettrie-man-machine-materialism": {
@@ -165747,15 +165714,12 @@
   },
   "liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo/"
-   ],
+   "errors": [],
    "fingerprint": "d3f5c8a028a6fa37",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Liuwa Plain wildebeest migration and pan grasslands near Kalabo"
   },
   "live-animal-export-ships-welfare": {
@@ -166957,15 +166921,12 @@
   },
   "loktak-phumdi-mats-and-lake-island-homes-near-moirang": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/loktak-phumdi-mats-and-lake-island-homes-near-moirang/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/loktak-phumdi-mats-and-lake-island-homes-near-moirang/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/loktak-phumdi-mats-and-lake-island-homes-near-moirang/"
-   ],
+   "errors": [],
    "fingerprint": "613dd02f657916bc",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Loktak phumdi mats and lake island homes near Moirang"
   },
   "lombard-notary-charters-and-oath-helper-lists-at-pavia": {
@@ -167613,15 +167574,12 @@
   },
   "los-llanos-seasonal-savanna-and-capybara-lagoons-near-hato-el-cedral": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/los-llanos-seasonal-savanna-and-capybara-lagoons-near-hato-el-cedral/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/los-llanos-seasonal-savanna-and-capybara-lagoons-near-hato-el-cedral/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/los-llanos-seasonal-savanna-and-capybara-lagoons-near-hato-el-cedral/"
-   ],
+   "errors": [],
    "fingerprint": "822572137eb91ae8",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Los Llanos seasonal savanna and capybara lagoons near Hato El Cedral"
   },
   "loss-adjusters-english-fire-damage-claims-interim-payments-reinstatement-costs": {
@@ -175859,15 +175817,12 @@
   },
   "meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat/"
-   ],
+   "errors": [],
    "fingerprint": "b9be7d6cd491cd81",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Meghalaya living root bridges and limestone gorges near Nongriat"
   },
   "mei-yu-baiu-frontal-rainfall-east-asia": {
@@ -179809,15 +179764,12 @@
   },
   "milos-sulfur-mines-and-white-rock-coves-near-adamas": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/milos-sulfur-mines-and-white-rock-coves-near-adamas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/milos-sulfur-mines-and-white-rock-coves-near-adamas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/milos-sulfur-mines-and-white-rock-coves-near-adamas/"
-   ],
+   "errors": [],
    "fingerprint": "fe56c973c154a816",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Milos sulfur mines and white rock coves near Adamas"
   },
   "milton-areopagitica-press-liberty": {
@@ -181594,15 +181546,12 @@
   },
   "mojave-lava-tubes-and-cinder-cones-near-baker": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mojave-lava-tubes-and-cinder-cones-near-baker/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mojave-lava-tubes-and-cinder-cones-near-baker/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mojave-lava-tubes-and-cinder-cones-near-baker/"
-   ],
+   "errors": [],
    "fingerprint": "bdd49fb665e521e8",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mojave lava tubes and cinder cones near Baker"
   },
   "mola-basking-behaviour-rewarming-after-cold-deep-dives": {
@@ -182389,15 +182338,12 @@
   },
   "monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena/"
-   ],
+   "errors": [],
    "fingerprint": "b0b01d3a1624ddf9",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Monte Roraima tepui summit pools and quartzite walls near Santa Elena"
   },
   "montesquieu-and-separation-beside-a-mayor-sharing-keys-with-two-councillors": {
@@ -185051,15 +184997,12 @@
   },
   "musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab/"
-   ],
+   "errors": [],
    "fingerprint": "0233f0ecd2434906",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Musandam drowned valley inlets and limestone headlands near Khasab"
   },
   "musandam-madha-exclaves-strait-hormuz": {
@@ -186290,15 +186233,12 @@
   },
   "naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen/"
-   ],
+   "errors": [],
    "fingerprint": "8dfd64c07a9e560a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Naeroyfjord narrow inlets and goat pastures near Gudvangen"
   },
   "nafion-membranes-conducting-protons-while-blocking-gases-in-hydrogen-fuel-cells": {
@@ -253486,15 +253426,12 @@
   },
   "skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross/"
-   ],
+   "errors": [],
    "fingerprint": "b60190c0db60668d",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Skeleton Coast seal colonies and gravel plains near Cape Cross"
   },
   "skepticism-brain-vat-closure-knowledge": {
@@ -257800,15 +257737,12 @@
   },
   "song-kul-jailoo-pastures-and-yurt-camps-near-naryn": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/song-kul-jailoo-pastures-and-yurt-camps-near-naryn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/song-kul-jailoo-pastures-and-yurt-camps-near-naryn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/song-kul-jailoo-pastures-and-yurt-camps-near-naryn/"
-   ],
+   "errors": [],
    "fingerprint": "0d0edca85ece3f1a",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Song Kul jailoo pastures and yurt camps near Naryn"
   },
   "song-lyrics-relative-clause-extra-ele-review": {
@@ -270167,15 +270101,12 @@
   },
   "taal-volcano-island-crater-lake-near-talisay": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/taal-volcano-island-crater-lake-near-talisay/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/taal-volcano-island-crater-lake-near-talisay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/taal-volcano-island-crater-lake-near-talisay/"
-   ],
+   "errors": [],
    "fingerprint": "b4488de935769031",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Taal volcano island crater lake near Talisay"
   },
   "tabatinga-leticia-amazon-triple-frontier": {
@@ -289609,15 +289540,12 @@
   },
   "velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar/"
-   ],
+   "errors": [],
    "fingerprint": "8bb923316862646b",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Velavadar blackbuck grassland and saline depressions near Bhavnagar"
   },
   "velella-by-the-wind-sailor-surface-drift": {
@@ -293182,15 +293110,12 @@
   },
   "wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T15:50:41Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi/"
-   ],
+   "errors": [],
    "fingerprint": "0a07f0354f4c5b65",
    "published_at": "2026-12-24T10:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wadi Shab travertine pools and date palm channels near Tiwi"
   },
   "wagadu-gold-field-tribute-and-soninke-merchant-quarters-at-koumbi-saleh": {
