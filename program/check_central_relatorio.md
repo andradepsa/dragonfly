@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 02:02:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 02:05:23 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25210
+- catalogo_total: 25225
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 02:02:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20962
+- restantes: 20959
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20962
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20959
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 02:02:04 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast
-- titulo: Riparian Buffer Widths and Watershed Payment Contracts in the Madagascar East Coast
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/riparian-buffer-widths-and-watershed-payment-contracts-in-the-madagascar-east-coast/
-- erro: nenhum
-
-### PASS playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess
-- titulo: Playa Crack Networks and Talus Slope Sorting in the Yellow River Loess
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess/
-- erro: nenhum
-
-### PASS commuting-distance-after-displacement-to-urban-fringes
-- titulo: Commuting Distance after Displacement to Urban Fringes
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/commuting-distance-after-displacement-to-urban-fringes/
-- erro: nenhum
-
-### PASS childcare-workers-wages-and-turnover-in-private-nurseries
-- titulo: Childcare Workers Wages and Turnover in Private Nurseries
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/childcare-workers-wages-and-turnover-in-private-nurseries/
-- erro: nenhum
-
-### PASS meatpacking-line-speed-and-worker-turnover-in-rural-plants
-- titulo: Meatpacking Line Speed and Worker Turnover in Rural Plants
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/meatpacking-line-speed-and-worker-turnover-in-rural-plants/
-- erro: nenhum
-
-### PASS girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere
-- titulo: Girl Woman Other: Twelve Women, Fusion Fiction and a Theatre Premiere
+### PASS pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts
+- titulo: Pedro Paramo: A Town of Murmurs Where the Dead Still Owe Debts
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/girl-woman-other-twelve-women-fusion-fiction-and-a-theatre-premiere/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts/
 - erro: nenhum
 
-### PASS michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion
-- titulo: Michael Kohlhaas: Two Horses and a Just Claim Turned to Rebellion
+### PASS persepolis-bread-swans-a-veil-and-revolution-in-panels
+- titulo: Persepolis: Bread Swans, a Veil and Revolution in Panels
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/michael-kohlhaas-two-horses-and-a-just-claim-turned-to-rebellion/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/persepolis-bread-swans-a-veil-and-revolution-in-panels/
 - erro: nenhum
 
-### PASS reservoir-13-thirteen-years-of-seasons-around-a-missing-girl
-- titulo: Reservoir 13: Thirteen Years of Seasons Around a Missing Girl
+### PASS love-medicine-linked-stories-and-love-medicine-on-the-reservation
+- titulo: Love Medicine: Linked Stories and Love Medicine on the Reservation
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/reservoir-13-thirteen-years-of-seasons-around-a-missing-girl/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/love-medicine-linked-stories-and-love-medicine-on-the-reservation/
 - erro: nenhum
 
-### PASS arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire
-- titulo: Arrow of God: A Moon Calendar and a Priest Caught by Empire
+### PASS the-underground-railroad-a-literal-railroad-running-under-slavery
+- titulo: The Underground Railroad: A Literal Railroad Running Under Slavery
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-underground-railroad-a-literal-railroad-running-under-slavery/
 - erro: nenhum
 
-### PASS buddenbrooks-a-grain-firm-music-and-four-generations-of-decline
-- titulo: Buddenbrooks: A Grain Firm, Music and Four Generations of Decline
+### PASS the-magic-mountain-snow-x-rays-and-time-suspended-in-a-sanatorium
+- titulo: The Magic Mountain: Snow, X-Rays and Time Suspended in a Sanatorium
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/buddenbrooks-a-grain-firm-music-and-four-generations-of-decline/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-magic-mountain-snow-x-rays-and-time-suspended-in-a-sanatorium/
 - erro: nenhum
 
-### PASS faust-a-pact-gretchen-and-the-restlessness-of-striving
-- titulo: Faust: A Pact, Gretchen and the Restlessness of Striving
+### PASS ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl
+- titulo: Ghost Sonata: A House of Secrets, a Mummy in a Cupboard and a Hyacinth Girl
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/faust-a-pact-gretchen-and-the-restlessness-of-striving/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl/
 - erro: nenhum
 
-### PASS infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction
-- titulo: Infinite Jest: A Lethal Film, Endnotes and Entertainment as Addiction
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/infinite-jest-a-lethal-film-endnotes-and-entertainment-as-addiction/
+### PASS kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware
+- titulo: Kernel Bypass Packet Processing for Software Routers on Commodity Hardware
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware/
 - erro: nenhum
 
-### PASS berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin
-- titulo: Berlin Alexanderplatz: Trams, Slaughterhouses and a Prisoner Against Berlin
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin/
+### PASS network-function-virtualisation-placement-for-virtual-firewalls-in-branch-offices
+- titulo: Network Function Virtualisation Placement for Virtual Firewalls in Branch Offices
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/network-function-virtualisation-placement-for-virtual-firewalls-in-branch-offices/
 - erro: nenhum
 
-### PASS hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays
-- titulo: Hamlet: The Ghost, the Mousetrap and a Prince Who Delays
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/hamlet-the-ghost-the-mousetrap-and-a-prince-who-delays/
+### PASS collaborative-whiteboard-moderation-tools-for-large-undergraduate-design-critiques
+- titulo: Collaborative Whiteboard Moderation Tools for Large Undergraduate Design Critiques
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/collaborative-whiteboard-moderation-tools-for-large-undergraduate-design-critiques/
 - erro: nenhum
 
-### PASS malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna
-- titulo: Malina: A Telephone, a Wall and a Woman Swallowed by Vienna
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/malina-a-telephone-a-wall-and-a-woman-swallowed-by-vienna/
+### PASS federated-query-optimisation-across-heterogeneous-museum-collection-databases
+- titulo: Federated Query Optimisation Across Heterogeneous Museum Collection Databases
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/federated-query-optimisation-across-heterogeneous-museum-collection-databases/
 - erro: nenhum
 
-### PASS sentimental-education-paris-1848-and-a-life-spent-almost-arriving
-- titulo: Sentimental Education: Paris, 1848 and a Life Spent Almost Arriving
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sentimental-education-paris-1848-and-a-life-spent-almost-arriving/
+### PASS search-result-snippet-design-for-health-information-seekers-with-low-literacy
+- titulo: Search Result Snippet Design for Health Information Seekers with Low Literacy
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/search-result-snippet-design-for-health-information-seekers-with-low-literacy/
 - erro: nenhum
 
-### PASS disgrace-unwanted-dogs-and-a-professor-learning-disgrace
-- titulo: Disgrace: Unwanted Dogs and a Professor Learning Disgrace
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/disgrace-unwanted-dogs-and-a-professor-learning-disgrace/
+### PASS incident-postmortem-action-item-completion-rates-in-site-reliability-engineering-teams
+- titulo: Incident Postmortem Action Item Completion Rates in Site Reliability Engineering Teams
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/incident-postmortem-action-item-completion-rates-in-site-reliability-engineering-teams/
 - erro: nenhum
 
-### PASS klara-and-the-sun-an-artificial-friend-praying-to-the-sun
-- titulo: Klara and the Sun: An Artificial Friend Praying to the Sun
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/klara-and-the-sun-an-artificial-friend-praying-to-the-sun/
+### PASS graph-database-traversal-performance-for-supply-chain-traceability-investigations
+- titulo: Graph Database Traversal Performance for Supply Chain Traceability Investigations
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-database-traversal-performance-for-supply-chain-traceability-investigations/
+- erro: nenhum
+
+### PASS ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment
+- titulo: IPv6 Transition Mechanisms in University Networks with Legacy Laboratory Equipment
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment/
+- erro: nenhum
+
+### PASS mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks
+- titulo: Mesh Routing Protocol Overhead in Disaster Response Ad Hoc Networks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks/
+- erro: nenhum
+
+### PASS pair-programming-rotation-policies-and-knowledge-spread-in-distributed-product-squads
+- titulo: Pair Programming Rotation Policies and Knowledge Spread in Distributed Product Squads
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/pair-programming-rotation-policies-and-knowledge-spread-in-distributed-product-squads/
+- erro: nenhum
+
+### PASS trunk-based-development-adoption-in-regulated-medical-device-software-teams
+- titulo: Trunk Based Development Adoption in Regulated Medical Device Software Teams
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/trunk-based-development-adoption-in-regulated-medical-device-software-teams/
+- erro: nenhum
+
+### PASS convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment
+- titulo: Convex Hull Trick Maintenance for Dynamic Programming in Inventory Replenishment
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment/
 - erro: nenhum
