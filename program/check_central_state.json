@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25492,
+  "catalog_total": 25498,
   "checked_total": 24472,
-  "failed": 19697,
-  "passed": 4775,
-  "remaining_never_checked": 1020,
-  "updated_at": "2026-12-29T09:11:50Z"
+  "failed": 19679,
+  "passed": 4793,
+  "remaining_never_checked": 1026,
+  "updated_at": "2026-12-29T09:18:47Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13659,7 +13659,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T09:11:50Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31512,7 +31512,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T09:11:50Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111102,7 +111102,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T09:11:50Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -144058,15 +144058,12 @@
   },
   "humpback-bubble-net-herding-concentrating-krill-schools": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/humpback-bubble-net-herding-concentrating-krill-schools/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/humpback-bubble-net-herding-concentrating-krill-schools/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/humpback-bubble-net-herding-concentrating-krill-schools/"
-   ],
+   "errors": [],
    "fingerprint": "735c171eeb6ee573",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Humpback bubble net herding concentrating krill schools"
   },
   "hundred-squares-loop-heading-drift-closure-gap-audit-computer-science": {
@@ -154929,15 +154926,12 @@
   },
   "kangaroo-rat-hindlimb-ricochet-escaping-owl-strikes": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/kangaroo-rat-hindlimb-ricochet-escaping-owl-strikes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/kangaroo-rat-hindlimb-ricochet-escaping-owl-strikes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/kangaroo-rat-hindlimb-ricochet-escaping-owl-strikes/"
-   ],
+   "errors": [],
    "fingerprint": "5d63d7b9a579c7da",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kangaroo rat hindlimb ricochet escaping owl strikes"
   },
   "kangaroo-rat-nasal-passages-recovering-water-from-exhaled-air": {
@@ -162271,15 +162265,12 @@
   },
   "leatherback-countercurrent-heat-retention-during-cold-ocean-dives": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/leatherback-countercurrent-heat-retention-during-cold-ocean-dives/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/leatherback-countercurrent-heat-retention-during-cold-ocean-dives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/leatherback-countercurrent-heat-retention-during-cold-ocean-dives/"
-   ],
+   "errors": [],
    "fingerprint": "971e093b6371dc88",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Leatherback countercurrent heat retention during cold ocean dives"
   },
   "leaves-stomata-gas-exchange-light-water-and-heat": {
@@ -164490,15 +164481,12 @@
   },
   "lichen-cortex-screening-algae-from-ultraviolet-exposure": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lichen-cortex-screening-algae-from-ultraviolet-exposure/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lichen-cortex-screening-algae-from-ultraviolet-exposure/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lichen-cortex-screening-algae-from-ultraviolet-exposure/"
-   ],
+   "errors": [],
    "fingerprint": "c81da40ea6401fa4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lichen cortex screening algae from ultraviolet exposure"
   },
   "lichen-dual-organism-fungal-algal-partnership": {
@@ -169440,15 +169428,12 @@
   },
   "lyrebird-syrinx-mimicry-copying-chainsaw-and-camera-sounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lyrebird-syrinx-mimicry-copying-chainsaw-and-camera-sounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lyrebird-syrinx-mimicry-copying-chainsaw-and-camera-sounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lyrebird-syrinx-mimicry-copying-chainsaw-and-camera-sounds/"
-   ],
+   "errors": [],
    "fingerprint": "51014e82f4212489",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lyrebird syrinx mimicry copying chainsaw and camera sounds"
   },
   "lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes": {
@@ -171721,15 +171706,12 @@
   },
   "manatee-hindgut-fermentation-and-slow-seagrass-digestion": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/manatee-hindgut-fermentation-and-slow-seagrass-digestion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/manatee-hindgut-fermentation-and-slow-seagrass-digestion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/manatee-hindgut-fermentation-and-slow-seagrass-digestion/"
-   ],
+   "errors": [],
    "fingerprint": "b9bc04bc5417506c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manatee hindgut fermentation and slow seagrass digestion"
   },
   "manatee-seagrass-warm-water-refuges-and-boat-risk": {
@@ -174910,7 +174892,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T09:11:50Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -181429,15 +181411,12 @@
   },
   "mistletoe-haustorium-tapping-host-xylem-water-columns": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mistletoe-haustorium-tapping-host-xylem-water-columns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mistletoe-haustorium-tapping-host-xylem-water-columns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mistletoe-haustorium-tapping-host-xylem-water-columns/"
-   ],
+   "errors": [],
    "fingerprint": "e5bfbe588070f075",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mistletoe haustorium tapping host xylem water columns"
   },
   "misto-quente-bauru-sandwich-names": {
@@ -182386,15 +182365,12 @@
   },
   "mola-basking-behaviour-rewarming-after-cold-deep-dives": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mola-basking-behaviour-rewarming-after-cold-deep-dives/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mola-basking-behaviour-rewarming-after-cold-deep-dives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mola-basking-behaviour-rewarming-after-cold-deep-dives/"
-   ],
+   "errors": [],
    "fingerprint": "d9b47263355a07c3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mola basking behaviour rewarming after cold deep dives"
   },
   "mole-cartographer-fable-listening-dark-tunnels-true-map-moral": {
@@ -183628,15 +183604,12 @@
   },
   "moray-pharyngeal-jaws-protracting-to-grip-captured-prey": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/moray-pharyngeal-jaws-protracting-to-grip-captured-prey/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/moray-pharyngeal-jaws-protracting-to-grip-captured-prey/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/moray-pharyngeal-jaws-protracting-to-grip-captured-prey/"
-   ],
+   "errors": [],
    "fingerprint": "00e125b1d223691c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Moray pharyngeal jaws protracting to grip captured prey"
   },
   "morchella-morel-spring-fruiting-disturbance": {
@@ -183742,15 +183715,12 @@
   },
   "morpho-scale-ridges-generating-iridescent-blue-hues": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/morpho-scale-ridges-generating-iridescent-blue-hues/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/morpho-scale-ridges-generating-iridescent-blue-hues/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/morpho-scale-ridges-generating-iridescent-blue-hues/"
-   ],
+   "errors": [],
    "fingerprint": "d7f71bc63cddac96",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Morpho scale ridges generating iridescent blue hues"
   },
   "morphogen-gradient-french-flag-patterning": {
@@ -195769,15 +195739,12 @@
   },
   "olm-cave-salamander-starvation-endurance-and-skin-pigment-loss": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/olm-cave-salamander-starvation-endurance-and-skin-pigment-loss/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/olm-cave-salamander-starvation-endurance-and-skin-pigment-loss/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/olm-cave-salamander-starvation-endurance-and-skin-pigment-loss/"
-   ],
+   "errors": [],
    "fingerprint": "75d114e2e3d097b5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Olm cave salamander starvation endurance and skin pigment loss"
   },
   "olmec-civilisation-and-mesoamerican-origins": {
@@ -208365,15 +208332,12 @@
   },
   "photinus-lantern-oxygen-gating-controlling-pulse-timing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/photinus-lantern-oxygen-gating-controlling-pulse-timing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/photinus-lantern-oxygen-gating-controlling-pulse-timing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/photinus-lantern-oxygen-gating-controlling-pulse-timing/"
-   ],
+   "errors": [],
    "fingerprint": "15a6278bad46e9d3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photinus lantern oxygen gating controlling pulse timing"
   },
   "photo-archive-duplicate-files-checksum-names": {
@@ -210010,15 +209974,12 @@
   },
   "pika-haypile-curing-alpine-plants-for-winter-stores": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pika-haypile-curing-alpine-plants-for-winter-stores/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pika-haypile-curing-alpine-plants-for-winter-stores/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pika-haypile-curing-alpine-plants-for-winter-stores/"
-   ],
+   "errors": [],
    "fingerprint": "979cba581c940896",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pika haypile curing alpine plants for winter stores"
   },
   "pilates-reformer-group-classes-english-spring-settings-breath-cues": {
@@ -212026,15 +211987,12 @@
   },
   "platypus-ankle-spur-venom-delivery-during-breeding-season-contests": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/platypus-ankle-spur-venom-delivery-during-breeding-season-contests/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/platypus-ankle-spur-venom-delivery-during-breeding-season-contests/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/platypus-ankle-spur-venom-delivery-during-breeding-season-contests/"
-   ],
+   "errors": [],
    "fingerprint": "431b97ba81832d33",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Platypus ankle spur venom delivery during breeding season contests"
   },
   "platypus-bill-electroreceptors-reading-crayfish-muscle-signals": {
@@ -219643,15 +219601,12 @@
   },
   "pronghorn-trachea-and-lungs-sustaining-high-speed-endurance": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pronghorn-trachea-and-lungs-sustaining-high-speed-endurance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pronghorn-trachea-and-lungs-sustaining-high-speed-endurance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pronghorn-trachea-and-lungs-sustaining-high-speed-endurance/"
-   ],
+   "errors": [],
    "fingerprint": "ecf8b530eeafd958",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pronghorn trachea and lungs sustaining high speed endurance"
   },
   "pronoun-antecedent-string-mapping-news-reading": {
@@ -226553,15 +226508,12 @@
   },
   "rattlesnake-rattle-keratin-segments-warning-approaching-large-mammals": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/rattlesnake-rattle-keratin-segments-warning-approaching-large-mammals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/rattlesnake-rattle-keratin-segments-warning-approaching-large-mammals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/rattlesnake-rattle-keratin-segments-warning-approaching-large-mammals/"
-   ],
+   "errors": [],
    "fingerprint": "729f2ed546c6a102",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rattlesnake rattle keratin segments warning approaching large mammals"
   },
   "rattlesnake-venom-variation-prey-resistance-biology-review": {
@@ -245319,15 +245271,12 @@
   },
   "scorpion-metasoma-venom-metering-adjusting-sting-dose": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/scorpion-metasoma-venom-metering-adjusting-sting-dose/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/scorpion-metasoma-venom-metering-adjusting-sting-dose/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/scorpion-metasoma-venom-metering-adjusting-sting-dose/"
-   ],
+   "errors": [],
    "fingerprint": "4080773cd4b6a072",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scorpion metasoma venom metering adjusting sting dose"
   },
   "scorpion-pectine-combs-sampling-substrate-chemicals-during-walking": {
@@ -245928,15 +245877,12 @@
   },
   "sea-otter-kelp-wrapping-anchoring-pups-in-currents": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-otter-kelp-wrapping-anchoring-pups-in-currents/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sea-otter-kelp-wrapping-anchoring-pups-in-currents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sea-otter-kelp-wrapping-anchoring-pups-in-currents/"
-   ],
+   "errors": [],
    "fingerprint": "1f01f2c28267e4f3",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sea otter kelp wrapping anchoring pups in currents"
   },
   "sea-pen-colonial-polyps-soft-sediment-gardens": {
@@ -281756,7 +281702,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T09:11:50Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285806,7 +285752,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T09:11:50Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296511,7 +296457,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T09:11:50Z",
+   "checked_at": "2026-12-29T09:18:47Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
