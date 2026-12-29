@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 19:05:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 19:42:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26173
+- catalogo_total: 26194
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 19:05:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20464
+- restantes: 20460
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20464
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20460
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS magnetar-giant-eruption-quasi-periodic-oscillation-modes-in-soft-gamma-repeaters
-- titulo: Magnetar giant eruption quasi periodic oscillation modes in soft gamma repeaters
+### PASS charged-lepton-universality-ratio-in-b-meson-decays
+- titulo: Charged lepton universality ratio in B meson decays
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetar-giant-eruption-quasi-periodic-oscillation-modes-in-soft-gamma-repeaters/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/charged-lepton-universality-ratio-in-b-meson-decays/
 - erro: nenhum
 
-### PASS magnetic-reconnection-exhaust-speed-in-magnetotail-current-sheets
-- titulo: Magnetic reconnection exhaust speed in magnetotail current sheets
+### PASS magnon-thermal-hall-conductivity-in-honeycomb-ruthenium-trichloride
+- titulo: Magnon thermal Hall conductivity in honeycomb ruthenium trichloride
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-exhaust-speed-in-magnetotail-current-sheets/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnon-thermal-hall-conductivity-in-honeycomb-ruthenium-trichloride/
 - erro: nenhum
 
-### PASS microcavity-polariton-condensation-threshold-in-perovskite-platelets
-- titulo: Microcavity polariton condensation threshold in perovskite platelets
+### PASS proton-structure-function-scaling-in-deep-inelastic-scattering
+- titulo: Proton structure function scaling in deep inelastic scattering
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/microcavity-polariton-condensation-threshold-in-perovskite-platelets/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/proton-structure-function-scaling-in-deep-inelastic-scattering/
 - erro: nenhum
 
-### PASS millisecond-pulsar-spin-period-derivative-in-globular-cluster-cores
-- titulo: Millisecond pulsar spin period derivative in globular cluster cores
+### PASS axion-photon-conversion-rate-in-resonant-cavity-haloscopes
+- titulo: Axion photon conversion rate in resonant cavity haloscopes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/millisecond-pulsar-spin-period-derivative-in-globular-cluster-cores/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/axion-photon-conversion-rate-in-resonant-cavity-haloscopes/
 - erro: nenhum
 
-### PASS optical-coherence-tomography-axial-resolution-in-swept-source-systems
-- titulo: Optical coherence tomography axial resolution in swept source systems
+### PASS decoherence-rate-in-levitated-nanodiamond-rotation-sensors
+- titulo: Decoherence rate in levitated nanodiamond rotation sensors
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-coherence-tomography-axial-resolution-in-swept-source-systems/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/decoherence-rate-in-levitated-nanodiamond-rotation-sensors/
 - erro: nenhum
 
-### PASS optical-parametric-oscillation-threshold-in-periodically-poled-potassium-titanyl-phosphate
-- titulo: Optical parametric oscillation threshold in periodically poled potassium titanyl phosphate
+### PASS optical-vortex-beam-angular-momentum-sorting-in-turbulent-air-paths
+- titulo: Optical vortex beam angular momentum sorting in turbulent air paths
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-parametric-oscillation-threshold-in-periodically-poled-potassium-titanyl-phosphate/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-vortex-beam-angular-momentum-sorting-in-turbulent-air-paths/
 - erro: nenhum
 
-### PASS photon-avalanche-threshold-in-thulium-doped-nanocrystals-under-near-infrared-pumping
-- titulo: Photon avalanche threshold in thulium doped nanocrystals under near infrared pumping
+### PASS quark-gluon-plasma-jet-quenching-in-lead-lead-collisions
+- titulo: Quark gluon plasma jet quenching in lead lead collisions
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-avalanche-threshold-in-thulium-doped-nanocrystals-under-near-infrared-pumping/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quark-gluon-plasma-jet-quenching-in-lead-lead-collisions/
 - erro: nenhum
 
-### PASS photonic-crystal-cavity-quality-factor-in-diamond-membranes
-- titulo: Photonic crystal cavity quality factor in diamond membranes
+### PASS sterile-neutrino-search-sensitivity-in-reactor-antineutrino-spectra
+- titulo: Sterile neutrino search sensitivity in reactor antineutrino spectra
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-quality-factor-in-diamond-membranes/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/sterile-neutrino-search-sensitivity-in-reactor-antineutrino-spectra/
 - erro: nenhum
 
-### PASS pickup-ion-ring-distribution-evolution-in-the-outer-heliosphere
-- titulo: Pickup ion ring distribution evolution in the outer heliosphere
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/pickup-ion-ring-distribution-evolution-in-the-outer-heliosphere/
+### PASS achaemenid-royal-road-ration-tablets-and-relay-stores-at-persepolis
+- titulo: Achaemenid royal road ration tablets and relay stores at Persepolis
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/achaemenid-royal-road-ration-tablets-and-relay-stores-at-persepolis/
 - erro: nenhum
 
-### PASS plasma-sheath-thickness-in-low-pressure-capacitive-discharges
-- titulo: Plasma sheath thickness in low pressure capacitive discharges
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-thickness-in-low-pressure-capacitive-discharges/
+### PASS aksumite-stelae-quarrying-crews-and-ox-haulage-at-axum
+- titulo: Aksumite stelae quarrying crews and ox haulage at Axum
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/aksumite-stelae-quarrying-crews-and-ox-haulage-at-axum/
 - erro: nenhum
 
-### PASS plasmonic-resonance-wavelength-in-gold-nanorod-arrays-under-refractive-index-changes
-- titulo: Plasmonic resonance wavelength in gold nanorod arrays under refractive index changes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-resonance-wavelength-in-gold-nanorod-arrays-under-refractive-index-changes/
+### PASS assyrian-palace-deportation-lists-and-resettlement-rations-at-nineveh
+- titulo: Assyrian palace deportation lists and resettlement rations at Nineveh
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/assyrian-palace-deportation-lists-and-resettlement-rations-at-nineveh/
 - erro: nenhum
 
-### PASS quantum-memory-storage-time-in-europium-doped-yttrium-orthosilicate-crystals
-- titulo: Quantum memory storage time in europium doped yttrium orthosilicate crystals
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-memory-storage-time-in-europium-doped-yttrium-orthosilicate-crystals/
+### PASS aztec-calpulli-land-shares-and-tribute-labour-turns-at-tenochtitlan
+- titulo: Aztec calpulli land shares and tribute labour turns at Tenochtitlan
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/aztec-calpulli-land-shares-and-tribute-labour-turns-at-tenochtitlan/
 - erro: nenhum
 
-### PASS quasar-absorption-line-metallicity-in-damped-lyman-alpha-systems
-- titulo: Quasar absorption line metallicity in damped Lyman alpha systems
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quasar-absorption-line-metallicity-in-damped-lyman-alpha-systems/
+### PASS beguine-courtyard-almshouse-rules-and-rent-endowments-at-bruges
+- titulo: Beguine courtyard almshouse rules and rent endowments at Bruges
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/beguine-courtyard-almshouse-rules-and-rent-endowments-at-bruges/
 - erro: nenhum
 
-### PASS reactor-antineutrino-spectral-bump-origin-in-pressurized-water-cores
-- titulo: Reactor antineutrino spectral bump origin in pressurized water cores
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/reactor-antineutrino-spectral-bump-origin-in-pressurized-water-cores/
+### PASS byzantine-theme-army-pay-chests-and-muster-seals-at-amorium
+- titulo: Byzantine theme army pay chests and muster seals at Amorium
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/byzantine-theme-army-pay-chests-and-muster-seals-at-amorium/
 - erro: nenhum
 
-### PASS runaway-electron-avalanche-growth-in-tokamak-disruptions
-- titulo: Runaway electron avalanche growth in tokamak disruptions
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/runaway-electron-avalanche-growth-in-tokamak-disruptions/
+### PASS cistercian-grange-wool-sales-and-sheep-pasture-leases-at-rievaulx
+- titulo: Cistercian grange wool sales and sheep pasture leases at Rievaulx
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cistercian-grange-wool-sales-and-sheep-pasture-leases-at-rievaulx/
 - erro: nenhum
 
-### PASS rydberg-blockade-radius-in-caesium-vapour-cells-under-doppler-broadening
-- titulo: Rydberg blockade radius in caesium vapour cells under Doppler broadening
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-blockade-radius-in-caesium-vapour-cells-under-doppler-broadening/
+### PASS edo-rice-warehouse-receipts-and-domain-tax-sales-at-osaka
+- titulo: Edo rice warehouse receipts and domain tax sales at Osaka
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/edo-rice-warehouse-receipts-and-domain-tax-sales-at-osaka/
 - erro: nenhum
 
-### PASS solar-corona-temperature-inversion-in-polar-coronal-holes
-- titulo: Solar corona temperature inversion in polar coronal holes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-corona-temperature-inversion-in-polar-coronal-holes/
+### PASS egyptian-temple-granary-accounts-and-harvest-measures-at-thebes
+- titulo: Egyptian temple granary accounts and harvest measures at Thebes
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/egyptian-temple-granary-accounts-and-harvest-measures-at-thebes/
 - erro: nenhum
 
-### PASS stellar-wind-mass-loss-rate-in-red-supergiant-stars
-- titulo: Stellar wind mass loss rate in red supergiant stars
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stellar-wind-mass-loss-rate-in-red-supergiant-stars/
+### PASS fatimid-treasury-pawn-registers-and-cloth-pledges-at-cairo
+- titulo: Fatimid treasury pawn registers and cloth pledges at Cairo
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/fatimid-treasury-pawn-registers-and-cloth-pledges-at-cairo/
 - erro: nenhum
 
-### PASS strange-quark-matter-stability-in-compact-star-cores
-- titulo: Strange quark matter stability in compact star cores
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/strange-quark-matter-stability-in-compact-star-cores/
+### PASS french-intendant-grain-price-surveys-and-market-reports-at-rouen
+- titulo: French intendant grain price surveys and market reports at Rouen
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/french-intendant-grain-price-surveys-and-market-reports-at-rouen/
 - erro: nenhum
 
-### PASS superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate
-- titulo: Superconducting gap anisotropy in iron selenide monolayers on strontium titanate
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate/
+### PASS greek-deme-citizen-registers-and-assembly-pay-tokens-at-athens
+- titulo: Greek deme citizen registers and assembly pay tokens at Athens
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/greek-deme-citizen-registers-and-assembly-pay-tokens-at-athens/
 - erro: nenhum
 
-### PASS turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas
-- titulo: Turbulent transport barrier height in reversed shear tokamak plasmas
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas/
+### PASS han-granary-loan-registers-and-seed-grain-audits-at-luoyang
+- titulo: Han granary loan registers and seed grain audits at Luoyang
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/han-granary-loan-registers-and-seed-grain-audits-at-luoyang/
 - erro: nenhum
 
-### PASS two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits
-- titulo: Two mode squeezing entanglement witness in superconducting microwave circuits
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits/
+### PASS lombard-notary-charters-and-oath-helper-lists-at-pavia
+- titulo: Lombard notary charters and oath helper lists at Pavia
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lombard-notary-charters-and-oath-helper-lists-at-pavia/
 - erro: nenhum
 
-### PASS type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments
-- titulo: Type Ia supernova peak luminosity scatter in host galaxy environments
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments/
+### PASS mughal-mansab-rank-branding-and-trooper-rolls-at-agra
+- titulo: Mughal mansab rank branding and trooper rolls at Agra
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/mughal-mansab-rank-branding-and-trooper-rolls-at-agra/
 - erro: nenhum
 
-### PASS unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals
-- titulo: Unconventional superconductivity pairing symmetry in uranium ditelluride crystals
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals/
+### PASS ottoman-devshirme-levy-registers-and-janissary-intake-in-rumelia
+- titulo: Ottoman devshirme levy registers and janissary intake in Rumelia
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ottoman-devshirme-levy-registers-and-janissary-intake-in-rumelia/
 - erro: nenhum
 
-### PASS weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps
-- titulo: Weak lensing shear peak counts in galaxy cluster survey maps
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps/
+### PASS ottoman-timar-cavalry-musters-and-horse-brands-near-konya
+- titulo: Ottoman timar cavalry musters and horse brands near Konya
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ottoman-timar-cavalry-musters-and-horse-brands-near-konya/
 - erro: nenhum
